@@ -2,6 +2,8 @@
 
 An interactive map of every Imperial College London programme: 57 undergraduate, 168 postgraduate taught and 40 doctoral routes. Each one sits on two axes: how AI-applicable its typical graduate jobs are (→ "cooked") and what those jobs pay in the UK (↑).
 
+**Live: [sthsci.github.io/imperial-cooked-whatif](https://sthsci.github.io/imperial-cooked-whatif/)**
+
 > **Acknowledgement.** The idea, the axes and the look all come from the chart **"How cooked is your job?" by @Ananth7e**. This repository is simply a recreation of that chart for Imperial programmes, built with Claude (Opus 5.5) as a test of what the model could make from a screenshot. It is not affiliated with or endorsed by @Ananth7e, and all credit for the idea belongs to them. It is also not affiliated with or endorsed by Imperial College London.
 
 Open `index.html` in a browser, or serve the folder with any static server (`python3 -m http.server`). The page loads D3 7.9.0 from cdnjs. All the data is in `data.js`.
