@@ -1,0 +1,4495 @@
+[
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/advanced-aeronautical-engineering/",
+  "title": "Advanced Aeronautical Engineering",
+  "depts": [
+   "department of aeronautics"
+  ],
+  "subjects": [
+   "aerospace engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/advanced-chemical-engineering/",
+  "title": "Advanced Chemical Engineering",
+  "depts": [
+   "department of chemical engineering"
+  ],
+  "subjects": [
+   "chemical engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/chemical-engineering-biotechnology/",
+  "title": "Advanced Chemical Engineering with Biotechnology",
+  "depts": [
+   "department of chemical engineering"
+  ],
+  "subjects": [
+   "chemical engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computational-methods/",
+  "title": "Advanced Computational Methods for Aeronautics, Flow Management and Fluid-Structure Interaction",
+  "depts": [
+   "department of aeronautics"
+  ],
+  "subjects": [
+   "aerospace engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/advanced-computing/",
+  "title": "Advanced Computing",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/advanced-materials-sustainable-infrastructure/",
+  "title": "Advanced Materials for Sustainable Infrastructure",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "materials science"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/advanced-materials/",
+  "title": "Advanced Materials Science and Engineering",
+  "depts": [
+   "department of materials"
+  ],
+  "subjects": [
+   "materials science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/advanced-mechanical-engineering/",
+  "title": "Advanced Mechanical Engineering",
+  "depts": [
+   "department of mechanical engineering"
+  ],
+  "subjects": [
+   "mechanical engineering"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/molecular-synthesis/",
+  "title": "Advanced Molecular Synthesis",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemical engineering",
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/advanced-structural-engineering/",
+  "title": "Advanced Structural Engineering",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "design engineering"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/structural-engineering-data-science/",
+  "title": "Advanced Structural Engineering with Data Science",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "data science",
+   "design engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/aeronautical-engineering/",
+  "title": "Aeronautical Engineering",
+  "depts": [
+   "department of aeronautics"
+  ],
+  "subjects": [
+   "aerospace engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/aeronautics-spacecraft-engineering/",
+  "title": "Aeronautics with Spacecraft Engineering",
+  "depts": [
+   "department of aeronautics"
+  ],
+  "subjects": [
+   "aerospace engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/aerospace-sciences/",
+  "title": "Aerospace Sciences",
+  "depts": [
+   "department of aeronautics"
+  ],
+  "subjects": [
+   "aerospace engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/alternative-protein/",
+  "title": "Alternative Protein",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "bioengineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/analogue-digital-circuit-design/",
+  "title": "Analogue and Digital Integrated Circuit Design",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biosciences-biotechnology/",
+  "title": "Applied Biosciences and Biotechnology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/applied-computational-science/",
+  "title": "Applied Computational Science and Engineering",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/applied-machine-learning/",
+  "title": "Applied Machine Learning",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science",
+   "electrical and electronic engineering",
+   "security science and technology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/applied-mathematics/",
+  "title": "Applied Mathematics",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/applied-multiomics-biomedicine/",
+  "title": "Applied Multiomics in Biomedicine",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/artificial-intelligence/",
+  "title": "Artificial Intelligence",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/artificial-intelligence-machine-learning/",
+  "title": "Artificial Intelligence and Machine Learning",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/applications-innovation/",
+  "title": "Artificial Intelligence Applications and Innovation",
+  "depts": [
+   "department of computing",
+   "department of electrical and electronic engineering",
+   "department of mathematics",
+   "imperial business school"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science",
+   "electrical and electronic engineering",
+   "security science and technology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biochemistry-bsc/",
+  "title": "Biochemistry",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/biochemistry-msci/",
+  "title": "Biochemistry",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biochemistry-language/",
+  "title": "Biochemistry with Language for Science",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biochemistry-management/",
+  "title": "Biochemistry with Management (3 years)",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/nature-based-solutions/",
+  "title": "Biodiversity, Carbon and Nature-based Solutions",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/bioengineering-mres/",
+  "title": "Bioengineering",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/bioinformatics/",
+  "title": "Bioinformatics and Theoretical Systems Biology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "computer science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biological-sciences/",
+  "title": "Biological Sciences",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/biological-sciences-msci/",
+  "title": "Biological Sciences",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biological-sciences-language/",
+  "title": "Biological Sciences with Language for Science",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biological-sciences-management/",
+  "title": "Biological Sciences with Management (3 years)",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/biomaterials-tissue-engineering-meng/",
+  "title": "Biomaterials and Tissue Engineering",
+  "depts": [
+   "department of materials"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "chemistry",
+   "materials science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/biomedical-engineering/",
+  "title": "Biomedical Engineering",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "mechanical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biomedical-engineering-biomaterials/",
+  "title": "Biomedical Engineering (Biomaterials)",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "computer science",
+   "materials science",
+   "mechanical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biomedical-engineering-biomechanics/",
+  "title": "Biomedical Engineering (Biomechanics and Mechanobiology)",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "computer science",
+   "materials science",
+   "mechanical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biomedical-engineering-computational/",
+  "title": "Biomedical Engineering (Computational Bioengineering)",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "computer science",
+   "materials science",
+   "mechanical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biomedical-engineering-medical/",
+  "title": "Biomedical Engineering (Medical Physics)",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "computer science",
+   "materials science",
+   "mechanical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biomedical-engineering-neurotechnology/",
+  "title": "Biomedical Engineering (Neurotechnology)",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "computer science",
+   "materials science",
+   "mechanical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/bacterial-pathogenesis-infection/",
+  "title": "Biomedical Research (Bacterial Pathogenesis and Infection)",
+  "depts": [
+   "department of infectious disease",
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "biological sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/data-science/",
+  "title": "Biomedical Research (Data Science)",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "biomedical sciences",
+   "data science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/epidemiology-evolution-control-infectious-diseases/",
+  "title": "Biomedical Research (Epidemiology, Evolution and Control of Infectious Diseases)",
+  "depts": [
+   "department of infectious disease epidemiology",
+   "department of metabolism, digestion and reproduction",
+   "school of public health"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biomedical-research/",
+  "title": "Biomedical Research (General Biomedical Research)",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/microbiome-health-disease/",
+  "title": "Biomedical Research (Microbiome in Health and Disease)",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/molecular-basis-of-human-disease/",
+  "title": "Biomedical Research (Molecular Basis of Human Disease)",
+  "depts": [
+   "department of infectious disease",
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/respiratory-cardiovascular-science/",
+  "title": "Biomedical Research (Respiratory and Cardiovascular Science)",
+  "depts": [
+   "department of metabolism, digestion and reproduction",
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biomedical-technology-ventures/",
+  "title": "Biomedical Technology Ventures",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "biochemistry and biotechnology",
+   "bioengineering",
+   "biomedical sciences",
+   "business and management",
+   "finance",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/bioscience-futures/",
+  "title": "Bioscience Futures: Communication, Innovation and Entrepreneurship",
+  "depts": [
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/biosystematics/",
+  "title": "Biosystematics",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biotechnology/",
+  "title": "Biotechnology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/biotechnology-msci/",
+  "title": "Biotechnology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biotechnology-language/",
+  "title": "Biotechnology with Language for Science",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/biotechnology-management/",
+  "title": "Biotechnology with Management",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/business-school/study/undergraduate/bsc-biomedical-technology-ventures/",
+  "title": "BSc Biomedical Technology Ventures",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/business-school/study/undergraduate/economics-finance-data-science/",
+  "title": "BSc Economics, Finance and Data Science",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "data science",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/business-school/study/undergraduate/bpes-modules/",
+  "title": "Business for Professionals of Engineering and Science (BPES) modules",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/business-mres/",
+  "title": "Business MRes",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/cancer-biology/",
+  "title": "Cancer Biology",
+  "depts": [
+   "department of surgery and cancer"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/cancer-informatics/",
+  "title": "Cancer Biology (Cancer Informatics)",
+  "depts": [
+   "department of surgery and cancer"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/cancer-innovation/",
+  "title": "Cancer Biology (Cancer Innovation)",
+  "depts": [
+   "department of surgery and cancer"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/cancer-technology/",
+  "title": "Cancer Technology",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "bioengineering",
+   "biological sciences",
+   "chemistry",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/cardiovascular-healthcare/",
+  "title": "Cardiovascular and Respiratory Healthcare (MSc)",
+  "depts": [
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/catalysis/",
+  "title": "Catalysis: Chemistry and Engineering",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemical engineering",
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/chemical-biology/",
+  "title": "Chemical Biology and Bio-Entrepreneurship",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/chemical-engineering/",
+  "title": "Chemical Engineering",
+  "depts": [
+   "department of chemical engineering"
+  ],
+  "subjects": [
+   "chemical engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/chemistry-bsc/",
+  "title": "Chemistry",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/chemistry-msci/",
+  "title": "Chemistry",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/chemistry-management/",
+  "title": "Chemistry with Management",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "business and management",
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/chemistry-medicinal/",
+  "title": "Chemistry with Medicinal Chemistry",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/chemistry-molecular-physics/",
+  "title": "Chemistry with Molecular Physics",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemistry"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/civil-engineering/",
+  "title": "Civil Engineering",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "design engineering",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/cleantech-innovation/",
+  "title": "Cleantech Innovation",
+  "depts": [
+   "dyson school of design engineering",
+   "grantham institute"
+  ],
+  "subjects": [
+   "design engineering",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/diabetes-obesity/",
+  "title": "Clinical Research (Diabetes and Obesity) MRes",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/human-nutrition/",
+  "title": "Clinical Research (Human Nutrition) MRes",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/multiple-long-term-conditions/",
+  "title": "Clinical Research (Multiple Long-Term Conditions) MRes",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/clinical-research/",
+  "title": "Clinical Research (Translational Medicine) MRes",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/communications-signal-processing/",
+  "title": "Communications and Signal Processing",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "data science",
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/composites/",
+  "title": "Composites – the Science, Technology and Engineering Application of Advanced Composites",
+  "depts": [
+   "department of aeronautics"
+  ],
+  "subjects": [
+   "aerospace engineering",
+   "materials science",
+   "mechanical engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computational-biomedicine-brain-sciences/",
+  "title": "Computational Biomedicine (Computational Brain Sciences) (Online) MSc",
+  "depts": [
+   "department of brain sciences",
+   "department of metabolism, digestion and reproduction",
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "biomedical sciences",
+   "data science",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "online",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computational-biomedicine-genomics/",
+  "title": "Computational Biomedicine (Computational Genomics) (Online) MSc",
+  "depts": [
+   "department of brain sciences",
+   "department of metabolism, digestion and reproduction",
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "biomedical sciences",
+   "data science",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "online",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computational-methods-ecology-evolution-msc/",
+  "title": "Computational Ecology and Evolution",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "computer science",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computing/",
+  "title": "Computing",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/computing-meng/",
+  "title": "Computing",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/computing-beng/",
+  "title": "Computing",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computing-artificial-intelligence-msc/",
+  "title": "Computing (Artificial Intelligence and Machine Learning)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/computing-artificial-intelligence-meng/",
+  "title": "Computing (Artificial Intelligence and Machine Learning)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/computing-international-programme-of-study/",
+  "title": "Computing (International Programme of Study)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computing-security-reliability-msc/",
+  "title": "Computing (Security and Reliability)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science",
+   "security science and technology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/computing-security-reliability-meng/",
+  "title": "Computing (Security and Reliability)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science",
+   "security science and technology"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computing-software-engineering-msc/",
+  "title": "Computing (Software Engineering)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science",
+   "data science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/computing-software-engineering-meng/",
+  "title": "Computing (Software Engineering)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/computing-visual-computing-robotics-msc/",
+  "title": "Computing (Visual Computing and Robotics)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/computing-visual-computing-robotics-meng/",
+  "title": "Computing (Visual Computing and Robotics)",
+  "depts": [
+   "department of computing"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/conservation-science-practice/",
+  "title": "Conservation Science and Practice",
+  "depts": [
+   "centre for environmental policy"
+  ],
+  "subjects": [
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/control-optimisation/",
+  "title": "Control, Robotics and Optimisation",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/design-engineering-msc/",
+  "title": "Design Engineering",
+  "depts": [
+   "dyson school of design engineering"
+  ],
+  "subjects": [
+   "design engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/design-engineering/",
+  "title": "Design Engineering",
+  "depts": [
+   "dyson school of design engineering"
+  ],
+  "subjects": [
+   "design engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/design-engineering-mres/",
+  "title": "Design Engineering Research",
+  "depts": [
+   "dyson school of design engineering"
+  ],
+  "subjects": [
+   "design engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/design-behaviour/",
+  "title": "Design with Behaviour Science",
+  "depts": [
+   "dyson school of design engineering"
+  ],
+  "subjects": [
+   "design engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/digital-chemistry/",
+  "title": "Digital Chemistry with AI and Automation (MSc)",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "chemistry",
+   "data science",
+   "materials science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "PG Dip"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/digital-health-leadership/",
+  "title": "Digital Health Leadership (PG Dip)",
+  "depts": [
+   "department of surgery and cancer",
+   "nhs digital academy"
+  ],
+  "subjects": [
+   "public health"
+  ],
+  "modes": [
+   "hybrid (online and in-person)",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/drug-discovery-development/",
+  "title": "Drug Discovery and Development",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "bioengineering",
+   "biological sciences",
+   "chemistry",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/earth-planetary-science-bsc/",
+  "title": "Earth and Planetary Science",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "ecological and environmental sciences",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/earth-planetary-science-msci/",
+  "title": "Earth and Planetary Science",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "ecological and environmental sciences",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/earthquake-engineering/",
+  "title": "Earthquake Engineering",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/ecology-environmental-biology/",
+  "title": "Ecology and Environmental Biology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/ecology-evolution-conservation-research/",
+  "title": "Ecology, Evolution and Conservation MRes",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/ecology-evolution-conservation/",
+  "title": "Ecology, Evolution and Conservation MSc",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/ecology-evolution-conservation-ai-methods/",
+  "title": "Ecology, Evolution and Conservation with AI Methods",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/ecology-evolution-conservation-research-ai-methods/",
+  "title": "Ecology, Evolution and Conservation with AI Methods MRes",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/electrical-electronic-engineering-beng/",
+  "title": "Electrical and Electronic Engineering",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/electrical-electronic-engineering-meng/",
+  "title": "Electrical and Electronic Engineering",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "electrical and electronic engineering",
+   "energy"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/electrical-electronic-engineering-management/",
+  "title": "Electrical and Electronic Engineering with Management",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "business and management",
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/electronic-information-beng/",
+  "title": "Electronic and Information Engineering",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "computer science",
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/electronic-information-meng/",
+  "title": "Electronic and Information Engineering",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "computer science",
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/fluid-mechanics-advanced-modelling-data-science/",
+  "title": "Engineering Fluid Mechanics (Advanced Modelling with Data Science)",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/fluid-mechanics/",
+  "title": "Engineering Fluid Mechanics (Coastal Engineering and Offshore Renewables)",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "energy",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/fluid-mechanics-energy-environment/",
+  "title": "Engineering Fluid Mechanics (Energy and Environment)",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "energy",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/engineering-biomedicine/",
+  "title": "Engineering for Biomedicine",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "bioengineering",
+   "biological sciences",
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/environmental-data-science-machine-learning/",
+  "title": "Environmental Data Science and Machine Learning",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science",
+   "ecological and environmental sciences",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/environmental-engineering/",
+  "title": "Environmental Engineering",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "ecological and environmental sciences",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/environmental-engineering-data-science/",
+  "title": "Environmental Engineering with Data Science",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "civil engineering",
+   "data science",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/epidemiology/",
+  "title": "Epidemiology (MSc)",
+  "depts": [
+   "school of public health"
+  ],
+  "subjects": [
+   "data science",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MBA"
+  ],
+  "url": "/business-school/study/mba/executive-mba/",
+  "title": "Executive MBA",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/experimental-biomolecular-sciences/",
+  "title": "Experimental Biomolecular Sciences (MRes)",
+  "depts": [
+   "department of immunology and inflammation"
+  ],
+  "subjects": [
+   "biological sciences",
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/experimental-neuroscience/",
+  "title": "Experimental Neuroscience",
+  "depts": [
+   "department of brain sciences"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MBA"
+  ],
+  "url": "/business-school/study/mba/full-time-mba/",
+  "title": "Full-Time MBA",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/future-power-networks/",
+  "title": "Future Power Networks",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "electrical and electronic engineering",
+   "energy"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/genes-drugs-stem-cells/",
+  "title": "Genes, Drugs and Stem Cells – Novel Therapies (MSc)",
+  "depts": [
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/genomic-medicine/",
+  "title": "Genomic Medicine (MSc)",
+  "depts": [
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/geo-energy-machine-learning-data-science/",
+  "title": "Geo-Energy with Machine Learning and Data Science",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "data science",
+   "energy",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/geological-engineering/",
+  "title": "Geological Engineering",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/geology-bsc/",
+  "title": "Geology",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "ecological and environmental sciences",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/geology-msci/",
+  "title": "Geology",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "ecological and environmental sciences",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/geophysics-bsc/",
+  "title": "Geophysics",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "ecological and environmental sciences",
+   "geosciences",
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/geophysics-msci/",
+  "title": "Geophysics",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "ecological and environmental sciences",
+   "geosciences",
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/geotechnical-engineering/",
+  "title": "Geotechnical Engineering",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/offshore-renewables/",
+  "title": "Geotechnical Engineering with Offshore Renewables",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "energy",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MBA"
+  ],
+  "url": "/business-school/study/mba/global-online-mba/",
+  "title": "Global Online MBA",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "online",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/green-chemistry/",
+  "title": "Green Chemistry: Energy and the Environment",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemical engineering",
+   "chemistry",
+   "energy",
+   "materials science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/health-data-analytics/",
+  "title": "Health Data Analytics and Machine Learning",
+  "depts": [
+   "school of public health"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "data science",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/health-policy/",
+  "title": "Health Policy (MSc)",
+  "depts": [
+   "department of surgery and cancer",
+   "institute of global health innovation"
+  ],
+  "subjects": [
+   "public health"
+  ],
+  "modes": [
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/human-biological-robotics/",
+  "title": "Human and Biological Robotics",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "bioengineering",
+   "electrical and electronic engineering",
+   "mechanical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/human-molecular-genetics/",
+  "title": "Human Molecular Genetics",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/hydrology/",
+  "title": "Hydrology and Water Resources Management",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/immunology/",
+  "title": "Immunology (MSc)",
+  "depts": [
+   "department of immunology and inflammation"
+  ],
+  "subjects": [
+   "biological sciences",
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MA/MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/innovation-design-engineering/",
+  "title": "Innovation Design Engineering",
+  "depts": [
+   "dyson school of design engineering",
+   "rca school of design"
+  ],
+  "subjects": [
+   "design engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/business-school/study/undergraduate/intercalated-bsc-management/",
+  "title": "Intercalated BSc Management",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "medicine and healthcare",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MBBS/PhD"
+  ],
+  "url": "/study/courses/undergraduate/2027/medicine-phd/",
+  "title": "Intercalated PhD option for Medical Students",
+  "depts": [
+   "school of medicine"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/machine-learning-physical-sciences/",
+  "title": "Machine Learning and Big Data in the Physical Sciences",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "materials science",
+   "medicine and healthcare",
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/machine-learning-data-science/",
+  "title": "Machine Learning and Data Science",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "data science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "hybrid (online and in-person)",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/process-systems-engineering/",
+  "title": "Machine Learning and Process Systems Engineering",
+  "depts": [
+   "department of chemical engineering"
+  ],
+  "subjects": [
+   "chemical engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MPH"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/public-health-masters/",
+  "title": "Master of Public Health",
+  "depts": [
+   "school of public health"
+  ],
+  "subjects": [
+   "mathematics and statistics",
+   "medicine and healthcare",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MPH"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/mph-online/",
+  "title": "Master of Public Health (Online)",
+  "depts": [
+   "school of public health"
+  ],
+  "subjects": [
+   "mathematics and statistics",
+   "medicine and healthcare",
+   "public health"
+  ],
+  "modes": [
+   "online",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/materials-science-engineering-meng/",
+  "title": "Materials Science and Engineering",
+  "depts": [
+   "department of materials"
+  ],
+  "subjects": [
+   "chemical engineering",
+   "chemistry",
+   "materials science",
+   "mechanical engineering",
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/materials-science-engineering-beng/",
+  "title": "Materials Science and Engineering",
+  "depts": [
+   "department of materials"
+  ],
+  "subjects": [
+   "chemical engineering",
+   "chemistry",
+   "materials science",
+   "mechanical engineering",
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/materials-nuclear-engineering/",
+  "title": "Materials with Nuclear Engineering",
+  "depts": [
+   "department of materials"
+  ],
+  "subjects": [
+   "chemical engineering",
+   "chemistry",
+   "energy",
+   "materials science",
+   "mechanical engineering",
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-msci/",
+  "title": "Mathematics",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-bsc/",
+  "title": "Mathematics",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/pure-mathematics-bsc/",
+  "title": "Mathematics (Pure Mathematics)",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-computer-science-meng/",
+  "title": "Mathematics and Computer Science",
+  "depts": [
+   "department of computing",
+   "department of mathematics"
+  ],
+  "subjects": [
+   "computer science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-computer-science-beng/",
+  "title": "Mathematics and Computer Science",
+  "depts": [
+   "department of computing",
+   "department of mathematics"
+  ],
+  "subjects": [
+   "computer science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-computer-science-ai-meng/",
+  "title": "Mathematics and Computer Science for Artificial Intelligence",
+  "depts": [
+   "department of computing",
+   "department of mathematics"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-computer-science-ai-beng/",
+  "title": "Mathematics and Computer Science for Artificial Intelligence",
+  "depts": [
+   "department of computing",
+   "department of mathematics"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/mathematics-finance/",
+  "title": "Mathematics and Finance",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-applied-physics/",
+  "title": "Mathematics with Applied Mathematics/Mathematical Physics",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-computation/",
+  "title": "Mathematics with Mathematical Computation",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-statistics/",
+  "title": "Mathematics with Statistics",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/mathematics-statistics-finance/",
+  "title": "Mathematics with Statistics for Finance",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/mechanical-engineering/",
+  "title": "Mechanical Engineering",
+  "depts": [
+   "department of mechanical engineering"
+  ],
+  "subjects": [
+   "mechanical engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/mechanical-engineering-nuclear/",
+  "title": "Mechanical Engineering with Nuclear Engineering",
+  "depts": [
+   "department of mechanical engineering"
+  ],
+  "subjects": [
+   "energy",
+   "mechanical engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/medical-biosciences/",
+  "title": "Medical Biosciences",
+  "depts": [
+   "school of medicine"
+  ],
+  "subjects": [
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/medical-biosciences-management/",
+  "title": "Medical Biosciences with Management",
+  "depts": [
+   "imperial business school",
+   "school of medicine"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/medical-device-design/",
+  "title": "Medical Device Design and Entrepreneurship",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "business and management",
+   "design engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/medical-robotics/",
+  "title": "Medical Robotics and Image-Guided Intervention",
+  "depts": [
+   "department of surgery and cancer",
+   "hamlyn centre for medical robotics"
+  ],
+  "subjects": [
+   "bioengineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/clinical-robotics-ai/",
+  "title": "Medical Robotics and Image-Guided Intervention: Clinical Robotics and AI",
+  "depts": [
+   "department of surgery and cancer",
+   "hamlyn centre for medical robotics"
+  ],
+  "subjects": [
+   "bioengineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/medical-science-innovation/",
+  "title": "Medical Science and Innovation",
+  "depts": [
+   "school of medicine"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/medical-ultrasound-echocardiography/",
+  "title": "Medical Ultrasound (Echocardiography)",
+  "depts": [
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/medical-ultrasound-vascular/",
+  "title": "Medical Ultrasound (Vascular)",
+  "depts": [
+   "national heart and lung institute"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MBBS/BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/medicine/",
+  "title": "Medicine",
+  "depts": [
+   "school of medicine"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MBBS"
+  ],
+  "url": "/study/courses/undergraduate/2027/medicine-graduate-entry/",
+  "title": "Medicine (Graduate Entry) (MBBS 4YFT)",
+  "depts": [
+   "pears cumbria school of medicine"
+  ],
+  "subjects": [
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/microbiology/",
+  "title": "Microbiology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/molecular-cellular-biosciences/",
+  "title": "Molecular and Cellular Biosciences",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MEng"
+  ],
+  "url": "/study/courses/undergraduate/2027/molecular-bioengineering/",
+  "title": "Molecular Bioengineering",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "biochemistry and biotechnology",
+   "bioengineering",
+   "biological sciences",
+   "biomedical sciences",
+   "chemical engineering",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/molecular-biology/",
+  "title": "Molecular Biology and Pathology of Viruses",
+  "depts": [
+   "department of infectious disease"
+  ],
+  "subjects": [
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/molecular-medicine/",
+  "title": "Molecular Medicine",
+  "depts": [
+   "department of infectious disease"
+  ],
+  "subjects": [
+   "biomedical sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/molecular-plant-microbial-sciences/",
+  "title": "Molecular Plant and Microbial Sciences",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/ai-economics-policy/",
+  "title": "MSc AI, Economics & Policy",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/business-analytics/",
+  "title": "MSc Business Analytics & AI",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "artificial intelligence"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/climate-change-management-finance/",
+  "title": "MSc Climate Change, Management & Finance",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "ecological and environmental sciences",
+   "energy",
+   "finance",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/economics-strategy-business/",
+  "title": "MSc Economics & Strategy for Business",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/finance/",
+  "title": "MSc Finance",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/finance-accounting/",
+  "title": "MSc Finance & Accounting",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/financial-technology/",
+  "title": "MSc Financial Technology",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "finance"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/global-health-management/",
+  "title": "MSc Global Health Management",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "medicine and healthcare",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/management/",
+  "title": "MSc in Management (MiM)",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/innovation-entrepreneurship-management/",
+  "title": "MSc Innovation, Entrepreneurship & Management",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/investment-wealth-management/",
+  "title": "MSc Investment & Wealth Management",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/risk-management/",
+  "title": "MSc Risk Management & Financial Engineering",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/strategic-marketing/",
+  "title": "MSc Strategic Marketing",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "communication and media studies"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/business-school/study/masters/strategic-marketing-online/",
+  "title": "MSc Strategic Marketing (online, part-time)",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management",
+   "communication and media studies"
+  ],
+  "modes": [
+   "online",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/nanomaterials/",
+  "title": "Nanomaterials",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "chemistry",
+   "energy",
+   "materials science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/nanomedicine/",
+  "title": "Nanomedicine and Nanodiagnostics MRes",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "chemistry",
+   "data science",
+   "materials science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/neurotechnology/",
+  "title": "Neurotechnology",
+  "depts": [
+   "department of bioengineering"
+  ],
+  "subjects": [
+   "bioengineering",
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/optics-photonics/",
+  "title": "Optics and Photonics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/photonics/",
+  "title": "Photonics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/physics-bsc/",
+  "title": "Physics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/physics-msci/",
+  "title": "Physics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/physics/",
+  "title": "Physics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/physics-extended-research/",
+  "title": "Physics with Extended Research",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/fusion-plasma/",
+  "title": "Physics with Fusion and Plasma Physics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/physics-quantum-dynamics/",
+  "title": "Physics with Quantum Dynamics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "MSci"
+  ],
+  "url": "/study/courses/undergraduate/2027/physics-theoretical-msci/",
+  "title": "Physics with Theoretical Physics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Undergraduate",
+  "quals": [
+   "BSc"
+  ],
+  "url": "/study/courses/undergraduate/2027/physics-theoretical-bsc/",
+  "title": "Physics with Theoretical Physics",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/pure-mathematics-msc/",
+  "title": "Pure Mathematics",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/pure-mathematics-formalisation-msc/",
+  "title": "Pure Mathematics (Formalisation of Mathematics)",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/quantum-fields-fundamental-forces/",
+  "title": "Quantum Fields and Fundamental Forces",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "physics"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/renewable-energy/",
+  "title": "Renewable Energy with AI and Data Science: Geology and Geophysics",
+  "depts": [
+   "department of earth science and engineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "computer science",
+   "data science",
+   "ecological and environmental sciences",
+   "energy",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/reproductive-developmental-biology/",
+  "title": "Reproductive and Developmental Biology (MSc)",
+  "depts": [
+   "department of metabolism, digestion and reproduction"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/responsible-mining-metals-finance/",
+  "title": "Responsible Mining and Metals Finance",
+  "depts": [
+   "department of earth science and engineering",
+   "imperial business school"
+  ],
+  "subjects": [
+   "energy",
+   "finance",
+   "geosciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/science-communication/",
+  "title": "Science Communication",
+  "depts": [
+   "science communication unit"
+  ],
+  "subjects": [
+   "communication and media studies",
+   "public health"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/science-media-production/",
+  "title": "Science Media Production",
+  "depts": [
+   "science communication unit"
+  ],
+  "subjects": [
+   "communication and media studies",
+   "public health"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/sensor-systems/",
+  "title": "Sensor Systems Engineering",
+  "depts": [
+   "department of electrical and electronic engineering"
+  ],
+  "subjects": [
+   "electrical and electronic engineering"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/soft-electronic-materials/",
+  "title": "Soft Electronic Materials",
+  "depts": [
+   "department of physics"
+  ],
+  "subjects": [
+   "bioengineering",
+   "chemical engineering",
+   "chemistry",
+   "energy",
+   "materials science",
+   "medicine and healthcare",
+   "physics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/statistics/",
+  "title": "Statistics",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "data science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/statistics-applied-statistics/",
+  "title": "Statistics (Applied Statistics)",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "data science",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/statistics-data-science/",
+  "title": "Statistics (Data Science and Machine Learning)",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "data science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/statistics-statistical-finance/",
+  "title": "Statistics (Statistical Finance)",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "data science",
+   "finance",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/statistics-theory-methods/",
+  "title": "Statistics (Theory and Methods)",
+  "depts": [
+   "department of mathematics"
+  ],
+  "subjects": [
+   "data science",
+   "mathematics and statistics"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/structural-biology/",
+  "title": "Structural Biology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/sustainability-environmental-policy-innovation/",
+  "title": "Sustainability, Environmental Policy and Innovation",
+  "depts": [
+   "centre for environmental policy"
+  ],
+  "subjects": [
+   "ecological and environmental sciences",
+   "energy"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/sustainable-agriculture-technology/",
+  "title": "Sustainable Agriculture and Technology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/sustainable-energy-futures/",
+  "title": "Sustainable Energy Futures",
+  "depts": [
+   "department of mechanical engineering",
+   "grantham institute"
+  ],
+  "subjects": [
+   "business and management",
+   "energy"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/synthetic-cell-science/",
+  "title": "Synthetic Cell Science",
+  "depts": [
+   "department of chemistry"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "chemistry",
+   "data science",
+   "materials science"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/systems-synthetic-biology/",
+  "title": "Systems and Synthetic Biology",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/taxonomy-biodiversity/",
+  "title": "Taxonomy, Biodiversity and Evolution",
+  "depts": [
+   "department of life sciences"
+  ],
+  "subjects": [
+   "biological sciences",
+   "ecological and environmental sciences"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/translational-neuroscience/",
+  "title": "Translational Neuroscience",
+  "depts": [
+   "department of brain sciences"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MRes"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/translational-research-perioperative/",
+  "title": "Translational Research in Surgery, Perioperative and Critical Care",
+  "depts": [
+   "department of surgery and cancer"
+  ],
+  "subjects": [
+   "biomedical sciences",
+   "medicine and healthcare"
+  ],
+  "modes": [
+   "full-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/transport/",
+  "title": "Transport",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "civil engineering",
+   "data science"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MSc"
+  ],
+  "url": "/study/courses/postgraduate-taught/2027/transport-data-science/",
+  "title": "Transport with Data Science",
+  "depts": [
+   "department of civil and environmental engineering"
+  ],
+  "subjects": [
+   "artificial intelligence",
+   "civil engineering",
+   "data science"
+  ],
+  "modes": [
+   "full-time",
+   "part-time"
+  ]
+ },
+ {
+  "type": "Postgraduate taught",
+  "quals": [
+   "MBA"
+  ],
+  "url": "/business-school/study/mba/weekend-mba/",
+  "title": "Weekend MBA",
+  "depts": [
+   "imperial business school"
+  ],
+  "subjects": [
+   "business and management"
+  ],
+  "modes": [
+   "part-time"
+  ]
+ }
+]
