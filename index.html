@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How Cooked Is Your Imperial Degree?</title>
-<meta name="description" content="Every Imperial College London undergraduate, master's and doctoral programme, placed by how AI-applicable its typical graduate jobs are and what those jobs pay in the UK. A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.">
+<title>AI Exposure of Imperial Degrees</title>
+<meta name="description" content="Every Imperial College London undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work AI can already do and what those jobs pay in the UK. A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.">
 <style>
 :root {
   color-scheme: light;
@@ -22,9 +22,9 @@
   --ug: #2a78d6;
   --pgt: #eb6834;
   --pgr: #1baf7a;
-  --cooked: #c8372d;
-  --cooked-dot: #d24a3f;
-  --safe: #2e7a4c;
+  --mres: #b8327a;
+  --expo-dot: #8f8d86;
+  --edge: #8a8882;
   --ref: #9a9891;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -34,7 +34,7 @@
     --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
     --line: #4a4a46; --grid: rgba(240, 239, 236, .06); --chip: #24241f; --chip-on: #33332e; --card: #22221f;
     --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --cooked: #ef7a70; --cooked-dot: #e66767; --safe: #6cc28f; --ref: #8f8e86;
+    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a; --expo-dot: #7c7b74; --edge: #8f8e86; --ref: #8f8e86;
   }
 }
 :root[data-theme="dark"] {
@@ -42,7 +42,7 @@
   --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
   --line: #4a4a46; --grid: rgba(240, 239, 236, .06); --chip: #24241f; --chip-on: #33332e; --card: #22221f;
   --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --cooked: #ef7a70; --cooked-dot: #e66767; --safe: #6cc28f; --ref: #8f8e86;
+  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a; --expo-dot: #7c7b74; --edge: #8f8e86; --ref: #8f8e86;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -53,11 +53,11 @@ a { color: inherit; }
 
 nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; color: var(--ink-3); }
 nav.top a { text-decoration: none; color: var(--ink-2); }
-nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--cooked); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
 header { padding: 16px 0 8px; display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
 h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.08; letter-spacing: -.02em; margin: 0; font-weight: 750; }
 .lede { margin: 10px 0 0; max-width: 62ch; color: var(--ink-2); }
-.credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--cooked); padding: 4px 0 4px 12px; }
+.credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--edge); padding: 4px 0 4px 12px; }
 .credit b { color: var(--ink); }
 
 .controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding: 14px 0 10px; }
@@ -104,7 +104,7 @@ input[type="search"] { width: 240px; max-width: 100%; }
 .card li .nm { z-index: 0; }
 .card li .sh, .card li .ai, .card li .py { text-align: right; color: var(--ink-2); }
 .card li .ai { display: inline-flex; justify-content: flex-end; align-items: center; gap: 4px; }
-.card li .ai i { width: 7px; height: 7px; border-radius: 2px; background: var(--cooked-dot); opacity: var(--a); }
+.card li .ai i { width: 7px; height: 7px; border-radius: 2px; background: var(--ink-2); opacity: var(--a); }
 .card .link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
 .card .note { color: var(--ink-3); font-size: 11.5px; margin-top: 6px; }
 @media (max-width: 640px) {
@@ -132,7 +132,7 @@ tbody tr:hover { background: var(--chip); }
 td .lv { display: inline-flex; align-items: center; gap: 5px; color: var(--ink-2); font-size: 12px; white-space: nowrap; }
 td .sub { color: var(--ink-3); font-size: 12px; }
 td .meter { display: inline-block; width: 70px; height: 6px; border-radius: 3px; background: var(--chip); margin-right: 8px; vertical-align: middle; position: relative; overflow: hidden; }
-td .meter i { position: absolute; inset: 0 auto 0 0; background: var(--cooked-dot); border-radius: 3px; }
+td .meter i { position: absolute; inset: 0 auto 0 0; background: var(--ink-3); border-radius: 3px; }
 .count { color: var(--ink-3); font-size: 13px; font-weight: 400; }
 
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
@@ -140,11 +140,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </head>
 <body>
 <div class="wrap">
-  <nav class="top"><a href="./" aria-current="page">How cooked is your degree?</a><a href="explore.html">Programme explorer: 15 dimensions, 1D/2D/3D</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
+  <nav class="top"><a href="./" aria-current="page">AI exposure × pay</a><a href="explore.html">Programme explorer: 15 dimensions, PCA, 1D/2D/3D</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
   <header>
     <div>
-      <h1>How cooked is your<br>Imperial degree?</h1>
-      <p class="lede">Every Imperial College London undergraduate, master's and doctoral programme, placed by how exposed its typical graduate jobs are to generative AI (→) and what those jobs pay in the UK (↑).</p>
+      <h1>How exposed to AI is<br>your Imperial degree?</h1>
+      <p class="lede">Every Imperial College London undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work generative AI can already do (→) and what those jobs pay in the UK (↑).</p>
     </div>
     <p class="credit">Original idea and chart: <b>“How cooked is your job?” by @Ananth7e</b>. This page is a recreation of that chart for Imperial programmes, built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @Ananth7e or Imperial College London.</p>
   </header>
@@ -157,7 +157,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </div>
 
   <div class="chart" id="chart">
-    <svg id="svg" role="img" aria-labelledby="chartDesc"><desc id="chartDesc">Scatter plot of Imperial College London programmes. Horizontal axis: AI applicability of typical graduate jobs, from safer on the left to more cooked on the right. Vertical axis: UK median pay of those jobs. The same data is in the table below the chart.</desc></svg>
+    <svg id="svg" role="img" aria-labelledby="chartDesc"><desc id="chartDesc">Scatter plot of Imperial College London programmes. Horizontal axis: AI exposure (applicability) of typical graduate jobs, from less exposed on the left to more exposed on the right. Vertical axis: UK median pay of those jobs. The same data is in the table below the chart.</desc></svg>
     <div class="card" id="card" aria-live="polite"></div>
     <div class="hint" id="hint">Hold ⌘ or Ctrl and scroll to zoom</div>
     <div class="zoombar">
@@ -176,7 +176,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
           <th><button data-k="title">Programme</button></th>
           <th><button data-k="level">Level</button></th>
           <th><button data-k="dept">Department</button></th>
-          <th class="num"><button data-k="x">How cooked</button></th>
+          <th class="num"><button data-k="x">AI exposure</button></th>
           <th class="num"><button data-k="y">Typical pay</button></th>
         </tr></thead>
         <tbody id="tbody"></tbody>
@@ -192,7 +192,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <p><b>Graduate jobs.</b> Each programme gets a mix of 5–10 typical destination jobs, such as “35% mechanical engineer, 10% management consultant…”. These mixes are judgement calls made with Claude from the course content and the usual career paths of Imperial graduates. They are not survey data. They live in <code>scripts/mapping.py</code> and are easy to edit.</p>
       </div>
       <div>
-        <p><b>How cooked (→).</b> The share-weighted average of each job's <i>AI applicability score</i> from Microsoft Research's <a href="https://arxiv.org/abs/2507.07935">“Working with AI”</a> study (Tomlinson et al., data v1.1). The score combines how often people use Bing Copilot for a job's work activities, how often it succeeds, and how much of the work it covers. 0 means no measurable overlap; the highest-scoring job, interpreters and translators, reaches 0.49. This appears to be the measure behind the original chart. The authors warn that it does <i>not</i> measure whether AI can replace a job.</p>
+        <p><b>AI exposure (→).</b> The share-weighted average of each job's <i>AI applicability score</i> from Microsoft Research's <a href="https://arxiv.org/abs/2507.07935">“Working with AI”</a> study (Tomlinson et al., data v1.1). The score combines how often people use Bing Copilot for a job's work activities, how often it succeeds, and how much of the work it covers. 0 means no measurable overlap; the highest-scoring job, interpreters and translators, reaches 0.49. This appears to be the measure behind the original chart. The authors warn that it does <i>not</i> measure whether AI can replace a job.</p>
         <p><b>Typical pay (↑).</b> The share-weighted average of the ONS <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14">ASHE 2026</a> (provisional) median gross annual pay of full-time UK employees in each job (SOC 2020 unit group). This covers all ages across the UK. It is not what Imperial graduates earn, which is usually more, especially in London.</p>
       </div>
       <div>
@@ -203,12 +203,25 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     </div>
   </section>
 
+  <section id="comments">
+    <h2>Comments</h2>
+    <p>Spotted a programme in the wrong place, or a job mix that looks off? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post. Both pages share one thread.</p>
+    <div class="giscus"></div>
+  </section>
+
   <footer>
     <p><b>Credit.</b> The concept, axes and look come from the chart “How cooked is your job?” by @Ananth7e. This is a recreation built with Claude (Opus 5.5) to test what it could make from a screenshot. All credit for the idea belongs to @Ananth7e, who has no connection to this page.</p>
     <p><b>Data.</b> AI applicability scores: Tomlinson, Jaffe, Wang, Counts &amp; Suri, <i>Working with AI: Measuring the Applicability of Generative AI to Occupations</i>, <a href="https://github.com/microsoft/working-with-ai">microsoft/working-with-ai</a>, CC BY 4.0. Pay: Office for National Statistics, Annual Survey of Hours and Earnings 2026 provisional, Table 14.7a, Open Government Licence v3.0. Programme list: imperial.ac.uk. Not affiliated with or endorsed by Imperial College London.</p>
   </footer>
 </div>
 
+<script src="https://giscus.app/client.js"
+        data-repo="sthsci/imperial-cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+        data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
+        data-mapping="specific" data-term="Comments: Imperial programmes and AI" data-strict="0"
+        data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+        data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+        crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="data.js"></script>
 <script>
@@ -217,7 +230,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const D = window.COOKED, META = D.meta, OCC = D.occupations;
   const LEVELS = {
     UG:  { name: "Undergraduate",       short: "UG",  sym: d3.symbolCircle,   size: 72 },
-    PGT: { name: "Postgraduate taught", short: "PGT", sym: d3.symbolSquare,   size: 60 },
+    PGT: { name: "Taught master's",     short: "Taught", sym: d3.symbolSquare,  size: 60 },
+    MRES:{ name: "Research master's",   short: "MRes", sym: d3.symbolDiamond,  size: 66 },
     PGR: { name: "Doctoral",            short: "PhD", sym: d3.symbolTriangle, size: 70 },
   };
   const FACULTIES = ["Engineering", "Natural Sciences", "Medicine", "Business School", "Languages & Communication"];
@@ -235,7 +249,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const symPath = (lv, scale = 1) => d3.symbol(LEVELS[lv].sym, LEVELS[lv].size * scale)();
   const symIcon = lv => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(LEVELS[lv].sym, 46)()}" fill="var(--${lv.toLowerCase()})"/></svg>`;
 
-  const state = { levels: new Set(["UG", "PGT", "PGR"]), faculty: "all", query: "", refs: false, pinned: null, hover: null, sort: { k: "x", dir: -1 } };
+  const state = { levels: new Set(["UG", "PGT", "MRES", "PGR"]), faculty: "all", query: "", refs: false, pinned: null, hover: null, sort: { k: "x", dir: -1 } };
 
   // ------------------------------------------------------------------ controls
   const chipsEl = document.getElementById("levelChips");
@@ -262,7 +276,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   document.getElementById("refs").addEventListener("change", e => { state.refs = e.target.checked; layout(); });
 
   document.getElementById("mCounts").textContent =
-    `${P.length} in all: ${META.counts.UG} undergraduate, ${META.counts.PGT} postgraduate taught and ${META.counts.PGR} doctoral routes.`;
+    `${P.length} in all: ${META.counts.UG} undergraduate, ${META.counts.PGT} taught master's (MSc, MBA, MPH, MA, PG Dip), ${META.counts.MRES} research master's (MRes) and ${META.counts.PGR} doctoral routes.`;
   document.getElementById("mMedAI").textContent = fmtAI(META.medianAI);
   document.getElementById("mMedPay").textContent = fmtPayFull(META.ukMedianPay);
 
@@ -277,7 +291,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const svg = d3.select("#svg");
   const defs = svg.append("defs");
   const pat = defs.append("pattern").attr("id", "dots").attr("width", 6).attr("height", 6).attr("patternUnits", "userSpaceOnUse");
-  pat.append("circle").attr("cx", 3).attr("cy", 3).attr("r", 1.05).attr("fill", "var(--cooked-dot)");
+  pat.append("circle").attr("cx", 3).attr("cy", 3).attr("r", 1.05).attr("fill", "var(--expo-dot)");
   const grad = defs.append("linearGradient").attr("id", "fade").attr("x1", 0).attr("x2", 1).attr("y1", 0).attr("y2", 0);
   grad.append("stop").attr("offset", 0).attr("stop-color", "#fff").attr("stop-opacity", 0.12);
   grad.append("stop").attr("offset", 1).attr("stop-color", "#fff").attr("stop-opacity", 0.95);
@@ -364,7 +378,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const narrow = W < 640;
     const ax = clampX(zx(META.medianAI)), ay = clampY(zy(META.ukMedianPay));
 
-    // cooked texture: from the vertical axis to the right edge, fading in
+    // exposure texture: from the vertical axis to the right edge, fading in
     const x0 = ax, x1 = W - M.r;
     bgRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(0, x1 - x0)).attr("height", H - M.t - M.b);
     maskRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(1, x1 - x0)).attr("height", H - M.t - M.b);
@@ -421,13 +435,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     });
     if (!ayTop) t(ax + (axLeft ? 44 : 10), M.t + 4, "↑ Higher pay", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)" });
     if (!ayBottom) t(ax + 10, H - M.b - 8, "↓ Lower pay", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)" });
-    t(M.l + 10, ay - 9, "← Safer", { size: narrow ? 14 : 18, weight: 700, fill: "var(--safe)" });
-    t(W - M.r - 10, ay - 9, "More cooked →", { size: narrow ? 14 : 18, weight: 700, fill: "var(--cooked)", anchor: "end" });
+    t(M.l + 10, ay - 9, narrow ? "← Less AI" : "← Less AI exposure", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)" });
+    t(W - M.r - 10, ay - 9, narrow ? "More AI →" : "More AI exposure →", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)", anchor: "end" });
     if (!narrow) {
-      t(M.l + 2, M.t - 14, "High paying and safe", { size: 12 });
-      t(W - M.r - 2, M.t - 14, "High paying and cooked", { size: 12, anchor: "end" });
-      t(M.l + 2, H - 8, "Low paying and safe", { size: 12 });
-      t(W - M.r - 2, H - 8, "Low paying and cooked", { size: 12, anchor: "end" });
+      t(M.l + 2, M.t - 14, "Higher pay, less AI exposure", { size: 12 });
+      t(W - M.r - 2, M.t - 14, "Higher pay, more AI exposure", { size: 12, anchor: "end" });
+      t(M.l + 2, H - 8, "Lower pay, less AI exposure", { size: 12 });
+      t(W - M.r - 2, H - 8, "Lower pay, more AI exposure", { size: 12, anchor: "end" });
       if (!ayBottom && !ayTop && !axLeft) t(ax + 10, ay + 30, `UK median pay ${fmtPay(META.ukMedianPay)} · median job ${fmtAI(META.medianAI)}`, { size: 10.5 });
     }
 
@@ -521,7 +535,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       .attr("fill", d => d.ref ? "var(--ref)" : (focusIds.has(d.id) ? "var(--ink)" : "var(--ink-2)"))
       .attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).attr("stroke-linejoin", "round");
   }
-  const LEVEL_RANK = { UG: 0, PGR: 1, PGT: 2 };
+  const LEVEL_RANK = { UG: 0, PGR: 1, MRES: 2, PGT: 3 };
+  const LEVEL_SORT = { UG: 0, PGT: 1, MRES: 2, PGR: 3 };
 
   // ------------------------------------------------------------------ hover, pin, card
   let delaunay = null, visCache = null, axisBoxes = [];
@@ -599,7 +614,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <h3>${esc(p.title)}</h3>
       <div class="dept">${esc(p.dept)} · ${esc(p.faculty)}</div>
       <div class="stats">
-        <div><div class="k">How cooked</div><div class="v">${fmtAI(p.x)}</div><div class="s">more AI-applicable than ${pct}% of 785 jobs</div></div>
+        <div><div class="k">AI exposure</div><div class="v">${fmtAI(p.x)}</div><div class="s">more AI-applicable than ${pct}% of 785 jobs</div></div>
         <div><div class="k">Typical pay</div><div class="v">${fmtPay(p.y)}</div><div class="s">${ratio >= 1 ? ratio.toFixed(2) + "× the UK median salary" : Math.round(ratio * 100) + "% of the UK median salary"}</div></div>
       </div>
       <div class="mixhead"><span>Typical graduate jobs</span><span>share · AI · pay</span></div>
@@ -633,7 +648,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   function renderTable() {
     const { k, dir } = state.sort;
     const rows = visible().filter(matches).sort((a, b) => {
-      const va = k === "level" ? LEVEL_RANK[a.level] : a[k], vb = k === "level" ? LEVEL_RANK[b.level] : b[k];
+      const va = k === "level" ? LEVEL_SORT[a.level] : a[k], vb = k === "level" ? LEVEL_SORT[b.level] : b[k];
       return (va < vb ? -1 : va > vb ? 1 : 0) * dir || a.title.localeCompare(b.title);
     });
     document.querySelectorAll("th button").forEach(b => b.setAttribute("aria-sort", b.dataset.k === k ? (dir > 0 ? "ascending" : "descending") : "none"));

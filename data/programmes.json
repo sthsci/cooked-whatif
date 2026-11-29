@@ -792,8 +792,241 @@
   ],
   "counts": {
    "UG": 57,
-   "PGT": 168,
+   "PGT": 122,
+   "MRES": 46,
    "PGR": 40
+  },
+  "pca": {
+   "dims": [
+    "ai",
+    "pay",
+    "market",
+    "women",
+    "physical",
+    "breadth",
+    "pivot",
+    "city",
+    "academia",
+    "applied",
+    "maths"
+   ],
+   "logDims": [
+    "market",
+    "pay"
+   ],
+   "n": 265,
+   "explained": [
+    0.3019,
+    0.2128,
+    0.1139,
+    0.1027,
+    0.0769,
+    0.0652,
+    0.0388,
+    0.035,
+    0.0274,
+    0.0138,
+    0.0116
+   ],
+   "loadings": [
+    {
+     "ai": -0.3406,
+     "pay": -0.2009,
+     "market": -0.3936,
+     "women": 0.4197,
+     "physical": 0.443,
+     "breadth": -0.0459,
+     "pivot": -0.1352,
+     "city": -0.2913,
+     "academia": 0.0954,
+     "applied": -0.1746,
+     "maths": -0.4141
+    },
+    {
+     "ai": 0.3189,
+     "pay": -0.3495,
+     "market": -0.2507,
+     "women": 0.0392,
+     "physical": -0.0635,
+     "breadth": 0.4953,
+     "pivot": 0.4684,
+     "city": -0.0313,
+     "academia": 0.1653,
+     "applied": -0.4371,
+     "maths": 0.1539
+    },
+    {
+     "ai": 0.4071,
+     "pay": -0.3031,
+     "market": -0.0135,
+     "women": 0.3235,
+     "physical": -0.3425,
+     "breadth": -0.1181,
+     "pivot": -0.2707,
+     "city": 0.3615,
+     "academia": 0.3695,
+     "applied": 0.1888,
+     "maths": -0.3608
+    },
+    {
+     "ai": 0.0674,
+     "pay": 0.4447,
+     "market": 0.2872,
+     "women": -0.0203,
+     "physical": 0.0762,
+     "breadth": 0.1166,
+     "pivot": -0.0791,
+     "city": -0.3298,
+     "academia": 0.7501,
+     "applied": -0.1328,
+     "maths": -0.0094
+    }
+   ],
+   "corr": [
+    [
+     1.0,
+     -0.194,
+     0.258,
+     -0.333,
+     -0.701,
+     0.302,
+     0.286,
+     0.301,
+     0.201,
+     -0.054,
+     0.401
+    ],
+    [
+     -0.194,
+     1.0,
+     0.583,
+     -0.268,
+     -0.128,
+     -0.195,
+     -0.17,
+     0.081,
+     -0.028,
+     0.253,
+     0.229
+    ],
+    [
+     0.258,
+     0.583,
+     1.0,
+     -0.475,
+     -0.421,
+     -0.149,
+     -0.011,
+     0.345,
+     -0.036,
+     0.421,
+     0.37
+    ],
+    [
+     -0.333,
+     -0.268,
+     -0.475,
+     1.0,
+     0.45,
+     -0.021,
+     -0.156,
+     -0.103,
+     0.201,
+     -0.3,
+     -0.717
+    ],
+    [
+     -0.701,
+     -0.128,
+     -0.421,
+     0.45,
+     1.0,
+     -0.071,
+     -0.132,
+     -0.487,
+     0.056,
+     -0.262,
+     -0.47
+    ],
+    [
+     0.302,
+     -0.195,
+     -0.149,
+     -0.021,
+     -0.071,
+     1.0,
+     0.564,
+     -0.043,
+     0.158,
+     -0.323,
+     0.168
+    ],
+    [
+     0.286,
+     -0.17,
+     -0.011,
+     -0.156,
+     -0.132,
+     0.564,
+     1.0,
+     0.086,
+     -0.032,
+     -0.343,
+     0.331
+    ],
+    [
+     0.301,
+     0.081,
+     0.345,
+     -0.103,
+     -0.487,
+     -0.043,
+     0.086,
+     1.0,
+     -0.166,
+     0.184,
+     0.253
+    ],
+    [
+     0.201,
+     -0.028,
+     -0.036,
+     0.201,
+     0.056,
+     0.158,
+     -0.032,
+     -0.166,
+     1.0,
+     -0.217,
+     -0.187
+    ],
+    [
+     -0.054,
+     0.253,
+     0.421,
+     -0.3,
+     -0.262,
+     -0.323,
+     -0.343,
+     0.184,
+     -0.217,
+     1.0,
+     -0.116
+    ],
+    [
+     0.401,
+     0.229,
+     0.37,
+     -0.717,
+     -0.47,
+     0.168,
+     0.331,
+     0.253,
+     -0.187,
+     -0.116,
+     1.0
+    ]
+   ]
   },
   "sources": {
    "ai": "Tomlinson, Jaffe, Wang, Counts & Suri (2025). Working with AI: Measuring the Applicability of Generative AI to Occupations. arXiv:2507.07935. Data v1.1, github.com/microsoft/working-with-ai (CC BY 4.0).",
@@ -3676,7 +3909,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -1.417,
+    "pc2": 0.015,
+    "pc3": -1.139
    }
   },
   {
@@ -3767,7 +4003,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -1.299,
+    "pc2": 0.334,
+    "pc3": -1.232
    }
   },
   {
@@ -3869,7 +4108,10 @@
     "field": "Science",
     "home": [
      "Life science"
-    ]
+    ],
+    "pc1": 1.977,
+    "pc2": 1.085,
+    "pc3": -0.14
    }
   },
   {
@@ -3972,7 +4214,10 @@
     "field": "Science",
     "home": [
      "Life science"
-    ]
+    ],
+    "pc1": 1.632,
+    "pc2": 1.5,
+    "pc3": -0.03
    }
   },
   {
@@ -4085,7 +4330,10 @@
     "home": [
      "Business",
      "Life science"
-    ]
+    ],
+    "pc1": 0.962,
+    "pc2": 0.619,
+    "pc3": 0.691
    }
   },
   {
@@ -4188,7 +4436,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 2.389,
+    "pc2": 1.065,
+    "pc3": -0.058
    }
   },
   {
@@ -4292,7 +4543,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 2.003,
+    "pc2": 1.493,
+    "pc3": 0.041
    }
   },
   {
@@ -4410,7 +4664,10 @@
      "Business",
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 1.231,
+    "pc2": 0.766,
+    "pc3": 0.702
    }
   },
   {
@@ -4505,7 +4762,10 @@
      "Engineering",
      "Life science",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.113,
+    "pc2": 0.77,
+    "pc3": -0.645
    }
   },
   {
@@ -4604,7 +4864,10 @@
      "Clinical & health",
      "Engineering",
      "Life science"
-    ]
+    ],
+    "pc1": -1.543,
+    "pc2": 1.5,
+    "pc3": -0.64
    }
   },
   {
@@ -4709,7 +4972,10 @@
      "Finance",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": -0.463,
+    "pc2": -0.935,
+    "pc3": 1.039
    }
   },
   {
@@ -4813,7 +5079,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 1.89,
+    "pc2": 1.044,
+    "pc3": -0.547
    }
   },
   {
@@ -4924,7 +5193,10 @@
     "field": "Science",
     "home": [
      "Life science"
-    ]
+    ],
+    "pc1": 1.542,
+    "pc2": 1.562,
+    "pc3": -0.419
    }
   },
   {
@@ -5037,7 +5309,10 @@
     "home": [
      "Business",
      "Life science"
-    ]
+    ],
+    "pc1": 0.951,
+    "pc2": 0.398,
+    "pc3": 0.509
    }
   },
   {
@@ -5132,7 +5407,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -1.249,
+    "pc2": 0.248,
+    "pc3": -0.92
    }
   },
   {
@@ -5234,7 +5512,10 @@
     "field": "Science",
     "home": [
      "Physical science"
-    ]
+    ],
+    "pc1": 0.56,
+    "pc2": 3.438,
+    "pc3": -0.98
    }
   },
   {
@@ -5327,7 +5608,10 @@
     "home": [
      "Business",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.473,
+    "pc2": 0.854,
+    "pc3": 0.751
    }
   },
   {
@@ -5419,7 +5703,10 @@
     "home": [
      "Life science",
      "Physical science"
-    ]
+    ],
+    "pc1": 1.509,
+    "pc2": 1.95,
+    "pc3": -0.763
    }
   },
   {
@@ -5510,7 +5797,10 @@
     "field": "Science",
     "home": [
      "Physical science"
-    ]
+    ],
+    "pc1": 0.119,
+    "pc2": 2.319,
+    "pc3": -0.583
    }
   },
   {
@@ -5605,7 +5895,10 @@
      "Design",
      "Engineering",
      "Environment"
-    ]
+    ],
+    "pc1": -1.054,
+    "pc2": -0.741,
+    "pc3": -0.197
    }
   },
   {
@@ -5699,7 +5992,10 @@
     "field": "Engineering",
     "home": [
      "Software"
-    ]
+    ],
+    "pc1": -2.731,
+    "pc2": -0.44,
+    "pc3": -0.377
    }
   },
   {
@@ -5785,7 +6081,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.831,
+    "pc2": -0.713,
+    "pc3": -0.383
    }
   },
   {
@@ -5876,7 +6175,10 @@
     "field": "Engineering",
     "home": [
      "Software"
-    ]
+    ],
+    "pc1": -2.731,
+    "pc2": -0.44,
+    "pc3": -0.377
    }
   },
   {
@@ -5956,7 +6258,10 @@
     "field": "Engineering",
     "home": [
      "Software"
-    ]
+    ],
+    "pc1": -2.235,
+    "pc2": -1.23,
+    "pc3": -0.388
    }
   },
   {
@@ -6035,7 +6340,10 @@
     "field": "Engineering",
     "home": [
      "Software"
-    ]
+    ],
+    "pc1": -2.628,
+    "pc2": -1.07,
+    "pc3": -0.496
    }
   },
   {
@@ -6120,7 +6428,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.26,
+    "pc2": -0.477,
+    "pc3": -0.935
    }
   },
   {
@@ -6212,7 +6523,10 @@
     "home": [
      "Design",
      "Engineering"
-    ]
+    ],
+    "pc1": 0.054,
+    "pc2": 0.061,
+    "pc3": -0.011
    }
   },
   {
@@ -6313,7 +6627,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": 0.623,
+    "pc2": 1.119,
+    "pc3": -0.23
    }
   },
   {
@@ -6406,7 +6723,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 1.962,
+    "pc2": 1.377,
+    "pc3": 0.288
    }
   },
   {
@@ -6499,7 +6819,10 @@
      "Finance",
      "Policy & economics",
      "Software"
-    ]
+    ],
+    "pc1": -2.425,
+    "pc2": -0.308,
+    "pc3": 1.725
    }
   },
   {
@@ -6595,7 +6918,10 @@
     "home": [
      "Engineering",
      "Environment"
-    ]
+    ],
+    "pc1": -2.481,
+    "pc2": 0.166,
+    "pc3": -1.277
    }
   },
   {
@@ -6688,7 +7014,10 @@
     "home": [
      "Business",
      "Engineering"
-    ]
+    ],
+    "pc1": -2.337,
+    "pc2": -0.834,
+    "pc3": -0.26
    }
   },
   {
@@ -6784,7 +7113,10 @@
     "home": [
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -2.747,
+    "pc2": -0.3,
+    "pc3": -0.496
    }
   },
   {
@@ -6881,7 +7213,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": 0.551,
+    "pc2": 0.588,
+    "pc3": -0.558
    }
   },
   {
@@ -6979,7 +7314,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.273,
+    "pc2": 1.554,
+    "pc3": -0.804
    }
   },
   {
@@ -7053,7 +7391,10 @@
      "Business",
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.122,
+    "pc2": -4.481,
+    "pc3": -1.451
    }
   },
   {
@@ -7160,7 +7501,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.839,
+    "pc2": 1.159,
+    "pc3": -0.765
    }
   },
   {
@@ -7258,7 +7602,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.967,
+    "pc2": 0.095,
+    "pc3": -0.572
    }
   },
   {
@@ -7360,7 +7707,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -2.578,
+    "pc2": 2.238,
+    "pc3": -0.634
    }
   },
   {
@@ -7455,7 +7805,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -2.168,
+    "pc2": 2.517,
+    "pc3": -0.89
    }
   },
   {
@@ -7544,7 +7897,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.861,
+    "pc2": -0.177,
+    "pc3": -0.156
    }
   },
   {
@@ -7630,7 +7986,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -3.123,
+    "pc2": -0.437,
+    "pc3": -0.263
    }
   },
   {
@@ -7725,7 +8084,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -2.44,
+    "pc2": 2.938,
+    "pc3": -1.082
    }
   },
   {
@@ -7812,7 +8174,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -2.991,
+    "pc2": 1.899,
+    "pc3": -1.022
    }
   },
   {
@@ -7899,7 +8264,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -2.36,
+    "pc2": 1.678,
+    "pc3": -0.508
    }
   },
   {
@@ -7984,7 +8352,10 @@
     "home": [
      "Data & maths",
      "Finance"
-    ]
+    ],
+    "pc1": -2.281,
+    "pc2": -0.512,
+    "pc3": 1.352
    }
   },
   {
@@ -8083,7 +8454,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -1.735,
+    "pc2": 0.347,
+    "pc3": -0.866
    }
   },
   {
@@ -8172,7 +8546,10 @@
     "home": [
      "Engineering",
      "Environment"
-    ]
+    ],
+    "pc1": -1.709,
+    "pc2": -0.4,
+    "pc3": -0.595
    }
   },
   {
@@ -8272,7 +8649,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.877,
+    "pc2": -0.061,
+    "pc3": 0.145
    }
   },
   {
@@ -8391,7 +8771,10 @@
      "Business",
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 0.802,
+    "pc2": -0.355,
+    "pc3": 1.01
    }
   },
   {
@@ -8488,7 +8871,10 @@
      "Business",
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 0.784,
+    "pc2": -0.264,
+    "pc3": 0.136
    }
   },
   {
@@ -8556,7 +8942,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.601,
+    "pc2": -4.882,
+    "pc3": -1.733
    }
   },
   {
@@ -8624,7 +9013,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.601,
+    "pc2": -4.882,
+    "pc3": -1.733
    }
   },
   {
@@ -8716,7 +9108,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 3.704,
+    "pc2": -0.421,
+    "pc3": -0.553
    }
   },
   {
@@ -8819,7 +9214,10 @@
      "Engineering",
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": -0.051,
+    "pc2": 0.986,
+    "pc3": -0.721
    }
   },
   {
@@ -8922,7 +9320,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -2.29,
+    "pc2": 3.343,
+    "pc3": -1.514
    }
   },
   {
@@ -9017,7 +9418,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -2.243,
+    "pc2": 3.519,
+    "pc3": -1.329
    }
   },
   {
@@ -9094,7 +9498,10 @@
      "Finance",
      "Policy & economics",
      "Software"
-    ]
+    ],
+    "pc1": -1.387,
+    "pc2": -0.659,
+    "pc3": 2.0
    }
   },
   {
@@ -9170,7 +9577,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -0.85,
+    "pc2": -0.627,
+    "pc3": -1.355
    }
   },
   {
@@ -9250,7 +9660,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -0.657,
+    "pc2": -0.476,
+    "pc3": -1.003
    }
   },
   {
@@ -9331,7 +9744,10 @@
     "home": [
      "Engineering",
      "Life science"
-    ]
+    ],
+    "pc1": 0.194,
+    "pc2": 0.486,
+    "pc3": -1.06
    }
   },
   {
@@ -9413,7 +9829,10 @@
      "Business",
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -1.337,
+    "pc2": -0.498,
+    "pc3": -0.961
    }
   },
   {
@@ -9493,7 +9912,10 @@
     "field": "Engineering",
     "home": [
      "Software"
-    ]
+    ],
+    "pc1": -2.461,
+    "pc2": -0.891,
+    "pc3": -0.458
    }
   },
   {
@@ -9570,7 +9992,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": 0.109,
+    "pc2": 0.185,
+    "pc3": -0.845
    }
   },
   {
@@ -9641,7 +10066,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.591,
+    "pc2": -1.629,
+    "pc3": -0.46
    }
   },
   {
@@ -9718,85 +10146,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
-   }
-  },
-  {
-   "id": "molecular-synthesis",
-   "title": "Advanced Molecular Synthesis",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-synthesis/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "chemical engineering",
-    "chemistry"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2284,
-   "y": 46331,
-   "mix": [
-    [
-     "chemist",
-     0.55
     ],
-    [
-     "med_sci",
-     0.1
-    ],
-    [
-     "patent",
-     0.08
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "lect_chem",
-     0.07
-    ],
-    [
-     "materials_sci",
-     0.05
-    ],
-    [
-     "consultant",
-     0.05
-    ],
-    [
-     "lab_tech",
-     0.03
-    ]
-   ],
-   "dims": {
-    "ai": 0.2284,
-    "pay": 46331,
-    "upside": 59081,
-    "market": 35.0,
-    "women": 49.8,
-    "physical": 39.6,
-    "breadth": 3.29,
-    "pivot": 33.0,
-    "city": 5.0,
-    "academia": 7.0,
-    "applied": 34,
-    "maths": 55,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Engineering",
-     "Physical science"
-    ]
+    "pc1": -1.008,
+    "pc2": -1.049,
+    "pc3": -0.717
    }
   },
   {
@@ -9867,7 +10220,10 @@
     "home": [
      "Design",
      "Engineering"
-    ]
+    ],
+    "pc1": -0.968,
+    "pc2": -1.194,
+    "pc3": -0.436
    }
   },
   {
@@ -9944,168 +10300,10 @@
      "Design",
      "Engineering",
      "Software"
-    ]
-   }
-  },
-  {
-   "id": "aerospace-sciences",
-   "title": "Aerospace Sciences",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Aeronautics",
-   "depts": [
-    "Department of Aeronautics"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/aerospace-sciences/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "aerospace engineering"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2479,
-   "y": 56477,
-   "mix": [
-    [
-     "aero",
-     0.4
     ],
-    [
-     "astro",
-     0.1
-    ],
-    [
-     "physicist",
-     0.1
-    ],
-    [
-     "mech",
-     0.08
-    ],
-    [
-     "swe",
-     0.08
-    ],
-    [
-     "data_sci",
-     0.07
-    ],
-    [
-     "lect_eng",
-     0.07
-    ],
-    [
-     "consultant",
-     0.05
-    ],
-    [
-     "robotics",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2479,
-    "pay": 56477,
-    "upside": 63869,
-    "market": 45.6,
-    "women": 25.1,
-    "physical": 15.7,
-    "breadth": 3.98,
-    "pivot": 40.0,
-    "city": 5.0,
-    "academia": 7.0,
-    "applied": 69,
-    "maths": 82,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Engineering"
-    ]
-   }
-  },
-  {
-   "id": "alternative-protein",
-   "title": "Alternative Protein",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Bioengineering",
-   "depts": [
-    "Department of Bioengineering"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/alternative-protein/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "biochemistry and biotechnology",
-    "bioengineering",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2355,
-   "y": 50908,
-   "mix": [
-    [
-     "food_sci",
-     0.35
-    ],
-    [
-     "biochemist",
-     0.15
-    ],
-    [
-     "chem_eng",
-     0.12
-    ],
-    [
-     "founder",
-     0.08
-    ],
-    [
-     "bizdev",
-     0.08
-    ],
-    [
-     "consultant",
-     0.08
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "plant_sci",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2355,
-    "pay": 50908,
-    "upside": 60703,
-    "market": 41.8,
-    "women": 44.1,
-    "physical": 39.2,
-    "breadth": 3.01,
-    "pivot": 31.0,
-    "city": 8.0,
-    "academia": 0,
-    "applied": 64,
-    "maths": 60,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Clinical & health",
-     "Engineering",
-     "Life science"
-    ]
+    "pc1": -1.577,
+    "pc2": -0.987,
+    "pc3": -0.301
    }
   },
   {
@@ -10175,7 +10373,10 @@
      "Design",
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -2.624,
+    "pc2": -1.967,
+    "pc3": -0.675
    }
   },
   {
@@ -10259,7 +10460,10 @@
     "field": "Science",
     "home": [
      "Life science"
-    ]
+    ],
+    "pc1": 2.222,
+    "pc2": 0.198,
+    "pc3": -0.375
    }
   },
   {
@@ -10340,7 +10544,10 @@
      "Engineering",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -2.064,
+    "pc2": -0.035,
+    "pc3": 0.006
    }
   },
   {
@@ -10418,7 +10625,10 @@
      "Data & maths",
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -2.904,
+    "pc2": -1.036,
+    "pc3": -0.155
    }
   },
   {
@@ -10507,7 +10717,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -2.584,
+    "pc2": 1.982,
+    "pc3": -0.682
    }
   },
   {
@@ -10589,7 +10802,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.161,
+    "pc2": 0.543,
+    "pc3": -0.489
    }
   },
   {
@@ -10664,7 +10880,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.819,
+    "pc2": -0.682,
+    "pc3": -0.261
    }
   },
   {
@@ -10750,78 +10969,10 @@
      "Data & maths",
      "Engineering",
      "Software"
-    ]
-   }
-  },
-  {
-   "id": "artificial-intelligence-machine-learning",
-   "title": "Artificial Intelligence and Machine Learning",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Computing",
-   "depts": [
-    "Department of Computing"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/artificial-intelligence-machine-learning/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "artificial intelligence",
-    "computer science",
-    "data science"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2609,
-   "y": 58674,
-   "mix": [
-    [
-     "ai_res",
-     0.35
     ],
-    [
-     "ml_eng",
-     0.3
-    ],
-    [
-     "data_sci",
-     0.1
-    ],
-    [
-     "swe",
-     0.1
-    ],
-    [
-     "quant",
-     0.08
-    ],
-    [
-     "lect_cs",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2609,
-    "pay": 58674,
-    "upside": 73465,
-    "market": 162.1,
-    "women": 25.2,
-    "physical": 4.7,
-    "breadth": 2.3,
-    "pivot": 8.0,
-    "city": 8.0,
-    "academia": 7.0,
-    "applied": 69,
-    "maths": 90,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Data & maths",
-     "Software"
-    ]
+    "pc1": -2.05,
+    "pc2": -1.631,
+    "pc3": 0.552
    }
   },
   {
@@ -10899,168 +11050,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
-   }
-  },
-  {
-   "id": "bioengineering-mres",
-   "title": "Bioengineering",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Bioengineering",
-   "depts": [
-    "Department of Bioengineering"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/bioengineering-mres/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "bioengineering",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2694,
-   "y": 51628,
-   "mix": [
-    [
-     "biomed_eng",
-     0.35
     ],
-    [
-     "med_sci",
-     0.2
-    ],
-    [
-     "biochemist",
-     0.1
-    ],
-    [
-     "lect_eng",
-     0.08
-    ],
-    [
-     "consultant",
-     0.08
-    ],
-    [
-     "data_sci",
-     0.07
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "founder",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2694,
-    "pay": 51628,
-    "upside": 61969,
-    "market": 107.1,
-    "women": 38.7,
-    "physical": 23.3,
-    "breadth": 4.8,
-    "pivot": 27.0,
-    "city": 8.0,
-    "academia": 8.0,
-    "applied": 64,
-    "maths": 60,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Clinical & health",
-     "Engineering",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "bioinformatics",
-   "title": "Bioinformatics and Theoretical Systems Biology",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/bioinformatics/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biological sciences",
-    "computer science",
-    "mathematics and statistics"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2917,
-   "y": 56031,
-   "mix": [
-    [
-     "data_sci",
-     0.3
-    ],
-    [
-     "biologist",
-     0.15
-    ],
-    [
-     "swe",
-     0.12
-    ],
-    [
-     "med_sci",
-     0.1
-    ],
-    [
-     "statistician",
-     0.1
-    ],
-    [
-     "ml_eng",
-     0.08
-    ],
-    [
-     "lect_bio",
-     0.08
-    ],
-    [
-     "biochemist",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2917,
-    "pay": 56031,
-    "upside": 68488,
-    "market": 75.7,
-    "women": 38.4,
-    "physical": 15.4,
-    "breadth": 3.51,
-    "pivot": 0,
-    "city": 0,
-    "academia": 8.0,
-    "applied": 22,
-    "maths": 52,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Data & maths",
-     "Environment",
-     "Life science",
-     "Software"
-    ]
+    "pc1": 1.127,
+    "pc2": 1.329,
+    "pc3": 0.557
    }
   },
   {
@@ -11145,7 +11138,10 @@
      "Life science",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -0.147,
+    "pc2": 0.646,
+    "pc3": -0.409
    }
   },
   {
@@ -11226,7 +11222,10 @@
      "Life science",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -0.979,
+    "pc2": 0.248,
+    "pc3": -0.278
    }
   },
   {
@@ -11307,7 +11306,10 @@
      "Life science",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -1.964,
+    "pc2": 0.99,
+    "pc3": -0.473
    }
   },
   {
@@ -11388,7 +11390,10 @@
      "Life science",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": 0.01,
+    "pc2": 0.548,
+    "pc3": -0.311
    }
   },
   {
@@ -11477,554 +11482,10 @@
      "Life science",
      "Physical science",
      "Software"
-    ]
-   }
-  },
-  {
-   "id": "bacterial-pathogenesis-infection",
-   "title": "Biomedical Research (Bacterial Pathogenesis and Infection)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Infectious Disease",
-   "depts": [
-    "Department of Infectious Disease",
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/bacterial-pathogenesis-infection/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biological sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1783,
-   "y": 47301,
-   "mix": [
-    [
-     "microbio",
-     0.4
     ],
-    [
-     "med_sci",
-     0.25
-    ],
-    [
-     "lab_tech",
-     0.1
-    ],
-    [
-     "epi",
-     0.08
-    ],
-    [
-     "lect_bio",
-     0.07
-    ],
-    [
-     "clin_res",
-     0.05
-    ],
-    [
-     "regulatory",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1783,
-    "pay": 47301,
-    "upside": 55136,
-    "market": 37.7,
-    "women": 52.5,
-    "physical": 55.9,
-    "breadth": 1.57,
-    "pivot": 5.0,
-    "city": 0,
-    "academia": 7.0,
-    "applied": 42,
-    "maths": 35,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Environment",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "data-science",
-   "title": "Biomedical Research (Data Science)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/data-science/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "artificial intelligence",
-    "biomedical sciences",
-    "data science"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2761,
-   "y": 55603,
-   "mix": [
-    [
-     "data_sci",
-     0.35
-    ],
-    [
-     "med_sci",
-     0.2
-    ],
-    [
-     "statistician",
-     0.1
-    ],
-    [
-     "ml_eng",
-     0.1
-    ],
-    [
-     "epi",
-     0.1
-    ],
-    [
-     "clin_res",
-     0.08
-    ],
-    [
-     "swe",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2761,
-    "pay": 55603,
-    "upside": 68116,
-    "market": 74.0,
-    "women": 39.6,
-    "physical": 13.9,
-    "breadth": 2.8,
-    "pivot": 0,
-    "city": 0,
-    "academia": 0,
-    "applied": 51,
-    "maths": 47,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Data & maths",
-     "Life science",
-     "Software"
-    ]
-   }
-  },
-  {
-   "id": "epidemiology-evolution-control-infectious-diseases",
-   "title": "Biomedical Research (Epidemiology, Evolution and Control of Infectious Diseases)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "School of Public Health",
-   "depts": [
-    "Department of Infectious Disease Epidemiology",
-    "Department of Metabolism, Digestion and Reproduction",
-    "School of Public Health"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/epidemiology-evolution-control-infectious-diseases/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "public health"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2189,
-   "y": 50264,
-   "mix": [
-    [
-     "epi",
-     0.4
-    ],
-    [
-     "med_sci",
-     0.15
-    ],
-    [
-     "public_health",
-     0.12
-    ],
-    [
-     "data_sci",
-     0.12
-    ],
-    [
-     "statistician",
-     0.08
-    ],
-    [
-     "microbio",
-     0.08
-    ],
-    [
-     "policy",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2189,
-    "pay": 50264,
-    "upside": 58872,
-    "market": 56.1,
-    "women": 55.6,
-    "physical": 17.1,
-    "breadth": 2.77,
-    "pivot": 25.0,
-    "city": 0,
-    "academia": 0,
-    "applied": 60,
-    "maths": 63,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "biomedical-research",
-   "title": "Biomedical Research (General Biomedical Research)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/biomedical-research/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.206,
-   "y": 47142,
-   "mix": [
-    [
-     "med_sci",
-     0.4
-    ],
-    [
-     "lab_tech",
-     0.12
-    ],
-    [
-     "clin_res",
-     0.1
-    ],
-    [
-     "biochemist",
-     0.1
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "consultant",
-     0.06
-    ],
-    [
-     "data_an",
-     0.05
-    ],
-    [
-     "patent",
-     0.05
-    ],
-    [
-     "lect_health",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.206,
-    "pay": 47142,
-    "upside": 56021,
-    "market": 73.2,
-    "women": 54.2,
-    "physical": 36.7,
-    "breadth": 2.61,
-    "pivot": 23.0,
-    "city": 6.0,
-    "academia": 5.0,
-    "applied": 46,
-    "maths": 35,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "microbiome-health-disease",
-   "title": "Biomedical Research (Microbiome in Health and Disease)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/microbiome-health-disease/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1925,
-   "y": 47866,
-   "mix": [
-    [
-     "microbio",
-     0.35
-    ],
-    [
-     "med_sci",
-     0.25
-    ],
-    [
-     "lab_tech",
-     0.1
-    ],
-    [
-     "clin_res",
-     0.08
-    ],
-    [
-     "data_sci",
-     0.07
-    ],
-    [
-     "regulatory",
-     0.05
-    ],
-    [
-     "food_sci",
-     0.05
-    ],
-    [
-     "lect_bio",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1925,
-    "pay": 47866,
-    "upside": 56247,
-    "market": 35.6,
-    "women": 50.2,
-    "physical": 54.7,
-    "breadth": 1.9,
-    "pivot": 12.0,
-    "city": 0,
-    "academia": 5.0,
-    "applied": 46,
-    "maths": 35,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "molecular-basis-of-human-disease",
-   "title": "Biomedical Research (Molecular Basis of Human Disease)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Infectious Disease",
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-basis-of-human-disease/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2031,
-   "y": 47336,
-   "mix": [
-    [
-     "med_sci",
-     0.45
-    ],
-    [
-     "biochemist",
-     0.12
-    ],
-    [
-     "lab_tech",
-     0.1
-    ],
-    [
-     "clin_res",
-     0.1
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "consultant",
-     0.06
-    ],
-    [
-     "data_an",
-     0.05
-    ],
-    [
-     "patent",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2031,
-    "pay": 47336,
-    "upside": 56064,
-    "market": 67.4,
-    "women": 54.9,
-    "physical": 39.7,
-    "breadth": 2.17,
-    "pivot": 23.0,
-    "city": 6.0,
-    "academia": 0,
-    "applied": 46,
-    "maths": 35,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "respiratory-cardiovascular-science",
-   "title": "Biomedical Research (Respiratory and Cardiovascular Science)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "National Heart and Lung Institute",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction",
-    "National Heart and Lung Institute"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/respiratory-cardiovascular-science/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1909,
-   "y": 47250,
-   "mix": [
-    [
-     "med_sci",
-     0.4
-    ],
-    [
-     "clin_res",
-     0.15
-    ],
-    [
-     "lab_tech",
-     0.1
-    ],
-    [
-     "sonographer",
-     0.08
-    ],
-    [
-     "consultant",
-     0.08
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "data_an",
-     0.07
-    ],
-    [
-     "gp",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1909,
-    "pay": 47250,
-    "upside": 55789,
-    "market": 66.6,
-    "women": 53.5,
-    "physical": 37.4,
-    "breadth": 3.06,
-    "pivot": 22.0,
-    "city": 8.0,
-    "academia": 0,
-    "applied": 49,
-    "maths": 35,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
+    "pc1": -1.144,
+    "pc2": 0.667,
+    "pc3": -0.477
    }
   },
   {
@@ -12107,81 +11568,10 @@
      "Clinical & health",
      "Life science",
      "Media"
-    ]
-   }
-  },
-  {
-   "id": "biosystematics",
-   "title": "Biosystematics",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/biosystematics/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biological sciences",
-    "ecological and environmental sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2328,
-   "y": 46913,
-   "mix": [
-    [
-     "biologist",
-     0.3
     ],
-    [
-     "ecologist",
-     0.25
-    ],
-    [
-     "conservation",
-     0.1
-    ],
-    [
-     "lect_bio",
-     0.1
-    ],
-    [
-     "museum",
-     0.1
-    ],
-    [
-     "data_an",
-     0.08
-    ],
-    [
-     "env_sci",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2328,
-    "pay": 46913,
-    "upside": 54834,
-    "market": 22.8,
-    "women": 49.0,
-    "physical": 18.7,
-    "breadth": 4.01,
-    "pivot": 18.0,
-    "city": 0,
-    "academia": 10.0,
-    "applied": 24,
-    "maths": 35,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Environment",
-     "Life science"
-    ]
+    "pc1": 0.853,
+    "pc2": -0.708,
+    "pc3": 2.187
    }
   },
   {
@@ -12259,397 +11649,10 @@
      "Business",
      "Data & maths",
      "Software"
-    ]
-   }
-  },
-  {
-   "id": "business-mres",
-   "title": "Business Research (MRes)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Imperial Business School",
-   "depts": [
-    "Imperial Business School"
-   ],
-   "faculty": "Business School",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/business-mres/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "business and management"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.3484,
-   "y": 54003,
-   "mix": [
-    [
-     "lect_bus",
-     0.45
     ],
-    [
-     "consultant",
-     0.15
-    ],
-    [
-     "economist",
-     0.1
-    ],
-    [
-     "data_sci",
-     0.1
-    ],
-    [
-     "fin_an",
-     0.1
-    ],
-    [
-     "marketing",
-     0.05
-    ],
-    [
-     "policy",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.3484,
-    "pay": 54003,
-    "upside": 66514,
-    "market": 179.7,
-    "women": 44.5,
-    "physical": 2.4,
-    "breadth": 4.16,
-    "pivot": 35.0,
-    "city": 25.0,
-    "academia": 45.0,
-    "applied": 91,
-    "maths": 40,
-    "years": 1,
-    "field": "Business",
-    "home": [
-     "Business"
-    ]
-   }
-  },
-  {
-   "id": "cancer-biology",
-   "title": "Cancer Biology",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Surgery and Cancer",
-   "depts": [
-    "Department of Surgery and Cancer"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-biology/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2062,
-   "y": 46934,
-   "mix": [
-    [
-     "med_sci",
-     0.45
-    ],
-    [
-     "biochemist",
-     0.12
-    ],
-    [
-     "clin_res",
-     0.12
-    ],
-    [
-     "lab_tech",
-     0.1
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "data_an",
-     0.05
-    ],
-    [
-     "consultant",
-     0.05
-    ],
-    [
-     "lect_health",
-     0.04
-    ]
-   ],
-   "dims": {
-    "ai": 0.2062,
-    "pay": 46934,
-    "upside": 55289,
-    "market": 67.7,
-    "women": 54.2,
-    "physical": 40.2,
-    "breadth": 2.23,
-    "pivot": 17.0,
-    "city": 5.0,
-    "academia": 4.0,
-    "applied": 52,
-    "maths": 35,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "cancer-informatics",
-   "title": "Cancer Biology (Cancer Informatics)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Surgery and Cancer",
-   "depts": [
-    "Department of Surgery and Cancer"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-informatics/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2692,
-   "y": 55270,
-   "mix": [
-    [
-     "data_sci",
-     0.3
-    ],
-    [
-     "med_sci",
-     0.25
-    ],
-    [
-     "statistician",
-     0.1
-    ],
-    [
-     "clin_res",
-     0.1
-    ],
-    [
-     "swe",
-     0.1
-    ],
-    [
-     "ml_eng",
-     0.08
-    ],
-    [
-     "regulatory",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2692,
-    "pay": 55270,
-    "upside": 67887,
-    "market": 79.9,
-    "women": 38.7,
-    "physical": 17.9,
-    "breadth": 3.42,
-    "pivot": 7.0,
-    "city": 0,
-    "academia": 0,
-    "applied": 57,
-    "maths": 47,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Data & maths",
-     "Life science",
-     "Software"
-    ]
-   }
-  },
-  {
-   "id": "cancer-innovation",
-   "title": "Cancer Biology (Cancer Innovation)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Surgery and Cancer",
-   "depts": [
-    "Department of Surgery and Cancer"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-innovation/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2204,
-   "y": 53202,
-   "mix": [
-    [
-     "med_sci",
-     0.25
-    ],
-    [
-     "consultant",
-     0.15
-    ],
-    [
-     "founder",
-     0.12
-    ],
-    [
-     "bizdev",
-     0.12
-    ],
-    [
-     "regulatory",
-     0.1
-    ],
-    [
-     "clin_res",
-     0.1
-    ],
-    [
-     "product_mgr",
-     0.08
-    ],
-    [
-     "fin_an",
-     0.08
-    ]
-   ],
-   "dims": {
-    "ai": 0.2204,
-    "pay": 53202,
-    "upside": 65763,
-    "market": 109.2,
-    "women": 46.5,
-    "physical": 18.1,
-    "breadth": 3.17,
-    "pivot": 18.0,
-    "city": 23.0,
-    "academia": 0,
-    "applied": 64,
-    "maths": 25,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Business",
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "cancer-technology",
-   "title": "Cancer Technology",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Bioengineering",
-   "depts": [
-    "Department of Bioengineering"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-technology/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "biochemistry and biotechnology",
-    "bioengineering",
-    "biological sciences",
-    "chemistry",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2461,
-   "y": 51159,
-   "mix": [
-    [
-     "biomed_eng",
-     0.25
-    ],
-    [
-     "med_sci",
-     0.25
-    ],
-    [
-     "biochemist",
-     0.1
-    ],
-    [
-     "regulatory",
-     0.1
-    ],
-    [
-     "data_sci",
-     0.08
-    ],
-    [
-     "consultant",
-     0.08
-    ],
-    [
-     "clin_res",
-     0.07
-    ],
-    [
-     "founder",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2461,
-    "pay": 51159,
-    "upside": 61547,
-    "market": 83.0,
-    "women": 41.7,
-    "physical": 26.3,
-    "breadth": 4.17,
-    "pivot": 33.0,
-    "city": 8.0,
-    "academia": 0,
-    "applied": 64,
-    "maths": 60,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Clinical & health",
-     "Engineering",
-     "Environment",
-     "Life science",
-     "Physical science"
-    ]
+    "pc1": -1.925,
+    "pc2": -0.957,
+    "pc3": 1.827
    }
   },
   {
@@ -12723,168 +11726,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
-   }
-  },
-  {
-   "id": "catalysis",
-   "title": "Catalysis: Chemistry and Engineering",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/catalysis/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "chemical engineering",
-    "chemistry"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2212,
-   "y": 47635,
-   "mix": [
-    [
-     "chemist",
-     0.4
     ],
-    [
-     "chem_eng",
-     0.25
-    ],
-    [
-     "energy_eng",
-     0.08
-    ],
-    [
-     "materials_sci",
-     0.07
-    ],
-    [
-     "patent",
-     0.05
-    ],
-    [
-     "lect_chem",
-     0.05
-    ],
-    [
-     "consultant",
-     0.05
-    ],
-    [
-     "regulatory",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2212,
-    "pay": 47635,
-    "upside": 59429,
-    "market": 41.2,
-    "women": 36.3,
-    "physical": 38.5,
-    "breadth": 3.49,
-    "pivot": 15.0,
-    "city": 5.0,
-    "academia": 5.0,
-    "applied": 34,
-    "maths": 55,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Engineering",
-     "Physical science"
-    ]
-   }
-  },
-  {
-   "id": "chemical-biology",
-   "title": "Chemical Biology and Bio-Entrepreneurship",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/chemical-biology/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biochemistry and biotechnology",
-    "chemistry"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2323,
-   "y": 50159,
-   "mix": [
-    [
-     "chemist",
-     0.25
-    ],
-    [
-     "biochemist",
-     0.2
-    ],
-    [
-     "founder",
-     0.1
-    ],
-    [
-     "med_sci",
-     0.1
-    ],
-    [
-     "bizdev",
-     0.08
-    ],
-    [
-     "consultant",
-     0.08
-    ],
-    [
-     "patent",
-     0.07
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "fin_an",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2323,
-    "pay": 50159,
-    "upside": 62849,
-    "market": 60.6,
-    "women": 51.1,
-    "physical": 32.1,
-    "breadth": 4.41,
-    "pivot": 19.0,
-    "city": 13.0,
-    "academia": 0,
-    "applied": 46,
-    "maths": 45,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Business",
-     "Life science",
-     "Physical science"
-    ]
+    "pc1": 3.555,
+    "pc2": -2.557,
+    "pc3": -0.33
    }
   },
   {
@@ -12969,7 +11814,10 @@
      "Design",
      "Engineering",
      "Environment"
-    ]
+    ],
+    "pc1": -0.529,
+    "pc2": -1.123,
+    "pc3": 0.88
    }
   },
   {
@@ -13057,291 +11905,10 @@
      "Environment",
      "Finance",
      "Physical science"
-    ]
-   }
-  },
-  {
-   "id": "diabetes-obesity",
-   "title": "Clinical Research (Diabetes and Obesity)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/diabetes-obesity/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1631,
-   "y": 67358,
-   "mix": [
-    [
-     "specialist",
-     0.3
     ],
-    [
-     "clin_res",
-     0.25
-    ],
-    [
-     "gp",
-     0.2
-    ],
-    [
-     "med_sci",
-     0.15
-    ],
-    [
-     "dietitian",
-     0.05
-    ],
-    [
-     "lect_health",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1631,
-    "pay": 67358,
-    "upside": 83297,
-    "market": 89.5,
-    "women": 48.7,
-    "physical": 33.9,
-    "breadth": 2.33,
-    "pivot": 0,
-    "city": 0,
-    "academia": 5.0,
-    "applied": 56,
-    "maths": 30,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "human-nutrition",
-   "title": "Clinical Research (Human Nutrition)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/human-nutrition/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1975,
-   "y": 44392,
-   "mix": [
-    [
-     "dietitian",
-     0.3
-    ],
-    [
-     "clin_res",
-     0.2
-    ],
-    [
-     "med_sci",
-     0.15
-    ],
-    [
-     "food_sci",
-     0.12
-    ],
-    [
-     "public_health",
-     0.12
-    ],
-    [
-     "regulatory",
-     0.06
-    ],
-    [
-     "gp",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1975,
-    "pay": 44392,
-    "upside": 53936,
-    "market": 41.2,
-    "women": 58.0,
-    "physical": 26.5,
-    "breadth": 2.41,
-    "pivot": 6.0,
-    "city": 0,
-    "academia": 0,
-    "applied": 56,
-    "maths": 30,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "multiple-long-term-conditions",
-   "title": "Clinical Research (Multiple Long-Term Conditions)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/multiple-long-term-conditions/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1562,
-   "y": 63037,
-   "mix": [
-    [
-     "gp",
-     0.3
-    ],
-    [
-     "clin_res",
-     0.25
-    ],
-    [
-     "specialist",
-     0.2
-    ],
-    [
-     "public_health",
-     0.1
-    ],
-    [
-     "med_sci",
-     0.1
-    ],
-    [
-     "health_mgr",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1562,
-    "pay": 63037,
-    "upside": 77091,
-    "market": 83.9,
-    "women": 51.2,
-    "physical": 31.1,
-    "breadth": 1.91,
-    "pivot": 0,
-    "city": 0,
-    "academia": 0,
-    "applied": 56,
-    "maths": 30,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "clinical-research",
-   "title": "Clinical Research (Translational Medicine)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Metabolism, Digestion and Reproduction",
-   "depts": [
-    "Department of Metabolism, Digestion and Reproduction"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/clinical-research/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1634,
-   "y": 67630,
-   "mix": [
-    [
-     "specialist",
-     0.3
-    ],
-    [
-     "clin_res",
-     0.25
-    ],
-    [
-     "med_sci",
-     0.2
-    ],
-    [
-     "gp",
-     0.15
-    ],
-    [
-     "regulatory",
-     0.05
-    ],
-    [
-     "lect_health",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1634,
-    "pay": 67630,
-    "upside": 83398,
-    "market": 94.6,
-    "women": 47.5,
-    "physical": 35.2,
-    "breadth": 2.77,
-    "pivot": 5.0,
-    "city": 0,
-    "academia": 5.0,
-    "applied": 56,
-    "maths": 30,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
+    "pc1": -1.908,
+    "pc2": -1.161,
+    "pc3": 2.239
    }
   },
   {
@@ -13419,7 +11986,10 @@
     "home": [
      "Data & maths",
      "Engineering"
-    ]
+    ],
+    "pc1": -2.816,
+    "pc2": 0.138,
+    "pc3": -0.879
    }
   },
   {
@@ -13494,7 +12064,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.245,
+    "pc2": -1.558,
+    "pc3": -1.123
    }
   },
   {
@@ -13579,7 +12152,10 @@
      "Data & maths",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": 0.316,
+    "pc2": -0.694,
+    "pc3": 0.179
    }
   },
   {
@@ -13660,7 +12236,10 @@
      "Data & maths",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": 0.359,
+    "pc2": -0.751,
+    "pc3": 0.36
    }
   },
   {
@@ -13740,7 +12319,10 @@
      "Environment",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": 0.47,
+    "pc2": 1.244,
+    "pc3": -0.367
    }
   },
   {
@@ -13816,7 +12398,10 @@
     "field": "Engineering",
     "home": [
      "Software"
-    ]
+    ],
+    "pc1": -2.677,
+    "pc2": -0.676,
+    "pc3": -0.488
    }
   },
   {
@@ -13891,7 +12476,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.804,
+    "pc2": -1.137,
+    "pc3": -0.292
    }
   },
   {
@@ -13960,7 +12548,10 @@
     "field": "Engineering",
     "home": [
      "Software"
-    ]
+    ],
+    "pc1": -1.844,
+    "pc2": -1.336,
+    "pc3": -0.279
    }
   },
   {
@@ -14030,7 +12621,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.471,
+    "pc2": -1.475,
+    "pc3": -0.614
    }
   },
   {
@@ -14104,7 +12698,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -1.888,
+    "pc2": -0.39,
+    "pc3": -1.248
    }
   },
   {
@@ -14177,7 +12774,10 @@
     "field": "Science",
     "home": [
      "Environment"
-    ]
+    ],
+    "pc1": 1.631,
+    "pc2": 0.82,
+    "pc3": 0.772
    }
   },
   {
@@ -14258,7 +12858,10 @@
     "home": [
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -1.301,
+    "pc2": -1.201,
+    "pc3": -1.269
    }
   },
   {
@@ -14335,84 +12938,10 @@
     "home": [
      "Design",
      "Engineering"
-    ]
-   }
-  },
-  {
-   "id": "design-engineering-mres",
-   "title": "Design Engineering Research",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Dyson School of Design Engineering",
-   "depts": [
-    "Dyson School of Design Engineering"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/design-engineering-mres/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "design engineering"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2412,
-   "y": 51263,
-   "mix": [
-    [
-     "design",
-     0.3
     ],
-    [
-     "lect_eng",
-     0.12
-    ],
-    [
-     "ux",
-     0.12
-    ],
-    [
-     "product_mgr",
-     0.12
-    ],
-    [
-     "mech",
-     0.1
-    ],
-    [
-     "robotics",
-     0.08
-    ],
-    [
-     "founder",
-     0.08
-    ],
-    [
-     "consultant",
-     0.08
-    ]
-   ],
-   "dims": {
-    "ai": 0.2412,
-    "pay": 51263,
-    "upside": 62522,
-    "market": 60.8,
-    "women": 36.9,
-    "physical": 13.9,
-    "breadth": 3.61,
-    "pivot": 28.0,
-    "city": 8.0,
-    "academia": 12.0,
-    "applied": 85,
-    "maths": 40,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Design",
-     "Engineering"
-    ]
+    "pc1": 0.457,
+    "pc2": -0.353,
+    "pc3": 0.071
    }
   },
   {
@@ -14485,7 +13014,10 @@
     "home": [
      "Design",
      "Engineering"
-    ]
+    ],
+    "pc1": 0.246,
+    "pc2": 0.626,
+    "pc3": 0.863
    }
   },
   {
@@ -14567,7 +13099,10 @@
      "Engineering",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -0.078,
+    "pc2": 0.88,
+    "pc3": -0.295
    }
   },
   {
@@ -14644,91 +13179,10 @@
      "Clinical & health",
      "Life science",
      "Software"
-    ]
-   }
-  },
-  {
-   "id": "drug-discovery-development",
-   "title": "Drug Discovery and Development",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/drug-discovery-development/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biochemistry and biotechnology",
-    "bioengineering",
-    "biological sciences",
-    "chemistry",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2215,
-   "y": 48399,
-   "mix": [
-    [
-     "chemist",
-     0.3
     ],
-    [
-     "med_sci",
-     0.2
-    ],
-    [
-     "regulatory",
-     0.12
-    ],
-    [
-     "biochemist",
-     0.1
-    ],
-    [
-     "clin_res",
-     0.1
-    ],
-    [
-     "consultant",
-     0.07
-    ],
-    [
-     "patent",
-     0.06
-    ],
-    [
-     "bizdev",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2215,
-    "pay": 48399,
-    "upside": 60306,
-    "market": 52.4,
-    "women": 50.1,
-    "physical": 37.7,
-    "breadth": 3.64,
-    "pivot": 30.0,
-    "city": 7.0,
-    "academia": 0,
-    "applied": 34,
-    "maths": 55,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Clinical & health",
-     "Engineering",
-     "Environment",
-     "Life science",
-     "Physical science"
-    ]
+    "pc1": 0.288,
+    "pc2": -2.233,
+    "pc3": 0.075
    }
   },
   {
@@ -14799,86 +13253,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
-   }
-  },
-  {
-   "id": "ecology-evolution-conservation-research",
-   "title": "Ecology, Evolution and Conservation (MRes)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/ecology-evolution-conservation-research/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "biological sciences",
-    "ecological and environmental sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2282,
-   "y": 47504,
-   "mix": [
-    [
-     "ecologist",
-     0.35
     ],
-    [
-     "conservation",
-     0.15
-    ],
-    [
-     "biologist",
-     0.12
-    ],
-    [
-     "env_sci",
-     0.12
-    ],
-    [
-     "lect_bio",
-     0.1
-    ],
-    [
-     "data_an",
-     0.08
-    ],
-    [
-     "climate",
-     0.05
-    ],
-    [
-     "policy",
-     0.03
-    ]
-   ],
-   "dims": {
-    "ai": 0.2282,
-    "pay": 47504,
-    "upside": 55307,
-    "market": 26.4,
-    "women": 46.8,
-    "physical": 15.6,
-    "breadth": 2.89,
-    "pivot": 11.0,
-    "city": 0,
-    "academia": 10.0,
-    "applied": 24,
-    "maths": 35,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Environment",
-     "Life science"
-    ]
+    "pc1": -0.601,
+    "pc2": -1.09,
+    "pc3": -0.498
    }
   },
   {
@@ -14952,89 +13330,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
-   }
-  },
-  {
-   "id": "ecology-evolution-conservation-research-ai-methods",
-   "title": "Ecology, Evolution and Conservation with AI Methods (MRes)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/ecology-evolution-conservation-research-ai-methods/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "artificial intelligence",
-    "biological sciences",
-    "ecological and environmental sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2522,
-   "y": 52552,
-   "mix": [
-    [
-     "ecologist",
-     0.25
     ],
-    [
-     "data_sci",
-     0.18
-    ],
-    [
-     "ml_eng",
-     0.1
-    ],
-    [
-     "conservation",
-     0.1
-    ],
-    [
-     "biologist",
-     0.1
-    ],
-    [
-     "env_sci",
-     0.1
-    ],
-    [
-     "swe",
-     0.09
-    ],
-    [
-     "lect_bio",
-     0.08
-    ]
-   ],
-   "dims": {
-    "ai": 0.2522,
-    "pay": 52552,
-    "upside": 63421,
-    "market": 48.0,
-    "women": 38.5,
-    "physical": 12.1,
-    "breadth": 4.12,
-    "pivot": 0,
-    "city": 0,
-    "academia": 8.0,
-    "applied": 29,
-    "maths": 47,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Data & maths",
-     "Environment",
-     "Life science",
-     "Software"
-    ]
+    "pc1": 2.04,
+    "pc2": 1.089,
+    "pc3": 0.348
    }
   },
   {
@@ -15119,7 +13418,10 @@
      "Environment",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": 0.705,
+    "pc2": 0.92,
+    "pc3": 0.142
    }
   },
   {
@@ -15196,7 +13498,10 @@
      "Data & maths",
      "Finance",
      "Policy & economics"
-    ]
+    ],
+    "pc1": -1.689,
+    "pc2": -0.962,
+    "pc3": 2.739
    }
   },
   {
@@ -15276,7 +13581,10 @@
      "Engineering",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -1.514,
+    "pc2": -1.069,
+    "pc3": -0.343
    }
   },
   {
@@ -15348,7 +13656,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.805,
+    "pc2": -1.795,
+    "pc3": -0.45
    }
   },
   {
@@ -15424,7 +13735,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": -1.055,
+    "pc2": -1.495,
+    "pc3": -0.465
    }
   },
   {
@@ -15511,7 +13825,10 @@
      "Engineering",
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": -0.548,
+    "pc2": 0.925,
+    "pc3": -0.654
    }
   },
   {
@@ -15591,7 +13908,10 @@
      "Environment",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -1.263,
+    "pc2": 0.515,
+    "pc3": 0.298
    }
   },
   {
@@ -15668,7 +13988,10 @@
      "Engineering",
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": -0.877,
+    "pc2": -0.961,
+    "pc3": -0.297
    }
   },
   {
@@ -15746,7 +14069,10 @@
      "Engineering",
      "Environment",
      "Software"
-    ]
+    ],
+    "pc1": -1.54,
+    "pc2": -0.632,
+    "pc3": -0.238
    }
   },
   {
@@ -15817,7 +14143,10 @@
      "Clinical & health",
      "Data & maths",
      "Life science"
-    ]
+    ],
+    "pc1": 0.75,
+    "pc2": -0.18,
+    "pc3": 0.398
    }
   },
   {
@@ -15889,168 +14218,10 @@
     "field": "Business",
     "home": [
      "Business"
-    ]
-   }
-  },
-  {
-   "id": "experimental-biomolecular-sciences",
-   "title": "Experimental Biomolecular Sciences (MRes)",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Immunology and Inflammation",
-   "depts": [
-    "Department of Immunology and Inflammation"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/experimental-biomolecular-sciences/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biological sciences",
-    "biomedical sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2161,
-   "y": 47204,
-   "mix": [
-    [
-     "biochemist",
-     0.3
     ],
-    [
-     "med_sci",
-     0.25
-    ],
-    [
-     "lab_tech",
-     0.12
-    ],
-    [
-     "biologist",
-     0.1
-    ],
-    [
-     "lect_bio",
-     0.07
-    ],
-    [
-     "regulatory",
-     0.06
-    ],
-    [
-     "data_an",
-     0.05
-    ],
-    [
-     "patent",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2161,
-    "pay": 47204,
-    "upside": 55385,
-    "market": 63.1,
-    "women": 56.3,
-    "physical": 41.5,
-    "breadth": 2.18,
-    "pivot": 16.0,
-    "city": 0,
-    "academia": 7.0,
-    "applied": 42,
-    "maths": 32,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Environment",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "experimental-neuroscience",
-   "title": "Experimental Neuroscience",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Brain Sciences",
-   "depts": [
-    "Department of Brain Sciences"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/experimental-neuroscience/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2146,
-   "y": 48401,
-   "mix": [
-    [
-     "med_sci",
-     0.4
-    ],
-    [
-     "psych",
-     0.1
-    ],
-    [
-     "lab_tech",
-     0.1
-    ],
-    [
-     "data_sci",
-     0.1
-    ],
-    [
-     "clin_res",
-     0.1
-    ],
-    [
-     "lect_health",
-     0.07
-    ],
-    [
-     "regulatory",
-     0.05
-    ],
-    [
-     "biologist",
-     0.05
-    ],
-    [
-     "sci_writer",
-     0.03
-    ]
-   ],
-   "dims": {
-    "ai": 0.2146,
-    "pay": 48401,
-    "upside": 57385,
-    "market": 51.2,
-    "women": 54.5,
-    "physical": 30.9,
-    "breadth": 2.43,
-    "pivot": 18.0,
-    "city": 0,
-    "academia": 7.0,
-    "applied": 44,
-    "maths": 38,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
+    "pc1": -1.087,
+    "pc2": -3.788,
+    "pc3": -0.091
    }
   },
   {
@@ -16130,7 +14301,10 @@
      "Business",
      "Data & maths",
      "Finance"
-    ]
+    ],
+    "pc1": -2.426,
+    "pc2": -2.29,
+    "pc3": 3.198
    }
   },
   {
@@ -16206,7 +14380,10 @@
      "Business",
      "Data & maths",
      "Finance"
-    ]
+    ],
+    "pc1": -2.16,
+    "pc2": -2.473,
+    "pc3": 2.933
    }
   },
   {
@@ -16288,7 +14465,10 @@
     "home": [
      "Business",
      "Finance"
-    ]
+    ],
+    "pc1": -2.191,
+    "pc2": -0.932,
+    "pc3": 1.157
    }
   },
   {
@@ -16364,7 +14544,10 @@
     "field": "Business",
     "home": [
      "Business"
-    ]
+    ],
+    "pc1": -1.569,
+    "pc2": -2.502,
+    "pc3": 1.334
    }
   },
   {
@@ -16434,7 +14617,10 @@
     "home": [
      "Engineering",
      "Environment"
-    ]
+    ],
+    "pc1": -0.484,
+    "pc2": -1.496,
+    "pc3": -1.817
    }
   },
   {
@@ -16511,7 +14697,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 2.624,
+    "pc2": -0.533,
+    "pc3": -0.322
    }
   },
   {
@@ -16593,7 +14782,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 2.154,
+    "pc2": -0.586,
+    "pc3": -0.764
    }
   },
   {
@@ -16676,7 +14868,10 @@
      "Environment",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -0.946,
+    "pc2": 0.217,
+    "pc3": -0.39
    }
   },
   {
@@ -16747,7 +14942,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.037,
+    "pc2": -1.082,
+    "pc3": -0.407
    }
   },
   {
@@ -16814,7 +15012,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.442,
+    "pc2": -1.51,
+    "pc3": -0.445
    }
   },
   {
@@ -16887,7 +15088,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.484,
+    "pc2": -1.761,
+    "pc3": -0.548
    }
   },
   {
@@ -16963,7 +15167,10 @@
      "Business",
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": -0.232,
+    "pc2": -1.041,
+    "pc3": 1.33
    }
   },
   {
@@ -17040,88 +15247,10 @@
     "field": "Business",
     "home": [
      "Business"
-    ]
-   }
-  },
-  {
-   "id": "green-chemistry",
-   "title": "Green Chemistry: Energy and the Environment",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/green-chemistry/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "chemical engineering",
-    "chemistry",
-    "energy",
-    "materials science"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2276,
-   "y": 47355,
-   "mix": [
-    [
-     "chemist",
-     0.35
     ],
-    [
-     "chem_eng",
-     0.15
-    ],
-    [
-     "env_sci",
-     0.12
-    ],
-    [
-     "energy_eng",
-     0.1
-    ],
-    [
-     "materials_sci",
-     0.08
-    ],
-    [
-     "consultant",
-     0.08
-    ],
-    [
-     "patent",
-     0.07
-    ],
-    [
-     "policy",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2276,
-    "pay": 47355,
-    "upside": 58581,
-    "market": 41.8,
-    "women": 39.4,
-    "physical": 32.2,
-    "breadth": 4.49,
-    "pivot": 20.0,
-    "city": 8.0,
-    "academia": 0,
-    "applied": 39,
-    "maths": 55,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Engineering",
-     "Environment",
-     "Physical science"
-    ]
+    "pc1": -0.839,
+    "pc2": -3.49,
+    "pc3": 0.276
    }
   },
   {
@@ -17202,7 +15331,10 @@
      "Data & maths",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": -1.445,
+    "pc2": 0.121,
+    "pc3": 0.457
    }
   },
   {
@@ -17273,7 +15405,10 @@
      "Clinical & health",
      "Life science",
      "Policy & economics"
-    ]
+    ],
+    "pc1": 0.165,
+    "pc2": 0.062,
+    "pc3": 1.873
    }
   },
   {
@@ -17351,7 +15486,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 2.857,
+    "pc2": -0.306,
+    "pc3": -0.017
    }
   },
   {
@@ -17435,7 +15573,10 @@
      "Engineering",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": -0.963,
+    "pc2": -1.059,
+    "pc3": -0.615
    }
   },
   {
@@ -17510,7 +15651,10 @@
      "Business",
      "Engineering",
      "Environment"
-    ]
+    ],
+    "pc1": -0.424,
+    "pc2": -1.745,
+    "pc3": -0.053
    }
   },
   {
@@ -17589,7 +15733,10 @@
      "Clinical & health",
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 3.252,
+    "pc2": -0.654,
+    "pc3": 0.102
    }
   },
   {
@@ -17664,7 +15811,10 @@
      "Business",
      "Design",
      "Engineering"
-    ]
+    ],
+    "pc1": 1.147,
+    "pc2": -1.487,
+    "pc3": 1.151
    }
   },
   {
@@ -17740,7 +15890,10 @@
     "field": "Business",
     "home": [
      "Business"
-    ]
+    ],
+    "pc1": -0.837,
+    "pc2": -2.038,
+    "pc3": 1.55
    }
   },
   {
@@ -17816,88 +15969,10 @@
      "Business",
      "Data & maths",
      "Finance"
-    ]
-   }
-  },
-  {
-   "id": "machine-learning-physical-sciences",
-   "title": "Machine Learning and Big Data in the Physical Sciences",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Physics",
-   "depts": [
-    "Department of Physics"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/machine-learning-physical-sciences/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "bioengineering",
-    "biomedical sciences",
-    "materials science",
-    "medicine and healthcare",
-    "physics"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2852,
-   "y": 57375,
-   "mix": [
-    [
-     "data_sci",
-     0.3
     ],
-    [
-     "ml_eng",
-     0.2
-    ],
-    [
-     "physicist",
-     0.15
-    ],
-    [
-     "ai_res",
-     0.1
-    ],
-    [
-     "quant",
-     0.1
-    ],
-    [
-     "swe",
-     0.1
-    ],
-    [
-     "med_physicist",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2852,
-    "pay": 57375,
-    "upside": 70862,
-    "market": 89.2,
-    "women": 30.9,
-    "physical": 4.6,
-    "breadth": 4.02,
-    "pivot": 10.0,
-    "city": 10.0,
-    "academia": 0,
-    "applied": 27,
-    "maths": 100,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Clinical & health",
-     "Data & maths",
-     "Engineering",
-     "Life science",
-     "Physical science",
-     "Software"
-    ]
+    "pc1": -2.549,
+    "pc2": -2.385,
+    "pc3": 3.644
    }
   },
   {
@@ -17973,7 +16048,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.401,
+    "pc2": 0.476,
+    "pc3": -0.297
    }
   },
   {
@@ -18047,7 +16125,10 @@
      "Data & maths",
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -1.505,
+    "pc2": -0.565,
+    "pc3": -0.627
    }
   },
   {
@@ -18123,7 +16204,10 @@
      "Clinical & health",
      "Data & maths",
      "Life science"
-    ]
+    ],
+    "pc1": 0.724,
+    "pc2": 0.3,
+    "pc3": 0.631
    }
   },
   {
@@ -18200,7 +16284,10 @@
      "Clinical & health",
      "Data & maths",
      "Life science"
-    ]
+    ],
+    "pc1": 0.787,
+    "pc2": -0.137,
+    "pc3": 0.532
    }
   },
   {
@@ -18274,7 +16361,10 @@
     "home": [
      "Data & maths",
      "Finance"
-    ]
+    ],
+    "pc1": -2.308,
+    "pc2": -0.919,
+    "pc3": 1.568
    }
   },
   {
@@ -18358,162 +16448,10 @@
      "Design",
      "Engineering",
      "Life science"
-    ]
-   }
-  },
-  {
-   "id": "medical-robotics",
-   "title": "Medical Robotics and Image-Guided Intervention",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Hamlyn Centre for Medical Robotics",
-   "depts": [
-    "Department of Surgery and Cancer",
-    "Hamlyn Centre for Medical Robotics"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/medical-robotics/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "bioengineering",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2296,
-   "y": 55978,
-   "mix": [
-    [
-     "robotics",
-     0.35
     ],
-    [
-     "biomed_eng",
-     0.25
-    ],
-    [
-     "ml_eng",
-     0.1
-    ],
-    [
-     "swe",
-     0.1
-    ],
-    [
-     "founder",
-     0.08
-    ],
-    [
-     "ai_res",
-     0.07
-    ],
-    [
-     "surgeon",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2296,
-    "pay": 55978,
-    "upside": 68657,
-    "market": 154.9,
-    "women": 20.6,
-    "physical": 25.3,
-    "breadth": 2.75,
-    "pivot": 8.0,
-    "city": 0,
-    "academia": 0,
-    "applied": 75,
-    "maths": 73,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Clinical & health",
-     "Engineering",
-     "Life science",
-     "Software"
-    ]
-   }
-  },
-  {
-   "id": "clinical-robotics-ai",
-   "title": "Medical Robotics and Image-Guided Intervention: Clinical Robotics and AI",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Hamlyn Centre for Medical Robotics",
-   "depts": [
-    "Department of Surgery and Cancer",
-    "Hamlyn Centre for Medical Robotics"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/clinical-robotics-ai/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "bioengineering",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1798,
-   "y": 75370,
-   "mix": [
-    [
-     "surgeon",
-     0.3
-    ],
-    [
-     "robotics",
-     0.2
-    ],
-    [
-     "biomed_eng",
-     0.15
-    ],
-    [
-     "ml_eng",
-     0.1
-    ],
-    [
-     "specialist",
-     0.1
-    ],
-    [
-     "ai_res",
-     0.08
-    ],
-    [
-     "founder",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.1798,
-    "pay": 75370,
-    "upside": 94166,
-    "market": 162.3,
-    "women": 29.2,
-    "physical": 33.0,
-    "breadth": 3.42,
-    "pivot": 7.0,
-    "city": 0,
-    "academia": 0,
-    "applied": 90,
-    "maths": 80,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Clinical & health",
-     "Data & maths",
-     "Engineering",
-     "Life science",
-     "Software"
-    ]
+    "pc1": -0.225,
+    "pc2": -1.053,
+    "pc3": 0.594
    }
   },
   {
@@ -18582,7 +16520,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 4.355,
+    "pc2": -2.809,
+    "pc3": -0.846
    }
   },
   {
@@ -18651,7 +16592,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 4.487,
+    "pc2": -2.751,
+    "pc3": -0.821
    }
   },
   {
@@ -18724,7 +16668,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 4.181,
+    "pc2": -0.928,
+    "pc3": -0.418
    }
   },
   {
@@ -18801,410 +16748,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
-   }
-  },
-  {
-   "id": "molecular-plant-microbial-sciences",
-   "title": "Molecular Plant and Microbial Sciences",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-plant-microbial-sciences/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "ecological and environmental sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1982,
-   "y": 47963,
-   "mix": [
-    [
-     "plant_sci",
-     0.3
     ],
-    [
-     "microbio",
-     0.2
-    ],
-    [
-     "biologist",
-     0.15
-    ],
-    [
-     "food_sci",
-     0.1
-    ],
-    [
-     "lect_bio",
-     0.08
-    ],
-    [
-     "lab_tech",
-     0.07
-    ],
-    [
-     "env_sci",
-     0.05
-    ],
-    [
-     "regulatory",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1982,
-    "pay": 47963,
-    "upside": 55769,
-    "market": 23.7,
-    "women": 48.1,
-    "physical": 48.9,
-    "breadth": 1.94,
-    "pivot": 5.0,
-    "city": 0,
-    "academia": 8.0,
-    "applied": 32,
-    "maths": 35,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Environment",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "molecular-cellular-biosciences",
-   "title": "Molecular and Cellular Biosciences",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-cellular-biosciences/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biological sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2282,
-   "y": 48006,
-   "mix": [
-    [
-     "biologist",
-     0.25
-    ],
-    [
-     "biochemist",
-     0.2
-    ],
-    [
-     "med_sci",
-     0.15
-    ],
-    [
-     "lab_tech",
-     0.1
-    ],
-    [
-     "lect_bio",
-     0.08
-    ],
-    [
-     "regulatory",
-     0.07
-    ],
-    [
-     "data_an",
-     0.05
-    ],
-    [
-     "consultant",
-     0.05
-    ],
-    [
-     "patent",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2282,
-    "pay": 48006,
-    "upside": 56667,
-    "market": 56.0,
-    "women": 53.0,
-    "physical": 33.1,
-    "breadth": 2.73,
-    "pivot": 22.0,
-    "city": 5.0,
-    "academia": 8.0,
-    "applied": 32,
-    "maths": 35,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Environment",
-     "Life science"
-    ]
-   }
-  },
-  {
-   "id": "nanomaterials",
-   "title": "Nanomaterials",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/nanomaterials/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "chemistry",
-    "energy",
-    "materials science"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2367,
-   "y": 50361,
-   "mix": [
-    [
-     "materials_sci",
-     0.4
-    ],
-    [
-     "chemist",
-     0.2
-    ],
-    [
-     "materials_eng",
-     0.1
-    ],
-    [
-     "physicist",
-     0.07
-    ],
-    [
-     "patent",
-     0.07
-    ],
-    [
-     "energy_eng",
-     0.06
-    ],
-    [
-     "consultant",
-     0.05
-    ],
-    [
-     "electronics",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2367,
-    "pay": 50361,
-    "upside": 59362,
-    "market": 32.1,
-    "women": 41.4,
-    "physical": 32.0,
-    "breadth": 2.54,
-    "pivot": 12.0,
-    "city": 5.0,
-    "academia": 0,
-    "applied": 34,
-    "maths": 55,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Engineering",
-     "Environment",
-     "Physical science"
-    ]
-   }
-  },
-  {
-   "id": "nanomedicine",
-   "title": "Nanomedicine and Nanodiagnostics",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/nanomedicine/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "artificial intelligence",
-    "chemistry",
-    "data science",
-    "materials science"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2329,
-   "y": 50192,
-   "mix": [
-    [
-     "med_sci",
-     0.25
-    ],
-    [
-     "chemist",
-     0.2
-    ],
-    [
-     "biomed_eng",
-     0.15
-    ],
-    [
-     "materials_sci",
-     0.1
-    ],
-    [
-     "data_sci",
-     0.08
-    ],
-    [
-     "regulatory",
-     0.08
-    ],
-    [
-     "patent",
-     0.07
-    ],
-    [
-     "founder",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2329,
-    "pay": 50192,
-    "upside": 61294,
-    "market": 47.6,
-    "women": 46.0,
-    "physical": 31.2,
-    "breadth": 5.29,
-    "pivot": 22.0,
-    "city": 0,
-    "academia": 0,
-    "applied": 34,
-    "maths": 55,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Clinical & health",
-     "Data & maths",
-     "Engineering",
-     "Life science",
-     "Physical science",
-     "Software"
-    ]
-   }
-  },
-  {
-   "id": "neurotechnology",
-   "title": "Neurotechnology",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Bioengineering",
-   "depts": [
-    "Department of Bioengineering"
-   ],
-   "faculty": "Engineering",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/neurotechnology/",
-   "modes": [
-    "Full-time",
-    "Part-time"
-   ],
-   "subjects": [
-    "bioengineering",
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2558,
-   "y": 52683,
-   "mix": [
-    [
-     "biomed_eng",
-     0.3
-    ],
-    [
-     "med_sci",
-     0.2
-    ],
-    [
-     "data_sci",
-     0.12
-    ],
-    [
-     "electronics",
-     0.08
-    ],
-    [
-     "ai_res",
-     0.08
-    ],
-    [
-     "founder",
-     0.08
-    ],
-    [
-     "lect_eng",
-     0.07
-    ],
-    [
-     "regulatory",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2558,
-    "pay": 52683,
-    "upside": 63744,
-    "market": 104.9,
-    "women": 34.4,
-    "physical": 18.6,
-    "breadth": 5.59,
-    "pivot": 35.0,
-    "city": 0,
-    "academia": 7.0,
-    "applied": 64,
-    "maths": 60,
-    "years": 1,
-    "field": "Engineering",
-    "home": [
-     "Clinical & health",
-     "Engineering",
-     "Life science"
-    ]
+    "pc1": 2.87,
+    "pc2": -0.968,
+    "pc3": -0.526
    }
   },
   {
@@ -19290,88 +16837,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
-   }
-  },
-  {
-   "id": "photonics",
-   "title": "Photonics",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Physics",
-   "depts": [
-    "Department of Physics"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/photonics/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "physics"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.264,
-   "y": 53476,
-   "mix": [
-    [
-     "physicist",
-     0.35
     ],
-    [
-     "electronics",
-     0.2
-    ],
-    [
-     "hw_eng",
-     0.08
-    ],
-    [
-     "lect_phys",
-     0.08
-    ],
-    [
-     "materials_sci",
-     0.07
-    ],
-    [
-     "data_sci",
-     0.07
-    ],
-    [
-     "patent",
-     0.05
-    ],
-    [
-     "swe",
-     0.05
-    ],
-    [
-     "quant",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.264,
-    "pay": 53476,
-    "upside": 62936,
-    "market": 76.7,
-    "women": 35.8,
-    "physical": 14.8,
-    "breadth": 4.75,
-    "pivot": 22.0,
-    "city": 5.0,
-    "academia": 8.0,
-    "applied": 22,
-    "maths": 92,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Engineering",
-     "Physical science"
-    ]
+    "pc1": -0.85,
+    "pc2": 1.623,
+    "pc3": -1.406
    }
   },
   {
@@ -19452,7 +16921,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -1.762,
+    "pc2": 3.085,
+    "pc3": -1.304
    }
   },
   {
@@ -19529,7 +17001,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -1.075,
+    "pc2": 2.726,
+    "pc3": -0.662
    }
   },
   {
@@ -19602,7 +17077,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.854,
+    "pc2": 1.697,
+    "pc3": -1.203
    }
   },
   {
@@ -19679,7 +17157,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -1.554,
+    "pc2": 2.752,
+    "pc3": -1.299
    }
   },
   {
@@ -19760,7 +17241,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -1.775,
+    "pc2": 2.213,
+    "pc3": -0.54
    }
   },
   {
@@ -19837,7 +17321,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -2.196,
+    "pc2": 2.21,
+    "pc3": -1.825
    }
   },
   {
@@ -19911,7 +17398,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.793,
+    "pc2": 2.933,
+    "pc3": -0.78
    }
   },
   {
@@ -19992,7 +17482,10 @@
      "Environment",
      "Physical science",
      "Software"
-    ]
+    ],
+    "pc1": -0.668,
+    "pc2": 1.074,
+    "pc3": -0.68
    }
   },
   {
@@ -20070,7 +17563,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 3.341,
+    "pc2": -0.818,
+    "pc3": 0.12
    }
   },
   {
@@ -20152,7 +17648,10 @@
      "Environment",
      "Finance",
      "Physical science"
-    ]
+    ],
+    "pc1": -1.734,
+    "pc2": 0.25,
+    "pc3": 1.123
    }
   },
   {
@@ -20228,7 +17727,10 @@
      "Business",
      "Data & maths",
      "Finance"
-    ]
+    ],
+    "pc1": -1.998,
+    "pc2": -2.428,
+    "pc3": 3.002
    }
   },
   {
@@ -20312,7 +17814,10 @@
      "Clinical & health",
      "Life science",
      "Media"
-    ]
+    ],
+    "pc1": 2.018,
+    "pc2": 0.378,
+    "pc3": 3.264
    }
   },
   {
@@ -20391,7 +17896,10 @@
      "Clinical & health",
      "Life science",
      "Media"
-    ]
+    ],
+    "pc1": 2.502,
+    "pc2": -0.394,
+    "pc3": 2.442
    }
   },
   {
@@ -20463,93 +17971,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
-   }
-  },
-  {
-   "id": "soft-electronic-materials",
-   "title": "Soft Electronic Materials",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Physics",
-   "depts": [
-    "Department of Physics"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/soft-electronic-materials/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "bioengineering",
-    "chemical engineering",
-    "chemistry",
-    "energy",
-    "materials science",
-    "medicine and healthcare",
-    "physics"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2489,
-   "y": 51352,
-   "mix": [
-    [
-     "materials_sci",
-     0.35
     ],
-    [
-     "electronics",
-     0.15
-    ],
-    [
-     "physicist",
-     0.12
-    ],
-    [
-     "chemist",
-     0.1
-    ],
-    [
-     "energy_eng",
-     0.08
-    ],
-    [
-     "hw_eng",
-     0.08
-    ],
-    [
-     "patent",
-     0.07
-    ],
-    [
-     "lect_phys",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2489,
-    "pay": 51352,
-    "upside": 60023,
-    "market": 50.3,
-    "women": 38.1,
-    "physical": 28.9,
-    "breadth": 2.77,
-    "pivot": 7.0,
-    "city": 0,
-    "academia": 5.0,
-    "applied": 22,
-    "maths": 92,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Clinical & health",
-     "Engineering",
-     "Environment",
-     "Life science",
-     "Physical science"
-    ]
+    "pc1": -2.249,
+    "pc2": -1.149,
+    "pc3": -1.054
    }
   },
   {
@@ -20630,7 +18055,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -1.927,
+    "pc2": 1.218,
+    "pc3": -0.389
    }
   },
   {
@@ -20713,7 +18141,10 @@
     "home": [
      "Data & maths",
      "Finance"
-    ]
+    ],
+    "pc1": -1.485,
+    "pc2": 0.234,
+    "pc3": 0.254
    }
   },
   {
@@ -20788,7 +18219,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -2.147,
+    "pc2": 0.346,
+    "pc3": -0.223
    }
   },
   {
@@ -20863,7 +18297,10 @@
     "home": [
      "Data & maths",
      "Finance"
-    ]
+    ],
+    "pc1": -2.037,
+    "pc2": -0.734,
+    "pc3": 1.206
    }
   },
   {
@@ -20940,7 +18377,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -1.456,
+    "pc2": 1.027,
+    "pc3": 0.072
    }
   },
   {
@@ -21014,7 +18454,10 @@
     "home": [
      "Business",
      "Media"
-    ]
+    ],
+    "pc1": -0.342,
+    "pc2": -1.533,
+    "pc3": 1.874
    }
   },
   {
@@ -21089,84 +18532,10 @@
     "home": [
      "Business",
      "Media"
-    ]
-   }
-  },
-  {
-   "id": "structural-biology",
-   "title": "Structural Biology",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/structural-biology/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biological sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2404,
-   "y": 49393,
-   "mix": [
-    [
-     "biochemist",
-     0.4
     ],
-    [
-     "med_sci",
-     0.15
-    ],
-    [
-     "lect_bio",
-     0.1
-    ],
-    [
-     "chemist",
-     0.08
-    ],
-    [
-     "data_sci",
-     0.08
-    ],
-    [
-     "lab_tech",
-     0.07
-    ],
-    [
-     "patent",
-     0.07
-    ],
-    [
-     "consultant",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.2404,
-    "pay": 49393,
-    "upside": 59254,
-    "market": 69.6,
-    "women": 55.2,
-    "physical": 41.9,
-    "breadth": 3.55,
-    "pivot": 28.0,
-    "city": 5.0,
-    "academia": 10.0,
-    "applied": 24,
-    "maths": 35,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Environment",
-     "Life science"
-    ]
+    "pc1": -0.162,
+    "pc2": -1.955,
+    "pc3": 1.635
    }
   },
   {
@@ -21250,7 +18619,10 @@
      "Engineering",
      "Environment",
      "Policy & economics"
-    ]
+    ],
+    "pc1": -0.014,
+    "pc2": -0.133,
+    "pc3": 2.198
    }
   },
   {
@@ -21332,7 +18704,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 1.592,
+    "pc2": 1.68,
+    "pc3": -0.238
    }
   },
   {
@@ -21416,175 +18791,10 @@
      "Business",
      "Engineering",
      "Environment"
-    ]
-   }
-  },
-  {
-   "id": "synthetic-cell-science",
-   "title": "Synthetic Cell Science",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Chemistry",
-   "depts": [
-    "Department of Chemistry"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/synthetic-cell-science/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "artificial intelligence",
-    "chemistry",
-    "data science",
-    "materials science"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.25,
-   "y": 50086,
-   "mix": [
-    [
-     "biochemist",
-     0.3
     ],
-    [
-     "chemist",
-     0.2
-    ],
-    [
-     "biologist",
-     0.1
-    ],
-    [
-     "data_sci",
-     0.1
-    ],
-    [
-     "med_sci",
-     0.08
-    ],
-    [
-     "lect_chem",
-     0.07
-    ],
-    [
-     "founder",
-     0.05
-    ],
-    [
-     "patent",
-     0.05
-    ],
-    [
-     "consultant",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.25,
-    "pay": 50086,
-    "upside": 61162,
-    "market": 46.4,
-    "women": 52.0,
-    "physical": 36.1,
-    "breadth": 4.35,
-    "pivot": 15.0,
-    "city": 5.0,
-    "academia": 7.0,
-    "applied": 26,
-    "maths": 55,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Data & maths",
-     "Engineering",
-     "Life science",
-     "Physical science",
-     "Software"
-    ]
-   }
-  },
-  {
-   "id": "systems-synthetic-biology",
-   "title": "Systems and Synthetic Biology",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Life Sciences",
-   "depts": [
-    "Department of Life Sciences"
-   ],
-   "faculty": "Natural Sciences",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/systems-synthetic-biology/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biological sciences"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.2453,
-   "y": 51843,
-   "mix": [
-    [
-     "biochemist",
-     0.25
-    ],
-    [
-     "biologist",
-     0.15
-    ],
-    [
-     "data_sci",
-     0.12
-    ],
-    [
-     "biomed_eng",
-     0.1
-    ],
-    [
-     "founder",
-     0.08
-    ],
-    [
-     "lect_bio",
-     0.08
-    ],
-    [
-     "patent",
-     0.08
-    ],
-    [
-     "chem_eng",
-     0.07
-    ],
-    [
-     "med_sci",
-     0.07
-    ]
-   ],
-   "dims": {
-    "ai": 0.2453,
-    "pay": 51843,
-    "upside": 62292,
-    "market": 59.1,
-    "women": 46.2,
-    "physical": 28.8,
-    "breadth": 4.56,
-    "pivot": 45.0,
-    "city": 0,
-    "academia": 8.0,
-    "applied": 32,
-    "maths": 35,
-    "years": 1,
-    "field": "Science",
-    "home": [
-     "Environment",
-     "Life science"
-    ]
+    "pc1": -1.369,
+    "pc2": 0.333,
+    "pc3": -0.03
    }
   },
   {
@@ -21658,7 +18868,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 2.833,
+    "pc2": 1.85,
+    "pc3": 0.531
    }
   },
   {
@@ -21736,73 +18949,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
-   }
-  },
-  {
-   "id": "translational-research-perioperative",
-   "title": "Translational Research in Surgery, Perioperative and Critical Care",
-   "awards": [
-    "MRes"
-   ],
-   "dept": "Department of Surgery and Cancer",
-   "depts": [
-    "Department of Surgery and Cancer"
-   ],
-   "faculty": "Medicine",
-   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/translational-research-perioperative/",
-   "modes": [
-    "Full-time"
-   ],
-   "subjects": [
-    "biomedical sciences",
-    "medicine and healthcare"
-   ],
-   "years": 1,
-   "level": "PGT",
-   "x": 0.1432,
-   "y": 80742,
-   "mix": [
-    [
-     "specialist",
-     0.3
     ],
-    [
-     "surgeon",
-     0.25
-    ],
-    [
-     "clin_res",
-     0.25
-    ],
-    [
-     "med_sci",
-     0.15
-    ],
-    [
-     "lect_health",
-     0.05
-    ]
-   ],
-   "dims": {
-    "ai": 0.1432,
-    "pay": 80742,
-    "upside": 101066,
-    "market": 116.5,
-    "women": 44.3,
-    "physical": 40.4,
-    "breadth": 2.33,
-    "pivot": 0,
-    "city": 0,
-    "academia": 5.0,
-    "applied": 62,
-    "maths": 30,
-    "years": 1,
-    "field": "Medicine",
-    "home": [
-     "Clinical & health",
-     "Life science"
-    ]
+    "pc1": 2.171,
+    "pc2": 0.037,
+    "pc3": -0.219
    }
   },
   {
@@ -21873,7 +19023,10 @@
     "home": [
      "Data & maths",
      "Engineering"
-    ]
+    ],
+    "pc1": -0.495,
+    "pc2": 0.724,
+    "pc3": 1.144
    }
   },
   {
@@ -21950,7 +19103,10 @@
      "Data & maths",
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -1.553,
+    "pc2": 0.528,
+    "pc3": 0.826
    }
   },
   {
@@ -22026,7 +19182,10 @@
     "field": "Business",
     "home": [
      "Business"
-    ]
+    ],
+    "pc1": -0.985,
+    "pc2": -3.473,
+    "pc3": 0.381
    }
   },
   {
@@ -22106,7 +19265,3756 @@
     "field": "Business",
     "home": [
      "Business"
+    ],
+    "pc1": -1.574,
+    "pc2": -1.725,
+    "pc3": 2.026
+   }
+  },
+  {
+   "id": "molecular-synthesis",
+   "title": "Advanced Molecular Synthesis",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-synthesis/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "chemical engineering",
+    "chemistry"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2284,
+   "y": 46331,
+   "mix": [
+    [
+     "chemist",
+     0.55
+    ],
+    [
+     "med_sci",
+     0.1
+    ],
+    [
+     "patent",
+     0.08
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "lect_chem",
+     0.07
+    ],
+    [
+     "materials_sci",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "lab_tech",
+     0.03
     ]
+   ],
+   "dims": {
+    "ai": 0.2284,
+    "pay": 46331,
+    "upside": 59081,
+    "market": 35.0,
+    "women": 49.8,
+    "physical": 39.6,
+    "breadth": 3.29,
+    "pivot": 33.0,
+    "city": 5.0,
+    "academia": 7.0,
+    "applied": 34,
+    "maths": 55,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Engineering",
+     "Physical science"
+    ],
+    "pc1": 2.626,
+    "pc2": 1.543,
+    "pc3": -0.369
+   }
+  },
+  {
+   "id": "aerospace-sciences",
+   "title": "Aerospace Sciences",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Aeronautics",
+   "depts": [
+    "Department of Aeronautics"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/aerospace-sciences/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "aerospace engineering"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2479,
+   "y": 56477,
+   "mix": [
+    [
+     "aero",
+     0.4
+    ],
+    [
+     "astro",
+     0.1
+    ],
+    [
+     "physicist",
+     0.1
+    ],
+    [
+     "mech",
+     0.08
+    ],
+    [
+     "swe",
+     0.08
+    ],
+    [
+     "data_sci",
+     0.07
+    ],
+    [
+     "lect_eng",
+     0.07
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "robotics",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2479,
+    "pay": 56477,
+    "upside": 63869,
+    "market": 45.6,
+    "women": 25.1,
+    "physical": 15.7,
+    "breadth": 3.98,
+    "pivot": 40.0,
+    "city": 5.0,
+    "academia": 7.0,
+    "applied": 69,
+    "maths": 82,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Engineering"
+    ],
+    "pc1": -0.543,
+    "pc2": 1.01,
+    "pc3": -1.071
+   }
+  },
+  {
+   "id": "alternative-protein",
+   "title": "Alternative Protein",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Bioengineering",
+   "depts": [
+    "Department of Bioengineering"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/alternative-protein/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "biochemistry and biotechnology",
+    "bioengineering",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2355,
+   "y": 50908,
+   "mix": [
+    [
+     "food_sci",
+     0.35
+    ],
+    [
+     "biochemist",
+     0.15
+    ],
+    [
+     "chem_eng",
+     0.12
+    ],
+    [
+     "founder",
+     0.08
+    ],
+    [
+     "bizdev",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "plant_sci",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2355,
+    "pay": 50908,
+    "upside": 60703,
+    "market": 41.8,
+    "women": 44.1,
+    "physical": 39.2,
+    "breadth": 3.01,
+    "pivot": 31.0,
+    "city": 8.0,
+    "academia": 0,
+    "applied": 64,
+    "maths": 60,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Clinical & health",
+     "Engineering",
+     "Life science"
+    ],
+    "pc1": 1.634,
+    "pc2": 0.354,
+    "pc3": -0.772
+   }
+  },
+  {
+   "id": "artificial-intelligence-machine-learning",
+   "title": "Artificial Intelligence and Machine Learning",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Computing",
+   "depts": [
+    "Department of Computing"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/artificial-intelligence-machine-learning/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "artificial intelligence",
+    "computer science",
+    "data science"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2609,
+   "y": 58674,
+   "mix": [
+    [
+     "ai_res",
+     0.35
+    ],
+    [
+     "ml_eng",
+     0.3
+    ],
+    [
+     "data_sci",
+     0.1
+    ],
+    [
+     "swe",
+     0.1
+    ],
+    [
+     "quant",
+     0.08
+    ],
+    [
+     "lect_cs",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2609,
+    "pay": 58674,
+    "upside": 73465,
+    "market": 162.1,
+    "women": 25.2,
+    "physical": 4.7,
+    "breadth": 2.3,
+    "pivot": 8.0,
+    "city": 8.0,
+    "academia": 7.0,
+    "applied": 69,
+    "maths": 90,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Data & maths",
+     "Software"
+    ],
+    "pc1": -1.838,
+    "pc2": -1.107,
+    "pc3": -0.13
+   }
+  },
+  {
+   "id": "bioengineering-mres",
+   "title": "Bioengineering",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Bioengineering",
+   "depts": [
+    "Department of Bioengineering"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/bioengineering-mres/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "bioengineering",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2694,
+   "y": 51628,
+   "mix": [
+    [
+     "biomed_eng",
+     0.35
+    ],
+    [
+     "med_sci",
+     0.2
+    ],
+    [
+     "biochemist",
+     0.1
+    ],
+    [
+     "lect_eng",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "data_sci",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "founder",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2694,
+    "pay": 51628,
+    "upside": 61969,
+    "market": 107.1,
+    "women": 38.7,
+    "physical": 23.3,
+    "breadth": 4.8,
+    "pivot": 27.0,
+    "city": 8.0,
+    "academia": 8.0,
+    "applied": 64,
+    "maths": 60,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Clinical & health",
+     "Engineering",
+     "Life science"
+    ],
+    "pc1": 0.011,
+    "pc2": 0.961,
+    "pc3": 0.083
+   }
+  },
+  {
+   "id": "bioinformatics",
+   "title": "Bioinformatics and Theoretical Systems Biology",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/bioinformatics/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biological sciences",
+    "computer science",
+    "mathematics and statistics"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2917,
+   "y": 56031,
+   "mix": [
+    [
+     "data_sci",
+     0.3
+    ],
+    [
+     "biologist",
+     0.15
+    ],
+    [
+     "swe",
+     0.12
+    ],
+    [
+     "med_sci",
+     0.1
+    ],
+    [
+     "statistician",
+     0.1
+    ],
+    [
+     "ml_eng",
+     0.08
+    ],
+    [
+     "lect_bio",
+     0.08
+    ],
+    [
+     "biochemist",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2917,
+    "pay": 56031,
+    "upside": 68488,
+    "market": 75.7,
+    "women": 38.4,
+    "physical": 15.4,
+    "breadth": 3.51,
+    "pivot": 0,
+    "city": 0,
+    "academia": 8.0,
+    "applied": 22,
+    "maths": 52,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Data & maths",
+     "Environment",
+     "Life science",
+     "Software"
+    ],
+    "pc1": 0.529,
+    "pc2": 0.51,
+    "pc3": 0.492
+   }
+  },
+  {
+   "id": "bacterial-pathogenesis-infection",
+   "title": "Biomedical Research (Bacterial Pathogenesis and Infection)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Infectious Disease",
+   "depts": [
+    "Department of Infectious Disease",
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/bacterial-pathogenesis-infection/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biological sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1783,
+   "y": 47301,
+   "mix": [
+    [
+     "microbio",
+     0.4
+    ],
+    [
+     "med_sci",
+     0.25
+    ],
+    [
+     "lab_tech",
+     0.1
+    ],
+    [
+     "epi",
+     0.08
+    ],
+    [
+     "lect_bio",
+     0.07
+    ],
+    [
+     "clin_res",
+     0.05
+    ],
+    [
+     "regulatory",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1783,
+    "pay": 47301,
+    "upside": 55136,
+    "market": 37.7,
+    "women": 52.5,
+    "physical": 55.9,
+    "breadth": 1.57,
+    "pivot": 5.0,
+    "city": 0,
+    "academia": 7.0,
+    "applied": 42,
+    "maths": 35,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 4.253,
+    "pc2": -0.782,
+    "pc3": -0.362
+   }
+  },
+  {
+   "id": "data-science",
+   "title": "Biomedical Research (Data Science)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/data-science/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "artificial intelligence",
+    "biomedical sciences",
+    "data science"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2761,
+   "y": 55603,
+   "mix": [
+    [
+     "data_sci",
+     0.35
+    ],
+    [
+     "med_sci",
+     0.2
+    ],
+    [
+     "statistician",
+     0.1
+    ],
+    [
+     "ml_eng",
+     0.1
+    ],
+    [
+     "epi",
+     0.1
+    ],
+    [
+     "clin_res",
+     0.08
+    ],
+    [
+     "swe",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2761,
+    "pay": 55603,
+    "upside": 68116,
+    "market": 74.0,
+    "women": 39.6,
+    "physical": 13.9,
+    "breadth": 2.8,
+    "pivot": 0,
+    "city": 0,
+    "academia": 0,
+    "applied": 51,
+    "maths": 47,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Data & maths",
+     "Life science",
+     "Software"
+    ],
+    "pc1": 0.467,
+    "pc2": -0.597,
+    "pc3": 0.382
+   }
+  },
+  {
+   "id": "epidemiology-evolution-control-infectious-diseases",
+   "title": "Biomedical Research (Epidemiology, Evolution and Control of Infectious Diseases)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "School of Public Health",
+   "depts": [
+    "Department of Infectious Disease Epidemiology",
+    "Department of Metabolism, Digestion and Reproduction",
+    "School of Public Health"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/epidemiology-evolution-control-infectious-diseases/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "public health"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2189,
+   "y": 50264,
+   "mix": [
+    [
+     "epi",
+     0.4
+    ],
+    [
+     "med_sci",
+     0.15
+    ],
+    [
+     "public_health",
+     0.12
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "statistician",
+     0.08
+    ],
+    [
+     "microbio",
+     0.08
+    ],
+    [
+     "policy",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2189,
+    "pay": 50264,
+    "upside": 58872,
+    "market": 56.1,
+    "women": 55.6,
+    "physical": 17.1,
+    "breadth": 2.77,
+    "pivot": 25.0,
+    "city": 0,
+    "academia": 0,
+    "applied": 60,
+    "maths": 63,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 1.439,
+    "pc2": 0.106,
+    "pc3": -0.145
+   }
+  },
+  {
+   "id": "biomedical-research",
+   "title": "Biomedical Research (General Biomedical Research)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/biomedical-research/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.206,
+   "y": 47142,
+   "mix": [
+    [
+     "med_sci",
+     0.4
+    ],
+    [
+     "lab_tech",
+     0.12
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "biochemist",
+     0.1
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "data_an",
+     0.05
+    ],
+    [
+     "patent",
+     0.05
+    ],
+    [
+     "lect_health",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.206,
+    "pay": 47142,
+    "upside": 56021,
+    "market": 73.2,
+    "women": 54.2,
+    "physical": 36.7,
+    "breadth": 2.61,
+    "pivot": 23.0,
+    "city": 6.0,
+    "academia": 5.0,
+    "applied": 46,
+    "maths": 35,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.624,
+    "pc2": 0.047,
+    "pc3": 0.086
+   }
+  },
+  {
+   "id": "microbiome-health-disease",
+   "title": "Biomedical Research (Microbiome in Health and Disease)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/microbiome-health-disease/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1925,
+   "y": 47866,
+   "mix": [
+    [
+     "microbio",
+     0.35
+    ],
+    [
+     "med_sci",
+     0.25
+    ],
+    [
+     "lab_tech",
+     0.1
+    ],
+    [
+     "clin_res",
+     0.08
+    ],
+    [
+     "data_sci",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.05
+    ],
+    [
+     "food_sci",
+     0.05
+    ],
+    [
+     "lect_bio",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1925,
+    "pay": 47866,
+    "upside": 56247,
+    "market": 35.6,
+    "women": 50.2,
+    "physical": 54.7,
+    "breadth": 1.9,
+    "pivot": 12.0,
+    "city": 0,
+    "academia": 5.0,
+    "applied": 46,
+    "maths": 35,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 3.905,
+    "pc2": -0.466,
+    "pc3": -0.51
+   }
+  },
+  {
+   "id": "molecular-basis-of-human-disease",
+   "title": "Biomedical Research (Molecular Basis of Human Disease)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Infectious Disease",
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-basis-of-human-disease/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2031,
+   "y": 47336,
+   "mix": [
+    [
+     "med_sci",
+     0.45
+    ],
+    [
+     "biochemist",
+     0.12
+    ],
+    [
+     "lab_tech",
+     0.1
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "data_an",
+     0.05
+    ],
+    [
+     "patent",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2031,
+    "pay": 47336,
+    "upside": 56064,
+    "market": 67.4,
+    "women": 54.9,
+    "physical": 39.7,
+    "breadth": 2.17,
+    "pivot": 23.0,
+    "city": 6.0,
+    "academia": 0,
+    "applied": 46,
+    "maths": 35,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.773,
+    "pc2": -0.25,
+    "pc3": -0.23
+   }
+  },
+  {
+   "id": "respiratory-cardiovascular-science",
+   "title": "Biomedical Research (Respiratory and Cardiovascular Science)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "National Heart and Lung Institute",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction",
+    "National Heart and Lung Institute"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/respiratory-cardiovascular-science/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1909,
+   "y": 47250,
+   "mix": [
+    [
+     "med_sci",
+     0.4
+    ],
+    [
+     "clin_res",
+     0.15
+    ],
+    [
+     "lab_tech",
+     0.1
+    ],
+    [
+     "sonographer",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "gp",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1909,
+    "pay": 47250,
+    "upside": 55789,
+    "market": 66.6,
+    "women": 53.5,
+    "physical": 37.4,
+    "breadth": 3.06,
+    "pivot": 22.0,
+    "city": 8.0,
+    "academia": 0,
+    "applied": 49,
+    "maths": 35,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.678,
+    "pc2": -0.07,
+    "pc3": -0.323
+   }
+  },
+  {
+   "id": "biosystematics",
+   "title": "Biosystematics",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/biosystematics/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biological sciences",
+    "ecological and environmental sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2328,
+   "y": 46913,
+   "mix": [
+    [
+     "biologist",
+     0.3
+    ],
+    [
+     "ecologist",
+     0.25
+    ],
+    [
+     "conservation",
+     0.1
+    ],
+    [
+     "lect_bio",
+     0.1
+    ],
+    [
+     "museum",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "env_sci",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2328,
+    "pay": 46913,
+    "upside": 54834,
+    "market": 22.8,
+    "women": 49.0,
+    "physical": 18.7,
+    "breadth": 4.01,
+    "pivot": 18.0,
+    "city": 0,
+    "academia": 10.0,
+    "applied": 24,
+    "maths": 35,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 2.798,
+    "pc2": 1.801,
+    "pc3": 0.624
+   }
+  },
+  {
+   "id": "business-mres",
+   "title": "Business Research (MRes)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Imperial Business School",
+   "depts": [
+    "Imperial Business School"
+   ],
+   "faculty": "Business School",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/business-mres/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "business and management"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.3484,
+   "y": 54003,
+   "mix": [
+    [
+     "lect_bus",
+     0.45
+    ],
+    [
+     "consultant",
+     0.15
+    ],
+    [
+     "economist",
+     0.1
+    ],
+    [
+     "data_sci",
+     0.1
+    ],
+    [
+     "fin_an",
+     0.1
+    ],
+    [
+     "marketing",
+     0.05
+    ],
+    [
+     "policy",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.3484,
+    "pay": 54003,
+    "upside": 66514,
+    "market": 179.7,
+    "women": 44.5,
+    "physical": 2.4,
+    "breadth": 4.16,
+    "pivot": 35.0,
+    "city": 25.0,
+    "academia": 45.0,
+    "applied": 91,
+    "maths": 40,
+    "years": 1,
+    "field": "Business",
+    "home": [
+     "Business"
+    ],
+    "pc1": -1.273,
+    "pc2": 1.52,
+    "pc3": 4.158
+   }
+  },
+  {
+   "id": "cancer-biology",
+   "title": "Cancer Biology",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Surgery and Cancer",
+   "depts": [
+    "Department of Surgery and Cancer"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-biology/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2062,
+   "y": 46934,
+   "mix": [
+    [
+     "med_sci",
+     0.45
+    ],
+    [
+     "biochemist",
+     0.12
+    ],
+    [
+     "clin_res",
+     0.12
+    ],
+    [
+     "lab_tech",
+     0.1
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "data_an",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "lect_health",
+     0.04
+    ]
+   ],
+   "dims": {
+    "ai": 0.2062,
+    "pay": 46934,
+    "upside": 55289,
+    "market": 67.7,
+    "women": 54.2,
+    "physical": 40.2,
+    "breadth": 2.23,
+    "pivot": 17.0,
+    "city": 5.0,
+    "academia": 4.0,
+    "applied": 52,
+    "maths": 35,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.827,
+    "pc2": -0.38,
+    "pc3": 0.126
+   }
+  },
+  {
+   "id": "cancer-informatics",
+   "title": "Cancer Biology (Cancer Informatics)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Surgery and Cancer",
+   "depts": [
+    "Department of Surgery and Cancer"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-informatics/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2692,
+   "y": 55270,
+   "mix": [
+    [
+     "data_sci",
+     0.3
+    ],
+    [
+     "med_sci",
+     0.25
+    ],
+    [
+     "statistician",
+     0.1
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "swe",
+     0.1
+    ],
+    [
+     "ml_eng",
+     0.08
+    ],
+    [
+     "regulatory",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2692,
+    "pay": 55270,
+    "upside": 67887,
+    "market": 79.9,
+    "women": 38.7,
+    "physical": 17.9,
+    "breadth": 3.42,
+    "pivot": 7.0,
+    "city": 0,
+    "academia": 0,
+    "applied": 57,
+    "maths": 47,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Data & maths",
+     "Life science",
+     "Software"
+    ],
+    "pc1": 0.451,
+    "pc2": -0.348,
+    "pc3": 0.069
+   }
+  },
+  {
+   "id": "cancer-innovation",
+   "title": "Cancer Biology (Cancer Innovation)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Surgery and Cancer",
+   "depts": [
+    "Department of Surgery and Cancer"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-innovation/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2204,
+   "y": 53202,
+   "mix": [
+    [
+     "med_sci",
+     0.25
+    ],
+    [
+     "consultant",
+     0.15
+    ],
+    [
+     "founder",
+     0.12
+    ],
+    [
+     "bizdev",
+     0.12
+    ],
+    [
+     "regulatory",
+     0.1
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "product_mgr",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.08
+    ]
+   ],
+   "dims": {
+    "ai": 0.2204,
+    "pay": 53202,
+    "upside": 65763,
+    "market": 109.2,
+    "women": 46.5,
+    "physical": 18.1,
+    "breadth": 3.17,
+    "pivot": 18.0,
+    "city": 23.0,
+    "academia": 0,
+    "applied": 64,
+    "maths": 25,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Business",
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 0.815,
+    "pc2": -0.803,
+    "pc3": 0.592
+   }
+  },
+  {
+   "id": "cancer-technology",
+   "title": "Cancer Technology",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Bioengineering",
+   "depts": [
+    "Department of Bioengineering"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/cancer-technology/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "biochemistry and biotechnology",
+    "bioengineering",
+    "biological sciences",
+    "chemistry",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2461,
+   "y": 51159,
+   "mix": [
+    [
+     "biomed_eng",
+     0.25
+    ],
+    [
+     "med_sci",
+     0.25
+    ],
+    [
+     "biochemist",
+     0.1
+    ],
+    [
+     "regulatory",
+     0.1
+    ],
+    [
+     "data_sci",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "clin_res",
+     0.07
+    ],
+    [
+     "founder",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2461,
+    "pay": 51159,
+    "upside": 61547,
+    "market": 83.0,
+    "women": 41.7,
+    "physical": 26.3,
+    "breadth": 4.17,
+    "pivot": 33.0,
+    "city": 8.0,
+    "academia": 0,
+    "applied": 64,
+    "maths": 60,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Clinical & health",
+     "Engineering",
+     "Environment",
+     "Life science",
+     "Physical science"
+    ],
+    "pc1": 0.471,
+    "pc2": 0.67,
+    "pc3": -0.576
+   }
+  },
+  {
+   "id": "catalysis",
+   "title": "Catalysis: Chemistry and Engineering",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/catalysis/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "chemical engineering",
+    "chemistry"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2212,
+   "y": 47635,
+   "mix": [
+    [
+     "chemist",
+     0.4
+    ],
+    [
+     "chem_eng",
+     0.25
+    ],
+    [
+     "energy_eng",
+     0.08
+    ],
+    [
+     "materials_sci",
+     0.07
+    ],
+    [
+     "patent",
+     0.05
+    ],
+    [
+     "lect_chem",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "regulatory",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2212,
+    "pay": 47635,
+    "upside": 59429,
+    "market": 41.2,
+    "women": 36.3,
+    "physical": 38.5,
+    "breadth": 3.49,
+    "pivot": 15.0,
+    "city": 5.0,
+    "academia": 5.0,
+    "applied": 34,
+    "maths": 55,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Engineering",
+     "Physical science"
+    ],
+    "pc1": 2.12,
+    "pc2": 0.778,
+    "pc3": -0.671
+   }
+  },
+  {
+   "id": "chemical-biology",
+   "title": "Chemical Biology and Bio-Entrepreneurship",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/chemical-biology/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biochemistry and biotechnology",
+    "chemistry"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2323,
+   "y": 50159,
+   "mix": [
+    [
+     "chemist",
+     0.25
+    ],
+    [
+     "biochemist",
+     0.2
+    ],
+    [
+     "founder",
+     0.1
+    ],
+    [
+     "med_sci",
+     0.1
+    ],
+    [
+     "bizdev",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "patent",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "fin_an",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2323,
+    "pay": 50159,
+    "upside": 62849,
+    "market": 60.6,
+    "women": 51.1,
+    "physical": 32.1,
+    "breadth": 4.41,
+    "pivot": 19.0,
+    "city": 13.0,
+    "academia": 0,
+    "applied": 46,
+    "maths": 45,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Business",
+     "Life science",
+     "Physical science"
+    ],
+    "pc1": 1.788,
+    "pc2": 0.673,
+    "pc3": -0.137
+   }
+  },
+  {
+   "id": "diabetes-obesity",
+   "title": "Clinical Research (Diabetes and Obesity)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/diabetes-obesity/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1631,
+   "y": 67358,
+   "mix": [
+    [
+     "specialist",
+     0.3
+    ],
+    [
+     "clin_res",
+     0.25
+    ],
+    [
+     "gp",
+     0.2
+    ],
+    [
+     "med_sci",
+     0.15
+    ],
+    [
+     "dietitian",
+     0.05
+    ],
+    [
+     "lect_health",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1631,
+    "pay": 67358,
+    "upside": 83297,
+    "market": 89.5,
+    "women": 48.7,
+    "physical": 33.9,
+    "breadth": 2.33,
+    "pivot": 0,
+    "city": 0,
+    "academia": 5.0,
+    "applied": 56,
+    "maths": 30,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.25,
+    "pc2": -2.455,
+    "pc3": -0.895
+   }
+  },
+  {
+   "id": "human-nutrition",
+   "title": "Clinical Research (Human Nutrition)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/human-nutrition/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1975,
+   "y": 44392,
+   "mix": [
+    [
+     "dietitian",
+     0.3
+    ],
+    [
+     "clin_res",
+     0.2
+    ],
+    [
+     "med_sci",
+     0.15
+    ],
+    [
+     "food_sci",
+     0.12
+    ],
+    [
+     "public_health",
+     0.12
+    ],
+    [
+     "regulatory",
+     0.06
+    ],
+    [
+     "gp",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1975,
+    "pay": 44392,
+    "upside": 53936,
+    "market": 41.2,
+    "women": 58.0,
+    "physical": 26.5,
+    "breadth": 2.41,
+    "pivot": 6.0,
+    "city": 0,
+    "academia": 0,
+    "applied": 56,
+    "maths": 30,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 3.211,
+    "pc2": -0.425,
+    "pc3": 0.617
+   }
+  },
+  {
+   "id": "multiple-long-term-conditions",
+   "title": "Clinical Research (Multiple Long-Term Conditions)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/multiple-long-term-conditions/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1562,
+   "y": 63037,
+   "mix": [
+    [
+     "gp",
+     0.3
+    ],
+    [
+     "clin_res",
+     0.25
+    ],
+    [
+     "specialist",
+     0.2
+    ],
+    [
+     "public_health",
+     0.1
+    ],
+    [
+     "med_sci",
+     0.1
+    ],
+    [
+     "health_mgr",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1562,
+    "pay": 63037,
+    "upside": 77091,
+    "market": 83.9,
+    "women": 51.2,
+    "physical": 31.1,
+    "breadth": 1.91,
+    "pivot": 0,
+    "city": 0,
+    "academia": 0,
+    "applied": 56,
+    "maths": 30,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.412,
+    "pc2": -2.539,
+    "pc3": -0.871
+   }
+  },
+  {
+   "id": "clinical-research",
+   "title": "Clinical Research (Translational Medicine)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Metabolism, Digestion and Reproduction",
+   "depts": [
+    "Department of Metabolism, Digestion and Reproduction"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/clinical-research/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1634,
+   "y": 67630,
+   "mix": [
+    [
+     "specialist",
+     0.3
+    ],
+    [
+     "clin_res",
+     0.25
+    ],
+    [
+     "med_sci",
+     0.2
+    ],
+    [
+     "gp",
+     0.15
+    ],
+    [
+     "regulatory",
+     0.05
+    ],
+    [
+     "lect_health",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1634,
+    "pay": 67630,
+    "upside": 83398,
+    "market": 94.6,
+    "women": 47.5,
+    "physical": 35.2,
+    "breadth": 2.77,
+    "pivot": 5.0,
+    "city": 0,
+    "academia": 5.0,
+    "applied": 56,
+    "maths": 30,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.141,
+    "pc2": -2.179,
+    "pc3": -1.098
+   }
+  },
+  {
+   "id": "design-engineering-mres",
+   "title": "Design Engineering Research",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Dyson School of Design Engineering",
+   "depts": [
+    "Dyson School of Design Engineering"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/design-engineering-mres/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "design engineering"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2412,
+   "y": 51263,
+   "mix": [
+    [
+     "design",
+     0.3
+    ],
+    [
+     "lect_eng",
+     0.12
+    ],
+    [
+     "ux",
+     0.12
+    ],
+    [
+     "product_mgr",
+     0.12
+    ],
+    [
+     "mech",
+     0.1
+    ],
+    [
+     "robotics",
+     0.08
+    ],
+    [
+     "founder",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ]
+   ],
+   "dims": {
+    "ai": 0.2412,
+    "pay": 51263,
+    "upside": 62522,
+    "market": 60.8,
+    "women": 36.9,
+    "physical": 13.9,
+    "breadth": 3.61,
+    "pivot": 28.0,
+    "city": 8.0,
+    "academia": 12.0,
+    "applied": 85,
+    "maths": 40,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Design",
+     "Engineering"
+    ],
+    "pc1": 0.557,
+    "pc2": 0.212,
+    "pc3": 0.793
+   }
+  },
+  {
+   "id": "drug-discovery-development",
+   "title": "Drug Discovery and Development",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/drug-discovery-development/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biochemistry and biotechnology",
+    "bioengineering",
+    "biological sciences",
+    "chemistry",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2215,
+   "y": 48399,
+   "mix": [
+    [
+     "chemist",
+     0.3
+    ],
+    [
+     "med_sci",
+     0.2
+    ],
+    [
+     "regulatory",
+     0.12
+    ],
+    [
+     "biochemist",
+     0.1
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "consultant",
+     0.07
+    ],
+    [
+     "patent",
+     0.06
+    ],
+    [
+     "bizdev",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2215,
+    "pay": 48399,
+    "upside": 60306,
+    "market": 52.4,
+    "women": 50.1,
+    "physical": 37.7,
+    "breadth": 3.64,
+    "pivot": 30.0,
+    "city": 7.0,
+    "academia": 0,
+    "applied": 34,
+    "maths": 55,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Clinical & health",
+     "Engineering",
+     "Environment",
+     "Life science",
+     "Physical science"
+    ],
+    "pc1": 2.148,
+    "pc2": 1.062,
+    "pc3": -0.808
+   }
+  },
+  {
+   "id": "ecology-evolution-conservation-research",
+   "title": "Ecology, Evolution and Conservation (MRes)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/ecology-evolution-conservation-research/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "biological sciences",
+    "ecological and environmental sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2282,
+   "y": 47504,
+   "mix": [
+    [
+     "ecologist",
+     0.35
+    ],
+    [
+     "conservation",
+     0.15
+    ],
+    [
+     "biologist",
+     0.12
+    ],
+    [
+     "env_sci",
+     0.12
+    ],
+    [
+     "lect_bio",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "climate",
+     0.05
+    ],
+    [
+     "policy",
+     0.03
+    ]
+   ],
+   "dims": {
+    "ai": 0.2282,
+    "pay": 47504,
+    "upside": 55307,
+    "market": 26.4,
+    "women": 46.8,
+    "physical": 15.6,
+    "breadth": 2.89,
+    "pivot": 11.0,
+    "city": 0,
+    "academia": 10.0,
+    "applied": 24,
+    "maths": 35,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 2.628,
+    "pc2": 1.022,
+    "pc3": 0.787
+   }
+  },
+  {
+   "id": "ecology-evolution-conservation-research-ai-methods",
+   "title": "Ecology, Evolution and Conservation with AI Methods (MRes)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/ecology-evolution-conservation-research-ai-methods/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "artificial intelligence",
+    "biological sciences",
+    "ecological and environmental sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2522,
+   "y": 52552,
+   "mix": [
+    [
+     "ecologist",
+     0.25
+    ],
+    [
+     "data_sci",
+     0.18
+    ],
+    [
+     "ml_eng",
+     0.1
+    ],
+    [
+     "conservation",
+     0.1
+    ],
+    [
+     "biologist",
+     0.1
+    ],
+    [
+     "env_sci",
+     0.1
+    ],
+    [
+     "swe",
+     0.09
+    ],
+    [
+     "lect_bio",
+     0.08
+    ]
+   ],
+   "dims": {
+    "ai": 0.2522,
+    "pay": 52552,
+    "upside": 63421,
+    "market": 48.0,
+    "women": 38.5,
+    "physical": 12.1,
+    "breadth": 4.12,
+    "pivot": 0,
+    "city": 0,
+    "academia": 8.0,
+    "applied": 29,
+    "maths": 47,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Data & maths",
+     "Environment",
+     "Life science",
+     "Software"
+    ],
+    "pc1": 1.197,
+    "pc2": 0.7,
+    "pc3": 0.442
+   }
+  },
+  {
+   "id": "experimental-biomolecular-sciences",
+   "title": "Experimental Biomolecular Sciences (MRes)",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Immunology and Inflammation",
+   "depts": [
+    "Department of Immunology and Inflammation"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/experimental-biomolecular-sciences/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biological sciences",
+    "biomedical sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2161,
+   "y": 47204,
+   "mix": [
+    [
+     "biochemist",
+     0.3
+    ],
+    [
+     "med_sci",
+     0.25
+    ],
+    [
+     "lab_tech",
+     0.12
+    ],
+    [
+     "biologist",
+     0.1
+    ],
+    [
+     "lect_bio",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.06
+    ],
+    [
+     "data_an",
+     0.05
+    ],
+    [
+     "patent",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2161,
+    "pay": 47204,
+    "upside": 55385,
+    "market": 63.1,
+    "women": 56.3,
+    "physical": 41.5,
+    "breadth": 2.18,
+    "pivot": 16.0,
+    "city": 0,
+    "academia": 7.0,
+    "applied": 42,
+    "maths": 32,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 3.167,
+    "pc2": -0.092,
+    "pc3": 0.272
+   }
+  },
+  {
+   "id": "experimental-neuroscience",
+   "title": "Experimental Neuroscience",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Brain Sciences",
+   "depts": [
+    "Department of Brain Sciences"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/experimental-neuroscience/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2146,
+   "y": 48401,
+   "mix": [
+    [
+     "med_sci",
+     0.4
+    ],
+    [
+     "psych",
+     0.1
+    ],
+    [
+     "lab_tech",
+     0.1
+    ],
+    [
+     "data_sci",
+     0.1
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "lect_health",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.05
+    ],
+    [
+     "biologist",
+     0.05
+    ],
+    [
+     "sci_writer",
+     0.03
+    ]
+   ],
+   "dims": {
+    "ai": 0.2146,
+    "pay": 48401,
+    "upside": 57385,
+    "market": 51.2,
+    "women": 54.5,
+    "physical": 30.9,
+    "breadth": 2.43,
+    "pivot": 18.0,
+    "city": 0,
+    "academia": 7.0,
+    "applied": 44,
+    "maths": 38,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 2.729,
+    "pc2": 0.12,
+    "pc3": 0.289
+   }
+  },
+  {
+   "id": "green-chemistry",
+   "title": "Green Chemistry: Energy and the Environment",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/green-chemistry/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "chemical engineering",
+    "chemistry",
+    "energy",
+    "materials science"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2276,
+   "y": 47355,
+   "mix": [
+    [
+     "chemist",
+     0.35
+    ],
+    [
+     "chem_eng",
+     0.15
+    ],
+    [
+     "env_sci",
+     0.12
+    ],
+    [
+     "energy_eng",
+     0.1
+    ],
+    [
+     "materials_sci",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "patent",
+     0.07
+    ],
+    [
+     "policy",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2276,
+    "pay": 47355,
+    "upside": 58581,
+    "market": 41.8,
+    "women": 39.4,
+    "physical": 32.2,
+    "breadth": 4.49,
+    "pivot": 20.0,
+    "city": 8.0,
+    "academia": 0,
+    "applied": 39,
+    "maths": 55,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Engineering",
+     "Environment",
+     "Physical science"
+    ],
+    "pc1": 1.734,
+    "pc2": 1.203,
+    "pc3": -0.685
+   }
+  },
+  {
+   "id": "machine-learning-physical-sciences",
+   "title": "Machine Learning and Big Data in the Physical Sciences",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Physics",
+   "depts": [
+    "Department of Physics"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/machine-learning-physical-sciences/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "bioengineering",
+    "biomedical sciences",
+    "materials science",
+    "medicine and healthcare",
+    "physics"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2852,
+   "y": 57375,
+   "mix": [
+    [
+     "data_sci",
+     0.3
+    ],
+    [
+     "ml_eng",
+     0.2
+    ],
+    [
+     "physicist",
+     0.15
+    ],
+    [
+     "ai_res",
+     0.1
+    ],
+    [
+     "quant",
+     0.1
+    ],
+    [
+     "swe",
+     0.1
+    ],
+    [
+     "med_physicist",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2852,
+    "pay": 57375,
+    "upside": 70862,
+    "market": 89.2,
+    "women": 30.9,
+    "physical": 4.6,
+    "breadth": 4.02,
+    "pivot": 10.0,
+    "city": 10.0,
+    "academia": 0,
+    "applied": 27,
+    "maths": 100,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Clinical & health",
+     "Data & maths",
+     "Engineering",
+     "Life science",
+     "Physical science",
+     "Software"
+    ],
+    "pc1": -1.433,
+    "pc2": 0.841,
+    "pc3": -0.659
+   }
+  },
+  {
+   "id": "medical-robotics",
+   "title": "Medical Robotics and Image-Guided Intervention",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Hamlyn Centre for Medical Robotics",
+   "depts": [
+    "Department of Surgery and Cancer",
+    "Hamlyn Centre for Medical Robotics"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/medical-robotics/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "bioengineering",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2296,
+   "y": 55978,
+   "mix": [
+    [
+     "robotics",
+     0.35
+    ],
+    [
+     "biomed_eng",
+     0.25
+    ],
+    [
+     "ml_eng",
+     0.1
+    ],
+    [
+     "swe",
+     0.1
+    ],
+    [
+     "founder",
+     0.08
+    ],
+    [
+     "ai_res",
+     0.07
+    ],
+    [
+     "surgeon",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2296,
+    "pay": 55978,
+    "upside": 68657,
+    "market": 154.9,
+    "women": 20.6,
+    "physical": 25.3,
+    "breadth": 2.75,
+    "pivot": 8.0,
+    "city": 0,
+    "academia": 0,
+    "applied": 75,
+    "maths": 73,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Clinical & health",
+     "Engineering",
+     "Life science",
+     "Software"
+    ],
+    "pc1": -0.683,
+    "pc2": -1.492,
+    "pc3": -1.252
+   }
+  },
+  {
+   "id": "clinical-robotics-ai",
+   "title": "Medical Robotics and Image-Guided Intervention: Clinical Robotics and AI",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Hamlyn Centre for Medical Robotics",
+   "depts": [
+    "Department of Surgery and Cancer",
+    "Hamlyn Centre for Medical Robotics"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/clinical-robotics-ai/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "bioengineering",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1798,
+   "y": 75370,
+   "mix": [
+    [
+     "surgeon",
+     0.3
+    ],
+    [
+     "robotics",
+     0.2
+    ],
+    [
+     "biomed_eng",
+     0.15
+    ],
+    [
+     "ml_eng",
+     0.1
+    ],
+    [
+     "specialist",
+     0.1
+    ],
+    [
+     "ai_res",
+     0.08
+    ],
+    [
+     "founder",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.1798,
+    "pay": 75370,
+    "upside": 94166,
+    "market": 162.3,
+    "women": 29.2,
+    "physical": 33.0,
+    "breadth": 3.42,
+    "pivot": 7.0,
+    "city": 0,
+    "academia": 0,
+    "applied": 90,
+    "maths": 80,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Clinical & health",
+     "Data & maths",
+     "Engineering",
+     "Life science",
+     "Software"
+    ],
+    "pc1": -0.499,
+    "pc2": -2.797,
+    "pc3": -2.5
+   }
+  },
+  {
+   "id": "molecular-plant-microbial-sciences",
+   "title": "Molecular Plant and Microbial Sciences",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-plant-microbial-sciences/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "ecological and environmental sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1982,
+   "y": 47963,
+   "mix": [
+    [
+     "plant_sci",
+     0.3
+    ],
+    [
+     "microbio",
+     0.2
+    ],
+    [
+     "biologist",
+     0.15
+    ],
+    [
+     "food_sci",
+     0.1
+    ],
+    [
+     "lect_bio",
+     0.08
+    ],
+    [
+     "lab_tech",
+     0.07
+    ],
+    [
+     "env_sci",
+     0.05
+    ],
+    [
+     "regulatory",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1982,
+    "pay": 47963,
+    "upside": 55769,
+    "market": 23.7,
+    "women": 48.1,
+    "physical": 48.9,
+    "breadth": 1.94,
+    "pivot": 5.0,
+    "city": 0,
+    "academia": 8.0,
+    "applied": 32,
+    "maths": 35,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 4.085,
+    "pc2": -0.087,
+    "pc3": -0.195
+   }
+  },
+  {
+   "id": "molecular-cellular-biosciences",
+   "title": "Molecular and Cellular Biosciences",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/molecular-cellular-biosciences/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biological sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2282,
+   "y": 48006,
+   "mix": [
+    [
+     "biologist",
+     0.25
+    ],
+    [
+     "biochemist",
+     0.2
+    ],
+    [
+     "med_sci",
+     0.15
+    ],
+    [
+     "lab_tech",
+     0.1
+    ],
+    [
+     "lect_bio",
+     0.08
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "data_an",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "patent",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2282,
+    "pay": 48006,
+    "upside": 56667,
+    "market": 56.0,
+    "women": 53.0,
+    "physical": 33.1,
+    "breadth": 2.73,
+    "pivot": 22.0,
+    "city": 5.0,
+    "academia": 8.0,
+    "applied": 32,
+    "maths": 35,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 2.607,
+    "pc2": 0.647,
+    "pc3": 0.353
+   }
+  },
+  {
+   "id": "nanomaterials",
+   "title": "Nanomaterials",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/nanomaterials/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "chemistry",
+    "energy",
+    "materials science"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2367,
+   "y": 50361,
+   "mix": [
+    [
+     "materials_sci",
+     0.4
+    ],
+    [
+     "chemist",
+     0.2
+    ],
+    [
+     "materials_eng",
+     0.1
+    ],
+    [
+     "physicist",
+     0.07
+    ],
+    [
+     "patent",
+     0.07
+    ],
+    [
+     "energy_eng",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "electronics",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2367,
+    "pay": 50361,
+    "upside": 59362,
+    "market": 32.1,
+    "women": 41.4,
+    "physical": 32.0,
+    "breadth": 2.54,
+    "pivot": 12.0,
+    "city": 5.0,
+    "academia": 0,
+    "applied": 34,
+    "maths": 55,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Engineering",
+     "Environment",
+     "Physical science"
+    ],
+    "pc1": 2.038,
+    "pc2": 0.317,
+    "pc3": -0.472
+   }
+  },
+  {
+   "id": "nanomedicine",
+   "title": "Nanomedicine and Nanodiagnostics",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/nanomedicine/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "artificial intelligence",
+    "chemistry",
+    "data science",
+    "materials science"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2329,
+   "y": 50192,
+   "mix": [
+    [
+     "med_sci",
+     0.25
+    ],
+    [
+     "chemist",
+     0.2
+    ],
+    [
+     "biomed_eng",
+     0.15
+    ],
+    [
+     "materials_sci",
+     0.1
+    ],
+    [
+     "data_sci",
+     0.08
+    ],
+    [
+     "regulatory",
+     0.08
+    ],
+    [
+     "patent",
+     0.07
+    ],
+    [
+     "founder",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2329,
+    "pay": 50192,
+    "upside": 61294,
+    "market": 47.6,
+    "women": 46.0,
+    "physical": 31.2,
+    "breadth": 5.29,
+    "pivot": 22.0,
+    "city": 0,
+    "academia": 0,
+    "applied": 34,
+    "maths": 55,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Clinical & health",
+     "Data & maths",
+     "Engineering",
+     "Life science",
+     "Physical science",
+     "Software"
+    ],
+    "pc1": 1.829,
+    "pc2": 1.515,
+    "pc3": -0.898
+   }
+  },
+  {
+   "id": "neurotechnology",
+   "title": "Neurotechnology",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Bioengineering",
+   "depts": [
+    "Department of Bioengineering"
+   ],
+   "faculty": "Engineering",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/neurotechnology/",
+   "modes": [
+    "Full-time",
+    "Part-time"
+   ],
+   "subjects": [
+    "bioengineering",
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2558,
+   "y": 52683,
+   "mix": [
+    [
+     "biomed_eng",
+     0.3
+    ],
+    [
+     "med_sci",
+     0.2
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "electronics",
+     0.08
+    ],
+    [
+     "ai_res",
+     0.08
+    ],
+    [
+     "founder",
+     0.08
+    ],
+    [
+     "lect_eng",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2558,
+    "pay": 52683,
+    "upside": 63744,
+    "market": 104.9,
+    "women": 34.4,
+    "physical": 18.6,
+    "breadth": 5.59,
+    "pivot": 35.0,
+    "city": 0,
+    "academia": 7.0,
+    "applied": 64,
+    "maths": 60,
+    "years": 1,
+    "field": "Engineering",
+    "home": [
+     "Clinical & health",
+     "Engineering",
+     "Life science"
+    ],
+    "pc1": -0.181,
+    "pc2": 1.353,
+    "pc3": -0.537
+   }
+  },
+  {
+   "id": "photonics",
+   "title": "Photonics",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Physics",
+   "depts": [
+    "Department of Physics"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/photonics/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "physics"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.264,
+   "y": 53476,
+   "mix": [
+    [
+     "physicist",
+     0.35
+    ],
+    [
+     "electronics",
+     0.2
+    ],
+    [
+     "hw_eng",
+     0.08
+    ],
+    [
+     "lect_phys",
+     0.08
+    ],
+    [
+     "materials_sci",
+     0.07
+    ],
+    [
+     "data_sci",
+     0.07
+    ],
+    [
+     "patent",
+     0.05
+    ],
+    [
+     "swe",
+     0.05
+    ],
+    [
+     "quant",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.264,
+    "pay": 53476,
+    "upside": 62936,
+    "market": 76.7,
+    "women": 35.8,
+    "physical": 14.8,
+    "breadth": 4.75,
+    "pivot": 22.0,
+    "city": 5.0,
+    "academia": 8.0,
+    "applied": 22,
+    "maths": 92,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Engineering",
+     "Physical science"
+    ],
+    "pc1": -0.28,
+    "pc2": 1.811,
+    "pc3": -0.693
+   }
+  },
+  {
+   "id": "soft-electronic-materials",
+   "title": "Soft Electronic Materials",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Physics",
+   "depts": [
+    "Department of Physics"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/soft-electronic-materials/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "bioengineering",
+    "chemical engineering",
+    "chemistry",
+    "energy",
+    "materials science",
+    "medicine and healthcare",
+    "physics"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2489,
+   "y": 51352,
+   "mix": [
+    [
+     "materials_sci",
+     0.35
+    ],
+    [
+     "electronics",
+     0.15
+    ],
+    [
+     "physicist",
+     0.12
+    ],
+    [
+     "chemist",
+     0.1
+    ],
+    [
+     "energy_eng",
+     0.08
+    ],
+    [
+     "hw_eng",
+     0.08
+    ],
+    [
+     "patent",
+     0.07
+    ],
+    [
+     "lect_phys",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2489,
+    "pay": 51352,
+    "upside": 60023,
+    "market": 50.3,
+    "women": 38.1,
+    "physical": 28.9,
+    "breadth": 2.77,
+    "pivot": 7.0,
+    "city": 0,
+    "academia": 5.0,
+    "applied": 22,
+    "maths": 92,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Clinical & health",
+     "Engineering",
+     "Environment",
+     "Life science",
+     "Physical science"
+    ],
+    "pc1": 1.014,
+    "pc2": 0.668,
+    "pc3": -0.842
+   }
+  },
+  {
+   "id": "structural-biology",
+   "title": "Structural Biology",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/structural-biology/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biological sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2404,
+   "y": 49393,
+   "mix": [
+    [
+     "biochemist",
+     0.4
+    ],
+    [
+     "med_sci",
+     0.15
+    ],
+    [
+     "lect_bio",
+     0.1
+    ],
+    [
+     "chemist",
+     0.08
+    ],
+    [
+     "data_sci",
+     0.08
+    ],
+    [
+     "lab_tech",
+     0.07
+    ],
+    [
+     "patent",
+     0.07
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.2404,
+    "pay": 49393,
+    "upside": 59254,
+    "market": 69.6,
+    "women": 55.2,
+    "physical": 41.9,
+    "breadth": 3.55,
+    "pivot": 28.0,
+    "city": 5.0,
+    "academia": 10.0,
+    "applied": 24,
+    "maths": 35,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 2.676,
+    "pc2": 1.216,
+    "pc3": 0.09
+   }
+  },
+  {
+   "id": "synthetic-cell-science",
+   "title": "Synthetic Cell Science",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Chemistry",
+   "depts": [
+    "Department of Chemistry"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/synthetic-cell-science/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "artificial intelligence",
+    "chemistry",
+    "data science",
+    "materials science"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.25,
+   "y": 50086,
+   "mix": [
+    [
+     "biochemist",
+     0.3
+    ],
+    [
+     "chemist",
+     0.2
+    ],
+    [
+     "biologist",
+     0.1
+    ],
+    [
+     "data_sci",
+     0.1
+    ],
+    [
+     "med_sci",
+     0.08
+    ],
+    [
+     "lect_chem",
+     0.07
+    ],
+    [
+     "founder",
+     0.05
+    ],
+    [
+     "patent",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.25,
+    "pay": 50086,
+    "upside": 61162,
+    "market": 46.4,
+    "women": 52.0,
+    "physical": 36.1,
+    "breadth": 4.35,
+    "pivot": 15.0,
+    "city": 5.0,
+    "academia": 7.0,
+    "applied": 26,
+    "maths": 55,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Data & maths",
+     "Engineering",
+     "Life science",
+     "Physical science",
+     "Software"
+    ],
+    "pc1": 2.251,
+    "pc2": 1.388,
+    "pc3": -0.064
+   }
+  },
+  {
+   "id": "systems-synthetic-biology",
+   "title": "Systems and Synthetic Biology",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Life Sciences",
+   "depts": [
+    "Department of Life Sciences"
+   ],
+   "faculty": "Natural Sciences",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/systems-synthetic-biology/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biological sciences"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.2453,
+   "y": 51843,
+   "mix": [
+    [
+     "biochemist",
+     0.25
+    ],
+    [
+     "biologist",
+     0.15
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "biomed_eng",
+     0.1
+    ],
+    [
+     "founder",
+     0.08
+    ],
+    [
+     "lect_bio",
+     0.08
+    ],
+    [
+     "patent",
+     0.08
+    ],
+    [
+     "chem_eng",
+     0.07
+    ],
+    [
+     "med_sci",
+     0.07
+    ]
+   ],
+   "dims": {
+    "ai": 0.2453,
+    "pay": 51843,
+    "upside": 62292,
+    "market": 59.1,
+    "women": 46.2,
+    "physical": 28.8,
+    "breadth": 4.56,
+    "pivot": 45.0,
+    "city": 0,
+    "academia": 8.0,
+    "applied": 32,
+    "maths": 35,
+    "years": 1,
+    "field": "Science",
+    "home": [
+     "Environment",
+     "Life science"
+    ],
+    "pc1": 1.729,
+    "pc2": 1.935,
+    "pc3": -0.435
+   }
+  },
+  {
+   "id": "translational-research-perioperative",
+   "title": "Translational Research in Surgery, Perioperative and Critical Care",
+   "awards": [
+    "MRes"
+   ],
+   "dept": "Department of Surgery and Cancer",
+   "depts": [
+    "Department of Surgery and Cancer"
+   ],
+   "faculty": "Medicine",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/translational-research-perioperative/",
+   "modes": [
+    "Full-time"
+   ],
+   "subjects": [
+    "biomedical sciences",
+    "medicine and healthcare"
+   ],
+   "years": 1,
+   "level": "MRES",
+   "x": 0.1432,
+   "y": 80742,
+   "mix": [
+    [
+     "specialist",
+     0.3
+    ],
+    [
+     "surgeon",
+     0.25
+    ],
+    [
+     "clin_res",
+     0.25
+    ],
+    [
+     "med_sci",
+     0.15
+    ],
+    [
+     "lect_health",
+     0.05
+    ]
+   ],
+   "dims": {
+    "ai": 0.1432,
+    "pay": 80742,
+    "upside": 101066,
+    "market": 116.5,
+    "women": 44.3,
+    "physical": 40.4,
+    "breadth": 2.33,
+    "pivot": 0,
+    "city": 0,
+    "academia": 5.0,
+    "applied": 62,
+    "maths": 30,
+    "years": 1,
+    "field": "Medicine",
+    "home": [
+     "Clinical & health",
+     "Life science"
+    ],
+    "pc1": 1.925,
+    "pc2": -3.428,
+    "pc3": -1.807
    }
   },
   {
@@ -22185,7 +23093,10 @@
      "Data & maths",
      "Life science",
      "Software"
-    ]
+    ],
+    "pc1": -1.311,
+    "pc2": -0.632,
+    "pc3": -0.26
    }
   },
   {
@@ -22261,7 +23172,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": 0.975,
+    "pc2": 1.282,
+    "pc3": 0.059
    }
   },
   {
@@ -22343,7 +23257,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -1.04,
+    "pc2": 1.735,
+    "pc3": -0.459
    }
   },
   {
@@ -22409,7 +23326,10 @@
     "field": "Communication",
     "home": [
      "Media"
-    ]
+    ],
+    "pc1": 1.512,
+    "pc2": 2.224,
+    "pc3": 4.691
    }
   },
   {
@@ -22494,7 +23414,10 @@
      "Design",
      "Engineering",
      "Life science"
-    ]
+    ],
+    "pc1": 0.405,
+    "pc2": 1.379,
+    "pc3": -0.219
    }
   },
   {
@@ -22577,7 +23500,10 @@
     "home": [
      "Engineering",
      "Life science"
-    ]
+    ],
+    "pc1": -0.554,
+    "pc2": 2.162,
+    "pc3": -0.047
    }
   },
   {
@@ -22661,7 +23587,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.761,
+    "pc2": 1.105,
+    "pc3": 0.114
    }
   },
   {
@@ -22729,7 +23658,10 @@
     "home": [
      "Business",
      "Finance"
-    ]
+    ],
+    "pc1": -1.008,
+    "pc2": 1.079,
+    "pc3": 4.816
    }
   },
   {
@@ -22810,7 +23742,10 @@
      "Business",
      "Life science",
      "Physical science"
-    ]
+    ],
+    "pc1": 2.471,
+    "pc2": 1.013,
+    "pc3": -0.034
    }
   },
   {
@@ -22892,7 +23827,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -0.415,
+    "pc2": 1.997,
+    "pc3": -0.652
    }
   },
   {
@@ -22974,7 +23912,10 @@
     "field": "Science",
     "home": [
      "Physical science"
-    ]
+    ],
+    "pc1": 1.378,
+    "pc2": 2.574,
+    "pc3": -0.151
    }
   },
   {
@@ -23054,7 +23995,10 @@
     "home": [
      "Engineering",
      "Environment"
-    ]
+    ],
+    "pc1": -0.843,
+    "pc2": 0.166,
+    "pc3": 0.51
    }
   },
   {
@@ -23126,7 +24070,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -1.529,
+    "pc2": -0.58,
+    "pc3": 0.197
    }
   },
   {
@@ -23201,7 +24148,10 @@
     "home": [
      "Design",
      "Engineering"
-    ]
+    ],
+    "pc1": 0.536,
+    "pc2": 0.59,
+    "pc3": 0.852
    }
   },
   {
@@ -23286,7 +24236,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": 0.116,
+    "pc2": 1.909,
+    "pc3": -0.099
    }
   },
   {
@@ -23367,7 +24320,10 @@
      "Data & maths",
      "Engineering",
      "Software"
-    ]
+    ],
+    "pc1": -1.813,
+    "pc2": -0.608,
+    "pc3": -0.095
    }
   },
   {
@@ -23442,7 +24398,10 @@
     "home": [
      "Environment",
      "Policy & economics"
-    ]
+    ],
+    "pc1": 0.757,
+    "pc2": 0.768,
+    "pc3": 2.313
    }
   },
   {
@@ -23521,7 +24480,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 2.256,
+    "pc2": 0.511,
+    "pc3": 0.358
    }
   },
   {
@@ -23597,7 +24559,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 3.179,
+    "pc2": 0.009,
+    "pc3": 0.09
    }
   },
   {
@@ -23663,7 +24628,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.659,
+    "pc2": -3.246,
+    "pc3": -1.267
    }
   },
   {
@@ -23751,7 +24719,10 @@
     "home": [
      "Environment",
      "Life science"
-    ]
+    ],
+    "pc1": 2.336,
+    "pc2": 1.589,
+    "pc3": 0.514
    }
   },
   {
@@ -23825,7 +24796,10 @@
      "Clinical & health",
      "Life science",
      "Policy & economics"
-    ]
+    ],
+    "pc1": -0.743,
+    "pc2": 1.397,
+    "pc3": 2.653
    }
   },
   {
@@ -23888,7 +24862,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.217,
+    "pc2": -4.227,
+    "pc3": -1.452
    }
   },
   {
@@ -23957,7 +24934,10 @@
      "Clinical & health",
      "Engineering",
      "Life science"
-    ]
+    ],
+    "pc1": 0.439,
+    "pc2": -3.095,
+    "pc3": -1.729
    }
   },
   {
@@ -24022,7 +25002,10 @@
      "Clinical & health",
      "Engineering",
      "Life science"
-    ]
+    ],
+    "pc1": 0.494,
+    "pc2": -3.64,
+    "pc3": -1.96
    }
   },
   {
@@ -24103,7 +25086,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.887,
+    "pc2": -0.196,
+    "pc3": 0.848
    }
   },
   {
@@ -24182,7 +25168,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": 0.402,
+    "pc2": 1.917,
+    "pc3": -0.034
    }
   },
   {
@@ -24260,7 +25249,10 @@
     "field": "Science",
     "home": [
      "Data & maths"
-    ]
+    ],
+    "pc1": -1.919,
+    "pc2": 2.233,
+    "pc3": 0.239
    }
   },
   {
@@ -24342,7 +25334,10 @@
     "field": "Engineering",
     "home": [
      "Engineering"
-    ]
+    ],
+    "pc1": -0.976,
+    "pc2": 0.432,
+    "pc3": 0.147
    }
   },
   {
@@ -24422,7 +25417,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 2.091,
+    "pc2": 0.24,
+    "pc3": 0.165
    }
   },
   {
@@ -24495,7 +25493,10 @@
     "home": [
      "Data & maths",
      "Software"
-    ]
+    ],
+    "pc1": -1.741,
+    "pc2": 1.021,
+    "pc3": 0.105
    }
   },
   {
@@ -24575,7 +25576,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.994,
+    "pc2": 0.051,
+    "pc3": 0.035
    }
   },
   {
@@ -24651,7 +25655,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": 1.657,
+    "pc2": 1.933,
+    "pc3": -0.597
    }
   },
   {
@@ -24728,7 +25735,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.155,
+    "pc2": 0.033,
+    "pc3": 0.059
    }
   },
   {
@@ -24804,7 +25814,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -0.408,
+    "pc2": 2.101,
+    "pc3": -0.563
    }
   },
   {
@@ -24883,7 +25896,10 @@
     "home": [
      "Engineering",
      "Physical science"
-    ]
+    ],
+    "pc1": -1.076,
+    "pc2": 3.35,
+    "pc3": -0.455
    }
   },
   {
@@ -24960,7 +25976,10 @@
      "Clinical & health",
      "Data & maths",
      "Life science"
-    ]
+    ],
+    "pc1": 0.78,
+    "pc2": 0.623,
+    "pc3": 1.283
    }
   },
   {
@@ -25030,7 +26049,10 @@
     "field": "Communication",
     "home": [
      "Media"
-    ]
+    ],
+    "pc1": 2.1,
+    "pc2": 1.592,
+    "pc3": 4.045
    }
   },
   {
@@ -25107,7 +26129,10 @@
      "Engineering",
      "Environment",
      "Physical science"
-    ]
+    ],
+    "pc1": 0.895,
+    "pc2": 1.581,
+    "pc3": 1.093
    }
   },
   {
@@ -25187,7 +26212,10 @@
     "home": [
      "Clinical & health",
      "Life science"
-    ]
+    ],
+    "pc1": 1.46,
+    "pc2": 0.176,
+    "pc3": -0.227
    }
   }
  ]

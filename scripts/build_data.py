@@ -235,6 +235,8 @@ for c in courses:
         progs.append(rec)
         continue
     rec["level"] = LEVEL[c["type"]]
+    if rec["level"] == "PGT" and "MRes" in rec["awards"]:
+        rec["level"] = "MRES"  # research master's: a different animal from a taught MSc
     if rec["level"] == "UG":
         g = ug_groups.setdefault(title, [])
         g.append(rec)
@@ -327,7 +329,7 @@ def dimensions(p, m):
 # Same title at the same level (e.g. an MSc and an MRes): add the award to tell them apart.
 seen = {}
 for p in progs:
-    seen.setdefault((p["level"], p["title"]), []).append(p)
+    seen.setdefault(("PG" if p["level"] in ("PGT", "MRES") else p["level"], p["title"]), []).append(p)
 for (lv, t), ps in seen.items():
     if len(ps) > 1:
         for p in ps:
@@ -342,7 +344,34 @@ for p in progs:
     p["mix"] = [[k, round(w, 4)] for k, w in m.items()]
     p["dims"] = dimensions(p, m)
 
-LEVEL_ORDER = {"UG": 0, "PGT": 1, "PGR": 2}
+LEVEL_ORDER = {"UG": 0, "PGT": 1, "MRES": 2, "PGR": 3}
+
+# ------------------------------------------------------------------ PCA
+# Standardised PCA over the continuous dimensions. Pay, and market size are logged first.
+# Pay upside is left out because it is almost collinear with typical pay (it would count pay twice).
+import numpy as np  # noqa: E402
+PCA_DIMS = ["ai", "pay", "market", "women", "physical", "breadth", "pivot", "city", "academia", "applied", "maths"]
+PCA_LOG = {"pay", "market"}
+X = np.array([[math.log(p["dims"][k]) if k in PCA_LOG else p["dims"][k] for k in PCA_DIMS] for p in progs], dtype=float)
+mu, sd = X.mean(axis=0), X.std(axis=0)
+Z = (X - mu) / sd
+U, S, Vt = np.linalg.svd(Z, full_matrices=False)
+explained = (S ** 2) / (S ** 2).sum()
+V = Vt.T
+for j in range(V.shape[1]):  # sign convention: the biggest loading of each component is positive
+    if V[np.argmax(np.abs(V[:, j])), j] < 0:
+        V[:, j] *= -1
+scores = Z @ V
+for i, p in enumerate(progs):
+    for j in range(3):
+        p["dims"][f"pc{j + 1}"] = round(float(scores[i, j]), 3)
+corr = np.corrcoef(Z, rowvar=False)
+PCA = dict(
+    dims=PCA_DIMS, logDims=sorted(PCA_LOG), n=len(progs),
+    explained=[round(float(e), 4) for e in explained],
+    loadings=[{k: round(float(V[d, j]), 4) for d, k in enumerate(PCA_DIMS)} for j in range(4)],
+    corr=[[round(float(c), 3) for c in row] for row in corr],
+)
 progs.sort(key=lambda p: (LEVEL_ORDER[p["level"]], p["title"]))
 
 meta = dict(
@@ -351,6 +380,7 @@ meta = dict(
     medianAI=round(MEDIAN_AI, 4),
     aiAll=sorted(round(sc, 4) for _, sc in ai.values()),
     counts={lv: sum(p["level"] == lv for p in progs) for lv in LEVEL_ORDER},
+    pca=PCA,
     sources=dict(
         ai="Tomlinson, Jaffe, Wang, Counts & Suri (2025). Working with AI: Measuring the Applicability of "
            "Generative AI to Occupations. arXiv:2507.07935. Data v1.1, github.com/microsoft/working-with-ai (CC BY 4.0).",

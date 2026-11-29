@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Imperial Programme Explorer</title>
-<meta name="description" content="Explore every Imperial College London programme across 15 dimensions: AI exposure, pay, job-market size, career breadth, off-curriculum careers, applied vs basic, maths intensity and more. Plot any one, two or three at once and colour by another. An extension of a recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude.">
+<meta name="description" content="Explore every Imperial College London programme across 15 dimensions plus a PCA: AI exposure, pay, job-market size, career breadth, off-curriculum careers, applied vs basic, maths intensity and more. Plot any one, two or three at once and colour by another. An extension of a recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude.">
 <style>
 :root {
   color-scheme: light;
@@ -12,9 +12,9 @@
   --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --grid-2: rgba(17, 17, 16, .13);
   --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
   --shadow: 0 10px 34px rgba(0, 0, 0, .13), 0 1px 3px rgba(0, 0, 0, .08);
-  --accent: #2a78d6; --cooked: #c8372d;
-  /* level (validated all-pairs, 3 slots) */
-  --ug: #2a78d6; --pgt: #eb6834; --pgr: #1baf7a;
+  --accent: #2a78d6; --edge: #8a8882;
+  /* level (4 slots validated all-pairs in both modes; shapes as second cue) */
+  --ug: #2a78d6; --pgt: #eb6834; --pgr: #1baf7a; --mres: #b8327a;
   /* field (4 hues validated all-pairs + neutral "other"; shapes as second cue) */
   --f-eng: #2a78d6; --f-sci: #1baf7a; --f-med: #e87ba4; --f-bus: #eda100; --f-com: #6b6a64;
   --single: #2a78d6;
@@ -28,8 +28,8 @@
     --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
     --chip: #24241f; --chip-on: #33332e; --card: #22221f;
     --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-    --accent: #3987e5; --cooked: #ef7a70;
-    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70;
+    --accent: #3987e5; --edge: #8f8e86;
+    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
     --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
     --single: #3987e5;
     --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
@@ -41,8 +41,8 @@
   --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
   --chip: #24241f; --chip-on: #33332e; --card: #22221f;
   --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-  --accent: #3987e5; --cooked: #ef7a70;
-  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70;
+  --accent: #3987e5; --edge: #8f8e86;
+  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
   --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
   --single: #3987e5;
   --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
@@ -56,11 +56,11 @@ a { color: inherit; }
 
 nav.top { display: flex; gap: 18px; font-size: 13px; padding: 14px 0 0; color: var(--ink-3); }
 nav.top a { text-decoration: none; color: var(--ink-2); }
-nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--cooked); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
 header { padding: 14px 0 6px; display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
 h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.08; letter-spacing: -.02em; margin: 0; font-weight: 750; }
 .lede { margin: 10px 0 0; max-width: 64ch; color: var(--ink-2); }
-.credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--cooked); padding: 4px 0 4px 12px; margin: 0; }
+.credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--edge); padding: 4px 0 4px 12px; margin: 0; }
 .credit b { color: var(--ink); }
 
 .presets { display: flex; gap: 6px; overflow-x: auto; padding: 14px 0 4px; scrollbar-width: thin; }
@@ -165,16 +165,33 @@ td .lv { color: var(--ink-3); font-size: 11.5px; }
 .count { color: var(--ink-3); font-size: 13px; font-weight: 400; }
 .method p, .method li { color: var(--ink-2); max-width: 78ch; }
 code { font-size: 12.5px; background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+.pcagrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 18px 36px; align-items: start; }
+@media (max-width: 900px) { .pcagrid { grid-template-columns: 1fr; } }
+.pcagrid h3 { font-size: 14px; margin: 0 0 6px; }
+.pcagrid svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pcagrid svg text { font-family: var(--font); }
+.loadings { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.loadings th, .loadings td { padding: 4px 6px; text-align: left; border-bottom: 1px solid var(--grid); white-space: nowrap; position: static; }
+.loadings td.l { width: 33%; }
+.lbar { display: grid; grid-template-columns: 1fr 1fr; align-items: center; height: 12px; }
+.lbar span { height: 8px; }
+.lbar .neg { justify-self: end; background: var(--div-lo); border-radius: 3px 0 0 3px; }
+.lbar .pos { justify-self: start; background: var(--div-hi); border-radius: 0 3px 3px 0; }
+.lval { font-variant-numeric: tabular-nums; color: var(--ink-3); font-size: 11px; }
+.pcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 14px; }
+.pcs .dim p { margin: 3px 0; }
+.pcbtns { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+.pcbtns button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font: 500 12.5px var(--font); cursor: pointer; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav class="top"><a href="./">How cooked is your degree?</a><a href="explore.html" aria-current="page">Programme explorer</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
+  <nav class="top"><a href="./">AI exposure × pay</a><a href="explore.html" aria-current="page">Programme explorer</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
   <header>
     <div>
       <h1>Imperial programme explorer</h1>
-      <p class="lede">All 265 Imperial programmes across 15 dimensions. Put any one, two or three of them on the axes and colour the marks by another. With one axis you see a distribution, with two a scatter, with three a rotatable 3D cloud.</p>
+      <p class="lede">All 265 Imperial programmes across 15 dimensions, plus the three main components of a PCA. Put any one, two or three of them on the axes and colour the marks by another. With one axis you see a distribution, with two a scatter, with three a rotatable 3D cloud.</p>
     </div>
     <p class="credit">This extends a recreation of <b>“How cooked is your job?” by @Ananth7e</b>, built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @Ananth7e or Imperial College London.</p>
   </header>
@@ -215,9 +232,21 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <p class="howto" id="howto"></p>
   <div class="explain" id="explain"></div>
 
+  <section id="pca">
+    <h2>PCA: what really separates the programmes</h2>
+    <p class="sub" id="pcaIntro"></p>
+    <div class="pcagrid">
+      <div><h3>Variance explained by each component</h3><svg id="scree" viewBox="0 0 420 190" role="img" aria-label="Scree plot of PCA variance explained"></svg>
+        <h3 style="margin-top:18px">How the 11 dimensions correlate</h3><svg id="corr" viewBox="0 0 484 420" role="img" aria-label="Correlation heatmap of the dimensions used in the PCA"></svg></div>
+      <div><h3>Loadings: what each component is made of</h3><table class="loadings" id="loadings"></table>
+        <div class="pcbtns" id="pcbtns"></div></div>
+    </div>
+    <div class="pcs" id="pcs"></div>
+  </section>
+
   <section id="dimensions">
-    <h2>The 15 dimensions</h2>
-    <p class="sub">The badge on each card says what a dimension rests on. <span class="badge">Data × job mix</span> means public data averaged over each programme's assumed graduate jobs. <span class="badge">Job mix</span> means it comes from those assumed jobs alone. <span class="badge">Rating</span> means a rule-based score. <span class="badge">Course finder</span> means it comes straight from Imperial's listing. The job mixes and ratings are judgement calls made with Claude. They are set out in <code>scripts/mapping.py</code>.</p>
+    <h2>The dimensions</h2>
+    <p class="sub">The badge on each card says what a dimension rests on. <span class="badge">Data × job mix</span> means public data averaged over each programme's assumed graduate jobs. <span class="badge">Job mix</span> means it comes from those assumed jobs alone. <span class="badge">Rating</span> means a rule-based score. <span class="badge">Course finder</span> means it comes straight from Imperial's listing. <span class="badge">PCA</span> marks a principal component (see above). The job mixes and ratings are judgement calls made with Claude. They are set out in <code>scripts/mapping.py</code>.</p>
     <div class="dimgrid" id="dimgrid"></div>
   </section>
 
@@ -236,12 +265,25 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     </ul>
   </section>
 
+  <section id="comments">
+    <h2>Comments</h2>
+    <p class="sub">Think a programme is in the wrong place, or a job mix looks off? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post. Both pages share one thread.</p>
+    <div class="giscus"></div>
+  </section>
+
   <footer>
     <p><b>Credit.</b> The original concept is the chart “How cooked is your job?” by @Ananth7e. This explorer extends a Claude (Opus 5.5) recreation of it, made as a test. @Ananth7e has no connection to it.</p>
     <p><b>Data.</b> AI applicability and physical-task weights: Tomlinson, Jaffe, Wang, Counts &amp; Suri, <i>Working with AI</i>, <a href="https://github.com/microsoft/working-with-ai">microsoft/working-with-ai</a> (CC BY 4.0), built on O*NET. Pay, job counts and gender mix: Office for National Statistics, ASHE 2026 provisional, Table 14.7a (Open Government Licence v3.0). Programmes, subjects and durations: imperial.ac.uk course finder, November 2026. Not affiliated with or endorsed by Imperial College London.</p>
   </footer>
 </div>
 
+<script src="https://giscus.app/client.js"
+        data-repo="sthsci/imperial-cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+        data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
+        data-mapping="specific" data-term="Comments: Imperial programmes and AI" data-strict="0"
+        data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+        data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+        crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="data.js"></script>
 <script>
@@ -254,8 +296,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const pct = v => Math.round(v) + "%";
   const k = v => "£" + Math.round(v / 1000) + "k";
   const DIMS = [
-    { key: "ai", label: "How cooked", long: "How cooked (AI applicability)", basis: "Data × job mix", fmt: v => v.toFixed(2), tick: v => v.toFixed(2),
-      desc: "Microsoft Research's AI applicability score for each graduate job: how much of the job's work people already do successfully with an AI chatbot. 0 means none; the top job reaches 0.49. It does not measure job replacement.", src: "Microsoft Research, Working with AI (v1.1)" },
+    { key: "ai", label: "AI exposure", long: "AI exposure (AI applicability)", basis: "Data × job mix", fmt: v => v.toFixed(2), tick: v => v.toFixed(2),
+      desc: "How much of the graduate jobs' work AI can already do: Microsoft Research's AI applicability score, which measures how often people use an AI chatbot for a job's tasks and how well it does them. 0 means none; the top job reaches 0.49. Its authors stress that it does not measure whether a job will be replaced.", src: "Microsoft Research, Working with AI (v1.1)" },
     { key: "pay", label: "Typical pay", long: "Typical pay (UK median)", basis: "Data × job mix", log: true, fmt: v => "£" + Math.round(v).toLocaleString("en-GB"), tick: k,
       desc: "Median gross annual pay of full-time UK employees in each graduate job. All ages, UK-wide.", src: "ONS ASHE 2026 provisional, Table 14.7a" },
     { key: "upside", label: "Pay upside", long: "Pay upside (75th percentile)", basis: "Data × job mix", log: true, fmt: v => "£" + Math.round(v).toLocaleString("en-GB"), tick: k,
@@ -284,15 +326,32 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       cats: [["Engineering", "--f-eng"], ["Science", "--f-sci"], ["Medicine", "--f-med"], ["Business", "--f-bus"], ["Communication", "--f-com"]],
       desc: "Faculty: Engineering, Natural Sciences, Medicine, the Business School, or the Centre for Languages, Culture and Communication.", src: "Imperial course finder" },
     { key: "level", label: "Level", long: "Level", basis: "Course finder", cat: true,
-      cats: [["UG", "--ug", "Undergraduate"], ["PGT", "--pgt", "Postgraduate taught"], ["PGR", "--pgr", "Doctoral"]],
-      desc: "Undergraduate, postgraduate taught (MSc, MRes, MBA) or doctoral (PhD, CDT, DTP, MD(Res)).", src: "Imperial course finder" },
+      cats: [["UG", "--ug", "Undergraduate"], ["PGT", "--pgt", "Taught master's"], ["MRES", "--mres", "Research master's"], ["PGR", "--pgr", "Doctoral"]],
+      desc: "Undergraduate (BSc, MSci, BEng, MEng, MBBS), taught master's (MSc, MBA, MPH, MA, PG Dip), research master's (MRes: mostly a research project) or doctoral (PhD, CDT, DTP, MD(Res)).", src: "Imperial course finder" },
   ];
+  // PCA components, labelled automatically from their strongest loadings
+  const PCA = D.meta.pca;
+  const PCA_LABEL = { ai: "AI exposure", pay: "pay", market: "job market size", women: "women in those jobs", physical: "hands-on work",
+    breadth: "career breadth", pivot: "off-curriculum share", city: "finance & consulting", academia: "academic track", applied: "applied (vs basic)", maths: "maths intensity" };
+  const pcEnds = j => {
+    const L = Object.entries(PCA.loadings[j]).sort((a, b) => b[1] - a[1]);
+    const pos = L.filter(e => e[1] > 0.2).slice(0, 3).map(e => PCA_LABEL[e[0]]), neg = L.filter(e => e[1] < -0.2).reverse().slice(0, 3).map(e => PCA_LABEL[e[0]]);
+    return [neg, pos];
+  };
+  const PC_DIMS = [0, 1, 2].map(j => {
+    const [neg, pos] = pcEnds(j), pctv = Math.round(PCA.explained[j] * 100);
+    return { key: `pc${j + 1}`, label: `PCA ${j + 1}`, long: `PCA component ${j + 1} (${pctv}% of variance)`, basis: "PCA", pc: j,
+      fmt: v => (v > 0 ? "+" : "") + v.toFixed(2), tick: v => v.toFixed(0), ends: [neg.slice(0, 2).join(", "), pos.slice(0, 2).join(", ")],
+      desc: `Principal component ${j + 1} explains ${pctv}% of the variation across the 11 standardised dimensions. High scores mean more ${pos.join(", ")}${neg.length ? `; low scores mean more ${neg.join(", ")}` : ""}.`,
+      src: "PCA of 11 standardised dimensions (see the PCA section)" };
+  });
+  DIMS.splice(DIMS.findIndex(d => d.key === "field"), 0, ...PC_DIMS);
   const DIM = Object.fromEntries(DIMS.map(d => [d.key, d]));
   const NUM = DIMS.filter(d => !d.cat);
   const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross];
   const SHAPE_SIZE = [72, 60, 70, 70, 64];
-  const LEVEL_NAME = { UG: "Undergraduate", PGT: "Postgraduate taught", PGR: "Doctoral" };
-  const LEVEL_SHORT = { UG: "UG", PGT: "PGT", PGR: "PhD" };
+  const LEVEL_NAME = { UG: "Undergraduate", PGT: "Taught master's", MRES: "Research master's", PGR: "Doctoral" };
+  const LEVEL_SHORT = { UG: "UG", PGT: "Taught", MRES: "MRes", PGR: "PhD" };
 
   const P = D.programmes.map((p, i) => Object.assign({}, p, { i, ox: 0, oy: 0 }));
   P.forEach(p => {
@@ -323,13 +382,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     viridis: { name: "Viridis", f: t => d3.interpolateViridis(span(0.04, 0.9, 0.2, 1)(t)) },
     cividis: { name: "Cividis (colour-blind safe)", f: t => d3.interpolateCividis(span(0.05, 0.95, 0.22, 1)(t)) },
     plasma: { name: "Plasma", f: t => d3.interpolatePlasma(span(0.05, 0.9, 0.22, 0.98)(t)) },
-    reds: { name: "Reds (cooked)", f: t => d3.interpolateReds(span(0.28, 0.98, 0.25, 0.8)(t)) },
+    reds: { name: "Reds", f: t => d3.interpolateReds(span(0.28, 0.98, 0.25, 0.8)(t)) },
     diverging: { name: "Blue–grey–red (around the median)", div: true },
   };
 
   const state = {
     x: "ai", y: "pay", z: null, c: "field", pal: "viridis",
-    levels: new Set(["UG", "PGT", "PGR"]), field: "all", q: "", hl: null,
+    levels: new Set(["UG", "PGT", "MRES", "PGR"]), field: "all", q: "", hl: null,
     pinned: null, hover: null, sort: { k: "ai", dir: -1 },
   };
 
@@ -349,9 +408,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const t = d.log ? (Math.log(v) - Math.log(a)) / (Math.log(b) - Math.log(a)) : (v - a) / (b - a);
     return Math.max(0, Math.min(1, t));
   }
+  const LEVEL_SHAPE = { UG: 0, PGT: 1, MRES: 3, PGR: 2 };  // circle, square, diamond, triangle
+  const catShape = (d, cat, i) => d.key === "level" ? LEVEL_SHAPE[cat] : i;
   function shapeIndex(p) {
-    if (state.c && DIM[state.c].cat) return Math.max(0, DIM[state.c].cats.findIndex(c => c[0] === val(p, state.c)));
-    return ["UG", "PGT", "PGR"].indexOf(p.level);
+    if (state.c && DIM[state.c].cat) { const d = DIM[state.c]; return catShape(d, val(p, state.c), Math.max(0, d.cats.findIndex(c => c[0] === val(p, state.c)))); }
+    return LEVEL_SHAPE[p.level];
   }
 
   // ------------------------------------------------------------------ controls
@@ -384,12 +445,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   const chipsEl = document.getElementById("levelChips");
   const symIcon = (idx, colour) => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(SHAPES[idx], 46)()}" fill="${colour}"/></svg>`;
-  ["UG", "PGT", "PGR"].forEach((lv, i) => {
+  ["UG", "PGT", "MRES", "PGR"].forEach(lv => {
     const b = document.createElement("button");
     b.className = "chip"; b.type = "button"; b.dataset.k = lv; b.setAttribute("aria-pressed", "true");
-    b.innerHTML = `${symIcon(i, `var(--${lv.toLowerCase()})`)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
+    b.innerHTML = `${symIcon(LEVEL_SHAPE[lv], `var(--${lv.toLowerCase()})`)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
     b.onclick = () => {
-      if (state.levels.has(lv) && state.levels.size === 1) ["UG", "PGT", "PGR"].forEach(x => state.levels.add(x));
+      if (state.levels.has(lv) && state.levels.size === 1) ["UG", "PGT", "MRES", "PGR"].forEach(x => state.levels.add(x));
       else if (state.levels.has(lv)) state.levels.delete(lv); else state.levels.add(lv);
       chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", state.levels.has(c.dataset.k)));
       refresh(true);
@@ -409,18 +470,21 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const emphasised = p => matches(p) && (!state.hl || val(p, state.c) === state.hl);
 
   const PRESETS = [
-    ["Cooked × pay (the original)", { x: "ai", y: "pay", z: null, c: "level" }],
+    ["AI exposure × pay (the original)", { x: "ai", y: "pay", z: null, c: "level" }],
+    ["PCA biplot: PC1 × PC2", { x: "pc1", y: "pc2", z: null, c: "field" }],
     ["Freedom to pivot × pay", { x: "pivot", y: "pay", z: null, c: "field" }],
     ["Applied ↔ basic × maths", { x: "applied", y: "maths", z: null, c: "field" }],
     ["Career breadth by field", { x: "field", y: "breadth", z: null, c: "level" }],
-    ["Hands-on work × cooked", { x: "physical", y: "ai", z: null, c: "field" }],
+    ["Hands-on work × AI exposure", { x: "physical", y: "ai", z: null, c: "field" }],
+    ["Taught vs research master's", { x: "level", y: "academia", z: null, c: "field" }],
     ["Who feels the City's pull?", { x: "city", y: "upside", z: null, c: "field" }],
     ["Niche or mass job market?", { x: "market", y: "pay", z: null, c: "pivot", pal: "cividis" }],
     ["Pay distribution", { x: "pay", y: null, z: null, c: "field" }],
     ["Gender mix of destination jobs", { x: "women", y: null, z: null, c: "field" }],
-    ["3D: cooked × pay × breadth", { x: "ai", y: "pay", z: "breadth", c: "field" }],
-    ["3D: applied × maths × cooked", { x: "applied", y: "maths", z: "ai", c: "pay", pal: "viridis" }],
-    ["3D: field × level × cooked", { x: "field", y: "ai", z: "level", c: "pay", pal: "plasma" }],
+    ["3D: AI exposure × pay × breadth", { x: "ai", y: "pay", z: "breadth", c: "field" }],
+    ["3D: PCA 1 × 2 × 3", { x: "pc1", y: "pc2", z: "pc3", c: "level" }],
+    ["3D: applied × maths × AI exposure", { x: "applied", y: "maths", z: "ai", c: "pay", pal: "viridis" }],
+    ["3D: field × level × AI exposure", { x: "field", y: "ai", z: "level", c: "pay", pal: "plasma" }],
   ];
   const presetsEl = document.getElementById("presets");
   PRESETS.forEach(([name, cfg]) => {
@@ -440,9 +504,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   // ---------- 1D / 2D (SVG)
   const gGrid = svg.append("g"), gAx = svg.append("g"), gMed = svg.append("g"), gPts = svg.append("g"),
+        gTop = svg.append("g").style("pointer-events", "none"),
         gLab = svg.append("g").style("pointer-events", "none"), gFocus = svg.append("g").style("pointer-events", "none");
   const clipRect = svg.append("defs").append("clipPath").attr("id", "clip").append("rect");
-  [gGrid, gMed, gPts, gLab].forEach(g => g.attr("clip-path", "url(#clip)"));
+  [gGrid, gMed, gPts, gTop, gLab].forEach(g => g.attr("clip-path", "url(#clip)"));
   let M = {}, sx = null, sy = null, T = d3.zoomIdentity, delaunay = null, visCache = [];
 
   function axisScale(d, range) {
@@ -516,7 +581,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
     const narrow = W < 640;
     // grid + axes
-    gGrid.selectAll("*").remove(); gAx.selectAll("*").remove(); gMed.selectAll("*").remove();
+    gGrid.selectAll("*").remove(); gAx.selectAll("*").remove(); gMed.selectAll("*").remove(); gTop.selectAll("*").remove();
     const xt = dx.cat ? dx.cats.map(c => c[0]) : (dx.log ? logTicks(X, narrow ? 4 : 7) : X.ticks(narrow ? 5 : 9));
     xt.forEach(v => {
       const px = X(v);
@@ -538,6 +603,32 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       });
       gAx.append("line").attr("x1", M.l).attr("x2", M.l).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--ink)");
       gAx.append("text").attr("x", M.l).attr("y", M.t - 16).attr("font-size", narrow ? 13 : 15).attr("font-weight", 700).attr("fill", "var(--ink)").text("↑ " + dy.long);
+    }
+    // PCA axes: say what each end of the component means
+    if (dx.ends) {
+      gAx.append("text").attr("x", M.l).attr("y", H - M.b + 34).attr("font-size", 11).attr("fill", "var(--ink-2)").text("← more " + dx.ends[0]);
+      gAx.append("text").attr("x", W - M.r).attr("y", H - M.b + 34).attr("text-anchor", "end").attr("font-size", 11).attr("fill", "var(--ink-2)").text("more " + dx.ends[1] + " →");
+      gAx.selectAll("text").filter(function () { return this.textContent === dx.long + " →"; }).attr("x", (M.l + W - M.r) / 2).attr("y", H - M.b + 52).attr("text-anchor", "middle").attr("font-size", narrow ? 12 : 13);
+    }
+    if (dy && dy.ends) {
+      gMed.append("text").attr("x", M.l + 6).attr("y", M.t + 12).attr("font-size", 11).attr("fill", "var(--ink-2)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text("↑ more " + dy.ends[1]);
+      gMed.append("text").attr("x", M.l + 6).attr("y", H - M.b - 8).attr("font-size", 11).attr("fill", "var(--ink-2)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text("↓ more " + dy.ends[0]);
+    }
+    // biplot: when both axes are PCA components, draw each dimension's loading as an arrow from the origin
+    if (dx.pc != null && dy && dy.pc != null) {
+      const ox = X(0), oy = Y(0);
+      const Lx = PCA.loadings[dx.pc], Ly = PCA.loadings[dy.pc];
+      const maxLen = d3.max(PCA.dims, k2 => Math.hypot(Lx[k2], Ly[k2]));
+      const R = 0.4 * Math.min(W - M.l - M.r, H - M.t - M.b) / maxLen;
+      PCA.dims.forEach(k2 => {
+        const ex = ox + Lx[k2] * R, ey = oy - Ly[k2] * R, len = Math.hypot(ex - ox, ey - oy);
+        if (len < 14) return;
+        const ang = Math.atan2(ey - oy, ex - ox), ah = 6;
+        gMed.append("line").attr("x1", ox).attr("y1", oy).attr("x2", ex).attr("y2", ey).attr("stroke", "var(--ink-2)").attr("stroke-width", 1.4).attr("opacity", 0.75);
+        gMed.append("path").attr("d", `M${ex},${ey} L${ex - ah * Math.cos(ang - 0.45)},${ey - ah * Math.sin(ang - 0.45)} L${ex - ah * Math.cos(ang + 0.45)},${ey - ah * Math.sin(ang + 0.45)} Z`).attr("fill", "var(--ink-2)").attr("opacity", 0.75);
+        gTop.append("text").attr("x", ex + Math.cos(ang) * 6).attr("y", ey + Math.sin(ang) * 6 + 4).attr("text-anchor", Math.cos(ang) > 0.3 ? "start" : Math.cos(ang) < -0.3 ? "end" : "middle")
+          .attr("font-size", 11).attr("font-weight", 600).attr("fill", "var(--ink)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text(PCA_LABEL[k2]);
+      });
     }
     // medians of all programmes as quiet reference lines
     if (!dx.cat) { const m = X(dx.median); if (m > M.l && m < W - M.r) gMed.append("line").attr("x1", m).attr("x2", m).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--grid-2)").attr("stroke-dasharray", "4 4"); }
@@ -606,6 +697,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const blockers = (state.q || state.hl) ? shown.filter(emphasised) : shown;
     const boxes = [];
     gMed.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x, y: b.y, w: b.width, h: b.height }); });
+    gTop.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x - 2, y: b.y - 1, w: b.width + 4, h: b.height + 2 }); });
     const hit = b => boxes.some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
     const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
     const font = "500 11px " + getComputedStyle(document.body).fontFamily;
@@ -811,7 +903,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   document.addEventListener("keydown", e => { if (e.key === "Escape") unpin(); });
 
   function pin(p, scroll) {
-    if (!inFilter(p)) { ["UG", "PGT", "PGR"].forEach(x => state.levels.add(x)); state.field = "all"; fieldEl.value = "all"; chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true")); refresh(true); }
+    if (!inFilter(p)) { ["UG", "PGT", "MRES", "PGR"].forEach(x => state.levels.add(x)); state.field = "all"; fieldEl.value = "all"; chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true")); refresh(true); }
     state.pinned = p; state.hover = null;
     writeHash();
     if (scroll) stage.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -874,7 +966,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       if (d.cat) {
         d.cats.forEach((c, i) => {
           const n = visible().filter(p => val(p, d.key) === c[0]).length;
-          html += `<button type="button" data-cat="${esc(c[0])}" aria-pressed="${state.hl === c[0]}" class="${state.hl && state.hl !== c[0] ? "dim" : ""}">${symIcon(i, css(c[1]))}${esc(c[2] || c[0])} <span class="n">${n}</span></button>`;
+          html += `<button type="button" data-cat="${esc(c[0])}" aria-pressed="${state.hl === c[0]}" class="${state.hl && state.hl !== c[0] ? "dim" : ""}">${symIcon(catShape(d, c[0], i), css(c[1]))}${esc(c[2] || c[0])} <span class="n">${n}</span></button>`;
         });
       } else {
         const stops = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
@@ -882,7 +974,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       }
     }
     if (!state.c || !DIM[state.c].cat) {
-      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + ["UG", "PGT", "PGR"].map((lv, i) => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(i, "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
+      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + ["UG", "PGT", "MRES", "PGR"].map(lv => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(LEVEL_SHAPE[lv], "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
     }
     el.innerHTML = html;
     el.querySelectorAll("button[data-cat]").forEach(b => b.onclick = () => { state.hl = state.hl === b.dataset.cat ? null : b.dataset.cat; refresh(false); });
@@ -939,13 +1031,67 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   });
   function renderTable() {
     const { k: sk, dir } = state.sort;
-    const get = p => sk === "title" ? p.title : sk === "level" ? ["UG", "PGT", "PGR"].indexOf(p.level) : val(p, sk);
+    const get = p => sk === "title" ? p.title : sk === "level" ? ["UG", "PGT", "MRES", "PGR"].indexOf(p.level) : val(p, sk);
     const rows = visible().filter(matches).sort((a, b) => { const va = get(a), vb = get(b); return (va < vb ? -1 : va > vb ? 1 : 0) * dir || a.title.localeCompare(b.title); });
     document.querySelectorAll("#thead button").forEach(b => b.setAttribute("aria-sort", b.dataset.k === sk ? (dir > 0 ? "ascending" : "descending") : "none"));
     document.getElementById("tableCount").textContent = `${rows.length} of ${P.length}`;
     document.getElementById("tbody").innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}"><td><b>${esc(p.title)}</b> <span class="lv">${esc(p.awards.join(" · "))}</span></td><td>${LEVEL_SHORT[p.level]}</td><td>${esc(p.dims.field)}</td>${NUM.map(d => `<td>${d.fmt(val(p, d.key))}</td>`).join("")}</tr>`).join("");
   }
   document.getElementById("tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) pin(BY_ID.get(tr.dataset.id), true); });
+
+  // ------------------------------------------------------------------ PCA section
+  function renderPCA() {
+    const ex = PCA.explained, n = PCA.dims.length;
+    const cum2 = Math.round((ex[0] + ex[1]) * 100), cum3 = Math.round((ex[0] + ex[1] + ex[2]) * 100);
+    document.getElementById("pcaIntro").innerHTML = `A principal component analysis of all ${PCA.n} programmes on ${n} dimensions: ${PCA.dims.map(k2 => PCA_LABEL[k2]).join(", ")}. Each dimension was standardised first, and pay and job-market size were logged. Pay upside is left out because it moves almost in lockstep with pay and would count twice. Length, field and level are left out because they are not continuous measures of careers. The first two components capture <b>${cum2}%</b> of the variation, and the first three <b>${cum3}%</b>. PCA 1–3 are available as axes above. With two of them on the axes you get a biplot, where arrows show which way each dimension pulls.`;
+    // scree
+    const sv = d3.select("#scree"); sv.selectAll("*").remove();
+    const w = 420, h = 190, m = { l: 8, r: 8, t: 22, b: 26 };
+    const xb = d3.scaleBand().domain(d3.range(n)).range([m.l, w - m.r]).padding(0.28);
+    const yb = d3.scaleLinear().domain([0, 1]).range([h - m.b, m.t]);
+    sv.append("line").attr("x1", m.l).attr("x2", w - m.r).attr("y1", h - m.b).attr("y2", h - m.b).attr("stroke", "var(--line)");
+    ex.forEach((e, i) => {
+      const y0 = yb(0), y1 = yb(e / ex[0] * 0.78);
+      sv.append("path").attr("d", `M${xb(i)},${y0} V${y1 + 3} q0,-3 3,-3 h${xb.bandwidth() - 6} q3,0 3,3 V${y0} Z`).attr("fill", i < 3 ? "var(--single)" : "var(--line)");
+      sv.append("text").attr("x", xb(i) + xb.bandwidth() / 2).attr("y", h - m.b + 14).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(i + 1);
+      if (i < 6) sv.append("text").attr("x", xb(i) + xb.bandwidth() / 2).attr("y", y1 - 5).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(Math.round(e * 100) + "%");
+    });
+    sv.append("text").attr("x", w - m.r).attr("y", 12).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(`cumulative: ${Math.round(ex[0] * 100)}% → ${cum2}% → ${cum3}%`);
+    // correlation heatmap
+    const cv2 = d3.select("#corr"); cv2.selectAll("*").remove();
+    const L = 128, Tp = 112, cell = (420 - L) / n;
+    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
+    const col = r => r < 0 ? d3.interpolateRgb(mid, lo)(-r) : d3.interpolateRgb(mid, hi)(r);
+    PCA.dims.forEach((a, i) => {
+      cv2.append("text").attr("x", L - 6).attr("y", Tp + i * cell + cell / 2 + 4).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
+      cv2.append("text").attr("transform", `translate(${L + i * cell + cell / 2 + 3},${Tp - 6}) rotate(-50)`).attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
+      PCA.dims.forEach((b, j) => {
+        const r = PCA.corr[i][j];
+        const g = cv2.append("g");
+        g.append("rect").attr("x", L + j * cell + 1).attr("y", Tp + i * cell + 1).attr("width", cell - 2).attr("height", cell - 2).attr("rx", 3).attr("fill", i === j ? "var(--line)" : col(r));
+        g.append("title").text(`${PCA_LABEL[a]} × ${PCA_LABEL[b]}: r = ${r.toFixed(2)}`);
+        if (i !== j && Math.abs(r) >= 0.3) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", Math.abs(r) > 0.6 ? "#fff" : "var(--ink)").text(r.toFixed(1).replace("0.", ".").replace("-.", "−."));
+      });
+    });
+    cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("Blue: move in opposite directions · red: move together · numbers shown where |r| ≥ 0.3");
+    cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 24}`);
+    // loadings table
+    const order = PCA.dims.slice().sort((a, b) => PCA.loadings[0][b] - PCA.loadings[0][a]);
+    document.getElementById("loadings").innerHTML = `<thead><tr><th>Dimension</th>${[0, 1, 2].map(j => `<th>PCA ${j + 1} <span class="lval">${Math.round(ex[j] * 100)}%</span></th>`).join("")}</tr></thead><tbody>` +
+      order.map(k2 => `<tr><td>${esc(PCA_LABEL[k2])}</td>${[0, 1, 2].map(j => { const v = PCA.loadings[j][k2]; const wv = Math.min(100, Math.abs(v) / 0.6 * 100).toFixed(0);
+        return `<td class="l"><div class="lbar"><span class="neg" style="width:${v < 0 ? wv : 0}%"></span><span class="pos" style="width:${v > 0 ? wv : 0}%"></span></div><span class="lval">${v > 0 ? "+" : ""}${v.toFixed(2)}</span></td>`; }).join("")}</tr>`).join("") + `</tbody>`;
+    // what each component means, with the programmes at each end
+    document.getElementById("pcs").innerHTML = PC_DIMS.map(d => {
+      const sorted = P.slice().sort((a, b) => val(a, d.key) - val(b, d.key));
+      const lst = arr => arr.map(p => `${esc(p.title)} <span style="color:var(--ink-3)">(${LEVEL_SHORT[p.level]})</span>`).join("; ");
+      return `<div class="dim"><h3><span>${esc(d.long)}</span><span class="badge">PCA</span></h3><p>${esc(d.desc)}</p>
+        <p><b style="color:var(--ink)">Highest:</b> ${lst(sorted.slice(-3).reverse())}</p><p><b style="color:var(--ink)">Lowest:</b> ${lst(sorted.slice(0, 3))}</p></div>`;
+    }).join("");
+    const btns = [["Biplot: PCA 1 × PCA 2", { x: "pc1", y: "pc2", z: null, c: "field" }], ["Biplot: PCA 1 × PCA 3", { x: "pc1", y: "pc3", z: null, c: "level" }],
+                  ["PCA 1 by level", { x: "level", y: "pc1", z: null, c: "field" }], ["3D: PCA 1 × 2 × 3", { x: "pc1", y: "pc2", z: "pc3", c: "field" }]];
+    const be = document.getElementById("pcbtns"); be.innerHTML = "";
+    btns.forEach(([t, cfg]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t; b.onclick = () => { Object.assign(state, cfg); state.hl = null; refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" }); }; be.appendChild(b); });
+  }
 
   // ------------------------------------------------------------------ URL state
   function writeHash() {
@@ -983,11 +1129,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
     refresh(true);
   }
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => refresh(false));
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { refresh(false); renderPCA(); });
   let rT = 0;
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
   const pinnedFromHash = readHash();
   renderDimCards();
+  renderPCA();
   W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
   refresh(true);
   if (pinnedFromHash) pin(pinnedFromHash);
