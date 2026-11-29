@@ -51,7 +51,10 @@ a { color: inherit; }
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
 @media (max-width: 640px) { .wrap { padding: 0 16px; } }
 
-header { padding: 28px 0 8px; display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
+nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; color: var(--ink-3); }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--cooked); }
+header { padding: 16px 0 8px; display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
 h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.08; letter-spacing: -.02em; margin: 0; font-weight: 750; }
 .lede { margin: 10px 0 0; max-width: 62ch; color: var(--ink-2); }
 .credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--cooked); padding: 4px 0 4px 12px; }
@@ -137,6 +140,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </head>
 <body>
 <div class="wrap">
+  <nav class="top"><a href="./" aria-current="page">How cooked is your degree?</a><a href="explore.html">Programme explorer: 15 dimensions, 1D/2D/3D</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
   <header>
     <div>
       <h1>How cooked is your<br>Imperial degree?</h1>

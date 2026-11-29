@@ -11,6 +11,7 @@ Inputs (all in data/sources/):
 Assumptions: scripts/mapping.py
 """
 import csv
+import math
 import json
 import re
 import statistics
@@ -52,11 +53,55 @@ def ai_score(codes):
     return sum(ai[c][1] for c in codes) / len(codes)
 
 
+# extra sources for the explorer
+physical = {r["soc2018"]: float(r["physical_share"])
+            for r in csv.DictReader(open(SRC / "microsoft_physical_share.csv", encoding="utf-8"))}
+jobs = {}
+for r in csv.DictReader(open(SRC / "ons_ashe_jobs_2021_2026.csv", encoding="utf-8")):
+    f = lambda v: float(v) if v not in ("", None) else None
+    jobs[r["soc2020"]] = (f(r["jobs_all_2021r_thousands"]), f(r["jobs_all_2026p_thousands"]), f(r["jobs_female_2026p_thousands"]))
+durations = json.load(open(SRC / "imperial_course_durations_2027.json", encoding="utf-8"))
+YEARS_OF = {}
+for label, urls in durations.items():
+    yrs = int(label.split()[0])
+    for u in urls:
+        YEARS_OF.setdefault(u.rstrip("/").split("/")[-1], []).append(yrs)
+
+
+def uk_upper(code):
+    """Full-time 75th-percentile pay, with the same fallback as uk_pay."""
+    for c in (code, code[:3], code[:2]):
+        v = ashe.get(c)
+        if v and v.get("p75"):
+            return v["p75"]
+    raise KeyError(code)
+
+
+def uk_jobs(code):
+    """(jobs 2026 in thousands, growth 2021->2026, female share 2026), each falling back to the
+    parent group when ONS suppresses a unit-group count."""
+    size = growth = women = None
+    for c in (code, code[:3], code[:2]):
+        j21, j26, f26 = jobs.get(c, (None, None, None))
+        if size is None and (j26 or j21):
+            size = j26 or j21
+        if growth is None and j21 and j26:
+            growth = j26 / j21 - 1
+        if women is None and j26 and f26 is not None:
+            women = f26 / j26
+    return size, growth, women
+
+
 # ------------------------------------------------------------------ occupations
 occ = OrderedDict()
 for key, (label, us, uk) in mp.OCCUPATIONS.items():
     pay, used, desc = uk_pay(uk)
+    size, growth, women = uk_jobs(uk)
     occ[key] = dict(key=key, label=label, x=round(ai_score(us), 4), y=round(pay),
+                    family=mp.FAMILY[key],
+                    p75=round(uk_upper(uk)),
+                    physical=round(sum(physical[c] for c in us) / len(us), 4),
+                    jobsK=size, growth=round(growth, 4), women=round(women, 4),
                     us=[dict(code=c, title=ai[c][0], score=round(ai[c][1], 4)) for c in us],
                     uk=dict(code=uk, used=used, desc=desc, median=round(pay)))
 
@@ -182,9 +227,11 @@ for c in courses:
     rec = dict(id=slug, title=title, awards=c["quals"], dept=pretty_dept(primary),
                depts=[pretty_dept(d) for d in depts], faculty=faculty_of(primary),
                url="https://www.imperial.ac.uk" + c["url"],
-               modes=sorted(set(m.capitalize() for m in c.get("modes", []))))
+               modes=sorted(set(m.capitalize() for m in c.get("modes", []))),
+               subjects=list(c.get("subjects", [])), years=min(YEARS_OF.get(slug, [0])) or None)
     if slug in mp.MOVE_TO_DOCTORAL:
-        rec.update(level="PGR", title="Intercalated PhD for medical students", awards=["MBBS/PhD"])
+        rec.update(level="PGR", title="Intercalated PhD for medical students", awards=["MBBS/PhD"],
+                   subjects=mp.DOCTORAL_SUBJECTS[slug])
         progs.append(rec)
         continue
     rec["level"] = LEVEL[c["type"]]
@@ -204,13 +251,78 @@ for title, recs in ug_groups.items():
         for a in r["awards"]:
             if a not in awards:
                 awards.append(a)
+    subjects = sorted({s for r in recs for s in r["subjects"]})
+    yrs = [r["years"] for r in recs if r["years"]]
     first = dict(first, awards=awards, ids=[r["id"] for r in recs],
-                 urls=[r["url"] for r in recs])
+                 urls=[r["url"] for r in recs], subjects=subjects,
+                 years=min(yrs) if yrs else None, yearsMax=max(yrs) if yrs else None)
     progs.append(first)
 
 for pid, title, award, dept, url in mp.DOCTORAL:
     progs.append(dict(id=pid, title=title, awards=[award], dept=dept, depts=[dept], faculty=faculty_of(dept),
-                      url=url, modes=[], level="PGR"))
+                      url=url, modes=[], level="PGR", subjects=mp.DOCTORAL_SUBJECTS[pid],
+                      years=mp.DOCTORAL_YEARS[award]))
+
+# ------------------------------------------------------------------ explorer dimensions
+ON_ALWAYS = {"Academia", "School teaching"}
+SCI_ENG = {"Engineering", "Physical science", "Life science", "Environment", "Clinical & health"}
+
+
+def home_families(p):
+    fams = set()
+    for s in p["subjects"] + mp.SUBJECT_EXTRA.get(p["id"], []):
+        fams.update(mp.SUBJECT_FAMILIES[s])
+    t = p["title"].lower()
+    for rx, fs in mp.TITLE_FAMILIES:
+        if re.search(rx, t):
+            fams.update(fs)
+    return fams
+
+
+def rating(p):
+    if p["id"] in mp.RATING_OVERRIDES:
+        return mp.RATING_OVERRIDES[p["id"]]
+    a, m = mp.DEPT_RATINGS[p["dept"]]
+    t = p["title"].lower()
+    for rx, da, dm in mp.RATING_KEYWORDS:
+        if re.search(rx, t):
+            a += da; m += dm
+    da, dm = mp.LEVEL_RATING.get(p["level"], (0, 0)); a += da; m += dm
+    for aw in p["awards"]:
+        da, dm = mp.AWARD_RATING.get(aw, (0, 0)); a += da; m += dm
+    clamp = lambda v: int(max(0, min(100, round(v))))
+    return clamp(a), clamp(m)
+
+
+def dimensions(p, m):
+    home = home_families(p)
+    fam_w = {}
+    for k, w in m.items():
+        fam_w[occ[k]["family"]] = fam_w.get(occ[k]["family"], 0) + w
+
+    def on(f):
+        return f in home or f in ON_ALWAYS or (f == "R&D management" and home & SCI_ENG)
+    entropy = -sum(w * math.log(w) for w in fam_w.values() if w > 0)
+    applied, maths = rating(p)
+    wsum = lambda key: sum(w * occ[k][key] for k, w in m.items())
+    return dict(
+        ai=round(wsum("x"), 4),
+        pay=round(wsum("y")),
+        upside=round(wsum("p75")),
+        market=round(math.exp(sum(w * math.log(occ[k]["jobsK"]) for k, w in m.items())), 1),
+        women=round(100 * wsum("women"), 1),
+        physical=round(100 * wsum("physical"), 1),
+        breadth=round(math.exp(entropy), 2),
+        pivot=round(100 * sum(w for f, w in fam_w.items() if not on(f)), 1),
+        city=round(100 * (fam_w.get("Finance", 0) + m.get("consultant", 0)), 1),
+        academia=round(100 * fam_w.get("Academia", 0), 1),
+        applied=applied,
+        maths=maths,
+        years=p.get("years"),
+        field=mp.FIELD_OF_FACULTY[p["faculty"]],
+        home=sorted(home),
+    )
+
 
 # Same title at the same level (e.g. an MSc and an MRes): add the award to tell them apart.
 seen = {}
@@ -228,6 +340,7 @@ for p in progs:
     m = resolve_mix(p["id"])
     p["x"], p["y"] = place(m)
     p["mix"] = [[k, round(w, 4)] for k, w in m.items()]
+    p["dims"] = dimensions(p, m)
 
 LEVEL_ORDER = {"UG": 0, "PGT": 1, "PGR": 2}
 progs.sort(key=lambda p: (LEVEL_ORDER[p["level"]], p["title"]))

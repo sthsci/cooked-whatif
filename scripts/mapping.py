@@ -554,3 +554,166 @@ mix("medicine-phd", dict(specialist=.40, gp=.20, surgeon=.10, med_sci=.20, lect_
 SKIP = {"bpes-modules"}
 # Course-finder entries that are really doctoral (the intercalated MBBS/PhD).
 MOVE_TO_DOCTORAL = {"medicine-phd"}
+
+
+# =============================================================================
+# Extra dimensions for the explorer (explore.html)
+# =============================================================================
+
+# Job families, used for career breadth, the off-curriculum share and the
+# finance/consulting and academic shares.
+FAMILY = {
+    **{k: "Software" for k in ["swe", "ml_eng", "ai_res", "cyber", "sys_arch"]},
+    **{k: "Data & maths" for k in ["data_sci", "data_an", "statistician", "mathematician", "actuary"]},
+    **{k: "Finance" for k in ["quant", "fin_an", "risk", "trader", "wealth", "accountant", "fin_mgr"]},
+    **{k: "Business" for k in ["consultant", "exec", "ceo", "marketing_mgr", "marketing", "bizdev", "founder",
+                               "supply", "product_mgr"]},
+    **{k: "Policy & economics" for k in ["policy", "economist"]},
+    **{k: "Law & regulation" for k in ["patent", "regulatory"]},
+    **{k: "Engineering" for k in ["aero", "mech", "civil", "env_eng", "water", "transport_eng", "construction_pm",
+                                  "chem_eng", "materials_eng", "biomed_eng", "nuclear", "energy_eng", "robotics",
+                                  "mining", "petroleum", "elec_eng", "electronics", "hw_eng", "industrial", "eng_mgr"]},
+    **{k: "Design" for k in ["design", "ux"]},
+    "rnd_mgr": "R&D management",
+    **{k: "Physical science" for k in ["chemist", "physicist", "astro", "geosci", "materials_sci"]},
+    **{k: "Life science" for k in ["biochemist", "biologist", "microbio", "plant_sci", "food_sci", "med_sci", "epi",
+                                   "lab_tech", "clin_res", "psych"]},
+    **{k: "Environment" for k in ["ecologist", "conservation", "env_sci", "climate"]},
+    **{k: "Clinical & health" for k in ["gp", "specialist", "surgeon", "sonographer", "med_physicist", "nurse_spec",
+                                        "health_mgr", "public_health", "dietitian"]},
+    **{k: "Media" for k in ["sci_writer", "journalist", "editor", "pr", "producer", "museum", "translator"]},
+    "teacher": "School teaching",
+    **{k: "Academia" for k in OCCUPATIONS if k.startswith("lect_")},
+}
+
+# Imperial's own course-finder subject tags -> the job families that count as
+# "using the degree". Jobs in other families count as off-curriculum.
+# Academia, school teaching and (for science/engineering) R&D management always count as on-curriculum.
+SUBJECT_FAMILIES = {
+    "aerospace engineering": ["Engineering"],
+    "artificial intelligence": ["Software", "Data & maths"],
+    "biochemistry and biotechnology": ["Life science"],
+    "bioengineering": ["Engineering", "Life science"],
+    "biological sciences": ["Life science", "Environment"],
+    "biomedical sciences": ["Life science", "Clinical & health"],
+    "business and management": ["Business"],
+    "chemical engineering": ["Engineering"],
+    "chemistry": ["Physical science"],
+    "civil engineering": ["Engineering"],
+    "communication and media studies": ["Media"],
+    "computer science": ["Software"],
+    "data science": ["Data & maths"],
+    "design engineering": ["Engineering", "Design"],
+    "ecological and environmental sciences": ["Environment"],
+    "electrical and electronic engineering": ["Engineering"],
+    "energy": ["Engineering", "Environment"],
+    "finance": ["Finance"],
+    "geosciences": ["Physical science", "Engineering"],
+    "materials science": ["Engineering", "Physical science"],
+    "mathematics and statistics": ["Data & maths"],
+    "mechanical engineering": ["Engineering"],
+    "medicine and healthcare": ["Clinical & health", "Life science"],
+    "physics": ["Physical science", "Engineering"],
+    "public health": ["Clinical & health", "Life science"],
+    "security science and technology": ["Software"],
+}
+# Title words that add a family to a programme's home families.
+TITLE_FAMILIES = [
+    (r"polic", ["Policy & economics"]),
+    (r"econom", ["Policy & economics", "Finance"]),
+    (r"management|business|entrepreneur|innovation|ventures|mba|leadership|marketing|strategy", ["Business"]),
+    (r"financ|investment|risk|accounting|wealth", ["Finance"]),
+    (r"data science|machine learning|analytics|informatics|artificial intelligence|\bai\b", ["Data & maths", "Software"]),
+    (r"robotics|computational|computing|digital", ["Software"]),
+    (r"communication(?!s)|media", ["Media"]),
+    (r"medicinal|drug|biotechnolog|biolog|biomed|bioscien|\bcell|genetic|genomic|immunolog|neuro", ["Life science"]),
+    (r"medicine|medical|clinical|health", ["Clinical & health", "Life science"]),
+    (r"social science", ["Policy & economics"]),
+    (r"design", ["Design"]),
+]
+# Subject tags missing from the course finder for a few programmes.
+SUBJECT_EXTRA = {
+    "molecular-plant-microbial-sciences": ["biological sciences", "biochemistry and biotechnology"],
+}
+# Subjects for doctoral routes (not in the course finder).
+DOCTORAL_SUBJECTS = {
+    "phd-aeronautics": ["aerospace engineering"], "phd-bioengineering": ["bioengineering"],
+    "phd-chemical-engineering": ["chemical engineering"], "phd-civil": ["civil engineering", "ecological and environmental sciences"],
+    "phd-computing": ["computer science", "artificial intelligence"], "phd-design-engineering": ["design engineering"],
+    "phd-earth-science": ["geosciences", "energy"], "phd-eee": ["electrical and electronic engineering", "artificial intelligence"],
+    "phd-materials": ["materials science"], "phd-mechanical": ["mechanical engineering"],
+    "phd-brain-sciences": ["biomedical sciences", "medicine and healthcare"], "phd-immunology": ["biomedical sciences"],
+    "phd-infectious-disease": ["biomedical sciences", "public health"], "phd-mdr": ["biomedical sciences", "medicine and healthcare"],
+    "phd-surgery-cancer": ["biomedical sciences", "medicine and healthcare"], "phd-nhli": ["biomedical sciences", "medicine and healthcare"],
+    "phd-public-health": ["public health", "data science"], "phd-chemistry": ["chemistry"],
+    "phd-life-sciences": ["biological sciences", "biochemistry and biotechnology"], "phd-mathematics": ["mathematics and statistics"],
+    "phd-physics": ["physics"], "phd-environmental-policy": ["ecological and environmental sciences"],
+    "phd-business": ["business and management", "finance"], "phd-languages": ["communication and media studies"],
+    "phd-science-communication": ["communication and media studies"],
+    "cdt-materials-characterisation": ["materials science", "physics"], "cdt-ai-healthcare": ["artificial intelligence", "computer science", "medicine and healthcare"],
+    "cdt-biodesign": ["bioengineering", "biochemistry and biotechnology"], "cdt-chemical-biology": ["chemistry", "biochemistry and biotechnology"],
+    "cdt-statml": ["mathematics and statistics", "data science", "artificial intelligence"], "cdt-synthesis": ["chemistry", "chemical engineering"],
+    "cdt-nuclear": ["energy", "materials science"], "dtp-nerc": ["ecological and environmental sciences", "geosciences"],
+    "dtp-mrc": ["biomedical sciences", "medicine and healthcare", "public health"], "dtp-photonics": ["physics", "electrical and electronic engineering"],
+    "dtp-liss": ["business and management", "public health"],
+    "mdres-clinical": ["medicine and healthcare"], "mdres-bioengineering": ["medicine and healthcare", "bioengineering"],
+    "mdres-mechanical": ["medicine and healthcare", "mechanical engineering"], "medicine-phd": ["medicine and healthcare", "biomedical sciences"],
+}
+
+# Typical full-time length in years for doctoral routes (the course finder gives the rest).
+DOCTORAL_YEARS = {"PhD": 3.5, "MRes + PhD": 4, "MD(Res)": 2}
+
+# Rule-based ratings, 0-100:
+#   applied - 0 = curiosity-driven basic science, 100 = directly vocational / professional
+#   maths   - how mathematical the curriculum is
+# Start from the department, then adjust by title keywords and level, then apply overrides.
+DEPT_RATINGS = {
+    "Department of Aeronautics": (75, 82), "Department of Bioengineering": (70, 60),
+    "Department of Chemical Engineering": (75, 75), "Department of Civil and Environmental Engineering": (80, 70),
+    "Department of Computing": (70, 78), "Dyson School of Design Engineering": (85, 45),
+    "Department of Earth Science and Engineering": (60, 62), "Department of Electrical and Electronic Engineering": (75, 85),
+    "Department of Materials": (65, 62), "Department of Mechanical Engineering": (78, 78),
+    "Department of Chemistry": (40, 55), "Department of Life Sciences": (38, 35),
+    "Department of Mathematics": (30, 98), "Department of Physics": (28, 92),
+    "Centre for Environmental Policy": (70, 30), "Grantham Institute": (60, 45),
+    "Department of Brain Sciences": (50, 38), "Department of Immunology and Inflammation": (48, 32),
+    "Department of Infectious Disease": (48, 35), "Department of Metabolism, Digestion and Reproduction": (52, 35),
+    "Department of Surgery and Cancer": (58, 35), "National Heart and Lung Institute": (55, 35),
+    "School of Public Health": (68, 60), "Department of Infectious Disease Epidemiology": (60, 65),
+    "School of Medicine": (88, 30), "Pears Cumbria School of Medicine": (90, 28),
+    "Institute of Global Health Innovation": (75, 35), "NHS Digital Academy": (90, 25),
+    "Hamlyn Centre for Medical Robotics": (75, 70), "Imperial Business School": (85, 50),
+    "Science Communication Unit": (75, 10), "Centre for Languages, Culture and Communication": (25, 5),
+    "RCA School of Design": (85, 30),
+}
+RATING_KEYWORDS = [  # (regex on title, applied change, maths change)
+    (r"\bpure\b", -25, 2),
+    (r"theoretical", -15, 5),
+    (r"quantum fields|fundamental", -20, 5),
+    (r"\bapplied\b", 12, 0),
+    (r"design", 6, -5),
+    (r"management|business|entrepreneur|innovation|ventures|leadership|strategy|marketing|mba", 12, -10),
+    (r"clinical|healthcare|ultrasound|device|surgery|perioperative", 10, -5),
+    (r"robotics|control|sensor|circuit|power networks|transport|infrastructure|structural eng|geotechnical|earthquake", 6, 3),
+    (r"data science|machine learning|analytics|informatics|artificial intelligence|\bai\b|computational|computation|digital", 5, 12),
+    (r"statistic|mathemat", 0, 10),
+    (r"financ|risk|investment|accounting", 8, 8),
+    (r"polic", 8, -10),
+    (r"ecology|evolution|taxonomy|biosystematics|biodiversity|structural biology|synthetic cell", -8, 0),
+    (r"physics", 0, 10),
+    (r"communication|media", 0, -10),
+    (r"sustainab|renewable|cleantech|energy|green", 5, 0),
+]
+LEVEL_RATING = {"PGR": (-12, 0)}
+AWARD_RATING = {"MRes": (-6, 0), "MD(Res)": (12, 0)}
+RATING_OVERRIDES = {
+    "medicine": (92, 25), "medicine-graduate-entry": (92, 25), "intercalated-bsc-management": (85, 35),
+    "biomedical-technology-ventures": (85, 40), "science-media-production": (85, 5),
+    "executive-mba": (95, 40), "global-health-management": (85, 35), "health-policy": (75, 30),
+    "health-data-analytics": (75, 75), "epidemiology": (65, 72), "economics-finance-data-science": (75, 85),
+    "medicine-phd": (60, 35), "phd-languages": (15, 5), "phd-science-communication": (35, 10),
+    "mdres-clinical": (80, 30), "mdres-bioengineering": (80, 50), "mdres-mechanical": (80, 55),
+}
+
+FIELD_OF_FACULTY = {"Engineering": "Engineering", "Natural Sciences": "Science", "Medicine": "Medicine",
+                    "Business School": "Business", "Languages & Communication": "Communication"}

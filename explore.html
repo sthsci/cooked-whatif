@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imperial Programme Explorer</title>
+<meta name="description" content="Explore every Imperial College London programme across 15 dimensions: AI exposure, pay, job-market size, career breadth, off-curriculum careers, applied vs basic, maths intensity and more. Plot any one, two or three at once and colour by another. An extension of a recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude.">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
+  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --grid-2: rgba(17, 17, 16, .13);
+  --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
+  --shadow: 0 10px 34px rgba(0, 0, 0, .13), 0 1px 3px rgba(0, 0, 0, .08);
+  --accent: #2a78d6; --cooked: #c8372d;
+  /* level (validated all-pairs, 3 slots) */
+  --ug: #2a78d6; --pgt: #eb6834; --pgr: #1baf7a;
+  /* field (4 hues validated all-pairs + neutral "other"; shapes as second cue) */
+  --f-eng: #2a78d6; --f-sci: #1baf7a; --f-med: #e87ba4; --f-bus: #eda100; --f-com: #6b6a64;
+  --single: #2a78d6;
+  --div-lo: #2a78d6; --div-mid: #b9b8b2; --div-hi: #d03b3b;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
+    --chip: #24241f; --chip-on: #33332e; --card: #22221f;
+    --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
+    --accent: #3987e5; --cooked: #ef7a70;
+    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70;
+    --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
+    --single: #3987e5;
+    --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+  --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
+  --chip: #24241f; --chip-on: #33332e; --card: #22221f;
+  --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
+  --accent: #3987e5; --cooked: #ef7a70;
+  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70;
+  --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
+  --single: #3987e5;
+  --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 16px; } }
+
+nav.top { display: flex; gap: 18px; font-size: 13px; padding: 14px 0 0; color: var(--ink-3); }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--cooked); }
+header { padding: 14px 0 6px; display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
+h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.08; letter-spacing: -.02em; margin: 0; font-weight: 750; }
+.lede { margin: 10px 0 0; max-width: 64ch; color: var(--ink-2); }
+.credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--cooked); padding: 4px 0 4px 12px; margin: 0; }
+.credit b { color: var(--ink); }
+
+.presets { display: flex; gap: 6px; overflow-x: auto; padding: 14px 0 4px; scrollbar-width: thin; }
+.presets button { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--ink-2); border-radius: 999px; padding: 5px 12px; font: 500 12.5px/1.2 var(--font); cursor: pointer; }
+.presets button:hover { color: var(--ink); border-color: var(--ink-3); }
+.presets .lbl { flex: none; font-size: 12px; color: var(--ink-3); align-self: center; padding-right: 2px; }
+
+.axes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)) auto; gap: 8px 10px; align-items: end; padding: 10px 0 4px; }
+@media (max-width: 900px) { .axes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.axes label { display: flex; flex-direction: column; gap: 3px; font-size: 11px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; min-width: 0; }
+.axes label b { color: var(--ink); font-weight: 650; }
+select, input[type="search"] { font: 14px var(--font); color: var(--ink); background: var(--chip); border: 1px solid transparent; border-radius: 8px; padding: 7px 10px; min-width: 0; width: 100%; text-transform: none; letter-spacing: 0; }
+.axes .swap { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 8px; height: 36px; padding: 0 12px; font: 600 13px var(--font); cursor: pointer; white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; padding: 8px 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid transparent; background: var(--chip); color: var(--ink-2); border-radius: 999px; padding: 6px 12px 6px 10px; font: 500 13px/1 var(--font); cursor: pointer; user-select: none; }
+.chip[aria-pressed="true"] { background: var(--chip-on); color: var(--ink); border-color: var(--line); }
+.chip[aria-pressed="false"] svg { opacity: .35; }
+.chip .n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.filters select { width: auto; }
+.filters input[type="search"] { width: 240px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.stage { position: relative; height: min(74vh, 760px); min-height: 520px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); touch-action: pan-y; }
+@media (max-width: 640px) { .stage { height: 600px; min-height: 0; } }
+.stage > svg, .stage > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage > canvas { touch-action: none; cursor: grab; }
+.stage > canvas.dragging { cursor: grabbing; }
+.stage [hidden] { display: none !important; }
+.stage > svg text { font-family: var(--font); }
+.zoombar { position: absolute; right: 12px; top: 12px; display: flex; gap: 4px; z-index: 3; }
+.zoombar button { min-width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 15px/1 var(--font); cursor: pointer; padding: 0 9px; }
+.zoombar button.txt { font-size: 12px; }
+.zoombar button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.hint { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); background: var(--ink); color: var(--bg); font-size: 12px; padding: 6px 10px; border-radius: 6px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 4; }
+.hint.on { opacity: .92; }
+
+.under { display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; align-items: flex-start; padding: 10px 0 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 12.5px; color: var(--ink-2); }
+.legend .ttl { color: var(--ink-3); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+.legend button { all: unset; display: inline-flex; gap: 6px; align-items: center; cursor: pointer; border-radius: 4px; padding: 1px 3px; }
+.legend button[aria-pressed="true"] { background: var(--chip); color: var(--ink); }
+.legend button.dim { opacity: .4; }
+.legend .ramp { width: 160px; height: 10px; border-radius: 3px; }
+.legend .n { color: var(--ink-3); }
+.stats { font-size: 12.5px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.stats b { color: var(--ink); }
+.howto { font-size: 12.5px; color: var(--ink-3); padding: 6px 0 0; margin: 0; }
+.explain { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 28px; padding: 14px 0 0; }
+.explain div { font-size: 13px; color: var(--ink-2); }
+.explain b { color: var(--ink); display: block; font-size: 13.5px; }
+.explain .axis { font-size: 10.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+
+.badge { display: inline-block; font-size: 10.5px; font-weight: 600; letter-spacing: .03em; padding: 1px 6px; border-radius: 4px; background: var(--chip); color: var(--ink-2); white-space: nowrap; vertical-align: 1px; }
+
+.card { position: absolute; z-index: 5; width: 350px; max-width: calc(100% - 20px); background: var(--card); border-radius: 12px; box-shadow: var(--shadow); padding: 14px 16px 12px; font-size: 13px; display: none; }
+.card.on { display: block; }
+.card .head { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 12px; }
+.card .head .aw { color: var(--ink-3); }
+.card .close { margin-left: auto; border: 0; background: none; color: var(--ink-3); font-size: 20px; line-height: 1; cursor: pointer; padding: 0 2px; display: none; }
+.card.pinned .close { display: block; }
+.card h3 { margin: 6px 0 2px; font-size: 16.5px; line-height: 1.25; letter-spacing: -.01em; }
+.card .dept { color: var(--ink-3); font-size: 12px; }
+.card .dl { display: grid; grid-template-columns: 1fr 76px 56px; gap: 3px 8px; align-items: center; margin: 10px 0 8px; font-variant-numeric: tabular-nums; }
+.card .dl .k { color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .dl .k.on { color: var(--ink); font-weight: 650; }
+.card .dl .v { text-align: right; color: var(--ink); white-space: nowrap; }
+.card .dl .bar { height: 6px; border-radius: 3px; background: var(--chip); position: relative; overflow: hidden; }
+.card .dl .bar i { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--ink-2); border-radius: 1px; }
+.card .dl .bar.on i { background: var(--ink); width: 3px; }
+.card .sec { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; border-top: 1px solid var(--line); padding-top: 7px; margin-top: 4px; }
+.card .jobs { margin: 4px 0 8px; color: var(--ink-2); font-size: 12.5px; }
+.card .link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
+.card .note { color: var(--ink-3); font-size: 11.5px; margin-top: 6px; }
+@media (max-width: 640px) {
+  .card { position: fixed; left: 8px !important; right: 8px; bottom: 8px; top: auto !important; width: auto; max-width: none; max-height: 62vh; overflow: auto; }
+}
+
+section { padding: 34px 0 4px; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 6px; }
+.sub { color: var(--ink-2); max-width: 74ch; margin: 0 0 12px; }
+.dimgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.dim { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13px; color: var(--ink-2); background: var(--card); }
+.dim h3 { margin: 0 0 4px; font-size: 14.5px; color: var(--ink); display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.dim p { margin: 4px 0; }
+.dim .rng { font-size: 12px; color: var(--ink-3); border-top: 1px solid var(--grid-2); margin-top: 8px; padding-top: 6px; }
+.dim .rng b { color: var(--ink-2); font-weight: 600; }
+.dim button { all: unset; cursor: pointer; color: var(--accent); font-weight: 600; font-size: 12px; }
+
+.tablewrap { overflow: auto; max-height: 70vh; border-top: 1px solid var(--line); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 240px; position: sticky; left: 0; background: var(--bg); }
+th { font-size: 11.5px; color: var(--ink-3); font-weight: 600; position: sticky; top: 0; background: var(--bg); z-index: 1; vertical-align: bottom; }
+th:first-child { z-index: 2; }
+th button { all: unset; cursor: pointer; }
+th button[aria-sort="ascending"]::after { content: " ↑"; color: var(--ink); }
+th button[aria-sort="descending"]::after { content: " ↓"; color: var(--ink); }
+tbody tr { cursor: pointer; }
+tbody tr:hover td { background: var(--chip); }
+td .lv { color: var(--ink-3); font-size: 11.5px; }
+.count { color: var(--ink-3); font-size: 13px; font-weight: 400; }
+.method p, .method li { color: var(--ink-2); max-width: 78ch; }
+code { font-size: 12.5px; background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top"><a href="./">How cooked is your degree?</a><a href="explore.html" aria-current="page">Programme explorer</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
+  <header>
+    <div>
+      <h1>Imperial programme explorer</h1>
+      <p class="lede">All 265 Imperial programmes across 15 dimensions. Put any one, two or three of them on the axes and colour the marks by another. With one axis you see a distribution, with two a scatter, with three a rotatable 3D cloud.</p>
+    </div>
+    <p class="credit">This extends a recreation of <b>“How cooked is your job?” by @Ananth7e</b>, built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @Ananth7e or Imperial College London.</p>
+  </header>
+
+  <div class="presets" id="presets"><span class="lbl">Try:</span></div>
+
+  <div class="axes" role="group" aria-label="Choose dimensions">
+    <label><span><b>X</b> axis</span><select id="selX"></select></label>
+    <label><span><b>Y</b> axis</span><select id="selY"></select></label>
+    <label><span><b>Z</b> axis (3D)</span><select id="selZ"></select></label>
+    <label><span><b>Colour</b> by</span><select id="selC"></select></label>
+    <label><span><b>Colour map</b></span><select id="selP"></select></label>
+    <button class="swap" id="swap" type="button" title="Swap X and Y">⇄ Swap X/Y</button>
+  </div>
+  <div class="filters" role="group" aria-label="Filters">
+    <div class="chips" id="levelChips"></div>
+    <select id="field" aria-label="Field"></select>
+    <input id="search" type="search" placeholder="Search programmes, e.g. physics" aria-label="Search programmes" autocomplete="off">
+  </div>
+
+  <div class="stage" id="stage">
+    <svg id="svg" role="img" aria-labelledby="svgDesc"><desc id="svgDesc">Chart of Imperial College London programmes on the chosen dimensions. The same data is in the table further down the page.</desc></svg>
+    <canvas id="cv" hidden aria-label="3D scatter of Imperial programmes on the chosen dimensions. Drag to rotate. The same data is in the table further down the page." role="img"></canvas>
+    <div class="card" id="card" aria-live="polite"></div>
+    <div class="hint" id="hint"></div>
+    <div class="zoombar" id="zoombar">
+      <button id="spin" class="txt" aria-pressed="false" hidden>Spin</button>
+      <button id="drops" class="txt" aria-pressed="true" hidden>Drop lines</button>
+      <button id="zin" aria-label="Zoom in">+</button>
+      <button id="zout" aria-label="Zoom out">−</button>
+      <button id="zreset" class="txt">Reset</button>
+    </div>
+  </div>
+  <div class="under">
+    <div class="legend" id="legend"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <p class="howto" id="howto"></p>
+  <div class="explain" id="explain"></div>
+
+  <section id="dimensions">
+    <h2>The 15 dimensions</h2>
+    <p class="sub">The badge on each card says what a dimension rests on. <span class="badge">Data × job mix</span> means public data averaged over each programme's assumed graduate jobs. <span class="badge">Job mix</span> means it comes from those assumed jobs alone. <span class="badge">Rating</span> means a rule-based score. <span class="badge">Course finder</span> means it comes straight from Imperial's listing. The job mixes and ratings are judgement calls made with Claude. They are set out in <code>scripts/mapping.py</code>.</p>
+    <div class="dimgrid" id="dimgrid"></div>
+  </section>
+
+  <section id="table">
+    <h2>All programmes <span class="count" id="tableCount"></span></h2>
+    <div class="tablewrap"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div>
+  </section>
+
+  <section class="method">
+    <h2>Notes</h2>
+    <ul>
+      <li>Every “Data × job mix” value is a share-weighted average over the 5–10 jobs assumed for each programme. A programme moves if its mix changes. The mixes are guesses, not survey data.</li>
+      <li>UK figures come from the ONS Annual Survey of Hours and Earnings 2026 (provisional). They cover all ages across the UK, not Imperial graduates. AI applicability and hands-on share come from US data (Microsoft Research and O*NET), linked to UK jobs by hand.</li>
+      <li>I left out job-market growth on purpose. ONS's SOC 2020 coding issue makes 2021→2026 job-count changes by occupation unreliable. For example, the number of university lecturers appears to grow by 73% while teaching jobs overall shrink.</li>
+      <li>In the 3D view the axes are scaled to the same cube. Log-scaled dimensions (pay, pay upside, job-market size) stay logarithmic in every view. Category axes spread their marks inside each band.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><b>Credit.</b> The original concept is the chart “How cooked is your job?” by @Ananth7e. This explorer extends a Claude (Opus 5.5) recreation of it, made as a test. @Ananth7e has no connection to it.</p>
+    <p><b>Data.</b> AI applicability and physical-task weights: Tomlinson, Jaffe, Wang, Counts &amp; Suri, <i>Working with AI</i>, <a href="https://github.com/microsoft/working-with-ai">microsoft/working-with-ai</a> (CC BY 4.0), built on O*NET. Pay, job counts and gender mix: Office for National Statistics, ASHE 2026 provisional, Table 14.7a (Open Government Licence v3.0). Programmes, subjects and durations: imperial.ac.uk course finder, November 2026. Not affiliated with or endorsed by Imperial College London.</p>
+  </footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="data.js"></script>
+<script>
+(function () {
+  "use strict";
+  const D = window.COOKED, OCC = D.occupations;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // ------------------------------------------------------------------ dimensions
+  const pct = v => Math.round(v) + "%";
+  const k = v => "£" + Math.round(v / 1000) + "k";
+  const DIMS = [
+    { key: "ai", label: "How cooked", long: "How cooked (AI applicability)", basis: "Data × job mix", fmt: v => v.toFixed(2), tick: v => v.toFixed(2),
+      desc: "Microsoft Research's AI applicability score for each graduate job: how much of the job's work people already do successfully with an AI chatbot. 0 means none; the top job reaches 0.49. It does not measure job replacement.", src: "Microsoft Research, Working with AI (v1.1)" },
+    { key: "pay", label: "Typical pay", long: "Typical pay (UK median)", basis: "Data × job mix", log: true, fmt: v => "£" + Math.round(v).toLocaleString("en-GB"), tick: k,
+      desc: "Median gross annual pay of full-time UK employees in each graduate job. All ages, UK-wide.", src: "ONS ASHE 2026 provisional, Table 14.7a" },
+    { key: "upside", label: "Pay upside", long: "Pay upside (75th percentile)", basis: "Data × job mix", log: true, fmt: v => "£" + Math.round(v).toLocaleString("en-GB"), tick: k,
+      desc: "What the top quarter earns in those jobs: the 75th-percentile full-time salary. A rough guide to how far pay can climb.", src: "ONS ASHE 2026 provisional, Table 14.7a" },
+    { key: "market", label: "Job market size", long: "Job market size (UK jobs per destination)", basis: "Data × job mix", log: true, fmt: v => Math.round(v).toLocaleString("en-GB") + "k jobs", tick: v => Math.round(v) + "k",
+      desc: "How many UK employee jobs exist in the occupations graduates go into (thousands; share-weighted geometric mean). Big means plenty of employers. Small means a niche market.", src: "ONS ASHE 2026 provisional, job counts" },
+    { key: "women", label: "Women in those jobs", long: "Women in destination jobs", basis: "Data × job mix", fmt: pct, tick: pct,
+      desc: "Share of UK employee jobs in those occupations held by women. It describes the jobs, not the course's students.", src: "ONS ASHE 2026 provisional, job counts by sex" },
+    { key: "physical", label: "Hands-on work", long: "Hands-on (physical) share of the work", basis: "Data × job mix", fmt: pct, tick: pct,
+      desc: "Share of the jobs' O*NET work activities that are physical, such as lab benches, operating theatres and building sites. Physical work is largely out of a chatbot's reach.", src: "Microsoft Research physical-task weights on O*NET 29" },
+    { key: "breadth", label: "Career breadth", long: "Career breadth (effective number of job families)", basis: "Job mix", fmt: v => v.toFixed(1), tick: v => v.toFixed(1),
+      desc: "How many different career directions graduates spread across: the effective number of job families (exp of entropy). 1 means everyone does the same kind of job; 7 means seven equally common directions.", src: "Assumed job mix, 16 job families" },
+    { key: "pivot", label: "Off-curriculum share", long: "Off-curriculum share (freedom to pivot)", basis: "Job mix", fmt: pct, tick: pct,
+      desc: "Share of graduates in jobs outside their subject's own field, for example physicists in software or finance. Teaching and academia always count as on-curriculum. High means the degree is a launch pad; low means it leads to one profession.", src: "Assumed job mix + Imperial's subject tags" },
+    { key: "city", label: "Finance & consulting pull", long: "Finance & consulting pull", basis: "Job mix", fmt: pct, tick: pct,
+      desc: "Share of graduates assumed to go into finance (quant, analyst, trading, accounting) or management consulting: the famous pull of the City.", src: "Assumed job mix" },
+    { key: "academia", label: "Academic track", long: "Academic track (lecturer jobs)", basis: "Job mix", fmt: pct, tick: pct,
+      desc: "Share of graduates assumed to become lecturers or academics. This is mainly a doctoral thing.", src: "Assumed job mix" },
+    { key: "applied", label: "Applied ↔ basic", long: "Applied ↔ basic (0 = basic, 100 = vocational)", basis: "Rating", fmt: v => Math.round(v) + "/100", tick: v => Math.round(v),
+      desc: "How utilitarian the programme is: 0 = curiosity-driven basic science (pure maths, theoretical physics), 100 = directly vocational (medicine, MBAs). Department base score adjusted by title words and level.", src: "Rule-based rating (scripts/mapping.py)" },
+    { key: "maths", label: "Maths intensity", long: "Maths intensity (0–100)", basis: "Rating", fmt: v => Math.round(v) + "/100", tick: v => Math.round(v),
+      desc: "How mathematical the curriculum is. Department base score adjusted by title words such as statistics, machine learning, computational or management.", src: "Rule-based rating (scripts/mapping.py)" },
+    { key: "years", label: "Length", long: "Length (years, full-time)", basis: "Course finder", fmt: v => (+v).toString() + (v === 1 ? " year" : " years"), tick: v => v + "y",
+      desc: "Shortest full-time length listed. Doctoral routes use typical lengths: PhD 3.5, CDT 4, MD(Res) 2.", src: "Imperial course finder" },
+    { key: "field", label: "Field", long: "Field", basis: "Course finder", cat: true,
+      cats: [["Engineering", "--f-eng"], ["Science", "--f-sci"], ["Medicine", "--f-med"], ["Business", "--f-bus"], ["Communication", "--f-com"]],
+      desc: "Faculty: Engineering, Natural Sciences, Medicine, the Business School, or the Centre for Languages, Culture and Communication.", src: "Imperial course finder" },
+    { key: "level", label: "Level", long: "Level", basis: "Course finder", cat: true,
+      cats: [["UG", "--ug", "Undergraduate"], ["PGT", "--pgt", "Postgraduate taught"], ["PGR", "--pgr", "Doctoral"]],
+      desc: "Undergraduate, postgraduate taught (MSc, MRes, MBA) or doctoral (PhD, CDT, DTP, MD(Res)).", src: "Imperial course finder" },
+  ];
+  const DIM = Object.fromEntries(DIMS.map(d => [d.key, d]));
+  const NUM = DIMS.filter(d => !d.cat);
+  const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross];
+  const SHAPE_SIZE = [72, 60, 70, 70, 64];
+  const LEVEL_NAME = { UG: "Undergraduate", PGT: "Postgraduate taught", PGR: "Doctoral" };
+  const LEVEL_SHORT = { UG: "UG", PGT: "PGT", PGR: "PhD" };
+
+  const P = D.programmes.map((p, i) => Object.assign({}, p, { i, ox: 0, oy: 0 }));
+  P.forEach(p => {
+    p.dims.level = p.level;
+    p.hay = (p.title + " " + p.dept + " " + p.faculty + " " + p.dims.field + " " + p.awards.join(" ") + " " + LEVEL_NAME[p.level] + " " + LEVEL_SHORT[p.level]).toLowerCase();
+  });
+  const BY_ID = new Map(); P.forEach(p => { BY_ID.set(p.id, p); (p.ids || []).forEach(id => BY_ID.set(id, p)); });
+  const val = (p, key) => p.dims[key];
+  // stable domains and percentiles over all programmes
+  const SORTED = {};
+  NUM.forEach(d => {
+    const vs = P.map(p => val(p, d.key)).filter(v => v != null).sort((a, b) => a - b);
+    SORTED[d.key] = vs;
+    let lo = vs[0], hi = vs[vs.length - 1];
+    if (d.log) { d.domain = [lo / Math.pow(hi / lo, 0.04), hi * Math.pow(hi / lo, 0.04)]; }
+    else { const pad = (hi - lo) * 0.04 || 1; d.domain = [Math.max(d.key === "ai" ? 0 : -Infinity, lo - pad), hi + pad]; }
+    d.median = d3.median(vs);
+  });
+  const pctRank = (key, v) => { const a = SORTED[key]; let lo = 0, hi = a.length; while (lo < hi) { const m = (lo + hi) >> 1; if (a[m] < v) lo = m + 1; else hi = m; } return lo / (a.length - 1 || 1); };
+
+  // ------------------------------------------------------------------ colour
+  let cssCache = {};
+  const css = name => cssCache[name] || (cssCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim());
+  // on dark surfaces the darkest end of each ramp is lifted so no mark disappears into the background
+  const dark = () => css("--bg").toLowerCase() === "#161615";
+  const span = (lo, hi, dlo, dhi) => t => dark() ? dlo + t * (dhi - dlo) : lo + t * (hi - lo);
+  const PALETTES = {
+    viridis: { name: "Viridis", f: t => d3.interpolateViridis(span(0.04, 0.9, 0.2, 1)(t)) },
+    cividis: { name: "Cividis (colour-blind safe)", f: t => d3.interpolateCividis(span(0.05, 0.95, 0.22, 1)(t)) },
+    plasma: { name: "Plasma", f: t => d3.interpolatePlasma(span(0.05, 0.9, 0.22, 0.98)(t)) },
+    reds: { name: "Reds (cooked)", f: t => d3.interpolateReds(span(0.28, 0.98, 0.25, 0.8)(t)) },
+    diverging: { name: "Blue–grey–red (around the median)", div: true },
+  };
+
+  const state = {
+    x: "ai", y: "pay", z: null, c: "field", pal: "viridis",
+    levels: new Set(["UG", "PGT", "PGR"]), field: "all", q: "", hl: null,
+    pinned: null, hover: null, sort: { k: "ai", dir: -1 },
+  };
+
+  function colourOf(p) {
+    if (!state.c) return css("--single");
+    const d = DIM[state.c], v = val(p, state.c);
+    if (d.cat) { const c = d.cats.find(c => c[0] === v); return c ? css(c[1]) : css("--single"); }
+    const t = numT(d, v);
+    if (PALETTES[state.pal].div) {
+      const m = numT(d, d.median);
+      return t < m ? d3.interpolateRgb(css("--div-lo"), css("--div-mid"))(t / (m || 1)) : d3.interpolateRgb(css("--div-mid"), css("--div-hi"))((t - m) / ((1 - m) || 1));
+    }
+    return PALETTES[state.pal].f(t);
+  }
+  function numT(d, v) {
+    const [a, b] = d.domain;
+    const t = d.log ? (Math.log(v) - Math.log(a)) / (Math.log(b) - Math.log(a)) : (v - a) / (b - a);
+    return Math.max(0, Math.min(1, t));
+  }
+  function shapeIndex(p) {
+    if (state.c && DIM[state.c].cat) return Math.max(0, DIM[state.c].cats.findIndex(c => c[0] === val(p, state.c)));
+    return ["UG", "PGT", "PGR"].indexOf(p.level);
+  }
+
+  // ------------------------------------------------------------------ controls
+  const selX = document.getElementById("selX"), selY = document.getElementById("selY"), selZ = document.getElementById("selZ");
+  const selC = document.getElementById("selC"), selP = document.getElementById("selP");
+  const opt = (v, t) => `<option value="${v}">${esc(t)}</option>`;
+  const dimOpts = DIMS.map(d => opt(d.key, d.label + (d.cat ? " (category)" : ""))).join("");
+  selX.innerHTML = dimOpts;
+  selY.innerHTML = opt("", "None: 1D distribution") + dimOpts;
+  selZ.innerHTML = opt("", "None: 2D") + dimOpts;
+  selC.innerHTML = opt("", "None") + dimOpts;
+  selP.innerHTML = Object.entries(PALETTES).map(([k2, p]) => opt(k2, p.name)).join("");
+  selX.onchange = () => { state.x = selX.value; normalise(); refresh(true); };
+  selY.onchange = () => { state.y = selY.value || null; if (!state.y) state.z = null; normalise(); refresh(true); };
+  selZ.onchange = () => { state.z = selZ.value || null; normalise(); refresh(true); };
+  selC.onchange = () => { state.c = selC.value || null; state.hl = null; refresh(false); };
+  selP.onchange = () => { state.pal = selP.value; refresh(false); };
+  document.getElementById("swap").onclick = () => { if (!state.y) return; [state.x, state.y] = [state.y, state.x]; refresh(true); };
+  function normalise() {
+    if (!state.y && state.z) { state.y = state.z; state.z = null; }
+    if (state.y === state.x) state.y = DIMS.find(d => d.key !== state.x && !d.cat).key;
+    if (state.z && (state.z === state.x || state.z === state.y)) state.z = null;
+  }
+  function syncControls() {
+    selX.value = state.x; selY.value = state.y || ""; selZ.value = state.z || ""; selC.value = state.c || ""; selP.value = state.pal;
+    selZ.disabled = !state.y;
+    selP.disabled = !state.c || DIM[state.c].cat;
+    document.getElementById("swap").disabled = !state.y;
+  }
+
+  const chipsEl = document.getElementById("levelChips");
+  const symIcon = (idx, colour) => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(SHAPES[idx], 46)()}" fill="${colour}"/></svg>`;
+  ["UG", "PGT", "PGR"].forEach((lv, i) => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.type = "button"; b.dataset.k = lv; b.setAttribute("aria-pressed", "true");
+    b.innerHTML = `${symIcon(i, `var(--${lv.toLowerCase()})`)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
+    b.onclick = () => {
+      if (state.levels.has(lv) && state.levels.size === 1) ["UG", "PGT", "PGR"].forEach(x => state.levels.add(x));
+      else if (state.levels.has(lv)) state.levels.delete(lv); else state.levels.add(lv);
+      chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", state.levels.has(c.dataset.k)));
+      refresh(true);
+    };
+    chipsEl.appendChild(b);
+  });
+  const fieldEl = document.getElementById("field");
+  fieldEl.innerHTML = opt("all", "All fields") + DIM.field.cats.map(c => opt(c[0], c[0])).join("");
+  fieldEl.onchange = () => { state.field = fieldEl.value; refresh(true); };
+  const searchEl = document.getElementById("search");
+  searchEl.oninput = () => { state.q = searchEl.value.trim().toLowerCase(); refresh(false); };
+  searchEl.onkeydown = e => { if (e.key === "Enter") { const m = visible().filter(matches); if (m.length) pin(m[0], true); } };
+
+  const inFilter = p => state.levels.has(p.level) && (state.field === "all" || p.dims.field === state.field);
+  const visible = () => P.filter(inFilter);
+  const matches = p => !state.q || state.q.split(/\s+/).every(t => p.hay.includes(t));
+  const emphasised = p => matches(p) && (!state.hl || val(p, state.c) === state.hl);
+
+  const PRESETS = [
+    ["Cooked × pay (the original)", { x: "ai", y: "pay", z: null, c: "level" }],
+    ["Freedom to pivot × pay", { x: "pivot", y: "pay", z: null, c: "field" }],
+    ["Applied ↔ basic × maths", { x: "applied", y: "maths", z: null, c: "field" }],
+    ["Career breadth by field", { x: "field", y: "breadth", z: null, c: "level" }],
+    ["Hands-on work × cooked", { x: "physical", y: "ai", z: null, c: "field" }],
+    ["Who feels the City's pull?", { x: "city", y: "upside", z: null, c: "field" }],
+    ["Niche or mass job market?", { x: "market", y: "pay", z: null, c: "pivot", pal: "cividis" }],
+    ["Pay distribution", { x: "pay", y: null, z: null, c: "field" }],
+    ["Gender mix of destination jobs", { x: "women", y: null, z: null, c: "field" }],
+    ["3D: cooked × pay × breadth", { x: "ai", y: "pay", z: "breadth", c: "field" }],
+    ["3D: applied × maths × cooked", { x: "applied", y: "maths", z: "ai", c: "pay", pal: "viridis" }],
+    ["3D: field × level × cooked", { x: "field", y: "ai", z: "level", c: "pay", pal: "plasma" }],
+  ];
+  const presetsEl = document.getElementById("presets");
+  PRESETS.forEach(([name, cfg]) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = name;
+    b.onclick = () => { Object.assign(state, { pal: state.pal }, cfg); state.hl = null; refresh(true); };
+    presetsEl.appendChild(b);
+  });
+
+  // ------------------------------------------------------------------ stage
+  const stage = document.getElementById("stage");
+  const svg = d3.select("#svg");
+  const cv = document.getElementById("cv");
+  const cardEl = document.getElementById("card");
+  const hintEl = document.getElementById("hint");
+  let W = 0, H = 0, markScale = 1, mode = "2d";
+  const modeOf = () => state.z ? "3d" : state.y ? "2d" : "1d";
+
+  // ---------- 1D / 2D (SVG)
+  const gGrid = svg.append("g"), gAx = svg.append("g"), gMed = svg.append("g"), gPts = svg.append("g"),
+        gLab = svg.append("g").style("pointer-events", "none"), gFocus = svg.append("g").style("pointer-events", "none");
+  const clipRect = svg.append("defs").append("clipPath").attr("id", "clip").append("rect");
+  [gGrid, gMed, gPts, gLab].forEach(g => g.attr("clip-path", "url(#clip)"));
+  let M = {}, sx = null, sy = null, T = d3.zoomIdentity, delaunay = null, visCache = [];
+
+  function axisScale(d, range) {
+    if (d.cat) {
+      const cats = d.cats.map(c => c[0]);
+      const s = d3.scalePoint().domain(cats).range(range).padding(0.5);
+      s.bandW = Math.abs(range[1] - range[0]) / cats.length;
+      return s;
+    }
+    return (d.log ? d3.scaleLog() : d3.scaleLinear()).domain(d.domain).range(range);
+  }
+  const zoomable = d => d && !d.cat;
+  const zoom = d3.zoom().scaleExtent([1, 14])
+    .filter(ev => {
+      if (ev.type === "wheel") return ev.ctrlKey || ev.metaKey;
+      if (ev.type.startsWith("touch")) return ev.touches && ev.touches.length > 1;
+      return !ev.button;
+    })
+    .on("zoom", ev => { T = ev.transform; draw2d(); });
+  svg.call(zoom);
+  let hintTimer = 0;
+  function hint(msg) { hintEl.textContent = msg; hintEl.classList.add("on"); clearTimeout(hintTimer); hintTimer = setTimeout(() => hintEl.classList.remove("on"), 1200); }
+  svg.on("wheel.hint", ev => { if (!(ev.ctrlKey || ev.metaKey)) hint("Hold ⌘ or Ctrl and scroll to zoom"); });
+
+  function layout2d() {
+    const narrow = W < 640;
+    const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
+    M = narrow ? { t: 36, r: 10, b: 54, l: dy ? 50 : 10 } : { t: 40, r: 20, b: 58, l: dy ? 70 : 20 };
+    sx = axisScale(dx, [M.l, W - M.r]);
+    sy = dy ? axisScale(dy, [H - M.b, M.t]) : null;
+    clipRect.attr("x", M.l - 6).attr("y", M.t - 6).attr("width", W - M.l - M.r + 12).attr("height", H - M.t - M.b + 12);
+    zoom.extent([[0, 0], [W, H]]).translateExtent([[0, 0], [W, H]]);
+    T = d3.zoomIdentity; svg.property("__zoom", d3.zoomIdentity);
+    swarm();
+  }
+  const zsx = () => zoomable(DIM[state.x]) ? T.rescaleX(sx) : sx;
+  const zsy = () => sy && zoomable(DIM[state.y]) ? T.rescaleY(sy) : sy;
+  const posX = (s, p) => s(val(p, state.x));
+  const posY = (s, p) => s ? s(val(p, state.y)) : (M.t + H - M.b) / 2;
+
+  // Force layout: strong pull along numeric axes, weak along category/1D axes, collision everywhere.
+  function swarm() {
+    const vis = visible();
+    P.forEach(p => { p.ox = 0; p.oy = 0; });
+    const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
+    const r = 5.2 * Math.sqrt(markScale);
+    const nodes = vis.map(p => {
+      const tx = posX(sx, p), ty = posY(sy, p);
+      return { p, tx, ty, x: tx + ((p.i * 0.618) % 1 - .5) * 2, y: ty + ((p.i * 0.382) % 1 - .5) * 2 };
+    });
+    const strongX = !dx.cat, strongY = dy ? !dy.cat : false;
+    const sim = d3.forceSimulation(nodes)
+      .force("x", d3.forceX(n => n.tx).strength(strongX ? 0.5 : 0.04))
+      .force("y", d3.forceY(n => n.ty).strength(strongY ? 0.5 : (dy ? 0.04 : 0.02)))
+      .force("c", d3.forceCollide(r).iterations(2)).stop();
+    const bx = dx.cat ? sx.bandW * 0.44 : Infinity, by = dy && dy.cat ? sy.bandW * 0.44 : (dy ? Infinity : (H - M.t - M.b) / 2 - 6);
+    for (let i = 0; i < 220; i++) {
+      sim.tick();
+      for (const n of nodes) {
+        if (n.x < n.tx - bx) n.x = n.tx - bx; else if (n.x > n.tx + bx) n.x = n.tx + bx;
+        if (n.y < n.ty - by) n.y = n.ty - by; else if (n.y > n.ty + by) n.y = n.ty + by;
+      }
+    }
+    nodes.forEach(n => { n.p.ox = n.x - n.tx; n.p.oy = n.y - n.ty; });
+  }
+
+  const shapePath = (p, s = 1) => d3.symbol(SHAPES[shapeIndex(p)], SHAPE_SIZE[shapeIndex(p)] * markScale * s)();
+
+  function draw2d() {
+    const X = zsx(), Y = zsy();
+    const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
+    const narrow = W < 640;
+    // grid + axes
+    gGrid.selectAll("*").remove(); gAx.selectAll("*").remove(); gMed.selectAll("*").remove();
+    const xt = dx.cat ? dx.cats.map(c => c[0]) : (dx.log ? logTicks(X, narrow ? 4 : 7) : X.ticks(narrow ? 5 : 9));
+    xt.forEach(v => {
+      const px = X(v);
+      if (px < M.l - 1 || px > W - M.r + 1) return;
+      gGrid.append("line").attr("x1", px).attr("x2", px).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--grid)");
+      gAx.append("text").attr("x", px).attr("y", H - M.b + 18).attr("text-anchor", "middle").attr("font-size", 11).attr("fill", "var(--ink-3)")
+        .text(dx.cat ? catLabel(dx, v, narrow) : dx.tick(v));
+    });
+    gAx.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", H - M.b).attr("y2", H - M.b).attr("stroke", "var(--ink)");
+    gAx.append("text").attr("x", W - M.r).attr("y", H - M.b + 40).attr("text-anchor", "end").attr("font-size", narrow ? 13 : 15).attr("font-weight", 700).attr("fill", "var(--ink)").text(dx.long + " →");
+    if (dy) {
+      const yt = dy.cat ? dy.cats.map(c => c[0]) : (dy.log ? logTicks(Y, narrow ? 5 : 8) : Y.ticks(narrow ? 5 : 8));
+      yt.forEach(v => {
+        const py = Y(v);
+        if (py < M.t - 1 || py > H - M.b + 1) return;
+        gGrid.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", py).attr("y2", py).attr("stroke", "var(--grid)");
+        gAx.append("text").attr("x", M.l - 8).attr("y", py + 4).attr("text-anchor", "end").attr("font-size", 11).attr("fill", "var(--ink-3)")
+          .text(dy.cat ? catLabel(dy, v, true) : dy.tick(v));
+      });
+      gAx.append("line").attr("x1", M.l).attr("x2", M.l).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--ink)");
+      gAx.append("text").attr("x", M.l).attr("y", M.t - 16).attr("font-size", narrow ? 13 : 15).attr("font-weight", 700).attr("fill", "var(--ink)").text("↑ " + dy.long);
+    }
+    // medians of all programmes as quiet reference lines
+    if (!dx.cat) { const m = X(dx.median); if (m > M.l && m < W - M.r) gMed.append("line").attr("x1", m).attr("x2", m).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--grid-2)").attr("stroke-dasharray", "4 4"); }
+    if (dy && !dy.cat) { const m = Y(dy.median); if (m > M.t && m < H - M.b) gMed.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", m).attr("y2", m).attr("stroke", "var(--grid-2)").attr("stroke-dasharray", "4 4"); }
+    // per-category medians when one axis is a category and the other numeric
+    const vis = visible();
+    if (dx.cat && dy && !dy.cat) groupMedians(vis, dx, dy, X, Y, "x");
+    if (dy && dy.cat && !dx.cat) groupMedians(vis, dy, dx, Y, X, "y");
+    if (!dy && !dx.cat) { // 1D: quartile band
+      const vs = vis.map(p => val(p, state.x)).sort((a, b) => a - b);
+      if (vs.length > 3) {
+        const q1 = X(d3.quantile(vs, .25)), q3 = X(d3.quantile(vs, .75)), md = X(d3.quantile(vs, .5));
+        const cy = (M.t + H - M.b) / 2;
+        gMed.append("rect").attr("x", q1).attr("width", Math.max(0, q3 - q1)).attr("y", M.t + 6).attr("height", H - M.t - M.b - 12).attr("fill", "var(--grid)").attr("rx", 6);
+        gMed.append("line").attr("x1", md).attr("x2", md).attr("y1", M.t + 6).attr("y2", H - M.b - 6).attr("stroke", "var(--ink-3)").attr("stroke-dasharray", "3 3");
+        gMed.append("text").attr("x", md + 5).attr("y", M.t + 18).attr("font-size", 11).attr("fill", "var(--ink-3)").text("median " + dx.fmt(d3.quantile(vs, .5)) + " · shaded: middle half");
+      }
+    }
+    // marks
+    vis.forEach(p => { p.sx = posX(X, p) + p.ox; p.sy = posY(Y, p) + p.oy; });
+    gPts.selectAll("path.pt").data(vis, d => d.id).join(enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)").attr("stroke-width", 1.5))
+      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d))
+      .attr("transform", d => `translate(${d.sx},${d.sy})`)
+      .attr("opacity", d => emphasised(d) ? 1 : 0.13);
+    visCache = vis;
+    delaunay = d3.Delaunay.from(vis, d => d.sx, d => d.sy);
+    drawFocus2d();
+    scheduleLabels();
+  }
+  function catLabel(d, v, short) { const c = d.cats.find(c => c[0] === v); return d.key === "level" ? (short ? LEVEL_SHORT[v] : c[2]) : v; }
+  function logTicks(s, n) {
+    const [a, b] = s.domain(); const cands = [1, 2, 3, 5, 7.5].flatMap(m => [1, 10, 100, 1e3, 1e4, 1e5, 1e6].map(e => m * e)).sort((x, y) => x - y)
+      .concat([30000, 35000, 40000, 45000, 50000, 55000, 60000, 65000, 70000, 80000, 90000, 110000, 120000, 150000, 25000, 15000, 20, 30, 40, 50, 60, 80, 150, 200, 250, 300, 400])
+      .filter((v, i, arr) => v >= a && v <= b && arr.indexOf(v) === i).sort((x, y) => x - y);
+    const out = []; let last = -Infinity; const minGap = Math.abs(s.range()[1] - s.range()[0]) / (n + 1);
+    for (const v of cands) { const px = s(v); if (Math.abs(px - last) >= minGap) { out.push(v); last = px; } }
+    return out;
+  }
+  function groupMedians(vis, cd, nd, CS, NS, catAxis) {
+    for (const [cat] of cd.cats) {
+      const vs = vis.filter(p => val(p, cd.key) === cat).map(p => val(p, nd.key)).sort((a, b) => a - b);
+      if (!vs.length) continue;
+      const c = CS(cat), w = CS.bandW * 0.46, m = NS(d3.quantile(vs, .5)), q1 = NS(d3.quantile(vs, .25)), q3 = NS(d3.quantile(vs, .75));
+      if (catAxis === "x") {
+        gMed.append("rect").attr("x", c - w).attr("width", 2 * w).attr("y", Math.min(q1, q3)).attr("height", Math.abs(q3 - q1)).attr("fill", "var(--grid)").attr("rx", 4);
+        gMed.append("line").attr("x1", c - w).attr("x2", c + w).attr("y1", m).attr("y2", m).attr("stroke", "var(--ink-2)").attr("stroke-width", 1.5);
+        gMed.append("text").attr("x", c + w).attr("y", m - 4).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("median " + nd.fmt(d3.quantile(vs, .5)) + " · n=" + vs.length);
+      } else {
+        gMed.append("rect").attr("y", c - w).attr("height", 2 * w).attr("x", Math.min(q1, q3)).attr("width", Math.abs(q3 - q1)).attr("fill", "var(--grid)").attr("rx", 4);
+        gMed.append("line").attr("y1", c - w).attr("y2", c + w).attr("x1", m).attr("x2", m).attr("stroke", "var(--ink-2)").attr("stroke-width", 1.5);
+        gMed.append("text").attr("x", m + 4).attr("y", c - w + 11).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("median " + nd.fmt(d3.quantile(vs, .5)) + " · n=" + vs.length);
+      }
+    }
+  }
+
+  // labels: greedy, collision-aware
+  const ctx2 = document.createElement("canvas").getContext("2d");
+  const textW = (s, f) => { ctx2.font = f; return ctx2.measureText(s).width; };
+  let labRAF = 0;
+  const scheduleLabels = () => { cancelAnimationFrame(labRAF); labRAF = requestAnimationFrame(placeLabels); };
+  const shorten = (s, n) => s.length <= n ? s : s.slice(0, n - 1).replace(/[ ,(:–-]+\S*$/, "") + "…";
+  function placeLabels() {
+    if (mode === "3d") { gLab.selectAll("*").remove(); return; }
+    const L = { l: M.l + 2, r: W - M.r - 2, t: M.t + 2, b: H - M.b - 2 };
+    const shown = visCache.filter(p => p.sx >= L.l && p.sx <= L.r && p.sy >= L.t && p.sy <= L.b);
+    const blockers = (state.q || state.hl) ? shown.filter(emphasised) : shown;
+    const boxes = [];
+    gMed.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x, y: b.y, w: b.width, h: b.height }); });
+    const hit = b => boxes.some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
+    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
+    const font = "500 11px " + getComputedStyle(document.body).fontFamily;
+    const focus = new Set([state.pinned && state.pinned.id, state.hover && state.hover.id].filter(Boolean));
+    const maxC = T.k >= 2.5 ? 60 : (W < 640 ? 20 : 28);
+    const R2 = 30 * 30;
+    shown.forEach(p => { let n = 0; for (const o of shown) { const a = o.sx - p.sx, b = o.sy - p.sy; if (a * a + b * b < R2) n++; } p.crowd = n; });
+    const order = shown.filter(p => focus.has(p.id) || emphasised(p))
+      .sort((a, b) => (focus.has(b.id) - focus.has(a.id)) || (a.crowd - b.crowd) || (a.level < b.level ? -1 : 1));
+    const out = [];
+    for (const p of order) {
+      const text = focus.has(p.id) ? p.title : shorten(p.title, maxC);
+      const w = textW(text, font), h = 13;
+      const cands = [[p.sx + 8, p.sy - h / 2, "start"], [p.sx - 8 - w, p.sy - h / 2, "end"], [p.sx - w / 2, p.sy - 8 - h, "middle"], [p.sx - w / 2, p.sy + 7, "middle"]];
+      for (const [x, y, a] of cands) {
+        const b = { x, y, w, h };
+        if (x < L.l || x + w > L.r || y < L.t || y + h > L.b || hit(b) || (!focus.has(p.id) && ptHit(b, p))) continue;
+        boxes.push(b);
+        out.push({ id: p.id, text, a, tx: a === "start" ? x : a === "end" ? x + w : x + w / 2, ty: y + h - 3, f: focus.has(p.id) });
+        break;
+      }
+    }
+    gLab.selectAll("text").data(out, d => d.id).join("text")
+      .attr("x", d => d.tx).attr("y", d => d.ty).attr("text-anchor", d => d.a).text(d => d.text)
+      .attr("font-size", 11).attr("font-weight", 500).attr("fill", d => d.f ? "var(--ink)" : "var(--ink-2)")
+      .attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).attr("stroke-linejoin", "round");
+  }
+
+  function drawFocus2d() {
+    const items = [state.pinned, state.hover].filter((p, i, a) => p && a.indexOf(p) === i && inFilter(p));
+    gFocus.selectAll("g").data(mode === "3d" ? [] : items, d => d.id).join(enter => {
+      const g = enter.append("g");
+      g.append("circle").attr("r", 11).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
+      g.append("path").attr("stroke", "var(--surface)").attr("stroke-width", 2);
+      return g;
+    }).attr("transform", d => `translate(${d.sx},${d.sy})`)
+      .select("path").attr("d", d => shapePath(d, 1.7)).attr("fill", d => colourOf(d));
+  }
+
+  // ---------- 3D (canvas)
+  const ctx = cv.getContext("2d");
+  const view = { yaw: -0.65, pitch: 0.38, zoom: 1, spin: false, drops: true };
+  let proj = [], raf3 = 0;
+  const DIST = 4.2;
+  function norm3(p, key) {
+    const d = DIM[key];
+    if (d.cat) {
+      const n = d.cats.length, i = d.cats.findIndex(c => c[0] === val(p, key));
+      const jit = ((p.i * (key === state.x ? 0.618 : key === state.y ? 0.382 : 0.271)) % 1 - .5) * (1.25 / n);
+      return -1 + (2 * i + 1) / n + jit;
+    }
+    return numT(d, val(p, key)) * 2 - 1;
+  }
+  function project(x, y, z) {
+    const cy = Math.cos(view.yaw), sy_ = Math.sin(view.yaw), cp = Math.cos(view.pitch), sp = Math.sin(view.pitch);
+    const X1 = x * cy - z * sy_, Z1 = x * sy_ + z * cy;
+    const Y2 = y * cp - Z1 * sp, Z2 = y * sp + Z1 * cp;
+    const s = DIST / (DIST - Z2);
+    const R = Math.min(W * 0.9, H) * (W < 640 ? 0.32 : 0.26) * view.zoom;
+    return { x: W / 2 + X1 * s * R, y: H / 2 - 14 - Y2 * s * R, z: Z2, s };
+  }
+  function ticks3(key) {
+    const d = DIM[key];
+    if (d.cat) return d.cats.map((c, i) => ({ t: -1 + (2 * i + 1) / d.cats.length, label: key === "level" ? LEVEL_SHORT[c[0]] : c[0] }));
+    const s = (d.log ? d3.scaleLog() : d3.scaleLinear()).domain(d.domain);
+    const vs = d.log ? logTicks(s.range([0, 260]), 4) : s.ticks(5);
+    return vs.map(v => ({ t: numT(d, v) * 2 - 1, label: d.tick(v) }));
+  }
+  function draw3d() {
+    raf3 = 0;
+    const dpr = window.devicePixelRatio || 1;
+    if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    const fam = getComputedStyle(document.body).fontFamily;
+    const ink = css("--ink"), ink2 = css("--ink-2"), ink3 = css("--ink-3"), grid = css("--grid"), grid2 = css("--grid-2"), surf = css("--surface");
+    // which walls are at the back
+    const xBack = project(1, 0, 0).z < project(-1, 0, 0).z ? 1 : -1;
+    const zBack = project(0, 0, 1).z < project(0, 0, -1).z ? 1 : -1;
+    const line = (a, b, col, w = 1) => { const p = project(...a), q = project(...b); ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); };
+    const tx = ticks3(state.x), ty = ticks3(state.y), tz = ticks3(state.z);
+    // floor (y = -1) and the two back walls with grid lines
+    tx.forEach(t => { line([t.t, -1, -1], [t.t, -1, 1], grid); line([t.t, -1, zBack], [t.t, 1, zBack], grid); });
+    tz.forEach(t => { line([-1, -1, t.t], [1, -1, t.t], grid); line([xBack, -1, t.t], [xBack, 1, t.t], grid); });
+    ty.forEach(t => { line([-1, t.t, zBack], [1, t.t, zBack], grid); line([xBack, t.t, -1], [xBack, t.t, 1], grid); });
+    // box edges
+    const E = [[[-1, -1, -1], [1, -1, -1]], [[-1, -1, 1], [1, -1, 1]], [[-1, -1, -1], [-1, -1, 1]], [[1, -1, -1], [1, -1, 1]],
+               [[xBack, -1, zBack], [xBack, 1, zBack]], [[xBack, 1, -1], [xBack, 1, 1]], [[-1, 1, zBack], [1, 1, zBack]],
+               [[xBack, -1, -zBack], [xBack, 1, -zBack]], [[-xBack, -1, zBack], [-xBack, 1, zBack]]];
+    E.forEach(([a, b]) => line(a, b, grid2, 1));
+    // axis tick labels on the front floor edges and a back vertical edge
+    ctx.font = `11px ${fam}`; ctx.fillStyle = ink3; ctx.lineWidth = 3; ctx.strokeStyle = surf; ctx.lineJoin = "round";
+    const label = (pt, text, align = "center", col = ink3, font = `11px ${fam}`) => {
+      ctx.font = font; ctx.textAlign = "left"; ctx.fillStyle = col;
+      const w = ctx.measureText(text).width;
+      let x = align === "center" ? pt.x - w / 2 : align === "right" ? pt.x - w : pt.x;
+      x = Math.max(4, Math.min(W - 4 - w, x));  // keep every label inside the frame
+      ctx.strokeText(text, x, pt.y); ctx.fillText(text, x, pt.y);
+    };
+    const zFront = -zBack, xFront = -xBack;
+    const off = (p, dx, dy) => ({ x: p.x + dx, y: p.y + dy });
+    tx.forEach(t => label(off(project(t.t, -1, zFront * 1.12), 0, 12), t.label));
+    tz.forEach(t => label(off(project(xFront * 1.12, -1, t.t), 0, 12), t.label));
+    const yEdge = project(xBack, 0, zFront);
+    const yAlign = yEdge.x < W / 2 ? "right" : "left";
+    ty.forEach(t => { const p = project(xBack, t.t, zFront); label(off(p, yAlign === "right" ? -8 : 8, 4), t.label, yAlign); });
+    const bold = `700 13px ${fam}`;
+    label(off(project(0, -1, zFront * 1.38), 0, 16), DIM[state.x].label + " (X)", "center", ink, bold);
+    label(off(project(xFront * 1.38, -1, 0), 0, 16), DIM[state.z].label + " (Z)", "center", ink, bold);
+    const yTop = project(xBack, 1.12, zFront);
+    label(off(yTop, 0, -6), DIM[state.y].label + " (Y)", "center", ink, bold);
+    // points, far to near
+    const vis = visible();
+    proj = vis.map(p => {
+      const x = norm3(p, state.x), y = norm3(p, state.y), z = norm3(p, state.z);
+      const q = project(x, y, z);
+      return { p, x, y, z, sx: q.x, sy: q.y, depth: q.z, s: q.s };
+    }).sort((a, b) => a.depth - b.depth);
+    if (view.drops) {
+      ctx.globalAlpha = 0.28; ctx.lineWidth = 1;
+      for (const o of proj) { if (!emphasised(o.p)) continue; const f = project(o.x, -1, o.z); ctx.strokeStyle = colourOf(o.p); ctx.beginPath(); ctx.moveTo(o.sx, o.sy); ctx.lineTo(f.x, f.y); ctx.stroke(); }
+      ctx.globalAlpha = 1;
+    }
+    const focus = new Set([state.pinned, state.hover].filter(Boolean));
+    for (const o of proj) {
+      const em = emphasised(o.p);
+      ctx.globalAlpha = em ? 1 : 0.12;
+      const size = SHAPE_SIZE[shapeIndex(o.p)] * markScale * o.s * o.s * (focus.has(o.p) ? 1.8 : 1);
+      ctx.save(); ctx.translate(o.sx, o.sy);
+      const path = new Path2D(d3.symbol(SHAPES[shapeIndex(o.p)], size)());
+      ctx.fillStyle = colourOf(o.p); ctx.fill(path);
+      ctx.lineWidth = 1.3; ctx.strokeStyle = surf; ctx.stroke(path);
+      if (focus.has(o.p)) { ctx.beginPath(); ctx.arc(0, 0, 11 * o.s, 0, Math.PI * 2); ctx.strokeStyle = ink; ctx.lineWidth = 1.5; ctx.stroke(); }
+      ctx.restore();
+    }
+    ctx.globalAlpha = 1;
+    // labels for focus and (a few) search matches
+    const labelled = proj.filter(o => focus.has(o.p) || ((state.q || state.hl) && emphasised(o.p))).slice(-24);
+    ctx.font = `500 11px ${fam}`; ctx.textAlign = "left";
+    for (const o of labelled) { ctx.lineWidth = 3; ctx.strokeStyle = surf; ctx.fillStyle = focus.has(o.p) ? ink : ink2; const t = focus.has(o.p) ? o.p.title : shorten(o.p.title, 30); ctx.strokeText(t, o.sx + 9, o.sy + 4); ctx.fillText(t, o.sx + 9, o.sy + 4); }
+    if (view.spin) { view.yaw += 0.004; req3(); }
+  }
+  const req3 = () => { if (!raf3) raf3 = requestAnimationFrame(draw3d); };
+  function nearest3(mx, my) {
+    let best = null, bd = Infinity;
+    for (let i = proj.length - 1; i >= 0; i--) {
+      const o = proj[i]; const d = Math.hypot(o.sx - mx, o.sy - my);
+      if (d < 9 * o.s && d < bd - 2) { best = o.p; bd = d; }
+    }
+    return best;
+  }
+  let drag = null;
+  cv.addEventListener("pointerdown", ev => { drag = { x: ev.clientX, y: ev.clientY, yaw: view.yaw, pitch: view.pitch, moved: false, id: ev.pointerId, ptrs: 1 }; cv.setPointerCapture(ev.pointerId); });
+  cv.addEventListener("pointermove", ev => {
+    const r = cv.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top;
+    if (drag && drag.id === ev.pointerId) {
+      const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+      if (Math.abs(dx) + Math.abs(dy) > 3) { drag.moved = true; cv.classList.add("dragging"); }
+      if (drag.moved) { view.yaw = drag.yaw + dx * 0.008; view.pitch = Math.max(-1.45, Math.min(1.45, drag.pitch + dy * 0.008)); req3(); }
+      return;
+    }
+    if (ev.pointerType === "touch") return;
+    const p = nearest3(mx, my);
+    if (p !== state.hover) { setHover(p); }
+  });
+  cv.addEventListener("pointerup", ev => {
+    cv.classList.remove("dragging");
+    if (drag && !drag.moved) {
+      const r = cv.getBoundingClientRect(); const p = nearest3(ev.clientX - r.left, ev.clientY - r.top);
+      if (p) pin(p); else unpin();
+    }
+    drag = null;
+  });
+  cv.addEventListener("pointerleave", () => { if (!drag) hoverLater(); });
+  cv.addEventListener("wheel", ev => {
+    if (!(ev.ctrlKey || ev.metaKey)) { hint("Hold ⌘ or Ctrl and scroll to zoom"); return; }
+    ev.preventDefault(); view.zoom = Math.max(0.5, Math.min(4, view.zoom * Math.exp(-ev.deltaY * 0.002))); req3();
+  }, { passive: false });
+
+  // ---------- shared hover / pin / card
+  let hoverOff = 0;
+  function setHover(p) {
+    clearTimeout(hoverOff); hoverOff = 0;
+    if (p === state.hover) return;
+    state.hover = p;
+    (mode === "3d" ? cv : svg.node()).style.cursor = p ? "pointer" : null;
+    if (mode === "3d") req3(); else { drawFocus2d(); scheduleLabels(); }
+    showCard();
+  }
+  const hoverLater = () => { if (state.hover && !hoverOff) hoverOff = setTimeout(() => { hoverOff = 0; setHover(null); }, 260); };
+  svg.on("pointermove", ev => {
+    if (ev.pointerType === "touch" || !delaunay) return;
+    const [mx, my] = d3.pointer(ev); const i = delaunay.find(mx, my); const p = visCache[i];
+    if (p && Math.hypot(p.sx - mx, p.sy - my) <= 22) setHover(p); else hoverLater();
+  });
+  svg.on("pointerleave", ev => { if (!cardEl.contains(ev.relatedTarget)) hoverLater(); });
+  svg.on("click", ev => {
+    if (!delaunay) return;
+    const [mx, my] = d3.pointer(ev); const i = delaunay.find(mx, my); const p = visCache[i];
+    if (p && Math.hypot(p.sx - mx, p.sy - my) <= (ev.pointerType === "touch" ? 28 : 22)) pin(p); else unpin();
+  });
+  cardEl.addEventListener("pointerenter", () => { clearTimeout(hoverOff); hoverOff = 0; if (!state.pinned && state.hover) pin(state.hover); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") unpin(); });
+
+  function pin(p, scroll) {
+    if (!inFilter(p)) { ["UG", "PGT", "PGR"].forEach(x => state.levels.add(x)); state.field = "all"; fieldEl.value = "all"; chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true")); refresh(true); }
+    state.pinned = p; state.hover = null;
+    writeHash();
+    if (scroll) stage.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (mode === "3d") req3(); else { drawFocus2d(); scheduleLabels(); }
+    showCard();
+  }
+  function unpin() {
+    if (!state.pinned) return;
+    state.pinned = null; writeHash();
+    if (mode === "3d") req3(); else { drawFocus2d(); scheduleLabels(); }
+    showCard();
+  }
+  function screenPos(p) {
+    if (mode === "3d") { const o = proj.find(o => o.p === p); return o ? [o.sx, o.sy] : [W / 2, H / 2]; }
+    return [p.sx, p.sy];
+  }
+  function cardHTML(p) {
+    const axes = [state.x, state.y, state.z, state.c].filter(Boolean);
+    const order = NUM.slice().sort((a, b) => (axes.includes(b.key) - axes.includes(a.key)));
+    const top = p.mix.slice(0, 4).map(([k2, w]) => `${esc(OCC[k2].label)} ${Math.round(w * 100)}%`).join(" · ");
+    return `<div class="head">${symIcon(shapeIndex(p), colourOf(p))}<span>${LEVEL_NAME[p.level]}</span><span class="aw">${esc(p.awards.join(" · "))}</span><button class="close" aria-label="Unpin">×</button></div>
+      <h3>${esc(p.title)}</h3>
+      <div class="dept">${esc(p.dept)} · ${esc(p.dims.field)}</div>
+      <div class="dl">${order.map(d => { const v = val(p, d.key); const on = axes.includes(d.key); const r = pctRank(d.key, v);
+        return `<span class="k${on ? " on" : ""}" title="${esc(d.long)}">${esc(d.label)}</span><span class="v">${d.fmt(v)}</span><span class="bar${on ? " on" : ""}" title="higher than ${Math.round(r * 100)}% of programmes"><i style="left:calc(${(r * 100).toFixed(1)}% - 1px)"></i></span>`; }).join("")}</div>
+      <div class="sec"><span>Top graduate jobs (assumed)</span><span>bar = rank among 265</span></div>
+      <div class="jobs">${top}</div>
+      <a class="link" href="${esc(p.url)}" target="_blank" rel="noopener">${p.level === "PGR" ? "Doctoral study page" : "Course page"} on imperial.ac.uk ↗</a>
+      ${state.pinned === p ? "" : `<div class="note">Click to pin</div>`}`;
+  }
+  function showCard() {
+    const p = state.pinned || state.hover;
+    if (!p || !inFilter(p)) { cardEl.classList.remove("on", "pinned"); cardEl.innerHTML = ""; return; }
+    cardEl.innerHTML = cardHTML(p);
+    cardEl.classList.add("on"); cardEl.classList.toggle("pinned", state.pinned === p);
+    const cb = cardEl.querySelector(".close"); if (cb) cb.onclick = e => { e.stopPropagation(); unpin(); };
+    if (W < 640) return;
+    const [x, y] = screenPos(p);
+    const cw = cardEl.offsetWidth, ch = cardEl.offsetHeight;
+    let left = x + 18; if (left + cw > W - 8) left = x - 18 - cw; if (left < 8) left = 8;
+    let top = y - 40; if (top + ch > H - 8) top = H - 8 - ch; if (top < 8) top = 8;
+    cardEl.style.left = left + "px"; cardEl.style.top = top + "px";
+  }
+
+  // zoom buttons work for whichever view is active
+  document.getElementById("zin").onclick = () => mode === "3d" ? (view.zoom = Math.min(4, view.zoom * 1.25), req3()) : svg.transition().duration(250).call(zoom.scaleBy, 1.6);
+  document.getElementById("zout").onclick = () => mode === "3d" ? (view.zoom = Math.max(0.5, view.zoom / 1.25), req3()) : svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.6);
+  document.getElementById("zreset").onclick = () => { if (mode === "3d") { Object.assign(view, { yaw: -0.65, pitch: 0.38, zoom: 1 }); req3(); } else svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity); };
+  const spinBtn = document.getElementById("spin"), dropBtn = document.getElementById("drops");
+  spinBtn.onclick = () => { view.spin = !view.spin; spinBtn.setAttribute("aria-pressed", view.spin); req3(); };
+  dropBtn.onclick = () => { view.drops = !view.drops; dropBtn.setAttribute("aria-pressed", view.drops); req3(); };
+
+  // ------------------------------------------------------------------ legend, stats, explanations
+  function renderLegend() {
+    const el = document.getElementById("legend");
+    let html = "";
+    if (state.c) {
+      const d = DIM[state.c];
+      html += `<span class="ttl">Colour: ${esc(d.label)}</span>`;
+      if (d.cat) {
+        d.cats.forEach((c, i) => {
+          const n = visible().filter(p => val(p, d.key) === c[0]).length;
+          html += `<button type="button" data-cat="${esc(c[0])}" aria-pressed="${state.hl === c[0]}" class="${state.hl && state.hl !== c[0] ? "dim" : ""}">${symIcon(i, css(c[1]))}${esc(c[2] || c[0])} <span class="n">${n}</span></button>`;
+        });
+      } else {
+        const stops = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
+        html += `<span>${esc(d.tick(SORTED[d.key][0]))}</span><span class="ramp" style="background:linear-gradient(90deg,${stops.join(",")})"></span><span>${esc(d.tick(SORTED[d.key][SORTED[d.key].length - 1]))}</span>`;
+      }
+    }
+    if (!state.c || !DIM[state.c].cat) {
+      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + ["UG", "PGT", "PGR"].map((lv, i) => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(i, "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
+    }
+    el.innerHTML = html;
+    el.querySelectorAll("button[data-cat]").forEach(b => b.onclick = () => { state.hl = state.hl === b.dataset.cat ? null : b.dataset.cat; refresh(false); });
+  }
+  function pearson(xs, ys) { const n = xs.length; if (n < 3) return NaN; const mx = d3.mean(xs), my = d3.mean(ys); let a = 0, b = 0, c = 0; for (let i = 0; i < n; i++) { const u = xs[i] - mx, v = ys[i] - my; a += u * v; b += u * u; c += v * v; } return a / Math.sqrt(b * c); }
+  const ranks = a => { const idx = a.map((v, i) => [v, i]).sort((x, y) => x[0] - y[0]); const r = new Array(a.length); let i = 0; while (i < idx.length) { let j = i; while (j + 1 < idx.length && idx[j + 1][0] === idx[i][0]) j++; for (let t = i; t <= j; t++) r[idx[t][1]] = (i + j) / 2; i = j + 1; } return r; };
+  function renderStats() {
+    const el = document.getElementById("stats");
+    const vis = visible();
+    const pairs = [[state.x, state.y], [state.x, state.z], [state.y, state.z]].filter(([a, b]) => a && b && !DIM[a].cat && !DIM[b].cat);
+    const parts = [`<b>${vis.length}</b> programmes shown`];
+    pairs.forEach(([a, b]) => {
+      const tx = v => DIM[a].log ? Math.log(v) : v, ty = v => DIM[b].log ? Math.log(v) : v;
+      const xs = vis.map(p => tx(val(p, a))), ys = vis.map(p => ty(val(p, b)));
+      const rho = pearson(ranks(xs), ranks(ys));
+      if (!isNaN(rho)) parts.push(`${esc(DIM[a].label)} vs ${esc(DIM[b].label)}: Spearman ρ = <b>${rho.toFixed(2)}</b>`);
+    });
+    el.innerHTML = parts.join(" &nbsp;·&nbsp; ");
+  }
+  function renderExplain() {
+    const el = document.getElementById("explain");
+    const rows = [["X", state.x], ["Y", state.y], ["Z", state.z], ["Colour", state.c]].filter(r => r[1]);
+    el.innerHTML = rows.map(([ax, key]) => { const d = DIM[key]; return `<div><span class="axis">${ax}</span><b>${esc(d.long)} <span class="badge">${esc(d.basis)}</span></b>${esc(d.desc)}</div>`; }).join("");
+    document.getElementById("howto").textContent = mode === "3d"
+      ? "3D view: drag to rotate, ⌘/Ctrl + scroll or the buttons to zoom, Spin to turn it slowly. Faint lines drop each programme to the floor to show depth. Hover or tap a mark for its profile; click to pin."
+      : mode === "1d" ? "1D view: each mark is a programme, spread vertically so none overlap. Hover or tap for its full profile; click to pin. Set a Y axis for a scatter, then a Z axis for 3D."
+      : "Each mark is a programme. Hover or tap for its full profile; click to pin. Drag to pan; ⌘/Ctrl + scroll, pinch or the buttons to zoom. Dashed lines mark the median of all programmes. Add a Z axis for 3D.";
+  }
+
+  // ------------------------------------------------------------------ dimension cards + table
+  function renderDimCards() {
+    document.getElementById("dimgrid").innerHTML = DIMS.map(d => {
+      let rng = "";
+      if (!d.cat) {
+        const sorted = P.slice().sort((a, b) => val(a, d.key) - val(b, d.key));
+        const lo = sorted[0], hi = sorted[sorted.length - 1];
+        rng = `<div class="rng">Lowest: <b>${esc(lo.title)}</b> (${d.fmt(val(lo, d.key))})<br>Highest: <b>${esc(hi.title)}</b> (${d.fmt(val(hi, d.key))})<br>Median: ${d.fmt(d.median)}</div>`;
+      } else {
+        rng = `<div class="rng">${d.cats.map(c => `${esc(c[2] || c[0])} ${P.filter(p => val(p, d.key) === c[0]).length}`).join(" · ")}</div>`;
+      }
+      return `<div class="dim"><h3><span>${esc(d.label)}</span><span class="badge">${esc(d.basis)}</span></h3><p>${esc(d.desc)}</p><p style="font-size:12px;color:var(--ink-3)">Source: ${esc(d.src)}</p>${rng}
+        <button type="button" data-k="${d.key}" data-ax="x">Plot on X</button> · <button type="button" data-k="${d.key}" data-ax="y">on Y</button> · <button type="button" data-k="${d.key}" data-ax="c">Colour by</button></div>`;
+    }).join("");
+    document.querySelectorAll("#dimgrid button").forEach(b => b.onclick = () => {
+      const k2 = b.dataset.k, ax = b.dataset.ax;
+      if (ax === "c") state.c = k2; else state[ax] = k2;
+      normalise(); refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
+  const COLS = [{ key: "title", label: "Programme" }, { key: "level", label: "Level" }, { key: "field", label: "Field" }].concat(NUM.map(d => ({ key: d.key, label: d.label, d })));
+  document.getElementById("thead").innerHTML = COLS.map(c => `<th><button data-k="${c.key}" aria-sort="none">${esc(c.label)}</button></th>`).join("");
+  document.querySelectorAll("#thead button").forEach(b => b.onclick = () => {
+    const k2 = b.dataset.k; state.sort = { k: k2, dir: state.sort.k === k2 ? -state.sort.dir : (k2 === "title" || k2 === "level" || k2 === "field" ? 1 : -1) }; renderTable();
+  });
+  function renderTable() {
+    const { k: sk, dir } = state.sort;
+    const get = p => sk === "title" ? p.title : sk === "level" ? ["UG", "PGT", "PGR"].indexOf(p.level) : val(p, sk);
+    const rows = visible().filter(matches).sort((a, b) => { const va = get(a), vb = get(b); return (va < vb ? -1 : va > vb ? 1 : 0) * dir || a.title.localeCompare(b.title); });
+    document.querySelectorAll("#thead button").forEach(b => b.setAttribute("aria-sort", b.dataset.k === sk ? (dir > 0 ? "ascending" : "descending") : "none"));
+    document.getElementById("tableCount").textContent = `${rows.length} of ${P.length}`;
+    document.getElementById("tbody").innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}"><td><b>${esc(p.title)}</b> <span class="lv">${esc(p.awards.join(" · "))}</span></td><td>${LEVEL_SHORT[p.level]}</td><td>${esc(p.dims.field)}</td>${NUM.map(d => `<td>${d.fmt(val(p, d.key))}</td>`).join("")}</tr>`).join("");
+  }
+  document.getElementById("tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) pin(BY_ID.get(tr.dataset.id), true); });
+
+  // ------------------------------------------------------------------ URL state
+  function writeHash() {
+    const q = new URLSearchParams();
+    q.set("x", state.x); if (state.y) q.set("y", state.y); if (state.z) q.set("z", state.z);
+    q.set("c", state.c || "none"); if (state.c && !DIM[state.c].cat) q.set("pal", state.pal);
+    if (state.pinned) q.set("p", state.pinned.id);
+    history.replaceState(null, "", "#" + q.toString());
+  }
+  function readHash() {
+    const q = new URLSearchParams(location.hash.slice(1));
+    const ok = k2 => k2 && DIM[k2];
+    if (ok(q.get("x"))) state.x = q.get("x");
+    if (q.has("x")) { state.y = ok(q.get("y")) ? q.get("y") : null; state.z = ok(q.get("z")) ? q.get("z") : null; }
+    if (q.get("c") === "none") state.c = null; else if (ok(q.get("c"))) state.c = q.get("c");
+    if (PALETTES[q.get("pal")]) state.pal = q.get("pal");
+    normalise();
+    return q.get("p") ? BY_ID.get(q.get("p")) : null;
+  }
+
+  // ------------------------------------------------------------------ refresh
+  function refresh(relayout) {
+    cssCache = {};
+    mode = modeOf();
+    syncControls();
+    const is3 = mode === "3d";
+    svg.attr("hidden", is3 ? true : null); cv.hidden = !is3;
+    spinBtn.hidden = !is3; dropBtn.hidden = !is3;
+    if (state.pinned && !inFilter(state.pinned)) state.pinned = null;
+    if (is3) { gFocus.selectAll("*").remove(); req3(); }
+    else { if (relayout) layout2d(); draw2d(); }
+    renderLegend(); renderStats(); renderExplain(); renderTable(); showCard(); writeHash();
+  }
+  function resize() {
+    W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
+    refresh(true);
+  }
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => refresh(false));
+  let rT = 0;
+  new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
+  const pinnedFromHash = readHash();
+  renderDimCards();
+  W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
+  refresh(true);
+  if (pinnedFromHash) pin(pinnedFromHash);
+})();
+</script>
+</body>
+</html>
