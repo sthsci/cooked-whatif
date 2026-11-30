@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Exposure of Imperial Degrees</title>
 <meta name="description" content="Every Imperial College London undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work AI can already do and what those jobs pay in the UK. A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;900&family=Special+Elite&family=UnifrakturMaguntia&display=swap">
+<script src="assets/figure.js"></script>
 <style>
 :root {
   color-scheme: light;
@@ -75,7 +79,7 @@ input[type="search"] { width: 240px; max-width: 100%; }
 .chart { position: relative; height: min(76vh, 780px); min-height: 520px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); touch-action: pan-y; }
 @media (max-width: 640px) { .chart { height: 620px; min-height: 0; } }
 .chart > svg { display: block; width: 100%; height: 100%; }
-.chart > svg text { font-family: var(--font); }
+.chart > svg text { font-family: var(--fig-font, var(--font)); }
 .zoombar { position: absolute; right: 12px; top: 42px; display: flex; gap: 4px; }
 .card .head svg, td .lv svg, .chip svg { flex: none; }
 .zoombar button { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 16px/1 var(--font); cursor: pointer; }
@@ -137,13 +141,15 @@ td .meter i { position: absolute; inset: 0 auto 0 0; background: var(--ink-3); b
 
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="wrap">
-  <nav class="top"><a href="./" aria-current="page">AI exposure × pay</a><a href="explore.html">Programme explorer: 15 dimensions, PCA, 1D/2D/3D</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
+  <div class="masthead" id="masthead"></div>
+  <nav class="top" id="nav"><a href="./" aria-current="page">AI exposure × pay</a><a href="explore.html">Programme explorer: 15 dimensions, PCA, 1D/2D/3D</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
   <header>
     <div>
-      <h1>How exposed to AI is<br>your Imperial degree?</h1>
+      <h1>How exposed to AI is <br>your Imperial degree?</h1>
       <p class="lede">Every Imperial College London undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work generative AI can already do (→) and what those jobs pay in the UK (↑).</p>
     </div>
     <p class="credit">Original idea and chart: <b>“How cooked is your job?” by @Ananth7e</b>. This page is a recreation of that chart for Imperial programmes, built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @Ananth7e or Imperial College London.</p>
@@ -156,17 +162,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <label class="toggle"><input type="checkbox" id="refs"> Show jobs from the original chart</label>
   </div>
 
-  <div class="chart" id="chart">
+  <div class="chart" id="chart" data-fig="1">
     <svg id="svg" role="img" aria-labelledby="chartDesc"><desc id="chartDesc">Scatter plot of Imperial College London programmes. Horizontal axis: AI exposure (applicability) of typical graduate jobs, from less exposed on the left to more exposed on the right. Vertical axis: UK median pay of those jobs. The same data is in the table below the chart.</desc></svg>
     <div class="card" id="card" aria-live="polite"></div>
     <div class="hint" id="hint">Hold ⌘ or Ctrl and scroll to zoom</div>
     <div class="zoombar">
+      <button id="zexport" class="reset" title="Figure style and export">Style &amp; export</button>
       <button id="zin" aria-label="Zoom in">+</button>
       <button id="zout" aria-label="Zoom out">−</button>
       <button id="zreset" class="reset">Reset</button>
     </div>
   </div>
   <p class="howto">Each mark is a programme. Hover or tap one to see the jobs its graduates typically go into; click to pin it. Drag to pan; ⌘/Ctrl + scroll, pinch or the buttons to zoom.</p>
+
+  <details id="figpanel"></details>
+
+  <section class="archive" id="archive"></section>
 
   <section id="table">
     <h2>All programmes <span class="count" id="tableCount"></span></h2>
@@ -204,7 +215,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </section>
 
   <section id="comments">
-    <h2>Comments</h2>
+    <h2><span class="g-only">Letters to the Editor</span><span class="m-only">Comments</span></h2>
     <p>Spotted a programme in the wrong place, or a job mix that looks off? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post. Both pages share one thread.</p>
     <div class="giscus"></div>
   </section>
@@ -224,6 +235,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="data.js"></script>
+<script src="assets/art.js"></script>
 <script>
 (function () {
   "use strict";
@@ -246,7 +258,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const fmtPayFull = v => "£" + Math.round(v).toLocaleString("en-GB");
   const fmtAI = v => v.toFixed(2);
   const pctBelow = x => { let lo = 0, hi = AI_ALL.length; while (lo < hi) { const m = (lo + hi) >> 1; if (AI_ALL[m] < x) lo = m + 1; else hi = m; } return Math.round(100 * lo / AI_ALL.length); };
-  const symPath = (lv, scale = 1) => d3.symbol(LEVELS[lv].sym, LEVELS[lv].size * scale)();
+  const FK = window.FigureKit, ST = () => FK.style;
+  const symPath = (lv, scale = 1) => d3.symbol(LEVELS[lv].sym, LEVELS[lv].size * scale * ST().markScale * ST().markScale)();
+  const levelFill = lv => FK.mono() ? "var(--ink)" : `var(--${lv.toLowerCase()})`;
   const symIcon = lv => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(LEVELS[lv].sym, 46)()}" fill="var(--${lv.toLowerCase()})"/></svg>`;
 
   const state = { levels: new Set(["UG", "PGT", "MRES", "PGR"]), faculty: "all", query: "", refs: false, pinned: null, hover: null, sort: { k: "x", dir: -1 } };
@@ -341,6 +355,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
 
   function layout() {
+    const ar = FK.aspectRatio();
+    chartEl.style.height = ar ? Math.round(chartEl.clientWidth / ar) + "px" : "";
     W = chartEl.clientWidth; H = chartEl.clientHeight;
     const narrow = W < 640;
     M = narrow ? { t: 30, r: 8, b: 26, l: 8 } : { t: 34, r: 14, b: 30, l: 14 };
@@ -349,7 +365,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     xS = d3.scaleLinear().domain(d.x).range([M.l, W - M.r]);
     yS = d3.scaleLog().domain(d.y).range([H - M.b, M.t]);
     zoom.extent([[0, 0], [W, H]]).translateExtent([[0, 0], [W, H]]);
-    clip.attr("x", M.l).attr("y", M.t).attr("width", W - M.l - M.r).attr("height", H - M.t - M.b);
+    clip.attr("x", M.l).attr("y", M.t).attr("width", Math.max(0, W - M.l - M.r)).attr("height", Math.max(0, H - M.t - M.b));
     T = d3.zoomIdentity; svg.call(zoom.transform, d3.zoomIdentity);
     dodge();
     draw();
@@ -363,7 +379,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const sim = d3.forceSimulation(nodes)
       .force("x", d3.forceX(n => n.tx).strength(0.35))
       .force("y", d3.forceY(n => n.ty).strength(0.35))
-      .force("c", d3.forceCollide(5.4 * Math.sqrt(markScale)).iterations(2))
+      .force("c", d3.forceCollide(5.4 * Math.sqrt(markScale) * ST().markScale).iterations(2))
       .stop();
     for (let i = 0; i < 180; i++) sim.tick();
     nodes.forEach(n => { n.p.dx = n.x - n.tx; n.p.dy = n.y - n.ty; });
@@ -380,7 +396,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
     // exposure texture: from the vertical axis to the right edge, fading in
     const x0 = ax, x1 = W - M.r;
-    bgRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(0, x1 - x0)).attr("height", H - M.t - M.b);
+    bgRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(0, x1 - x0)).attr("height", Math.max(0, H - M.t - M.b)).attr("display", ST().texture ? null : "none");
+    gGrid.attr("display", ST().grid ? null : "none");
     maskRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(1, x1 - x0)).attr("height", H - M.t - M.b);
     grad.attr("gradientUnits", "userSpaceOnUse").attr("x1", x0).attr("x2", x1);
 
@@ -410,9 +427,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     A.append("path").attr("d", `M${W - M.r - 6},${ay - 4} L${W - M.r},${ay} L${W - M.r + 0},${ay + 4}`).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.25);
 
     axisBoxes = [];
-    const fam = getComputedStyle(document.body).fontFamily;
+    const fam = FK.chartFont();
     const t = (x, y, s, o = {}) => {
-      const size = o.size || 11, anchor = o.anchor || "start";
+      const size = FK.fs(o.size || 11), anchor = o.anchor || "start";
       const w = textW(s, `${o.weight || 400} ${size}px ${fam}`);
       const bx = anchor === "start" ? x : anchor === "end" ? x - w : x - w / 2;
       axisBoxes.push({ x: bx - 2, y: y - size, w: w + 4, h: size + 4 });
@@ -442,7 +459,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       t(W - M.r - 2, M.t - 14, "Higher pay, more AI exposure", { size: 12, anchor: "end" });
       t(M.l + 2, H - 8, "Lower pay, less AI exposure", { size: 12 });
       t(W - M.r - 2, H - 8, "Lower pay, more AI exposure", { size: 12, anchor: "end" });
-      if (!ayBottom && !ayTop && !axLeft) t(ax + 10, ay + 30, `UK median pay ${fmtPay(META.ukMedianPay)} · median job ${fmtAI(META.medianAI)}`, { size: 10.5 });
+      if (ST().guides && !ayBottom && !ayTop && !axLeft) t(ax + 10, ay + 30, `UK median pay ${fmtPay(META.ukMedianPay)} · median job ${fmtAI(META.medianAI)}`, { size: 10.5 });
     }
 
     // reference jobs from the original chart
@@ -458,9 +475,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     vis.forEach(p => { p.sx = zx(p.x) + p.dx; p.sy = zy(p.y) + p.dy; });
     const q = !!state.query;
     gPts.selectAll("path.pt").data(vis, d => d.id).join(
-      enter => enter.append("path").attr("class", "pt")
-        .attr("fill", d => `var(--${d.level.toLowerCase()})`).attr("stroke", "var(--surface)").attr("stroke-width", 1.6)
+      enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)")
     ).attr("d", d => symPath(d.level, markScale)).attr("transform", d => `translate(${d.sx},${d.sy})`)
+      .attr("fill", d => levelFill(d.level)).attr("fill-opacity", ST().markOpacity).attr("stroke-width", ST().outline ? 1.6 : 0)
       .attr("opacity", d => (q && !matches(d)) ? 0.16 : 1);
 
     delaunay = d3.Delaunay.from(vis, d => d.sx, d => d.sy); visCache = vis;
@@ -487,12 +504,15 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const blockers = state.query ? shown.filter(matches) : shown;
     const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
     const out = [];
-    const font = "500 11px " + getComputedStyle(document.body).fontFamily;
-    const fontRef = "italic 11px " + getComputedStyle(document.body).fontFamily;
-    const maxChars = T.k >= 2.5 ? 64 : (W < 640 ? 22 : 30);
+    const LS = FK.fs(11);
+    const font = `500 ${LS}px ${FK.chartFont()}`;
+    const fontRef = `italic ${LS}px ${FK.chartFont()}`;
+    const maxChars = ST().fullNames ? 200 : T.k >= 2.5 ? 64 : (W < 640 ? 22 : 30);
+    const density = ST().labels;
+    let placedCount = 0;
 
     function tryPlace(x, y, text, f, self, force) {
-      const w = textW(text, f), h = 13;
+      const w = textW(text, f), h = LS + 2;
       const cands = [
         { x: x + 8, y: y - h / 2, a: "start" }, { x: x - 8 - w, y: y - h / 2, a: "end" },
         { x: x - w / 2, y: y - 8 - h, a: "middle" }, { x: x - w / 2, y: y + 7, a: "middle" },
@@ -501,7 +521,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         const b = { x: c.x, y: c.y, w, h };
         if (b.x < L.l || b.x + w > L.r || b.y < L.t || b.y + h > L.b) continue;
         if (overlaps(b)) continue;
-        if (!force && ptHit(b, self)) continue;
+        if (!force && density !== "many" && ptHit(b, self)) continue;
         boxes.push(b);
         const tx = c.a === "start" ? c.x : c.a === "end" ? c.x + w : c.x + w / 2;
         return { tx, ty: c.y + h - 3, a: c.a };
@@ -525,13 +545,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       (focusIds.has(b.id) - focusIds.has(a.id)) || ((q ? matches(b) : 0) - (q ? matches(a) : 0)) || (a.crowd - b.crowd) || (LEVEL_RANK[a.level] - LEVEL_RANK[b.level]));
     for (const p of order) {
       if (q && !matches(p) && !focusIds.has(p.id)) continue;
+      if (!focusIds.has(p.id) && !(q && matches(p)) && (density === "none" || (density === "few" && placedCount >= 12))) continue;
       const text = focusIds.has(p.id) ? p.title : shorten(p.title, maxChars);
       const pl = tryPlace(p.sx, p.sy, text, font, p, focusIds.has(p.id));
-      if (pl) out.push(Object.assign(pl, { text, id: p.id }));
+      if (pl) { out.push(Object.assign(pl, { text, id: p.id })); placedCount++; }
     }
     gLabels.selectAll("text").data(out, d => (d.id || d.text) + d.a).join("text")
       .attr("x", d => d.tx).attr("y", d => d.ty).attr("text-anchor", d => d.a).text(d => d.text)
-      .attr("font-size", 11).attr("font-weight", d => d.ref ? 400 : 500).attr("font-style", d => d.ref ? "italic" : "normal")
+      .attr("font-size", LS).attr("font-weight", d => d.ref ? 400 : 500).attr("font-style", d => d.ref ? "italic" : "normal")
       .attr("fill", d => d.ref ? "var(--ref)" : (focusIds.has(d.id) ? "var(--ink)" : "var(--ink-2)"))
       .attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).attr("stroke-linejoin", "round");
   }
@@ -599,7 +620,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     gFocus.selectAll("g").data(items, d => d.id).join(enter => {
       const g = enter.append("g");
       g.append("circle").attr("r", 11).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
-      g.append("path").attr("d", d => symPath(d.level, 1.7)).attr("fill", d => `var(--${d.level.toLowerCase()})`).attr("stroke", "var(--surface)").attr("stroke-width", 2);
+      g.append("path").attr("d", d => symPath(d.level, 1.7)).attr("fill", d => levelFill(d.level)).attr("stroke", "var(--surface)").attr("stroke-width", 2);
       return g;
     }).attr("transform", d => `translate(${zx(d.x) + d.dx},${zy(d.y) + d.dy})`);
   }
@@ -667,9 +688,36 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (refilter) dodge();
     if (state.pinned && !inFilter(state.pinned)) unpin();
     draw(); renderTable(); showCard();
+    if (window.__refreshFig) window.__refreshFig();
   }
   let rT = 0;
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(() => { layout(); showCard(); }, 80); }).observe(chartEl);
+
+  // ------------------------------------------------------------------ newspaper furniture, style panel, export
+  Gazette.masthead(document.getElementById("masthead"), "map");
+  Gazette.archive(document.getElementById("archive"));
+  FK.mountLookSwitch(document.getElementById("nav"));
+  const SHAPE_NAME = { UG: "circle", PGT: "square", MRES: "diamond", PGR: "triangle" };
+  function exportLegend() {
+    const items = Object.keys(LEVELS).filter(k => state.levels.has(k))
+      .map(k => ({ shape: SHAPE_NAME[k], color: FK.mono() ? FK.css("--ink") : FK.css("--" + k.toLowerCase()), label: LEVELS[k].name }));
+    const groups = [{ title: "Level", items }];
+    if (state.refs) groups.push({ title: "Reference", items: [{ shape: "cross", color: FK.css("--ref"), label: "Jobs from the original chart" }] });
+    return groups;
+  }
+  const autoTitle = () => "How exposed to AI is your Imperial degree?";
+  const autoSubtitle = () => {
+    const lv = Object.keys(LEVELS).filter(k => state.levels.has(k)).map(k => LEVELS[k].name.toLowerCase());
+    const fac = state.faculty === "all" ? "" : ` in ${state.faculty}`;
+    return `${visible().length} Imperial programmes${fac} (${lv.join(", ")}): AI exposure of their typical graduate jobs (→) against those jobs' UK median pay (↑).`;
+  };
+  const panel = FK.mountPanel(document.getElementById("figpanel"), {
+    autoTitle, autoSubtitle,
+    figures: [{ label: "Main chart (Fig. 1)", get: () => ({ chart: svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: "imperial-ai-exposure-map", kicker: "Fig. 1" }) }],
+  });
+  window.__refreshFig = panel.refreshPlaceholders;
+  document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
+  FK.onChange(() => { layout(); showCard(); renderTable(); panel.refreshPlaceholders(); });
   layout(); renderTable();
   const fromHash = BY_ID.get(decodeURIComponent(location.hash.slice(1)));
   if (fromHash) pin(fromHash);

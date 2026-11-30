@@ -87,6 +87,9 @@ This reads `data/sources/` and `scripts/mapping.py`, then writes `data.js` (used
 
 ```
 index.html                  the AI exposure × pay map
+assets/figure.js            look switch, figure style panel, PNG / SVG / PDF export
+assets/site.css             shared furniture and the Gazette (old newspaper) look
+assets/art.js               original SVG engravings, masthead and archive
 explore.html                the 15-dimension explorer (1D / 2D / 3D)
 data.js                     generated data for both pages
 data/programmes.json        generated data, pretty-printed
@@ -96,6 +99,29 @@ scripts/mapping.py          job catalogue (US SOC ↔ UK SOC), programme → job
                             job families, subject rules and rating rules
 scripts/build_data.py       builds data.js
 ```
+
+## The Gazette look, and the Modern look
+
+Both pages default to **the Queen's Tower Gazette** look: an unofficial old-newspaper design. It has a blackletter masthead, Playfair and Old Standard type, paper texture, a "Fig." plate around each chart, and a "From the archive" section of taped-in clippings. The clippings show engravings of the Queen's Tower, the Imperial Institute as opened in 1893, and the Royal School of Mines entrance, plus a six-line history. The engravings are original line art drawn in SVG for this project (`assets/art.js`). They are not historical prints, logos or crests: no Imperial branding is used. A switch in the navigation bar (Gazette / Modern) brings back the clean modern look, with dark mode. The choice is remembered in the browser.
+
+The colours were re-checked for the paper background. Levels use four inks that pass every all-pairs colour-vision check. Fields use four inks plus a neutral grey, with shapes as a second cue.
+
+## Figure style and export
+
+Each page has a **Figure style & export** panel, which you can also open from the "Style & export" button on the chart:
+
+- **Text:** typeface (newspaper serif, clean sans or typewriter), text size, label density (none, a few, as many as fit, or many), and full programme names.
+- **Marks:** size, opacity, outline, and colour or black & white (shapes only, for print).
+- **Canvas:** shape (fit the screen, 4:3, 3:2, 16:9, 1:1, 4:5 or A4 landscape), background (match the look, white or transparent), gridlines, reference lines, and paper/dot texture.
+- **Export:** an editable title and subtitle (automatic by default), whether to include the title, legend and source line, the format, the resolution (1–4×), and a copy-to-clipboard button.
+
+Changes apply live to the chart, so what you see is what you export. The formats:
+
+- **SVG:** vector, with the web fonts embedded.
+- **PNG:** up to 4×.
+- **PDF:** a one-page PDF written in the browser, holding a high-resolution render.
+
+You can export the main chart on either page, including the 3D view, which is redrawn as a vector SVG for export. You can also export the PCA scree plot and correlation heatmap. Settings are remembered in the browser.
 
 ## Wording
 
