@@ -1,0 +1,101 @@
+# How exposed to AI is your university?
+
+An interactive map of all 149 UK universities, each treated as the sum of its courses. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 18 more measures of pay, entry grades, students, research and subject mix. PCA, UMAP and a **Bonsai** tree then show which universities really resemble each other.
+
+**Live: [sthsci.github.io/uk-uni-cooked-whatif](https://sthsci.github.io/uk-uni-cooked-whatif/)**
+
+> **Acknowledgement.** The idea comes from the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. That chart placed Chinese universities by fame (名气大 ↔ 谁啊?) and by how “cooked” they are (值 ↔ 凉了). This repository is simply a recreation of that idea for UK universities, built with Claude (Opus 5.5) as a test. The scoring follows the earlier [Imperial programmes edition](https://github.com/sthsci/imperial-cooked-whatif), itself a recreation of “How cooked is your job?” by @Ananth7e. This project is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the DfE, the OfS or UKRI.
+
+## What's on the page
+
+- **Map.** Start with the original chart: AI exposure (→) against fame (↑), with its quadrant labels. Put any of the 20 measures, the three PCA components or the UMAP axes on X, Y and Z, for a 1D distribution, a 2D scatter (strip plot for categories) or a rotatable 3D cloud. Colour by any other measure, by nation, by Russell Group membership or by Bonsai family.
+- **Bonsai tree.** A radial tree of all 149 universities, reconstructed with the official Bonsai code. It is drawn as a circular cladogram, or with Bonsai's real branch lengths. Branches take a colour when every university below them shares a category.
+- **PCA section.** A scree plot, a 20 × 20 correlation heatmap, the loadings, the universities at each end of every component, and biplots.
+- **UMAP and Bonsai results.** A small UMAP map and Bonsai tree coloured by family, a table showing how faithfully each picture keeps the real distances, a heatmap of each family's profile across all 20 measures, and a card for each family with its members.
+- **University cards.** Each card shows the university's rank on every measure, its biggest subjects (with each subject's AI exposure and that university's own 5-year pay), and its five closest universities on the Bonsai tree. Search also finds new names (e.g. Bolton → University of Greater Manchester).
+- **Table, figure style panel and export.** Export any chart, the tree or the results figures as PNG, SVG or PDF. There is also a comments thread.
+
+## The 20 measures
+
+| Measure | Source |
+|---|---|
+| AI exposure | Each subject's typical graduate jobs, scored with Microsoft Research's AI applicability (data v1.1), weighted by the university's real mix of graduates by subject (LEO) |
+| Fame | English Wikipedia page views, Nov 2025 – Oct 2026 |
+| Pay after 1 and 5 years, pay growth | DfE LEO graduate outcomes, tax year 2022-23 (median earnings, all subjects) |
+| Pay premium | 5-year pay against what the same subject mix earns at national subject medians |
+| In work or study (5 y), further study (1 y) | LEO |
+| Entry grades | Estimated average A-level points from LEO's prior-attainment bands |
+| Women; graduates from low-participation areas (POLAR4 Q1) | LEO characteristics |
+| Hands-on work | Microsoft physical-task weights on O*NET, via the same subject-to-job mixes |
+| Subject breadth, STEM, health, arts & humanities shares | LEO subject mix (35 CAH2 groups) |
+| Student satisfaction | NSS 2026, average positivity of the themes (all undergraduates) |
+| Research quality (GPA), research power | REF 2021 quality profiles, staff-weighted |
+| Size | Graduates in the latest LEO cohort |
+
+## Analysis
+
+- **PCA** (scikit-learn) on the 20 standardised measures. Pay, research power, fame and size are logged; missing values are filled with the median. With the current data:
+  - **PC1 (36%)** is prestige: 5-year pay, research power, early pay, fame and entry grades all load together.
+  - **PC2 (17%)** runs from arts and humanities and higher AI exposure to health and STEM.
+  - **PC3 (13%)** runs from desk-based, AI-exposed teaching to hands-on subjects.
+- **UMAP** (umap-learn; 12 neighbours, min_dist 0.25, seed 42) gives 2D and 3D embeddings.
+- **Bonsai.** The official code from [dhdegroot/Bonsai-data-representation](https://github.com/dhdegroot/Bonsai-data-representation) (commit `1b20c6a`) reconstructs the maximum-likelihood tree. Bonsai takes each object's features plus their standard deviations, so every value here carries an error bar in z units:
+  - sampling error from the number of graduates or survey responses;
+  - an allowance for the subject-to-job assumptions behind AI exposure and hands-on work;
+  - a very wide error bar (5 SD) where a value was missing.
+
+  Settings are in `scripts/run_bonsai.sh`: all 20 features kept, no rescaling, 15 nearest neighbours, 300 random NNI moves, 4 random trees. The tree is cut into **Bonsai families** top-down. The biggest clade is split until seven clades of at least six universities remain; smaller side branches form a “Small branches” group. Each family is described by the three measures where its average stands out most.
+
+### How faithful is each picture?
+
+The table compares the drawn distances between universities with the true distances across all 20 standardised measures. Distance correlation is Spearman's ρ over all 11,026 pairs; neighbours kept is the share of each university's 10 true nearest neighbours that stay among its 10 nearest.
+
+| Picture | Distance correlation | Neighbours kept |
+|---|---|---|
+| Bonsai tree (distance along branches) | 0.88 | 60% |
+| PCA, 2 components | 0.83 | 47% |
+| PCA, 3 components | 0.92 | 59% |
+| UMAP 2D | 0.59 | 60% |
+| UMAP 3D | 0.68 | 63% |
+
+Among flat pictures, the tree keeps the overall layout best and the local neighbourhoods as well as UMAP. The three-dimensional views each beat it on one measure. (Bonsai also weights values by their error bars, so plain Euclidean distance is not quite its own yardstick.)
+
+### Some findings
+
+- **AI exposure rises with prestige.** Across universities it correlates with fame (Spearman ρ = 0.44), entry grades (0.43) and REF GPA (0.45). Russell Group universities average 0.234, against 0.221 for the rest. Elite universities teach more economics, politics, maths, languages and humanities, the subjects whose typical jobs are most desk-based. Health-heavy and specialist institutions sit lowest.
+- **Lowest AI exposure:** St George's, University of London (0.140); Royal Veterinary College; Writtle; Cumbria; Hartpury; Harper Adams. **Highest:** SOAS (0.271), LSE, Royal Holloway, Birkbeck, Goldsmiths, Durham.
+- AI exposure is strongly tied to hands-on work (ρ = −0.66) and health share (−0.54). It is lower where more graduates are women (−0.40) or come from low-participation areas (−0.31).
+- The Bonsai families line up with the UMAP clusters. Examples: big civic Russell Group universities with Oxford, Cambridge, Imperial, UCL and KCL; campus research universities; modern professional universities; arts and creative institutions; health, education and land-based universities.
+
+## Caveats
+
+- **AI exposure is not job loss.** The Microsoft score measures how much of a job's work people already do successfully with an AI chatbot (US Bing Copilot use, 2024). Its authors stress that it does not measure replacement. The subject-to-job mixes in `scripts/subjects.py` are judgement calls made with Claude, not survey data.
+- **The data has gaps.** LEO covers UK-domiciled first-degree graduates and does not include Northern Irish universities. Earnings are for graduates in sustained employment and are not adjusted for region. Pay growth compares cohorts within one tax year.
+- **Fame is only a stand-in.** Wikipedia views are a rough proxy for how well known a university is.
+- HESA's Discover Uni course data would allow a finer, course-level version, but its download is behind a bot check, so this build uses the DfE's open LEO subject-level data instead.
+
+## Rebuilding
+
+```
+python3 scripts/prepare_sources.py <leo_provider_csv> <nss_summary_xlsx> <ref_profiles_xlsx>   # once, from the raw downloads
+python3 scripts/build_table.py          # data/universities.csv, university_subjects.csv, subjects.csv
+python3 scripts/fetch_wikipedia.py      # data/sources/wikipedia_pageviews.csv (slow, rate-limited)
+python3 scripts/analyse.py prepare      # data/bonsai_input/
+BONSAI_DIR=... PYTHON=... scripts/run_bonsai.sh
+python3 scripts/analyse.py finish       # PCA, UMAP, Bonsai families -> data.js
+```
+
+The raw downloads are:
+
+- **LEO:** “Download all data (ZIP)” on the DfE's *LEO Graduate outcomes provider level data*, 2022-23 release.
+- **NSS:** OfS `NSS26_Summary_Taught_All_modes.xlsx`.
+- **REF:** results2021.ref.ac.uk/profiles/export-all.
+
+## Licences and credits
+
+- Code: MIT (see `LICENSE`).
+- Idea: “你的大学要凉了吗？” by @lesliedqbb; scoring after “How cooked is your job?” by @Ananth7e.
+- DfE LEO and OfS NSS: Open Government Licence v3.0. REF 2021: UKRI / Research England.
+- Microsoft Research, *Working with AI* (Tomlinson, Jaffe, Wang, Counts & Suri): CC BY 4.0.
+- Bonsai: de Groot, Morillo Leonardo, Pachkov & van Nimwegen, *Bonsai: Tree representations for distortion-free visualization and exploratory analysis of single-cell omics data* (bioRxiv 2025; Nature Biotechnology 2026). Code under CC BY-NC 4.0. It is used here only to compute the tree, which is stored in `data/bonsai_output/final_bonsai/`. No Bonsai code is redistributed.
+- Page views: Wikimedia Foundation pageviews API.

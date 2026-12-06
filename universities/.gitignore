@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+data/bonsai_output/intermediate_*/
+data/bonsai_output/preprocessed/
+data/bonsai_output/zscorefiltered_*/
