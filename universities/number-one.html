@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make your university #1</title>
+<meta name="description" content="Pick any UK university and see the smallest change to a real league table's recipe (Complete University Guide, Guardian, Times, QS, THE, ARWU) that puts it top. Built with Claude as a test.">
+<script src="../assets/nav.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
+  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
+  --accent: #2a78d6; --l0: #1baf7a; --l1: #2a78d6; --l2: #eb6834; --l3: #b8327a; --up: #1baf7a; --down: #d6453d;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --l0: #199e70; --l1: #3987e5; --l2: #d95926; --l3: #c4458b; --up: #199e70; --down: #e0605a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 16px; } }
+nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+header { padding: 34px 0 6px; max-width: 860px; }
+.kicker { font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--ink-3); }
+h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 6px 0 0; font-weight: 780; }
+.lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
+.credit { font-size: 13px; color: var(--ink-3); margin: 10px 0 0; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 6px; }
+section { padding: 30px 0 4px; }
+.sub { color: var(--ink-2); margin: 0 0 14px; max-width: 820px; }
+
+/* controls */
+.controls { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: end; padding: 22px 0 6px; }
+.controls label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; }
+.controls input[type="search"] { font: 16px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; width: min(380px, 80vw); }
+.btn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 8px 14px; font: 600 13.5px var(--font); cursor: pointer; }
+.btn.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.seg button { border: 1px solid var(--line); background: transparent; color: var(--ink-2); border-radius: 999px; padding: 6px 12px; font: 13px var(--font); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+/* press release */
+.release { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 22px 24px 20px; margin-top: 14px; }
+.release .stamp { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+.release h3 { font-size: clamp(24px, 3.6vw, 38px); line-height: 1.08; letter-spacing: -.02em; margin: 14px 0 4px; }
+.release .index { font-size: 19px; font-weight: 650; margin: 0; }
+.release .basis { color: var(--ink-2); margin: 4px 0 0; }
+.banner { margin: 12px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--chip); font-size: 14px; }
+.meter { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 18px 0 4px; }
+.meter div { border-radius: 8px; padding: 8px 10px; background: var(--chip); color: var(--ink-3); font-size: 12.5px; line-height: 1.3; min-height: 54px; }
+.meter div b { display: block; font-size: 13.5px; }
+.meter div.on { color: #fff; }
+.meter div.past { color: var(--ink-2); }
+.meter-cap { font-size: 12px; color: var(--ink-3); margin: 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 16px; }
+.tile { border-top: 1px solid var(--line); padding-top: 8px; }
+.tile .k { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+.tile .v { font-size: 22px; font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
+.tile .n { font-size: 12.5px; color: var(--ink-2); }
+.fine { font-size: 12.5px; color: var(--ink-3); margin: 14px 0 0; border-top: 1px dashed var(--line); padding-top: 10px; }
+
+/* charts */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+@media (max-width: 900px) { .pair { grid-template-columns: 1fr; } }
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.panel h4 { margin: 0 0 2px; font-size: 15px; }
+.panel p.cap { margin: 0 0 8px; font-size: 12.5px; color: var(--ink-3); }
+.panel svg { width: 100%; height: auto; display: block; }
+svg text { font-family: var(--font); }
+table.rank { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+table.rank th { text-align: left; font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); border-bottom: 1px solid var(--line); padding: 6px 8px; }
+table.rank td { border-bottom: 1px solid var(--grid); padding: 6px 8px; }
+table.rank tr.me td { background: color-mix(in srgb, var(--accent) 12%, transparent); font-weight: 650; }
+.up { color: var(--up); } .down { color: var(--down); } .same { color: var(--ink-3); }
+
+/* playground */
+.play { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr); gap: 18px; }
+@media (max-width: 900px) { .play { grid-template-columns: 1fr; } }
+.sliders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; }
+@media (max-width: 560px) { .sliders { grid-template-columns: 1fr; } }
+.sliders h5 { grid-column: 1 / -1; margin: 10px 0 2px; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+.sl { display: grid; grid-template-columns: minmax(0, 1fr) 46px; align-items: center; gap: 0 8px; font-size: 13px; }
+.sl input { grid-column: 1 / -1; width: 100%; accent-color: var(--ink); margin: 0 0 4px; }
+.sl .pct { text-align: right; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.live { position: sticky; top: 12px; align-self: start; }
+.live .big { font-size: 44px; font-weight: 780; letter-spacing: -.02em; line-height: 1; }
+.live ol { margin: 10px 0 0; padding-left: 22px; font-size: 14px; }
+.live ol li.me { font-weight: 700; color: var(--accent); }
+.live select { font: 13.5px var(--font); color: var(--ink); background: var(--chip); border: 1px solid transparent; border-radius: 8px; padding: 6px 8px; width: 100%; }
+.row-btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+
+/* overview */
+.levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .levels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.levels h4 { margin: 0 0 6px; font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chips button { border: 0; border-radius: 999px; padding: 3px 9px; font: 12px var(--font); cursor: pointer; color: #fff; }
+.chips button[aria-current="true"] { outline: 2px solid var(--ink); outline-offset: 1px; }
+.method { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
+.method p { color: var(--ink-2); margin: 0 0 10px; font-size: 14px; }
+table.recipes { border-collapse: collapse; font-size: 13px; width: 100%; margin: 6px 0 14px; }
+table.recipes td, table.recipes th { border-bottom: 1px solid var(--grid); padding: 5px 8px; text-align: left; vertical-align: top; }
+table.recipes th { color: var(--ink-3); font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; }
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+.sr { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="number-one"></nav>
+  <header>
+    <span class="kicker">League-table workshop</span>
+    <h1>Make your university #1</h1>
+    <p class="lede">Every league table is a recipe: a few measures, each given a weight. Pick a university. We take a real league table's recipe and change it as little as possible until that university comes top, escalating only when we have to.</p>
+    <p class="credit">An original page for this site, built with Claude (Opus 5.5) as a test. It is a demonstration of how much a ranking depends on its recipe, not a ranking of anyone.</p>
+  </header>
+
+  <div class="controls">
+    <label>University
+      <input type="search" id="uni" list="uniList" placeholder="Type a university" autocomplete="off">
+      <datalist id="uniList"></datalist>
+    </label>
+    <button class="btn" id="surprise" type="button">Surprise me</button>
+    <label>Start from
+      <span class="seg" id="tableSeg" role="group" aria-label="League table to start from"></span>
+    </label>
+  </div>
+
+  <article class="release" id="release" aria-live="polite"></article>
+
+  <div class="pair">
+    <div class="panel">
+      <h4>The recipe</h4>
+      <p class="cap" id="recipeCap"></p>
+      <svg id="recipe" role="img" aria-label="Weights before and after"></svg>
+    </div>
+    <div class="panel">
+      <h4>Before and after</h4>
+      <p class="cap" id="slopeCap"></p>
+      <svg id="slope" role="img" aria-label="Top ten before and after the change"></svg>
+    </div>
+  </div>
+
+  <section>
+    <h2>The new league table</h2>
+    <p class="sub" id="tableSub"></p>
+    <div class="panel"><table class="rank" id="newTable"></table></div>
+  </section>
+
+  <section>
+    <h2>Try it yourself</h2>
+    <p class="sub">Drag the weights and choose who to compare with. The weights are rescaled to add up to 100%. Some recipes put almost anyone first.</p>
+    <div class="play">
+      <div class="panel"><div class="sliders" id="sliders"></div></div>
+      <div class="panel live">
+        <div class="kicker" id="liveName"></div>
+        <div class="big" id="liveRank"></div>
+        <div class="n" id="liveOf" style="color: var(--ink-2); font-size: 13px;"></div>
+        <label class="kicker" style="display:block;margin-top:12px;">Compare with
+          <select id="liveField"></select>
+        </label>
+        <ol id="liveTop"></ol>
+        <div class="row-btns">
+          <button class="btn" type="button" id="fromTable">Start from the table</button>
+          <button class="btn" type="button" id="fromRecipe">Start from the #1 recipe</button>
+          <button class="btn" type="button" id="clearAll">Clear</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How much help does each university need?</h2>
+    <p class="sub" id="levelsSub"></p>
+    <div class="levels" id="levels"></div>
+  </section>
+
+  <section>
+    <h2>How this works</h2>
+    <div class="method">
+      <div>
+        <p><b>Rebuilding the real tables.</b> Each league table is rebuilt as a recipe on our own measures. For each table we pick our nearest equivalents of the things it says it measures: entry grades, student satisfaction (NSS), research quality (REF GPA) and volume, graduate outcomes (LEO pay, in work or study, further study), and reputation (Wikipedia page views). The Guardian gets no research measure; ARWU gets only research and reputation. Non-negative weights are then fitted to each table's order of UK universities, with no weight above 50%. The table below shows how closely each rebuilt recipe follows the real table (Spearman ρ).</p>
+        <table class="recipes" id="recipeTable"></table>
+      </div>
+      <div>
+        <p><b>Finding the smallest change.</b> For a chosen university and table, a linear program finds the weights closest to the table's recipe (fewest points of weight moved) under which the university scores more than every other university in the field. No weight may exceed 50%, so every recipe mixes at least two measures. If no such weights exist, we escalate:</p>
+        <p><b>1 · Tweak</b>: re-weight the table's own measures. <b>2 · Reframe</b>: bring in other measures: pay growth, value added, low AI exposure, hands-on work, small size or scale, subject breadth or focus, gender balance, subject mix. <b>3 · Redraw the field</b>: compare only with a peer group, such as a nation, region, size band or mission group, trying the largest group first. Size bands count UK-domiciled first-degree graduates in LEO, so universities with mostly international students, such as LSE, count as small. <b>4 · Anything goes</b>: single-measure rankings. "Start from: Least fudge" picks the table that needs the lowest level, then the widest field, then the fewest points moved.</p>
+        <p><b>Caveats.</b> Our measures are stand-ins: no university-level data here on spending per student, staff-to-student ratios, citations or prizes. A missing measure counts as average. World tables are rebuilt from UK universities only. AI exposure is Microsoft Research's AI applicability score of graduates' typical jobs, not a forecast of jobs being replaced.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Comments</h2>
+    <script src="https://giscus.app/client.js"
+            data-repo="sthsci/cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+            data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
+            data-mapping="specific" data-term="Comments: Make your university #1" data-strict="0"
+            data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+            data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+            crossorigin="anonymous" async></script>
+  </section>
+
+  <footer>Data: league-table positions from each university's Wikipedia rankings box (Complete University Guide 2027, Guardian 2027, Times 2027, QS 2027, THE 2026, ARWU 2026); DfE LEO graduate outcomes 2022-23 (OGL v3.0); OfS NSS 2026; REF 2021; Wikipedia page views; Microsoft Research <i>Working with AI</i> (CC BY 4.0). Not affiliated with or endorsed by any university or league-table publisher. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+</div>
+
+<script src="number-one-data.js"></script>
+<script>
+(function () {
+  "use strict";
+  const D = window.NUMBER_ONE;
+  const K = D.measures.length, N = D.unis.length;
+  const ALL = D.unis.map((_, i) => i);
+  const TAB = Object.fromEntries(D.tables.map(t => [t.key, t]));
+  const LEVEL_TEXT = [
+    "Re-weight the table's own measures",
+    "Bring in measures the table doesn't use",
+    "Compare only with a peer group",
+    "Single-measure ranking, field picked to suit",
+  ];
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const ord = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+  const pct = x => Math.round(x * 100);
+  const dense = pairs => { const w = new Array(K).fill(0); pairs.forEach(([j, x]) => { w[j] = x; }); return w; };
+  const fieldOf = sol => sol.field == null ? ALL : D.groups[sol.field].members;
+  const fieldName = sol => sol.field == null ? null : D.groups[sol.field].name;
+  // "among small universities in England" -> "small universities in England"; "in London" -> "universities in London"
+  const fieldNoun = name => name.startsWith("among ") ? name.slice(6) : "universities " + name;
+  const score = (i, w) => { let s = 0; for (let j = 0; j < K; j++) s += D.z[i][j] * w[j]; return s; };
+  function rankIn(w, field) {
+    return field.map(i => ({ i, s: score(i, w) })).sort((a, b) => b.s - a.s || D.unis[a.i].short.localeCompare(D.unis[b.i].short));
+  }
+  // position among UK universities in each real table
+  const UKPOS = {};
+  D.tables.forEach(t => {
+    const ranked = ALL.filter(i => t.ranks[i] != null);
+    UKPOS[t.key] = ALL.map(i => t.ranks[i] == null ? null : 1 + ranked.filter(j => t.ranks[j] < t.ranks[i]).length);
+  });
+  // share of universities each one beats on a measure
+  const PCTL = ALL.map(i => D.z[i].map((z, j) => ALL.filter(k => D.z[k][j] < z).length / (N - 1)));
+  function spearman(a, b) {
+    const rk = v => { const o = v.map((x, i) => [x, i]).sort((p, q) => p[0] - q[0]); const r = new Array(v.length);
+      for (let i = 0; i < o.length;) { let j = i; while (j + 1 < o.length && o[j + 1][0] === o[i][0]) j++; for (let k = i; k <= j; k++) r[o[k][1]] = (i + j) / 2; i = j + 1; } return r; };
+    const ra = rk(a), rb = rk(b), m = ra.length, ma = (m - 1) / 2;
+    let num = 0, da = 0, db = 0;
+    for (let i = 0; i < m; i++) { num += (ra[i] - ma) * (rb[i] - ma); da += (ra[i] - ma) ** 2; db += (rb[i] - ma) ** 2; }
+    return num / Math.sqrt(da * db);
+  }
+  function bestTable(i) {
+    const s = D.solutions[i];
+    return D.tables.map(t => t.key).sort((a, b) => s[a].level - s[b].level || fieldOf(s[b]).length - fieldOf(s[a]).length || s[a].moved - s[b].moved)[0];
+  }
+
+  // ---------------------------------------------------------------- state
+  const state = { u: null, t: "auto" };
+  const byName = new Map(D.unis.map((u, i) => [u.name.toLowerCase(), i]));
+  D.unis.forEach((u, i) => byName.set(u.short.toLowerCase(), i));
+  document.getElementById("uniList").innerHTML = D.unis.map(u => `<option value="${esc(u.name)}">`).join("");
+  const seg = document.getElementById("tableSeg");
+  seg.innerHTML = [["auto", "Least fudge"]].concat(D.tables.map(t => [t.key, t.short])).map(([k, l]) => `<button type="button" data-t="${k}">${esc(l)}</button>`).join("");
+  seg.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { state.t = b.dataset.t; update(); } });
+  const input = document.getElementById("uni");
+  input.addEventListener("change", () => { const i = byName.get(input.value.trim().toLowerCase()); if (i != null) { state.u = i; update(); } });
+  input.addEventListener("input", () => { const i = byName.get(input.value.trim().toLowerCase()); if (i != null && i !== state.u) { state.u = i; update(); } });
+  document.getElementById("surprise").addEventListener("click", () => { state.u = Math.floor(Math.random() * N); update(); });
+
+  function readHash() {
+    const h = new URLSearchParams(location.hash.slice(1));
+    const id = h.get("u"), t = h.get("t");
+    const i = D.unis.findIndex(u => u.id === id);
+    state.u = i >= 0 ? i : D.unis.findIndex(u => u.short === "Bath");
+    state.t = t && (t === "auto" || TAB[t]) ? t : "auto";
+  }
+
+  // ---------------------------------------------------------------- main render
+  let current = null;
+  function update() {
+    const i = state.u, uni = D.unis[i];
+    const tkey = state.t === "auto" ? bestTable(i) : state.t;
+    const t = TAB[tkey], sol = D.solutions[i][tkey];
+    const base = t.w, w = dense(sol.w), field = fieldOf(sol);
+    current = { i, t, sol, base, w, field };
+    history.replaceState(null, "", `#u=${uni.id}&t=${state.t}`);
+    input.value = uni.name;
+    seg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.t === state.t)));
+    renderRelease(current);
+    renderRecipe(current);
+    renderSlope(current);
+    renderTable(current);
+    loadPlayground(w, sol.field);
+    renderLevels();
+  }
+
+  function rankingName(c) {
+    const delta = c.w.map((x, j) => [x - c.base[j], j]).filter(d => d[0] > 0.03).sort((a, b) => b[0] - a[0]);
+    let words = delta.slice(0, 2).map(d => D.measures[d[1]].word);
+    if (words.length < 2) {
+      const top = c.w.map((x, j) => [x, j]).sort((a, b) => b[0] - a[0]).map(d => D.measures[d[1]].word).filter(x => !words.includes(x));
+      words = words.concat(top).slice(0, 2);
+    }
+    return `The ${words.join(" & ")} Index`;
+  }
+
+  function renderRelease(c) {
+    const uni = D.unis[c.i], t = c.t, sol = c.sol, fname = fieldName(sol);
+    const moved = pct(sol.moved);
+    const newMeasures = c.w.map((x, j) => [x, j]).filter(([x, j]) => x > 0 && !t.own.includes(j)).map(([, j]) => D.measures[j].label.toLowerCase());
+    const head = fname ? `${esc(uni.name)} is #1 ${esc(fname)}` : `${esc(uni.name)} is the UK's #1 university`;
+    const name = moved < 1 ? `The ${esc(t.short)} recipe, unchanged` : rankingName(c);
+    const basis = moved < 1
+      ? `No change needed: the ${esc(t.label)} recipe, as we rebuild it from our data, already puts ${esc(uni.short)} top.`
+      : `A revision of the ${esc(t.label)} recipe, with ${moved} points of weight moved${sol.level >= 1 && newMeasures.length ? `, adding ${esc(newMeasures.join(", "))}` : ""}${fname ? `, comparing only with ${esc(fieldNoun(fname))}` : ""}.`;
+    const realOne = D.tables.filter(x => UKPOS[x.key][c.i] === 1).map(x => x.short);
+    const pos = UKPOS[t.key][c.i];
+    const real = t.ranks[c.i] == null ? ["Not ranked", `${esc(t.short)} doesn't list ${esc(uni.short)}`]
+      : t.scope === "uk" ? [ord(t.ranks[c.i]), `in the real ${esc(t.short)}, of ${t.n} UK universities`]
+      : [`#${t.ranks[c.i]}`, `in the world in the real ${esc(t.short)}; ${ord(pos)} of ${t.n} in the UK`];
+    const ranked = c.field.filter(k => t.ranks[k] != null);
+    const rho = ranked.length > 4 ? spearman(ranked.map(k => score(k, c.w)), ranked.map(k => -t.ranks[k])) : null;
+    const lvl = sol.level;
+    const colours = [css("--l0"), css("--l1"), css("--l2"), css("--l3")];
+    document.getElementById("release").innerHTML = `
+      <div class="stamp"><span>Press release · for immediate release</span><span>${esc(t.short)}-based edition</span></div>
+      <h3>${head}</h3>
+      <p class="index">${name}</p>
+      <p class="basis">${basis}</p>
+      ${realOne.length ? `<p class="banner">${esc(uni.short)} already tops the real ${esc(realOne.join(" and "))} among UK universities. No fudge needed there.</p>` : ""}
+      <div class="meter" role="img" aria-label="Fudge level ${lvl + 1} of 4: ${esc(D.levels[lvl])}">
+        ${D.levels.map((l, k) => `<div class="${k === lvl ? "on" : k < lvl ? "past" : ""}" style="${k === lvl ? `background:${colours[k]}` : ""}"><b>${k + 1} · ${esc(l)}</b>${esc(LEVEL_TEXT[k])}</div>`).join("")}
+      </div>
+      <p class="meter-cap">Fudge level: how far we had to go.</p>
+      <div class="tiles">
+        <div class="tile"><div class="k">Weight moved</div><div class="v">${moved} points</div><div class="n">out of 100, from the ${esc(t.short)} recipe</div></div>
+        <div class="tile"><div class="k">Real position</div><div class="v">${real[0]}</div><div class="n">${real[1]}</div></div>
+        <div class="tile"><div class="k">Field</div><div class="v">${c.field.length}</div><div class="n">${fname ? esc(fieldNoun(fname)) : "UK universities: all of them"}</div></div>
+        <div class="tile"><div class="k">Still agrees with the real ${esc(t.short)}</div><div class="v">${rho == null ? "–" : "ρ = " + rho.toFixed(2)}</div><div class="n">${rho == null ? "too few ranked to compare" : rho > 0.8 ? "close enough to sound credible" : rho > 0.5 ? "a family resemblance" : "barely the same sport"}</div></div>
+      </div>
+      <p class="fine">Small print: an illustration built from public data, not a real ranking. Weights apply to standardised measures; ${D.missing[c.i].length ? `${esc(uni.short)} has no data for ${esc(D.missing[c.i].map(j => D.measures[j].label.toLowerCase()).join(", "))}, counted as average; ` : ""}every recipe keeps each weight at or below 50% unless the fudge level says otherwise.</p>`;
+  }
+
+  function renderRecipe(c) {
+    const rows = ALL.slice(0, K).filter(j => c.base[j] > 0.004 || c.w[j] > 0.004).sort((a, b) => c.w[b] - c.w[a] || c.base[b] - c.base[a]);
+    const W = 520, rowH = 30, top = 22, labW = 200, barW = 230, H = top + rows.length * rowH + 8;
+    const x = v => labW + v * barW / 0.5 * 0.92;
+    const ink2 = css("--ink-2"), ink3 = css("--ink-3"), line = css("--line"), acc = css("--accent"), up = css("--up"), down = css("--down");
+    let s = `<text x="${labW}" y="12" font-size="11" fill="${ink3}">0%</text><text x="${x(0.5)}" y="12" font-size="11" fill="${ink3}" text-anchor="end">50%</text>`;
+    s += `<line x1="${x(0.5)}" x2="${x(0.5)}" y1="${top - 4}" y2="${H - 6}" stroke="${line}" stroke-dasharray="3 3"/>`;
+    rows.forEach((j, r) => {
+      const y = top + r * rowH, m = D.measures[j], d = c.w[j] - c.base[j];
+      const own = c.t.own.includes(j);
+      s += `<text x="${labW - 8}" y="${y + 16}" font-size="14" text-anchor="end" fill="${ink2}">${esc(m.label)}${own ? "" : " ✱"}</text>`;
+      s += `<rect x="${labW}" y="${y + 3}" width="${Math.max(0, x(c.base[j]) - labW)}" height="18" rx="3" fill="none" stroke="${ink3}" stroke-dasharray="3 2"/>`;
+      s += `<rect x="${labW}" y="${y + 6}" width="${Math.max(0, x(c.w[j]) - labW)}" height="12" rx="2" fill="${acc}"/>`;
+      const dt = Math.round(d * 100);
+      s += `<text x="${W - 4}" y="${y + 16}" font-size="13.5" text-anchor="end" fill="${dt > 0 ? up : dt < 0 ? down : ink3}">${dt > 0 ? "+" : ""}${dt === 0 ? "±0" : dt}</text>`;
+    });
+    const svg = document.getElementById("recipe");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    svg.innerHTML = s;
+    document.getElementById("recipeCap").innerHTML = `Dashed outline: the ${esc(c.t.short)} recipe as we rebuild it. Solid bar: the #1 recipe. ✱ marks a measure the ${esc(c.t.short)} doesn't use. Numbers are points gained or lost.`;
+  }
+
+  function renderSlope(c) {
+    const before = rankIn(c.base, c.field), after = rankIn(c.w, c.field);
+    const bpos = new Map(before.map((d, k) => [d.i, k + 1])), apos = new Map(after.map((d, k) => [d.i, k + 1]));
+    const show = new Set(before.slice(0, 10).map(d => d.i).concat(after.slice(0, 10).map(d => d.i), [c.i]));
+    const W = 520, top = 26, rowH = 26, rows = 12, H = top + rows * rowH + 6, xl = 205, xr = 315;
+    const y = p => top + (p <= 10 ? p - 1 : 11) * rowH + 12;
+    const ink = css("--ink"), ink2 = css("--ink-2"), ink3 = css("--ink-3"), line = css("--line"), acc = css("--accent"), card = css("--card");
+    let s = `<text x="${xl}" y="13" font-size="11.5" text-anchor="end" fill="${ink3}">${esc(c.t.short)} recipe (rebuilt)</text><text x="${xr}" y="13" font-size="11.5" fill="${ink3}">#1 recipe</text>`;
+    s += `<line x1="8" x2="${W - 8}" y1="${top + 10 * rowH + 4}" y2="${top + 10 * rowH + 4}" stroke="${line}" stroke-dasharray="2 3"/>`;
+    s += `<text x="${W / 2}" y="${top + 10 * rowH + 18}" font-size="10.5" text-anchor="middle" fill="${ink3}">below the top 10</text>`;
+    const order = [...show].sort((a, b) => (a === c.i) - (b === c.i));
+    order.forEach(i => {
+      const me = i === c.i, b = bpos.get(i), a = apos.get(i);
+      s += `<line x1="${xl + 6}" y1="${y(b)}" x2="${xr - 6}" y2="${y(a)}" stroke="${me ? acc : line}" stroke-width="${me ? 3 : 1.3}"/>`;
+    });
+    const labelled = { L: new Set(), R: new Set() };
+    order.forEach(i => {
+      const me = i === c.i, b = bpos.get(i), a = apos.get(i), u = D.unis[i];
+      const fill = me ? acc : ink2, fw = me ? 700 : 400;
+      s += `<circle cx="${xl + 6}" cy="${y(b)}" r="${me ? 4.5 : 3}" fill="${me ? acc : ink3}" stroke="${card}"/><circle cx="${xr - 6}" cy="${y(a)}" r="${me ? 4.5 : 3}" fill="${me ? acc : ink3}" stroke="${card}"/>`;
+      if (b <= 10 || me) { if (!labelled.L.has(y(b)) || me) { s += `<text x="${xl - 4}" y="${y(b) + 4}" font-size="13.5" text-anchor="end" fill="${fill}" font-weight="${fw}" paint-order="stroke" stroke="${card}" stroke-width="3">${b}. ${esc(u.short)}</text>`; labelled.L.add(y(b)); } }
+      if (a <= 10 || me) { if (!labelled.R.has(y(a)) || me) { s += `<text x="${xr + 4}" y="${y(a) + 4}" font-size="13.5" fill="${fill}" font-weight="${fw}" paint-order="stroke" stroke="${card}" stroke-width="3">${a}. ${esc(u.short)}</text>`; labelled.R.add(y(a)); } }
+    });
+    const svg = document.getElementById("slope");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    svg.innerHTML = s;
+    document.getElementById("slopeCap").innerHTML = `Top 10 ${fieldName(c.sol) ? "of the " + esc(fieldNoun(fieldName(c.sol))) : "of all UK universities"} under the rebuilt ${esc(c.t.short)} recipe (left) and the #1 recipe (right). ${esc(D.unis[c.i].short)} moves from ${ord(bpos.get(c.i))} to 1st.`;
+  }
+
+  function renderTable(c) {
+    const before = rankIn(c.base, c.field), after = rankIn(c.w, c.field);
+    const bpos = new Map(before.map((d, k) => [d.i, k + 1]));
+    const keys = c.w.map((x, j) => [x, j]).filter(d => d[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 3).map(d => d[1]);
+    const head = `<tr><th>#</th><th>University</th><th>vs ${esc(c.t.short)} recipe</th>${keys.map(j => `<th>${esc(D.measures[j].label)} (${pct(c.w[j])}%)</th>`).join("")}</tr>`;
+    const body = after.slice(0, 15).map((d, k) => {
+      const ch = bpos.get(d.i) - (k + 1);
+      const cell = j => D.missing[d.i].includes(j) ? `<span class="same">no data</span>` : `top ${Math.max(1, Math.round((1 - PCTL[d.i][j]) * 100))}%`;
+      return `<tr class="${d.i === c.i ? "me" : ""}"><td>${k + 1}</td><td>${esc(D.unis[d.i].name)}</td><td class="${ch > 0 ? "up" : ch < 0 ? "down" : "same"}">${ch > 0 ? "▲ " + ch : ch < 0 ? "▼ " + (-ch) : "–"}</td>${keys.map(j => `<td>${cell(j)}</td>`).join("")}</tr>`;
+    }).join("");
+    document.getElementById("newTable").innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
+    document.getElementById("tableSub").innerHTML = `${esc(rankingName(c) )}: the top 15 ${fieldName(c.sol) ? esc(fieldNoun(fieldName(c.sol))) : "UK universities"}. Measure columns say where each university stands among all ${N} (top 10% = better than 90% of them).`;
+  }
+
+  // ---------------------------------------------------------------- playground
+  const sliders = document.getElementById("sliders");
+  sliders.innerHTML = ["standard", "creative"].map(kind =>
+    `<h5>${kind === "standard" ? "Measures league tables use" : "Creative measures"}</h5>` +
+    D.measures.map((m, j) => m.kind !== kind ? "" : `<div class="sl"><label for="sl${j}">${esc(m.label)}</label><span class="pct" id="pc${j}"></span><input type="range" id="sl${j}" min="0" max="100" step="1" value="0" data-j="${j}"></div>`).join("")
+  ).join("");
+  const fieldSel = document.getElementById("liveField");
+  function loadPlayground(w, field) {
+    const mx = Math.max(...w) || 1;
+    D.measures.forEach((m, j) => { document.getElementById("sl" + j).value = Math.round(w[j] / mx * 100); });
+    const mine = D.groups.map((g, k) => [g, k]).filter(([g]) => g.members.includes(state.u));
+    fieldSel.innerHTML = `<option value="">All ${N} UK universities</option>` + mine.map(([g, k]) => `<option value="${k}">${esc(g.name)} (${g.members.length})</option>`).join("");
+    fieldSel.value = field == null ? "" : String(field);
+    live();
+  }
+  function live() {
+    const raw = D.measures.map((m, j) => +document.getElementById("sl" + j).value);
+    const tot = raw.reduce((a, b) => a + b, 0);
+    const w = raw.map(x => tot ? x / tot : 0);
+    D.measures.forEach((m, j) => { document.getElementById("pc" + j).textContent = tot ? pct(w[j]) + "%" : "–"; });
+    const field = fieldSel.value === "" ? ALL : D.groups[+fieldSel.value].members;
+    const r = rankIn(w, field), pos = r.findIndex(d => d.i === state.u) + 1;
+    document.getElementById("liveName").textContent = D.unis[state.u].short;
+    document.getElementById("liveRank").textContent = tot ? ord(pos) : "–";
+    document.getElementById("liveOf").textContent = tot ? `of ${field.length}` : "add some weight";
+    document.getElementById("liveTop").innerHTML = tot ? r.slice(0, 5).map(d => `<li class="${d.i === state.u ? "me" : ""}">${esc(D.unis[d.i].short)}</li>`).join("") + (pos > 5 ? `<li value="${pos}" class="me">${esc(D.unis[state.u].short)}</li>` : "") : "";
+  }
+  sliders.addEventListener("input", live);
+  fieldSel.addEventListener("change", live);
+  document.getElementById("fromTable").addEventListener("click", () => { loadPlayground(current.base, null); });
+  document.getElementById("fromRecipe").addEventListener("click", () => { loadPlayground(current.w, current.sol.field); });
+  document.getElementById("clearAll").addEventListener("click", () => { D.measures.forEach((m, j) => { document.getElementById("sl" + j).value = 0; }); live(); });
+
+  // ---------------------------------------------------------------- overview
+  const BEST = ALL.map(i => { const k = bestTable(i); return { i, k, s: D.solutions[i][k] }; });
+  function renderLevels() {
+    const colours = [css("--l0"), css("--l1"), css("--l2"), css("--l3")];
+    const counts = [0, 1, 2, 3].map(l => BEST.filter(b => b.s.level === l).length);
+    document.getElementById("levels").innerHTML = D.levels.map((l, k) => {
+      const these = BEST.filter(b => b.s.level === k).sort((a, b) => a.s.moved - b.s.moved);
+      return `<div><h4 style="color:${colours[k]}">${k + 1} · ${esc(l)} <span style="color:var(--ink-3);font-weight:400">${these.length}</span></h4><div class="chips">${these.map(b =>
+        `<button type="button" data-i="${b.i}" style="background:${colours[k]}" aria-current="${b.i === state.u}" title="${esc(D.unis[b.i].name)}: ${pct(b.s.moved)} points moved, from the ${esc(TAB[b.k].short)}">${esc(D.unis[b.i].short)}</button>`).join("") || `<span style="color:var(--ink-3);font-size:13px">nobody</span>`}</div></div>`;
+    }).join("");
+    document.getElementById("levelsSub").textContent = `Least fudge for every university, sorted by points of weight moved. ${counts[0]} can top a real table by re-weighting its own measures; ${counts[1]} need a measure the tables don't use; ${counts[2]} need a smaller field; ${counts[3]} need anything goes. Click one to see its ranking.`;
+  }
+  document.getElementById("levels").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) { state.u = +b.dataset.i; update(); window.scrollTo({ top: 0, behavior: "smooth" }); } });
+
+  // ---------------------------------------------------------------- method table
+  document.getElementById("recipeTable").innerHTML = `<thead><tr><th>Table</th><th>Rebuilt recipe</th><th>ρ</th></tr></thead><tbody>` + D.tables.map(t =>
+    `<tr><td>${esc(t.short)}<br><span style="color:var(--ink-3)">${t.n} UK universities</span></td><td>${t.w.map((x, j) => [x, j]).filter(d => d[0] > 0.004).sort((a, b) => b[0] - a[0]).map(([x, j]) => `${esc(D.measures[j].label)} ${pct(x)}%`).join(", ")}</td><td>${t.rho.toFixed(2)}</td></tr>`).join("") + `</tbody>`;
+
+  readHash();
+  update();
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", update);
+  window.addEventListener("hashchange", () => { readHash(); update(); });
+})();
+</script>
+</body>
+</html>

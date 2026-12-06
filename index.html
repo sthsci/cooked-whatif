@@ -52,6 +52,13 @@ h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025
 .ed .links a { text-decoration: none; font-weight: 600; font-size: 13.5px; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; }
 .ed .links a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .ed.soon { box-shadow: none; border-style: dashed; }
+.mock { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-height: 190px; justify-content: center; }
+.mock .mk { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
+.mock b { font-size: 21px; line-height: 1.15; letter-spacing: -.015em; }
+.mock span { color: var(--ink-2); font-size: 13.5px; }
+.meter4 { display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 6px; }
+.meter4 i { height: 8px; border-radius: 4px; background: var(--chip); }
+.meter4 i.on { background: var(--ug); }
 section { padding: 30px 0 4px; }
 section h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 8px; }
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
@@ -74,6 +81,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <svg id="pvUnis" viewBox="0 0 420 220" role="img" aria-label="Preview: UK universities by AI exposure and fame"></svg>
       <p>Each university as the sum of its courses: AI exposure and fame, plus 18 more measures from the DfE's LEO graduate data, the NSS and REF 2021. Explore them with PCA, UMAP and a Bonsai tree.</p>
       <div class="links"><a class="go" href="universities/">Open the map</a><a href="universities/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+    </article>
+    <article class="ed">
+      <span class="kick">League-table workshop · 149 universities · 6 tables</span>
+      <h2>Make your university #1</h2>
+      <div class="mock" aria-hidden="true">
+        <span class="mk">Press release · for example</span>
+        <b>University of Bath is the UK's #1 university</b>
+        <span>The Momentum &amp; Employability Index: the Complete University Guide's recipe with 35 points of weight moved.</span>
+        <span class="meter4"><i class="l0"></i><i class="l1 on"></i><i class="l2"></i><i class="l3"></i></span>
+      </div>
+      <p>Pick any university. We take a real league table's recipe and change it as little as possible until that university comes top, then show how much fudge it took.</p>
+      <div class="links"><a class="go" href="universities/number-one.html">Make it #1</a></div>
     </article>
     <article class="ed">
       <span class="kick">Imperial College London · 265 programmes</span>

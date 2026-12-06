@@ -81,6 +81,17 @@ What comes out (`scripts/analyse.py finish`):
 
 The tables use some of the same public data (entry grades, NSS, REF, graduate outcomes), so part of this agreement is built in. Wikipedia editors update the rankings boxes by hand, so a few values may lag.
 
+## Make your university #1
+
+[`number-one.html`](https://sthsci.github.io/cooked-whatif/universities/number-one.html) takes a real league table's recipe and changes it as little as possible until a chosen university comes top.
+
+- **Rebuilding the tables.** Each table (CUG, Guardian, Times, QS, THE, ARWU) is rebuilt from our nearest equivalents of what it says it measures, with non-negative weights fitted to its order of UK universities and no weight above 50%. The rebuilt recipes follow the real tables at Spearman ρ = 0.64 (Guardian) to 0.94 (QS).
+- **The smallest change.** A linear program finds the weights closest to the table's recipe (fewest points of weight moved, L1 distance) under which the university leads everyone in the field. No weight may exceed 50%.
+- **Escalation.** 1 Tweak: re-weight the table's own measures. 2 Reframe: bring in any other measure, including creative ones (low AI exposure, small size or scale, gender balance, subject mix). 3 Redraw the field: compare only with a peer group (nation, region, size band, mission group, subject profile, or a pair of these), largest first; inside a size band, size measures are not allowed. 4 Anything goes: single-measure rankings.
+- **Result.** With the least fudge across the six tables, 18 universities reach #1 by a tweak, 87 need a reframe, 44 need a smaller field, and none need anything goes.
+
+The page is an illustration of how much a ranking depends on its recipe, not a ranking. Rebuild its data with `python3 scripts/number_one.py` (writes `number-one-data.js`).
+
 ## Caveats
 
 - **AI exposure is not job loss.** The Microsoft score measures how much of a job's work people already do successfully with an AI chatbot (US Bing Copilot use, 2024). Its authors stress that it does not measure replacement. The subject-to-job mixes in `scripts/subjects.py` are judgement calls made with Claude, not survey data.
@@ -98,6 +109,7 @@ python3 scripts/fetch_rankings.py       # data/sources/rankings_wikipedia.csv (l
 python3 scripts/analyse.py prepare      # data/bonsai_input/
 BONSAI_DIR=... PYTHON=... scripts/run_bonsai.sh
 python3 scripts/analyse.py finish       # PCA, UMAP, Bonsai families -> data.js
+python3 scripts/number_one.py           # number-one-data.js for the "Make your university #1" page
 ```
 
 The raw downloads are:

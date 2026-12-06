@@ -11,6 +11,7 @@ Interactive maps of UK higher education, scored by how much of graduates' typica
 | Page | What it shows | Folder |
 |---|---|---|
 | [UK universities](https://sthsci.github.io/cooked-whatif/universities/) | All 149 UK universities as the sum of their courses: AI exposure, fame and 18 more measures, with PCA, UMAP and a Bonsai tree | [`universities/`](universities/README.md) |
+| [Make your university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | Pick any UK university: the smallest change to a real league table's recipe that puts it top, with a fudge meter and a weights playground | [`universities/`](universities/README.md) |
 | [Imperial programmes](https://sthsci.github.io/cooked-whatif/imperial/) | Every Imperial undergraduate, taught master's, MRes and doctoral programme on AI exposure × pay | [`imperial/`](imperial/README.md) |
 | [Imperial explorer](https://sthsci.github.io/cooked-whatif/imperial/explore.html) | The same programmes across 15 dimensions in 1D, 2D or 3D, with PCA | [`imperial/`](imperial/README.md) |
 | [Oxford programmes](https://sthsci.github.io/cooked-whatif/oxford/) | All 460 courses in Oxford's undergraduate A-Z and graduate course finder on AI exposure × pay, by division | [`oxford/`](oxford/README.md) |
