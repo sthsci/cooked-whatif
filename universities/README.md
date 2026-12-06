@@ -12,7 +12,8 @@ An interactive map of all 149 UK universities, each treated as the sum of its co
 - **Bonsai tree.** A radial tree of all 149 universities, reconstructed with the official Bonsai code. It is drawn as a circular cladogram, or with Bonsai's real branch lengths. Branches take a colour when every university below them shares a category.
 - **PCA section.** A scree plot, a 20 × 20 correlation heatmap, the loadings, the universities at each end of every component, and biplots.
 - **UMAP and Bonsai results.** A small UMAP map and Bonsai tree coloured by family, a table showing how faithfully each picture keeps the real distances, a heatmap of each family's profile across all 20 measures, and a card for each family with its members.
-- **University cards.** Each card shows the university's rank on every measure, its biggest subjects (with each subject's AI exposure and that university's own 5-year pay), and its five closest universities on the Bonsai tree. Search also finds new names (e.g. Bolton → University of Greater Manchester).
+- **League tables against the analysis.** Eight league-table measures sit beside the 20: the Complete University Guide, Guardian and Times guides, QS, THE and ARWU, plus a UK average and a UK position in the world tables. They can be used as axes, and a results section compares them with the analysis: predicted against actual position, what the tables reward, over- and under-placed universities, position by Bonsai family, how much of each table each picture holds, and how the tables agree with each other.
+- **University cards.** Each card shows the university's rank on every measure, its biggest subjects (with each subject's AI exposure and that university's own 5-year pay), its five closest universities on the Bonsai tree, and its league-table positions next to the position its measures predict. Search also finds new names (e.g. Bolton → University of Greater Manchester).
 - **Table, figure style panel and export.** Export any chart, the tree or the results figures as PNG, SVG or PDF. There is also a comments thread.
 
 ## The 20 measures
@@ -67,6 +68,19 @@ Among flat pictures, the tree keeps the overall layout best and the local neighb
 - AI exposure is strongly tied to hands-on work (ρ = −0.66) and health share (−0.54). It is lower where more graduates are women (−0.40) or come from low-participation areas (−0.31).
 - The Bonsai families line up with the UMAP clusters. Examples: big civic Russell Group universities with Oxford, Cambridge, Imperial, UCL and KCL; campus research universities; modern professional universities; arts and creative institutions; health, education and land-based universities.
 
+## League tables against the analysis
+
+League tables are compared with the analysis, never fed into it, so PCA, UMAP and Bonsai stay independent of them. Positions come from the rankings box on each university's English Wikipedia article (`scripts/fetch_rankings.py`, retrieved 6 December 2026): Complete University Guide 2027, Guardian University Guide 2027, Times & Sunday Times Good University Guide 2027, QS World 2027, THE World 2026 and ARWU 2026. The **UK average** orders universities by the mean of their positions in at least two of the three UK guides (128 universities). The **world position** orders UK universities by the geometric mean of their QS and THE positions (108 universities). World bands such as 151–200 count as their midpoint.
+
+What comes out (`scripts/analyse.py finish`):
+
+- **PCA 1 is close to a league table.** Spearman ρ between standing and PCA 1 is 0.78 for the UK average and 0.93 for the world position.
+- **Higher-placed universities have more AI exposure:** ρ 0.39 (UK) and 0.47 (world). More of their graduates go into desk-based professional jobs, where AI chatbots are most applicable.
+- **The 20 measures rebuild most of the tables.** A ridge regression scored leave-one-out gives R² 0.72 for the UK average, typically within 14 places. For the world position it gives R² 0.92, within 6 places. The UK guides reward research quality, student satisfaction and entry grades. The world rankings reward research power above all.
+- **Every picture holds about the same share of the table.** We predicted each university's position from its five nearest ranked neighbours. For the UK average, the result scores ρ 0.71 in the full 20 dimensions, 0.70 in 2D PCA, 0.70 in 2D UMAP and 0.73 on the Bonsai tree. AI exposure alone scores 0.21, and entry grades alone 0.62.
+
+The tables use some of the same public data (entry grades, NSS, REF, graduate outcomes), so part of this agreement is built in. Wikipedia editors update the rankings boxes by hand, so a few values may lag.
+
 ## Caveats
 
 - **AI exposure is not job loss.** The Microsoft score measures how much of a job's work people already do successfully with an AI chatbot (US Bing Copilot use, 2024). Its authors stress that it does not measure replacement. The subject-to-job mixes in `scripts/subjects.py` are judgement calls made with Claude, not survey data.
@@ -80,6 +94,7 @@ Among flat pictures, the tree keeps the overall layout best and the local neighb
 python3 scripts/prepare_sources.py <leo_provider_csv> <nss_summary_xlsx> <ref_profiles_xlsx>   # once, from the raw downloads
 python3 scripts/build_table.py          # data/universities.csv, university_subjects.csv, subjects.csv
 python3 scripts/fetch_wikipedia.py      # data/sources/wikipedia_pageviews.csv (slow, rate-limited)
+python3 scripts/fetch_rankings.py       # data/sources/rankings_wikipedia.csv (league tables)
 python3 scripts/analyse.py prepare      # data/bonsai_input/
 BONSAI_DIR=... PYTHON=... scripts/run_bonsai.sh
 python3 scripts/analyse.py finish       # PCA, UMAP, Bonsai families -> data.js
@@ -98,4 +113,4 @@ The raw downloads are:
 - DfE LEO and OfS NSS: Open Government Licence v3.0. REF 2021: UKRI / Research England.
 - Microsoft Research, *Working with AI* (Tomlinson, Jaffe, Wang, Counts & Suri): CC BY 4.0.
 - Bonsai: de Groot, Morillo Leonardo, Pachkov & van Nimwegen, *Bonsai: Tree representations for distortion-free visualization and exploratory analysis of single-cell omics data* (bioRxiv 2025; Nature Biotechnology 2026). Code under CC BY-NC 4.0. It is used here only to compute the tree, which is stored in `data/bonsai_output/final_bonsai/`. No Bonsai code is redistributed.
-- Page views: Wikimedia Foundation pageviews API.
+- Page views: Wikimedia Foundation pageviews API. League-table positions: as recorded on English Wikipedia (CC BY-SA 4.0); the tables belong to their publishers.

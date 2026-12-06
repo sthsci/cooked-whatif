@@ -13,6 +13,7 @@ Bonsai uses these error bars; PCA and UMAP use the (imputed) values.
 """
 import json
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -61,6 +62,39 @@ MODEL_SD = {"ai": 0.3, "physical": 0.3, "breadth": 0.1, "premium": 0.15, "pay_gr
 IMPUTED_SD = 5.0   # effectively "unknown" for Bonsai
 FLOOR_SD = 0.05
 
+# league tables, compared with the analysis but never fed into it
+# key, column in rankings_wikipedia.csv (None = built here), label, short label, scope
+RANKINGS = [
+    ("rank_uk", None, "UK league tables, average position", "UK average", "uk"),
+    ("rank_cug", "Complete", "Complete University Guide 2027", "Complete Guide", "uk"),
+    ("rank_guardian", "The_Guardian", "Guardian University Guide 2027", "Guardian", "uk"),
+    ("rank_times", "Times/Sunday_Times", "Times & Sunday Times Good University Guide 2027", "Times", "uk"),
+    ("rank_world", None, "World rankings, position among UK universities (QS and THE)", "World, UK position", "world"),
+    ("rank_qs", "QS_W", "QS World University Rankings 2027", "QS", "world"),
+    ("rank_the", "THE_W", "THE World University Rankings 2026", "THE", "world"),
+    ("rank_arwu", "ARWU_W", "Academic Ranking of World Universities (ARWU) 2026", "ARWU", "world"),
+]
+RANK_KEYS = [r[0] for r in RANKINGS]
+
+
+def rank_number(s):
+    """'12', '12=', '=12', '12th' -> 12; a band '151–200' -> its midpoint; '1501+' -> 1501."""
+    nums = [float(x) for x in re.findall(r"\d+", str(s or ""))]
+    if not nums:
+        return np.nan
+    return (nums[0] + nums[1]) / 2 if len(nums) >= 2 else nums[0]
+
+
+def load_rankings(u):
+    r = pd.read_csv(DATA / "sources" / "rankings_wikipedia.csv", dtype=str).fillna("").set_index("ukprn")
+    for key, col, *_ in RANKINGS:
+        if col:
+            u[key] = u.ukprn.map(r[col].map(rank_number)).astype(float)
+    nat = u[["rank_cug", "rank_guardian", "rank_times"]]
+    u["rank_uk"] = nat.mean(axis=1).where(nat.notna().sum(axis=1) >= 2).rank(method="min")
+    u["rank_world"] = np.log(u[["rank_qs", "rank_the"]]).mean(axis=1).rank(method="min")
+    return u
+
 
 def load():
     u = pd.read_csv(DATA / "universities.csv", dtype={"ukprn": str})
@@ -82,7 +116,7 @@ def load():
     nss = pd.read_csv(DATA / "sources" / "ofs_nss_2026_provider_all_undergraduates.csv", dtype=str)
     nss["r"] = pd.to_numeric(nss.Responses, errors="coerce")
     u["nss_n"] = u.ukprn.map(nss[nss.Question.str.startswith("Theme")].groupby("UKPRN").r.mean())
-    return u
+    return load_rankings(u)
 
 
 def matrices(u):
@@ -222,6 +256,95 @@ def clade_families(tree, leaves, k=7, min_size=6):
     return np.array([lab[x] for x in leaves])
 
 
+def ranking_analysis(u, Z, scores, emb, emb3, D_feat, D_tree, fam, fam_label):
+    """How the league tables line up with the 20 measures, PCA, UMAP and the Bonsai tree."""
+    from scipy.spatial.distance import pdist, squareform
+    from scipy.stats import spearmanr
+    from sklearn.linear_model import Ridge, RidgeCV
+    from sklearn.model_selection import LeaveOneOut, cross_val_predict
+    measures = [c for c, _, _ in FEATURES] + ["pc1", "pc2", "pc3"]
+    M = {c: u[c].astype(float).to_numpy() for c, _, _ in FEATURES}
+    for j in range(3):
+        M[f"pc{j + 1}"] = scores[:, j]
+    rank = {k: u[k].astype(float).to_numpy() for k in RANK_KEYS}
+    standing = {k: -v for k, v in rank.items()}  # higher = placed higher in the table
+
+    def rho(a, b):
+        ok = ~np.isnan(a) & ~np.isnan(b)
+        return round(float(spearmanr(a[ok], b[ok]).statistic), 3) if ok.sum() >= 8 else None
+
+    corr = {k: {m: rho(standing[k], M[m]) for m in measures} for k in RANK_KEYS}
+    agree = {a: {b: rho(standing[a], standing[b]) for b in RANK_KEYS} for a in RANK_KEYS}
+
+    # how much of the table each picture already "knows": predict a university's position from its
+    # 5 nearest ranked neighbours in that picture, then compare with its real position
+    def knn_pred(D, y, k=5):
+        ok = np.where(~np.isnan(y))[0]
+        pred = np.full(len(y), np.nan)
+        for i in ok:
+            d = D[i, ok].copy()
+            d[ok == i] = np.inf
+            pred[i] = y[ok[np.argsort(d)[:k]]].mean()
+        return pred
+    one = lambda col: squareform(pdist(Z[:, [c for c, _, _ in FEATURES].index(col)][:, None]))
+    pictures = [("All 20 measures, no reduction", D_feat), ("PCA, first 2 components", squareform(pdist(scores[:, :2]))),
+                ("PCA, first 3 components", squareform(pdist(scores[:, :3]))), ("UMAP 2D", squareform(pdist(emb))),
+                ("UMAP 3D", squareform(pdist(emb3))), ("Bonsai tree", D_tree),
+                ("AI exposure alone", one("ai")), ("Entry grades alone", one("entry"))]
+    know = []
+    for name, D in pictures:
+        row = dict(method=name)
+        for k in ("rank_uk", "rank_world"):
+            row[k] = rho(knn_pred(D, rank[k]), rank[k])
+        know.append(row)
+    tree_nb = {k: knn_pred(D_tree, rank[k]) for k in ("rank_uk", "rank_world")}
+
+    # a ridge model of the position from the 20 standardised measures, scored leave-one-out
+    models, preds, over, under = {}, {}, {}, {}
+    for k in ("rank_uk", "rank_world"):
+        y = rank[k]
+        ok = ~np.isnan(y)
+        alpha = float(RidgeCV(alphas=np.logspace(-2, 3, 40)).fit(Z[ok], y[ok]).alpha_)
+        loo = cross_val_predict(Ridge(alpha=alpha), Z[ok], y[ok], cv=LeaveOneOut())
+        loo = np.clip(loo, 1, ok.sum())
+        fit = Ridge(alpha=alpha).fit(Z[ok], y[ok])
+        r2 = 1 - ((y[ok] - loo) ** 2).sum() / ((y[ok] - y[ok].mean()) ** 2).sum()
+        # coefficient in places per standard deviation; positive = lifts a university up the table
+        coef = {FEATURES[i][0]: round(float(-fit.coef_[i]), 2) for i in range(len(FEATURES))}
+        models[k] = dict(n=int(ok.sum()), alpha=round(alpha, 2), r2=round(float(r2), 3), rho=rho(-loo, -y[ok]),
+                         mae=round(float(np.mean(np.abs(y[ok] - loo))), 1), coef=coef)
+        p = np.full(len(y), np.nan)
+        p[ok] = loo
+        preds[k] = p
+        res = y - p  # negative = placed higher than its profile predicts
+        idx = np.where(ok)[0]
+        o = idx[np.argsort(res[idx])]
+        over[k] = [dict(id=u.ukprn[i], rank=int(y[i]), pred=round(float(p[i]), 1)) for i in o[:10]]
+        under[k] = [dict(id=u.ukprn[i], rank=int(y[i]), pred=round(float(p[i]), 1)) for i in o[::-1][:10]]
+
+    families = {}
+    for f in sorted(set(fam)):
+        sel = fam == f
+        r_uk = rank["rank_uk"][sel]
+        r_uk = r_uk[~np.isnan(r_uk)]
+        r_w = rank["rank_world"][sel]
+        r_w = r_w[~np.isnan(r_w)]
+        families[fam_label(f)] = dict(n=int(len(r_uk)), uk_med=float(np.median(r_uk)) if len(r_uk) else None,
+                                      uk_q1=float(np.percentile(r_uk, 25)) if len(r_uk) else None,
+                                      uk_q3=float(np.percentile(r_uk, 75)) if len(r_uk) else None,
+                                      world_n=int(len(r_w)), world_med=float(np.median(r_w)) if len(r_w) else None)
+    per = {}
+    for i, x in enumerate(u.ukprn):
+        vals = [preds["rank_uk"][i], tree_nb["rank_uk"][i], preds["rank_world"][i], tree_nb["rank_world"][i]]
+        if not all(np.isnan(v) for v in vals):
+            per[x] = [None if np.isnan(v) else round(float(v), 1) for v in vals]
+    return dict(
+        list=[dict(key=k, label=l, short=sh, scope=sc, n=int((~np.isnan(rank[k])).sum())) for k, _, l, sh, sc in RANKINGS],
+        measures=measures, corr=corr, agree=agree, know=know, models=models, over=over, under=under,
+        families=families, per=per, retrieved="2026-12-06",
+    )
+
+
 def finish():
     from sklearn.decomposition import PCA
     from sklearn.cluster import AgglomerativeClustering
@@ -272,6 +395,7 @@ def finish():
     methods = [("Bonsai tree (distance along branches)", D_tree), ("PCA, first 2 components", squareform(pdist(scores[:, :2]))),
                ("PCA, first 3 components", squareform(pdist(scores[:, :3]))), ("UMAP 2D", squareform(pdist(emb))), ("UMAP 3D", squareform(pdist(emb3)))]
     fidelity = [dict(method=m, rho=round(float(spearmanr(D_feat[iu], D[iu]).statistic), 3), knn=round(knn_kept(D), 3)) for m, D in methods]
+    rankings = ranking_analysis(u, Z, scores, emb, emb3, D_feat, D_tree, fam, fam_label)
     near = {}
     for i, x in enumerate(leaves):
         order_i = [j for j in np.argsort(D_tree[i]) if j != i][:5]
@@ -286,6 +410,7 @@ def finish():
                  loadings=[{FEATURES[i][0]: round(float(comps[j, i]), 4) for i in range(len(FEATURES))} for j in range(4)],
                  corr=np.round(np.corrcoef(Z, rowvar=False), 3).tolist()),
         tree=tree, bonsai_folder=folder.name, newick=nwk, families=families, fidelity=fidelity, tree_stats=tree_stats, near=near,
+        rankings=rankings,
         bonsai_version=(BOUT / "bonsai_version.txt").read_text().strip() if (BOUT / "bonsai_version.txt").exists() else "",
         imputed={u.ukprn[i]: [FEATURES[f][0] for f in range(len(FEATURES)) if imp[f, i]] for i in range(len(u)) if imp[:, i].any()},
     )
@@ -304,6 +429,16 @@ def finish():
     for f in fidelity:
         print(f)
     print(tree_stats)
+    R = rankings
+    print("rankings n:", {r["key"]: r["n"] for r in R["list"]})
+    print("AI vs UK/world standing:", R["corr"]["rank_uk"]["ai"], R["corr"]["rank_world"]["ai"], "PC1:", R["corr"]["rank_uk"]["pc1"], R["corr"]["rank_world"]["pc1"])
+    for k in R["know"]:
+        print(k)
+    for k, m in R["models"].items():
+        print(k, {a: m[a] for a in ("n", "alpha", "r2", "rho", "mae")}, sorted(m["coef"].items(), key=lambda kv: -abs(kv[1]))[:6])
+    print("over (uk):", [(u.loc[u.ukprn == o["id"], "short"].iloc[0], o["rank"], o["pred"]) for o in R["over"]["rank_uk"][:6]])
+    print("under (uk):", [(u.loc[u.ukprn == o["id"], "short"].iloc[0], o["rank"], o["pred"]) for o in R["under"]["rank_uk"][:6]])
+    print({f: (v["n"], v["uk_med"]) for f, v in R["families"].items()})
 
 
 def write_data_js(u, emb, analysis):
@@ -312,7 +447,7 @@ def write_data_js(u, emb, analysis):
     e = emb.set_index("ukprn")
     num_cols = ["grads", "ai", "physical", "pay1", "pay3", "pay5", "pay_growth", "premium", "work_study5", "further_study1",
                 "women", "polar4_q1", "entry", "breadth", "n_subjects", "stem", "health", "arts_hums", "nss", "ref_gpa",
-                "ref_fte", "ref_4star", "research_power", "fame"]
+                "ref_fte", "ref_4star", "research_power", "fame"] + RANK_KEYS
     unis = []
     for _, r in u.iterrows():
         d = {c: (None if pd.isna(r[c]) else (round(float(r[c]), 4) if isinstance(r[c], float) else r[c])) for c in num_cols}
@@ -332,6 +467,7 @@ def write_data_js(u, emb, analysis):
                     ref="REF 2021 results, quality profiles (UKRI/Research England).",
                     ai="Tomlinson et al., Working with AI, data v1.1, github.com/microsoft/working-with-ai (CC BY 4.0).",
                     wiki="Wikimedia pageviews API, English Wikipedia, user views Nov 2025 to Oct 2026.",
+                    rankings="League-table positions as recorded in each university's Wikipedia rankings box (Complete University Guide 2027, Guardian 2027, Times/Sunday Times 2027, QS 2027, THE 2026, ARWU 2026), retrieved 6 December 2026.",
                     bonsai="Bonsai (de Groot, Morillo Leonardo, Pachkov & van Nimwegen), github.com/dhdegroot/Bonsai-data-representation (CC BY-NC 4.0)."))
     blob = dict(meta=meta, analysis=analysis, universities=unis)
     (ROOT / "data.js").write_text("window.UNIS = " + json.dumps(blob, separators=(",", ":"), ensure_ascii=False) + ";\n", encoding="utf-8")

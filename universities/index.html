@@ -220,6 +220,15 @@ html[data-look="gazette"] .mh-orn { height: 70px; align-items: center; }
 .fidelity td.m { white-space: normal; }
 .fidelity .bar { display: inline-block; width: 70px; height: 6px; background: var(--chip); border-radius: 3px; position: relative; vertical-align: middle; margin-right: 6px; overflow: hidden; }
 .fidelity .bar i { position: absolute; inset: 0 auto 0 0; background: var(--ink-2); border-radius: 3px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; flex: none; }
+.seg button { border: 0; background: var(--card); color: var(--ink-2); font: 600 12.5px/1 var(--font); padding: 7px 13px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.rankbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 14px 0 0; font-size: 13px; color: var(--ink-2); }
+.ranklist { margin: 4px 0 0; padding-left: 24px; font-size: 13px; color: var(--ink-2); }
+.ranklist li { padding: 4px 0; border-bottom: 1px solid var(--grid); cursor: pointer; }
+.ranklist li:hover b { text-decoration: underline; }
+.ranklist b { color: var(--ink); font-weight: 600; }
+.ranklist .gap { float: right; font-variant-numeric: tabular-nums; color: var(--ink-3); margin-left: 10px; }
 .famcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; margin-top: 18px; }
 .famcard { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--card); font-size: 13px; color: var(--ink-2); }
 .famcard h3 { margin: 0 0 4px; font-size: 15px; color: var(--ink); display: flex; gap: 8px; align-items: center; }
@@ -320,6 +329,35 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <div class="famcards" id="famcards"></div>
   </section>
 
+  <section id="rankings">
+    <h2>League tables against the analysis</h2>
+    <p class="sub" id="rankIntro"></p>
+    <div class="rankbar"><span>Compare with</span><div class="seg" id="rankSeg"><button type="button" data-k="rank_uk" aria-pressed="true">UK league tables</button><button type="button" data-k="rank_world" aria-pressed="false">World rankings</button></div><span id="rankBarNote"></span></div>
+    <div class="resgrid">
+      <figure class="res"><figcaption><span><b>Where the 20 measures put each university</b>, and where the tables do</span> <button type="button" class="linkbtn" id="rankOpen">Open in the main map →</button></figcaption><svg id="rankScatter" viewBox="0 0 440 400" role="img" aria-label="Predicted against actual league-table position"></svg>
+        <p class="note" id="rankScatterNote"></p></figure>
+      <div class="res"><h3>What the tables reward</h3><svg id="rankCoef" viewBox="0 0 440 420" role="img" aria-label="How much each measure moves a university up or down the table"></svg>
+        <p class="note" id="rankCoefNote"></p></div>
+    </div>
+    <div class="resgrid">
+      <div class="res"><h3>Placed higher than its measures predict</h3><ol class="ranklist" id="rankOver"></ol></div>
+      <div class="res"><h3>Placed lower than its measures predict</h3><ol class="ranklist" id="rankUnder"></ol></div>
+    </div>
+    <div class="resgrid">
+      <figure class="res"><figcaption><b>League-table position by Bonsai family</b></figcaption><svg id="rankFam" viewBox="0 0 440 300" role="img" aria-label="League-table position of each Bonsai family"></svg>
+        <p class="note">Each dot is a ranked university, placed by its position. The bar spans the middle half of the family and the tick marks its median.</p></figure>
+      <div class="res"><h3>How much of the table does each picture already hold?</h3><table class="fidelity" id="rankKnow"></table>
+        <p class="note" id="rankKnowNote"></p></div>
+    </div>
+    <div class="resgrid">
+      <div class="res"><h3>How each table lines up with the measures</h3><svg id="rankHeat" viewBox="0 0 600 300" role="img" aria-label="Correlation between each league table and each measure"></svg>
+        <p class="note">Spearman's ρ between position in each table and each measure, over the universities that table ranks. Red: universities higher in the table score higher on the measure. Blue: they score lower. Hover a cell for the value.</p></div>
+      <div class="res"><h3>Do the tables agree with each other?</h3><svg id="rankAgree" viewBox="0 0 420 400" role="img" aria-label="Agreement between league tables"></svg>
+        <p class="note">Spearman's ρ between the positions two tables give the universities they both rank.</p></div>
+    </div>
+    <p class="note" style="color:var(--ink-3);font-size:12px;margin-top:14px">League tables are built partly from the same public data used here: entry grades, NSS satisfaction, REF research and graduate outcomes. Some agreement is therefore built in. Positions are the ones recorded in each university's Wikipedia rankings box on 6 December 2026, which editors update by hand. Banded world positions are drawn at the middle of the band.</p>
+  </section>
+
   <section id="dimensions">
     <h2>The measures</h2>
     <p class="sub">The badge on each card says what a measure rests on. <span class="badge">Data</span> is straight from public data. <span class="badge">Data × job mix</span> combines each university's real mix of subjects with an assumed set of typical jobs per subject. <span class="badge">Analysis</span> is computed from all the measures together. The subject-to-job mixes are judgement calls made with Claude, set out in <code>scripts/subjects.py</code>.</p>
@@ -338,6 +376,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <li><b>AI exposure</b> is the share-weighted average of each subject's AI exposure. A subject's AI exposure is the average Microsoft Research AI-applicability score of an assumed mix of typical jobs for its graduates, including the non-graduate jobs many hold. Its authors stress that the score measures how much of a job's work AI chatbots already do, not whether the job will be replaced.</li>
       <li><b>Pay, employment, women, low-participation areas and entry grades</b> come from LEO, tax year 2022-23: graduates' real earnings and outcomes from tax and benefit records, 1, 3 and 5 years after graduating. Entry grades are estimated average A-level points from LEO's prior-attainment bands. The pay premium compares a university's 5-year pay with what its subject mix would earn at national subject medians.</li>
       <li><b>Fame</b> is English Wikipedia page views over 12 months (Nov 2025 – Oct 2026), a rough stand-in for how well known a university is. <b>Research</b> comes from REF 2021: GPA is the staff-weighted average star rating and research power is GPA × staff submitted. <b>Student satisfaction</b> is the average positivity of the NSS 2026 themes.</li>
+      <li><b>League tables</b> (Complete University Guide 2027, Guardian 2027, Times & Sunday Times 2027, QS 2027, THE 2026, ARWU 2026) are taken from each university's English Wikipedia rankings box on 6 December 2026. The UK average needs at least two of the three UK guides, and the world position uses QS and THE. They are compared with the analysis but never used in PCA, UMAP or Bonsai. “Predicted” positions come from a ridge regression on the 20 standardised measures, scored leave-one-out: each university's position is predicted by a model that never saw it.</li>
       <li>Missing values (mostly REF for small specialist institutions) are filled with the median for PCA and UMAP, and given very wide error bars for Bonsai. The card for each university lists anything that was filled in.</li>
     </ul>
   </section>
@@ -416,6 +455,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       desc: "REF 2021 GPA multiplied by the number of research staff submitted: how much highly rated research a university does.", src: "REF 2021 quality profiles" },
     { key: "grads", label: "Size", long: "Size (graduates in the latest cohort)", basis: "Data", log: true, fmt: v => Math.round(v).toLocaleString("en-GB") + " graduates", tick: big, lo: "smaller", hi: "bigger",
       desc: "Number of first-degree graduates in the latest LEO cohort.", src: "DfE LEO 2022-23" },
+    { key: "rank_uk", label: "UK league tables", short: "UK average", long: "UK league tables: average position (1 = top)", rank: true, lo: "lower in the UK tables", hi: "higher in the UK tables",
+      desc: "The average of a university's positions in the Complete University Guide, the Guardian University Guide and the Times & Sunday Times Good University Guide (2027 editions), put back in order from 1. It needs at least two of the three. League tables are compared with the analysis but never used in PCA, UMAP or Bonsai.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
+    { key: "rank_cug", label: "Complete University Guide", short: "Complete", long: "Complete University Guide 2027 position", rank: true, table: false, lo: "lower in the table", hi: "higher in the table",
+      desc: "Position in the Complete University Guide 2027. It weights entry standards, student satisfaction, research quality, graduate prospects, completion and spending.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
+    { key: "rank_guardian", label: "Guardian University Guide", short: "Guardian", long: "Guardian University Guide 2027 position", rank: true, table: false, lo: "lower in the table", hi: "higher in the table",
+      desc: "Position in the Guardian University Guide 2027. It is built around teaching: satisfaction, entry scores, value added, staff ratios, continuation and graduate careers. It leaves research out.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
+    { key: "rank_times", label: "Times & Sunday Times guide", short: "Times", long: "Times & Sunday Times Good University Guide 2027 position", rank: true, table: false, lo: "lower in the table", hi: "higher in the table",
+      desc: "Position in the Times & Sunday Times Good University Guide 2027: teaching and student experience, research, entry standards, graduate prospects, firsts and 2:1s, completion and staff ratios.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
+    { key: "rank_world", label: "World rankings (UK position)", short: "World, UK position", long: "World rankings: position among UK universities (1 = top)", rank: true, lo: "lower in the world tables", hi: "higher in the world tables",
+      desc: "UK universities put in order by the geometric mean of their QS 2027 and THE 2026 world positions (or by whichever one ranks them). ARWU is left out of this average because it ranks only 59 UK universities, mostly in wide bands.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
+    { key: "rank_qs", label: "QS world position", short: "QS", long: "QS World University Rankings 2027 position", rank: true, logRank: true, table: false, lo: "lower in QS", hi: "higher in QS",
+      desc: "World position in the QS World University Rankings 2027, which lean on academic and employer reputation surveys. Banded positions (e.g. 801–850) are drawn at the middle of the band.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
+    { key: "rank_the", label: "THE world position", short: "THE", long: "THE World University Rankings 2026 position", rank: true, logRank: true, table: false, lo: "lower in THE", hi: "higher in THE",
+      desc: "World position in the Times Higher Education World University Rankings 2026: teaching, research environment, research quality, industry and international outlook. Bands are drawn at their middle.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
+    { key: "rank_arwu", label: "ARWU world position", short: "ARWU", long: "Academic Ranking of World Universities 2026 position", rank: true, logRank: true, table: false, lo: "lower in ARWU", hi: "higher in ARWU",
+      desc: "World position in the Shanghai Academic Ranking of World Universities 2026, which counts Nobel prizes, highly cited researchers and papers in Nature and Science. Bands are drawn at their middle.", src: "Wikipedia rankings boxes, retrieved 6 Dec 2026" },
     { key: "umap1", label: "UMAP 1", long: "UMAP 1", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0),
       desc: "First axis of a two-dimensional UMAP embedding of all 20 standardised measures. Only nearness matters: universities close together have similar profiles.", src: "UMAP (n_neighbors 12, min_dist 0.25)" },
     { key: "umap2", label: "UMAP 2", long: "UMAP 2", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0),
@@ -424,7 +479,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     { key: "umap3d2", label: "UMAP 3D 2", long: "UMAP 3D 2", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0), desc: "Axis 2 of the 3D UMAP embedding.", src: "UMAP 3D" },
     { key: "umap3d3", label: "UMAP 3D 3", long: "UMAP 3D 3", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0), desc: "Axis 3 of the 3D UMAP embedding.", src: "UMAP 3D" },
     { key: "family", label: "Bonsai family", long: "Bonsai family", basis: "Analysis", cat: true,
-      cats: [], desc: "Groups of universities that sit close together on the Bonsai tree (average-linkage cut of the distances along its branches). Numbered from lowest to highest average AI exposure.", src: "Bonsai tree" },
+      cats: [], desc: "Groups of universities that sit close together on the Bonsai tree. The tree is cut top-down into seven clades of at least six universities; smaller side branches form one “Small branches” group. Numbered from lowest to highest average AI exposure.", src: "Bonsai tree" },
     { key: "field", label: "Group", long: "Russell Group membership", basis: "Data", cat: true,
       cats: [["Russell Group", "--f-eng"], ["Other universities", "--f-com"]], desc: "Whether the university belongs to the Russell Group of 24 research-intensive universities (Queen's University Belfast, the 24th, is not in the LEO data).", src: "Russell Group membership" },
     { key: "level", label: "Nation", long: "Nation", basis: "Data", cat: true,
@@ -465,6 +520,16 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     p.hay = (p.name + " " + p.short + " " + (p.wiki || "") + " " + (p.region || "") + " " + p.dims.nation + " " + p.dims.russell + " " + p.dims.family).toLowerCase();
   });
   const BY_ID = new Map(); P.forEach(p => BY_ID.set(p.id, p));
+  // league-table positions are stored as ranks (1 = top). They are drawn as minus the rank (minus log10 rank for the
+  // world tables), so that further up or right always means higher in the table, and formatted back as "#rank".
+  DIMS.filter(d => d.rank).forEach(d => {
+    d.basis = "Rankings";
+    const toV = d.logRank ? r => -Math.log10(r) : r => -r, toR = d.logRank ? v => Math.pow(10, -v) : v => -v;
+    d.toRank = toR;
+    d.fmt = v => "#" + Math.round(toR(v));
+    d.tick = v => { const r = Math.round(toR(v)); return r >= 1 ? "#" + r : ""; };
+    P.forEach(p => { const r = p.dims[d.key]; p.dims[d.key] = r == null ? null : toV(r); });
+  });
   const val = (p, key) => p.dims[key];
   // stable domains and percentiles over all universities
   const SORTED = {};
@@ -502,6 +567,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   function colourOf(p) {
     if (!state.c) return FK.mono() ? css("--ink") : css("--single");
     const d = DIM[state.c], v = val(p, state.c);
+    if (d.rank && p.missing && p.missing.has(state.c)) return css("--ink-3");
     if (d.cat) { if (FK.mono()) return css("--ink"); const c = d.cats.find(c => c[0] === v); return c ? css(c[1]) : css("--single"); }
     const t = numT(d, v);
     if (FK.mono()) return d3.interpolateGreys(0.25 + t * 0.7);
@@ -577,7 +643,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   document.querySelectorAll(".viewtabs button").forEach(b => b.onclick = () => { state.view = b.dataset.view; refresh(true); });
   document.getElementById("treeLengths").onchange = e => { state.lengths = e.target.checked; refresh(true); };
 
-  const inFilter = p => state.levels.has(p.level) && (state.field === "all" || p.dims.field === state.field);
+  const rankHidden = p => state.view !== "tree" && [state.x, state.y, state.z].some(k2 => k2 && DIM[k2] && DIM[k2].rank && p.missing.has(k2));
+  const inFilter = p => state.levels.has(p.level) && (state.field === "all" || p.dims.field === state.field) && !rankHidden(p);
   const visible = () => P.filter(inFilter);
   const matches = p => !state.q || state.q.split(/\s+/).every(t => p.hay.includes(t));
   const emphasised = p => matches(p) && (!state.hl || val(p, state.c) === state.hl);
@@ -585,6 +652,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const PRESETS = [
     ["The original: AI exposure × fame", { view: "map", x: "ai", y: "fame", z: null, c: "field" }],
     ["AI exposure × pay after 5 years", { view: "map", x: "ai", y: "pay5", z: null, c: "field" }],
+    ["League tables × AI exposure", { view: "map", x: "ai", y: "rank_uk", z: null, c: "field" }],
+    ["World rankings × PCA 1", { view: "map", x: "pc1", y: "rank_world", z: null, c: "family" }],
     ["UMAP map", { view: "map", x: "umap1", y: "umap2", z: null, c: "family" }],
     ["Bonsai tree", { view: "tree", c: "family" }],
     ["PCA biplot", { view: "map", x: "pc1", y: "pc2", z: null, c: "family" }],
@@ -1145,9 +1214,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
   function cardHTML(p) {
     const axes = [state.x, state.y, state.z, state.c].filter(Boolean);
-    const order = NUM.filter(d => !/^umap3d/.test(d.key)).sort((a, b) => (axes.includes(b.key) - axes.includes(a.key)));
+    const order = NUM.filter(d => !/^umap3d/.test(d.key) && (!d.rank || d.key === "rank_uk" || d.key === "rank_world" || axes.includes(d.key))).sort((a, b) => (axes.includes(b.key) - axes.includes(a.key)));
     const subj = p.subjects.slice(0, 6).map(([code, sh, pay5]) => `<li style="--w:${(sh / p.subjects[0][1]).toFixed(3)}"><span class="nm" title="${esc(SUBJ[code].name)}">${esc(SUBJ[code].name)}</span><span class="sh">${Math.round(sh * 100)}%</span><span class="ai">${SUBJ[code].ai.toFixed(2)}</span><span class="py">${pay5 ? k(pay5) : "–"}</span></li>`).join("");
-    const miss = [...p.missing].map(k2 => DIM[k2].label);
+    const miss = [...p.missing].filter(k2 => !DIM[k2].rank).map(k2 => DIM[k2].label);
     return `<div class="head">${symIcon(shapeIndex(p), colourOf(p))}<span>${esc(p.dims.nation)}</span><span class="aw">${esc(p.dims.russell === "Russell Group" ? "Russell Group · " : "")}${esc(p.dims.family)}</span><button class="close" aria-label="Unpin">×</button></div>
       <h3>${esc(p.name)}</h3>
       <div class="dept">${esc(p.region || "")}${p.wiki ? ` · <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g, "_"))}" target="_blank" rel="noopener">Wikipedia ↗</a>` : ""}</div>
@@ -1157,8 +1226,23 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <ul class="subj">${subj}</ul>
       <div class="sec"><span>Closest on the Bonsai tree</span><span></span></div>
       <div class="note" style="color:var(--ink-2)">${(AN.near[p.id] || []).map(id => esc((BY_ID.get(id) || {}).short || id)).join(" · ")}</div>
+      ${leagueHTML(p)}
       ${miss.length ? `<div class="note">Not available, drawn at the median: ${esc(miss.join(", "))}.</div>` : ""}
       ${state.pinned === p ? "" : `<div class="note">Click to pin</div>`}`;
+  }
+  function leagueHTML(p) {
+    if (!AN.rankings) return "";
+    const has = k2 => !p.missing.has(k2);
+    const part = keys => keys.filter(has).map(k2 => `${DIM[k2].short} <b>${DIM[k2].fmt(val(p, k2))}</b>`).join(" · ");
+    const uk = part(["rank_cug", "rank_guardian", "rank_times"]), wd = part(["rank_qs", "rank_the", "rank_arwu"]);
+    const head = `<div class="sec"><span>League tables</span><span></span></div>`;
+    if (!uk && !wd) return head + `<div class="note">Not ranked by the league tables used here.</div>`;
+    const per = AN.rankings.per[p.id] || [], r = v => "#" + Math.round(v);
+    const lines = [];
+    if (uk) lines.push(`UK: ${uk}`);
+    if (wd) lines.push(`World: ${wd}`);
+    if (has("rank_uk") && per[0] != null) lines.push(`UK average ${r(DIM.rank_uk.toRank(val(p, "rank_uk")))}. Its 20 measures predict ${r(per[0])}; its Bonsai neighbours average ${r(per[1])}.`);
+    return head + `<div class="note" style="color:var(--ink-2)">${lines.join("<br>")}</div>`;
   }
   function showCard() {
     const p = state.pinned || state.hover;
@@ -1252,7 +1336,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       normalise(); refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   }
-  const COLS = [{ key: "title", label: "University" }, { key: "level", label: "Nation" }, { key: "field", label: "Group" }].concat(NUM.map(d => ({ key: d.key, label: d.label, d })));
+  const TNUM = NUM.filter(d => d.table !== false);
+  const COLS = [{ key: "title", label: "University" }, { key: "level", label: "Nation" }, { key: "field", label: "Group" }].concat(TNUM.map(d => ({ key: d.key, label: d.label, d })));
   document.getElementById("thead").innerHTML = COLS.map(c => `<th><button data-k="${c.key}" aria-sort="none">${esc(c.label)}</button></th>`).join("");
   document.querySelectorAll("#thead button").forEach(b => b.onclick = () => {
     const k2 = b.dataset.k; state.sort = { k: k2, dir: state.sort.k === k2 ? -state.sort.dir : (k2 === "title" || k2 === "level" || k2 === "field" ? 1 : -1) }; renderTable();
@@ -1263,7 +1348,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const rows = visible().filter(matches).sort((a, b) => { const va = get(a), vb = get(b); return (va < vb ? -1 : va > vb ? 1 : 0) * dir || a.title.localeCompare(b.title); });
     document.querySelectorAll("#thead button").forEach(b => b.setAttribute("aria-sort", b.dataset.k === sk ? (dir > 0 ? "ascending" : "descending") : "none"));
     document.getElementById("tableCount").textContent = `${rows.length} of ${P.length}`;
-    document.getElementById("tbody").innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}"><td><b>${esc(p.name)}</b></td><td>${esc(p.dims.nation)}</td><td>${p.dims.russell === "Russell Group" ? "Russell" : ""}</td>${NUM.map(d => `<td>${p.missing.has(d.key) ? "n/a" : d.fmt(val(p, d.key))}</td>`).join("")}</tr>`).join("");
+    document.getElementById("tbody").innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}"><td><b>${esc(p.name)}</b></td><td>${esc(p.dims.nation)}</td><td>${p.dims.russell === "Russell Group" ? "Russell" : ""}</td>${TNUM.map(d => `<td>${p.missing.has(d.key) ? "n/a" : d.fmt(val(p, d.key))}</td>`).join("")}</tr>`).join("");
   }
   document.getElementById("tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) pin(BY_ID.get(tr.dataset.id), true); });
 
@@ -1410,6 +1495,143 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     state.hl = null; refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" });
   });
 
+  // ------------------------------------------------------------------ league tables vs the analysis
+  let rankScope = "rank_uk";
+  function renderRankings() {
+    const R = AN.rankings; if (!R) return;
+    const RL = Object.fromEntries(R.list.map(r => [r.key, r])), C = R.corr, M = R.models;
+    const f2 = v => (v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
+    const NAME = id => (BY_ID.get(id) || {}).short || id;
+    const isUK = rankScope === "rank_uk", scopeName = isUK ? "UK league tables" : "world rankings";
+    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
+    const colr = r => r == null ? css("--grid") : r < 0 ? d3.interpolateRgb(mid, lo)(Math.min(1, -r / 0.9)) : d3.interpolateRgb(mid, hi)(Math.min(1, r / 0.9));
+    const mlabel = k2 => /^pc\d/.test(k2) ? "PCA " + k2.slice(2) : (PCA_LABEL[k2] || k2);
+    const aiUp = C.rank_uk.ai > 0;
+    document.getElementById("rankIntro").innerHTML = `The six best-known league tables sit beside the analysis here, but are never fed into it. There are three UK guides (the Complete University Guide, the Guardian and the Times & Sunday Times) and three world rankings (QS, THE and ARWU). Together they place ${RL.rank_uk.n} UK universities in the UK tables and ${RL.rank_world.n} in the world tables. Most conservatoires and specialist colleges are left out. <b>PCA 1 tracks the tables closely</b>: ρ ${f2(C.rank_uk.pc1)} with the average UK position and ${f2(C.rank_world.pc1)} with the world one. <b>Higher-placed universities have ${aiUp ? "more" : "less"} AI exposure</b> (ρ ${f2(C.rank_uk.ai)} UK, ${f2(C.rank_world.ai)} world)${aiUp ? ": more of their graduates go into desk-based professional jobs, where AI chatbots are most applicable" : ""}. From the 20 measures alone, a simple model rebuilds the UK average position with R² ${M.rank_uk.r2.toFixed(2)}, typically within ${Math.round(M.rank_uk.mae)} places. It rebuilds the world position with R² ${M.rank_world.r2.toFixed(2)}, typically within ${Math.round(M.rank_world.mae)} places.`;
+    document.querySelectorAll("#rankSeg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === rankScope));
+    document.getElementById("rankBarNote").textContent = isUK ? `${RL.rank_uk.n} universities, average of the three UK guides` : `${RL.rank_world.n} universities, ordered by QS and THE world positions`;
+
+    // predicted vs actual
+    const per = R.per, pi = isUK ? 0 : 2, dk = DIM[rankScope];
+    const pts = P.filter(p => !p.missing.has(rankScope) && per[p.id] && per[p.id][pi] != null).map(p => ({ p, a: Math.round(dk.toRank(val(p, rankScope))), e: per[p.id][pi] }));
+    const n = d3.max(pts, d => d.a) || 1;
+    const sc = d3.select("#rankScatter"); sc.selectAll("*").remove();
+    const W2 = 440, H2 = 400, m = { l: 44, r: 12, t: 14, b: 40 };
+    const xs = d3.scaleLinear().domain([1, n]).range([m.l, W2 - m.r]), ys = d3.scaleLinear().domain([1, n]).range([m.t, H2 - m.b]);
+    sc.append("rect").attr("width", W2).attr("height", H2).attr("rx", 8).attr("fill", "var(--card)").attr("stroke", "var(--line)");
+    const ticks = d3.ticks(1, n, 6).filter(t => t >= 1); if (ticks[0] !== 1) ticks.unshift(1);
+    ticks.forEach(t => {
+      sc.append("line").attr("x1", xs(t)).attr("x2", xs(t)).attr("y1", m.t).attr("y2", H2 - m.b).attr("stroke", "var(--grid)");
+      sc.append("line").attr("y1", ys(t)).attr("y2", ys(t)).attr("x1", m.l).attr("x2", W2 - m.r).attr("stroke", "var(--grid)");
+      sc.append("text").attr("x", xs(t)).attr("y", H2 - m.b + 14).attr("text-anchor", "middle").attr("font-size", 10).attr("fill", "var(--ink-3)").text("#" + t);
+      sc.append("text").attr("x", m.l - 6).attr("y", ys(t) + 3.5).attr("text-anchor", "end").attr("font-size", 10).attr("fill", "var(--ink-3)").text("#" + t);
+    });
+    sc.append("line").attr("x1", xs(1)).attr("y1", ys(1)).attr("x2", xs(n)).attr("y2", ys(n)).attr("stroke", "var(--ink-3)").attr("stroke-dasharray", "4 3");
+    sc.append("text").attr("x", W2 - m.r - 6).attr("y", m.t + 14).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("Placed higher than predicted");
+    sc.append("text").attr("x", m.l + 6).attr("y", H2 - m.b - 8).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("Placed lower than predicted");
+    sc.append("text").attr("x", (m.l + W2 - m.r) / 2).attr("y", H2 - 8).attr("text-anchor", "middle").attr("font-size", 11).attr("fill", "var(--ink-2)").text("Position predicted from the 20 measures →");
+    sc.append("text").attr("transform", `translate(12,${(m.t + H2 - m.b) / 2}) rotate(-90)`).attr("text-anchor", "middle").attr("font-size", 11).attr("fill", "var(--ink-2)").text(`Actual position in the ${scopeName}`);
+    pts.forEach(d => sc.append("circle").attr("cx", xs(d.e)).attr("cy", ys(d.a)).attr("r", 3.4).attr("fill", famColour(d.p.dims.family)).attr("stroke", "var(--card)").attr("stroke-width", 0.8)
+      .append("title").text(`${d.p.name}: #${d.a}, predicted #${Math.round(d.e)}`));
+    const lab = new Set([...R.over[rankScope].slice(0, 5), ...R.under[rankScope].slice(0, 5)].map(o => o.id));
+    const placed = [];
+    pts.filter(d => lab.has(d.p.id) || d.a <= 3).forEach(d => {
+      const w = textW(d.p.short, "9.5px " + FK.chartFont()) + 2, x0 = xs(d.e), y0 = ys(d.a);
+      for (const [bx, by] of [[x0 + 5, y0 - 7], [x0 - w - 5, y0 - 7], [x0 - w / 2, y0 - 16], [x0 - w / 2, y0 + 4]]) {
+        const box = { x: bx, y: by, w, h: 11 };
+        if (bx < m.l || bx + w > W2 - 4 || by < 4 || by + 11 > H2 - m.b) continue;
+        if (placed.some(o => box.x < o.x + o.w && box.x + box.w > o.x && box.y < o.y + o.h && box.y + box.h > o.y)) continue;
+        placed.push(box);
+        sc.append("text").attr("x", bx).attr("y", by + 9).attr("font-size", 9.5).attr("fill", "var(--ink-2)").attr("paint-order", "stroke").attr("stroke", "var(--card)").attr("stroke-width", 2.5).text(d.p.short);
+        break;
+      }
+    });
+    const mm = M[rankScope];
+    document.getElementById("rankScatterNote").innerHTML = `Each dot is a university, coloured by Bonsai family. Its predicted position comes from a ridge regression on the 20 standardised measures, made by a model that never saw that university (leave-one-out). R² ${mm.r2.toFixed(2)}, Spearman ρ ${mm.rho.toFixed(2)}, typical miss ${Math.round(mm.mae)} places, over ${mm.n} universities.`;
+
+    // what the tables reward
+    const cf = Object.entries(mm.coef).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
+    const cs = d3.select("#rankCoef"); cs.selectAll("*").remove();
+    const rh = 19, Lc = 150, top = 22, cw2 = 440 - Lc - 40, mx = d3.max(cf, d => Math.abs(d[1])) || 1;
+    const xc = d3.scaleLinear().domain([-mx, mx]).range([Lc, Lc + cw2]);
+    cs.attr("viewBox", `0 0 440 ${top + cf.length * rh + 26}`);
+    cs.append("line").attr("x1", xc(0)).attr("x2", xc(0)).attr("y1", top - 6).attr("y2", top + cf.length * rh).attr("stroke", "var(--line)");
+    cs.append("text").attr("x", xc(0) + 4).attr("y", 11).attr("font-size", 10).attr("fill", "var(--ink-3)").text("lifts a university up the table →");
+    cs.append("text").attr("x", xc(0) - 4).attr("y", 11).attr("text-anchor", "end").attr("font-size", 10).attr("fill", "var(--ink-3)").text("← pulls it down");
+    cf.forEach(([k2, v], i) => {
+      const y = top + i * rh;
+      cs.append("text").attr("x", Lc - 8).attr("y", y + 12.5).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink)").text(AN.features.find(f => f.key === k2).label.replace(/ \(.*\)$/, ""));
+      cs.append("rect").attr("x", Math.min(xc(0), xc(v))).attr("y", y + 3).attr("width", Math.abs(xc(v) - xc(0))).attr("height", rh - 6).attr("rx", 2).attr("fill", v > 0 ? hi : lo)
+        .append("title").text(`${k2}: ${v > 0 ? "+" : "−"}${Math.abs(v).toFixed(1)} places per standard deviation`);
+      cs.append("text").attr("x", v > 0 ? xc(v) + 4 : xc(v) - 4).attr("y", y + 12.5).attr("text-anchor", v > 0 ? "start" : "end").attr("font-size", 9.5).attr("fill", "var(--ink-2)").text((v > 0 ? "+" : "−") + Math.abs(v).toFixed(1));
+    });
+    cs.append("text").attr("x", Lc + cw2 / 2).attr("y", top + cf.length * rh + 18).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text("Places gained per standard deviation, all else equal");
+    const lifts = cf.filter(d => d[1] > 0).slice(0, 3).map(d => AN.features.find(f => f.key === d[0]).label.replace(/ \(.*\)$/, "").toLowerCase());
+    document.getElementById("rankCoefNote").innerHTML = `The same model's weights. Each bar shows how many places one standard deviation more of a measure is worth, with the other 19 held fixed. Correlated measures share credit (research quality and research power, for example), so read the order rather than the exact sizes. In the ${scopeName}, the biggest lifts come from ${lifts.slice(0, -1).join(", ")} and ${lifts[lifts.length - 1]}.`;
+
+    // over- and under-placed
+    const li = o => `<li data-id="${esc(o.id)}"><b>${esc((BY_ID.get(o.id) || {}).name || o.id)}</b><span class="gap">#${o.rank} · predicted #${Math.round(o.pred)}</span></li>`;
+    document.getElementById("rankOver").innerHTML = R.over[rankScope].slice(0, 8).map(li).join("");
+    document.getElementById("rankUnder").innerHTML = R.under[rankScope].slice(0, 8).map(li).join("");
+    document.querySelectorAll("#rankOver li, #rankUnder li").forEach(el => el.onclick = () => {
+      Object.assign(state, { view: "map", x: "pc1", y: rankScope, z: null, c: "family", hl: null }); refresh(true); pin(BY_ID.get(el.dataset.id), true);
+    });
+
+    // position by family
+    const fs = d3.select("#rankFam"); fs.selectAll("*").remove();
+    const rowsF = famNames.filter(f => P.some(p => p.dims.family === f && !p.missing.has(rankScope)));
+    const Lf = 112, rhF = 30, topF = 8, xf = d3.scaleLinear().domain([1, n]).range([Lf, 440 - 14]);
+    fs.attr("viewBox", `0 0 440 ${topF + rowsF.length * rhF + 30}`);
+    ticks.forEach(t => { fs.append("line").attr("x1", xf(t)).attr("x2", xf(t)).attr("y1", topF).attr("y2", topF + rowsF.length * rhF).attr("stroke", "var(--grid)");
+      fs.append("text").attr("x", xf(t)).attr("y", topF + rowsF.length * rhF + 13).attr("text-anchor", "middle").attr("font-size", 10).attr("fill", "var(--ink-3)").text("#" + t); });
+    fs.append("text").attr("x", (Lf + 426) / 2).attr("y", topF + rowsF.length * rhF + 27).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(`Position in the ${scopeName} (#1 = top) →`);
+    rowsF.forEach((f, i) => {
+      const y = topF + i * rhF + rhF / 2, mem = P.filter(p => p.dims.family === f && !p.missing.has(rankScope)).map(p => ({ p, r: dk.toRank(val(p, rankScope)) }));
+      const rs = mem.map(d => d.r).sort((a, b) => a - b), q1 = d3.quantile(rs, 0.25), q3 = d3.quantile(rs, 0.75), med = d3.median(rs);
+      fs.append("text").attr("x", 0).attr("y", y + 4).attr("font-size", 10.5).attr("fill", "var(--ink)").text(`${f} (${mem.length})`);
+      fs.append("rect").attr("x", xf(q1)).attr("y", y - 7).attr("width", Math.max(1, xf(q3) - xf(q1))).attr("height", 14).attr("rx", 3).attr("fill", famColour(f)).attr("opacity", 0.18);
+      mem.forEach((d, j) => fs.append("circle").attr("cx", xf(d.r)).attr("cy", y + ((j % 3) - 1) * 3.5).attr("r", 2.8).attr("fill", famColour(f)).append("title").text(`${d.p.name}: #${Math.round(d.r)}`));
+      fs.append("line").attr("x1", xf(med)).attr("x2", xf(med)).attr("y1", y - 10).attr("y2", y + 10).attr("stroke", "var(--ink)").attr("stroke-width", 2);
+    });
+
+    // what each picture holds
+    const best = { uk: d3.max(R.know, d => d.rank_uk), w: d3.max(R.know, d => d.rank_world) };
+    document.getElementById("rankKnow").innerHTML = `<thead><tr><th>Picture</th><th>UK tables</th><th>World rankings</th></tr></thead><tbody>` + R.know.map(d =>
+      `<tr><td class="m">${esc(d.method)}</td><td><span class="bar"><i style="width:${Math.max(0, d.rank_uk * 100).toFixed(0)}%"></i></span>${d.rank_uk.toFixed(2)}${d.rank_uk === best.uk ? " ▲" : ""}</td>
+       <td><span class="bar"><i style="width:${Math.max(0, d.rank_world * 100).toFixed(0)}%"></i></span>${d.rank_world.toFixed(2)}${d.rank_world === best.w ? " ▲" : ""}</td></tr>`).join("") + `</tbody>`;
+    const K = nm => R.know.find(d => d.method.startsWith(nm));
+    const reduced = R.know.slice(0, 6), spread = d3.extent(reduced, d => d.rank_uk);
+    document.getElementById("rankKnowNote").innerHTML = `Each university's position is guessed as the average position of its 5 nearest ranked neighbours in that picture, then compared with its real one (Spearman ρ). <b>Reading it:</b> all the pictures of the 20 measures hold about the same amount of the tables (ρ ${spread[0].toFixed(2)}–${spread[1].toFixed(2)} for the UK). The Bonsai tree holds ${K("Bonsai").rank_uk >= d3.max(reduced, d => d.rank_uk) ? "the most" : "about as much as the rest"}, so universities that sit close together on it tend to sit close in the tables too. AI exposure alone holds little (ρ ${K("AI exposure").rank_uk.toFixed(2)}). Entry grades alone hold a lot (ρ ${K("Entry grades").rank_uk.toFixed(2)}), but less than the full profile. ▲ marks the best in each column.`;
+
+    // correlation heatmap
+    const hs = d3.select("#rankHeat"); hs.selectAll("*").remove();
+    const ms = R.measures, rowsH = R.list, Lh = 128, Th = 96, cwh = (600 - Lh) / ms.length, chh = 21, gap = 8;
+    const yOf = i => Th + i * chh + (rowsH[i].scope === "world" ? gap : 0);
+    ms.forEach((k2, j) => hs.append("text").attr("transform", `translate(${Lh + j * cwh + cwh / 2 + 3},${Th - 6}) rotate(-55)`).attr("font-size", 9.5).attr("fill", "var(--ink-2)").text(mlabel(k2)));
+    rowsH.forEach((r, i) => {
+      hs.append("text").attr("x", Lh - 6).attr("y", yOf(i) + 14).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink)").attr("font-weight", r.key === "rank_uk" || r.key === "rank_world" ? 700 : 400).text(`${r.short} (${r.n})`);
+      ms.forEach((k2, j) => { const v = C[r.key][k2]; const g = hs.append("g");
+        g.append("rect").attr("x", Lh + j * cwh + 0.5).attr("y", yOf(i) + 1).attr("width", cwh - 1).attr("height", chh - 2).attr("rx", 2).attr("fill", colr(v));
+        if (v != null && Math.abs(v) >= 0.6) g.append("text").attr("x", Lh + j * cwh + cwh / 2).attr("y", yOf(i) + 13.5).attr("text-anchor", "middle").attr("font-size", 7.5).attr("fill", Math.abs(v) > 0.75 ? "#fff" : "var(--ink)").text(Math.round(Math.abs(v) * 100) / 100 === 1 ? "1" : (v < 0 ? "−" : "") + Math.abs(v).toFixed(2).slice(1));
+        g.append("title").text(`${r.label} × ${mlabel(k2)}: ρ = ${v == null ? "n/a" : f2(v)}`); });
+    });
+    hs.attr("viewBox", `0 0 600 ${yOf(rowsH.length - 1) + chh + 6}`);
+
+    // agreement between tables
+    const as = d3.select("#rankAgree"); as.selectAll("*").remove();
+    const La = 118, Ta = 104, ca = (420 - La) / rowsH.length;
+    rowsH.forEach((r, j) => as.append("text").attr("transform", `translate(${La + j * ca + ca / 2 + 3},${Ta - 6}) rotate(-55)`).attr("font-size", 10).attr("fill", "var(--ink-2)").text(r.short));
+    rowsH.forEach((r, i) => {
+      as.append("text").attr("x", La - 6).attr("y", Ta + i * ca + ca / 2 + 4).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink)").text(r.short);
+      rowsH.forEach((c, j) => { const v = R.agree[r.key][c.key];
+        as.append("rect").attr("x", La + j * ca + 0.5).attr("y", Ta + i * ca + 0.5).attr("width", ca - 1).attr("height", ca - 1).attr("rx", 2).attr("fill", colr(v));
+        as.append("text").attr("x", La + j * ca + ca / 2).attr("y", Ta + i * ca + ca / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", v != null && v > 0.75 ? "#fff" : "var(--ink)").text(v == null ? "" : i === j ? "" : f2(v)); });
+    });
+    as.attr("viewBox", `0 0 420 ${Ta + rowsH.length * ca + 4}`);
+  }
+  document.querySelectorAll("#rankSeg button").forEach(b => b.onclick = () => { rankScope = b.dataset.k; renderRankings(); window.__refreshFig && window.__refreshFig(); });
+  document.getElementById("rankOpen").onclick = () => { Object.assign(state, { view: "map", x: "pc1", y: rankScope, z: null, c: "family", hl: null }); refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" }); };
+
   // ------------------------------------------------------------------ URL state
   function writeHash() {
     const q = new URLSearchParams();
@@ -1488,16 +1710,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       { label: "PCA: variance explained", get: () => Object.assign({ chart: document.getElementById("scree"), legend: [], title: "How much each principal component explains", subtitle: `PCA of ${PCA.n} UK universities on ${PCA.dims.length} standardised measures.`, name: "uk-universities-pca-scree", kicker: "PCA" }, vb(document.getElementById("scree"))) },
       { label: "UMAP map by Bonsai family", get: () => Object.assign({ chart: document.getElementById("miniUmap"), legend: [{ title: "Bonsai family", items: famNames.map(f => ({ shape: "circle", color: famColour(f), label: f })) }], title: "UK universities on a UMAP map, coloured by Bonsai family", subtitle: "Universities close together have similar profiles across 20 measures.", name: "uk-universities-umap-families", kicker: "UMAP" }, vb(document.getElementById("miniUmap"))) },
       { label: "Bonsai family profiles (heatmap)", get: () => Object.assign({ chart: document.getElementById("famHeat"), legend: [], title: "What makes each Bonsai family different", subtitle: "Average standardised score on each measure: red above the average university, blue below.", name: "uk-universities-family-profiles", kicker: "Bonsai" }, vb(document.getElementById("famHeat"))) },
+      { label: "League tables: predicted vs actual position", get: () => Object.assign({ chart: document.getElementById("rankScatter"), legend: [{ title: "Bonsai family", items: famNames.map(f => ({ shape: "circle", color: famColour(f), label: f })) }], title: `Where the measures put each university, and where the ${rankScope === "rank_uk" ? "UK league tables" : "world rankings"} do`, subtitle: "Predicted position from a ridge regression on 20 standardised measures (leave-one-out) against the actual position.", name: `uk-universities-${rankScope}-predicted`, kicker: "Rankings" }, vb(document.getElementById("rankScatter"))) },
+      { label: "League tables: what they reward", get: () => Object.assign({ chart: document.getElementById("rankCoef"), legend: [], title: `What the ${rankScope === "rank_uk" ? "UK league tables" : "world rankings"} reward`, subtitle: "Places gained per standard deviation of each measure, all else equal (ridge regression).", name: `uk-universities-${rankScope}-weights`, kicker: "Rankings" }, vb(document.getElementById("rankCoef"))) },
+      { label: "League tables: position by Bonsai family", get: () => Object.assign({ chart: document.getElementById("rankFam"), legend: [], title: `${rankScope === "rank_uk" ? "UK league-table" : "World-ranking"} position by Bonsai family`, subtitle: "Dots are universities; bars span the middle half of each family; ticks mark the median.", name: `uk-universities-${rankScope}-families`, kicker: "Rankings" }, vb(document.getElementById("rankFam"))) },
+      { label: "League tables × measures (heatmap)", get: () => Object.assign({ chart: document.getElementById("rankHeat"), legend: [], title: "How each league table lines up with the measures", subtitle: "Spearman ρ between position and each measure. Red: higher-placed universities score higher.", name: "uk-universities-rankings-heatmap", kicker: "Rankings" }, vb(document.getElementById("rankHeat"))) },
+      { label: "League tables: agreement", get: () => Object.assign({ chart: document.getElementById("rankAgree"), legend: [], title: "Do the league tables agree?", subtitle: "Spearman ρ between the positions two tables give the universities they both rank.", name: "uk-universities-rankings-agreement", kicker: "Rankings" }, vb(document.getElementById("rankAgree"))) },
       { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the measures move together", subtitle: "Pearson correlation across all universities. Blue: opposite directions; red: together.", name: "uk-universities-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
     ],
   });
   window.__refreshFig = panel.refreshPlaceholders;
   document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
-  FK.onChange(() => { cssCache = {}; resize(); renderPCA(); renderResults(); panel.refreshPlaceholders(); });
+  FK.onChange(() => { cssCache = {}; resize(); renderPCA(); renderResults(); renderRankings(); panel.refreshPlaceholders(); });
   const pinnedFromHash = readHash();
   renderDimCards();
   renderPCA();
   renderResults();
+  renderRankings();
   W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
   refresh(true);
   if (pinnedFromHash) pin(pinnedFromHash);
