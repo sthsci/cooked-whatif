@@ -7,7 +7,7 @@
 <meta name="description" content="How exposed to AI is your university? All 149 UK universities placed by the AI exposure of their graduates' typical jobs, fame, pay, entry grades, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;900&family=Special+Elite&family=UnifrakturMaguntia&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
 <script src="assets/figure.js"></script>
 <style>
 :root {
@@ -205,13 +205,34 @@ code { font-size: 12.5px; background: var(--chip); padding: 1px 5px; border-radi
 .cols2 p { color: var(--ink-2); margin: 0 0 10px; }
 .mh-orn svg { width: 100%; height: auto; max-height: 40px; align-self: center; }
 html[data-look="gazette"] .mh-orn { height: 70px; align-items: center; }
+.resgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; margin-top: 16px; }
+@media (max-width: 860px) { .resgrid { grid-template-columns: 1fr; } }
+.res { margin: 0; min-width: 0; }
+.res figcaption, .res h3 { font-size: 14px; margin: 0 0 6px; color: var(--ink-2); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.res figcaption b, .res h3 { color: var(--ink); }
+.res svg { display: block; width: 100%; height: auto; overflow: visible; }
+.res svg text { font-family: var(--fig-font, var(--font)); }
+.res .note, .famcard .note { font-size: 12px; color: var(--ink-3); margin: 6px 0 0; }
+.linkbtn { all: unset; cursor: pointer; color: var(--accent); font-size: 12.5px; font-weight: 600; }
+.fidelity { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.fidelity th, .fidelity td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--grid); position: static; white-space: nowrap; }
+.fidelity td.m { white-space: normal; }
+.fidelity .bar { display: inline-block; width: 70px; height: 6px; background: var(--chip); border-radius: 3px; position: relative; vertical-align: middle; margin-right: 6px; overflow: hidden; }
+.fidelity .bar i { position: absolute; inset: 0 auto 0 0; background: var(--ink-2); border-radius: 3px; }
+.famcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; margin-top: 18px; }
+.famcard { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--card); font-size: 13px; color: var(--ink-2); }
+.famcard h3 { margin: 0 0 4px; font-size: 15px; color: var(--ink); display: flex; gap: 8px; align-items: center; }
+.famcard h3 i { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+.famcard .stat { display: flex; gap: 14px; font-variant-numeric: tabular-nums; margin: 6px 0; }
+.famcard .stat b { color: var(--ink); }
+.famcard details summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 12.5px; }
+.famcard .members { line-height: 1.5; margin: 4px 0 0; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="wrap">
-  <div class="masthead" id="masthead"></div>
   <nav class="top" id="nav"><a href="./" aria-current="page">UK universities and AI</a><a href="https://github.com/sthsci/uk-uni-cooked-whatif">GitHub</a><a href="https://sthsci.github.io/imperial-cooked-whatif/">Imperial programmes edition</a></nav>
   <header>
     <div>
@@ -242,7 +263,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <label class="toggle" id="treeOpts" hidden><input type="checkbox" id="treeLengths"> Branch lengths (Bonsai distances)</label>
   </div>
 
-  <div class="stage" id="stage" data-fig="1">
+  <div class="stage" id="stage">
     <svg id="svg" role="img" aria-labelledby="svgDesc"><desc id="svgDesc">Chart of UK universities on the chosen dimensions. The same data is in the table further down the page.</desc></svg>
     <canvas id="cv" hidden aria-label="3D scatter of UK universities on the chosen dimensions. Drag to rotate. The same data is in the table further down the page." role="img"></canvas>
     <svg id="tree" hidden role="img" aria-label="Bonsai tree of UK universities: universities that sit close together on the tree have similar profiles across all 20 measures."></svg>
@@ -278,11 +299,24 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </section>
 
   <section id="bonsai">
-    <h2>UMAP and the Bonsai tree</h2>
-    <div class="cols2">
-      <p><b>UMAP</b> squeezes all 20 standardised measures into two (or three) dimensions, keeping each university near its closest neighbours. It is good at showing clusters, but distances between far-apart groups mean little. Try the “UMAP map” preset or put <i>UMAP 1</i> and <i>UMAP 2</i> on the axes.</p>
-      <p><b>Bonsai</b> (de Groot, Morillo Leonardo, Pachkov &amp; van Nimwegen) reconstructs the maximum-likelihood tree for the same data. Universities sit at the leaves, and the distance along the branches between two universities tracks how different their whole profiles are. It also uses error bars: each measure carries its sampling error, an allowance for the subject-to-job assumptions, and a very wide error bar where a value was missing, so uncertain numbers pull less. The tree here was built with the official Bonsai code (<span id="bonsaiVer"></span>). The <i>Bonsai family</i> colour cuts it into <span id="nFam"></span> groups of nearby universities.</p>
+    <h2>UMAP and the Bonsai tree: results</h2>
+    <p class="sub"><b>UMAP</b> squeezes the 20 standardised measures into two dimensions, keeping each university near its closest neighbours. <b>Bonsai</b> (de Groot, Morillo Leonardo, Pachkov &amp; van Nimwegen) reconstructs the maximum-likelihood tree for the same data, taking each value's error bar into account. <span id="treeStats"></span> Cutting the tree gives the Bonsai families shown in colour throughout.</p>
+    <div class="resgrid">
+      <figure class="res"><figcaption><span><b>UMAP map</b> coloured by Bonsai family</span> <button type="button" class="linkbtn" data-open="umap">Open in the main map →</button></figcaption><svg id="miniUmap" viewBox="0 0 440 330" role="img" aria-label="UMAP embedding of UK universities coloured by Bonsai family"></svg></figure>
+      <figure class="res"><figcaption><span><b>Bonsai tree</b> coloured by family</span> <button type="button" class="linkbtn" data-open="tree">Open the full tree →</button></figcaption><svg id="miniTree" viewBox="0 0 440 440" role="img" aria-label="Bonsai tree of UK universities coloured by family"></svg></figure>
     </div>
+    <div class="resgrid">
+      <div class="res"><h3>Which picture keeps the real distances best?</h3>
+        <table class="fidelity" id="fidelity"></table>
+        <p class="note" id="fidelityNote" style="color:var(--ink-2)"></p>
+        <p class="note">Compared with the true distances between universities across all 20 standardised measures. <i>Distance correlation</i> is Spearman's ρ between true and drawn distances over all 11,026 pairs: does the overall layout hold? <i>Neighbours kept</i> is the share of each university's 10 true nearest neighbours that are also among its 10 nearest in the picture: are the local neighbourhoods right? Bonsai also weights values by their error bars, so it is not judged on its own terms here.</p>
+      </div>
+      <div class="res"><h3>What makes each family different</h3>
+        <svg id="famHeat" viewBox="0 0 520 300" role="img" aria-label="Average standardised value of each measure in each Bonsai family"></svg>
+        <p class="note">Average standardised score (z) of each family on each measure: red is above the average university, blue below. Hover a cell for the value.</p>
+      </div>
+    </div>
+    <div class="famcards" id="famcards"></div>
   </section>
 
   <section id="dimensions">
@@ -308,7 +342,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </section>
 
   <section id="comments">
-    <h2><span class="g-only">Letters to the Editor</span><span class="m-only">Comments</span></h2>
+    <h2>Comments</h2>
     <p class="sub">Think a university is in the wrong place? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post.</p>
     <div class="giscus"></div>
   </section>
@@ -328,7 +362,6 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="data.js"></script>
-<script src="assets/masthead.js"></script>
 <script>
 (function () {
   "use strict";
@@ -1121,6 +1154,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         return `<span class="k${on ? " on" : ""}" title="${esc(d.long)}">${esc(d.label)}</span><span class="v">${m ? "n/a" : d.fmt(v)}</span><span class="bar${on ? " on" : ""}" title="higher than ${Math.round(r * 100)}% of universities">${m ? "" : `<i style="left:calc(${(r * 100).toFixed(1)}% - 1px)"></i>`}</span>`; }).join("")}</div>
       <div class="sec"><span>Biggest subjects</span><span>share · AI · pay 5y</span></div>
       <ul class="subj">${subj}</ul>
+      <div class="sec"><span>Closest on the Bonsai tree</span><span></span></div>
+      <div class="note" style="color:var(--ink-2)">${(AN.near[p.id] || []).map(id => esc((BY_ID.get(id) || {}).short || id)).join(" · ")}</div>
       ${miss.length ? `<div class="note">Not available, drawn at the median: ${esc(miss.join(", "))}.</div>` : ""}
       ${state.pinned === p ? "" : `<div class="note">Click to pin</div>`}`;
   }
@@ -1285,6 +1320,95 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     btns.forEach(([t, cfg]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t; b.onclick = () => { Object.assign(state, cfg); state.hl = null; refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" }); }; be.appendChild(b); });
   }
 
+  // ------------------------------------------------------------------ UMAP + Bonsai results section
+  function famColour(f) { const c = DIM.family.cats.find(c => c[0] === f); return c ? css(c[1]) : css("--single"); }
+  function renderResults() {
+    const ts = AN.tree_stats, ver = (AN.bonsai_version || "").match(/commit (\w{7})/);
+    document.getElementById("treeStats").innerHTML = `The tree joins all ${ts.leaves} universities through ${ts.internal} inferred branch points; Bonsai${ver ? ` (commit ${ver[1]})` : ""} reached a log-likelihood of ${ts.loglik} in ${ts.seconds} seconds.`;
+    // mini UMAP
+    const su = d3.select("#miniUmap"); su.selectAll("*").remove();
+    const W2 = 440, H2 = 330, m = 14;
+    const xs = d3.scaleLinear().domain(d3.extent(P, p => p.dims.umap1)).range([m, W2 - m - 70]);
+    const ys = d3.scaleLinear().domain(d3.extent(P, p => p.dims.umap2)).range([H2 - m, m]);
+    su.append("rect").attr("width", W2).attr("height", H2).attr("rx", 8).attr("fill", "var(--card)").attr("stroke", "var(--line)");
+    P.forEach(p => su.append("circle").attr("cx", xs(p.dims.umap1)).attr("cy", ys(p.dims.umap2)).attr("r", 3.6)
+      .attr("fill", famColour(p.dims.family)).attr("stroke", "var(--card)").attr("stroke-width", 1).append("title").text(`${p.name} · ${p.dims.family}`));
+    // label the most famous universities, skipping any label that would overlap one already placed
+    const placed = [];
+    P.slice().sort((a, b) => b.dims.fame - a.dims.fame).slice(0, 30).forEach(p => {
+      if (placed.length >= 14) return;
+      const w = textW(p.short, "9.5px " + FK.chartFont()) + 2, x = xs(p.dims.umap1) + 5, y = ys(p.dims.umap2) - 7;
+      for (const [bx, by] of [[x, y], [x - w - 10, y], [x - w / 2 - 5, y - 9], [x - w / 2 - 5, y + 13]]) {
+        const box = { x: bx, y: by, w, h: 11 };
+        if (bx < 4 || bx + w > W2 - 4 || by < 4 || by + 11 > H2 - 4) continue;
+        if (placed.some(o => box.x < o.x + o.w && box.x + box.w > o.x && box.y < o.y + o.h && box.y + box.h > o.y)) continue;
+        placed.push(box);
+        su.append("text").attr("x", bx).attr("y", by + 9).attr("font-size", 9.5).attr("fill", "var(--ink-2)").attr("paint-order", "stroke").attr("stroke", "var(--card)").attr("stroke-width", 2.5).text(p.short);
+        break;
+      }
+    });
+    // family centroids labelled
+    famNames.forEach(f => {
+      const g = P.filter(p => p.dims.family === f); if (!g.length) return;
+      const cx = d3.mean(g, p => xs(p.dims.umap1)), cy = d3.mean(g, p => ys(p.dims.umap2));
+      su.append("text").attr("x", cx).attr("y", cy - 8).attr("text-anchor", "middle").attr("font-size", 10).attr("font-weight", 700).attr("fill", famColour(f))
+        .attr("paint-order", "stroke").attr("stroke", "var(--card)").attr("stroke-width", 3).text(f.replace("Family ", "F").replace("Small branches", "Small"));
+    });
+    // mini tree (circular cladogram)
+    const st = d3.select("#miniTree"); st.selectAll("*").remove();
+    const c = 220, R = 196, pt = (a, r) => [c + r * Math.sin(a), c - r * Math.cos(a)];
+    const col = n => { const u = n.under; if (!u.length) return css("--ink-3"); const f = u[0].dims.family; return u.every(p => p.dims.family === f) ? famColour(f) : css("--ink-3"); };
+    st.append("rect").attr("width", 440).attr("height", 440).attr("rx", 8).attr("fill", "var(--card)").attr("stroke", "var(--line)");
+    HIER.links().forEach(l => {
+      const s2 = l.source, t = l.target, rs = s2.y * R, rt = t.y * R;
+      const [x0, y0] = pt(s2.x, rs), [x1, y1] = pt(t.x, rs), [x2, y2] = pt(t.x, rt);
+      st.append("path").attr("d", `M${x0},${y0}A${rs},${rs} 0 0 ${t.x > s2.x ? 1 : 0} ${x1},${y1}L${x2},${y2}`).attr("fill", "none").attr("stroke", col(t)).attr("stroke-width", 1.1);
+    });
+    HIER.leaves().filter(l => l.p).forEach(l => { const [x, y] = pt(l.x, R); st.append("circle").attr("cx", x).attr("cy", y).attr("r", 2.6).attr("fill", famColour(l.p.dims.family)).append("title").text(l.p.name); });
+    // fidelity table
+    const best = { rho: d3.max(AN.fidelity, f => f.rho), knn: d3.max(AN.fidelity, f => f.knn) };
+    document.getElementById("fidelity").innerHTML = `<thead><tr><th>Picture</th><th>Distance correlation</th><th>Neighbours kept</th></tr></thead><tbody>` +
+      AN.fidelity.map(f => `<tr><td class="m">${esc(f.method)}</td>
+        <td><span class="bar"><i style="width:${(f.rho * 100).toFixed(0)}%"></i></span>${f.rho.toFixed(2)}${f.rho === best.rho ? " ▲" : ""}</td>
+        <td><span class="bar"><i style="width:${(f.knn * 100).toFixed(0)}%"></i></span>${Math.round(f.knn * 100)}%${f.knn === best.knn ? " ▲" : ""}</td></tr>`).join("") + `</tbody>`;
+    const F = n => AN.fidelity.find(f => f.method.startsWith(n));
+    const b = F("Bonsai"), p2 = F("PCA, first 2"), u2 = F("UMAP 2D");
+    document.getElementById("fidelityNote").innerHTML = `<b>Reading it:</b> among the flat pictures, the Bonsai tree keeps the overall layout best (ρ ${b.rho.toFixed(2)}, against ${p2.rho.toFixed(2)} for 2D PCA and ${u2.rho.toFixed(2)} for 2D UMAP) and keeps local neighbours as well as UMAP (${Math.round(b.knn * 100)}% against ${Math.round(u2.knn * 100)}%). Only the three-dimensional views beat it, each on one measure (▲ marks the best in each column).`;
+    // family profile heatmap
+    const sh = d3.select("#famHeat"); sh.selectAll("*").remove();
+    const feats = AN.features, rows = famNames, L = 118, T = 112, cw = (520 - L) / feats.length, ch = 22;
+    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
+    const colz = z => { const t = Math.max(-1, Math.min(1, z / 1.5)); return t < 0 ? d3.interpolateRgb(mid, lo)(-t) : d3.interpolateRgb(mid, hi)(t); };
+    feats.forEach((f, j) => sh.append("text").attr("transform", `translate(${L + j * cw + cw / 2 + 3},${T - 6}) rotate(-55)`).attr("font-size", 9.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[f.key] || f.label));
+    rows.forEach((fam, i) => {
+      const fz = AN.families[fam];
+      sh.append("rect").attr("x", 0).attr("y", T + i * ch + 6).attr("width", 10).attr("height", 10).attr("rx", 2).attr("fill", famColour(fam));
+      sh.append("text").attr("x", 14).attr("y", T + i * ch + 15).attr("font-size", 10.5).attr("fill", "var(--ink)").text(`${fam} (${fz.n})`);
+      fz.profile.forEach((z, j) => {
+        const g = sh.append("g");
+        g.append("rect").attr("x", L + j * cw + 0.5).attr("y", T + i * ch + 1).attr("width", cw - 1).attr("height", ch - 2).attr("rx", 2).attr("fill", colz(z));
+        g.append("title").text(`${fam} · ${feats[j].label}: z = ${z > 0 ? "+" : ""}${z.toFixed(2)}`);
+      });
+    });
+    sh.attr("viewBox", `0 0 520 ${T + rows.length * ch + 6}`);
+    // family cards
+    const NAME = id => (BY_ID.get(id) || {}).short || id;
+    document.getElementById("famcards").innerHTML = famNames.map(f => {
+      const fz = AN.families[f];
+      return `<div class="famcard"><h3><i style="background:${famColour(f)}"></i>${esc(f)} <span style="color:var(--ink-3);font-weight:400">· ${fz.n}</span></h3>
+        <div>${esc(fz.desc[0].toUpperCase() + fz.desc.slice(1))}.</div>
+        <div class="stat"><span>AI exposure <b>${fz.ai.toFixed(3)}</b></span><span>Median 5-year pay <b>${k(fz.pay5)}</b></span></div>
+        <div class="members">${fz.members.slice(0, 10).map(id => esc(NAME(id))).join(", ")}${fz.n > 10 ? "…" : ""}</div>
+        ${fz.n > 10 ? `<details><summary>All ${fz.n}</summary><div class="members">${fz.members.map(id => esc((BY_ID.get(id) || {}).name || id)).join(", ")}</div></details>` : ""}
+        <p class="note"><button type="button" class="linkbtn" data-fam="${esc(f)}">Highlight on the map →</button></p></div>`;
+    }).join("");
+    document.querySelectorAll("#famcards [data-fam]").forEach(b => b.onclick = () => { Object.assign(state, { view: "map", x: "umap1", y: "umap2", z: null, c: "family", hl: b.dataset.fam }); refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" }); });
+  }
+  document.querySelectorAll("#bonsai [data-open]").forEach(b => b.onclick = () => {
+    Object.assign(state, b.dataset.open === "tree" ? { view: "tree", c: "family" } : { view: "map", x: "umap1", y: "umap2", z: null, c: "family" });
+    state.hl = null; refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
   // ------------------------------------------------------------------ URL state
   function writeHash() {
     const q = new URLSearchParams();
@@ -1328,15 +1452,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
     refresh(true);
   }
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { refresh(false); renderPCA(); });
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { refresh(false); renderPCA(); renderResults(); });
   let rT = 0;
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
-  document.getElementById("bonsaiVer").textContent = (AN.bonsai_version || "").replace(/^Bonsai commit (\w{7})\w* \((.*)\)$/, "commit $1, $2");
-  document.getElementById("nFam").textContent = famNames.length;
   // ------------------------------------------------------------------ newspaper furniture, style panel, export
-  Masthead.render(document.getElementById("masthead"));
   FK.configure({ brand: "THE QUADRANGLE COURIER", source: "Data: DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; Microsoft Research, Working with AI (v1.1); Wikimedia page views. Tree: Bonsai (de Groot et al., van Nimwegen lab). After the chart “Is your university going cold?” by @lesliedqbb. sthsci.github.io/uk-uni-cooked-whatif" });
-  FK.mountLookSwitch(document.getElementById("nav"));
   const SHAPE_NAMES = ["circle", "square", "triangle", "diamond", "cross"];
   function exportLegend() {
     const groups = [];
@@ -1365,15 +1485,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     figures: [
       { label: "Main chart or tree (Fig. 1)", get: () => ({ chart: mode === "3d" ? { svg: svg3d() } : mode === "tree" ? treeSvg.node() : svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: mode === "tree" ? "uk-universities-bonsai-tree" : `uk-universities-${state.x}-${state.y || "1d"}${state.z ? "-" + state.z : ""}`, kicker: "Fig. 1" }) },
       { label: "PCA: variance explained", get: () => Object.assign({ chart: document.getElementById("scree"), legend: [], title: "How much each principal component explains", subtitle: `PCA of ${PCA.n} UK universities on ${PCA.dims.length} standardised measures.`, name: "uk-universities-pca-scree", kicker: "PCA" }, vb(document.getElementById("scree"))) },
+      { label: "UMAP map by Bonsai family", get: () => Object.assign({ chart: document.getElementById("miniUmap"), legend: [{ title: "Bonsai family", items: famNames.map(f => ({ shape: "circle", color: famColour(f), label: f })) }], title: "UK universities on a UMAP map, coloured by Bonsai family", subtitle: "Universities close together have similar profiles across 20 measures.", name: "uk-universities-umap-families", kicker: "UMAP" }, vb(document.getElementById("miniUmap"))) },
+      { label: "Bonsai family profiles (heatmap)", get: () => Object.assign({ chart: document.getElementById("famHeat"), legend: [], title: "What makes each Bonsai family different", subtitle: "Average standardised score on each measure: red above the average university, blue below.", name: "uk-universities-family-profiles", kicker: "Bonsai" }, vb(document.getElementById("famHeat"))) },
       { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the measures move together", subtitle: "Pearson correlation across all universities. Blue: opposite directions; red: together.", name: "uk-universities-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
     ],
   });
   window.__refreshFig = panel.refreshPlaceholders;
   document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
-  FK.onChange(() => { cssCache = {}; resize(); renderPCA(); panel.refreshPlaceholders(); });
+  FK.onChange(() => { cssCache = {}; resize(); renderPCA(); renderResults(); panel.refreshPlaceholders(); });
   const pinnedFromHash = readHash();
   renderDimCards();
   renderPCA();
+  renderResults();
   W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
   refresh(true);
   if (pinnedFromHash) pin(pinnedFromHash);

@@ -11,8 +11,9 @@ An interactive map of all 149 UK universities, each treated as the sum of its co
 - **Map.** Start with the original chart: AI exposure (→) against fame (↑), with its quadrant labels. Put any of the 20 measures, the three PCA components or the UMAP axes on X, Y and Z, for a 1D distribution, a 2D scatter (strip plot for categories) or a rotatable 3D cloud. Colour by any other measure, by nation, by Russell Group membership or by Bonsai family.
 - **Bonsai tree.** A radial tree of all 149 universities, reconstructed with the official Bonsai code. It is drawn as a circular cladogram, or with Bonsai's real branch lengths. Branches take a colour when every university below them shares a category.
 - **PCA section.** A scree plot, a 20 × 20 correlation heatmap, the loadings, the universities at each end of every component, and biplots.
-- **University cards.** Each card shows the university's rank on every measure and its biggest subjects, with each subject's AI exposure and that university's own 5-year pay. Search also finds new names (e.g. Bolton → University of Greater Manchester).
-- **Table, figure style panel and export.** Export as PNG, SVG or PDF, in an old-newspaper “Gazette” look or a Modern look, plus a comments thread.
+- **UMAP and Bonsai results.** A small UMAP map and Bonsai tree coloured by family, a table showing how faithfully each picture keeps the real distances, a heatmap of each family's profile across all 20 measures, and a card for each family with its members.
+- **University cards.** Each card shows the university's rank on every measure, its biggest subjects (with each subject's AI exposure and that university's own 5-year pay), and its five closest universities on the Bonsai tree. Search also finds new names (e.g. Bolton → University of Greater Manchester).
+- **Table, figure style panel and export.** Export any chart, the tree or the results figures as PNG, SVG or PDF. There is also a comments thread.
 
 ## The 20 measures
 
@@ -44,6 +45,20 @@ An interactive map of all 149 UK universities, each treated as the sum of its co
   - a very wide error bar (5 SD) where a value was missing.
 
   Settings are in `scripts/run_bonsai.sh`: all 20 features kept, no rescaling, 15 nearest neighbours, 300 random NNI moves, 4 random trees. The tree is cut into **Bonsai families** top-down. The biggest clade is split until seven clades of at least six universities remain; smaller side branches form a “Small branches” group. Each family is described by the three measures where its average stands out most.
+
+### How faithful is each picture?
+
+The table compares the drawn distances between universities with the true distances across all 20 standardised measures. Distance correlation is Spearman's ρ over all 11,026 pairs; neighbours kept is the share of each university's 10 true nearest neighbours that stay among its 10 nearest.
+
+| Picture | Distance correlation | Neighbours kept |
+|---|---|---|
+| Bonsai tree (distance along branches) | 0.88 | 60% |
+| PCA, 2 components | 0.83 | 47% |
+| PCA, 3 components | 0.92 | 59% |
+| UMAP 2D | 0.59 | 60% |
+| UMAP 3D | 0.68 | 63% |
+
+Among flat pictures, the tree keeps the overall layout best and the local neighbourhoods as well as UMAP. The three-dimensional views each beat it on one measure. (Bonsai also weights values by their error bars, so plain Euclidean distance is not quite its own yardstick.)
 
 ### Some findings
 

@@ -3,7 +3,7 @@
    Load in <head> so the look is applied before the first paint. */
 (function () {
   "use strict";
-  const LOOK_KEY = "iq-look", STYLE_KEY = "iq-figstyle-v1";
+  const STYLE_KEY = "uk-figstyle-v1";  // this site has one look (modern); its own key so it never touches the Imperial site's settings
   const store = {
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: settings just won't persist */ } },
@@ -14,7 +14,7 @@
     aspect: "auto", title: "", subtitle: "", incTitle: true, incLegend: true, incSource: true,
     background: "theme", format: "png", pngScale: 3,
   };
-  let look = store.get(LOOK_KEY) || "gazette";
+  const look = "modern";
   // per-site wording for exported figures
   const SITE = { brand: "THE QUEEN'S TOWER GAZETTE", source: "Data: Microsoft Research, Working with AI (v1.1); ONS ASHE 2026; Imperial College London course finder. After “How cooked is your job?” by @Ananth7e. sthsci.github.io/imperial-cooked-whatif" };
   let style = Object.assign({}, DEFAULTS, store.get(STYLE_KEY) || {});
@@ -37,7 +37,7 @@
   }
   applyRoot();
 
-  function setLook(v) { look = v; store.set(LOOK_KEY, v); applyRoot(); syncPanels(); emit(); }
+  function setLook() { /* single look on this site */ }
   function setStyle(patch) { Object.assign(style, patch); store.set(STYLE_KEY, style); applyRoot(); syncPanels(); emit(); }
   function resetStyle() { style = Object.assign({}, DEFAULTS); store.set(STYLE_KEY, style); applyRoot(); syncPanels(); emit(); }
 
@@ -50,6 +50,7 @@
 
   // ---------------------------------------------------------------- look switch (in the nav)
   function mountLookSwitch(nav) {
+    return;  // no look switch on this site
     if (!nav) return;
     const box = document.createElement("span");
     box.className = "lookswitch";

@@ -192,6 +192,12 @@ def leaf_distances(tree, leaves):
     return D
 
 
+def _walk(n):
+    yield n
+    for c in n.get("children", []):
+        yield from _walk(c)
+
+
 def clade_families(tree, leaves, k=7, min_size=6):
     """Cut the Bonsai tree into clades, top-down: keep splitting the biggest clade into its child
     clades; child branches with fewer than min_size universities go to an 'outliers' group (0)."""
@@ -234,6 +240,7 @@ def finish():
     folder, edges, verts, nwk = read_bonsai()
     tree = tree_json(edges, verts)
     leaves = list(u.ukprn)
+    D_tree = leaf_distances(tree, leaves)
     fam_raw = clade_families(tree, leaves, k=7, min_size=6)
     fam = fam_raw
     # order families by mean AI exposure so the labels read sensibly (0 = small outlying branches, kept last)
@@ -247,13 +254,38 @@ def finish():
         zf = Z[fam == f].mean(axis=0)
         top = np.argsort(-np.abs(zf))[:3]
         desc = ", ".join(PHRASE[FEATURES[i][0]][1 if zf[i] > 0 else 0] for i in top)
-        families[fam_label(f)] = dict(n=int((fam == f).sum()), desc=desc)
+        idx = np.where(fam == f)[0]
+        members = sorted(idx, key=lambda i: -(u.fame.values[i] if u.fame.values[i] == u.fame.values[i] else 0))
+        families[fam_label(f)] = dict(n=int(len(idx)), desc=desc, profile=[round(float(v), 3) for v in zf],
+                                      ai=round(float(u.ai.values[idx].mean()), 4), pay5=float(np.nanmedian(u.pay5.values[idx])),
+                                      members=[u.ukprn[i] for i in members])
+    # how faithfully each 2D/3D picture keeps the real distances between universities in all 20 measures
+    from scipy.spatial.distance import pdist, squareform
+    from scipy.stats import spearmanr
+    D_feat = squareform(pdist(Z))
+    iu = np.triu_indices(len(Z), 1)
+    def knn_kept(D, k=10):
+        def nn(M):
+            M = M.copy(); np.fill_diagonal(M, np.inf); return np.argsort(M, axis=1)[:, :k]
+        a, b = nn(D_feat), nn(D)
+        return float(np.mean([len(set(a[i]) & set(b[i])) / k for i in range(len(D))]))
+    methods = [("Bonsai tree (distance along branches)", D_tree), ("PCA, first 2 components", squareform(pdist(scores[:, :2]))),
+               ("PCA, first 3 components", squareform(pdist(scores[:, :3]))), ("UMAP 2D", squareform(pdist(emb))), ("UMAP 3D", squareform(pdist(emb3)))]
+    fidelity = [dict(method=m, rho=round(float(spearmanr(D_feat[iu], D[iu]).statistic), 3), knn=round(knn_kept(D), 3)) for m, D in methods]
+    near = {}
+    for i, x in enumerate(leaves):
+        order_i = [j for j in np.argsort(D_tree[i]) if j != i][:5]
+        near[x] = [leaves[j] for j in order_i]
+    meta_b = pd.read_csv(folder / "metadata_bonsai.txt")
+    n_internal = sum(1 for _ in _walk(tree)) - len(leaves)
+    tree_stats = dict(leaves=len(leaves), internal=n_internal, total_length=round(float(sum(n["len"] for n in _walk(tree))), 3),
+                      loglik=round(float(meta_b["finalLoglik"].iloc[0]), 1), seconds=round(float(meta_b["reconsTime"].iloc[0]), 1))
     out = dict(
         features=[dict(key=c, label=l, log=t == "log") for c, t, l in FEATURES],
         pca=dict(explained=[round(float(e), 4) for e in pca.explained_variance_ratio_],
                  loadings=[{FEATURES[i][0]: round(float(comps[j, i]), 4) for i in range(len(FEATURES))} for j in range(4)],
                  corr=np.round(np.corrcoef(Z, rowvar=False), 3).tolist()),
-        tree=tree, bonsai_folder=folder.name, newick=nwk, families=families,
+        tree=tree, bonsai_folder=folder.name, newick=nwk, families=families, fidelity=fidelity, tree_stats=tree_stats, near=near,
         bonsai_version=(BOUT / "bonsai_version.txt").read_text().strip() if (BOUT / "bonsai_version.txt").exists() else "",
         imputed={u.ukprn[i]: [FEATURES[f][0] for f in range(len(FEATURES)) if imp[f, i]] for i in range(len(u)) if imp[:, i].any()},
     )
@@ -268,7 +300,10 @@ def finish():
         L = sorted(out["pca"]["loadings"][j].items(), key=lambda kv: -abs(kv[1]))[:5]
         print(f"PC{j + 1}", L)
     for k2, v in families.items():
-        print(k2, v)
+        print(k2, v["n"], v["desc"], v["ai"], v["pay5"])
+    for f in fidelity:
+        print(f)
+    print(tree_stats)
 
 
 def write_data_js(u, emb, analysis):
