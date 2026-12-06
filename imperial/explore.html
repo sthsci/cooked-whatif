@@ -7,8 +7,9 @@
 <meta name="description" content="Explore every Imperial College London programme across 15 dimensions plus a PCA: AI exposure, pay, job-market size, career breadth, off-curriculum careers, applied vs basic, maths intensity and more. Plot any one, two or three at once and colour by another. An extension of a recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;900&family=Special+Elite&family=UnifrakturMaguntia&display=swap">
-<script src="assets/figure.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
+<script src="../assets/figure.js"></script>
+<script src="../assets/nav.js"></script>
 <style>
 :root {
   color-scheme: light;
@@ -188,12 +189,11 @@ code { font-size: 12.5px; background: var(--chip); padding: 1px 5px; border-radi
 .pcbtns button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font: 500 12.5px var(--font); cursor: pointer; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 <div class="wrap">
-  <div class="masthead" id="masthead"></div>
-  <nav class="top" id="nav"><a href="./">AI exposure × pay</a><a href="explore.html" aria-current="page">Programme explorer</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
+  <nav class="top" id="nav" data-base="../" data-current="imperial-explore"></nav>
   <header>
     <div>
       <h1>Imperial programme explorer</h1>
@@ -274,7 +274,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </section>
 
   <section id="comments">
-    <h2><span class="g-only">Letters to the Editor</span><span class="m-only">Comments</span></h2>
+    <h2>Comments</h2>
     <p class="sub">Think a programme is in the wrong place, or a job mix looks off? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post. Both pages share one thread.</p>
     <div class="giscus"></div>
   </section>
@@ -286,7 +286,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 
 <script src="https://giscus.app/client.js"
-        data-repo="sthsci/imperial-cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+        data-repo="sthsci/cooked-whatif" data-repo-id="R_kgDOWAUxdw"
         data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
         data-mapping="specific" data-term="Comments: Imperial programmes and AI" data-strict="0"
         data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
@@ -294,7 +294,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="data.js"></script>
-<script src="assets/art.js"></script>
+<script src="../assets/art.js"></script>
 <script>
 (function () {
   "use strict";
@@ -1174,8 +1174,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   let rT = 0;
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
   // ------------------------------------------------------------------ newspaper furniture, style panel, export
-  Gazette.masthead(document.getElementById("masthead"), "explore");
-  FK.mountLookSwitch(document.getElementById("nav"));
+  FK.configure({ source: "Data: Microsoft Research, Working with AI (v1.1); ONS ASHE 2026; Imperial College London course finder. After “How cooked is your job?” by @Ananth7e. sthsci.github.io/cooked-whatif/imperial" });
   const SHAPE_NAMES = ["circle", "square", "triangle", "diamond", "cross"];
   function exportLegend() {
     const groups = [];

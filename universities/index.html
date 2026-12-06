@@ -8,7 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
-<script src="assets/figure.js"></script>
+<script src="../assets/figure.js"></script>
+<script src="../assets/nav.js"></script>
 <style>
 :root {
   color-scheme: light;
@@ -229,11 +230,11 @@ html[data-look="gazette"] .mh-orn { height: 70px; align-items: center; }
 .famcard .members { line-height: 1.5; margin: 4px 0 0; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 <div class="wrap">
-  <nav class="top" id="nav"><a href="./" aria-current="page">UK universities and AI</a><a href="https://github.com/sthsci/uk-uni-cooked-whatif">GitHub</a><a href="https://sthsci.github.io/imperial-cooked-whatif/">Imperial programmes edition</a></nav>
+  <nav class="top" id="nav" data-base="../" data-current="universities"></nav>
   <header>
     <div>
       <h1>How exposed to AI is <br>your university?</h1>
@@ -348,14 +349,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </section>
 
   <footer>
-    <p><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb, which placed Chinese universities by fame (名气大 ↔ 谁啊?) and how “cooked” they are (值 ↔ 凉了). This is a recreation of that idea for UK universities, built with Claude (Opus 5.5) as a test. @Ananth7e's “How cooked is your job?” inspired the scoring, as in the <a href="https://sthsci.github.io/imperial-cooked-whatif/">Imperial programmes edition</a>. Neither author has any connection to this page.</p>
+    <p><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb, which placed Chinese universities by fame (名气大 ↔ 谁啊?) and how “cooked” they are (值 ↔ 凉了). This is a recreation of that idea for UK universities, built with Claude (Opus 5.5) as a test. @Ananth7e's “How cooked is your job?” inspired the scoring, as in the <a href="../imperial/">Imperial programmes edition</a>. Neither author has any connection to this page.</p>
     <p><b>Data.</b> DfE LEO graduate outcomes provider level data, tax year 2022-23; OfS National Student Survey 2026 (both Open Government Licence v3.0). REF 2021 results (UKRI). Microsoft Research, <i>Working with AI</i>, <a href="https://github.com/microsoft/working-with-ai">data v1.1</a> (CC BY 4.0). Wikimedia pageviews API. Tree: <a href="https://github.com/dhdegroot/Bonsai-data-representation">Bonsai</a> (CC BY-NC 4.0). Not affiliated with or endorsed by any university, the DfE, the OfS or UKRI.</p>
   </footer>
 </div>
 
 <script src="https://giscus.app/client.js"
-        data-repo="sthsci/uk-uni-cooked-whatif" data-repo-id="R_kgDOWI5Ehw"
-        data-category="Announcements" data-category-id="DIC_kwDOWI5Eh84DMzXy"
+        data-repo="sthsci/cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+        data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
         data-mapping="specific" data-term="Comments: UK universities and AI" data-strict="0"
         data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
         data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
@@ -1456,7 +1457,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   let rT = 0;
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
   // ------------------------------------------------------------------ newspaper furniture, style panel, export
-  FK.configure({ brand: "THE QUADRANGLE COURIER", source: "Data: DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; Microsoft Research, Working with AI (v1.1); Wikimedia page views. Tree: Bonsai (de Groot et al., van Nimwegen lab). After the chart “Is your university going cold?” by @lesliedqbb. sthsci.github.io/uk-uni-cooked-whatif" });
+  FK.configure({ brand: "THE QUADRANGLE COURIER", source: "Data: DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; Microsoft Research, Working with AI (v1.1); Wikimedia page views. Tree: Bonsai (de Groot et al., van Nimwegen lab). After the chart “Is your university going cold?” by @lesliedqbb. sthsci.github.io/cooked-whatif/universities" });
   const SHAPE_NAMES = ["circle", "square", "triangle", "diamond", "cross"];
   function exportLegend() {
     const groups = [];

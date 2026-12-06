@@ -2,9 +2,9 @@
 
 An interactive map of all 149 UK universities, each treated as the sum of its courses. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 18 more measures of pay, entry grades, students, research and subject mix. PCA, UMAP and a **Bonsai** tree then show which universities really resemble each other.
 
-**Live: [sthsci.github.io/uk-uni-cooked-whatif](https://sthsci.github.io/uk-uni-cooked-whatif/)**
+**Live: [sthsci.github.io/cooked-whatif/universities](https://sthsci.github.io/cooked-whatif/universities/)** · part of [cooked-whatif](../README.md), with the Imperial programmes edition
 
-> **Acknowledgement.** The idea comes from the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. That chart placed Chinese universities by fame (名气大 ↔ 谁啊?) and by how “cooked” they are (值 ↔ 凉了). This repository is simply a recreation of that idea for UK universities, built with Claude (Opus 5.5) as a test. The scoring follows the earlier [Imperial programmes edition](https://github.com/sthsci/imperial-cooked-whatif), itself a recreation of “How cooked is your job?” by @Ananth7e. This project is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the DfE, the OfS or UKRI.
+> **Acknowledgement.** The idea comes from the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. That chart placed Chinese universities by fame (名气大 ↔ 谁啊?) and by how “cooked” they are (值 ↔ 凉了). This repository is simply a recreation of that idea for UK universities, built with Claude (Opus 5.5) as a test. The scoring follows the earlier [Imperial programmes edition](../imperial/), itself a recreation of “How cooked is your job?” by @Ananth7e. This project is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the DfE, the OfS or UKRI.
 
 ## What's on the page
 
@@ -93,7 +93,7 @@ The raw downloads are:
 
 ## Licences and credits
 
-- Code: MIT (see `LICENSE`).
+- Code: MIT (see `../LICENSE`).
 - Idea: “你的大学要凉了吗？” by @lesliedqbb; scoring after “How cooked is your job?” by @Ananth7e.
 - DfE LEO and OfS NSS: Open Government Licence v3.0. REF 2021: UKRI / Research England.
 - Microsoft Research, *Working with AI* (Tomlinson, Jaffe, Wang, Counts & Suri): CC BY 4.0.

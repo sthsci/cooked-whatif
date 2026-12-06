@@ -2,11 +2,11 @@
 
 An interactive map of every Imperial College London programme: 57 undergraduate, 122 taught master's, 46 research master's (MRes) and 40 doctoral routes. Each one sits on two axes: how much of its typical graduate jobs' work AI can already do (→ "AI exposure") and what those jobs pay in the UK (↑). The explorer page adds 15 dimensions, a PCA and a comments thread.
 
-**Live: [sthsci.github.io/imperial-cooked-whatif](https://sthsci.github.io/imperial-cooked-whatif/)**
+**Live: [sthsci.github.io/cooked-whatif/imperial](https://sthsci.github.io/cooked-whatif/imperial/)** · part of [cooked-whatif](../README.md), with the UK universities edition
 
 > **Acknowledgement.** The idea, the axes and the look all come from the chart **"How cooked is your job?" by @Ananth7e**. This repository is simply a recreation of that chart for Imperial programmes, built with Claude (Opus 5.5) as a test of what the model could make from a screenshot. It is not affiliated with or endorsed by @Ananth7e, and all credit for the idea belongs to them. It is also not affiliated with or endorsed by Imperial College London.
 
-Open `index.html` (the map) or `explore.html` (the explorer) in a browser, or serve the folder with any static server (`python3 -m http.server`). Both pages load D3 7.9.0 from cdnjs. All the data is in `data.js`.
+Serve the repository root with any static server (`python3 -m http.server`) and open `imperial/index.html` (the map) or `imperial/explore.html` (the explorer). The pages share `../assets/` with the rest of the site. Both pages load D3 7.9.0 from cdnjs. All the data is in `data.js`.
 
 ## What it does
 
@@ -19,7 +19,7 @@ Open `index.html` (the map) or `explore.html` (the explorer) in a browser, or se
 
 ## Programme explorer (`explore.html`)
 
-**Live: [sthsci.github.io/imperial-cooked-whatif/explore.html](https://sthsci.github.io/imperial-cooked-whatif/explore.html)**
+**Live: [sthsci.github.io/cooked-whatif/imperial/explore.html](https://sthsci.github.io/cooked-whatif/imperial/explore.html)**
 
 The same 265 programmes across 15 dimensions, plus the first three components of a PCA:
 
@@ -87,9 +87,10 @@ This reads `data/sources/` and `scripts/mapping.py`, then writes `data.js` (used
 
 ```
 index.html                  the AI exposure × pay map
-assets/figure.js            look switch, figure style panel, PNG / SVG / PDF export
-assets/site.css             shared furniture and the Gazette (old newspaper) look
-assets/art.js               original SVG engravings, masthead and archive
+../assets/figure.js         figure style panel, PNG / SVG / PDF export (shared)
+../assets/site.css          shared furniture (shared)
+../assets/art.js            original SVG engravings for the archive section (shared)
+../assets/nav.js            the site-wide navigation bar (shared)
 explore.html                the 15-dimension explorer (1D / 2D / 3D)
 data.js                     generated data for both pages
 data/programmes.json        generated data, pretty-printed
@@ -100,19 +101,19 @@ scripts/mapping.py          job catalogue (US SOC ↔ UK SOC), programme → job
 scripts/build_data.py       builds data.js
 ```
 
-## The Gazette look, and the Modern look
+## Look
 
-Both pages default to **the Queen's Tower Gazette** look: an unofficial old-newspaper design. It has a blackletter masthead, Playfair and Old Standard type, paper texture, a "Fig." plate around each chart, and a "From the archive" section of taped-in clippings. The clippings show engravings of the Queen's Tower, the Imperial Institute as opened in 1893, and the Royal School of Mines entrance, plus a six-line history. The engravings are original line art drawn in SVG for this project (`assets/art.js`). They are not historical prints, logos or crests: no Imperial branding is used. A switch in the navigation bar (Gazette / Modern) brings back the clean modern look, with dark mode. The choice is remembered in the browser.
+The pages use the site's clean modern look, with dark mode. A short "From the archive" section keeps three original line engravings drawn in SVG for this project (`assets/art.js`): the Queen's Tower, the Imperial Institute as opened in 1893, and the Royal School of Mines entrance. They are not historical prints, logos or crests: no Imperial branding is used.
 
-The colours were re-checked for the paper background. Levels use four inks that pass every all-pairs colour-vision check. Fields use four inks plus a neutral grey, with shapes as a second cue.
+Levels use four colours that pass every all-pairs colour-vision check. Fields use four colours plus a neutral grey, with shapes as a second cue.
 
 ## Figure style and export
 
 Each page has a **Figure style & export** panel, which you can also open from the "Style & export" button on the chart:
 
-- **Text:** typeface (newspaper serif, clean sans or typewriter), text size, label density (none, a few, as many as fit, or many), and full programme names.
+- **Text:** typeface (clean sans, serif or typewriter), text size, label density (none, a few, as many as fit, or many), and full programme names.
 - **Marks:** size, opacity, outline, and colour or black & white (shapes only, for print).
-- **Canvas:** shape (fit the screen, 4:3, 3:2, 16:9, 1:1, 4:5 or A4 landscape), background (match the look, white or transparent), gridlines, reference lines, and paper/dot texture.
+- **Canvas:** shape (fit the screen, 4:3, 3:2, 16:9, 1:1, 4:5 or A4 landscape), background (match the page, white or transparent), gridlines, reference lines, and dot texture.
 - **Export:** an editable title and subtitle (automatic by default), whether to include the title, legend and source line, the format, the resolution (1–4×), and a copy-to-clipboard button.
 
 Changes apply live to the chart, so what you see is what you export. The formats:
@@ -129,11 +130,11 @@ The original chart calls high-exposure jobs "cooked". This version uses neutral 
 
 ## Comments
 
-Both pages embed [giscus](https://giscus.app), which stores comments and replies as a GitHub Discussion in this repository. People need a GitHub account to comment. The repository owner must install the giscus GitHub App on this repository once (github.com/apps/giscus) before the widget works.
+Both pages embed [giscus](https://giscus.app), which stores comments and replies as a GitHub Discussion in this repository. People need a GitHub account to comment.
 
 ## Licences and credits
 
-- Code: MIT (see `LICENSE`).
+- Code: MIT (see `../LICENSE`).
 - Concept and design: "How cooked is your job?" by @Ananth7e.
 - AI applicability scores: Kiran Tomlinson, Sonia Jaffe, Will Wang, Scott Counts and Siddharth Suri, *Working with AI: Measuring the Applicability of Generative AI to Occupations*, CC BY 4.0.
 - Pay: Office for National Statistics, Annual Survey of Hours and Earnings, Open Government Licence v3.0.

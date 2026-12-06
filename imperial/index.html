@@ -7,8 +7,9 @@
 <meta name="description" content="Every Imperial College London undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work AI can already do and what those jobs pay in the UK. A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;900&family=Special+Elite&family=UnifrakturMaguntia&display=swap">
-<script src="assets/figure.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
+<script src="../assets/figure.js"></script>
+<script src="../assets/nav.js"></script>
 <style>
 :root {
   color-scheme: light;
@@ -141,12 +142,11 @@ td .meter i { position: absolute; inset: 0 auto 0 0; background: var(--ink-3); b
 
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 <div class="wrap">
-  <div class="masthead" id="masthead"></div>
-  <nav class="top" id="nav"><a href="./" aria-current="page">AI exposure × pay</a><a href="explore.html">Programme explorer: 15 dimensions, PCA, 1D/2D/3D</a><a href="https://github.com/sthsci/imperial-cooked-whatif">GitHub</a></nav>
+  <nav class="top" id="nav" data-base="../" data-current="imperial"></nav>
   <header>
     <div>
       <h1>How exposed to AI is <br>your Imperial degree?</h1>
@@ -209,13 +209,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div>
         <p><b>The cross-hairs.</b> The vertical line is the median AI applicability score across all 785 scored US occupations (<span id="mMedAI"></span>). The horizontal line is the UK median full-time salary (<span id="mMedPay"></span>). The pay axis uses a log scale.</p>
         <p><b>Caveats.</b> The AI scores come from US consumer chatbot use in 2024, linked to UK jobs by hand. A programme's position depends entirely on its assumed job mix. Degree level does not change pay here, so a PhD sits wherever its jobs sit. Marks are nudged slightly so they don't overlap. Treat the chart as a conversation starter, not career advice.</p>
-        <p>Code, data and the full mapping: <a href="https://github.com/sthsci/imperial-cooked-whatif">github.com/sthsci/imperial-cooked-whatif</a>.</p>
+        <p>Code, data and the full mapping: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p>
       </div>
     </div>
   </section>
 
   <section id="comments">
-    <h2><span class="g-only">Letters to the Editor</span><span class="m-only">Comments</span></h2>
+    <h2>Comments</h2>
     <p>Spotted a programme in the wrong place, or a job mix that looks off? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post. Both pages share one thread.</p>
     <div class="giscus"></div>
   </section>
@@ -227,7 +227,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 
 <script src="https://giscus.app/client.js"
-        data-repo="sthsci/imperial-cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+        data-repo="sthsci/cooked-whatif" data-repo-id="R_kgDOWAUxdw"
         data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
         data-mapping="specific" data-term="Comments: Imperial programmes and AI" data-strict="0"
         data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
@@ -235,7 +235,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="data.js"></script>
-<script src="assets/art.js"></script>
+<script src="../assets/art.js"></script>
 <script>
 (function () {
   "use strict";
@@ -694,9 +694,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(() => { layout(); showCard(); }, 80); }).observe(chartEl);
 
   // ------------------------------------------------------------------ newspaper furniture, style panel, export
-  Gazette.masthead(document.getElementById("masthead"), "map");
+  FK.configure({ source: "Data: Microsoft Research, Working with AI (v1.1); ONS ASHE 2026; Imperial College London course finder. After “How cooked is your job?” by @Ananth7e. sthsci.github.io/cooked-whatif/imperial" });
   Gazette.archive(document.getElementById("archive"));
-  FK.mountLookSwitch(document.getElementById("nav"));
   const SHAPE_NAME = { UG: "circle", PGT: "square", MRES: "diamond", PGR: "triangle" };
   function exportLegend() {
     const items = Object.keys(LEVELS).filter(k => state.levels.has(k))

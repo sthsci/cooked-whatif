@@ -3,7 +3,7 @@
    Load in <head> so the look is applied before the first paint. */
 (function () {
   "use strict";
-  const LOOK_KEY = "iq-look", STYLE_KEY = "iq-figstyle-v1";
+  const STYLE_KEY = "cw-figstyle-v1";  // one shared look (modern) for every page of the site
   const store = {
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* private mode: settings just won't persist */ } },
@@ -14,7 +14,9 @@
     aspect: "auto", title: "", subtitle: "", incTitle: true, incLegend: true, incSource: true,
     background: "theme", format: "png", pngScale: 3,
   };
-  let look = store.get(LOOK_KEY) || "gazette";
+  const look = "modern";
+  // per-site wording for exported figures
+  const SITE = { brand: "THE QUEEN'S TOWER GAZETTE", source: "Data: Microsoft Research, Working with AI (v1.1); ONS ASHE 2026; Imperial College London course finder. After “How cooked is your job?” by @Ananth7e. sthsci.github.io/imperial-cooked-whatif" };
   let style = Object.assign({}, DEFAULTS, store.get(STYLE_KEY) || {});
   const subs = new Set();
   const emit = () => subs.forEach(f => { try { f(style, look); } catch (e) { console.error(e); } });
@@ -35,7 +37,7 @@
   }
   applyRoot();
 
-  function setLook(v) { look = v; store.set(LOOK_KEY, v); applyRoot(); syncPanels(); emit(); }
+  function setLook() { /* single look on this site */ }
   function setStyle(patch) { Object.assign(style, patch); store.set(STYLE_KEY, style); applyRoot(); syncPanels(); emit(); }
   function resetStyle() { style = Object.assign({}, DEFAULTS); store.set(STYLE_KEY, style); applyRoot(); syncPanels(); emit(); }
 
@@ -48,6 +50,7 @@
 
   // ---------------------------------------------------------------- look switch (in the nav)
   function mountLookSwitch(nav) {
+    return;  // no look switch on this site
     if (!nav) return;
     const box = document.createElement("span");
     box.className = "lookswitch";
@@ -213,7 +216,7 @@
     const parts = []; let y = pad;
     if (style.incTitle && (title || subtitle)) {
       if (gaz) {
-        parts.push(`<text x="${pad}" y="${y + 10 * ts}" font-family='${esc(cf)}' font-size="${10 * ts}" letter-spacing="2.2" fill="${ink2}">THE QUEEN'S TOWER GAZETTE · ${esc((fig.kicker || "FIGURE").toUpperCase())}</text>`);
+        parts.push(`<text x="${pad}" y="${y + 10 * ts}" font-family='${esc(cf)}' font-size="${10 * ts}" letter-spacing="2.2" fill="${ink2}">${esc(SITE.brand)} · ${esc((fig.kicker || "FIGURE").toUpperCase())}</text>`);
         y += 16 * ts + 2;
         parts.push(`<line x1="${pad}" x2="${W + pad}" y1="${y}" y2="${y}" stroke="${ink}" stroke-width="2.2"/><line x1="${pad}" x2="${W + pad}" y1="${y + 3.5}" y2="${y + 3.5}" stroke="${ink}" stroke-width="0.7"/>`);
         y += 10;
@@ -265,7 +268,7 @@
     }
     if (style.incSource) {
       const size = 10.5 * ts, font = `${size}px ${cf}`;
-      const src = fig.source || "Data: Microsoft Research, Working with AI (v1.1); ONS ASHE 2026; Imperial College London course finder. After “How cooked is your job?” by @Ananth7e. sthsci.github.io/imperial-cooked-whatif";
+      const src = fig.source || SITE.source;
       y += 4;
       if (gaz) { parts.push(`<line x1="${pad}" x2="${W + pad}" y1="${y}" y2="${y}" stroke="${ink}" stroke-width="0.7"/>`); y += 2; }
       wrap(src, font, W).forEach(line => { y += size * 1.45; parts.push(`<text x="${pad}" y="${y}" font-family='${esc(cf)}' font-size="${size}" fill="${ink3}">${esc(line)}</text>`); });
@@ -346,7 +349,7 @@
 
   window.FigureKit = {
     get style() { return style; }, get look() { return look; },
-    setStyle, setLook, resetStyle, onChange: f => subs.add(f),
+    setStyle, setLook, resetStyle, onChange: f => subs.add(f), configure: o => Object.assign(SITE, o),
     fs, mono, chartFont, titleFont, aspectRatio, css, resolveVars,
     mountLookSwitch, mountPanel, exportFigure, composeSVG, renderPNG, renderPDF, panels,
   };

@@ -1,3 +1,6 @@
 .DS_Store
 .claude/
 __pycache__/
+universities/data/bonsai_output/intermediate_*/
+universities/data/bonsai_output/preprocessed/
+universities/data/bonsai_output/zscorefiltered_*/

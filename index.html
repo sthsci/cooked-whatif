@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Exposure of UK Degrees</title>
+<meta name="description" content="How exposed to AI is your degree? Interactive maps of UK universities and of the programmes at Imperial, Oxford and Cambridge, scored by how much of their graduates' typical work AI can already do. Recreations of charts by @Ananth7e and @lesliedqbb, built with Claude as a test.">
+<script src="assets/figure.js"></script>
+<script src="assets/nav.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
+  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
+  --accent: #2a78d6; --ug: #2a78d6; --pgt: #eb6834; --mres: #b8327a; --pgr: #1baf7a; --f-com: #6b6a64;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+  --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 16px; } }
+nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+header { padding: 36px 0 10px; max-width: 860px; }
+h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 0; font-weight: 780; }
+.lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
+.editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; padding: 26px 0 8px; }
+.ed { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow); }
+.ed h2 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
+.ed .kick { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+.ed p { margin: 0; color: var(--ink-2); }
+.ed svg { width: 100%; height: auto; display: block; background: var(--surface); border-radius: 8px; border: 1px solid var(--grid); }
+.ed svg text { font-family: var(--font); }
+.ed .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+.ed .links a { text-decoration: none; font-weight: 600; font-size: 13.5px; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; }
+.ed .links a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.ed.soon { box-shadow: none; border-style: dashed; }
+section { padding: 30px 0 4px; }
+section h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 8px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
+.cols p { color: var(--ink-2); margin: 0 0 10px; }
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="" data-current="home"></nav>
+  <header>
+    <h1>How exposed to AI is your degree?</h1>
+    <p class="lede">Interactive maps of UK higher education, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Pick a university-wide view or dive into one university's programmes.</p>
+  </header>
+
+  <div class="editions" id="editions">
+    <article class="ed">
+      <span class="kick">All UK universities · 149</span>
+      <h2>How exposed to AI is your university?</h2>
+      <svg id="pvUnis" viewBox="0 0 420 220" role="img" aria-label="Preview: UK universities by AI exposure and fame"></svg>
+      <p>Each university as the sum of its courses: AI exposure and fame, plus 18 more measures from the DfE's LEO graduate data, the NSS and REF 2021. Explore them with PCA, UMAP and a Bonsai tree.</p>
+      <div class="links"><a class="go" href="universities/">Open the map</a><a href="universities/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+    </article>
+    <article class="ed">
+      <span class="kick">Imperial College London · 265 programmes</span>
+      <h2>How exposed to AI is your Imperial degree?</h2>
+      <svg id="pvImp" viewBox="0 0 420 220" role="img" aria-label="Preview: Imperial programmes by AI exposure and pay"></svg>
+      <p>Every undergraduate, taught master's, MRes and doctoral programme, from its typical graduate jobs. The map is joined by a 15-dimension explorer with PCA.</p>
+      <div class="links"><a class="go" href="imperial/">Open the map</a><a href="imperial/explore.html">Explorer</a></div>
+    </article>
+  </div>
+
+  <section>
+    <h2>About</h2>
+    <div class="cols">
+      <p><b>Credits.</b> The university maps recreate the chart “你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb. The programme maps recreate “How cooked is your job?” by @Ananth7e. Everything here was rebuilt with Claude (Opus 5.5) as a test, and is not affiliated with or endorsed by either author or any university.</p>
+      <p><b>AI exposure</b> uses Microsoft Research's AI applicability score: how much of a job's work people already do successfully with an AI chatbot. Its authors stress that it does not measure whether a job will be replaced, so these pages say “AI exposure”, not “cooked”. Programmes and subjects are linked to typical jobs by assumption; each page sets out how.</p>
+      <p><b>Data.</b> DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; ONS ASHE 2026; Microsoft Research <i>Working with AI</i> (CC BY 4.0); university course listings; Wikipedia page views. Code and data: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p>
+    </div>
+  </section>
+  <footer>Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, @lesliedqbb or @Ananth7e.</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="universities/data.js"></script>
+<script src="imperial/data.js"></script>
+<script>
+(function () {
+  "use strict";
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  function preview(sel, pts, xKey, yKey, opts) {
+    const svg = d3.select(sel); svg.selectAll("*").remove();
+    const W = 420, H = 220, m = { l: 14, r: 14, t: 16, b: 22 };
+    const xs = d3.scaleLinear().domain(d3.extent(pts, d => d[xKey])).nice().range([m.l, W - m.r]);
+    const ys = (opts.logY ? d3.scaleLog() : d3.scaleLinear()).domain(d3.extent(pts, d => d[yKey])).range([H - m.b, m.t]);
+    const mx = d3.median(pts, d => d[xKey]), my = d3.median(pts, d => d[yKey]);
+    svg.append("line").attr("x1", xs(mx)).attr("x2", xs(mx)).attr("y1", m.t).attr("y2", H - m.b).attr("stroke", css("--line"));
+    svg.append("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", ys(my)).attr("y2", ys(my)).attr("stroke", css("--line"));
+    svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", css("--ink-3")).text("more AI exposure →");
+    svg.append("text").attr("x", m.l + 2).attr("y", m.t - 3).attr("font-size", 10.5).attr("fill", css("--ink-3")).text(opts.yLabel);
+    pts.forEach(d => svg.append("circle").attr("cx", xs(d[xKey])).attr("cy", ys(d[yKey])).attr("r", 3).attr("fill", d.colour).attr("stroke", css("--card")).attr("stroke-width", 0.8));
+    (opts.labels || []).forEach(d => svg.append("text").attr("x", xs(d[xKey]) + 5).attr("y", ys(d[yKey]) + 3.5).attr("font-size", 10).attr("fill", css("--ink-2"))
+      .attr("paint-order", "stroke").attr("stroke", css("--card")).attr("stroke-width", 2.5).text(d.label));
+  }
+  function draw() {
+    if (window.UNIS) {
+      const pts = UNIS.universities.filter(u => u.dims.fame > 0).map(u => ({ x: u.dims.ai, y: u.dims.fame, label: u.short, colour: u.dims.russell === "Russell Group" ? css("--ug") : css("--f-com") }));
+      const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4).concat(pts.slice().sort((a, b) => a.x - b.x).slice(0, 1));
+      preview("#pvUnis", pts, "x", "y", { logY: true, yLabel: "↑ fame", labels: lab });
+    }
+    if (window.COOKED) {
+      const col = { UG: "--ug", PGT: "--pgt", MRES: "--mres", PGR: "--pgr" };
+      const pts = COOKED.programmes.map(p => ({ x: p.x, y: p.y, label: p.title, colour: css(col[p.level]) }));
+      preview("#pvImp", pts, "x", "y", { logY: true, yLabel: "↑ typical pay", labels: [] });
+    }
+  }
+  draw();
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+})();
+</script>
+</body>
+</html>
