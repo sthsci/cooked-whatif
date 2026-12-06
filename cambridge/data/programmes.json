@@ -12976,46 +12976,58 @@
    "ids": [
     "educational-studies-child-and-adolescent-psychotherapeutic-counselling-pgdip"
    ],
-   "x": 0.1825,
-   "y": 36813,
+   "x": 0.204,
+   "y": 35207,
    "mix": [
     [
      "primary_teacher",
-     0.4
+     0.2
     ],
     [
      "teacher",
-     0.15
+     0.12
     ],
     [
      "ta",
-     0.15
+     0.11
+    ],
+    [
+     "admin",
+     0.085
+    ],
+    [
+     "care_worker",
+     0.075
     ],
     [
      "early_years",
-     0.12
+     0.06
     ],
     [
      "youth_worker",
      0.05
     ],
     [
-     "admin",
-     0.05
+     "psych",
+     0.04
     ],
     [
-     "care_worker",
-     0.05
+     "hr",
+     0.04
     ],
     [
-     "lecturer",
-     0.03
+     "counsellor",
+     0.035
     ]
    ],
    "subjects": [
     [
+     "CAH04-01",
+     0.5
+    ],
+    [
      "CAH22-01",
-     1.0
+     0.5
     ]
    ],
    "how": "title",
@@ -13039,46 +13051,58 @@
    "ids": [
     "educational-studies-introduction-to-child-and-adolescent-psychotherapeutic-counselling-pga"
    ],
-   "x": 0.1825,
-   "y": 36813,
+   "x": 0.204,
+   "y": 35207,
    "mix": [
     [
      "primary_teacher",
-     0.4
+     0.2
     ],
     [
      "teacher",
-     0.15
+     0.12
     ],
     [
      "ta",
-     0.15
+     0.11
+    ],
+    [
+     "admin",
+     0.085
+    ],
+    [
+     "care_worker",
+     0.075
     ],
     [
      "early_years",
-     0.12
+     0.06
     ],
     [
      "youth_worker",
      0.05
     ],
     [
-     "admin",
-     0.05
+     "psych",
+     0.04
     ],
     [
-     "care_worker",
-     0.05
+     "hr",
+     0.04
     ],
     [
-     "lecturer",
-     0.03
+     "counsellor",
+     0.035
     ]
    ],
    "subjects": [
     [
+     "CAH04-01",
+     0.5
+    ],
+    [
      "CAH22-01",
-     1.0
+     0.5
     ]
    ],
    "how": "title",
@@ -25964,7 +25988,7 @@
      1.0
     ]
    ],
-   "how": "department",
+   "how": "title",
    "est": [
     "CAH07-01"
    ]

@@ -64,10 +64,10 @@ PAGES = {
         desc="Scatter plot of University of Oxford programmes. Horizontal axis: AI exposure of typical graduate jobs. Vertical axis: "
              "five-year pay of Oxford graduates in the programme's subjects. The same data is in the table below the chart.",
         th=("Programme", "Level", "Department"),
-        counts="`${P.length} in all: ${META.counts.UG} undergraduate courses, ${META.counts.PGT} taught master's and diplomas (MSc, MPhil, MSt, MBA and others), "
-               "${META.counts.MRES} research master's (MSc by Research and MLitt) and ${META.counts.PGR} doctoral routes (DPhil).`",
+        counts="`${P.length} in all: ${META.counts.UG} undergraduate courses, ${META.counts.PGT} taught master's, diplomas and certificates (MSc, MPhil, MSt, BCL, PGCE, MBA and others), "
+               "${META.counts.MRES} research master's (MSc by Research) and ${META.counts.PGR} doctoral routes (DPhil, Centres for Doctoral Training and other doctorates).`",
         method=f"""<div>
-        <p><b>Programmes.</b> <span id="mCounts"></span> They come from Oxford's public undergraduate and graduate course listings, read in December 2026.</p>
+        <p><b>Programmes.</b> <span id="mCounts"></span> They come from Oxford's undergraduate A-Z and its graduate course finder, read on 6 December 2026; foundation years are left out.</p>
         <p><b>Subjects.</b> Each course title is matched to one or more of the 35 subject groups (CAH level 2) that the DfE uses, by keyword rules. PPE and the other joint courses get a fixed mix. The card lists the subjects behind each mark.</p>
         {JOBS_P}
       </div>

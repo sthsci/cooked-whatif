@@ -1,0 +1,460 @@
+UG	archaeology-and-anthropology	Archaeology and Anthropology
+UG	asian-and-middle-eastern-studies	Asian and Middle Eastern Studies
+UG	biochemistry-molecular-and-cellular	Biochemistry (Molecular and Cellular)
+UG	biology	Biology
+UG	biomedical-sciences	Biomedical Sciences
+UG	chemistry	Chemistry
+UG	classical-archaeology-and-ancient-history	Classical Archaeology and Ancient History
+UG	classics	Classics
+UG	classics-and-asian-and-middle-eastern-studies	Classics and Asian and Middle Eastern Studies
+UG	classics-and-english	Classics and English
+UG	classics-and-modern-languages	Classics and Modern Languages
+UG	computer-science	Computer Science
+UG	computer-science-and-philosophy	Computer Science and Philosophy
+UG	earth-sciences-geology	Earth Sciences (Geology)
+UG	economics-and-management	Economics and Management
+UG	engineering-science	Engineering Science
+UG	english-language-and-literature	English Language and Literature
+UG	english-and-modern-languages	English and Modern Languages
+UG	european-and-middle-eastern-languages	European and Middle Eastern Languages
+UG	fine-art	Fine Art
+UG	geography	Geography
+UG	history	History
+UG	history-ancient-and-modern	History (Ancient and Modern)
+UG	history-and-economics	History and Economics
+UG	history-and-english	History and English
+UG	history-and-modern-languages	History and Modern Languages
+UG	history-and-politics	History and Politics
+UG	history-of-art	History of Art
+UG	human-sciences	Human Sciences
+UG	law-jurisprudence	Law (Jurisprudence)
+UG	materials-science	Materials Science
+UG	mathematics	Mathematics / Mathematics and Statistics
+UG	mathematics-and-computer-science	Mathematics and Computer Science
+UG	mathematics-and-philosophy	Mathematics and Philosophy
+UG	medicine	Medicine
+UG	medicine-graduate-entry	Medicine (graduate entry)
+UG	modern-languages	Modern Languages
+UG	modern-languages-and-linguistics	Modern Languages and Linguistics
+UG	music	Music
+UG	philosophy-and-modern-languages	Philosophy and Modern Languages
+UG	philosophy-politics-and-economics	Philosophy, Politics and Economics (PPE)
+UG	philosophy-and-theology	Philosophy and Theology
+UG	physics	Physics
+UG	physics-and-philosophy	Physics and Philosophy
+UG	psychology-experimental	Psychology (Experimental)
+UG	psychology-philosophy-and-linguistics	Psychology, Philosophy and Linguistics
+UG	religion-and-asian-and-middle-eastern-studies	Religion and Asian and Middle Eastern Studies
+UG	theology-and-religion	Theology and Religion
+PG	mphil-dphil-economics	MPhil + DPhil in Economics	Full time: Open	Department of Economics	Integrated - Taught Master's + Doctorate,Research - Doctorate
+PG	dphil-neuroscience	DPhil in Neuroscience (1+3)	Full time: Closed	Oxford Neuroscience	Integrated - Taught Master's + Doctorate,Research - Doctorate
+PG	dphil-ancient-history	DPhil in Ancient History	Full time: Open,Part time: Open	Faculty of Classics	Research - Doctorate
+PG	dphil-anthropology	DPhil in Anthropology	Full time: Open,Part time: Open	School of Anthropology and Museum Ethnography	Research - Doctorate
+PG	dphil-archaeological-science	DPhil in Archaeological Science	Full time: Open	School of Archaeology	Research - Doctorate
+PG	dphil-archaeology-part-time	DPhil in Archaeology (Oxford Lifelong Learning)	Part time: Open	Oxford Lifelong Learning	Research - Doctorate
+PG	dphil-archaeology	DPhil in Archaeology (School of Archaeology)	Full time: Open	School of Archaeology	Research - Doctorate
+PG	dphil-architectural-history	DPhil in Architectural History	Part time: Open	Oxford Lifelong Learning	Research - Doctorate
+PG	dphil-area-studies-africa	DPhil in Area Studies (Africa)	Full time: Open,Part time: Open	Oxford School of Global and Area Studies	Research - Doctorate
+PG	dphil-area-studies-china	DPhil in Area Studies (China)	Full time: Open,Part time: Open	Oxford School of Global and Area Studies	Research - Doctorate
+PG	dphil-area-studies-japan	DPhil in Area Studies (Japan)	Full time: Open,Part time: Open	Oxford School of Global and Area Studies	Research - Doctorate
+PG	dphil-area-studies-latin-america	DPhil in Area Studies (Latin America)	Full time: Open,Part time: Open	Oxford School of Global and Area Studies	Research - Doctorate
+PG	dphil-area-studies-middle-east	DPhil in Area Studies (Middle East)	Full time: Open,Part time: Open	Oxford School of Global and Area Studies	Research - Doctorate
+PG	dphil-area-studies-russia-and-east-europe	DPhil in Area Studies (Russia and East Europe)	Full time: Open,Part time: Open	Oxford School of Global and Area Studies	Research - Doctorate
+PG	dphil-area-studies-south-asia	DPhil in Area Studies (South Asia)	Full time: Open,Part time: Open	Oxford School of Global and Area Studies	Research - Doctorate
+PG	dphil-artificial-intelligence-security	DPhil in Artificial Intelligence Security	Full time: Open,New	Department of Computer Science; Department of Engineering Science; Department of Physics; Department of Statistics; Mathematical Institute	Research - Doctorate
+PG	dphil-asian-and-middle-eastern-studies	DPhil in Asian and Middle Eastern Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	Research - Doctorate
+PG	dphil-astrophysics	DPhil in Astrophysics	Full time: Open	Department of Physics	Research - Doctorate
+PG	dphil-atmospheric-oceanic-and-planetary-physics	DPhil in Atmospheric, Oceanic and Planetary Physics	Full time: Open	Department of Physics	Research - Doctorate
+PG	dphil-atomic-and-laser-physics	DPhil in Atomic and Laser Physics	Full time: Open	Department of Physics	Research - Doctorate
+PG	cdt-autonomous-intelligent-machines-and-systems	Autonomous Intelligent Machines and Systems (EPSRC CDT)	Full time: Open,Part time: Open	Department of Computer Science; Department of Engineering Science	Research - Doctorate
+PG	dphil-biochemistry	DPhil in Biochemistry	Full time: Open	Department of Biochemistry	Research - Doctorate
+PG	dphil-biochemistry-skaggs-oxford-programme	DPhil in Biochemistry (Skaggs-Oxford Programme)	Full time: Apply via partner institution	Department of Biochemistry	Research - Doctorate
+PG	dphil-biology	DPhil in Biology	Full time: Open,Part time: Open	Department of Biology	Research - Doctorate
+PG	dphil-biomedical-and-clinical-sciences	DPhil in Biomedical and Clinical Sciences	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-biomedical-sciences-nih-oxcam	DPhil in Biomedical Sciences (NIH OxCam)	Full time: Apply via partner institution	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-cancer-science-clinician	DPhil in Cancer Science (Clinician)	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-cancer-science-intercalation	DPhil in Cancer Science (Intercalation)	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	cdt-cancer-science-biological-background	Cancer Science CDT (Biological background)	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	cdt-cancer-science-mathematics-physics-background	Cancer Science CDT (Maths/Physics background)	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-cardiovascular-science-disease-prevention	DPhil in Cardiovascular Science (Cardiovascular Disease Prevention)	Full time: Apply via partner institution	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-cardiovascular-science-technology-ai-and-data	DPhil in Cardiovascular Science (Technology, Artificial Intelligence and Data)	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-cardiovascular-science-vascular-dementia	DPhil in Cardiovascular Science (Vascular Contributions to Dementia)	Full time: Apply via partner institution	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-cardiovascular-science-vascular-rewind	DPhil in Cardiovascular Science (VascularRewind)	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	cdt-chemical-synthesis-for-a-healthy-planet	Chemical Synthesis for a Healthy Planet (EPSRC CDT)	Full time: Open	Department of Chemistry	Research - Doctorate
+PG	dphil-chemistry	DPhil in Chemistry	Full time: Open	Department of Chemistry	Research - Doctorate
+PG	dphil-classical-archaeology	DPhil in Classical Archaeology	Full time: Open	School of Archaeology	Research - Doctorate
+PG	dphil-classical-languages-and-literature	DPhil in Classical Languages and Literature	Full time: Open,Part time: Open	Faculty of Classics	Research - Doctorate
+PG	dphil-clinical-epidemiology-and-medical-statistics	DPhil in Clinical Epidemiology and Medical Statistics	Full time: Open,Part time: Open	Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences	Research - Doctorate
+PG	dphil-clinical-medicine	DPhil in Clinical Medicine	Full time: Open,Part time: Open	Nuffield Department of Clinical Medicine	Research - Doctorate
+PG	dphil-clinical-neurosciences	DPhil in Clinical Neurosciences	Full time: Open,Part time: Open	Nuffield Department of Clinical Neurosciences	Research - Doctorate
+PG	dphil-cognitive-behavioural-therapy	DPhil in Cognitive Behavioural Therapy	Part time: Open	Oxford Lifelong Learning	Research - Doctorate
+PG	dphil-computer-science	DPhil in Computer Science	Full time: Open	Department of Computer Science	Research - Doctorate
+PG	dphil-condensed-matter-physics	DPhil in Condensed Matter Physics	Full time: Open	Department of Physics	Research - Doctorate
+PG	dphil-criminology	DPhil in Criminology	Full time: Open,Part time: Open	Faculty of Law	Research - Doctorate
+PG	dm-doctor-of-medicine	Doctor of Medicine (DM)	Variable intensity: Open	Department of Biochemistry; Department of Experimental Psychology; Department of Oncology; Department of Paediatrics; Department of Pharmacology; Department of Physiology, Anatomy & Genetics; Department of Psychiatry; Nuffield Department of Clinical Medicine; Nuffield Department of Clinical Neurosciences; Nuffield Department of Population Health; Nuffield Department of Primary Care Health Sciences; Nuffield Department of Surgical Sciences; Nuffield Department of Women's & Reproductive Health; Radcliffe Department of Medicine; Sir William Dunn School of Pathology	Research - Doctorate
+PG	https://www.psy.ox.ac.uk/study/dclinpsych/DClinPsych_CourseLandingPage	Doctorate in Clinical Psychology (DClinPsych)	Full time: Apply via partner institution	Department of Experimental Psychology	Research - Doctorate
+PG	dphil-earth-sciences	DPhil in Earth Sciences	Full time: Open	Department of Earth Sciences	Research - Doctorate
+PG	dphil-economic-and-social-history	DPhil in Economic and Social History	Full time: Open,Part time: Open	Faculty of History	Research - Doctorate
+PG	dphil-economics	DPhil in Economics	Full time: Open,Part time: Open	Department of Economics	Research - Doctorate
+PG	dphil-education	DPhil in Education	Full time: Open,Part time: Open	Department of Education	Research - Doctorate
+PG	cdt-enabling-next-gen-ai-for-bioscience-led-economy	ENAIBLE - Enabling Next-generation Artificial Intelligence for a Bioscience Led Economy	Full time: Open	Doctoral Training Centre (Mathematical, Physical and Life Sciences)	Research - Doctorate
+PG	cdt-engineering-biology	Engineering Biology (EPSRC and BBSRC CDT)	Full time: Open	Department of Engineering Science	Research - Doctorate
+PG	dphil-engineering-science	DPhil in Engineering Science	Full time: Open,Part time: Open	Department of Engineering Science	Research - Doctorate
+PG	dphil-english	DPhil in English	Full time: Open,Part time: Open	Faculty of English Language and Literature	Research - Doctorate
+PG	dphil-english-local-history	DPhil in English Local History	Part time: Open	Oxford Lifelong Learning	Research - Doctorate
+PG	dphil-evidence-based-health-care	DPhil in Evidence-Based Health Care	Part time: Open	Oxford Lifelong Learning	Research - Doctorate
+PG	dphil-experimental-psychology	DPhil in Experimental Psychology	Full time: Closed,Part time: Closed	Department of Experimental Psychology	Research - Doctorate
+PG	https://www.sbs.ox.ac.uk/programmes/degrees/dphil-finance?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	DPhil in Finance	Full time: Apply via Saïd Business School	Saïd Business School	Research - Doctorate
+PG	dphil-fine-art-contemporary-art-history-and-theory	DPhil in Fine Art (Contemporary Art History and Theory)	Full time: Open,Part time: Open	Ruskin School of Art	Research - Doctorate
+PG	dphil-fine-art-practice-led	DPhil in Fine Art (Practice-led)	Full time: Open,Part time: Open	Ruskin School of Art	Research - Doctorate
+PG	cdt-fusion-power	Fusion Power (EPSRC CDT)	Full time: Open	Department of Materials	Research - Doctorate
+PG	dtp-generative-biology	Generative Biology (EIT DTP)	Full time: Open	Department of Chemistry	Research - Doctorate
+PG	dphil-genomic-medicine-and-statistics	DPhil in Genomic Medicine and Statistics	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-geography-and-environment	DPhil in Geography and the Environment	Full time: Open,Part time: Open	School of Geography and the Environment	Research - Doctorate
+PG	cdt-healthcare-data-science	Healthcare Data Science (EPSRC CDT)	Full time: Closed	Doctoral Training Centre (Medical Sciences)	Research - Doctorate
+PG	dphil-history	DPhil in History	Full time: Open,Part time: Open	Faculty of History	Research - Doctorate
+PG	dphil-history-art	DPhil in History of Art	Full time: Open,Part time: Open	History of Art department	Research - Doctorate
+PG	dphil-information-communication-social-sciences	DPhil in Information, Communication and the Social Sciences	Full time: Open,Part time: Open	Oxford Internet Institute	Research - Doctorate
+PG	cdt-inorganic-materials-for-advanced-manufacturing	Inorganic Materials for Advanced Manufacturing (EPSRC CDT)	Full time: Open	Department of Chemistry; Department of Materials	Research - Doctorate
+PG	cdt-intelligent-earth	Intelligent Earth (UKRI CDT in AI for the Environment)	Full time: Open,Part time: Open	Department of Biology; Department of Computer Science; Department of Earth Sciences; Department of Engineering Science; Department of Physics; Department of Statistics; Doctoral Training Centre (Mathematical, Physical and Life Sciences); School of Geography and the Environment	Research - Doctorate
+PG	dphil-interdisciplinary-life-environmental-science	DPhil in Interdisciplinary Life and Environmental Science	Full time: Open,Part time: Open	Doctoral Training Centre (Mathematical, Physical and Life Sciences)	Research - Doctorate
+PG	dphil-international-development	DPhil in International Development	Full time: Open,Part time: Open	Department of International Development	Research - Doctorate
+PG	dphil-international-relations	DPhil in International Relations	Full time: Open,Part time: Open	Department of Politics and International Relations	Research - Doctorate
+PG	dphil-law	DPhil in Law	Full time: Open,Part time: Open	Faculty of Law	Research - Doctorate
+PG	dphil-linguistics-philology-phonetics	DPhil in Linguistics, Philology and Phonetics	Full time: Open,Part time: Open	Faculty of Linguistics, Philology and Phonetics	Research - Doctorate
+PG	dphil-literature-and-arts	DPhil in Literature and Arts	Part time: Open	Oxford Lifelong Learning	Research - Doctorate
+PG	https://www.sbs.ox.ac.uk/programmes/degrees/dphil-management?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	DPhil in Management	Full time: Apply via Saïd Business School	Saïd Business School	Research - Doctorate
+PG	dphil-materials	DPhil in Materials	Full time: Open	Department of Materials	Research - Doctorate
+PG	cdt-materials-4-0	Materials 4.0 (EPSRC CDT)	Full time: Open	Department of Materials	Research - Doctorate
+PG	dphil-mathematics	DPhil in Mathematics	Full time: Open	Mathematical Institute	Research - Doctorate
+PG	dphil-medical-sciences	DPhil in Medical Sciences	Full time: Open,Part time: Open	Radcliffe Department of Medicine	Research - Doctorate
+PG	dphil-medieval-and-modern-languages	DPhil in Medieval and Modern Languages	Full time: Open,Part time: Open	Faculty of Medieval and Modern Languages	Research - Doctorate
+PG	dphil-migration-studies	DPhil in Migration Studies	Full time: Open,Part time: Open	Department of International Development; School of Anthropology and Museum Ethnography	Research - Doctorate
+PG	dphil-molecular-and-cellular-medicine	DPhil in Molecular and Cellular Medicine	Full time: Open,Part time: Open	Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences	Research - Doctorate
+PG	dphil-molecular-cell-biology-in-health-and-disease	DPhil in Molecular Cell Biology in Health and Disease	Full time: Open	Sir William Dunn School of Pathology	Research - Doctorate
+PG	dphil-musculoskeletal-sciences	DPhil in Musculoskeletal Sciences	Full time: Open,Part time: Open	Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences	Research - Doctorate
+PG	dphil-music-composition	DPhil in Music (Composition)	Full time: Open,Part time: Open	Faculty of Music	Research - Doctorate
+PG	dphil-music-musicology	DPhil in Music (Musicology)	Full time: Open,Part time: Open	Faculty of Music	Research - Doctorate
+PG	dphil-oncology	DPhil in Oncology	Full time: Open	Department of Oncology	Research - Doctorate
+PG	dphil-paediatrics	DPhil in Paediatrics	Full time: Open	Department of Paediatrics	Research - Doctorate
+PG	dphil-particle-physics	DPhil in Particle Physics	Full time: Open	Department of Physics	Research - Doctorate
+PG	dphil-pharmacology	DPhil in Pharmacology	Full time: Open	Department of Pharmacology	Research - Doctorate
+PG	dphil-philosophy	DPhil in Philosophy	Full time: Open	Faculty of Philosophy	Research - Doctorate
+PG	dphil-physiology-anatomy-and-genetics	DPhil in Physiology, Anatomy and Genetics	Full time: Closed	Department of Physiology, Anatomy & Genetics	Research - Doctorate
+PG	dphil-politics	DPhil in Politics	Full time: Open,Part time: Open	Department of Politics and International Relations	Research - Doctorate
+PG	dphil-population-health	DPhil in Population Health	Full time: Closed,Part time: Closed	Nuffield Department of Population Health	Research - Doctorate
+PG	dphil-primary-health-care	DPhil in Primary Health Care	Full time: Open,Part time: Open	Nuffield Department of Primary Care Health Sciences	Research - Doctorate
+PG	dphil-psychiatry	DPhil in Psychiatry	Full time: Open,Part time: Open	Department of Psychiatry	Research - Doctorate
+PG	dphil-public-policy	DPhil in Public Policy	Full time: Closed,Part time: Closed	Blavatnik School of Government	Research - Doctorate
+PG	cdt-quantum-informatics	Quantum Informatics (EPSRC CDT)	Full time: Apply via partner institution	Department of Computer Science	Research - Doctorate
+PG	cdt-robotics-artificial-intelligence-for-net-zero	Robotics and Artificial Intelligence for Net Zero (EPSRC CDT)	Full time: Apply via partner institution	Department of Engineering Science	Research - Doctorate
+PG	dphil-social-data-science	DPhil in Social Data Science	Full time: Open,Part time: Open	Oxford Internet Institute	Research - Doctorate
+PG	dphil-social-intervention-and-policy-evaluation	DPhil in Social Intervention and Policy Evaluation	Full time: Open,Part time: Open	Department of Social Policy and Intervention	Research - Doctorate
+PG	dphil-social-policy	DPhil in Social Policy	Full time: Open,Part time: Open	Department of Social Policy and Intervention	Research - Doctorate
+PG	dphil-socio-legal-studies	DPhil in Socio-Legal Studies	Full time: Open,Part time: Open	Faculty of Law	Research - Doctorate
+PG	dphil-sociology	DPhil in Sociology	Full time: Open,Part time: Open	Department of Sociology	Research - Doctorate
+PG	dphil-statistics	DPhil in Statistics	Full time: Open	Department of Statistics	Research - Doctorate
+PG	master-public-policy	Master of Public Policy (MPP)	Full time: Closed	Blavatnik School of Government	
+PG	public-policy-1plus1-programme	Public Policy 1+1	Full time: 1+1 programme	Blavatnik School of Government	
+PG	msc-public-policy-research	MSc in Public Policy Research	Full time: Open	Blavatnik School of Government	
+PG	msc-research-biochemistry	MSc by Research in Biochemistry	Full time: Open	Department of Biochemistry	
+PG	msc-research-biology	MSc by Research in Biology	Full time: Open,Part time: Open	Department of Biology	
+PG	pgdip-wildlife-conservation-practice	PGDip in Wildlife Conservation (Recanati-Kaplan)	Full time: Open	Department of Biology; Oxford Lifelong Learning	
+PG	msc-research-chemistry	MSc by Research in Chemistry	Full time: Open	Department of Chemistry	
+PG	msc-theoretical-and-computational-chemistry	MSc in Theoretical and Computational Chemistry	Full time: Open	Department of Chemistry	
+PG	msc-advanced-computer-science	MSc in Advanced Computer Science	Full time: Open	Department of Computer Science	
+PG	msc-artificial-intelligence-for-business	MSc in Artificial Intelligence for Business	Part time: Open	Department of Computer Science	
+PG	msc-mathematics-and-foundations-of-computer-science	MSc in Mathematics and Foundations of Computer Science	Full time: Open,Part time: Open	Department of Computer Science; Mathematical Institute	
+PG	msc-software-and-systems-security	MSc in Software and Systems Security	Part time: Open	Department of Computer Science	
+PG	msc-software-engineering	MSc in Software Engineering	Part time: Open	Department of Computer Science	
+PG	msc-research-earth-sciences	MSc by Research in Earth Sciences	Full time: Open	Department of Earth Sciences	
+PG	mphil-economic-and-social-history	MPhil in Economic and Social History	Full time: Open	Department of Economics; Faculty of History	
+PG	msc-economic-and-social-history	MSc in Economic and Social History	Full time: Open	Department of Economics; Faculty of History	
+PG	mphil-economics	MPhil in Economics	Full time: Open	Department of Economics	
+PG	msc-economics-development	MSc in Economics for Development	Full time: Open	Department of Economics; Department of International Development	
+PG	msc-applied-linguistics-second-language-acquisition	MSc in Applied Linguistics and Second Language Acquisition	Full time: Open	Department of Education	
+PG	msc-applied-linguistics-for-language-teaching	MSc in Applied Linguistics for Language Teaching	Part time: Open	Department of Education	
+PG	pgdip-artificial-intelligence-in-education	PGDip in Artificial Intelligence in Education	Part time: Open,New	Department of Education	
+PG	pgdip-artificial-intelligence-in-education-Jan2027	PGDip in Artificial Intelligence in Education (entry in January 2027)	Part time: Closed,New	Department of Education	
+PG	pgdip-early-childhood-education	PGDip in Early Childhood Education	Part time: Open	Department of Education	
+PG	msc-education-child-development-and-education	MSc in Education (Child Development and Education)	Full time: Open	Department of Education	
+PG	msc-education-comparative-international-education	MSc in Education (Comparative and International Education)	Full time: Open	Department of Education	
+PG	msc-education-digital-and-social-change	MSc in Education (Digital and Social Change)	Full time: Open	Department of Education	
+PG	msc-education-higher-education	MSc in Education (Higher Education)	Full time: Open	Department of Education	
+PG	msc-education-research-design-and-methodology	MSc in Education (Research Design and Methodology)	Full time: Open,Part time: Open	Department of Education	
+PG	msc-educational-assessment	MSc in Educational Assessment	Part time: Open	Department of Education	
+PG	pgdip-english-additional-language	PGDip in English as an Additional Language	Part time: Open	Department of Education	
+PG	msc-learning-and-teaching	MSc in Learning and Teaching	Part time: Open	Department of Education	
+PG	pgdip-learning-teaching-mandarin	PGDip in Learning and Teaching Mandarin	Part time: Open	Department of Education	
+PG	msc-medical-education	MSc in Medical Education	Part time: Open	Department of Education	
+PG	pgce-biology	PGCE (Biology)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-chemistry	PGCE (Chemistry)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-english	PGCE (English)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-geography	PGCE (Geography)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-history	PGCE (History)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-mandarin	PGCE (Mandarin)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-mathematics	PGCE (Mathematics)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-modern-languages	PGCE (Modern Languages)	Full time: Apply via GOV.UK	Department of Education	
+PG	pgce-physics	PGCE (Physics)	Full time: Apply via GOV.UK	Department of Education	
+PG	msc-teacher-education	MSc in Teacher Education	Part time: Open	Department of Education	
+PG	msc-artificial-intelligence-for-engineering-biology	MSc in Artificial Intelligence for Engineering Biology	Full time: Open,New	Department of Engineering Science	
+PG	msc-autonomous-robotics	MSc in Autonomous Robotics	Full time: Open	Department of Engineering Science	
+PG	msc-energy-systems	MSc in Energy Systems	Full time: Open,Part time: Open	Department of Engineering Science	
+PG	msc-research-engineering-science	MSc by Research in Engineering Science	Full time: Open	Department of Engineering Science	
+PG	dphil-zero-carbon-energy-research	DPhil in Zero-Carbon Energy Research	Full time: Open	Department of Engineering Science	
+PG	msc-research-experimental-psychology	MSc by Research in Experimental Psychology	Full time: Closed,Part time: Closed	Department of Experimental Psychology	
+PG	mphil-development-studies	MPhil in Development Studies	Full time: Closed	Department of International Development	
+PG	msc-global-governance-and-diplomacy	MSc in Global Governance and Diplomacy	Full time: Closed	Department of International Development	
+PG	msc-migration-studies	MSc in Migration Studies	Full time: Open	Department of International Development; School of Anthropology and Museum Ethnography	
+PG	msc-refugee-and-forced-migration-studies	MSc in Refugee and Forced Migration Studies	Full time: Open	Department of International Development	
+PG	msc-research-materials	MSc by Research in Materials	Full time: Open	Department of Materials	
+PG	msc-applied-cancer-science	MSc in Applied Cancer Science	Full time: Open	Department of Oncology	
+PG	msc-medical-physics-with-radiobiology	MSc in Medical Physics with Radiobiology	Full time: Open	Department of Oncology	
+PG	msc-research-oncology	MSc by Research in Oncology	Full time: Open	Department of Oncology	
+PG	msc-precision-cancer-medicine	MSc in Precision Cancer Medicine	Part time: Open	Department of Oncology	
+PG	msc-radiobiology	MSc in Radiobiology	Full time: Open	Department of Oncology	
+PG	pgdip-paediatric-infectious-diseases	PGDip in Paediatric Infectious Diseases	Part time: Open	Department of Paediatrics	
+PG	pgcert-paediatric-infectious-diseases	PGCert in Paediatric Infectious Diseases	Part time: Open	Department of Paediatrics	
+PG	msc-paediatric-infectious-diseases	MSc in Paediatric Infectious Diseases	Part time: Open	Department of Paediatrics	
+PG	msc-research-paediatrics	MSc by Research in Paediatrics	Full time: Open	Department of Paediatrics	
+PG	msc-research-pharmacology	MSc by Research in Pharmacology	Full time: Open	Department of Pharmacology	
+PG	msc-pharmacology	MSc in Pharmacology: Science with Innovation	Full time: Open	Department of Pharmacology	
+PG	msc-mathematical-and-theoretical-physics	MSc in Mathematical and Theoretical Physics	Full time: Open,Part time: Open	Department of Physics; Mathematical Institute	
+PG	msc-quantum-technologies	MSc in Quantum Technologies	Full time: Open,Part time: Open	Department of Physics	
+PG	cdt-superconductivity-enabling-transformative-tech	Superconductivity: Enabling Transformative Technologies (EPSRC CDT)	Full time: Open,Part time: Open	Department of Physics	
+PG	dphil-theoretical-physics	DPhil in Theoretical Physics	Full time: Open	Department of Physics	
+PG	msc-research-physiology-anatomy-and-genetics	MSc by Research in Physiology, Anatomy and Genetics	Full time: Closed	Department of Physiology, Anatomy & Genetics	
+PG	mphil-international-relations	MPhil in International Relations	Full time: Open	Department of Politics and International Relations	
+PG	msc-law-governance-and-artificial-intelligence	MSc in Law, Governance and Artificial Intelligence	Full time: Open,New	Department of Politics and International Relations; Faculty of Law	
+PG	mphil-politics-comparative-government	MPhil in Politics (Comparative Government)	Full time: Open	Department of Politics and International Relations	
+PG	mphil-politics-european-politics-and-society	MPhil in Politics (European Politics and Society)	Full time: Open	Department of Politics and International Relations	
+PG	mphil-politics-political-theory	MPhil in Politics (Political Theory)	Full time: Open	Department of Politics and International Relations	
+PG	msc-politics-of-global-challenges	MSc in Politics of Global Challenges	Full time: Open,New	Department of Politics and International Relations	
+PG	msc-clinical-and-therapeutic-neuroscience	MSc in Clinical and Therapeutic Neuroscience	Full time: Closed	Department of Psychiatry	
+PG	mst-mindfulness-based-cognitive-therapy	MSt in Mindfulness-Based Cognitive Therapy	Part time: Closed	Department of Psychiatry; Oxford Lifelong Learning	
+PG	msc-research-psychiatry	MSc by Research in Psychiatry	Full time: Open,Part time: Open	Department of Psychiatry	
+PG	mphil-comparative-social-policy	MPhil in Comparative Social Policy	Full time: Open	Department of Social Policy and Intervention	
+PG	msc-comparative-social-policy	MSc in Comparative Social Policy	Full time: Open	Department of Social Policy and Intervention	
+PG	msc-social-intervention-and-policy-evaluation	MSc in Evidence-Based Social Intervention and Policy Evaluation	Full time: Open	Department of Social Policy and Intervention	
+PG	mphil-social-intervention-and-policy-evaluation	MPhil in Evidence-Based Social Intervention and Policy Evaluation	Full time: Open	Department of Social Policy and Intervention	
+PG	msc-sociology	MSc in Sociology	Full time: Open,Part time: Open	Department of Sociology	
+PG	mphil-sociology-and-demography	MPhil in Sociology and Demography	Full time: Open	Department of Sociology	
+PG	msc-mathematical-sciences	MSc in Mathematical Sciences	Full time: Open,Part time: Open	Department of Statistics; Mathematical Institute	
+PG	msc-statistical-science	MSc in Statistical Science	Full time: Open	Department of Statistics	
+PG	pgdip-statistical-science	PGDip in Statistical Science	Full time: Open	Department of Statistics	
+PG	msc-research-statistics	MSc by Research in Statistics	Full time: Open	Department of Statistics	
+PG	cdt-statistics-and-machine-learning	Statistics and Machine Learning (EPSRC CDT)	Full time: Open,Part time: Open	Department of Statistics	
+PG	idla-transformative-tech-in-pharma-science	Transformative Technologies in Pharmaceutical Science (BBSRC IDLA)	Full time: Open	Doctoral Training Centre (Mathematical, Physical and Life Sciences)	
+PG	mst-asian-and-middle-eastern-studies	MSt in Asian and Middle Eastern Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mst-bible-interpretation	MSt in Bible Interpretation	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-buddhist-studies	MPhil in Buddhist Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mst-classical-hebrew-studies	MSt in Classical Hebrew Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-classical-indian-religion	MPhil in Classical Indian Religion	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-cuneiform-studies	MPhil in Cuneiform Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-eastern-christian-studies	MPhil in Eastern Christian Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-egyptology	MPhil in Egyptology	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-islamic-art-and-architecture	MPhil in Islamic Art and Architecture	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mst-islamic-art-and-architecture	MSt in Islamic Art and Architecture	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-islamic-studies-and-history	MPhil in Islamic Studies and History	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mst-islamic-studies-and-history	MSt in Islamic Studies and History	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	msc-japanese-studies	MSc in Japanese Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies; Oxford School of Global and Area Studies	
+PG	mphil-japanese-studies	MPhil in Japanese Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies; Oxford School of Global and Area Studies	
+PG	mst-jewish-studies	MSt in Jewish Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-jewish-studies	MPhil in Jewish Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-jewish-studies-graeco-roman-period	MPhil in Jewish Studies in the Graeco-Roman Period	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mst-jewish-studies-graeco-roman-period	MSt in Jewish Studies in the Graeco-Roman Period	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-judaism-and-christianity-graeco-roman-world	MPhil in Judaism and Christianity in the Graeco-Roman World	Full time: Open	Faculty of Asian and Middle Eastern Studies; Faculty of Theology and Religion	
+PG	mst-korean-studies	MSt in Korean Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-modern-chinese-studies	MPhil in Modern Chinese Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-modern-middle-eastern-studies	MPhil in Modern Middle Eastern Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	msc-modern-middle-eastern-studies	MSc in Modern Middle Eastern Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies; Oxford School of Global and Area Studies	
+PG	msc-modern-south-asian-studies	MSc in Modern South Asian Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies; Oxford School of Global and Area Studies	
+PG	mst-syriac-studies	MSt in Syriac Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-tibetan-and-himalayan-studies	MPhil in Tibetan and Himalayan Studies	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mst-traditional-china	MSt in Traditional China	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-traditional-east-asia	MPhil in Traditional East Asia	Full time: Open	Faculty of Asian and Middle Eastern Studies	
+PG	mphil-ancient-history	MPhil in Ancient History	Full time: Open	Faculty of Classics	
+PG	mst-ancient-history	MSt in Ancient History	Full time: Open	Faculty of Classics	
+PG	mphil-greek-andor-latin-languages-and-literature	MPhil in Greek and/or Latin Languages and Literature	Full time: Open	Faculty of Classics	
+PG	mst-greek-andor-latin-languages-and-literature	MSt in Greek and/or Latin Languages and Literature	Full time: Open	Faculty of Classics	
+PG	mst-english-1550-1700	MSt in English (1550-1700)	Full time: Open	Faculty of English Language and Literature	
+PG	mst-english-1700-1830	MSt in English (1700-1830)	Full time: Open	Faculty of English Language and Literature	
+PG	mst-english-1830-1914	MSt in English (1830-1914)	Full time: Open	Faculty of English Language and Literature	
+PG	mst-english-1900-present	MSt in English (1900-present)	Full time: Open	Faculty of English Language and Literature	
+PG	mst-english-650-1550	MSt in English (650-1550)	Full time: Open	Faculty of English Language and Literature	
+PG	mst-english-and-american-studies	MSt in English and American Studies	Full time: Open	Faculty of English Language and Literature	
+PG	mphil-english-studies-medieval-period	MPhil in English Studies (Medieval Period)	Full time: Open	Faculty of English Language and Literature	
+PG	mst-world-literatures-english	MSt in World Literatures in English	Full time: Open	Faculty of English Language and Literature	
+PG	mst-global-and-imperial-history	MSt in Global and Imperial History	Full time: Open	Faculty of History	
+PG	mphil-history-british-and-european	MPhil in History (British and European History 1700-1850)	Full time: Open	Faculty of History	
+PG	mst-history-british-and-european	MSt in History (British and European History 1700-1850)	Full time: Open,Part time: Open	Faculty of History	
+PG	mphil-history-early-modern	MPhil in History (Early Modern History 1500-1700)	Full time: Open	Faculty of History	
+PG	mst-history-early-modern	MSt in History (Early Modern History 1500-1700)	Full time: Open,Part time: Open	Faculty of History	
+PG	mst-history-of-war	MSt in History (History of War)	Full time: Open,Part time: Open	Faculty of History	
+PG	mphil-history-war	MPhil in History (History of War)	Full time: Open	Faculty of History	
+PG	mphil-history-intellectual	MPhil in History (Intellectual History)	Full time: Open	Faculty of History	
+PG	mst-history-intellectual	MSt in History (Intellectual History)	Full time: Open,Part time: Open	Faculty of History	
+PG	mst-history-medieval	MSt in History (Medieval History)	Full time: Open,Part time: Open	Faculty of History	
+PG	mphil-history-medieval	MPhil in History (Medieval History)	Full time: Open	Faculty of History	
+PG	mst-history-modern-british	MSt in History (Modern British History 1850-present)	Full time: Open,Part time: Open	Faculty of History	
+PG	mphil-history-modern-british	MPhil in History (Modern British History 1850-present)	Full time: Open	Faculty of History	
+PG	mst-history-modern-european	MSt in History (Modern European History 1850-Present)	Full time: Open,Part time: Open	Faculty of History	
+PG	mphil-history-modern-european	MPhil in History (Modern European History 1850-present)	Full time: Open	Faculty of History	
+PG	mst-history-united-states	MSt in History (US History)	Full time: Open,Part time: Open	Faculty of History	
+PG	mphil-history-united-states	MPhil in History (US History)	Full time: Open	Faculty of History	
+PG	mst-history-womens-gender-queer	MSt in History (Women's, Gender and Queer History)	Full time: Open,Part time: Open	Faculty of History	
+PG	mphil-history-womens-gender-queer	MPhil in History (Women's, Gender and Queer History)	Full time: Open	Faculty of History	
+PG	mphil-history-science-medicine-and-technology	MPhil in History of Science, Medicine and Technology	Full time: Open	Faculty of History	
+PG	msc-history-science-medicine-and-technology	MSc in History of Science, Medicine and Technology	Full time: Open	Faculty of History	
+PG	mphil-late-antique-and-byzantine-studies	MPhil in Late Antique and Byzantine Studies	Full time: Open	Faculty of History	
+PG	mst-late-antique-and-byzantine-studies	MSt in Late Antique and Byzantine Studies	Full time: Open	Faculty of History	
+PG	bachelor-civil-law	Bachelor of Civil Law	Full time: Open	Faculty of Law	
+PG	msc-criminology-and-criminal-justice	MSc in Criminology and Criminal Justice	Full time: Open,Part time: Open	Faculty of Law	
+PG	msc-intellectual-property	MSc in Intellectual Property	Part time: Open	Faculty of Law	
+PG	pgdip-intellectual-property-law-and-practice	PGDip in Intellectual Property Law and Practice	Part time: Opening Soon	Faculty of Law	
+PG	msc-international-human-rights-law	MSc in International Human Rights Law	Part time: Open	Faculty of Law	
+PG	mphil-law	MPhil in Law	Full time: Open	Faculty of Law	
+PG	msc-law-and-finance	MSc in Law and Finance	Full time: Open,Part time: Open	Faculty of Law; Saïd Business School	
+PG	magister-juris	Magister Juris	Full time: Open	Faculty of Law	
+PG	mphil-socio-legal-research	MPhil in Socio-Legal Research	Full time: Open	Faculty of Law	
+PG	msc-taxation	MSc in Taxation	Part time: Open	Faculty of Law	
+PG	mphil-linguistics-philology-phonetics	MPhil in Linguistics, Philology and Phonetics	Full time: Open	Faculty of Linguistics, Philology and Phonetics	
+PG	mst-linguistics-philology-phonetics-advanced-study	MSt in Linguistics, Philology and Phonetics (Advanced Study)	Full time: Open	Faculty of Linguistics, Philology and Phonetics	
+PG	mst-linguistics-philology-phonetics-research-prep	MSt in Linguistics, Philology and Phonetics (Research Preparation)	Full time: Open	Faculty of Linguistics, Philology and Phonetics	
+PG	mst-creative-translation	MSt in Creative Translation	Full time: Open	Faculty of Medieval and Modern Languages	
+PG	mst-histories-and-cultures-of-colonisation	MSt in Histories and Cultures of Colonisation	Full time: Open,New	Faculty of Medieval and Modern Languages	
+PG	mphil-modern-languages	MPhil in Modern Languages	Full time: Open	Faculty of Medieval and Modern Languages	
+PG	mst-modern-languages	MSt in Modern Languages	Full time: Open	Faculty of Medieval and Modern Languages	
+PG	mphil-slavonic-studies	MPhil in Slavonic Studies	Full time: Open	Faculty of Medieval and Modern Languages	
+PG	mst-slavonic-studies	MSt in Slavonic Studies	Full time: Open	Faculty of Medieval and Modern Languages	
+PG	mst-yiddish-studies	MSt in Yiddish Studies	Full time: Open	Faculty of Medieval and Modern Languages	
+PG	mst-music-composition	MSt in Music (Composition)	Full time: Open	Faculty of Music	
+PG	mphil-music-composition	MPhil in Music (Composition)	Full time: Open	Faculty of Music	
+PG	mst-music-musicology	MSt in Music (Musicology)	Full time: Open	Faculty of Music	
+PG	mphil-music-musicology	MPhil in Music (Musicology)	Full time: Open	Faculty of Music	
+PG	mst-music-performance	MSt in Music (Performance)	Full time: Open	Faculty of Music	
+PG	mphil-music-performance	MPhil in Music (Performance)	Full time: Open	Faculty of Music	
+PG	mst-ancient-philosophy	MSt in Ancient Philosophy	Full time: Open	Faculty of Philosophy	
+PG	bphil-philosophy	BPhil in Philosophy	Full time: Open	Faculty of Philosophy	
+PG	mst-philosophy-physics	MSt in Philosophy of Physics	Full time: Open	Faculty of Philosophy	
+PG	pgdip-applied-theology	PGDip in Applied Theology	Full time: Open,Part time: Open	Faculty of Theology and Religion	
+PG	mth-applied-theology	MTh in Applied Theology	Full time: Open,Part time: Open	Faculty of Theology and Religion	
+PG	mphil-philosophical-theology	MPhil in Philosophical Theology	Full time: Open	Faculty of Theology and Religion	
+PG	mst-philosophical-theology	MSt in Philosophical Theology	Full time: Open	Faculty of Theology and Religion	
+PG	mst-study-religions	MSt in Study of Religions	Full time: Open	Faculty of Theology and Religion	
+PG	mphil-theology	MPhil in Theology	Full time: Open	Faculty of Theology and Religion	
+PG	mst-theology	MSt in Theology	Full time: Open	Faculty of Theology and Religion	
+PG	pgdip-theology-and-religion	PGDip in Theology and Religion	Full time: Open,Part time: Open	Faculty of Theology and Religion	
+PG	dphil-theology-and-religion	DPhil in Theology and Religion	Full time: Open,Part time: Open	Faculty of Theology and Religion	
+PG	mst-history-art-and-visual-culture	MSt in History of Art and Visual Culture	Full time: Open	History of Art department	
+PG	mphil-celtic-studies	MPhil in Celtic Studies	Full time: Open	Humanities Interdisciplinary Courses	
+PG	mst-celtic-studies	MSt in Celtic Studies	Full time: Open	Humanities Interdisciplinary Courses	
+PG	mst-comparative-literature-and-critical-translation	MSt in Comparative Literature and Critical Translation	Full time: Open	Humanities Interdisciplinary Courses	
+PG	msc-digital-scholarship	MSc in Digital Scholarship	Full time: Open	Humanities Interdisciplinary Courses	
+PG	mst-film-aesthetics	MSt in Film Aesthetics	Full time: Open	Humanities Interdisciplinary Courses	
+PG	mst-medieval-studies	MSt in Medieval Studies	Full time: Open	Humanities Interdisciplinary Courses	
+PG	mst-womens-gender-sexuality-studies	MSt in Women's, Gender, and Sexuality Studies	Full time: Closed	Humanities Interdisciplinary Courses	
+PG	msc-mathematical-and-computational-finance	MSc in Mathematical and Computational Finance	Full time: Open	Mathematical Institute	
+PG	msc-mathematical-modelling-and-scientific-computing	MSc in Mathematical Modelling and Scientific Computing	Full time: Open	Mathematical Institute	
+PG	msc-research-mathematics	MSc by Research in Mathematics	Full time: Open	Mathematical Institute	
+PG	msc-genomic-medicine	MSc in Genomic Medicine	Full time: Open	Nuffield Department of Clinical Medicine	
+PG	msc-health-service-improvement-and-evaluation	MSc in Health Service Improvement and Evaluation	Full time: Open	Nuffield Department of Clinical Medicine	
+PG	msc-international-health-and-tropical-medicine	MSc in International Health and Tropical Medicine	Full time: Open	Nuffield Department of Clinical Medicine	
+PG	msc-modelling-for-global-health	MSc in Modelling for Global Health	Full time: Open	Nuffield Department of Clinical Medicine	
+PG	msc-research-clinical-neurosciences	MSc by Research in Clinical Neurosciences	Full time: Open,Part time: Open	Nuffield Department of Clinical Neurosciences	
+PG	pgdip-healthcare-systems-safety	PGDip in Healthcare Systems Safety	Part time: Open,New	Nuffield Department of Clinical Neurosciences	
+PG	pgcert-healthcare-systems-safety	PGCert in Healthcare Systems Safety	Part time: Open,New	Nuffield Department of Clinical Neurosciences	
+PG	msc-pain-neurosciences	MSc in Pain Neurosciences	Part time: Open	Nuffield Department of Clinical Neurosciences	
+PG	msc-sleep-medicine	MSc in Sleep Medicine	Part time: Open	Nuffield Department of Clinical Neurosciences	
+PG	pgdip-sleep-medicine	PGDip in Sleep Medicine	Part time: Open	Nuffield Department of Clinical Neurosciences	
+PG	msc-experimental-and-translational-therapeutics	MSc in Experimental and Translational Therapeutics	Part time: Open	Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences; Oxford Lifelong Learning	
+PG	msc-research-molecular-and-cellular-medicine	MSc by Research in Molecular and Cellular Medicine	Full time: Open,Part time: Open	Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences	
+PG	msc-musculoskeletal-sciences	MSc in Musculoskeletal Sciences	Part time: Closed	Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences	
+PG	msc-research-musculoskeletal-sciences	MSc by Research in Musculoskeletal Sciences	Full time: Open,Part time: Open	Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences	
+PG	msc-clinical-trials	MSc in Clinical Trials	Part time: Open	Nuffield Department of Population Health	
+PG	msc-global-health-science-and-epidemiology	MSc in Global Health Science and Epidemiology	Full time: Closed	Nuffield Department of Population Health	
+PG	mph-public-health-research	MPH in Public Health Research	Full time: Closing soon,New	Nuffield Department of Population Health	
+PG	pgcert-statistics-and-epidemiology	PGCert in Statistics and Epidemiology	Part time: Open	Nuffield Department of Population Health	
+PG	msc-applied-digital-health	MSc in Applied Digital Health	Full time: Closed	Nuffield Department of Primary Care Health Sciences	
+PG	msc-evidence-based-health-care	MSc in Evidence-Based Health Care	Part time: Open	Nuffield Department of Primary Care Health Sciences; Oxford Lifelong Learning	
+PG	msc-evidence-based-health-care-medical-statistics	MSc in Evidence-Based Health Care (Medical Statistics)	Part time: Open	Nuffield Department of Primary Care Health Sciences; Oxford Lifelong Learning	
+PG	pgdip-global-health-research	PGDip in Global Health Research	Part time: Open	Nuffield Department of Primary Care Health Sciences	
+PG	https://www.sbs.ox.ac.uk/programmes/degrees/msc-global-healthcare-leadership?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	MSc in Global Healthcare Leadership	Part time: Apply via Saïd Business School	Nuffield Department of Primary Care Health Sciences; Saïd Business School	
+PG	pgcert-health-research	PGCert in Health Research	Part time: Open	Nuffield Department of Primary Care Health Sciences; Oxford Lifelong Learning	
+PG	pgdip-health-research	PGDip in Health Research	Part time: Open	Nuffield Department of Primary Care Health Sciences; Oxford Lifelong Learning	
+PG	msc-translational-health-sciences	MSc in Translational Health Sciences	Full time: Open,Part time: Open	Nuffield Department of Primary Care Health Sciences; Oxford Lifelong Learning	
+PG	dphil-translational-health-sciences	DPhil in Translational Health Sciences	Full time: Open,Part time: Open	Nuffield Department of Primary Care Health Sciences	
+PG	msc-integrated-immunology	MSc in Integrated Immunology	Full time: Open,Part time: Open	Nuffield Department of Surgical Sciences	
+PG	pgcert-patient-safety-and-quality-improvement	PGCert in Patient Safety and Quality Improvement	Part time: Open	Nuffield Department of Surgical Sciences	
+PG	msc-surgical-science-and-practice	MSc in Surgical Science and Practice	Part time: Open	Nuffield Department of Surgical Sciences	
+PG	dphil-surgical-sciences	DPhil in Surgical Sciences	Full time: Open	Nuffield Department of Surgical Sciences	
+PG	msc-research-surgical-sciences	MSc by Research in Surgical Sciences	Full time: Open	Nuffield Department of Surgical Sciences	
+PG	msc-clinical-embryology	MSc in Clinical Embryology	Full time: Open	Nuffield Department of Women's & Reproductive Health	
+PG	msc-global-womens-health	MSc in Global Women's Health	Part time: Closed	Nuffield Department of Women's & Reproductive Health	
+PG	msc-reproductive-genetics	MSc in Reproductive Genetics	Full time: Open	Nuffield Department of Women's & Reproductive Health	
+PG	dphil-womens-and-reproductive-health	DPhil in Women's and Reproductive Health	Full time: Open,Part time: Open	Nuffield Department of Women's & Reproductive Health	
+PG	msc-research-womens-and-reproductive-health	MSc by Research in Women's and Reproductive Health	Full time: Open	Nuffield Department of Women's & Reproductive Health	
+PG	msc-social-data-science	MSc in Social Data Science	Full time: Open	Oxford Internet Institute	
+PG	msc-social-science-of-the-internet	MSc in Social Science of the Internet	Full time: Open,Part time: Open	Oxford Internet Institute	
+PG	msc-applied-landscape-archaeology	MSc in Applied Landscape Archaeology	Part time: Open	Oxford Lifelong Learning	
+PG	pgcert-architectural-history	PGCert in Architectural History	Part time: Open	Oxford Lifelong Learning	
+PG	pgcert-cognitive-behavioural-therapy	PGCert in Cognitive Behavioural Therapy	Part time: Open	Oxford Lifelong Learning	
+PG	pgdip-cognitive-behavioural-therapy	PGDip in Cognitive Behavioural Therapy	Part time: Open	Oxford Lifelong Learning	
+PG	msc-cognitive-behavioural-therapy-clinical	MSc in Cognitive Behavioural Therapy (Clinical)	Part time: Open	Oxford Lifelong Learning	
+PG	msc-cognitive-behavioural-therapy-research	MSc in Cognitive Behavioural Therapy (Research)	Part time: Open	Oxford Lifelong Learning	
+PG	pgdip-cognitive-behavioural-therapy-mental-health	PGDip in Cognitive Behavioural Therapy (Severe Mental Health Problems)	Part time: Open	Oxford Lifelong Learning	
+PG	mst-creative-writing	MSt in Creative Writing	Part time: Open	Oxford Lifelong Learning	
+PG	mst-diplomatic-studies	MSt in Diplomatic Studies	Full time: Open	Oxford Lifelong Learning	
+PG	pgcert-ecological-survey-techniques	PGCert in Ecological Survey Techniques	Part time: Open	Oxford Lifelong Learning	
+PG	msc-english-local-history	MSc in English Local History	Part time: Opening Soon	Oxford Lifelong Learning	
+PG	pgcert-enhanced-cbt-psych-trauma-personality-dev	PGCert in Enhanced Cognitive Behavioural Therapy (Psychological Trauma and Personality Development)	Part time: Open	Oxford Lifelong Learning	
+PG	pgcert-enhanced-cbt-psychosis-and-bipolar	PGCert in Enhanced Cognitive Behavioural Therapy (Psychosis and Bipolar)	Part time: Open	Oxford Lifelong Learning	
+PG	mst-historical-studies	MSt in Historical Studies	Part time: Open	Oxford Lifelong Learning	
+PG	pgcert-historical-studies	PGCert in Historical Studies	Part time: Open	Oxford Lifelong Learning	
+PG	mst-the-history-design	MSt in History of Design	Part time: Open	Oxford Lifelong Learning	
+PG	mst-literature-and-arts	MSt in Literature and Arts	Part time: Open	Oxford Lifelong Learning	
+PG	pgcert-nanotechnology	PGCert in Nanotechnology	Part time: Open	Oxford Lifelong Learning	
+PG	msc-nanotechnology-for-medicine-and-health-care	MSc in Nanotechnology for Medicine and Health Care	Part time: Open	Oxford Lifelong Learning	
+PG	mst-practical-ethics	MSt in Practical Ethics	Part time: Open	Oxford Lifelong Learning	
+PG	pgcert-psychodynamic-counselling	PGCert in Psychodynamic Counselling	Part time: Open	Oxford Lifelong Learning	
+PG	mst-psychodynamic-practice	MSt in Psychodynamic Practice	Part time: Open	Oxford Lifelong Learning	
+PG	pgcert-qualitative-health-research-methods	PGCert in Qualitative Health Research Methods	Part time: Open	Oxford Lifelong Learning	
+PG	dphil-sustainable-urban-development	DPhil in Sustainable Urban Development	Part time: Open	Oxford Lifelong Learning	
+PG	msc-sustainable-urban-development	MSc in Sustainable Urban Development	Part time: Open	Oxford Lifelong Learning	
+PG	msc-neuroscience	MSc in Neuroscience	Full time: Closed	Oxford Neuroscience	
+PG	msc-african-studies	MSc in African Studies	Full time: Open	Oxford School of Global and Area Studies	
+PG	msc-contemporary-chinese-studies	MSc in Contemporary Chinese Studies	Full time: Open	Oxford School of Global and Area Studies	
+PG	mphil-global-and-area-studies	MPhil in Global and Area Studies	Full time: Open	Oxford School of Global and Area Studies	
+PG	mphil-latin-american-studies	MPhil in Latin American Studies	Full time: Open	Oxford School of Global and Area Studies	
+PG	msc-latin-american-studies	MSc in Latin American Studies	Full time: Open	Oxford School of Global and Area Studies	
+PG	msc-russian-and-east-european-studies	MSc in Russian and East European Studies	Full time: Open	Oxford School of Global and Area Studies	
+PG	mphil-russian-and-east-european-studies	MPhil in Russian and East European Studies	Full time: Open	Oxford School of Global and Area Studies	
+PG	msc-research-medical-sciences	MSc by Research in Medical Sciences	Full time: Open,Part time: Open	Radcliffe Department of Medicine	
+PG	mst-contemporary-art-history-and-theory	MSt in Contemporary Art History and Theory	Full time: Open,New	Ruskin School of Art	
+PG	mfa-fine-art	Master of Fine Art (MFA)	Full time: Open	Ruskin School of Art	
+PG	https://www.sbs.ox.ac.uk/programmes/degrees/msc-applied-financial-economics?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	MSc in Applied Financial Economics	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/executive-diplomas/oxford-executive-diploma-ai-business?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	PGDip in Artificial Intelligence for Business	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/mbas/oxford-executive-mba?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	Executive Master of Business Administration (EMBA)	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/degrees/msc-financial-economics?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	MSc in Financial Economics	Full time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/executive-diplomas/oxford-executive-diploma-financial-strategy?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	PGDip in Financial Strategy	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/executive-diplomas/oxford-executive-diploma-global-business?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	PGDip in Global Business	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/degrees/msc-major-programme-management?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	MSc in Major Programme Management	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/mbas/oxford-mba?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	Master of Business Administration (MBA)	Full time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/executive-diplomas/oxford-executive-diploma-organisational-leadership?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	PGDip in Organisational Leadership	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/mbas/oxford-11-mba?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	Oxford 1+1 MBA Programme	Full time: Apply via Saïd Business School	Saïd Business School	
+PG	https://www.sbs.ox.ac.uk/programmes/executive-diplomas/oxford-executive-diploma-strategy-and-innovation?utm_source=oxweb&utm_medium=referral&utm_campaign=coursefinder&utm_id=oxfordgradadmissions	PGDip in Strategy and Innovation	Part time: Apply via Saïd Business School	Saïd Business School	
+PG	mphil-medical-anthropology	MPhil in Medical Anthropology	Full time: Open	School of Anthropology and Museum Ethnography	
+PG	msc-medical-anthropology	MSc in Medical Anthropology	Full time: Open	School of Anthropology and Museum Ethnography	
+PG	msc-social-anthropology	MSc in Social Anthropology	Full time: Open	School of Anthropology and Museum Ethnography	
+PG	mphil-social-anthropology	MPhil in Social Anthropology	Full time: Open	School of Anthropology and Museum Ethnography	
+PG	mphil-visual-material-and-museum-anthropology	MPhil in Visual, Material and Museum Anthropology	Full time: Open	School of Anthropology and Museum Ethnography	
+PG	msc-visual-material-and-museum-anthropology	MSc in Visual, Material and Museum Anthropology	Full time: Open	School of Anthropology and Museum Ethnography	
+PG	msc-archaeological-science	MSc in Archaeological Science	Full time: Open	School of Archaeology	
+PG	msc-archaeology	MSc in Archaeology	Full time: Open	School of Archaeology	
+PG	mphil-classical-archaeology	MPhil in Classical Archaeology	Full time: Open	School of Archaeology	
+PG	mst-classical-archaeology	MSt in Classical Archaeology	Full time: Open	School of Archaeology	
+PG	msc-biodiversity-conservation-and-nature-recovery	MSc in Biodiversity, Conservation and Nature Recovery	Full time: Open	School of Geography and the Environment	
+PG	msc-environmental-change-and-policy	MSc in Environmental Change and Policy	Full time: Open	School of Geography and the Environment	
+PG	msc-nature-society-and-environmental-governance	MSc in Nature, Society and Environmental Governance	Full time: Open	School of Geography and the Environment	
+PG	msc-sustainability-enterprise-and-the-environment	MSc in Sustainability, Enterprise and the Environment	Full time: Open	School of Geography and the Environment	
+PG	msc-water-science-policy-and-management	MSc in Water Science, Policy and Management	Full time: Open	School of Geography and the Environment	

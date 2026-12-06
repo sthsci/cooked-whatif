@@ -49,15 +49,21 @@ WHOLE = [
     (r"environment,? law,? and economics", {"CAH26-01": 1, "CAH16-01": 1, "CAH15-02": 1}),
     (r"land economy", {"CAH13-01": .4, "CAH15-02": .4, "CAH16-01": .2}),
     (r"^design$", {"CAH13-01": .5, "CAH25-01": .5}),
-    (r"^classics", {"CAH19-04": .5, "CAH20-01": .5}),
+    (r"^classics( \(.*\))?$", {"CAH19-04": .5, "CAH20-01": .5}),
+    (r"^pgce\b", {"CAH22-01": 1}),
     (r"anglo-saxon,? norse,? and celtic", {"CAH19-02": .5, "CAH20-01": .5}),
     (r"fine art", {"CAH25-01": 1}),
     (r"digital humanities", {"CAH11-01": .3, "CAH19-01": .35, "CAH20-01": .35}),
     (r"biomedical sciences?", {"CAH02-05": .6, "CAH03-01": .4}),
-    (r"^medicine( \(graduate course\))?$|graduate.entry medicine|clinical medicine$", {"CAH01-01": 1}),
+    (r"^medicine( \(graduate course\)| \(graduate.entry\))?$|graduate.entry medicine|clinical medicine$", {"CAH01-01": 1}),
+    (r"^human sciences$", {"CAH03-01": .4, "CAH15-01": .4, "CAH04-01": .2}),
+    (r"magister juris|bachelor of civil law|^civil law$", {"CAH16-01": 1}),
 ]
 # phrases removed from the title before single words are read
 PHRASES = [
+    (r"\bclassics\b", {"CAH19-04": .5, "CAH20-01": .5}),
+    (r"english language and literature|english literature", {"CAH19-01": 1}),
+    (r"healthy planet", {"CAH26-01": 1}),
     (r"chemical engineering( and biotechnology)?", {"CAH10-01": .8, "CAH03-01": .2}),
     (r"history of art|art history|history of design", {"CAH25-01": 1}),
     (r"history and philosophy of science", {"CAH20-01": .5, "CAH20-02": .5}),
@@ -82,12 +88,12 @@ WORDS = [
     (r"pharmacolog|pharmac|toxicolog|drug", "CAH02-02"),
     (r"nursing|midwifery", "CAH02-04"),
     (r"medicine|medical|clinical|genomic|oncolog|cancer|neuroscien|surg|haematolog|paediatric|obstetric|psychiatr|radiolog|"
-     r"immunolog|infecti|translational|ophthalm|cardio|metabol|health|anaesthe|ageing|dementia|\\bmental", "CAH02-05"),
+     r"immunolog|infecti|translational|ophthalm|cardio|metabol|health|anaesthe|ageing|dementia|\\bmental|musculoskeletal|orthopaed|rheumat", "CAH02-05"),
     (r"biolog|bioscien|biochem|genetic|zoolog|plant|ecolog|evolution|molecular|cell|biotech|bioinformatic|physiolog|"
      r"development and neuro|\\bstem\\b|organism|microbio|virolog|conservation|biodiversity|wildlife|life science", "CAH03-01"),
-    (r"psycholog|cognitive|behavioural|brain", "CAH04-01"),
+    (r"psycholog|cognitive|behavioural|brain|psychodynamic|counselling|psychotherap", "CAH04-01"),
     (r"agricultur|crop|food|forestry", "CAH06-01"),
-    (r"physics|astronom|astrophys|cosmolog|quantum|photonic|nuclear|particle", "CAH07-01"),
+    (r"physics|astronom|astrophys|cosmolog|quantum|photonic|nuclear|particle|fusion|plasma|superconduct", "CAH07-01"),
     (r"(?<!bio)chemi", "CAH07-02"),
     (r"material|metallurg|nano|2d", "CAH10-03"),
     (r"math|statistic|probabilit|actuar", "CAH09-01"),
@@ -96,7 +102,7 @@ WORDS = [
     (r"architect|construction", "CAH13-01"),
     (r"sociolog|anthropolog|social polic|criminolog|gender|demograph|migration|social science|socio", "CAH15-01"),
     (r"economi", "CAH15-02"),
-    (r"politic|government|diplomac|governance|policy|security", "CAH15-03"),
+    (r"politic|government|diplomac|diplomatic|governance|policy|security", "CAH15-03"),
     (r"\blaw\b|legal|\bllm\b|jurisprud|\blaws\b|criminal justice|human rights", "CAH16-01"),
     (r"business|management|\bmba\b|entrepreneur|leadership|marketing|strategy|innovation|finance|financial|accounting|"
      r"fintech|organisation|enterprise|coach", "CAH17-01"),
@@ -106,7 +112,7 @@ WORDS = [
      r"persian|turkish|middle east|east asian|asian|african|latin american|south asian|translation(?!al)|latin\b|greek|"
      r"egyptolog|assyriolog|sanskrit|oriental|area studies|european studies|american studies|jewish studies|islamic|yiddish|tibetan", "CAH19-04"),
     (r"histor|archaeolog|ancient|medieval|classical|heritage|byzantine|late antique|museum", "CAH20-01"),
-    (r"philosoph|theolog|religio|divinity|ethic|buddhis|christian|biblical", "CAH20-02"),
+    (r"philosoph|theolog|religio|divinity|ethic|buddhis|christian|bibl", "CAH20-02"),
     (r"educat|teach|pedagog|learning|\bedd\b", "CAH22-01"),
     (r"\bart\b|\barts\b|design|curat", "CAH25-01"),
     (r"theatre|drama|performance|dance", "CAH25-02"),
@@ -292,6 +298,110 @@ def build_cambridge():
     write("cambridge", meta, progs)
 
 
+# ---------------------------------------------------------------- Oxford
+OX_UKPRN = "10007774"
+HUM, MPLS, MED, SOC, CE = "Humanities", "Mathematical, Physical & Life Sciences", "Medical Sciences", "Social Sciences", "Continuing Education"
+OX_DIV = {  # department -> division, as the University groups them
+    "Faculty of Asian and Middle Eastern Studies": HUM, "Faculty of Classics": HUM, "Faculty of English Language and Literature": HUM,
+    "Faculty of History": HUM, "Faculty of Linguistics, Philology and Phonetics": HUM, "Faculty of Medieval and Modern Languages": HUM,
+    "Faculty of Music": HUM, "Faculty of Philosophy": HUM, "Faculty of Theology and Religion": HUM, "History of Art department": HUM,
+    "Humanities Interdisciplinary Courses": HUM, "Ruskin School of Art": HUM,
+    "Department of Biology": MPLS, "Department of Chemistry": MPLS, "Department of Computer Science": MPLS, "Department of Earth Sciences": MPLS,
+    "Department of Engineering Science": MPLS, "Department of Materials": MPLS, "Department of Physics": MPLS, "Department of Statistics": MPLS,
+    "Mathematical Institute": MPLS, "Doctoral Training Centre (Mathematical, Physical and Life Sciences)": MPLS,
+    "Department of Biochemistry": MED, "Department of Experimental Psychology": MED, "Department of Oncology": MED, "Department of Paediatrics": MED,
+    "Department of Pharmacology": MED, "Department of Physiology, Anatomy & Genetics": MED, "Department of Psychiatry": MED,
+    "Doctoral Training Centre (Medical Sciences)": MED, "Nuffield Department of Clinical Medicine": MED, "Nuffield Department of Clinical Neurosciences": MED,
+    "Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences": MED, "Nuffield Department of Population Health": MED,
+    "Nuffield Department of Primary Care Health Sciences": MED, "Nuffield Department of Surgical Sciences": MED,
+    "Nuffield Department of Women's & Reproductive Health": MED, "Oxford Neuroscience": MED, "Radcliffe Department of Medicine": MED,
+    "Sir William Dunn School of Pathology": MED,
+    "Blavatnik School of Government": SOC, "Department of Economics": SOC, "Department of Education": SOC, "Department of International Development": SOC,
+    "Department of Politics and International Relations": SOC, "Department of Social Policy and Intervention": SOC, "Department of Sociology": SOC,
+    "Faculty of Law": SOC, "Oxford Internet Institute": SOC, "Oxford School of Global and Area Studies": SOC, "Saïd Business School": SOC,
+    "School of Anthropology and Museum Ethnography": SOC, "School of Archaeology": SOC, "School of Geography and the Environment": SOC,
+    "Oxford Lifelong Learning": CE,
+}
+OX_DEPT_SUBJ = {  # department -> subject, when the title says nothing
+    "Faculty of Asian and Middle Eastern Studies": {"CAH19-04": 1}, "Faculty of Classics": {"CAH19-04": .5, "CAH20-01": .5},
+    "Faculty of English Language and Literature": {"CAH19-01": 1}, "Faculty of History": {"CAH20-01": 1},
+    "Faculty of Linguistics, Philology and Phonetics": {"CAH19-04": 1}, "Faculty of Medieval and Modern Languages": {"CAH19-04": 1},
+    "Faculty of Music": {"CAH25-02": 1}, "Faculty of Philosophy": {"CAH20-02": 1}, "Faculty of Theology and Religion": {"CAH20-02": 1},
+    "History of Art department": {"CAH25-01": 1}, "Ruskin School of Art": {"CAH25-01": 1},
+    "Department of Biology": {"CAH03-01": 1}, "Department of Chemistry": {"CAH07-02": 1}, "Department of Computer Science": {"CAH11-01": 1},
+    "Department of Earth Sciences": {"CAH26-01": 1}, "Department of Engineering Science": {"CAH10-01": 1}, "Department of Materials": {"CAH10-03": 1},
+    "Department of Physics": {"CAH07-01": 1}, "Department of Statistics": {"CAH09-01": 1}, "Mathematical Institute": {"CAH09-01": 1},
+    "Doctoral Training Centre (Mathematical, Physical and Life Sciences)": {"CAH07-01": .3, "CAH03-01": .3, "CAH11-01": .2, "CAH09-01": .2},
+    "Department of Biochemistry": {"CAH03-01": 1}, "Department of Experimental Psychology": {"CAH04-01": 1}, "Department of Pharmacology": {"CAH02-02": 1},
+    "Department of Physiology, Anatomy & Genetics": {"CAH03-01": .5, "CAH02-05": .5}, "Doctoral Training Centre (Medical Sciences)": {"CAH02-05": 1},
+    "Blavatnik School of Government": {"CAH15-03": 1}, "Department of Economics": {"CAH15-02": 1}, "Department of Education": {"CAH22-01": 1},
+    "Department of International Development": {"CAH15-02": .4, "CAH15-03": .3, "CAH15-01": .3},
+    "Department of Politics and International Relations": {"CAH15-03": 1}, "Department of Social Policy and Intervention": {"CAH15-01": 1},
+    "Department of Sociology": {"CAH15-01": 1}, "Faculty of Law": {"CAH16-01": 1}, "Oxford Internet Institute": {"CAH15-01": .5, "CAH11-01": .5},
+    "Oxford School of Global and Area Studies": {"CAH19-04": .5, "CAH15-03": .5}, "Saïd Business School": {"CAH17-01": 1},
+    "School of Anthropology and Museum Ethnography": {"CAH15-01": 1}, "School of Archaeology": {"CAH20-01": 1},
+    "School of Geography and the Environment": {"CAH26-01": 1},
+}
+OX_UG_DIV = {  # undergraduate courses whose division the subject rule would get wrong
+    "Biochemistry (Molecular and Cellular)": MED, "Earth Sciences (Geology)": MPLS, "Philosophy, Politics and Economics (PPE)": SOC,
+    "Human Sciences": SOC, "History and Economics": HUM, "History and Politics": HUM,
+}
+SUBJ_DIV = {"CAH01-01": MED, "CAH02-05": MED, "CAH02-02": MED, "CAH04-01": MED, "CAH03-01": MPLS, "CAH07-01": MPLS, "CAH07-02": MPLS,
+            "CAH09-01": MPLS, "CAH10-01": MPLS, "CAH10-03": MPLS, "CAH11-01": MPLS, "CAH26-01": SOC, "CAH15-01": SOC, "CAH15-02": SOC,
+            "CAH15-03": SOC, "CAH16-01": SOC, "CAH17-01": SOC, "CAH22-01": SOC, "CAH20-01": HUM, "CAH20-02": HUM, "CAH19-01": HUM,
+            "CAH19-04": HUM, "CAH25-01": HUM, "CAH25-02": HUM}
+
+
+def ox_split(title):
+    """'MSc in Advanced Computer Science' -> ('MSc', 'Advanced Computer Science')."""
+    m = re.match(r"^((?:Executive |Postgraduate |Advanced )?[A-Z][A-Za-z.]*(?: (?:by|of|in)? ?(?:Research|Studies|Certificate|Diploma))?)"
+                 r"(?: \+ (?:MSc|MPhil|DPhil))? in (.+)$", title)
+    if m and len(m.group(1).split()) <= 4:
+        return title[:len(title) - len(m.group(2)) - 4].strip(), m.group(2).strip()
+    return "", title
+
+
+def ox_level(r, award):
+    if r["stage"] == "UG":
+        return "UG"
+    t, ct = r["title"], r["course_type"]
+    if re.search(r"DPhil|EngD|DClinPsych|Doctor|\bCDT\b|\bDTP\b|\bIDLA\b", t) or "Doctorate" in ct:
+        return "PGR"
+    if re.search(r"by Research|MLitt|MRes", award) or "Research - Master" in ct:
+        return "MRES"
+    return "PGT"
+
+
+def build_oxford():
+    rows = list(csv.DictReader(open(ROOT / "oxford/data/sources/oxford_courses.csv", encoding="utf-8")))
+    progs = []
+    for r in rows:
+        if r["stage"] == "UG":
+            award, subject_title = r["award"], r["title"]
+        else:
+            award, subject_title = ox_split(r["title"])
+            award = award or r["title"]  # MBA, BCL, Master of Public Policy: the title is the award
+        lv = ox_level(r, award)
+        depts = [d for d in r["dept"].split("; ") if d]
+        fb = next((OX_DEPT_SUBJ[d] for d in depts if d in OX_DEPT_SUBJ), None)
+        if fb is None and depts and OX_DIV.get(depts[0]) == MED:
+            fb = {"CAH02-05": 1}
+        subjects, how = classify(subject_title, fb)
+        primary = max(subjects, key=subjects.get)
+        group = next((OX_DIV[d] for d in depts if d in OX_DIV), None) or OX_UG_DIV.get(r["title"]) or SUBJ_DIV.get(primary, SOC)
+        if any(d == "Oxford Lifelong Learning" for d in depts):
+            group = CE
+        dept = "; ".join(depts) if depts else ("Undergraduate courses" if lv == "UG" else "")
+        p = programme(r["id"], r["title"], award, lv, dept, group, r["url"], subjects, how, OX_UKPRN)
+        p["depts"] = depts or ([dept] if dept else [])
+        progs.append(p)
+    meta = dict(slug="oxford", uni="University of Oxford", short="Oxford", ukprn=OX_UKPRN,
+                groups=[HUM, MPLS, MED, SOC, CE], groupLabel="All divisions", site="ox.ac.uk",
+                levels={"UG": "Undergraduate", "PGT": "Taught master's, diplomas & certificates", "MRES": "Research master's", "PGR": "Doctoral"},
+                source="University of Oxford undergraduate course listing and graduate course finder, read on 6 December 2026")
+    write("oxford", meta, progs)
+
+
 # ---------------------------------------------------------------- University of London
 UOL = ["University College London", "King's College London", "London School of Economics", "Queen Mary University of London",
        "City St George's, University of London", "St George's, University of London", "Royal Holloway, University of London",
@@ -335,5 +445,7 @@ if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else "all"
     if which in ("cambridge", "all"):
         build_cambridge()
+    if which in ("oxford", "all") and (ROOT / "oxford/data/sources/oxford_courses.csv").exists():
+        build_oxford()
     if which in ("london", "all"):
         build_london()

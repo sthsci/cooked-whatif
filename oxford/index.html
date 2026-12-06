@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Exposure of Oxford Degrees</title>
+<meta name="description" content="Every University of Oxford undergraduate course, taught master's, research master's and DPhil, placed by how much of its graduates' typical work AI can already do (→) and what Oxford graduates in its subjects earn five years on (↑). A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
+<script src="../assets/figure.js"></script>
+<script src="../assets/nav.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb;
+  --surface: #fcfcfb;
+  --ink: #111110;
+  --ink-2: #52514e;
+  --ink-3: #8a8882;
+  --line: #c9c7c1;
+  --grid: rgba(17, 17, 16, .055);
+  --chip: #f0efec;
+  --chip-on: #ffffff;
+  --card: #ffffff;
+  --shadow: 0 10px 34px rgba(0, 0, 0, .13), 0 1px 3px rgba(0, 0, 0, .08);
+  --ug: #2a78d6;
+  --pgt: #eb6834;
+  --pgr: #1baf7a;
+  --mres: #b8327a;
+  --expo-dot: #8f8d86;
+  --edge: #8a8882;
+  --ref: #9a9891;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .06); --chip: #24241f; --chip-on: #33332e; --card: #22221f;
+    --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
+    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a; --expo-dot: #7c7b74; --edge: #8f8e86; --ref: #8f8e86;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+  --line: #4a4a46; --grid: rgba(240, 239, 236, .06); --chip: #24241f; --chip-on: #33332e; --card: #22221f;
+  --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
+  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a; --expo-dot: #7c7b74; --edge: #8f8e86; --ref: #8f8e86;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 16px; } }
+
+nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; color: var(--ink-3); }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+header { padding: 16px 0 8px; display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
+h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.08; letter-spacing: -.02em; margin: 0; font-weight: 750; }
+.lede { margin: 10px 0 0; max-width: 62ch; color: var(--ink-2); }
+.credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--edge); padding: 4px 0 4px 12px; }
+.credit b { color: var(--ink); }
+
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding: 14px 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid transparent; background: var(--chip); color: var(--ink-2); border-radius: 999px; padding: 6px 12px 6px 10px; font: 500 13px/1 var(--font); cursor: pointer; user-select: none; }
+.chip[aria-pressed="true"] { background: var(--chip-on); color: var(--ink); border-color: var(--line); }
+.chip[aria-pressed="false"] svg { opacity: .35; }
+.chip .n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.chip:focus-visible, select:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid var(--ug); outline-offset: 2px; }
+select, input[type="search"] { font: 14px var(--font); color: var(--ink); background: var(--chip); border: 1px solid transparent; border-radius: 8px; padding: 7px 10px; }
+input[type="search"] { width: 240px; max-width: 100%; }
+.toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); cursor: pointer; }
+.spacer { flex: 1; }
+
+.chart { position: relative; height: min(76vh, 780px); min-height: 520px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); touch-action: pan-y; }
+@media (max-width: 640px) { .chart { height: 620px; min-height: 0; } }
+.chart > svg { display: block; width: 100%; height: 100%; }
+.chart > svg text { font-family: var(--fig-font, var(--font)); }
+.zoombar { position: absolute; right: 12px; top: 42px; display: flex; gap: 4px; }
+.card .head svg, td .lv svg, .chip svg { flex: none; }
+.zoombar button { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 16px/1 var(--font); cursor: pointer; }
+.zoombar button.reset { width: auto; padding: 0 10px; font-size: 12px; }
+.hint { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); background: var(--ink); color: var(--bg); font-size: 12px; padding: 6px 10px; border-radius: 6px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.hint.on { opacity: .92; }
+.howto { font-size: 12.5px; color: var(--ink-3); padding: 8px 0 0; }
+
+.card { position: absolute; z-index: 5; width: 340px; max-width: calc(100% - 20px); background: var(--card); border-radius: 12px; box-shadow: var(--shadow); padding: 14px 16px 12px; font-size: 13px; display: none; }
+.card.on { display: block; }
+.card .head { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 12px; }
+.card .head .aw { color: var(--ink-3); }
+.card .close { margin-left: auto; border: 0; background: none; color: var(--ink-3); font-size: 20px; line-height: 1; cursor: pointer; padding: 0 2px; display: none; }
+.card.pinned .close { display: block; }
+.card h3 { margin: 6px 0 2px; font-size: 16.5px; line-height: 1.25; letter-spacing: -.01em; }
+.card .dept { color: var(--ink-3); font-size: 12px; }
+.card .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 10px; }
+.card .stats .k { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); }
+.card .stats .v { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.card .stats .s { font-size: 11.5px; color: var(--ink-2); line-height: 1.3; }
+.card .mixhead { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; border-top: 1px solid var(--line); padding-top: 8px; }
+.card ul { list-style: none; margin: 4px 0 8px; padding: 0; }
+.card li { display: grid; grid-template-columns: 1fr 34px 36px 38px; gap: 6px; align-items: center; padding: 3px 0; position: relative; font-variant-numeric: tabular-nums; }
+.card li .nm { position: relative; padding: 1px 0 1px 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card li .nm::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--w) * 100%); background: var(--chip); border-radius: 3px; z-index: -1; }
+.card li .nm { z-index: 0; }
+.card li .sh, .card li .ai, .card li .py { text-align: right; color: var(--ink-2); }
+.card li .ai { display: inline-flex; justify-content: flex-end; align-items: center; gap: 4px; }
+.card li .ai i { width: 7px; height: 7px; border-radius: 2px; background: var(--ink-2); opacity: var(--a); }
+.card .link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
+.card .note { color: var(--ink-3); font-size: 11.5px; margin-top: 6px; }
+@media (max-width: 640px) {
+  .card { position: fixed; left: 8px !important; right: 8px; bottom: 8px; top: auto !important; width: auto; max-width: none; max-height: 62vh; overflow: auto; }
+}
+
+section { padding: 30px 0 4px; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 10px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 40px; }
+.cols p, section p, section li { color: var(--ink-2); max-width: 70ch; }
+section ol, section ul { padding-left: 20px; }
+code { font-size: 13px; background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+
+.tablewrap { overflow-x: auto; border-top: 1px solid var(--line); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--grid); vertical-align: middle; }
+th { font-size: 12px; color: var(--ink-3); font-weight: 600; white-space: nowrap; position: sticky; top: 0; background: var(--bg); }
+th button { all: unset; cursor: pointer; }
+th button[aria-sort]::after { content: " ↕"; color: var(--ink-3); }
+th button[aria-sort="ascending"]::after { content: " ↑"; color: var(--ink); }
+th button[aria-sort="descending"]::after { content: " ↓"; color: var(--ink); }
+td.num, th.num { text-align: right; white-space: nowrap; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--chip); }
+td .lv { display: inline-flex; align-items: center; gap: 5px; color: var(--ink-2); font-size: 12px; white-space: nowrap; }
+td .sub { color: var(--ink-3); font-size: 12px; }
+td .meter { display: inline-block; width: 70px; height: 6px; border-radius: 3px; background: var(--chip); margin-right: 8px; vertical-align: middle; position: relative; overflow: hidden; }
+td .meter i { position: absolute; inset: 0 auto 0 0; background: var(--ink-3); border-radius: 3px; }
+.count { color: var(--ink-3); font-size: 13px; font-weight: 400; }
+
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="oxford"></nav>
+  <header>
+    <div>
+      <h1>How exposed to AI is <br>your Oxford degree?</h1>
+      <p class="lede">Every University of Oxford undergraduate course, taught master's, research master's and DPhil, placed by how much of its graduates' typical work AI can already do (→) and what Oxford graduates in its subjects earn five years on (↑).</p>
+    </div>
+    <p class="credit">Original idea and chart: <b>“How cooked is your job?” by @Ananth7e</b>. This page is a recreation of that chart for Oxford programmes, built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @Ananth7e or the University of Oxford.</p>
+  </header>
+
+  <div class="controls" role="group" aria-label="Filters">
+    <div class="chips" id="levelChips"></div>
+    <select id="faculty" aria-label="Division"></select>
+    <input id="search" type="search" placeholder="Search programmes, e.g. PPE" aria-label="Search programmes" autocomplete="off">
+    <label class="toggle"><input type="checkbox" id="refs"> Show jobs from the original chart</label>
+  </div>
+
+  <div class="chart" id="chart" data-fig="1">
+    <svg id="svg" role="img" aria-labelledby="chartDesc"><desc id="chartDesc">Scatter plot of University of Oxford programmes. Horizontal axis: AI exposure of typical graduate jobs. Vertical axis: five-year pay of Oxford graduates in the programme's subjects. The same data is in the table below the chart.</desc></svg>
+    <div class="card" id="card" aria-live="polite"></div>
+    <div class="hint" id="hint">Hold ⌘ or Ctrl and scroll to zoom</div>
+    <div class="zoombar">
+      <button id="zexport" class="reset" title="Figure style and export">Style &amp; export</button>
+      <button id="zin" aria-label="Zoom in">+</button>
+      <button id="zout" aria-label="Zoom out">−</button>
+      <button id="zreset" class="reset">Reset</button>
+    </div>
+  </div>
+  <p class="howto">Each mark is a programme. Hover or tap one to see the jobs its graduates typically go into; click to pin it. Drag to pan; ⌘/Ctrl + scroll, pinch or the buttons to zoom.</p>
+
+  <details id="figpanel"></details>
+
+  <section id="table">
+    <h2>All programmes <span class="count" id="tableCount"></span></h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th><button data-k="title">Programme</button></th>
+          <th><button data-k="level">Level</button></th>
+          <th><button data-k="dept">Department</button></th>
+          <th class="num"><button data-k="x">AI exposure</button></th>
+          <th class="num"><button data-k="y">Typical pay</button></th>
+        </tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="method">
+    <h2>How this was made</h2>
+    <div class="cols">
+      <div>
+        <p><b>Programmes.</b> <span id="mCounts"></span> They come from Oxford's undergraduate A-Z and its graduate course finder, read on 6 December 2026; foundation years are left out.</p>
+        <p><b>Subjects.</b> Each course title is matched to one or more of the 35 subject groups (CAH level 2) that the DfE uses, by keyword rules. PPE and the other joint courses get a fixed mix. The card lists the subjects behind each mark.</p>
+        <p><b>Graduate jobs.</b> Each subject brings an assumed mix of typical destination jobs, including the non-graduate jobs many graduates hold. These are the same mixes the UK universities page uses (<code>universities/scripts/subjects.py</code>), judgement calls made with Claude. Research master's add 15% academic jobs and doctorates 35%.</p>
+      </div>
+      <div>
+        <p><b>AI exposure (→).</b> The share-weighted average of each job's <i>AI applicability score</i> from Microsoft Research's <a href="https://arxiv.org/abs/2507.07935">“Working with AI”</a> study (Tomlinson et al., data v1.1). The score combines how often people use an AI chatbot for a job's work activities, how often it succeeds and how much of each activity it covers. Its authors stress that it measures applicability, not whether a job will be replaced.</p>
+        <p><b>Typical pay (↑).</b> The median pay, five years after graduating, of Oxford's own first-degree graduates in the course's subjects (DfE LEO, tax year 2022-23), weighted by the subject mix. Where LEO hides a subject at Oxford, the national median for the subject is scaled by Oxford's overall pay premium, and the card says it is estimated. Postgraduate courses use the same subject figures.</p>
+      </div>
+      <div>
+        <p><b>The cross-hairs.</b> The vertical line is the median AI applicability score across all 785 scored US occupations (<span id="mMedAI"></span>). The horizontal line is the UK median full-time salary (<span id="mMedPay"></span>, ONS ASHE 2026). The pay axis uses a log scale.</p>
+        <p><b>Caveats.</b> The AI scores come from US chatbot use in 2024. A course's position rests on keyword matching and assumed job mixes, so courses in the same subject share a spot. Pay is first-degree graduates' pay, so a DPhil sits wherever its subject's graduates sit.</p>
+        <p>Code, data and the full mapping: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a> (<code>scripts/programmes.py</code>).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <h2>Comments</h2>
+    <p>Spotted a programme in the wrong place, or a job mix that looks off? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post. </p>
+    <div class="giscus"></div>
+  </section>
+
+  <footer>
+    <p><b>Credit.</b> The concept, axes and look come from the chart “How cooked is your job?” by @Ananth7e. This is a recreation built with Claude (Opus 5.5) to test what it could make from a screenshot. All credit for the idea belongs to @Ananth7e, who has no connection to this page.</p>
+    <p><b>Data.</b> AI applicability scores: Tomlinson, Jaffe, Wang, Counts &amp; Suri, <i>Working with AI</i>, <a href="https://github.com/microsoft/working-with-ai">microsoft/working-with-ai</a>, CC BY 4.0. Pay: Department for Education, LEO graduate outcomes provider-level data 2022-23, Open Government Licence v3.0. UK median salary: ONS ASHE 2026. Programme list: ox.ac.uk. Not affiliated with or endorsed by the University of Oxford.</p>
+  </footer>
+</div>
+
+<script src="https://giscus.app/client.js"
+        data-repo="sthsci/cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+        data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
+        data-mapping="specific" data-term="Comments: Oxford programmes and AI" data-strict="0"
+        data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+        data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+        crossorigin="anonymous" async></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="data.js"></script>
+<script>
+(function () {
+  "use strict";
+  const D = window.COOKED, META = D.meta, OCC = D.occupations;
+  const LEVELS = {
+    UG:  { name: "Undergraduate",       short: "UG",  sym: d3.symbolCircle,   size: 72 },
+    PGT: { name: "Taught master's",     short: "Taught", sym: d3.symbolSquare,  size: 60 },
+    MRES:{ name: "Research master's",   short: "MRes", sym: d3.symbolDiamond,  size: 66 },
+    PGR: { name: "Doctoral",            short: "PhD", sym: d3.symbolTriangle, size: 70 },
+  };
+  if (META.levels) for (const [k, n] of Object.entries(META.levels)) LEVELS[k].name = n;
+  if (META.levelShort) for (const [k, n] of Object.entries(META.levelShort)) LEVELS[k].short = n;
+  const FACULTIES = META.groups;
+  const P = D.programmes.map((p, i) => Object.assign({}, p, { i, dx: 0, dy: 0 }));
+  const BY_ID = new Map();
+  P.forEach(p => { BY_ID.set(p.id, p); (p.ids || []).forEach(id => BY_ID.set(id, p)); });
+  const REFS = D.references;
+  const AI_ALL = META.aiAll;
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmtPay = v => "£" + Math.round(v / 1000) + "k";
+  const fmtPayFull = v => "£" + Math.round(v).toLocaleString("en-GB");
+  const fmtAI = v => v.toFixed(2);
+  const pctBelow = x => { let lo = 0, hi = AI_ALL.length; while (lo < hi) { const m = (lo + hi) >> 1; if (AI_ALL[m] < x) lo = m + 1; else hi = m; } return Math.round(100 * lo / AI_ALL.length); };
+  const FK = window.FigureKit, ST = () => FK.style;
+  const symPath = (lv, scale = 1) => d3.symbol(LEVELS[lv].sym, LEVELS[lv].size * scale * ST().markScale * ST().markScale)();
+  const levelFill = lv => FK.mono() ? "var(--ink)" : `var(--${lv.toLowerCase()})`;
+  const symIcon = lv => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(LEVELS[lv].sym, 46)()}" fill="var(--${lv.toLowerCase()})"/></svg>`;
+
+  const state = { levels: new Set(["UG", "PGT", "MRES", "PGR"]), faculty: "all", query: "", refs: false, pinned: null, hover: null, sort: { k: "x", dir: -1 } };
+
+  // ------------------------------------------------------------------ controls
+  const chipsEl = document.getElementById("levelChips");
+  for (const [k, lv] of Object.entries(LEVELS)) {
+    const b = document.createElement("button");
+    b.className = "chip"; b.type = "button"; b.dataset.k = k; b.setAttribute("aria-pressed", "true");
+    b.innerHTML = `${symIcon(k)}${lv.name} <span class="n">${META.counts[k]}</span>`;
+    b.addEventListener("click", () => {
+      if (state.levels.has(k) && state.levels.size === 1) { Object.keys(LEVELS).forEach(x => state.levels.add(x)); }
+      else if (state.levels.has(k)) state.levels.delete(k); else state.levels.add(k);
+      chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", state.levels.has(c.dataset.k)));
+      update(true);
+    });
+    chipsEl.appendChild(b);
+  }
+  const facEl = document.getElementById("faculty");
+  facEl.innerHTML = `<option value="all">${esc(META.groupLabel)}</option>` + FACULTIES.map(f => `<option>${esc(f)}</option>`).join("");
+  facEl.addEventListener("change", () => { state.faculty = facEl.value; update(true); });
+  const searchEl = document.getElementById("search");
+  searchEl.addEventListener("input", () => { state.query = searchEl.value.trim().toLowerCase(); update(false); });
+  searchEl.addEventListener("keydown", e => {
+    if (e.key === "Enter") { const m = visible().filter(matches); if (m.length) pin(m[0], true); }
+  });
+  document.getElementById("refs").addEventListener("change", e => { state.refs = e.target.checked; layout(); });
+
+  document.getElementById("mCounts").textContent =
+    `${P.length} in all: ${META.counts.UG} undergraduate courses, ${META.counts.PGT} taught master's, diplomas and certificates (MSc, MPhil, MSt, BCL, PGCE, MBA and others), ${META.counts.MRES} research master's (MSc by Research) and ${META.counts.PGR} doctoral routes (DPhil, Centres for Doctoral Training and other doctorates).`;
+  document.getElementById("mMedAI").textContent = fmtAI(META.medianAI);
+  document.getElementById("mMedPay").textContent = fmtPayFull(META.ukMedianPay);
+
+  const inFilter = p => state.levels.has(p.level) && (state.faculty === "all" || p.faculty === state.faculty);
+  const visible = () => P.filter(inFilter);
+  const hay = p => (p.title + " " + p.dept + " " + p.faculty + " " + p.awards.join(" ") + " " + LEVELS[p.level].name + " " + LEVELS[p.level].short).toLowerCase();
+  P.forEach(p => { p.hay = hay(p); });
+  const matches = p => !state.query || state.query.split(/\s+/).every(t => p.hay.includes(t));
+
+  // ------------------------------------------------------------------ chart scaffolding
+  const chartEl = document.getElementById("chart");
+  const svg = d3.select("#svg");
+  const defs = svg.append("defs");
+  const pat = defs.append("pattern").attr("id", "dots").attr("width", 6).attr("height", 6).attr("patternUnits", "userSpaceOnUse");
+  pat.append("circle").attr("cx", 3).attr("cy", 3).attr("r", 1.05).attr("fill", "var(--expo-dot)");
+  const grad = defs.append("linearGradient").attr("id", "fade").attr("x1", 0).attr("x2", 1).attr("y1", 0).attr("y2", 0);
+  grad.append("stop").attr("offset", 0).attr("stop-color", "#fff").attr("stop-opacity", 0.12);
+  grad.append("stop").attr("offset", 1).attr("stop-color", "#fff").attr("stop-opacity", 0.95);
+  const mask = defs.append("mask").attr("id", "fadeMask").attr("maskContentUnits", "userSpaceOnUse");
+  const maskRect = mask.append("rect").attr("fill", "url(#fade)");
+  const clip = defs.append("clipPath").attr("id", "plotClip").append("rect");
+
+  const gBg = svg.append("g");
+  const bgRect = gBg.append("rect").attr("fill", "url(#dots)").attr("mask", "url(#fadeMask)");
+  const gGrid = svg.append("g").attr("clip-path", "url(#plotClip)");
+  const gAxes = svg.append("g");
+  const gRefs = svg.append("g").attr("clip-path", "url(#plotClip)");
+  const gPts = svg.append("g").attr("clip-path", "url(#plotClip)");
+  const gLabels = svg.append("g").attr("clip-path", "url(#plotClip)").style("pointer-events", "none");
+  const gFocus = svg.append("g").style("pointer-events", "none");
+
+  let W = 0, H = 0, M = { t: 34, r: 14, b: 30, l: 14 };
+  let xS = d3.scaleLinear(), yS = d3.scaleLog();
+  let T = d3.zoomIdentity, zx = xS, zy = yS, markScale = 1;
+
+  const zoom = d3.zoom()
+    .scaleExtent([1, 14])
+    .filter(ev => {
+      if (ev.type === "wheel") return ev.ctrlKey || ev.metaKey;
+      if (ev.type.startsWith("touch")) return ev.touches && ev.touches.length > 1;
+      return !ev.button;
+    })
+    .on("zoom", ev => { T = ev.transform; draw(); });
+  svg.call(zoom);
+  let hintTimer = 0;
+  svg.on("wheel.hint", ev => {
+    if (ev.ctrlKey || ev.metaKey) return;
+    const h = document.getElementById("hint"); h.classList.add("on");
+    clearTimeout(hintTimer); hintTimer = setTimeout(() => h.classList.remove("on"), 1100);
+  });
+  document.getElementById("zin").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.6);
+  document.getElementById("zout").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.6);
+  document.getElementById("zreset").onclick = () => svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity);
+
+  function domains() {
+    if (state.refs) return { x: [-0.01, 0.53], y: [21000, 125000] };
+    const xs = P.map(p => p.x), ys = P.map(p => p.y);
+    return {
+      x: [Math.min(d3.min(xs), META.medianAI) - 0.022, d3.max(xs) + 0.022],
+      y: [Math.min(d3.min(ys), META.ukMedianPay) * 0.93, d3.max(ys) * 1.07],
+    };
+  }
+
+  function layout() {
+    const ar = FK.aspectRatio();
+    chartEl.style.height = ar ? Math.round(chartEl.clientWidth / ar) + "px" : "";
+    W = chartEl.clientWidth; H = chartEl.clientHeight;
+    const narrow = W < 640;
+    M = narrow ? { t: 30, r: 8, b: 26, l: 8 } : { t: 34, r: 14, b: 30, l: 14 };
+    markScale = narrow ? 0.62 : 1;
+    const d = domains();
+    xS = d3.scaleLinear().domain(d.x).range([M.l, W - M.r]);
+    yS = d3.scaleLog().domain(d.y).range([H - M.b, M.t]);
+    zoom.extent([[0, 0], [W, H]]).translateExtent([[0, 0], [W, H]]);
+    clip.attr("x", M.l).attr("y", M.t).attr("width", Math.max(0, W - M.l - M.r)).attr("height", Math.max(0, H - M.t - M.b));
+    T = d3.zoomIdentity; svg.call(zoom.transform, d3.zoomIdentity);
+    dodge();
+    draw();
+  }
+
+  // Nudge marks apart so none hide another; offsets are in screen pixels.
+  function dodge() {
+    const vis = visible();
+    P.forEach(p => { p.dx = 0; p.dy = 0; });
+    const nodes = vis.map(p => ({ p, tx: xS(p.x), ty: yS(p.y), x: xS(p.x) + ((p.i * 0.618) % 1 - .5), y: yS(p.y) + ((p.i * 0.382) % 1 - .5) }));
+    const sim = d3.forceSimulation(nodes)
+      .force("x", d3.forceX(n => n.tx).strength(0.35))
+      .force("y", d3.forceY(n => n.ty).strength(0.35))
+      .force("c", d3.forceCollide(5.4 * Math.sqrt(markScale) * ST().markScale).iterations(2))
+      .stop();
+    for (let i = 0; i < 180; i++) sim.tick();
+    nodes.forEach(n => { n.p.dx = n.x - n.tx; n.p.dy = n.y - n.ty; });
+  }
+
+  const clampX = v => Math.max(M.l, Math.min(W - M.r, v));
+  const clampY = v => Math.max(M.t, Math.min(H - M.b, v));
+  const PAY_TICKS = [20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 80, 90, 100, 110, 120, 140, 160, 200].map(v => v * 1000);
+
+  function draw() {
+    zx = T.rescaleX(xS); zy = T.rescaleY(yS);
+    const narrow = W < 640;
+    const ax = clampX(zx(META.medianAI)), ay = clampY(zy(META.ukMedianPay));
+
+    // exposure texture: from the vertical axis to the right edge, fading in
+    const x0 = ax, x1 = W - M.r;
+    bgRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(0, x1 - x0)).attr("height", Math.max(0, H - M.t - M.b)).attr("display", ST().texture ? null : "none");
+    gGrid.attr("display", ST().grid ? null : "none");
+    maskRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(1, x1 - x0)).attr("height", H - M.t - M.b);
+    grad.attr("gradientUnits", "userSpaceOnUse").attr("x1", x0).attr("x2", x1);
+
+    // pay ticks, spaced at least 26px apart
+    const [ylo, yhi] = zy.domain();
+    let yt = PAY_TICKS.filter(v => v >= ylo && v <= yhi);
+    const keep = []; let last = Infinity;
+    for (const v of yt) { const py = zy(v); if (last - py >= 26) { keep.push(v); last = py; } }
+    yt = keep;
+    const xt = zx.ticks(narrow ? 5 : 9).filter(v => v >= 0);
+
+    gGrid.selectAll("line.gy").data(yt, d => d).join("line").attr("class", "gy")
+      .attr("x1", M.l).attr("x2", W - M.r).attr("y1", d => zy(d)).attr("y2", d => zy(d))
+      .attr("stroke", "var(--grid)");
+    gGrid.selectAll("line.gx").data(xt, d => d).join("line").attr("class", "gx")
+      .attr("y1", M.t).attr("y2", H - M.b).attr("x1", d => zx(d)).attr("x2", d => zx(d))
+      .attr("stroke", "var(--grid)");
+
+    gAxes.selectAll("*").remove();
+    const A = gAxes;
+    A.append("line").attr("x1", ax).attr("x2", ax).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--ink)").attr("stroke-width", 1.25);
+    A.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", ay).attr("y2", ay).attr("stroke", "var(--ink)").attr("stroke-width", 1.25);
+    // arrowheads
+    A.append("path").attr("d", `M${ax - 4},${M.t + 6} L${ax},${M.t} L${ax + 4},${M.t + 6}`).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.25);
+    A.append("path").attr("d", `M${ax - 4},${H - M.b - 6} L${ax},${H - M.b} L${ax + 4},${H - M.b - 6}`).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.25);
+    A.append("path").attr("d", `M${M.l + 6},${ay - 4} L${M.l},${ay} L${M.l + 6},${ay + 4}`).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.25);
+    A.append("path").attr("d", `M${W - M.r - 6},${ay - 4} L${W - M.r},${ay} L${W - M.r + 0},${ay + 4}`).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.25);
+
+    axisBoxes = [];
+    const fam = FK.chartFont();
+    const t = (x, y, s, o = {}) => {
+      const size = FK.fs(o.size || 11), anchor = o.anchor || "start";
+      const w = textW(s, `${o.weight || 400} ${size}px ${fam}`);
+      const bx = anchor === "start" ? x : anchor === "end" ? x - w : x - w / 2;
+      axisBoxes.push({ x: bx - 2, y: y - size, w: w + 4, h: size + 4 });
+      return A.append("text").attr("x", x).attr("y", y).text(s)
+        .attr("text-anchor", anchor).attr("font-size", size).attr("font-weight", o.weight || 400)
+        .attr("fill", o.fill || "var(--ink-3)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", o.halo === false ? 0 : 3);
+    };
+    // when zoomed so far that an axis is pinned to the plot edge, keep its labels inside
+    const axLeft = ax <= M.l + 60, ayBottom = ay >= H - M.b - 1, ayTop = ay <= M.t + 1;
+    yt.forEach(v => {
+      if (Math.abs(zy(v) - ay) <= 10) return;
+      A.append("line").attr("x1", axLeft ? ax : ax - 4).attr("x2", axLeft ? ax + 4 : ax).attr("y1", zy(v)).attr("y2", zy(v)).attr("stroke", "var(--ink)");
+      t(axLeft ? ax + 7 : ax - 7, zy(v) + 4, fmtPay(v), { anchor: axLeft ? "start" : "end" });
+    });
+    xt.forEach(v => {
+      const px = zx(v);
+      if (Math.abs(px - ax) <= 16 || px <= M.l + 40 || px >= W - M.r - 70) return;
+      A.append("line").attr("x1", px).attr("x2", px).attr("y1", ay).attr("y2", ayBottom ? ay - 4 : ay + 4).attr("stroke", "var(--ink)");
+      t(px, ayBottom ? ay - 7 : ay + 16, v.toFixed(2).replace(/0$/, ""), { anchor: "middle" });
+    });
+    if (!ayTop) t(ax + (axLeft ? 44 : 10), M.t + 4, "↑ Higher pay", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)" });
+    if (!ayBottom) t(ax + 10, H - M.b - 8, "↓ Lower pay", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)" });
+    t(M.l + 10, ay - 9, narrow ? "← Less AI" : "← Less AI exposure", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)" });
+    t(W - M.r - 10, ay - 9, narrow ? "More AI →" : "More AI exposure →", { size: narrow ? 14 : 18, weight: 700, fill: "var(--ink)", anchor: "end" });
+    if (!narrow) {
+      t(M.l + 2, M.t - 14, "Higher pay, less AI exposure", { size: 12 });
+      t(W - M.r - 2, M.t - 14, "Higher pay, more AI exposure", { size: 12, anchor: "end" });
+      t(M.l + 2, H - 8, "Lower pay, less AI exposure", { size: 12 });
+      t(W - M.r - 2, H - 8, "Lower pay, more AI exposure", { size: 12, anchor: "end" });
+      if (ST().guides && !ayBottom && !ayTop && !axLeft) t(ax + 10, ay + 30, `UK median pay ${fmtPay(META.ukMedianPay)} · median job ${fmtAI(META.medianAI)}`, { size: 10.5 });
+    }
+
+    // reference jobs from the original chart
+    const refs = state.refs ? REFS : [];
+    gRefs.selectAll("g.ref").data(refs, d => d.label).join(enter => {
+      const g = enter.append("g").attr("class", "ref");
+      g.append("path").attr("d", d3.symbol(d3.symbolCross, 46)()).attr("fill", "var(--ref)").attr("transform", "rotate(45)");
+      return g;
+    }).attr("transform", d => `translate(${zx(d.x)},${zy(d.y)})`);
+
+    // programmes
+    const vis = visible();
+    vis.forEach(p => { p.sx = zx(p.x) + p.dx; p.sy = zy(p.y) + p.dy; });
+    const q = !!state.query;
+    gPts.selectAll("path.pt").data(vis, d => d.id).join(
+      enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)")
+    ).attr("d", d => symPath(d.level, markScale)).attr("transform", d => `translate(${d.sx},${d.sy})`)
+      .attr("fill", d => levelFill(d.level)).attr("fill-opacity", ST().markOpacity).attr("stroke-width", ST().outline ? 1.6 : 0)
+      .attr("opacity", d => (q && !matches(d)) ? 0.16 : 1);
+
+    delaunay = d3.Delaunay.from(vis, d => d.sx, d => d.sy); visCache = vis;
+    drawFocus();
+    scheduleLabels();
+  }
+
+  // ------------------------------------------------------------------ labels (greedy, collision-aware)
+  const ctx = document.createElement("canvas").getContext("2d");
+  const textW = (s, f) => { ctx.font = f; return ctx.measureText(s).width; };
+  let labelRAF = 0;
+  function scheduleLabels() { cancelAnimationFrame(labelRAF); labelRAF = requestAnimationFrame(placeLabels); }
+
+  function shorten(s, n) { if (s.length <= n) return s; const c = s.slice(0, n - 1); return c.slice(0, Math.max(c.lastIndexOf(" "), n - 8)).replace(/[ ,(–-]+$/, "") + "…"; }
+
+  function placeLabels() {
+    const vis = visCache || [];
+    const L = { l: M.l + 2, r: W - M.r - 2, t: M.t + 2, b: H - M.b - 2 };
+    const inView = p => p.sx >= L.l && p.sx <= L.r && p.sy >= L.t && p.sy <= L.b;
+    const shown = vis.filter(inView);
+    const boxes = axisBoxes.slice();  // axis titles and tick labels
+    const overlaps = b => boxes.some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
+    // while searching, dimmed marks may sit under a label; only highlighted ones block it
+    const blockers = state.query ? shown.filter(matches) : shown;
+    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
+    const out = [];
+    const LS = FK.fs(11);
+    const font = `500 ${LS}px ${FK.chartFont()}`;
+    const fontRef = `italic ${LS}px ${FK.chartFont()}`;
+    const maxChars = ST().fullNames ? 200 : T.k >= 2.5 ? 64 : (W < 640 ? 22 : 30);
+    const density = ST().labels;
+    let placedCount = 0;
+
+    function tryPlace(x, y, text, f, self, force) {
+      const w = textW(text, f), h = LS + 2;
+      const cands = [
+        { x: x + 8, y: y - h / 2, a: "start" }, { x: x - 8 - w, y: y - h / 2, a: "end" },
+        { x: x - w / 2, y: y - 8 - h, a: "middle" }, { x: x - w / 2, y: y + 7, a: "middle" },
+      ];
+      for (const c of cands) {
+        const b = { x: c.x, y: c.y, w, h };
+        if (b.x < L.l || b.x + w > L.r || b.y < L.t || b.y + h > L.b) continue;
+        if (overlaps(b)) continue;
+        if (!force && density !== "many" && ptHit(b, self)) continue;
+        boxes.push(b);
+        const tx = c.a === "start" ? c.x : c.a === "end" ? c.x + w : c.x + w / 2;
+        return { tx, ty: c.y + h - 3, a: c.a };
+      }
+      return null;
+    }
+
+    if (state.refs) for (const r of REFS) {
+      const x = zx(r.x), y = zy(r.y);
+      boxes.push({ x: x - 4, y: y - 4, w: 8, h: 8 });
+      const pl = tryPlace(x, y, r.label, fontRef, null, true);
+      if (pl) out.push(Object.assign(pl, { text: r.label, ref: true }));
+    }
+
+    const q = !!state.query;
+    const focusIds = new Set([state.pinned && state.pinned.id, state.hover && state.hover.id].filter(Boolean));
+    // isolation: fewer neighbours within 34px get labelled first
+    const R2 = 34 * 34;
+    shown.forEach(p => { let n = 0; for (const o of shown) { const dx = o.sx - p.sx, dy = o.sy - p.sy; if (dx * dx + dy * dy < R2) n++; } p.crowd = n; });
+    const order = shown.slice().sort((a, b) =>
+      (focusIds.has(b.id) - focusIds.has(a.id)) || ((q ? matches(b) : 0) - (q ? matches(a) : 0)) || (a.crowd - b.crowd) || (LEVEL_RANK[a.level] - LEVEL_RANK[b.level]));
+    for (const p of order) {
+      if (q && !matches(p) && !focusIds.has(p.id)) continue;
+      if (!focusIds.has(p.id) && !(q && matches(p)) && (density === "none" || (density === "few" && placedCount >= 12))) continue;
+      const text = focusIds.has(p.id) ? p.title : shorten(p.title, maxChars);
+      const pl = tryPlace(p.sx, p.sy, text, font, p, focusIds.has(p.id));
+      if (pl) { out.push(Object.assign(pl, { text, id: p.id })); placedCount++; }
+    }
+    gLabels.selectAll("text").data(out, d => (d.id || d.text) + d.a).join("text")
+      .attr("x", d => d.tx).attr("y", d => d.ty).attr("text-anchor", d => d.a).text(d => d.text)
+      .attr("font-size", LS).attr("font-weight", d => d.ref ? 400 : 500).attr("font-style", d => d.ref ? "italic" : "normal")
+      .attr("fill", d => d.ref ? "var(--ref)" : (focusIds.has(d.id) ? "var(--ink)" : "var(--ink-2)"))
+      .attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).attr("stroke-linejoin", "round");
+  }
+  const LEVEL_RANK = { UG: 0, PGR: 1, MRES: 2, PGT: 3 };
+  const LEVEL_SORT = { UG: 0, PGT: 1, MRES: 2, PGR: 3 };
+
+  // ------------------------------------------------------------------ hover, pin, card
+  let delaunay = null, visCache = null, axisBoxes = [];
+  const cardEl = document.getElementById("card");
+
+  function nearest(mx, my, r = 22) {
+    if (!delaunay || !visCache.length) return null;
+    const i = delaunay.find(mx, my); const p = visCache[i];
+    if (!p) return null;
+    const d = Math.hypot(p.sx - mx, p.sy - my);
+    return d <= r ? p : null;
+  }
+  // Hover clears after a short grace period, so the pointer can travel to the card.
+  let hoverOff = 0;
+  function setHover(p) {
+    clearTimeout(hoverOff); hoverOff = 0;
+    if (p === state.hover) return;
+    state.hover = p; svg.style("cursor", p ? "pointer" : null);
+    drawFocus(); showCard(); scheduleLabels();
+  }
+  const hoverLater = () => { if (state.hover && !hoverOff) hoverOff = setTimeout(() => { hoverOff = 0; setHover(null); }, 260); };
+  svg.on("pointermove", ev => {
+    if (ev.pointerType === "touch") return;
+    const [mx, my] = d3.pointer(ev);
+    const p = nearest(mx, my);
+    if (p) setHover(p); else hoverLater();
+  });
+  svg.on("pointerleave", ev => { if (!cardEl.contains(ev.relatedTarget)) hoverLater(); });
+  svg.on("click", ev => {
+    const [mx, my] = d3.pointer(ev);
+    const p = nearest(mx, my, ev.pointerType === "touch" ? 28 : 22);
+    if (p) pin(p); else unpin();
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") unpin(); });
+
+  function pin(p, bringIntoView) {
+    state.pinned = p; state.hover = null;
+    history.replaceState(null, "", "#" + p.id);
+    if (bringIntoView) {
+      if (!inFilter(p)) { resetFilters(); }
+      const sx = zx(p.x), sy = zy(p.y);
+      if (sx < M.l || sx > W - M.r || sy < M.t || sy > H - M.b) svg.call(zoom.transform, d3.zoomIdentity);
+      chartEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+    drawFocus(); showCard(); scheduleLabels();
+  }
+  function unpin() {
+    if (!state.pinned) return;
+    state.pinned = null; history.replaceState(null, "", location.pathname + location.search);
+    drawFocus(); showCard(); scheduleLabels();
+  }
+  function resetFilters() {
+    Object.keys(LEVELS).forEach(k => state.levels.add(k)); state.faculty = "all"; facEl.value = "all";
+    chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true"));
+    dodge(); draw(); renderTable();
+  }
+
+  function drawFocus() {
+    const items = [state.pinned, state.hover].filter((p, i, a) => p && a.indexOf(p) === i && inFilter(p));
+    gFocus.selectAll("g").data(items, d => d.id).join(enter => {
+      const g = enter.append("g");
+      g.append("circle").attr("r", 11).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
+      g.append("path").attr("d", d => symPath(d.level, 1.7)).attr("fill", d => levelFill(d.level)).attr("stroke", "var(--surface)").attr("stroke-width", 2);
+      return g;
+    }).attr("transform", d => `translate(${zx(d.x) + d.dx},${zy(d.y) + d.dy})`);
+  }
+
+  function cardHTML(p) {
+    const lv = LEVELS[p.level];
+    const pct = pctBelow(p.x);
+    const ratio = p.y / META.ukMedianPay;
+    const mix = p.mix.map(([k, w]) => ({ o: OCC[k], w }));
+    const maxA = 0.5;
+    return `<div class="head">${symIcon(p.level)}<span>${lv.name}</span><span class="aw">${esc(p.awards.join(" · "))}</span><button class="close" aria-label="Unpin">×</button></div>
+      <h3>${esc(p.title)}</h3>
+      <div class="dept">${esc([p.dept, p.faculty].filter((v, i, a) => v && a.indexOf(v) === i).join(" · "))}</div>
+      <div class="stats">
+        <div><div class="k">AI exposure</div><div class="v">${fmtAI(p.x)}</div><div class="s">more AI-applicable than ${pct}% of 785 jobs</div></div>
+        <div><div class="k">Typical pay</div><div class="v">${fmtPay(p.y)}</div><div class="s">${ratio >= 1 ? ratio.toFixed(2) + "× the UK median salary" : Math.round(ratio * 100) + "% of the UK median salary"}</div></div>
+      </div>
+      <div class="mixhead"><span>Typical graduate jobs</span><span>share · AI</span></div>
+      <ul>${mix.map(m => `<li style="--w:${(m.w / mix[0].w).toFixed(3)}"><span class="nm" title="${esc(m.o.label)}">${esc(m.o.label)}</span><span class="sh">${Math.round(m.w * 100)}%</span><span class="ai"><i style="--a:${Math.min(1, 0.15 + m.o.x / maxA).toFixed(2)}"></i>${fmtAI(m.o.x)}</span>${m.o.y != null ? `<span class="py">${fmtPay(m.o.y)}</span>` : ""}</li>`).join("")}</ul>
+      <div class="note" style="color:var(--ink-2)">${subjLine(p)}</div>
+      ${p.url ? `<a class="link" href="${esc(p.url)}" target="_blank" rel="noopener">Course page on ${esc(META.site)} ↗</a>` : ""}
+      ${state.pinned === p ? "" : `<div class="note">Click to pin</div>`}`;
+  }
+
+  function subjLine(p) {
+    const subj = p.subjects.map(([k, w]) => esc(META.subjects[k]) + (p.subjects.length > 1 ? ` ${Math.round(w * 100)}%` : "")).join(", ");
+    const pay = p.est && p.est.length ? "pay partly estimated from national figures" : `pay of ${esc(META.short)} graduates in ${p.subjects.length > 1 ? "these subjects" : "this subject"}`;
+    return `Subject${p.subjects.length > 1 ? "s" : ""}: ${subj} · ${pay}`;
+  }
+  function showCard() {
+    const p = state.pinned || state.hover;
+    if (!p || !inFilter(p)) { cardEl.classList.remove("on", "pinned"); cardEl.innerHTML = ""; return; }
+    cardEl.innerHTML = cardHTML(p);
+    cardEl.classList.add("on"); cardEl.classList.toggle("pinned", state.pinned === p);
+    const cb = cardEl.querySelector(".close"); if (cb) cb.onclick = e => { e.stopPropagation(); unpin(); };
+    if (W < 640) return;
+    const sx = zx(p.x) + p.dx, sy = zy(p.y) + p.dy;
+    const cw = cardEl.offsetWidth, ch = cardEl.offsetHeight;
+    let left = sx + 18; if (left + cw > W - 8) left = sx - 18 - cw; if (left < 8) left = 8;
+    let top = sy - 40; if (top + ch > H - 8) top = H - 8 - ch; if (top < 8) top = 8;
+    cardEl.style.left = left + "px"; cardEl.style.top = top + "px";
+  }
+  cardEl.addEventListener("pointerenter", () => { clearTimeout(hoverOff); hoverOff = 0; if (!state.pinned && state.hover) pin(state.hover); });
+
+  // ------------------------------------------------------------------ table
+  const tbody = document.getElementById("tbody");
+  document.querySelectorAll("th button").forEach(b => b.addEventListener("click", () => {
+    const k = b.dataset.k;
+    state.sort = { k, dir: state.sort.k === k ? -state.sort.dir : (k === "x" || k === "y" ? -1 : 1) };
+    renderTable();
+  }));
+  function renderTable() {
+    const { k, dir } = state.sort;
+    const rows = visible().filter(matches).sort((a, b) => {
+      const va = k === "level" ? LEVEL_SORT[a.level] : a[k], vb = k === "level" ? LEVEL_SORT[b.level] : b[k];
+      return (va < vb ? -1 : va > vb ? 1 : 0) * dir || a.title.localeCompare(b.title);
+    });
+    document.querySelectorAll("th button").forEach(b => b.setAttribute("aria-sort", b.dataset.k === k ? (dir > 0 ? "ascending" : "descending") : "none"));
+    document.getElementById("tableCount").textContent = `${rows.length} of ${P.length}`;
+    tbody.innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}">
+      <td><b>${esc(p.title)}</b> <span class="sub">${esc(p.awards.join(" · "))}</span></td>
+      <td><span class="lv">${symIcon(p.level)}${LEVELS[p.level].short}</span></td>
+      <td class="sub">${esc(p.dept)}</td>
+      <td class="num"><span class="meter"><i style="width:${Math.min(100, p.x / 0.5 * 100).toFixed(1)}%"></i></span>${fmtAI(p.x)}</td>
+      <td class="num">${fmtPayFull(p.y)}</td></tr>`).join("");
+  }
+  tbody.addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) pin(BY_ID.get(tr.dataset.id), true); });
+
+  // ------------------------------------------------------------------ wiring
+  function update(refilter) {
+    if (refilter) dodge();
+    if (state.pinned && !inFilter(state.pinned)) unpin();
+    draw(); renderTable(); showCard();
+    if (window.__refreshFig) window.__refreshFig();
+  }
+  let rT = 0;
+  new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(() => { layout(); showCard(); }, 80); }).observe(chartEl);
+
+  // ------------------------------------------------------------------ newspaper furniture, style panel, export
+  FK.configure({ source: "Data: Microsoft Research, Working with AI (v1.1); DfE LEO 2022-23; University of Oxford course listings. After “How cooked is your job?” by @Ananth7e. sthsci.github.io/cooked-whatif/oxford" });
+    const SHAPE_NAME = { UG: "circle", PGT: "square", MRES: "diamond", PGR: "triangle" };
+  function exportLegend() {
+    const items = Object.keys(LEVELS).filter(k => state.levels.has(k))
+      .map(k => ({ shape: SHAPE_NAME[k], color: FK.mono() ? FK.css("--ink") : FK.css("--" + k.toLowerCase()), label: LEVELS[k].name }));
+    const groups = [{ title: "Level", items }];
+    if (state.refs) groups.push({ title: "Reference", items: [{ shape: "cross", color: FK.css("--ref"), label: "Jobs from the original chart" }] });
+    return groups;
+  }
+  const autoTitle = () => "How exposed to AI is your Oxford degree?";
+  const autoSubtitle = () => {
+    const lv = Object.keys(LEVELS).filter(k => state.levels.has(k)).map(k => LEVELS[k].name.toLowerCase());
+    const fac = state.faculty === "all" ? "" : ` in ${state.faculty}`;
+    return `${visible().length} Oxford programmes${fac} (${lv.join(", ")}): AI exposure of their typical graduate jobs (→) against Oxford graduates' pay in those subjects five years on (↑).`;
+  };
+  const panel = FK.mountPanel(document.getElementById("figpanel"), {
+    autoTitle, autoSubtitle,
+    figures: [{ label: "Main chart (Fig. 1)", get: () => ({ chart: svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: "oxford-ai-exposure-map", kicker: "Fig. 1" }) }],
+  });
+  window.__refreshFig = panel.refreshPlaceholders;
+  document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
+  FK.onChange(() => { layout(); showCard(); renderTable(); panel.refreshPlaceholders(); });
+  layout(); renderTable();
+  const fromHash = BY_ID.get(decodeURIComponent(location.hash.slice(1)));
+  if (fromHash) pin(fromHash);
+})();
+</script>
+</body>
+</html>
