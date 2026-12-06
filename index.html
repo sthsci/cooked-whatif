@@ -1,0 +1,1383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Exposure of UK Universities</title>
+<meta name="description" content="How exposed to AI is your university? All 149 UK universities placed by the AI exposure of their graduates' typical jobs, fame, pay, entry grades, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700;900&family=Special+Elite&family=UnifrakturMaguntia&display=swap">
+<script src="assets/figure.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
+  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --grid-2: rgba(17, 17, 16, .13);
+  --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
+  --shadow: 0 10px 34px rgba(0, 0, 0, .13), 0 1px 3px rgba(0, 0, 0, .08);
+  --accent: #2a78d6; --edge: #8a8882;
+  /* level (4 slots validated all-pairs in both modes; shapes as second cue) */
+  --ug: #2a78d6; --pgt: #eb6834; --pgr: #1baf7a; --mres: #b8327a;
+  /* field (4 hues validated all-pairs + neutral "other"; shapes as second cue) */
+  --f-eng: #2a78d6; --f-sci: #1baf7a; --f-med: #e87ba4; --f-bus: #eda100; --f-com: #6b6a64;
+  --single: #2a78d6;
+  --div-lo: #2a78d6; --div-mid: #b9b8b2; --div-hi: #d03b3b;
+  --fam1: #2a78d6; --fam2: #eb6834; --fam3: #1baf7a; --fam4: #eda100; --fam5: #e87ba4; --fam6: #008300; --fam7: #6250d6; --fam8: #e34948;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
+    --chip: #24241f; --chip-on: #33332e; --card: #22221f;
+    --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
+    --accent: #3987e5; --edge: #8f8e86;
+    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
+    --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
+    --single: #3987e5;
+    --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
+    --fam1: #3987e5; --fam2: #d95926; --fam3: #199e70; --fam4: #c98500; --fam5: #d55181; --fam6: #0ca30c; --fam7: #9085e9; --fam8: #e66767;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+  --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
+  --chip: #24241f; --chip-on: #33332e; --card: #22221f;
+  --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
+  --accent: #3987e5; --edge: #8f8e86;
+  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
+  --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
+  --single: #3987e5;
+  --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
+  --fam1: #3987e5; --fam2: #d95926; --fam3: #199e70; --fam4: #c98500; --fam5: #d55181; --fam6: #0ca30c; --fam7: #9085e9; --fam8: #e66767;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 16px; } }
+
+nav.top { display: flex; gap: 18px; font-size: 13px; padding: 14px 0 0; color: var(--ink-3); }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+header { padding: 14px 0 6px; display: flex; gap: 24px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
+h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.08; letter-spacing: -.02em; margin: 0; font-weight: 750; }
+.lede { margin: 10px 0 0; max-width: 64ch; color: var(--ink-2); }
+.credit { max-width: 380px; font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--edge); padding: 4px 0 4px 12px; margin: 0; }
+.credit b { color: var(--ink); }
+
+.presets { display: flex; gap: 6px; overflow-x: auto; padding: 14px 0 4px; scrollbar-width: thin; }
+.presets button { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--ink-2); border-radius: 999px; padding: 5px 12px; font: 500 12.5px/1.2 var(--font); cursor: pointer; }
+.presets button:hover { color: var(--ink); border-color: var(--ink-3); }
+.presets .lbl { flex: none; font-size: 12px; color: var(--ink-3); align-self: center; padding-right: 2px; }
+
+.axes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)) auto; gap: 8px 10px; align-items: end; padding: 10px 0 4px; }
+@media (max-width: 900px) { .axes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.axes label { display: flex; flex-direction: column; gap: 3px; font-size: 11px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; min-width: 0; }
+.axes label b { color: var(--ink); font-weight: 650; }
+select, input[type="search"] { font: 14px var(--font); color: var(--ink); background: var(--chip); border: 1px solid transparent; border-radius: 8px; padding: 7px 10px; min-width: 0; width: 100%; text-transform: none; letter-spacing: 0; }
+.axes .swap { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 8px; height: 36px; padding: 0 12px; font: 600 13px var(--font); cursor: pointer; white-space: nowrap; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; padding: 8px 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid transparent; background: var(--chip); color: var(--ink-2); border-radius: 999px; padding: 6px 12px 6px 10px; font: 500 13px/1 var(--font); cursor: pointer; user-select: none; }
+.chip[aria-pressed="true"] { background: var(--chip-on); color: var(--ink); border-color: var(--line); }
+.chip[aria-pressed="false"] svg { opacity: .35; }
+.chip .n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.filters select { width: auto; }
+.filters input[type="search"] { width: 240px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.stage { position: relative; height: min(74vh, 760px); min-height: 520px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); touch-action: pan-y; }
+@media (max-width: 640px) { .stage { height: 600px; min-height: 0; } }
+.stage > svg, .stage > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stage > canvas { touch-action: none; cursor: grab; }
+.stage > canvas.dragging { cursor: grabbing; }
+.stage [hidden] { display: none !important; }
+.stage > svg text { font-family: var(--fig-font, var(--font)); }
+.zoombar { position: absolute; right: 12px; top: 12px; display: flex; gap: 4px; z-index: 3; }
+.zoombar button { min-width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 15px/1 var(--font); cursor: pointer; padding: 0 9px; }
+.zoombar button.txt { font-size: 12px; }
+.zoombar button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.hint { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); background: var(--ink); color: var(--bg); font-size: 12px; padding: 6px 10px; border-radius: 6px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 4; }
+.hint.on { opacity: .92; }
+
+.under { display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: space-between; align-items: flex-start; padding: 10px 0 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 12.5px; color: var(--ink-2); }
+.legend .ttl { color: var(--ink-3); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+.legend button { all: unset; display: inline-flex; gap: 6px; align-items: center; cursor: pointer; border-radius: 4px; padding: 1px 3px; }
+.legend button[aria-pressed="true"] { background: var(--chip); color: var(--ink); }
+.legend button.dim { opacity: .4; }
+.legend .ramp { width: 160px; height: 10px; border-radius: 3px; }
+.legend .n { color: var(--ink-3); }
+.stats { font-size: 12.5px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.stats b { color: var(--ink); }
+.howto { font-size: 12.5px; color: var(--ink-3); padding: 6px 0 0; margin: 0; }
+.explain { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 28px; padding: 14px 0 0; }
+.explain div { font-size: 13px; color: var(--ink-2); }
+.explain b { color: var(--ink); display: block; font-size: 13.5px; }
+.explain .axis { font-size: 10.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+
+.badge { display: inline-block; font-size: 10.5px; font-weight: 600; letter-spacing: .03em; padding: 1px 6px; border-radius: 4px; background: var(--chip); color: var(--ink-2); white-space: nowrap; vertical-align: 1px; }
+
+.card { position: absolute; z-index: 5; width: 350px; max-width: calc(100% - 20px); background: var(--card); border-radius: 12px; box-shadow: var(--shadow); padding: 14px 16px 12px; font-size: 13px; display: none; }
+.card.on { display: block; }
+.card .head { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 12px; }
+.card .head .aw { color: var(--ink-3); }
+.card .close { margin-left: auto; border: 0; background: none; color: var(--ink-3); font-size: 20px; line-height: 1; cursor: pointer; padding: 0 2px; display: none; }
+.card.pinned .close { display: block; }
+.card h3 { margin: 6px 0 2px; font-size: 16.5px; line-height: 1.25; letter-spacing: -.01em; }
+.card .dept { color: var(--ink-3); font-size: 12px; }
+.card .dl { display: grid; grid-template-columns: 1fr 76px 56px; gap: 3px 8px; align-items: center; margin: 10px 0 8px; font-variant-numeric: tabular-nums; }
+.card .dl .k { color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .dl .k.on { color: var(--ink); font-weight: 650; }
+.card .dl .v { text-align: right; color: var(--ink); white-space: nowrap; }
+.card .dl .bar { height: 6px; border-radius: 3px; background: var(--chip); position: relative; overflow: hidden; }
+.card .dl .bar i { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--ink-2); border-radius: 1px; }
+.card .dl .bar.on i { background: var(--ink); width: 3px; }
+.card .sec { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; border-top: 1px solid var(--line); padding-top: 7px; margin-top: 4px; }
+.card .jobs { margin: 4px 0 8px; color: var(--ink-2); font-size: 12.5px; }
+.card .link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
+.card .note { color: var(--ink-3); font-size: 11.5px; margin-top: 6px; }
+@media (max-width: 640px) {
+  .card { position: fixed; left: 8px !important; right: 8px; bottom: 8px; top: auto !important; width: auto; max-width: none; max-height: 62vh; overflow: auto; }
+}
+
+section { padding: 34px 0 4px; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 6px; }
+.sub { color: var(--ink-2); max-width: 74ch; margin: 0 0 12px; }
+.dimgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.dim { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13px; color: var(--ink-2); background: var(--card); }
+.dim h3 { margin: 0 0 4px; font-size: 14.5px; color: var(--ink); display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.dim p { margin: 4px 0; }
+.dim .rng { font-size: 12px; color: var(--ink-3); border-top: 1px solid var(--grid-2); margin-top: 8px; padding-top: 6px; }
+.dim .rng b { color: var(--ink-2); font-weight: 600; }
+.dim button { all: unset; cursor: pointer; color: var(--accent); font-weight: 600; font-size: 12px; }
+
+.tablewrap { overflow: auto; max-height: 70vh; border-top: 1px solid var(--line); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 240px; position: sticky; left: 0; background: var(--bg); }
+th { font-size: 11.5px; color: var(--ink-3); font-weight: 600; position: sticky; top: 0; background: var(--bg); z-index: 1; vertical-align: bottom; }
+th:first-child { z-index: 2; }
+th button { all: unset; cursor: pointer; }
+th button[aria-sort="ascending"]::after { content: " ↑"; color: var(--ink); }
+th button[aria-sort="descending"]::after { content: " ↓"; color: var(--ink); }
+tbody tr { cursor: pointer; }
+tbody tr:hover td { background: var(--chip); }
+td .lv { color: var(--ink-3); font-size: 11.5px; }
+.count { color: var(--ink-3); font-size: 13px; font-weight: 400; }
+.method p, .method li { color: var(--ink-2); max-width: 78ch; }
+code { font-size: 12.5px; background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+.pcagrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 18px 36px; align-items: start; }
+@media (max-width: 900px) { .pcagrid { grid-template-columns: 1fr; } }
+.pcagrid h3 { font-size: 14px; margin: 0 0 6px; }
+.pcagrid svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pcagrid svg text { font-family: var(--fig-font, var(--font)); }
+.loadings { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.loadings th, .loadings td { padding: 4px 6px; text-align: left; border-bottom: 1px solid var(--grid); white-space: nowrap; position: static; }
+.loadings td.l { width: 33%; }
+.lbar { display: grid; grid-template-columns: 1fr 1fr; align-items: center; height: 12px; }
+.lbar span { height: 8px; }
+.lbar .neg { justify-self: end; background: var(--div-lo); border-radius: 3px 0 0 3px; }
+.lbar .pos { justify-self: start; background: var(--div-hi); border-radius: 0 3px 3px 0; }
+.lval { font-variant-numeric: tabular-nums; color: var(--ink-3); font-size: 11px; }
+.pcs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 14px; }
+.pcs .dim p { margin: 3px 0; }
+.pcbtns { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+.pcbtns button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font: 500 12.5px var(--font); cursor: pointer; }
+.viewtabs { display: flex; gap: 0; margin: 16px 0 2px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.viewtabs button { border: 0; background: none; color: var(--ink-2); font: 600 14px var(--font); padding: 8px 14px 9px; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+.viewtabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.toggle[hidden] { display: none; }
+.toggle { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; color: var(--ink-2); }
+.stage > svg#tree { cursor: grab; touch-action: none; }
+.card ul.subj { list-style: none; margin: 4px 0 6px; padding: 0; }
+.card ul.subj li { display: grid; grid-template-columns: 1fr 34px 36px 38px; gap: 6px; align-items: center; padding: 2px 0; font-variant-numeric: tabular-nums; font-size: 12.5px; }
+.card ul.subj .nm { position: relative; z-index: 0; padding: 1px 0 1px 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card ul.subj .nm::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--w) * 100%); background: var(--chip); border-radius: 3px; z-index: -1; }
+.card ul.subj .sh, .card ul.subj .ai, .card ul.subj .py { text-align: right; color: var(--ink-2); }
+.card a { color: inherit; }
+.cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 8px 36px; }
+.cols2 p { color: var(--ink-2); margin: 0 0 10px; }
+.mh-orn svg { width: 100%; height: auto; max-height: 40px; align-self: center; }
+html[data-look="gazette"] .mh-orn { height: 70px; align-items: center; }
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+</style>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead" id="masthead"></div>
+  <nav class="top" id="nav"><a href="./" aria-current="page">UK universities and AI</a><a href="https://github.com/sthsci/uk-uni-cooked-whatif">GitHub</a><a href="https://sthsci.github.io/imperial-cooked-whatif/">Imperial programmes edition</a></nav>
+  <header>
+    <div>
+      <h1>How exposed to AI is <br>your university?</h1>
+      <p class="lede">All 149 UK universities, each the sum of its courses. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 18 more measures of pay, entry grades, students, research and subject mix. Then PCA, UMAP and a Bonsai tree sort out which universities really resemble each other.</p>
+    </div>
+    <p class="credit">Original idea and chart: <b>“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb</b>, which mapped Chinese universities by fame and how “cooked” they are. This is a recreation of that idea for UK universities, built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @lesliedqbb or any university.</p>
+  </header>
+
+  <div class="viewtabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-view="map" aria-selected="true">Map: scatter, 1D, 3D, PCA, UMAP</button>
+    <button type="button" role="tab" data-view="tree" aria-selected="false">Bonsai tree</button>
+  </div>
+  <div class="presets" id="presets"><span class="lbl">Try:</span></div>
+
+  <div class="axes" role="group" aria-label="Choose dimensions" id="axesRow">
+    <label><span><b>X</b> axis</span><select id="selX"></select></label>
+    <label><span><b>Y</b> axis</span><select id="selY"></select></label>
+    <label><span><b>Z</b> axis (3D)</span><select id="selZ"></select></label>
+    <label><span><b>Colour</b> by</span><select id="selC"></select></label>
+    <label><span><b>Colour map</b></span><select id="selP"></select></label>
+    <button class="swap" id="swap" type="button" title="Swap X and Y">⇄ Swap X/Y</button>
+  </div>
+  <div class="filters" role="group" aria-label="Filters">
+    <div class="chips" id="levelChips"></div>
+    <select id="field" aria-label="Group"></select>
+    <input id="search" type="search" placeholder="Search universities, e.g. Leeds" aria-label="Search universities" autocomplete="off">
+    <label class="toggle" id="treeOpts" hidden><input type="checkbox" id="treeLengths"> Branch lengths (Bonsai distances)</label>
+  </div>
+
+  <div class="stage" id="stage" data-fig="1">
+    <svg id="svg" role="img" aria-labelledby="svgDesc"><desc id="svgDesc">Chart of UK universities on the chosen dimensions. The same data is in the table further down the page.</desc></svg>
+    <canvas id="cv" hidden aria-label="3D scatter of UK universities on the chosen dimensions. Drag to rotate. The same data is in the table further down the page." role="img"></canvas>
+    <svg id="tree" hidden role="img" aria-label="Bonsai tree of UK universities: universities that sit close together on the tree have similar profiles across all 20 measures."></svg>
+    <div class="card" id="card" aria-live="polite"></div>
+    <div class="hint" id="hint"></div>
+    <div class="zoombar" id="zoombar">
+      <button id="zexport" class="txt" title="Figure style and export">Style &amp; export</button>
+      <button id="spin" class="txt" aria-pressed="false" hidden>Spin</button>
+      <button id="drops" class="txt" aria-pressed="true" hidden>Drop lines</button>
+      <button id="zin" aria-label="Zoom in">+</button>
+      <button id="zout" aria-label="Zoom out">−</button>
+      <button id="zreset" class="txt">Reset</button>
+    </div>
+  </div>
+  <div class="under">
+    <div class="legend" id="legend"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <p class="howto" id="howto"></p>
+  <div class="explain" id="explain"></div>
+  <details id="figpanel"></details>
+
+  <section id="pca">
+    <h2>PCA: what really separates UK universities</h2>
+    <p class="sub" id="pcaIntro"></p>
+    <div class="pcagrid">
+      <div><h3>Variance explained by each component</h3><svg id="scree" viewBox="0 0 420 190" role="img" aria-label="Scree plot of PCA variance explained"></svg>
+        <h3 style="margin-top:18px">How the 20 measures correlate</h3><svg id="corr" viewBox="0 0 484 420" role="img" aria-label="Correlation heatmap of the measures used in the PCA"></svg></div>
+      <div><h3>Loadings: what each component is made of</h3><table class="loadings" id="loadings"></table>
+        <div class="pcbtns" id="pcbtns"></div></div>
+    </div>
+    <div class="pcs" id="pcs"></div>
+  </section>
+
+  <section id="bonsai">
+    <h2>UMAP and the Bonsai tree</h2>
+    <div class="cols2">
+      <p><b>UMAP</b> squeezes all 20 standardised measures into two (or three) dimensions, keeping each university near its closest neighbours. It is good at showing clusters, but distances between far-apart groups mean little. Try the “UMAP map” preset or put <i>UMAP 1</i> and <i>UMAP 2</i> on the axes.</p>
+      <p><b>Bonsai</b> (de Groot, Morillo Leonardo, Pachkov &amp; van Nimwegen) reconstructs the maximum-likelihood tree for the same data. Universities sit at the leaves, and the distance along the branches between two universities tracks how different their whole profiles are. It also uses error bars: each measure carries its sampling error, an allowance for the subject-to-job assumptions, and a very wide error bar where a value was missing, so uncertain numbers pull less. The tree here was built with the official Bonsai code (<span id="bonsaiVer"></span>). The <i>Bonsai family</i> colour cuts it into <span id="nFam"></span> groups of nearby universities.</p>
+    </div>
+  </section>
+
+  <section id="dimensions">
+    <h2>The measures</h2>
+    <p class="sub">The badge on each card says what a measure rests on. <span class="badge">Data</span> is straight from public data. <span class="badge">Data × job mix</span> combines each university's real mix of subjects with an assumed set of typical jobs per subject. <span class="badge">Analysis</span> is computed from all the measures together. The subject-to-job mixes are judgement calls made with Claude, set out in <code>scripts/subjects.py</code>.</p>
+    <div class="dimgrid" id="dimgrid"></div>
+  </section>
+
+  <section id="table">
+    <h2>All universities <span class="count" id="tableCount"></span></h2>
+    <div class="tablewrap"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div>
+  </section>
+
+  <section class="method">
+    <h2>Notes</h2>
+    <ul>
+      <li><b>Universities.</b> Every UK higher-education institution in the DfE's LEO provider data with at least 100 graduates in the latest cohort: 149 in all. Northern Irish universities are not in that dataset. Each university's subject mix is the share of its graduates in each of 35 subject groups (CAH level 2), summed over the 1, 3 and 5-year cohorts.</li>
+      <li><b>AI exposure</b> is the share-weighted average of each subject's AI exposure. A subject's AI exposure is the average Microsoft Research AI-applicability score of an assumed mix of typical jobs for its graduates, including the non-graduate jobs many hold. Its authors stress that the score measures how much of a job's work AI chatbots already do, not whether the job will be replaced.</li>
+      <li><b>Pay, employment, women, low-participation areas and entry grades</b> come from LEO, tax year 2022-23: graduates' real earnings and outcomes from tax and benefit records, 1, 3 and 5 years after graduating. Entry grades are estimated average A-level points from LEO's prior-attainment bands. The pay premium compares a university's 5-year pay with what its subject mix would earn at national subject medians.</li>
+      <li><b>Fame</b> is English Wikipedia page views over 12 months (Nov 2025 – Oct 2026), a rough stand-in for how well known a university is. <b>Research</b> comes from REF 2021: GPA is the staff-weighted average star rating and research power is GPA × staff submitted. <b>Student satisfaction</b> is the average positivity of the NSS 2026 themes.</li>
+      <li>Missing values (mostly REF for small specialist institutions) are filled with the median for PCA and UMAP, and given very wide error bars for Bonsai. The card for each university lists anything that was filled in.</li>
+    </ul>
+  </section>
+
+  <section id="comments">
+    <h2><span class="g-only">Letters to the Editor</span><span class="m-only">Comments</span></h2>
+    <p class="sub">Think a university is in the wrong place? Leave a comment or reply below. Comments are stored as a GitHub Discussion on this project's repository, so you need a GitHub account to post.</p>
+    <div class="giscus"></div>
+  </section>
+
+  <footer>
+    <p><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb, which placed Chinese universities by fame (名气大 ↔ 谁啊?) and how “cooked” they are (值 ↔ 凉了). This is a recreation of that idea for UK universities, built with Claude (Opus 5.5) as a test. @Ananth7e's “How cooked is your job?” inspired the scoring, as in the <a href="https://sthsci.github.io/imperial-cooked-whatif/">Imperial programmes edition</a>. Neither author has any connection to this page.</p>
+    <p><b>Data.</b> DfE LEO graduate outcomes provider level data, tax year 2022-23; OfS National Student Survey 2026 (both Open Government Licence v3.0). REF 2021 results (UKRI). Microsoft Research, <i>Working with AI</i>, <a href="https://github.com/microsoft/working-with-ai">data v1.1</a> (CC BY 4.0). Wikimedia pageviews API. Tree: <a href="https://github.com/dhdegroot/Bonsai-data-representation">Bonsai</a> (CC BY-NC 4.0). Not affiliated with or endorsed by any university, the DfE, the OfS or UKRI.</p>
+  </footer>
+</div>
+
+<script src="https://giscus.app/client.js"
+        data-repo="sthsci/uk-uni-cooked-whatif" data-repo-id="R_kgDOWI5Ehw"
+        data-category="Announcements" data-category-id="DIC_kwDOWI5Eh84DMzXy"
+        data-mapping="specific" data-term="Comments: UK universities and AI" data-strict="0"
+        data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+        data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+        crossorigin="anonymous" async></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="data.js"></script>
+<script src="assets/masthead.js"></script>
+<script>
+(function () {
+  "use strict";
+  const D = window.UNIS, SUBJ = D.meta.subjects, AN = D.analysis;
+  const FK = window.FigureKit, ST = () => FK.style, fsz = n => FK.fs(n);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // ------------------------------------------------------------------ dimensions
+  const pct = v => Math.round(v) + "%";
+  const k = v => "£" + Math.round(v / 1000) + "k";
+  const money = v => "£" + Math.round(v).toLocaleString("en-GB");
+  const big = v => v >= 1e6 ? (v / 1e6).toFixed(1) + "m" : v >= 1e3 ? Math.round(v / 1e3) + "k" : String(Math.round(v));
+  const DIMS = [
+    { key: "ai", label: "AI exposure", long: "AI exposure (how much of graduates' typical work AI can already do)", basis: "Data × job mix", fmt: v => v.toFixed(3), tick: v => v.toFixed(2), lo: "less AI exposure", hi: "more AI exposure",
+      desc: "Each subject's typical graduate jobs are scored with Microsoft Research's AI applicability score (how often people use an AI chatbot for a job's tasks, and how well it does them), then averaged over the university's real mix of graduates by subject. It does not measure job replacement.", src: "Microsoft Research Working with AI v1.1 × LEO subject mix" },
+    { key: "fame", label: "Fame", long: "Fame (Wikipedia page views a year)", basis: "Data", log: true, fmt: v => big(v) + " views", tick: big, lo: "less famous", hi: "more famous",
+      desc: "Views of the university's English Wikipedia article over 12 months. A rough stand-in for how well known a university is: the “名气” axis of the original chart.", src: "Wikimedia pageviews API, Nov 2025 – Oct 2026" },
+    { key: "pay1", label: "Pay after 1 year", long: "Median pay 1 year after graduating", basis: "Data", log: true, fmt: money, tick: k, lo: "lower pay", hi: "higher pay",
+      desc: "Median annual earnings of the university's graduates who are in sustained employment one year after graduating (all subjects).", src: "DfE LEO 2022-23" },
+    { key: "pay5", label: "Pay after 5 years", long: "Median pay 5 years after graduating", basis: "Data", log: true, fmt: money, tick: k, lo: "lower pay", hi: "higher pay",
+      desc: "Median annual earnings five years after graduating, all subjects.", src: "DfE LEO 2022-23" },
+    { key: "pay_growth", label: "Pay growth", long: "Pay growth from year 1 to year 5 (%)", basis: "Data", fmt: pct, tick: pct, lo: "slower pay growth", hi: "faster pay growth",
+      desc: "How much higher median pay is five years out than one year out. These are different cohorts in the same tax year, so this is a cross-section, not one group followed over time.", src: "DfE LEO 2022-23" },
+    { key: "premium", label: "Pay premium", long: "Pay premium over subject mix (%)", basis: "Data", fmt: v => (v > 0 ? "+" : "") + Math.round(v) + "%", tick: v => (v > 0 ? "+" : "") + Math.round(v) + "%", lo: "below its subject mix", hi: "above its subject mix",
+      desc: "Five-year pay compared with what the same mix of subjects earns at national medians. Positive means graduates earn more than their subjects alone would suggest.", src: "DfE LEO 2022-23" },
+    { key: "work_study5", label: "In work or study", long: "In sustained work or study after 5 years (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer in work or study", hi: "more in work or study",
+      desc: "Share of graduates in sustained employment, further study or both, five years out.", src: "DfE LEO 2022-23" },
+    { key: "further_study1", label: "Further study", long: "In further study after 1 year (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer go on studying", hi: "more go on studying",
+      desc: "Share of graduates in further study (with or without work) one year out.", src: "DfE LEO 2022-23" },
+    { key: "entry", label: "Entry grades", long: "Entry grades (estimated average A-level points)", basis: "Data", fmt: v => Math.round(v) + " pts", tick: v => Math.round(v), lo: "lower entry grades", hi: "higher entry grades",
+      desc: "Estimated average UCAS points of graduates on entry, from LEO's prior-attainment bands (4 A grades or more ≈ 400 points, AAA ≈ 360, BBB ≈ 300).", src: "DfE LEO 2022-23, prior attainment" },
+    { key: "women", label: "Women", long: "Women among graduates (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer women", hi: "more women",
+      desc: "Share of the latest graduate cohort who are women.", src: "DfE LEO 2022-23, by sex" },
+    { key: "polar4_q1", label: "Low-participation areas", long: "Graduates from low-participation areas (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer from low-participation areas", hi: "more from low-participation areas",
+      desc: "Share of graduates from the fifth of neighbourhoods where the fewest young people go to university (POLAR4 quintile 1). A widening-participation measure.", src: "DfE LEO 2022-23, POLAR4" },
+    { key: "physical", label: "Hands-on work", long: "Hands-on share of graduates' typical work (%)", basis: "Data × job mix", fmt: pct, tick: pct, lo: "more desk-based", hi: "more hands-on",
+      desc: "Share of the typical graduate jobs' work activities that are physical, such as clinical care, labs, studios and sites. Physical work is largely out of a chatbot's reach.", src: "Microsoft physical-task weights on O*NET × LEO subject mix" },
+    { key: "breadth", label: "Subject breadth", long: "Subject breadth (effective number of subjects)", basis: "Data", fmt: v => v.toFixed(1), tick: v => v.toFixed(0), lo: "specialist", hi: "broad",
+      desc: "How many of the 35 subject groups a university really teaches, as an effective number (exp of entropy). 1 means one subject; 25 means many subjects in similar measure.", src: "DfE LEO 2022-23 subject mix" },
+    { key: "stem", label: "STEM share", long: "Graduates in STEM and health subjects (%)", basis: "Data", fmt: pct, tick: pct, lo: "less STEM", hi: "more STEM",
+      desc: "Share of graduates in science, technology, engineering, maths, medicine and health subjects.", src: "DfE LEO 2022-23 subject mix" },
+    { key: "health", label: "Health share", long: "Graduates in medicine, health and care (%)", basis: "Data", fmt: pct, tick: pct, lo: "less health", hi: "more health",
+      desc: "Share of graduates in medicine, dentistry, nursing, allied health, pharmacy, vet science and health and social care.", src: "DfE LEO 2022-23 subject mix" },
+    { key: "arts_hums", label: "Arts & humanities", long: "Graduates in arts, humanities and media (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer arts & humanities", hi: "more arts & humanities",
+      desc: "Share of graduates in English, languages, history, philosophy, media, creative arts and performing arts.", src: "DfE LEO 2022-23 subject mix" },
+    { key: "nss", label: "Student satisfaction", long: "Student satisfaction (NSS 2026 positivity, %)", basis: "Data", fmt: v => v.toFixed(1) + "%", tick: v => Math.round(v) + "%", lo: "less satisfied", hi: "more satisfied",
+      desc: "Average positivity across the National Student Survey themes (teaching, learning opportunities, assessment, organisation, resources, student voice, union) for all undergraduates.", src: "OfS NSS 2026" },
+    { key: "ref_gpa", label: "Research quality", long: "Research quality (REF 2021 GPA)", basis: "Data", fmt: v => v.toFixed(2), tick: v => v.toFixed(1), lo: "lower research GPA", hi: "higher research GPA",
+      desc: "Average REF 2021 star rating (4* world-leading to 1*), weighted by staff submitted.", src: "REF 2021 quality profiles" },
+    { key: "research_power", label: "Research power", long: "Research power (REF GPA × staff submitted)", basis: "Data", log: true, fmt: v => Math.round(v).toLocaleString("en-GB"), tick: big, lo: "less research", hi: "more research",
+      desc: "REF 2021 GPA multiplied by the number of research staff submitted: how much highly rated research a university does.", src: "REF 2021 quality profiles" },
+    { key: "grads", label: "Size", long: "Size (graduates in the latest cohort)", basis: "Data", log: true, fmt: v => Math.round(v).toLocaleString("en-GB") + " graduates", tick: big, lo: "smaller", hi: "bigger",
+      desc: "Number of first-degree graduates in the latest LEO cohort.", src: "DfE LEO 2022-23" },
+    { key: "umap1", label: "UMAP 1", long: "UMAP 1", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0),
+      desc: "First axis of a two-dimensional UMAP embedding of all 20 standardised measures. Only nearness matters: universities close together have similar profiles.", src: "UMAP (n_neighbors 12, min_dist 0.25)" },
+    { key: "umap2", label: "UMAP 2", long: "UMAP 2", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0),
+      desc: "Second axis of the UMAP embedding.", src: "UMAP (n_neighbors 12, min_dist 0.25)" },
+    { key: "umap3d1", label: "UMAP 3D 1", long: "UMAP 3D 1", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0), desc: "Axis 1 of a three-dimensional UMAP embedding.", src: "UMAP 3D" },
+    { key: "umap3d2", label: "UMAP 3D 2", long: "UMAP 3D 2", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0), desc: "Axis 2 of the 3D UMAP embedding.", src: "UMAP 3D" },
+    { key: "umap3d3", label: "UMAP 3D 3", long: "UMAP 3D 3", basis: "Analysis", fmt: v => v.toFixed(2), tick: v => v.toFixed(0), desc: "Axis 3 of the 3D UMAP embedding.", src: "UMAP 3D" },
+    { key: "family", label: "Bonsai family", long: "Bonsai family", basis: "Analysis", cat: true,
+      cats: [], desc: "Groups of universities that sit close together on the Bonsai tree (average-linkage cut of the distances along its branches). Numbered from lowest to highest average AI exposure.", src: "Bonsai tree" },
+    { key: "field", label: "Group", long: "Russell Group membership", basis: "Data", cat: true,
+      cats: [["Russell Group", "--f-eng"], ["Other universities", "--f-com"]], desc: "Whether the university belongs to the Russell Group of 24 research-intensive universities (Queen's University Belfast, the 24th, is not in the LEO data).", src: "Russell Group membership" },
+    { key: "level", label: "Nation", long: "Nation", basis: "Data", cat: true,
+      cats: [["EN", "--ug", "England"], ["SC", "--pgt", "Scotland"], ["WA", "--mres", "Wales"], ["NI", "--pgr", "Northern Ireland"]], desc: "Where the university is.", src: "DfE LEO 2022-23" },
+  ];
+  const FAM_VARS = ["--fam1", "--fam2", "--fam3", "--fam4", "--fam5", "--fam6", "--fam7", "--fam8"];
+  const famNames = Object.keys(AN.families);
+  DIMS.find(d => d.key === "family").cats = famNames.map((f, i) => [f, FAM_VARS[i % FAM_VARS.length], `${f}: ${AN.families[f].desc}`]);
+  // PCA components, labelled automatically from their strongest loadings
+  const PCA = { explained: AN.pca.explained, loadings: AN.pca.loadings, corr: AN.pca.corr, dims: AN.features.map(f => f.key), n: D.universities.length };
+  const PCA_LABEL = Object.fromEntries(AN.features.map(f => [f.key, f.label.toLowerCase().replace(/ \(.*\)$/, "")]));
+  PCA_LABEL.size = "size"; PCA_LABEL.grads = "size";
+  const pcEnds = j => {
+    const L = Object.entries(PCA.loadings[j]).sort((a, b) => b[1] - a[1]);
+    const pos = L.filter(e => e[1] > 0.2).slice(0, 3).map(e => PCA_LABEL[e[0]]), neg = L.filter(e => e[1] < -0.2).reverse().slice(0, 3).map(e => PCA_LABEL[e[0]]);
+    return [neg, pos];
+  };
+  const PC_DIMS = [0, 1, 2].map(j => {
+    const [neg, pos] = pcEnds(j), pctv = Math.round(PCA.explained[j] * 100);
+    return { key: `pc${j + 1}`, label: `PCA ${j + 1}`, long: `PCA component ${j + 1} (${pctv}% of variance)`, basis: "Analysis", pc: j,
+      fmt: v => (v > 0 ? "+" : "") + v.toFixed(2), tick: v => v.toFixed(0), ends: [neg.slice(0, 2).join(", "), pos.slice(0, 2).join(", ")],
+      desc: `Principal component ${j + 1} explains ${pctv}% of the variation across the 20 standardised measures. High scores mean more ${pos.join(", ")}${neg.length ? `; low scores mean more ${neg.join(", ")}` : ""}.`,
+      src: "PCA of 20 standardised measures (see the PCA section)" };
+  });
+  DIMS.splice(DIMS.findIndex(d => d.key === "umap1"), 0, ...PC_DIMS);
+  const DIM = Object.fromEntries(DIMS.map(d => [d.key, d]));
+  const NUM = DIMS.filter(d => !d.cat);
+  const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross, d3.symbolStar, d3.symbolWye, d3.symbolCircle];
+  const SHAPE_SIZE = [72, 60, 70, 70, 64, 64, 64, 72];
+  const NATION_KEY = { England: "EN", Scotland: "SC", Wales: "WA", "Northern Ireland": "NI" };
+  const LEVEL_NAME = { EN: "England", SC: "Scotland", WA: "Wales", NI: "Northern Ireland" };
+  const LEVEL_SHORT = LEVEL_NAME;
+  const LEVELS = Object.keys(LEVEL_NAME).filter(k2 => D.universities.some(u => NATION_KEY[u.dims.nation] === k2));
+
+  const P = D.universities.map((u, i) => Object.assign({}, u, { i, ox: 0, oy: 0, title: u.name, level: NATION_KEY[u.dims.nation] }));
+  P.forEach(p => {
+    p.dims.level = p.level; p.dims.field = p.dims.russell;
+    p.hay = (p.name + " " + p.short + " " + (p.wiki || "") + " " + (p.region || "") + " " + p.dims.nation + " " + p.dims.russell + " " + p.dims.family).toLowerCase();
+  });
+  const BY_ID = new Map(); P.forEach(p => BY_ID.set(p.id, p));
+  const val = (p, key) => p.dims[key];
+  // stable domains and percentiles over all universities
+  const SORTED = {};
+  NUM.forEach(d => {
+    const vs = P.map(p => val(p, d.key)).filter(v => v != null && (!d.log || v > 0)).sort((a, b) => a - b);
+    SORTED[d.key] = vs;
+    let lo = vs[0], hi = vs[vs.length - 1];
+    if (d.log) { d.domain = [lo / Math.pow(hi / lo, 0.04), hi * Math.pow(hi / lo, 0.04)]; }
+    else { const pad = (hi - lo) * 0.04 || 1; d.domain = [lo - pad, hi + pad]; }
+    d.median = d3.median(vs);
+  });
+  // a value that is missing for a university is drawn at the median, and flagged in its card
+  P.forEach(p => { p.missing = new Set(); NUM.forEach(d => { const v = p.dims[d.key]; if (v == null || (d.log && v <= 0)) { p.missing.add(d.key); p.dims[d.key] = d.median; } }); });
+  const pctRank = (key, v) => { const a = SORTED[key]; let lo = 0, hi = a.length; while (lo < hi) { const m = (lo + hi) >> 1; if (a[m] < v) lo = m + 1; else hi = m; } return lo / (a.length - 1 || 1); };
+
+  // ------------------------------------------------------------------ colour
+  let cssCache = {};
+  const css = name => cssCache[name] || (cssCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim());
+  const dark = () => css("--bg").toLowerCase() === "#161615";
+  const span = (lo, hi, dlo, dhi) => t => dark() ? dlo + t * (dhi - dlo) : lo + t * (hi - lo);
+  const PALETTES = {
+    viridis: { name: "Viridis", f: t => d3.interpolateViridis(span(0.04, 0.9, 0.2, 1)(t)) },
+    cividis: { name: "Cividis (colour-blind safe)", f: t => d3.interpolateCividis(span(0.05, 0.95, 0.22, 1)(t)) },
+    plasma: { name: "Plasma", f: t => d3.interpolatePlasma(span(0.05, 0.9, 0.22, 0.98)(t)) },
+    reds: { name: "Reds", f: t => d3.interpolateReds(span(0.28, 0.98, 0.25, 0.8)(t)) },
+    diverging: { name: "Blue–grey–red (around the median)", div: true },
+  };
+
+  const state = {
+    view: "map", x: "ai", y: "fame", z: null, c: "field", pal: "viridis",
+    levels: new Set(LEVELS), field: "all", q: "", hl: null, lengths: false,
+    pinned: null, hover: null, sort: { k: "ai", dir: -1 },
+  };
+
+  function colourOf(p) {
+    if (!state.c) return FK.mono() ? css("--ink") : css("--single");
+    const d = DIM[state.c], v = val(p, state.c);
+    if (d.cat) { if (FK.mono()) return css("--ink"); const c = d.cats.find(c => c[0] === v); return c ? css(c[1]) : css("--single"); }
+    const t = numT(d, v);
+    if (FK.mono()) return d3.interpolateGreys(0.25 + t * 0.7);
+    if (PALETTES[state.pal].div) {
+      const m = numT(d, d.median);
+      return t < m ? d3.interpolateRgb(css("--div-lo"), css("--div-mid"))(t / (m || 1)) : d3.interpolateRgb(css("--div-mid"), css("--div-hi"))((t - m) / ((1 - m) || 1));
+    }
+    return PALETTES[state.pal].f(t);
+  }
+  function numT(d, v) {
+    const [a, b] = d.domain;
+    const t = d.log ? (Math.log(v) - Math.log(a)) / (Math.log(b) - Math.log(a)) : (v - a) / (b - a);
+    return Math.max(0, Math.min(1, t));
+  }
+  const LEVEL_SHAPE = { EN: 0, SC: 1, WA: 3, NI: 2 };  // circle, square, diamond, triangle
+  const catShape = (d, cat, i) => d.key === "level" ? LEVEL_SHAPE[cat] : i;
+  function shapeIndex(p) {
+    if (state.c && DIM[state.c].cat) { const d = DIM[state.c]; return catShape(d, val(p, state.c), Math.max(0, d.cats.findIndex(c => c[0] === val(p, state.c)))); }
+    return LEVEL_SHAPE[p.level];
+  }
+
+  // ------------------------------------------------------------------ controls
+  const selX = document.getElementById("selX"), selY = document.getElementById("selY"), selZ = document.getElementById("selZ");
+  const selC = document.getElementById("selC"), selP = document.getElementById("selP");
+  const opt = (v, t) => `<option value="${v}">${esc(t)}</option>`;
+  const dimOpts = DIMS.map(d => opt(d.key, d.label + (d.cat ? " (category)" : ""))).join("");
+  selX.innerHTML = dimOpts;
+  selY.innerHTML = opt("", "None: 1D distribution") + dimOpts;
+  selZ.innerHTML = opt("", "None: 2D") + dimOpts;
+  selC.innerHTML = opt("", "None") + dimOpts;
+  selP.innerHTML = Object.entries(PALETTES).map(([k2, p]) => opt(k2, p.name)).join("");
+  selX.onchange = () => { state.x = selX.value; normalise(); refresh(true); };
+  selY.onchange = () => { state.y = selY.value || null; if (!state.y) state.z = null; normalise(); refresh(true); };
+  selZ.onchange = () => { state.z = selZ.value || null; normalise(); refresh(true); };
+  selC.onchange = () => { state.c = selC.value || null; state.hl = null; refresh(false); };
+  selP.onchange = () => { state.pal = selP.value; refresh(false); };
+  document.getElementById("swap").onclick = () => { if (!state.y) return; [state.x, state.y] = [state.y, state.x]; refresh(true); };
+  function normalise() {
+    if (!state.y && state.z) { state.y = state.z; state.z = null; }
+    if (state.y === state.x) state.y = DIMS.find(d => d.key !== state.x && !d.cat).key;
+    if (state.z && (state.z === state.x || state.z === state.y)) state.z = null;
+  }
+  function syncControls() {
+    selX.value = state.x; selY.value = state.y || ""; selZ.value = state.z || ""; selC.value = state.c || ""; selP.value = state.pal;
+    selZ.disabled = !state.y || state.view === "tree";
+    selX.disabled = selY.disabled = state.view === "tree";
+    selP.disabled = !state.c || DIM[state.c].cat;
+    document.getElementById("swap").disabled = !state.y || state.view === "tree";
+    document.querySelectorAll(".viewtabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.view === state.view));
+    document.getElementById("treeOpts").hidden = state.view !== "tree";
+  }
+
+  const chipsEl = document.getElementById("levelChips");
+  const symIcon = (idx, colour) => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(SHAPES[idx], 46)()}" fill="${colour}"/></svg>`;
+  LEVELS.forEach(lv => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.type = "button"; b.dataset.k = lv; b.setAttribute("aria-pressed", "true");
+    b.innerHTML = `${symIcon(LEVEL_SHAPE[lv], `var(--${({ EN: "ug", SC: "pgt", WA: "mres", NI: "pgr" })[lv]})`)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
+    b.onclick = () => {
+      if (state.levels.has(lv) && state.levels.size === 1) LEVELS.forEach(x => state.levels.add(x));
+      else if (state.levels.has(lv)) state.levels.delete(lv); else state.levels.add(lv);
+      chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", state.levels.has(c.dataset.k)));
+      refresh(true);
+    };
+    chipsEl.appendChild(b);
+  });
+  const fieldEl = document.getElementById("field");
+  fieldEl.innerHTML = opt("all", "All universities") + DIM.field.cats.map(c => opt(c[0], c[0])).join("");
+  fieldEl.onchange = () => { state.field = fieldEl.value; refresh(true); };
+  const searchEl = document.getElementById("search");
+  searchEl.oninput = () => { state.q = searchEl.value.trim().toLowerCase(); refresh(false); };
+  searchEl.onkeydown = e => { if (e.key === "Enter") { const m = visible().filter(matches); if (m.length) pin(m[0], true); } };
+  document.querySelectorAll(".viewtabs button").forEach(b => b.onclick = () => { state.view = b.dataset.view; refresh(true); });
+  document.getElementById("treeLengths").onchange = e => { state.lengths = e.target.checked; refresh(true); };
+
+  const inFilter = p => state.levels.has(p.level) && (state.field === "all" || p.dims.field === state.field);
+  const visible = () => P.filter(inFilter);
+  const matches = p => !state.q || state.q.split(/\s+/).every(t => p.hay.includes(t));
+  const emphasised = p => matches(p) && (!state.hl || val(p, state.c) === state.hl);
+
+  const PRESETS = [
+    ["The original: AI exposure × fame", { view: "map", x: "ai", y: "fame", z: null, c: "field" }],
+    ["AI exposure × pay after 5 years", { view: "map", x: "ai", y: "pay5", z: null, c: "field" }],
+    ["UMAP map", { view: "map", x: "umap1", y: "umap2", z: null, c: "family" }],
+    ["Bonsai tree", { view: "tree", c: "family" }],
+    ["PCA biplot", { view: "map", x: "pc1", y: "pc2", z: null, c: "family" }],
+    ["Entry grades × pay premium", { view: "map", x: "entry", y: "premium", z: null, c: "ai", pal: "viridis" }],
+    ["Widening participation × pay", { view: "map", x: "polar4_q1", y: "pay5", z: null, c: "field" }],
+    ["Research power × satisfaction", { view: "map", x: "research_power", y: "nss", z: null, c: "field" }],
+    ["Hands-on work × AI exposure", { view: "map", x: "physical", y: "ai", z: null, c: "health", pal: "cividis" }],
+    ["AI exposure by Bonsai family", { view: "map", x: "family", y: "ai", z: null, c: "field" }],
+    ["AI exposure distribution", { view: "map", x: "ai", y: null, z: null, c: "field" }],
+    ["3D: AI × fame × pay", { view: "map", x: "ai", y: "fame", z: "pay5", c: "field" }],
+    ["3D: UMAP", { view: "map", x: "umap3d1", y: "umap3d2", z: "umap3d3", c: "family" }],
+    ["3D: PCA 1 × 2 × 3", { view: "map", x: "pc1", y: "pc2", z: "pc3", c: "ai", pal: "viridis" }],
+  ];
+  const presetsEl = document.getElementById("presets");
+  PRESETS.forEach(([name, cfg]) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = name;
+    b.onclick = () => { Object.assign(state, { pal: state.pal }, cfg); state.hl = null; refresh(true); };
+    presetsEl.appendChild(b);
+  });
+
+  // ------------------------------------------------------------------ stage
+  const stage = document.getElementById("stage");
+  const svg = d3.select("#svg");
+  const cv = document.getElementById("cv");
+  const cardEl = document.getElementById("card");
+  const hintEl = document.getElementById("hint");
+  let W = 0, H = 0, markScale = 1, mode = "2d";
+  const modeOf = () => state.view === "tree" ? "tree" : state.z ? "3d" : state.y ? "2d" : "1d";
+
+  // ---------- 1D / 2D (SVG)
+  const gGrid = svg.append("g"), gAx = svg.append("g"), gMed = svg.append("g"), gPts = svg.append("g"),
+        gTop = svg.append("g").style("pointer-events", "none"),
+        gLab = svg.append("g").style("pointer-events", "none"), gFocus = svg.append("g").style("pointer-events", "none");
+  const clipRect = svg.append("defs").append("clipPath").attr("id", "clip").append("rect");
+  [gGrid, gMed, gPts, gTop, gLab].forEach(g => g.attr("clip-path", "url(#clip)"));
+  let M = {}, sx = null, sy = null, T = d3.zoomIdentity, delaunay = null, visCache = [];
+
+  function axisScale(d, range) {
+    if (d.cat) {
+      const cats = d.cats.map(c => c[0]);
+      const s = d3.scalePoint().domain(cats).range(range).padding(0.5);
+      s.bandW = Math.abs(range[1] - range[0]) / cats.length;
+      return s;
+    }
+    return (d.log ? d3.scaleLog() : d3.scaleLinear()).domain(d.domain).range(range);
+  }
+  const zoomable = d => d && !d.cat;
+  const zoom = d3.zoom().scaleExtent([1, 14])
+    .filter(ev => {
+      if (ev.type === "wheel") return ev.ctrlKey || ev.metaKey;
+      if (ev.type.startsWith("touch")) return ev.touches && ev.touches.length > 1;
+      return !ev.button;
+    })
+    .on("zoom", ev => { T = ev.transform; draw2d(); });
+  svg.call(zoom);
+  let hintTimer = 0;
+  function hint(msg) { hintEl.textContent = msg; hintEl.classList.add("on"); clearTimeout(hintTimer); hintTimer = setTimeout(() => hintEl.classList.remove("on"), 1200); }
+  svg.on("wheel.hint", ev => { if (!(ev.ctrlKey || ev.metaKey)) hint("Hold ⌘ or Ctrl and scroll to zoom"); });
+
+  function layout2d() {
+    const narrow = W < 640;
+    const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
+    const ts = Math.max(1, ST().textScale);
+    M = narrow ? { t: 36 * ts, r: 10, b: 54 * ts, l: dy ? 50 * ts : 10 } : { t: 40 * ts, r: 20, b: 58 * ts, l: dy ? 70 * ts : 20 };
+    sx = axisScale(dx, [M.l, W - M.r]);
+    sy = dy ? axisScale(dy, [H - M.b, M.t]) : null;
+    clipRect.attr("x", M.l - 6).attr("y", M.t - 6).attr("width", W - M.l - M.r + 12).attr("height", H - M.t - M.b + 12);
+    zoom.extent([[0, 0], [W, H]]).translateExtent([[0, 0], [W, H]]);
+    T = d3.zoomIdentity; svg.property("__zoom", d3.zoomIdentity);
+    swarm();
+  }
+  const zsx = () => zoomable(DIM[state.x]) ? T.rescaleX(sx) : sx;
+  const zsy = () => sy && zoomable(DIM[state.y]) ? T.rescaleY(sy) : sy;
+  const posX = (s, p) => s(val(p, state.x));
+  const posY = (s, p) => s ? s(val(p, state.y)) : (M.t + H - M.b) / 2;
+
+  // Force layout: strong pull along numeric axes, weak along category/1D axes, collision everywhere.
+  function swarm() {
+    const vis = visible();
+    P.forEach(p => { p.ox = 0; p.oy = 0; });
+    const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
+    const r = 5.2 * Math.sqrt(markScale) * ST().markScale;
+    const nodes = vis.map(p => {
+      const tx = posX(sx, p), ty = posY(sy, p);
+      return { p, tx, ty, x: tx + ((p.i * 0.618) % 1 - .5) * 2, y: ty + ((p.i * 0.382) % 1 - .5) * 2 };
+    });
+    const strongX = !dx.cat, strongY = dy ? !dy.cat : false;
+    const sim = d3.forceSimulation(nodes)
+      .force("x", d3.forceX(n => n.tx).strength(strongX ? 0.5 : 0.04))
+      .force("y", d3.forceY(n => n.ty).strength(strongY ? 0.5 : (dy ? 0.04 : 0.02)))
+      .force("c", d3.forceCollide(r).iterations(2)).stop();
+    const bx = dx.cat ? sx.bandW * 0.44 : Infinity, by = dy && dy.cat ? sy.bandW * 0.44 : (dy ? Infinity : (H - M.t - M.b) / 2 - 6);
+    for (let i = 0; i < 220; i++) {
+      sim.tick();
+      for (const n of nodes) {
+        if (n.x < n.tx - bx) n.x = n.tx - bx; else if (n.x > n.tx + bx) n.x = n.tx + bx;
+        if (n.y < n.ty - by) n.y = n.ty - by; else if (n.y > n.ty + by) n.y = n.ty + by;
+      }
+    }
+    nodes.forEach(n => { n.p.ox = n.x - n.tx; n.p.oy = n.y - n.ty; });
+  }
+
+  const shapePath = (p, s = 1) => d3.symbol(SHAPES[shapeIndex(p)], SHAPE_SIZE[shapeIndex(p)] * markScale * s * ST().markScale * ST().markScale)();
+
+  function draw2d() {
+    const X = zsx(), Y = zsy();
+    const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
+    const narrow = W < 640;
+    // grid + axes
+    gGrid.selectAll("*").remove(); gAx.selectAll("*").remove(); gMed.selectAll("*").remove(); gTop.selectAll("*").remove();
+    const xt = dx.cat ? dx.cats.map(c => c[0]) : (dx.log ? logTicks(X, narrow ? 4 : 7) : X.ticks(narrow ? 5 : 9));
+    xt.forEach(v => {
+      const px = X(v);
+      if (px < M.l - 1 || px > W - M.r + 1) return;
+      gGrid.append("line").attr("x1", px).attr("x2", px).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--grid)");
+      gAx.append("text").attr("x", px).attr("y", H - M.b + 18).attr("text-anchor", "middle").attr("font-size", fsz(11)).attr("fill", "var(--ink-3)")
+        .text(dx.cat ? catLabel(dx, v, narrow) : dx.tick(v));
+    });
+    gAx.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", H - M.b).attr("y2", H - M.b).attr("stroke", "var(--ink)");
+    gAx.append("text").attr("x", W - M.r).attr("y", H - M.b + 40).attr("text-anchor", "end").attr("font-size", fsz(narrow ? 13 : 15)).attr("font-weight", 700).attr("fill", "var(--ink)").text(dx.long + " →");
+    if (dy) {
+      const yt = dy.cat ? dy.cats.map(c => c[0]) : (dy.log ? logTicks(Y, narrow ? 5 : 8) : Y.ticks(narrow ? 5 : 8));
+      yt.forEach(v => {
+        const py = Y(v);
+        if (py < M.t - 1 || py > H - M.b + 1) return;
+        gGrid.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", py).attr("y2", py).attr("stroke", "var(--grid)");
+        gAx.append("text").attr("x", M.l - 8).attr("y", py + 4).attr("text-anchor", "end").attr("font-size", fsz(11)).attr("fill", "var(--ink-3)")
+          .text(dy.cat ? catLabel(dy, v, true) : dy.tick(v));
+      });
+      gAx.append("line").attr("x1", M.l).attr("x2", M.l).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--ink)");
+      gAx.append("text").attr("x", M.l).attr("y", M.t - 16).attr("font-size", fsz(narrow ? 13 : 15)).attr("font-weight", 700).attr("fill", "var(--ink)").text("↑ " + dy.long);
+    }
+    // PCA axes: say what each end of the component means
+    if (dx.ends) {
+      gAx.append("text").attr("x", M.l).attr("y", H - M.b + 34).attr("font-size", fsz(11)).attr("fill", "var(--ink-2)").text("← more " + dx.ends[0]);
+      gAx.append("text").attr("x", W - M.r).attr("y", H - M.b + 34).attr("text-anchor", "end").attr("font-size", fsz(11)).attr("fill", "var(--ink-2)").text("more " + dx.ends[1] + " →");
+      gAx.selectAll("text").filter(function () { return this.textContent === dx.long + " →"; }).attr("x", (M.l + W - M.r) / 2).attr("y", H - M.b + 52).attr("text-anchor", "middle").attr("font-size", fsz(narrow ? 12 : 13));
+    }
+    if (dy && dy.ends) {
+      gMed.append("text").attr("x", M.l + 6).attr("y", M.t + 12).attr("font-size", fsz(11)).attr("fill", "var(--ink-2)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text("↑ more " + dy.ends[1]);
+      gMed.append("text").attr("x", M.l + 6).attr("y", H - M.b - 8).attr("font-size", fsz(11)).attr("fill", "var(--ink-2)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text("↓ more " + dy.ends[0]);
+    }
+    // biplot: when both axes are PCA components, draw each dimension's loading as an arrow from the origin
+    if (dx.pc != null && dy && dy.pc != null) {
+      const ox = X(0), oy = Y(0);
+      const Lx = PCA.loadings[dx.pc], Ly = PCA.loadings[dy.pc];
+      const maxLen = d3.max(PCA.dims, k2 => Math.hypot(Lx[k2], Ly[k2]));
+      const R = 0.4 * Math.min(W - M.l - M.r, H - M.t - M.b) / maxLen;
+      PCA.dims.forEach(k2 => {
+        const ex = ox + Lx[k2] * R, ey = oy - Ly[k2] * R, len = Math.hypot(ex - ox, ey - oy);
+        if (len < 14) return;
+        const ang = Math.atan2(ey - oy, ex - ox), ah = 6;
+        gMed.append("line").attr("x1", ox).attr("y1", oy).attr("x2", ex).attr("y2", ey).attr("stroke", "var(--ink-2)").attr("stroke-width", 1.4).attr("opacity", 0.75);
+        gMed.append("path").attr("d", `M${ex},${ey} L${ex - ah * Math.cos(ang - 0.45)},${ey - ah * Math.sin(ang - 0.45)} L${ex - ah * Math.cos(ang + 0.45)},${ey - ah * Math.sin(ang + 0.45)} Z`).attr("fill", "var(--ink-2)").attr("opacity", 0.75);
+        gTop.append("text").attr("x", ex + Math.cos(ang) * 6).attr("y", ey + Math.sin(ang) * 6 + 4).attr("text-anchor", Math.cos(ang) > 0.3 ? "start" : Math.cos(ang) < -0.3 ? "end" : "middle")
+          .attr("font-size", fsz(11)).attr("font-weight", 600).attr("fill", "var(--ink)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text(PCA_LABEL[k2]);
+      });
+    }
+    gGrid.attr("display", ST().grid ? null : "none");
+    const vis = visible();
+    if (ST().guides) {
+    // medians of all universities as quiet reference lines
+    if (!dx.cat) { const m = X(dx.median); if (m > M.l && m < W - M.r) gMed.append("line").attr("x1", m).attr("x2", m).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--grid-2)").attr("stroke-dasharray", "4 4"); }
+    if (dy && !dy.cat) { const m = Y(dy.median); if (m > M.t && m < H - M.b) gMed.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", m).attr("y2", m).attr("stroke", "var(--grid-2)").attr("stroke-dasharray", "4 4"); }
+    // the original chart's quadrant labels, for any pair of measures that name their ends
+    if (dy && dx.lo && dy.lo && !dx.cat && !dy.cat && W >= 640) {
+      const f = fsz(11), q = (x, y, a, t) => gMed.append("text").attr("x", x).attr("y", y).attr("text-anchor", a).attr("font-size", f).attr("font-style", "italic").attr("fill", "var(--ink-3)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text(t);
+      const cap = t => t[0].toUpperCase() + t.slice(1);
+      q(M.l + 8, M.t + 14, "start", `${cap(dy.hi)}, ${dx.lo}`);
+      q(W - M.r - 8, M.t + 14, "end", `${cap(dy.hi)}, ${dx.hi}`);
+      q(M.l + 8, H - M.b - 8, "start", `${cap(dy.lo)}, ${dx.lo}`);
+      q(W - M.r - 8, H - M.b - 8, "end", `${cap(dy.lo)}, ${dx.hi}`);
+    }
+    // per-category medians when one axis is a category and the other numeric
+    if (dx.cat && dy && !dy.cat) groupMedians(vis, dx, dy, X, Y, "x");
+    if (dy && dy.cat && !dx.cat) groupMedians(vis, dy, dx, Y, X, "y");
+    if (!dy && !dx.cat) { // 1D: quartile band
+      const vs = vis.map(p => val(p, state.x)).sort((a, b) => a - b);
+      if (vs.length > 3) {
+        const q1 = X(d3.quantile(vs, .25)), q3 = X(d3.quantile(vs, .75)), md = X(d3.quantile(vs, .5));
+        const cy = (M.t + H - M.b) / 2;
+        gMed.append("rect").attr("x", q1).attr("width", Math.max(0, q3 - q1)).attr("y", M.t + 6).attr("height", H - M.t - M.b - 12).attr("fill", "var(--grid)").attr("rx", 6);
+        gMed.append("line").attr("x1", md).attr("x2", md).attr("y1", M.t + 6).attr("y2", H - M.b - 6).attr("stroke", "var(--ink-3)").attr("stroke-dasharray", "3 3");
+        gMed.append("text").attr("x", md + 5).attr("y", M.t + 18).attr("font-size", fsz(11)).attr("fill", "var(--ink-3)").text("median " + dx.fmt(d3.quantile(vs, .5)) + " · shaded: middle half");
+      }
+    }
+    }
+    // marks
+    vis.forEach(p => { p.sx = posX(X, p) + p.ox; p.sy = posY(Y, p) + p.oy; });
+    gPts.selectAll("path.pt").data(vis, d => d.id).join(enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)").attr("stroke-width", 1.5))
+      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d)).attr("fill-opacity", ST().markOpacity).attr("stroke-width", ST().outline ? 1.5 : 0)
+      .attr("transform", d => `translate(${d.sx},${d.sy})`)
+      .attr("opacity", d => emphasised(d) ? 1 : 0.13);
+    visCache = vis;
+    delaunay = d3.Delaunay.from(vis, d => d.sx, d => d.sy);
+    drawFocus2d();
+    scheduleLabels();
+  }
+  function catLabel(d, v, short) { const c = d.cats.find(c => c[0] === v); return d.key === "level" ? (short ? LEVEL_SHORT[v] : c[2]) : v; }
+  function logTicks(s, n) {
+    const [a, b] = s.domain(); const cands = [1, 2, 3, 5, 7.5].flatMap(m => [1, 10, 100, 1e3, 1e4, 1e5, 1e6].map(e => m * e)).sort((x, y) => x - y)
+      .concat([30000, 35000, 40000, 45000, 50000, 55000, 60000, 65000, 70000, 80000, 90000, 110000, 120000, 150000, 25000, 15000, 20, 30, 40, 50, 60, 80, 150, 200, 250, 300, 400])
+      .filter((v, i, arr) => v >= a && v <= b && arr.indexOf(v) === i).sort((x, y) => x - y);
+    const out = []; let last = -Infinity; const minGap = Math.abs(s.range()[1] - s.range()[0]) / (n + 1);
+    for (const v of cands) { const px = s(v); if (Math.abs(px - last) >= minGap) { out.push(v); last = px; } }
+    return out;
+  }
+  function groupMedians(vis, cd, nd, CS, NS, catAxis) {
+    for (const [cat] of cd.cats) {
+      const vs = vis.filter(p => val(p, cd.key) === cat).map(p => val(p, nd.key)).sort((a, b) => a - b);
+      if (!vs.length) continue;
+      const c = CS(cat), w = CS.bandW * 0.46, m = NS(d3.quantile(vs, .5)), q1 = NS(d3.quantile(vs, .25)), q3 = NS(d3.quantile(vs, .75));
+      if (catAxis === "x") {
+        gMed.append("rect").attr("x", c - w).attr("width", 2 * w).attr("y", Math.min(q1, q3)).attr("height", Math.abs(q3 - q1)).attr("fill", "var(--grid)").attr("rx", 4);
+        gMed.append("line").attr("x1", c - w).attr("x2", c + w).attr("y1", m).attr("y2", m).attr("stroke", "var(--ink-2)").attr("stroke-width", 1.5);
+        gMed.append("text").attr("x", c + w).attr("y", m - 4).attr("text-anchor", "end").attr("font-size", fsz(10.5)).attr("fill", "var(--ink-3)").text("median " + nd.fmt(d3.quantile(vs, .5)) + " · n=" + vs.length);
+      } else {
+        gMed.append("rect").attr("y", c - w).attr("height", 2 * w).attr("x", Math.min(q1, q3)).attr("width", Math.abs(q3 - q1)).attr("fill", "var(--grid)").attr("rx", 4);
+        gMed.append("line").attr("y1", c - w).attr("y2", c + w).attr("x1", m).attr("x2", m).attr("stroke", "var(--ink-2)").attr("stroke-width", 1.5);
+        gMed.append("text").attr("x", m + 4).attr("y", c - w + 11).attr("font-size", fsz(10.5)).attr("fill", "var(--ink-3)").text("median " + nd.fmt(d3.quantile(vs, .5)) + " · n=" + vs.length);
+      }
+    }
+  }
+
+  // labels: greedy, collision-aware
+  const ctx2 = document.createElement("canvas").getContext("2d");
+  const textW = (s, f) => { ctx2.font = f; return ctx2.measureText(s).width; };
+  let labRAF = 0;
+  const scheduleLabels = () => { cancelAnimationFrame(labRAF); labRAF = requestAnimationFrame(placeLabels); };
+  const shorten = (s, n) => s.length <= n ? s : s.slice(0, n - 1).replace(/[ ,(:–-]+\S*$/, "") + "…";
+  function placeLabels() {
+    if (mode === "3d") { gLab.selectAll("*").remove(); return; }
+    const L = { l: M.l + 2, r: W - M.r - 2, t: M.t + 2, b: H - M.b - 2 };
+    const shown = visCache.filter(p => p.sx >= L.l && p.sx <= L.r && p.sy >= L.t && p.sy <= L.b);
+    const blockers = (state.q || state.hl) ? shown.filter(emphasised) : shown;
+    const boxes = [];
+    gMed.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x, y: b.y, w: b.width, h: b.height }); });
+    gTop.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x - 2, y: b.y - 1, w: b.width + 4, h: b.height + 2 }); });
+    const hit = b => boxes.some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
+    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
+    const LS = fsz(11);
+    const font = `500 ${LS}px ${FK.chartFont()}`;
+    const focus = new Set([state.pinned && state.pinned.id, state.hover && state.hover.id].filter(Boolean));
+    const maxC = ST().fullNames ? 200 : T.k >= 2.5 ? 60 : (W < 640 ? 20 : 28);
+    const density = ST().labels; let placed = 0;
+    const R2 = 30 * 30;
+    shown.forEach(p => { let n = 0; for (const o of shown) { const a = o.sx - p.sx, b = o.sy - p.sy; if (a * a + b * b < R2) n++; } p.crowd = n; });
+    const order = shown.filter(p => focus.has(p.id) || emphasised(p))
+      .sort((a, b) => (focus.has(b.id) - focus.has(a.id)) || (a.crowd - b.crowd) || (a.level < b.level ? -1 : 1));
+    const out = [];
+    for (const p of order) {
+      if (!focus.has(p.id) && !state.q && !state.hl && (density === "none" || (density === "few" && placed >= 12))) continue;
+      const text = focus.has(p.id) || ST().fullNames ? p.title : p.short;
+      const w = textW(text, font), h = LS + 2;
+      const cands = [[p.sx + 8, p.sy - h / 2, "start"], [p.sx - 8 - w, p.sy - h / 2, "end"], [p.sx - w / 2, p.sy - 8 - h, "middle"], [p.sx - w / 2, p.sy + 7, "middle"]];
+      for (const [x, y, a] of cands) {
+        const b = { x, y, w, h };
+        if (x < L.l || x + w > L.r || y < L.t || y + h > L.b || hit(b) || (!focus.has(p.id) && density !== "many" && ptHit(b, p))) continue;
+        boxes.push(b); placed++;
+        out.push({ id: p.id, text, a, tx: a === "start" ? x : a === "end" ? x + w : x + w / 2, ty: y + h - 3, f: focus.has(p.id) });
+        break;
+      }
+    }
+    gLab.selectAll("text").data(out, d => d.id).join("text")
+      .attr("x", d => d.tx).attr("y", d => d.ty).attr("text-anchor", d => d.a).text(d => d.text)
+      .attr("font-size", LS).attr("font-weight", 500).attr("fill", d => d.f ? "var(--ink)" : "var(--ink-2)")
+      .attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).attr("stroke-linejoin", "round");
+  }
+
+  function drawFocus2d() {
+    const items = [state.pinned, state.hover].filter((p, i, a) => p && a.indexOf(p) === i && inFilter(p));
+    gFocus.selectAll("g").data(mode === "3d" ? [] : items, d => d.id).join(enter => {
+      const g = enter.append("g");
+      g.append("circle").attr("r", 11).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
+      g.append("path").attr("stroke", "var(--surface)").attr("stroke-width", 2);
+      return g;
+    }).attr("transform", d => `translate(${d.sx},${d.sy})`)
+      .select("path").attr("d", d => shapePath(d, 1.7)).attr("fill", d => colourOf(d));
+  }
+
+  // ---------- 3D (canvas)
+  const ctx = cv.getContext("2d");
+  const view = { yaw: -0.65, pitch: 0.38, zoom: 1, spin: false, drops: true };
+  let proj = [], raf3 = 0;
+  const DIST = 4.2;
+  function norm3(p, key) {
+    const d = DIM[key];
+    if (d.cat) {
+      const n = d.cats.length, i = d.cats.findIndex(c => c[0] === val(p, key));
+      const jit = ((p.i * (key === state.x ? 0.618 : key === state.y ? 0.382 : 0.271)) % 1 - .5) * (1.25 / n);
+      return -1 + (2 * i + 1) / n + jit;
+    }
+    return numT(d, val(p, key)) * 2 - 1;
+  }
+  function project(x, y, z) {
+    const cy = Math.cos(view.yaw), sy_ = Math.sin(view.yaw), cp = Math.cos(view.pitch), sp = Math.sin(view.pitch);
+    const X1 = x * cy - z * sy_, Z1 = x * sy_ + z * cy;
+    const Y2 = y * cp - Z1 * sp, Z2 = y * sp + Z1 * cp;
+    const s = DIST / (DIST - Z2);
+    const R = Math.min(W * 0.9, H) * (W < 640 ? 0.32 : 0.26) * view.zoom;
+    return { x: W / 2 + X1 * s * R, y: H / 2 - 14 - Y2 * s * R, z: Z2, s };
+  }
+  function ticks3(key) {
+    const d = DIM[key];
+    if (d.cat) return d.cats.map((c, i) => ({ t: -1 + (2 * i + 1) / d.cats.length, label: key === "level" ? LEVEL_SHORT[c[0]] : c[0] }));
+    const s = (d.log ? d3.scaleLog() : d3.scaleLinear()).domain(d.domain);
+    const vs = d.log ? logTicks(s.range([0, 260]), 4) : s.ticks(5);
+    return vs.map(v => ({ t: numT(d, v) * 2 - 1, label: d.tick(v) }));
+  }
+  // The 3D scene is drawn through a small "pen" so the same code can paint the canvas or write an SVG for export.
+  function canvasPen() {
+    const dpr = window.devicePixelRatio || 1;
+    if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    return {
+      line(x1, y1, x2, y2, col, w = 1, a = 1) { ctx.globalAlpha = a; ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.globalAlpha = 1; },
+      text(x, y, str, o) {
+        ctx.font = `${o.weight || 400} ${o.size}px ${FK.chartFont()}`; ctx.textAlign = "left";
+        if (o.halo) { ctx.lineWidth = 3; ctx.strokeStyle = o.halo; ctx.lineJoin = "round"; ctx.strokeText(str, x, y); }
+        ctx.fillStyle = o.fill; ctx.fillText(str, x, y);
+      },
+      symbol(x, y, d, o) {
+        ctx.save(); ctx.translate(x, y); const path = new Path2D(d);
+        ctx.globalAlpha = o.alpha * o.fillOpacity; ctx.fillStyle = o.fill; ctx.fill(path);
+        ctx.globalAlpha = o.alpha; if (o.sw) { ctx.lineWidth = o.sw; ctx.strokeStyle = o.stroke; ctx.stroke(path); }
+        ctx.restore(); ctx.globalAlpha = 1;
+      },
+      ring(x, y, r, col, w) { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.strokeStyle = col; ctx.lineWidth = w; ctx.stroke(); },
+    };
+  }
+  function svgPen() {
+    const out = [], fam = FK.chartFont().replace(/"/g, "'"), f = n => n.toFixed(1);
+    const e = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    return {
+      out,
+      line(x1, y1, x2, y2, col, w = 1, a = 1) { out.push(`<line x1="${f(x1)}" y1="${f(y1)}" x2="${f(x2)}" y2="${f(y2)}" stroke="${col}" stroke-width="${w}"${a < 1 ? ` stroke-opacity="${a}"` : ""}/>`); },
+      text(x, y, str, o) { out.push(`<text x="${f(x)}" y="${f(y)}" font-family="${fam}" font-size="${o.size}" font-weight="${o.weight || 400}" fill="${o.fill}"${o.halo ? ` stroke="${o.halo}" stroke-width="3" stroke-linejoin="round" paint-order="stroke"` : ""}>${e(str)}</text>`); },
+      symbol(x, y, d, o) { out.push(`<path transform="translate(${f(x)},${f(y)})" d="${d}" fill="${o.fill}" fill-opacity="${o.fillOpacity}"${o.sw ? ` stroke="${o.stroke}" stroke-width="${o.sw}"` : ""}${o.alpha < 1 ? ` opacity="${o.alpha}"` : ""}/>`); },
+      ring(x, y, r, col, w) { out.push(`<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="none" stroke="${col}" stroke-width="${w}"/>`); },
+    };
+  }
+  function render3d(pen) {
+    const ink = css("--ink"), ink2 = css("--ink-2"), ink3 = css("--ink-3"), surf = css("--surface");
+    const grid = ST().grid ? css("--grid") : null, grid2 = css("--grid-2");
+    const xBack = project(1, 0, 0).z < project(-1, 0, 0).z ? 1 : -1;
+    const zBack = project(0, 0, 1).z < project(0, 0, -1).z ? 1 : -1;
+    const line = (a, b, col, w = 1) => { if (!col) return; const p = project(...a), q = project(...b); pen.line(p.x, p.y, q.x, q.y, col, w); };
+    const tx = ticks3(state.x), ty = ticks3(state.y), tz = ticks3(state.z);
+    tx.forEach(t => { line([t.t, -1, -1], [t.t, -1, 1], grid); line([t.t, -1, zBack], [t.t, 1, zBack], grid); });
+    tz.forEach(t => { line([-1, -1, t.t], [1, -1, t.t], grid); line([xBack, -1, t.t], [xBack, 1, t.t], grid); });
+    ty.forEach(t => { line([-1, t.t, zBack], [1, t.t, zBack], grid); line([xBack, t.t, -1], [xBack, t.t, 1], grid); });
+    const E = [[[-1, -1, -1], [1, -1, -1]], [[-1, -1, 1], [1, -1, 1]], [[-1, -1, -1], [-1, -1, 1]], [[1, -1, -1], [1, -1, 1]],
+               [[xBack, -1, zBack], [xBack, 1, zBack]], [[xBack, 1, -1], [xBack, 1, 1]], [[-1, 1, zBack], [1, 1, zBack]],
+               [[xBack, -1, -zBack], [xBack, 1, -zBack]], [[-xBack, -1, zBack], [-xBack, 1, zBack]]];
+    E.forEach(([a, b]) => line(a, b, grid2, 1));
+    const sm = fsz(11), big = fsz(13);
+    const label = (pt, text, align = "center", col = ink3, size = sm, weight = 400) => {
+      const w = textW(text, `${weight} ${size}px ${FK.chartFont()}`);
+      let x = align === "center" ? pt.x - w / 2 : align === "right" ? pt.x - w : pt.x;
+      x = Math.max(4, Math.min(W - 4 - w, x));  // keep every label inside the frame
+      pen.text(x, pt.y, text, { size, weight, fill: col, halo: surf });
+    };
+    const zFront = -zBack, xFront = -xBack;
+    const off = (p, dx, dy) => ({ x: p.x + dx, y: p.y + dy });
+    tx.forEach(t => label(off(project(t.t, -1, zFront * 1.12), 0, 12), t.label));
+    tz.forEach(t => label(off(project(xFront * 1.12, -1, t.t), 0, 12), t.label));
+    const yAlign = project(xBack, 0, zFront).x < W / 2 ? "right" : "left";
+    ty.forEach(t => { const p = project(xBack, t.t, zFront); label(off(p, yAlign === "right" ? -8 : 8, 4), t.label, yAlign); });
+    label(off(project(0, -1, zFront * 1.38), 0, 16), DIM[state.x].label + " (X)", "center", ink, big, 700);
+    label(off(project(xFront * 1.38, -1, 0), 0, 16), DIM[state.z].label + " (Z)", "center", ink, big, 700);
+    label(off(project(xBack, 1.12, zFront), 0, -6), DIM[state.y].label + " (Y)", "center", ink, big, 700);
+    // points, far to near
+    proj = visible().map(p => {
+      const x = norm3(p, state.x), y = norm3(p, state.y), z = norm3(p, state.z);
+      const q = project(x, y, z);
+      return { p, x, y, z, sx: q.x, sy: q.y, depth: q.z, s: q.s };
+    }).sort((a, b) => a.depth - b.depth);
+    if (view.drops) for (const o of proj) { if (!emphasised(o.p)) continue; const f = project(o.x, -1, o.z); pen.line(o.sx, o.sy, f.x, f.y, colourOf(o.p), 1, 0.28); }
+    const focus = new Set([state.pinned, state.hover].filter(Boolean));
+    for (const o of proj) {
+      const size = SHAPE_SIZE[shapeIndex(o.p)] * markScale * ST().markScale * ST().markScale * o.s * o.s * (focus.has(o.p) ? 1.8 : 1);
+      pen.symbol(o.sx, o.sy, d3.symbol(SHAPES[shapeIndex(o.p)], size)(),
+        { fill: colourOf(o.p), fillOpacity: ST().markOpacity, stroke: surf, sw: ST().outline ? 1.3 : 0, alpha: emphasised(o.p) ? 1 : 0.12 });
+      if (focus.has(o.p)) pen.ring(o.sx, o.sy, 11 * o.s, ink, 1.5);
+    }
+    // labels: focus, search matches, and (depending on the label setting) the nearest marks
+    const dens = ST().labels;
+    let labelled = proj.filter(o => focus.has(o.p) || ((state.q || state.hl) && emphasised(o.p)));
+    if (!state.q && !state.hl && dens !== "none") labelled = labelled.concat(proj.slice(-(dens === "few" ? 5 : dens === "many" ? 40 : 10)));
+    const seen = new Set();
+    for (const o of labelled.slice(-48)) {
+      if (seen.has(o.p)) continue; seen.add(o.p);
+      const t = focus.has(o.p) || ST().fullNames ? o.p.title : o.p.short;
+      pen.text(o.sx + 9, o.sy + 4, t, { size: sm, weight: 500, fill: focus.has(o.p) ? ink : ink2, halo: surf });
+    }
+  }
+  function draw3d() {
+    raf3 = 0;
+    render3d(canvasPen());
+    if (view.spin) { view.yaw += 0.004; req3(); }
+  }
+  function svg3d() { const pen = svgPen(); render3d(pen); return pen.out.join(""); }
+  const req3 = () => { if (!raf3) raf3 = requestAnimationFrame(draw3d); };
+  function nearest3(mx, my) {
+    let best = null, bd = Infinity;
+    for (let i = proj.length - 1; i >= 0; i--) {
+      const o = proj[i]; const d = Math.hypot(o.sx - mx, o.sy - my);
+      if (d < 9 * o.s && d < bd - 2) { best = o.p; bd = d; }
+    }
+    return best;
+  }
+  let drag = null;
+  cv.addEventListener("pointerdown", ev => { drag = { x: ev.clientX, y: ev.clientY, yaw: view.yaw, pitch: view.pitch, moved: false, id: ev.pointerId, ptrs: 1 }; cv.setPointerCapture(ev.pointerId); });
+  cv.addEventListener("pointermove", ev => {
+    const r = cv.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top;
+    if (drag && drag.id === ev.pointerId) {
+      const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+      if (Math.abs(dx) + Math.abs(dy) > 3) { drag.moved = true; cv.classList.add("dragging"); }
+      if (drag.moved) { view.yaw = drag.yaw + dx * 0.008; view.pitch = Math.max(-1.45, Math.min(1.45, drag.pitch + dy * 0.008)); req3(); }
+      return;
+    }
+    if (ev.pointerType === "touch") return;
+    const p = nearest3(mx, my);
+    if (p !== state.hover) { setHover(p); }
+  });
+  cv.addEventListener("pointerup", ev => {
+    cv.classList.remove("dragging");
+    if (drag && !drag.moved) {
+      const r = cv.getBoundingClientRect(); const p = nearest3(ev.clientX - r.left, ev.clientY - r.top);
+      if (p) pin(p); else unpin();
+    }
+    drag = null;
+  });
+  cv.addEventListener("pointerleave", () => { if (!drag) hoverLater(); });
+  cv.addEventListener("wheel", ev => {
+    if (!(ev.ctrlKey || ev.metaKey)) { hint("Hold ⌘ or Ctrl and scroll to zoom"); return; }
+    ev.preventDefault(); view.zoom = Math.max(0.5, Math.min(4, view.zoom * Math.exp(-ev.deltaY * 0.002))); req3();
+  }, { passive: false });
+
+  // ---------- Bonsai tree (SVG, radial)
+  const treeSvg = d3.select("#tree");
+  const tRoot = treeSvg.append("g"), tLinks = tRoot.append("g"), tLeaves = tRoot.append("g"), tLabels = tRoot.append("g").style("pointer-events", "none"), tFocus = tRoot.append("g").style("pointer-events", "none");
+  let TT = d3.zoomIdentity, treeLeaves = [], treeDel = null;
+  const treeZoom = d3.zoom().scaleExtent([0.5, 14])
+    .filter(ev => ev.type === "wheel" ? (ev.ctrlKey || ev.metaKey) : ev.type.startsWith("touch") ? true : !ev.button)
+    .on("zoom", ev => { TT = ev.transform; tRoot.attr("transform", TT); treeIndex(); });
+  treeSvg.call(treeZoom).on("wheel.hint", ev => { if (!(ev.ctrlKey || ev.metaKey)) hint("Hold ⌘ or Ctrl and scroll to zoom"); });
+  const HIER = d3.hierarchy(AN.tree, d => d.children);
+  HIER.eachBefore(n => { n.r = (n.parent ? n.parent.r : 0) + (n.data.len || 0); });
+  d3.cluster().size([2 * Math.PI, 1]).separation(() => 1)(HIER);
+  const MAXR = d3.max(HIER.leaves(), l => l.r);
+  HIER.leaves().forEach(l => { l.p = BY_ID.get(String(l.data.leaf)); });
+  HIER.eachAfter(n => { n.under = n.children ? n.children.flatMap(c => c.under) : (n.p ? [n.p] : []); });
+  function drawTree() {
+    const narrow = W < 640;
+    const R = Math.max(80, Math.min(W, H) / 2 - (narrow ? 64 : 118));
+    const cx = W / 2, cy = H / 2;
+    const rad = n => state.lengths ? (n.r / MAXR) * R : n.y * R;
+    const pt = (a, r) => [cx + r * Math.sin(a), cy - r * Math.cos(a)];
+    const linkPath = l => {
+      const s = l.source, t = l.target, rs = rad(s), rt = rad(t);
+      const [x0, y0] = pt(s.x, rs), [x1, y1] = pt(t.x, rs), [x2, y2] = pt(t.x, rt);
+      return `M${x0},${y0}A${rs},${rs} 0 0 ${t.x > s.x ? 1 : 0} ${x1},${y1}L${x2},${y2}`;
+    };
+    // a branch takes a colour when every (visible) university below it shares the colour category
+    const catColour = n => {
+      if (!state.c || !DIM[state.c].cat || FK.mono()) return css("--ink-3");
+      const u = n.under.filter(inFilter);
+      if (!u.length) return css("--grid-2");
+      const v = val(u[0], state.c);
+      return u.every(p => val(p, state.c) === v) ? colourOf(u[0]) : css("--ink-3");
+    };
+    tLinks.selectAll("path").data(HIER.links()).join("path").attr("d", linkPath).attr("fill", "none")
+      .attr("stroke", l => catColour(l.target)).attr("stroke-width", l => l.target.children ? 1.3 : 1)
+      .attr("opacity", l => l.target.under.some(inFilter) ? 1 : 0.25);
+    treeLeaves = HIER.leaves().filter(l => l.p).map(l => { const [x, y] = pt(l.x, rad(l)); return { l, p: l.p, x, y, a: l.x }; });
+    tLeaves.selectAll("path").data(treeLeaves, d => d.p.id).join("path")
+      .attr("d", d => shapePath(d.p, 0.8)).attr("transform", d => `translate(${d.x},${d.y})`)
+      .attr("fill", d => colourOf(d.p)).attr("fill-opacity", ST().markOpacity).attr("stroke", "var(--surface)").attr("stroke-width", ST().outline ? 1.2 : 0)
+      .attr("opacity", d => inFilter(d.p) && emphasised(d.p) ? 1 : 0.15);
+    const fs = fsz(narrow ? 8.5 : 10), lr = R + 10;
+    const dens = ST().labels;
+    const lab = dens === "none" ? treeLeaves.filter(d => d.p === state.pinned || d.p === state.hover) : treeLeaves;
+    tLabels.selectAll("text").data(lab, d => d.p.id).join("text")
+      .attr("transform", d => { const [x, y] = pt(d.a, (state.lengths ? lr : R + 10)); const deg = d.a * 180 / Math.PI - 90; return `translate(${x},${y}) rotate(${d.a > Math.PI ? deg + 180 : deg})`; })
+      .attr("text-anchor", d => d.a > Math.PI ? "end" : "start").attr("dy", "0.32em").attr("font-size", fs)
+      .attr("fill", d => inFilter(d.p) && emphasised(d.p) ? "var(--ink-2)" : "var(--grid-2)")
+      .text(d => ST().fullNames ? d.p.name : d.p.short);
+    // dotted leaders from each leaf to its label in the phylogram
+    tLabels.selectAll("line").data(state.lengths ? lab : [], d => d.p.id).join("line")
+      .attr("x1", d => d.x).attr("y1", d => d.y).attr("x2", d => pt(d.a, R + 6)[0]).attr("y2", d => pt(d.a, R + 6)[1])
+      .attr("stroke", "var(--grid-2)").attr("stroke-dasharray", "1 2");
+    treeIndex(); drawTreeFocus();
+  }
+  function treeIndex() {
+    treeLeaves.forEach(d => { [d.sx, d.sy] = TT.apply([d.x, d.y]); });
+    treeDel = treeLeaves.length ? d3.Delaunay.from(treeLeaves, d => d.sx, d => d.sy) : null;
+  }
+  function drawTreeFocus() {
+    const items = treeLeaves.filter(d => d.p === state.pinned || d.p === state.hover);
+    tFocus.selectAll("circle").data(items, d => d.p.id).join("circle").attr("cx", d => d.x).attr("cy", d => d.y).attr("r", 9)
+      .attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
+  }
+  function nearestLeaf(mx, my, r = 16) {
+    if (!treeDel) return null;
+    const d = treeLeaves[treeDel.find(mx, my)];
+    return d && Math.hypot(d.sx - mx, d.sy - my) <= r ? d.p : null;
+  }
+  treeSvg.on("pointermove", ev => { if (ev.pointerType === "touch") return; const [mx, my] = d3.pointer(ev); const p = nearestLeaf(mx, my); if (p) setHover(p); else hoverLater(); });
+  treeSvg.on("pointerleave", ev => { if (!cardEl.contains(ev.relatedTarget)) hoverLater(); });
+  treeSvg.on("click", ev => { const [mx, my] = d3.pointer(ev); const p = nearestLeaf(mx, my, ev.pointerType === "touch" ? 24 : 16); if (p) pin(p); else unpin(); });
+  const redrawFocus = () => { if (mode === "3d") req3(); else if (mode === "tree") { drawTreeFocus(); if (ST().labels === "none") drawTree(); } else { drawFocus2d(); scheduleLabels(); } };
+
+  // ---------- shared hover / pin / card
+  let hoverOff = 0;
+  function setHover(p) {
+    clearTimeout(hoverOff); hoverOff = 0;
+    if (p === state.hover) return;
+    state.hover = p;
+    (mode === "3d" ? cv : mode === "tree" ? treeSvg.node() : svg.node()).style.cursor = p ? "pointer" : null;
+    redrawFocus();
+    showCard();
+  }
+  const hoverLater = () => { if (state.hover && !hoverOff) hoverOff = setTimeout(() => { hoverOff = 0; setHover(null); }, 260); };
+  svg.on("pointermove", ev => {
+    if (ev.pointerType === "touch" || !delaunay) return;
+    const [mx, my] = d3.pointer(ev); const i = delaunay.find(mx, my); const p = visCache[i];
+    if (p && Math.hypot(p.sx - mx, p.sy - my) <= 22) setHover(p); else hoverLater();
+  });
+  svg.on("pointerleave", ev => { if (!cardEl.contains(ev.relatedTarget)) hoverLater(); });
+  svg.on("click", ev => {
+    if (!delaunay) return;
+    const [mx, my] = d3.pointer(ev); const i = delaunay.find(mx, my); const p = visCache[i];
+    if (p && Math.hypot(p.sx - mx, p.sy - my) <= (ev.pointerType === "touch" ? 28 : 22)) pin(p); else unpin();
+  });
+  cardEl.addEventListener("pointerenter", () => { clearTimeout(hoverOff); hoverOff = 0; if (!state.pinned && state.hover) pin(state.hover); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") unpin(); });
+
+  function pin(p, scroll) {
+    if (!inFilter(p)) { LEVELS.forEach(x => state.levels.add(x)); state.field = "all"; fieldEl.value = "all"; chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true")); refresh(true); }
+    state.pinned = p; state.hover = null;
+    writeHash();
+    if (scroll) stage.scrollIntoView({ behavior: "smooth", block: "center" });
+    redrawFocus();
+    showCard();
+  }
+  function unpin() {
+    if (!state.pinned) return;
+    state.pinned = null; writeHash();
+    redrawFocus();
+    showCard();
+  }
+  function screenPos(p) {
+    if (mode === "3d") { const o = proj.find(o => o.p === p); return o ? [o.sx, o.sy] : [W / 2, H / 2]; }
+    if (mode === "tree") { const d = treeLeaves.find(d => d.p === p); return d ? [d.sx, d.sy] : [W / 2, H / 2]; }
+    return [p.sx, p.sy];
+  }
+  function cardHTML(p) {
+    const axes = [state.x, state.y, state.z, state.c].filter(Boolean);
+    const order = NUM.filter(d => !/^umap3d/.test(d.key)).sort((a, b) => (axes.includes(b.key) - axes.includes(a.key)));
+    const subj = p.subjects.slice(0, 6).map(([code, sh, pay5]) => `<li style="--w:${(sh / p.subjects[0][1]).toFixed(3)}"><span class="nm" title="${esc(SUBJ[code].name)}">${esc(SUBJ[code].name)}</span><span class="sh">${Math.round(sh * 100)}%</span><span class="ai">${SUBJ[code].ai.toFixed(2)}</span><span class="py">${pay5 ? k(pay5) : "–"}</span></li>`).join("");
+    const miss = [...p.missing].map(k2 => DIM[k2].label);
+    return `<div class="head">${symIcon(shapeIndex(p), colourOf(p))}<span>${esc(p.dims.nation)}</span><span class="aw">${esc(p.dims.russell === "Russell Group" ? "Russell Group · " : "")}${esc(p.dims.family)}</span><button class="close" aria-label="Unpin">×</button></div>
+      <h3>${esc(p.name)}</h3>
+      <div class="dept">${esc(p.region || "")}${p.wiki ? ` · <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g, "_"))}" target="_blank" rel="noopener">Wikipedia ↗</a>` : ""}</div>
+      <div class="dl">${order.map(d => { const v = val(p, d.key); const on = axes.includes(d.key); const r = pctRank(d.key, v); const m = p.missing.has(d.key);
+        return `<span class="k${on ? " on" : ""}" title="${esc(d.long)}">${esc(d.label)}</span><span class="v">${m ? "n/a" : d.fmt(v)}</span><span class="bar${on ? " on" : ""}" title="higher than ${Math.round(r * 100)}% of universities">${m ? "" : `<i style="left:calc(${(r * 100).toFixed(1)}% - 1px)"></i>`}</span>`; }).join("")}</div>
+      <div class="sec"><span>Biggest subjects</span><span>share · AI · pay 5y</span></div>
+      <ul class="subj">${subj}</ul>
+      ${miss.length ? `<div class="note">Not available, drawn at the median: ${esc(miss.join(", "))}.</div>` : ""}
+      ${state.pinned === p ? "" : `<div class="note">Click to pin</div>`}`;
+  }
+  function showCard() {
+    const p = state.pinned || state.hover;
+    if (!p || !inFilter(p)) { cardEl.classList.remove("on", "pinned"); cardEl.innerHTML = ""; return; }
+    cardEl.innerHTML = cardHTML(p);
+    cardEl.classList.add("on"); cardEl.classList.toggle("pinned", state.pinned === p);
+    const cb = cardEl.querySelector(".close"); if (cb) cb.onclick = e => { e.stopPropagation(); unpin(); };
+    if (W < 640) return;
+    const [x, y] = screenPos(p);
+    const cw = cardEl.offsetWidth, ch = cardEl.offsetHeight;
+    let left = x + 18; if (left + cw > W - 8) left = x - 18 - cw; if (left < 8) left = 8;
+    let top = y - 40; if (top + ch > H - 8) top = H - 8 - ch; if (top < 8) top = 8;
+    cardEl.style.left = left + "px"; cardEl.style.top = top + "px";
+  }
+
+  // zoom buttons work for whichever view is active
+  document.getElementById("zin").onclick = () => mode === "tree" ? treeSvg.transition().duration(250).call(treeZoom.scaleBy, 1.5) : mode === "3d" ? (view.zoom = Math.min(4, view.zoom * 1.25), req3()) : svg.transition().duration(250).call(zoom.scaleBy, 1.6);
+  document.getElementById("zout").onclick = () => mode === "tree" ? treeSvg.transition().duration(250).call(treeZoom.scaleBy, 1 / 1.5) : mode === "3d" ? (view.zoom = Math.max(0.5, view.zoom / 1.25), req3()) : svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.6);
+  document.getElementById("zreset").onclick = () => { if (mode === "tree") { treeSvg.transition().duration(300).call(treeZoom.transform, d3.zoomIdentity); return; } if (mode === "3d") { Object.assign(view, { yaw: -0.65, pitch: 0.38, zoom: 1 }); req3(); } else svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity); };
+  const spinBtn = document.getElementById("spin"), dropBtn = document.getElementById("drops");
+  spinBtn.onclick = () => { view.spin = !view.spin; spinBtn.setAttribute("aria-pressed", view.spin); req3(); };
+  dropBtn.onclick = () => { view.drops = !view.drops; dropBtn.setAttribute("aria-pressed", view.drops); req3(); };
+
+  // ------------------------------------------------------------------ legend, stats, explanations
+  function renderLegend() {
+    const el = document.getElementById("legend");
+    let html = "";
+    if (state.c) {
+      const d = DIM[state.c];
+      html += `<span class="ttl">Colour: ${esc(d.label)}</span>`;
+      if (d.cat) {
+        d.cats.forEach((c, i) => {
+          const n = visible().filter(p => val(p, d.key) === c[0]).length;
+          html += `<button type="button" data-cat="${esc(c[0])}" aria-pressed="${state.hl === c[0]}" class="${state.hl && state.hl !== c[0] ? "dim" : ""}">${symIcon(catShape(d, c[0], i), css(c[1]))}${esc(c[2] || c[0])} <span class="n">${n}</span></button>`;
+        });
+      } else {
+        const stops = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
+        html += `<span>${esc(d.tick(SORTED[d.key][0]))}</span><span class="ramp" style="background:linear-gradient(90deg,${stops.join(",")})"></span><span>${esc(d.tick(SORTED[d.key][SORTED[d.key].length - 1]))}</span>`;
+      }
+    }
+    if (!state.c || !DIM[state.c].cat) {
+      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + LEVELS.map(lv => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(LEVEL_SHAPE[lv], "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
+    }
+    el.innerHTML = html;
+    el.querySelectorAll("button[data-cat]").forEach(b => b.onclick = () => { state.hl = state.hl === b.dataset.cat ? null : b.dataset.cat; refresh(false); });
+  }
+  function pearson(xs, ys) { const n = xs.length; if (n < 3) return NaN; const mx = d3.mean(xs), my = d3.mean(ys); let a = 0, b = 0, c = 0; for (let i = 0; i < n; i++) { const u = xs[i] - mx, v = ys[i] - my; a += u * v; b += u * u; c += v * v; } return a / Math.sqrt(b * c); }
+  const ranks = a => { const idx = a.map((v, i) => [v, i]).sort((x, y) => x[0] - y[0]); const r = new Array(a.length); let i = 0; while (i < idx.length) { let j = i; while (j + 1 < idx.length && idx[j + 1][0] === idx[i][0]) j++; for (let t = i; t <= j; t++) r[idx[t][1]] = (i + j) / 2; i = j + 1; } return r; };
+  function renderStats() {
+    const el = document.getElementById("stats");
+    const vis = visible();
+    const pairs = (mode === "tree" ? [] : [[state.x, state.y], [state.x, state.z], [state.y, state.z]]).filter(([a, b]) => a && b && !DIM[a].cat && !DIM[b].cat);
+    const parts = [`<b>${vis.length}</b> universities shown`];
+    pairs.forEach(([a, b]) => {
+      const tx = v => DIM[a].log ? Math.log(v) : v, ty = v => DIM[b].log ? Math.log(v) : v;
+      const xs = vis.map(p => tx(val(p, a))), ys = vis.map(p => ty(val(p, b)));
+      const rho = pearson(ranks(xs), ranks(ys));
+      if (!isNaN(rho)) parts.push(`${esc(DIM[a].label)} vs ${esc(DIM[b].label)}: Spearman ρ = <b>${rho.toFixed(2)}</b>`);
+    });
+    el.innerHTML = parts.join(" &nbsp;·&nbsp; ");
+  }
+  function renderExplain() {
+    const el = document.getElementById("explain");
+    const rows = (mode === "tree" ? [["Colour", state.c]] : [["X", state.x], ["Y", state.y], ["Z", state.z], ["Colour", state.c]]).filter(r => r[1]);
+    el.innerHTML = rows.map(([ax, key]) => { const d = DIM[key]; return `<div><span class="axis">${ax}</span><b>${esc(d.long)} <span class="badge">${esc(d.basis)}</span></b>${esc(d.desc)}</div>`; }).join("");
+    document.getElementById("howto").textContent = mode === "tree"
+      ? "Bonsai tree: each leaf is a university, and the distance along the branches between two universities tracks how different their whole profiles are. Branches take a colour when every university below them shares a category. Tick “Branch lengths” to draw Bonsai's real distances. Drag to pan, ⌘/Ctrl + scroll or the buttons to zoom; hover or tap a leaf for its profile."
+      : mode === "3d"
+      ? "3D view: drag to rotate, ⌘/Ctrl + scroll or the buttons to zoom, Spin to turn it slowly. Faint lines drop each university to the floor to show depth. Hover or tap a mark for its profile; click to pin."
+      : mode === "1d" ? "1D view: each mark is a university, spread vertically so none overlap. Hover or tap for its full profile; click to pin. Set a Y axis for a scatter, then a Z axis for 3D."
+      : "Each mark is a university. Hover or tap for its full profile; click to pin. Drag to pan; ⌘/Ctrl + scroll, pinch or the buttons to zoom. Dashed lines mark the median of all universities. Add a Z axis for 3D.";
+  }
+
+  // ------------------------------------------------------------------ dimension cards + table
+  function renderDimCards() {
+    document.getElementById("dimgrid").innerHTML = DIMS.map(d => {
+      let rng = "";
+      if (!d.cat) {
+        const sorted = P.slice().sort((a, b) => val(a, d.key) - val(b, d.key));
+        const lo = sorted[0], hi = sorted[sorted.length - 1];
+        rng = `<div class="rng">Lowest: <b>${esc(lo.title)}</b> (${d.fmt(val(lo, d.key))})<br>Highest: <b>${esc(hi.title)}</b> (${d.fmt(val(hi, d.key))})<br>Median: ${d.fmt(d.median)}</div>`;
+      } else {
+        rng = `<div class="rng">${d.cats.map(c => `${esc(c[2] || c[0])} ${P.filter(p => val(p, d.key) === c[0]).length}`).join(" · ")}</div>`;
+      }
+      return `<div class="dim"><h3><span>${esc(d.label)}</span><span class="badge">${esc(d.basis)}</span></h3><p>${esc(d.desc)}</p><p style="font-size:12px;color:var(--ink-3)">Source: ${esc(d.src)}</p>${rng}
+        <button type="button" data-k="${d.key}" data-ax="x">Plot on X</button> · <button type="button" data-k="${d.key}" data-ax="y">on Y</button> · <button type="button" data-k="${d.key}" data-ax="c">Colour by</button></div>`;
+    }).join("");
+    document.querySelectorAll("#dimgrid button").forEach(b => b.onclick = () => {
+      const k2 = b.dataset.k, ax = b.dataset.ax;
+      if (ax === "c") state.c = k2; else state[ax] = k2;
+      normalise(); refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
+  const COLS = [{ key: "title", label: "University" }, { key: "level", label: "Nation" }, { key: "field", label: "Group" }].concat(NUM.map(d => ({ key: d.key, label: d.label, d })));
+  document.getElementById("thead").innerHTML = COLS.map(c => `<th><button data-k="${c.key}" aria-sort="none">${esc(c.label)}</button></th>`).join("");
+  document.querySelectorAll("#thead button").forEach(b => b.onclick = () => {
+    const k2 = b.dataset.k; state.sort = { k: k2, dir: state.sort.k === k2 ? -state.sort.dir : (k2 === "title" || k2 === "level" || k2 === "field" ? 1 : -1) }; renderTable();
+  });
+  function renderTable() {
+    const { k: sk, dir } = state.sort;
+    const get = p => sk === "title" ? p.title : sk === "level" ? LEVELS.indexOf(p.level) : val(p, sk);
+    const rows = visible().filter(matches).sort((a, b) => { const va = get(a), vb = get(b); return (va < vb ? -1 : va > vb ? 1 : 0) * dir || a.title.localeCompare(b.title); });
+    document.querySelectorAll("#thead button").forEach(b => b.setAttribute("aria-sort", b.dataset.k === sk ? (dir > 0 ? "ascending" : "descending") : "none"));
+    document.getElementById("tableCount").textContent = `${rows.length} of ${P.length}`;
+    document.getElementById("tbody").innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}"><td><b>${esc(p.name)}</b></td><td>${esc(p.dims.nation)}</td><td>${p.dims.russell === "Russell Group" ? "Russell" : ""}</td>${NUM.map(d => `<td>${p.missing.has(d.key) ? "n/a" : d.fmt(val(p, d.key))}</td>`).join("")}</tr>`).join("");
+  }
+  document.getElementById("tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) pin(BY_ID.get(tr.dataset.id), true); });
+
+  // ------------------------------------------------------------------ PCA section
+  function renderPCA() {
+    const ex = PCA.explained, n = PCA.dims.length;
+    const cum2 = Math.round((ex[0] + ex[1]) * 100), cum3 = Math.round((ex[0] + ex[1] + ex[2]) * 100);
+    document.getElementById("pcaIntro").innerHTML = `A principal component analysis of all ${PCA.n} universities on ${n} measures: ${PCA.dims.map(k2 => PCA_LABEL[k2]).join(", ")}. Each measure was standardised first, and pay, research power, fame and size were logged. Missing values were filled with the median. The first two components capture <b>${cum2}%</b> of the variation, and the first three <b>${cum3}%</b>. PCA 1–3 are available as axes above. With two of them on the axes you get a biplot, where arrows show which way each measure pulls.`;
+    // scree
+    const sv = d3.select("#scree"); sv.selectAll("*").remove();
+    const w = 420, h = 190, m = { l: 8, r: 8, t: 22, b: 26 };
+    const xb = d3.scaleBand().domain(d3.range(n)).range([m.l, w - m.r]).padding(0.28);
+    const yb = d3.scaleLinear().domain([0, 1]).range([h - m.b, m.t]);
+    sv.append("line").attr("x1", m.l).attr("x2", w - m.r).attr("y1", h - m.b).attr("y2", h - m.b).attr("stroke", "var(--line)");
+    ex.forEach((e, i) => {
+      const y0 = yb(0), y1 = yb(e / ex[0] * 0.78);
+      sv.append("path").attr("d", `M${xb(i)},${y0} V${y1 + 3} q0,-3 3,-3 h${xb.bandwidth() - 6} q3,0 3,3 V${y0} Z`).attr("fill", i < 3 ? "var(--single)" : "var(--line)");
+      sv.append("text").attr("x", xb(i) + xb.bandwidth() / 2).attr("y", h - m.b + 14).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(i + 1);
+      if (i < 6) sv.append("text").attr("x", xb(i) + xb.bandwidth() / 2).attr("y", y1 - 5).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(Math.round(e * 100) + "%");
+    });
+    sv.append("text").attr("x", w - m.r).attr("y", 12).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(`cumulative: ${Math.round(ex[0] * 100)}% → ${cum2}% → ${cum3}%`);
+    // correlation heatmap
+    const cv2 = d3.select("#corr"); cv2.selectAll("*").remove();
+    const L = 128, Tp = 112, cell = (420 - L) / n;
+    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
+    const col = r => r < 0 ? d3.interpolateRgb(mid, lo)(-r) : d3.interpolateRgb(mid, hi)(r);
+    PCA.dims.forEach((a, i) => {
+      cv2.append("text").attr("x", L - 6).attr("y", Tp + i * cell + cell / 2 + 4).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
+      cv2.append("text").attr("transform", `translate(${L + i * cell + cell / 2 + 3},${Tp - 6}) rotate(-50)`).attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
+      PCA.dims.forEach((b, j) => {
+        const r = PCA.corr[i][j];
+        const g = cv2.append("g");
+        g.append("rect").attr("x", L + j * cell + 1).attr("y", Tp + i * cell + 1).attr("width", cell - 2).attr("height", cell - 2).attr("rx", 3).attr("fill", i === j ? "var(--line)" : col(r));
+        g.append("title").text(`${PCA_LABEL[a]} × ${PCA_LABEL[b]}: r = ${r.toFixed(2)}`);
+        if (i !== j && Math.abs(r) >= 0.3) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", Math.abs(r) > 0.6 ? "#fff" : "var(--ink)").text(r.toFixed(1).replace("0.", ".").replace("-.", "−."));
+      });
+    });
+    cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("Blue: move in opposite directions · red: move together · numbers shown where |r| ≥ 0.3");
+    cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 24}`);
+    // loadings table
+    const order = PCA.dims.slice().sort((a, b) => PCA.loadings[0][b] - PCA.loadings[0][a]);
+    document.getElementById("loadings").innerHTML = `<thead><tr><th>Dimension</th>${[0, 1, 2].map(j => `<th>PCA ${j + 1} <span class="lval">${Math.round(ex[j] * 100)}%</span></th>`).join("")}</tr></thead><tbody>` +
+      order.map(k2 => `<tr><td>${esc(PCA_LABEL[k2])}</td>${[0, 1, 2].map(j => { const v = PCA.loadings[j][k2]; const wv = Math.min(100, Math.abs(v) / 0.6 * 100).toFixed(0);
+        return `<td class="l"><div class="lbar"><span class="neg" style="width:${v < 0 ? wv : 0}%"></span><span class="pos" style="width:${v > 0 ? wv : 0}%"></span></div><span class="lval">${v > 0 ? "+" : ""}${v.toFixed(2)}</span></td>`; }).join("")}</tr>`).join("") + `</tbody>`;
+    // what each component means, with the universities at each end
+    document.getElementById("pcs").innerHTML = PC_DIMS.map(d => {
+      const sorted = P.slice().sort((a, b) => val(a, d.key) - val(b, d.key));
+      const lst = arr => arr.map(p => esc(p.name)).join("; ");
+      return `<div class="dim"><h3><span>${esc(d.long)}</span><span class="badge">PCA</span></h3><p>${esc(d.desc)}</p>
+        <p><b style="color:var(--ink)">Highest:</b> ${lst(sorted.slice(-3).reverse())}</p><p><b style="color:var(--ink)">Lowest:</b> ${lst(sorted.slice(0, 3))}</p></div>`;
+    }).join("");
+    const btns = [["Biplot: PCA 1 × PCA 2", { x: "pc1", y: "pc2", z: null, c: "field" }], ["Biplot: PCA 1 × PCA 3", { x: "pc1", y: "pc3", z: null, c: "level" }],
+                  ["PCA 1 by level", { x: "level", y: "pc1", z: null, c: "field" }], ["3D: PCA 1 × 2 × 3", { x: "pc1", y: "pc2", z: "pc3", c: "field" }]];
+    const be = document.getElementById("pcbtns"); be.innerHTML = "";
+    btns.forEach(([t, cfg]) => { const b = document.createElement("button"); b.type = "button"; b.textContent = t; b.onclick = () => { Object.assign(state, cfg); state.hl = null; refresh(true); stage.scrollIntoView({ behavior: "smooth", block: "center" }); }; be.appendChild(b); });
+  }
+
+  // ------------------------------------------------------------------ URL state
+  function writeHash() {
+    const q = new URLSearchParams();
+    if (state.view === "tree") q.set("view", "tree");
+    q.set("x", state.x); if (state.y) q.set("y", state.y); if (state.z) q.set("z", state.z);
+    q.set("c", state.c || "none"); if (state.c && !DIM[state.c].cat) q.set("pal", state.pal);
+    if (state.pinned) q.set("p", state.pinned.id);
+    history.replaceState(null, "", "#" + q.toString());
+  }
+  function readHash() {
+    const q = new URLSearchParams(location.hash.slice(1));
+    const ok = k2 => k2 && DIM[k2];
+    if (ok(q.get("x"))) state.x = q.get("x");
+    if (q.has("x")) { state.y = ok(q.get("y")) ? q.get("y") : null; state.z = ok(q.get("z")) ? q.get("z") : null; }
+    if (q.get("c") === "none") state.c = null; else if (ok(q.get("c"))) state.c = q.get("c");
+    if (PALETTES[q.get("pal")]) state.pal = q.get("pal");
+    state.view = q.get("view") === "tree" ? "tree" : "map";
+    normalise();
+    return q.get("p") ? BY_ID.get(q.get("p")) : null;
+  }
+
+  // ------------------------------------------------------------------ refresh
+  function refresh(relayout) {
+    cssCache = {};
+    mode = modeOf();
+    syncControls();
+    const is3 = mode === "3d", isT = mode === "tree";
+    svg.attr("hidden", is3 || isT ? true : null); cv.hidden = !is3; treeSvg.attr("hidden", isT ? null : true);
+    spinBtn.hidden = !is3; dropBtn.hidden = !is3;
+    document.getElementById("axesRow").style.opacity = isT ? 0.55 : "";
+    if (state.pinned && !inFilter(state.pinned)) state.pinned = null;
+    if (is3) { gFocus.selectAll("*").remove(); req3(); }
+    else if (isT) { gFocus.selectAll("*").remove(); drawTree(); }
+    else { if (relayout) layout2d(); draw2d(); }
+    renderLegend(); renderStats(); renderExplain(); renderTable(); showCard(); writeHash();
+    if (window.__refreshFig) window.__refreshFig();
+  }
+  function resize() {
+    const ar = FK.aspectRatio();
+    stage.style.height = ar ? Math.round(stage.clientWidth / ar) + "px" : "";
+    W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
+    refresh(true);
+  }
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { refresh(false); renderPCA(); });
+  let rT = 0;
+  new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
+  document.getElementById("bonsaiVer").textContent = (AN.bonsai_version || "").replace(/^Bonsai commit (\w{7})\w* \((.*)\)$/, "commit $1, $2");
+  document.getElementById("nFam").textContent = famNames.length;
+  // ------------------------------------------------------------------ newspaper furniture, style panel, export
+  Masthead.render(document.getElementById("masthead"));
+  FK.configure({ brand: "THE QUADRANGLE COURIER", source: "Data: DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; Microsoft Research, Working with AI (v1.1); Wikimedia page views. Tree: Bonsai (de Groot et al., van Nimwegen lab). After the chart “Is your university going cold?” by @lesliedqbb. sthsci.github.io/uk-uni-cooked-whatif" });
+  FK.mountLookSwitch(document.getElementById("nav"));
+  const SHAPE_NAMES = ["circle", "square", "triangle", "diamond", "cross"];
+  function exportLegend() {
+    const groups = [];
+    if (state.c) {
+      const d = DIM[state.c];
+      if (d.cat) {
+        groups.push({ title: d.label, items: d.cats.map((c, i) => ({ c, i })).filter(({ c }) => visible().some(p => val(p, d.key) === c[0]))
+          .map(({ c, i }) => ({ shape: SHAPE_NAMES[catShape(d, c[0], i)], color: FK.mono() ? css("--ink") : css(c[1]), label: c[2] || c[0] })) });
+      } else {
+        const ramp = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
+        groups.push({ title: d.label, ramp, min: d.tick(SORTED[d.key][0]), max: d.tick(SORTED[d.key][SORTED[d.key].length - 1]) });
+      }
+    }
+    if (!state.c || !DIM[state.c].cat) groups.push({ title: "Shape", items: LEVELS.filter(l => state.levels.has(l)).map(l => ({ shape: SHAPE_NAMES[LEVEL_SHAPE[l]], color: css("--ink-3"), label: LEVEL_NAME[l] })) });
+    return groups;
+  }
+  const autoTitle = () => {
+    const L = k2 => DIM[k2].label;
+    if (mode === "tree") return "The Bonsai tree of UK universities";
+    return mode === "3d" ? `${L(state.x)} × ${L(state.y)} × ${L(state.z)}` : mode === "1d" ? `How ${L(state.x).toLowerCase()} is spread across UK universities` : `${L(state.y)} against ${L(state.x).toLowerCase()}`;
+  };
+  const autoSubtitle = () => `${visible().length} UK universities, one mark each${state.c ? `, coloured by ${DIM[state.c].label.toLowerCase()}` : ""}.`;
+  const vb = el => { const v = el.getAttribute("viewBox").split(/\s+/).map(Number); return { viewBox: v.join(" "), width: v[2] * 2, height: v[3] * 2 }; };
+  const panel = FK.mountPanel(document.getElementById("figpanel"), {
+    autoTitle, autoSubtitle,
+    figures: [
+      { label: "Main chart or tree (Fig. 1)", get: () => ({ chart: mode === "3d" ? { svg: svg3d() } : mode === "tree" ? treeSvg.node() : svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: mode === "tree" ? "uk-universities-bonsai-tree" : `uk-universities-${state.x}-${state.y || "1d"}${state.z ? "-" + state.z : ""}`, kicker: "Fig. 1" }) },
+      { label: "PCA: variance explained", get: () => Object.assign({ chart: document.getElementById("scree"), legend: [], title: "How much each principal component explains", subtitle: `PCA of ${PCA.n} UK universities on ${PCA.dims.length} standardised measures.`, name: "uk-universities-pca-scree", kicker: "PCA" }, vb(document.getElementById("scree"))) },
+      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the measures move together", subtitle: "Pearson correlation across all universities. Blue: opposite directions; red: together.", name: "uk-universities-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
+    ],
+  });
+  window.__refreshFig = panel.refreshPlaceholders;
+  document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
+  FK.onChange(() => { cssCache = {}; resize(); renderPCA(); panel.refreshPlaceholders(); });
+  const pinnedFromHash = readHash();
+  renderDimCards();
+  renderPCA();
+  W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
+  refresh(true);
+  if (pinnedFromHash) pin(pinnedFromHash);
+})();
+</script>
+</body>
+</html>
