@@ -13,8 +13,12 @@ Interactive maps of UK higher education, scored by how much of graduates' typica
 | [UK universities](https://sthsci.github.io/cooked-whatif/universities/) | All 149 UK universities as the sum of their courses: AI exposure, fame and 18 more measures, with PCA, UMAP and a Bonsai tree | [`universities/`](universities/README.md) |
 | [Imperial programmes](https://sthsci.github.io/cooked-whatif/imperial/) | Every Imperial undergraduate, taught master's, MRes and doctoral programme on AI exposure × pay | [`imperial/`](imperial/README.md) |
 | [Imperial explorer](https://sthsci.github.io/cooked-whatif/imperial/explore.html) | The same programmes across 15 dimensions in 1D, 2D or 3D, with PCA | [`imperial/`](imperial/README.md) |
+| [Cambridge programmes](https://sthsci.github.io/cooked-whatif/cambridge/) | All 394 courses in Cambridge's undergraduate and postgraduate course finders on AI exposure × pay, by School | [`cambridge/`](cambridge/README.md) |
+| [University of London](https://sthsci.github.io/cooked-whatif/london/) | The 12 member institutions of the federal University, one mark per subject at each member | [`london/`](london/README.md) |
 
 Each folder's README explains its data, method and limits.
+
+The UK universities page also sets every university's league-table position (Complete University Guide, Guardian, Times, QS, THE, ARWU, from Wikipedia's rankings boxes) against the high-dimensional analysis: how far PCA, UMAP and the Bonsai tree recover the tables, which measures carry them, and which universities sit higher or lower than their profile predicts.
 
 ## Layout
 
@@ -24,6 +28,19 @@ assets/             shared by every page: figure style panel and export (figure.
                     navigation (nav.js), shared CSS (site.css), engravings (art.js)
 universities/       UK universities edition: page, data.js, data and build scripts
 imperial/           Imperial programmes edition: map, explorer, data.js, data and build scripts
+cambridge/          Cambridge programmes: page, data.js, course list and generated data
+london/             University of London members: page, data.js and generated data
+scripts/            build scripts shared by the Cambridge, Oxford and London pages:
+                    fetch_cambridge.py (course finders), programmes.py (scores each course),
+                    make_programme_pages.py (writes each page from the Imperial map)
+```
+
+Rebuild the Cambridge and London pages with:
+
+```
+python3 scripts/fetch_cambridge.py
+python3 scripts/programmes.py all
+python3 scripts/make_programme_pages.py
 ```
 
 To run it locally, serve the repository root with any static server, for example `python3 -m http.server`, and open `http://localhost:8000/`. Pages load D3 7.9.0 from cdnjs.

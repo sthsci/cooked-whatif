@@ -82,6 +82,20 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <p>Every undergraduate, taught master's, MRes and doctoral programme, from its typical graduate jobs. The map is joined by a 15-dimension explorer with PCA.</p>
       <div class="links"><a class="go" href="imperial/">Open the map</a><a href="imperial/explore.html">Explorer</a></div>
     </article>
+    <article class="ed">
+      <span class="kick" id="kCam">University of Cambridge · programmes</span>
+      <h2>How exposed to AI is your Cambridge degree?</h2>
+      <svg id="pvCam" viewBox="0 0 420 220" role="img" aria-label="Preview: Cambridge programmes by AI exposure and pay"></svg>
+      <p>Every course in Cambridge's undergraduate and postgraduate course finders, from Triposes to PhDs, linked to typical graduate jobs through its subject. Filter by School.</p>
+      <div class="links"><a class="go" href="cambridge/">Open the map</a></div>
+    </article>
+    <article class="ed">
+      <span class="kick" id="kLon">University of London · 12 member institutions</span>
+      <h2>How exposed to AI is your London degree?</h2>
+      <svg id="pvLon" viewBox="0 0 420 220" role="img" aria-label="Preview: University of London member subjects by AI exposure and pay"></svg>
+      <p>The federal University's member institutions, from UCL, King's and LSE to SOAS and the Royal Veterinary College. Each mark is one subject at one member, with that member's graduate pay.</p>
+      <div class="links"><a class="go" href="london/">Open the map</a></div>
+    </article>
   </div>
 
   <section>
@@ -96,7 +110,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="universities/data.js"></script>
+<script>window.COOKED = null;</script>
 <script src="imperial/data.js"></script>
+<script>window.ED_IMP = window.COOKED; window.COOKED = null;</script>
+<script src="cambridge/data.js"></script>
+<script>window.ED_CAM = window.COOKED; window.COOKED = null;</script>
+<script src="london/data.js"></script>
+<script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
 <script>
 (function () {
   "use strict";
@@ -121,11 +141,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4).concat(pts.slice().sort((a, b) => a.x - b.x).slice(0, 1));
       preview("#pvUnis", pts, "x", "y", { logY: true, yLabel: "↑ fame", labels: lab });
     }
-    if (window.COOKED) {
-      const col = { UG: "--ug", PGT: "--pgt", MRES: "--mres", PGR: "--pgr" };
-      const pts = COOKED.programmes.map(p => ({ x: p.x, y: p.y, label: p.title, colour: css(col[p.level]) }));
-      preview("#pvImp", pts, "x", "y", { logY: true, yLabel: "↑ typical pay", labels: [] });
-    }
+    const col = { UG: "--ug", PGT: "--pgt", MRES: "--mres", PGR: "--pgr" };
+    [["#pvImp", window.ED_IMP], ["#pvCam", window.ED_CAM, "#kCam", "University of Cambridge · {n} programmes"], ["#pvLon", window.ED_LON]].forEach(([sel, ed, kick, tpl]) => {
+      if (!ed) return;
+      const pts = ed.programmes.filter(p => p.y > 0).map(p => ({ x: p.x, y: p.y, label: p.title, colour: css(col[p.level]) }));
+      preview(sel, pts, "x", "y", { logY: true, yLabel: "↑ typical pay", labels: [] });
+      if (kick) document.querySelector(kick).textContent = tpl.replace("{n}", ed.programmes.length);
+    });
   }
   draw();
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);

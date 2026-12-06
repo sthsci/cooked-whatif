@@ -12,7 +12,7 @@
     ["london", "london/", "University of London"],
   ];
   // pages that exist on the live site; a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "imperial", "imperial-explore"];
+  const LIVE = ["home", "universities", "imperial", "imperial-explore", "cambridge", "london"];
   function render() {
     const nav = document.getElementById("nav");
     if (!nav) return;
