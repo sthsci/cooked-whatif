@@ -90,7 +90,18 @@ The tables use some of the same public data (entry grades, NSS, REF, graduate ou
 - **Escalation.** 1 Tweak: re-weight the table's own measures. 2 Reframe: bring in any other measure, including creative ones (low AI exposure, small size or scale, gender balance, subject mix). 3 Redraw the field: compare only with a peer group (nation, region, size band, mission group, subject profile, or a pair of these), largest first; inside a size band, size measures are not allowed. 4 Anything goes: single-measure rankings.
 - **Result.** With the least fudge across the six tables, 18 universities reach #1 by a tweak, 87 need a reframe, 44 need a smaller field, and none need anything goes.
 
-The page is an illustration of how much a ranking depends on its recipe, not a ranking. Rebuild its data with `python3 scripts/number_one.py` (writes `number-one-data.js`).
+### How believable is it? (Bayesian)
+
+[`scripts/believable.py`](scripts/believable.py) fits a model, in PyMC, of what the six tables agree on, and the page uses it to score every recipe.
+
+- **Model.** Each university has a hidden standing θ = Xβ + τη, partly explained by 19 of our measures (pay after 1 year is left out, because pay after 5 years and pay growth already carry it). Each table sees the universities it ranks as a noisy, stretched copy, y = a<sub>t</sub> + b<sub>t</sub>(θ + ν<sub>t</sub>ε), where y is the normal score of a university's position among the UK universities that table ranks. CUG fixes the scale. The six noise levels ν<sub>t</sub> share a log-normal prior, and the model is non-centred throughout.
+- **Fit.** NUTS, 4 chains × 1,500 draws after 2,500 tuning steps, compiled with Numba. Largest R-hat 1.005, smallest bulk ESS about 1,100, no divergences.
+- **What it finds.** Table noise relative to the spread of standings: QS 0.23, THE 0.31, ARWU 0.32, CUG 0.51, Times 0.56, Guardian 0.95. Holding the other measures fixed, standing rises most with research volume (+0.47 SD), arts and humanities share, entry grades and research quality, and falls with size (−0.25).
+- **Believability.** A believable league table is a posterior draw of the standings plus noise at the level a new table would have (ν<sub>new</sub> from the shared prior). A recipe's believability is the share of 200 such tables that agree with the standing less than the recipe's ranking does (Spearman ρ, within the field). The rebuilt real recipes score 11% (Guardian) to 60% (CUG, QS). Grades: 25% or more "as believable as a real league table", 5–25% "raises an eyebrow", 1–5% "a stretch", under 1% "nobody would buy it". Across the 149 least-fudge recipes the four grades get 30, 40, 47 and 32 universities.
+- **Honest odds.** How often a believable table, of the same field, puts the university first, in the top 3 or in the top 10 (2,000 simulated tables). For all UK universities: Oxford 26%, Cambridge 23%, Imperial 20%, UCL 7%.
+- **Caveat.** The tables are used twice, once to learn the standing and once as the yardstick, so real tables look a little more believable than a truly new one would. Believability judges the whole table; honest odds judge the winner.
+
+The page is an illustration of how much a ranking depends on its recipe, not a ranking. Rebuild its data with `python3 scripts/number_one.py` (writes `number-one-data.js`) and then `python3 scripts/believable.py` (writes `believable-data.js`; needs PyMC and Numba, about 1.5 minutes).
 
 ## Caveats
 
@@ -110,6 +121,7 @@ python3 scripts/analyse.py prepare      # data/bonsai_input/
 BONSAI_DIR=... PYTHON=... scripts/run_bonsai.sh
 python3 scripts/analyse.py finish       # PCA, UMAP, Bonsai families -> data.js
 python3 scripts/number_one.py           # number-one-data.js for the "Make your university #1" page
+python3 scripts/believable.py           # believable-data.js: Bayesian believability and honest odds (PyMC + Numba)
 ```
 
 The raw downloads are:

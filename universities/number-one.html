@@ -109,6 +109,7 @@ table.rank tr.me td { background: color-mix(in srgb, var(--accent) 12%, transpar
 .chips button[aria-current="true"] { outline: 2px solid var(--ink); outline-offset: 1px; }
 .method { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
 .method p { color: var(--ink-2); margin: 0 0 10px; font-size: 14px; }
+#betaPlot { width: 100%; height: auto; display: block; }
 table.recipes { border-collapse: collapse; font-size: 13px; width: 100%; margin: 6px 0 14px; }
 table.recipes td, table.recipes th { border-bottom: 1px solid var(--grid); padding: 5px 8px; text-align: left; vertical-align: top; }
 table.recipes th { color: var(--ink-3); font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; }
@@ -152,6 +153,23 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     </div>
   </div>
 
+  <section id="believe">
+    <h2>How believable is it?</h2>
+    <p class="sub" id="believeSub"></p>
+    <div class="pair" style="margin-top:0">
+      <div class="panel">
+        <h4>Believability</h4>
+        <p class="cap" id="histCap"></p>
+        <svg id="hist" role="img" aria-label="How closely believable league tables, the rebuilt real recipes and this recipe agree with what the six tables share"></svg>
+      </div>
+      <div class="panel">
+        <h4>Honest odds</h4>
+        <p class="cap" id="oddsCap"></p>
+        <div id="odds"></div>
+      </div>
+    </div>
+  </section>
+
   <section>
     <h2>The new league table</h2>
     <p class="sub" id="tableSub"></p>
@@ -167,6 +185,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <div class="kicker" id="liveName"></div>
         <div class="big" id="liveRank"></div>
         <div class="n" id="liveOf" style="color: var(--ink-2); font-size: 13px;"></div>
+        <div id="liveBel" style="font-size: 13px; margin-top: 6px;"></div>
         <label class="kicker" style="display:block;margin-top:12px;">Compare with
           <select id="liveField"></select>
         </label>
@@ -196,7 +215,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div>
         <p><b>Finding the smallest change.</b> For a chosen university and table, a linear program finds the weights closest to the table's recipe (fewest points of weight moved) under which the university scores more than every other university in the field. No weight may exceed 50%, so every recipe mixes at least two measures. If no such weights exist, we escalate:</p>
         <p><b>1 · Tweak</b>: re-weight the table's own measures. <b>2 · Reframe</b>: bring in other measures: pay growth, value added, low AI exposure, hands-on work, small size or scale, subject breadth or focus, gender balance, subject mix. <b>3 · Redraw the field</b>: compare only with a peer group, such as a nation, region, size band or mission group, trying the largest group first. Size bands count UK-domiciled first-degree graduates in LEO, so universities with mostly international students, such as LSE, count as small. <b>4 · Anything goes</b>: single-measure rankings. "Start from: Least fudge" picks the table that needs the lowest level, then the widest field, then the fewest points moved.</p>
-        <p><b>Caveats.</b> Our measures are stand-ins: no university-level data here on spending per student, staff-to-student ratios, citations or prizes. A missing measure counts as average. World tables are rebuilt from UK universities only. AI exposure is Microsoft Research's AI applicability score of graduates' typical jobs, not a forecast of jobs being replaced.</p>
+        <p><b>Caveats.</b> The believability score uses the same tables twice, once to learn what they share and once as the yardstick, so real tables look a little more believable than a truly new one would. Our measures are stand-ins: no university-level data here on spending per student, staff-to-student ratios, citations or prizes. A missing measure counts as average. World tables are rebuilt from UK universities only. AI exposure is Microsoft Research's AI applicability score of graduates' typical jobs, not a forecast of jobs being replaced.</p>
+      </div>
+      <div class="method" style="grid-column: 1 / -1; margin-top: 8px">
+       <div>
+        <p><b>How believable? A Bayesian model.</b> Each university has a hidden standing, partly explained by our measures. Each of the six tables sees the universities it ranks as a noisy, stretched copy of that standing, with its own offset, scale and noise; the noise levels of the six tables share a common prior. The model is fitted in PyMC (NUTS, <span id="diag"></span>). A <i>believable league table</i> is a fresh draw: a posterior draw of the standings plus noise at the level a new table would have. Believability is the share of 200 such tables that agree with the shared standing (Spearman ρ, within the field) less than the recipe does. Honest odds are how often those tables put a university first, top 3 or top 10.</p>
+        <p>The two answer different questions. Believability judges the whole table, and moving one university to the top barely changes 149 places, so a modest recipe can stay believable while handing the crown to an outsider. Honest odds judge the winner.</p>
+        <p id="nuText"></p>
+       </div>
+       <div>
+        <p style="margin-bottom:4px"><b>What the shared standing rewards</b>, with every other measure held fixed (posterior mean and 90% interval, in standard deviations):</p>
+        <svg id="betaPlot" role="img" aria-label="Posterior effect of each measure on the shared standing"></svg>
+       </div>
       </div>
     </div>
   </section>
@@ -216,6 +246,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 
 <script src="number-one-data.js"></script>
+<script src="believable-data.js"></script>
 <script>
 (function () {
   "use strict";
@@ -263,6 +294,42 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     return D.tables.map(t => t.key).sort((a, b) => s[a].level - s[b].level || fieldOf(s[b]).length - fieldOf(s[a]).length || s[a].moved - s[b].moved)[0];
   }
 
+  // ---------------------------------------------------------------- believability (posterior draws from scripts/believable.py)
+  const B = window.BELIEVE, S = B ? B.draws : 0, SIMS = 10;
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function gauss(r) { let u = 0; while (!u) u = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * r()); }
+  const simCache = new Map();
+  function sims(field) {  // believable tables for this field: their agreement with the standing, and who comes top
+    const key = field === ALL ? "all" : field.join(",");
+    if (simCache.has(key)) return simCache.get(key);
+    const r = mulberry32(12345 + field.length * 7919 + field[0]);
+    const m = field.length, rho = new Float64Array(S), first = new Float64Array(m), top3 = new Float64Array(m), top10 = new Float64Array(m);
+    for (let s = 0; s < S; s++) {
+      const th = field.map(i => B.theta[s][i]), nu = B.nu[s];
+      for (let k = 0; k < SIMS; k++) {
+        const y = th.map(v => v + nu * gauss(r));
+        if (k === 0) rho[s] = spearman(y, th);
+        const order = y.map((v, j) => [v, j]).sort((a, b) => b[0] - a[0]);
+        first[order[0][1]]++;
+        for (let q = 0; q < Math.min(3, m); q++) top3[order[q][1]]++;
+        for (let q = 0; q < Math.min(10, m); q++) top10[order[q][1]]++;
+      }
+    }
+    const tot = S * SIMS, pos = new Map(field.map((i, j) => [i, j]));
+    const out = { rho, pos, first: Array.from(first, x => x / tot), top3: Array.from(top3, x => x / tot), top10: Array.from(top10, x => x / tot) };
+    simCache.set(key, out);
+    return out;
+  }
+  function believe(w, field) {
+    const sm = sims(field), sc = field.map(i => score(i, w)), rc = new Float64Array(S);
+    let hit = 0;
+    for (let s = 0; s < S; s++) { rc[s] = spearman(sc, field.map(i => B.theta[s][i])); if (rc[s] >= sm.rho[s]) hit++; }
+    return { p: hit / S, rho: Array.from(rc).sort((a, b) => a - b)[S >> 1] };
+  }
+  const grade = p => p >= 0.25 ? ["As believable as a real league table", "--l0"] : p >= 0.05 ? ["Raises an eyebrow", "--l1"] : p >= 0.01 ? ["A stretch", "--l2"] : ["Nobody would buy it", "--l3"];
+  const fmtBel = p => p === 0 ? "<0.5%" : p >= 0.995 ? ">99%" : p < 0.01 ? "0.5%" : Math.round(p * 100) + "%";
+  const fmtOdds = p => p === 0 ? "<0.05%" : p < 0.01 ? (p * 100).toFixed(2) + "%" : p < 0.1 ? (p * 100).toFixed(1) + "%" : Math.round(p * 100) + "%";
+
   // ---------------------------------------------------------------- state
   const state = { u: null, t: "auto" };
   const byName = new Map(D.unis.map((u, i) => [u.name.toLowerCase(), i]));
@@ -291,7 +358,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const tkey = state.t === "auto" ? bestTable(i) : state.t;
     const t = TAB[tkey], sol = D.solutions[i][tkey];
     const base = t.w, w = dense(sol.w), field = fieldOf(sol);
-    current = { i, t, sol, base, w, field };
+    current = { i, t, sol, base, w, field, bel: B ? believe(w, field) : null };
     history.replaceState(null, "", `#u=${uni.id}&t=${state.t}`);
     input.value = uni.name;
     seg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.t === state.t)));
@@ -299,6 +366,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     renderRecipe(current);
     renderSlope(current);
     renderTable(current);
+    renderBelieve(current);
     loadPlayground(w, sol.field);
     renderLevels();
   }
@@ -345,6 +413,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <div class="tile"><div class="k">Weight moved</div><div class="v">${moved} points</div><div class="n">out of 100, from the ${esc(t.short)} recipe</div></div>
         <div class="tile"><div class="k">Real position</div><div class="v">${real[0]}</div><div class="n">${real[1]}</div></div>
         <div class="tile"><div class="k">Field</div><div class="v">${c.field.length}</div><div class="n">${fname ? esc(fieldNoun(fname)) : "UK universities: all of them"}</div></div>
+        ${c.bel ? (() => { const g = grade(c.bel.p), sm = sims(c.field), pf = sm.first[sm.pos.get(c.i)]; return `<div class="tile"><div class="k">Believability</div><div class="v" style="color:var(${g[1]})">${fmtBel(c.bel.p)}</div><div class="n">${g[0]}</div></div>
+        <div class="tile"><div class="k">Honest chance of #1</div><div class="v">${fmtOdds(pf)}</div><div class="n">in a believable league table${fname ? " of " + esc(fieldNoun(fname)) : ""}</div></div>`; })() : ""}
         <div class="tile"><div class="k">Still agrees with the real ${esc(t.short)}</div><div class="v">${rho == null ? "–" : "ρ = " + rho.toFixed(2)}</div><div class="n">${rho == null ? "too few ranked to compare" : rho > 0.8 ? "close enough to sound credible" : rho > 0.5 ? "a family resemblance" : "barely the same sport"}</div></div>
       </div>
       <p class="fine">Small print: an illustration built from public data, not a real ranking. Weights apply to standardised measures; ${D.missing[c.i].length ? `${esc(uni.short)} has no data for ${esc(D.missing[c.i].map(j => D.measures[j].label.toLowerCase()).join(", "))}, counted as average; ` : ""}every recipe keeps each weight at or below 50% unless the fudge level says otherwise.</p>`;
@@ -415,6 +485,76 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     document.getElementById("tableSub").innerHTML = `${esc(rankingName(c) )}: the top 15 ${fieldName(c.sol) ? esc(fieldNoun(fieldName(c.sol))) : "UK universities"}. Measure columns say where each university stands among all ${N} (top 10% = better than 90% of them).`;
   }
 
+  function renderBelieve(c) {
+    const sec = document.getElementById("believe");
+    if (!B) { sec.hidden = true; return; }
+    const sm = sims(c.field), mine = c.bel, uni = D.unis[c.i], fname = fieldName(c.sol);
+    const rebuilt = D.tables.map(t => ({ t, ...believe(t.w, c.field) }));
+    const g = grade(mine.p);
+    document.getElementById("believeSub").innerHTML = `A Bayesian model learns what the six real tables agree on, and how far a real table typically strays from it. It then simulates believable league tables. ${esc(uni.short)}'s #1 recipe agrees with the shared standing at ρ = ${mine.rho.toFixed(2)}; <b>${fmtBel(mine.p)}</b> of believable tables agree less. Verdict: <b style="color:var(${g[1]})">${g[0].toLowerCase()}</b>.`;
+    // histogram (axis from the 2nd percentile of believable tables, so a few very noisy ones don't squash it)
+    const sorted = Array.from(sm.rho).sort((a, b) => a - b), p2 = sorted[Math.floor(S * 0.02)];
+    const lo = Math.max(-1, Math.floor((Math.min(p2, mine.rho, ...rebuilt.map(r => r.rho)) - 0.03) * 20) / 20), hi = 1;
+    const W = 520, L = 16, R = 504, base = 178, H = 272, nb = 28, barH = 136;
+    const x = v => L + (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * (R - L);
+    const counts = new Array(nb).fill(0);
+    sm.rho.forEach(v => { counts[Math.max(0, Math.min(nb - 1, Math.floor((v - lo) / (hi - lo) * nb)))]++; });
+    const mx = Math.max(...counts), bw = (R - L) / nb;
+    const ink2 = css("--ink-2"), ink3 = css("--ink-3"), line = css("--line"), acc = css("--accent"), card = css("--card");
+    let s = counts.map((n, k) => n ? `<rect x="${L + k * bw + 1}" y="${base - n / mx * barH}" width="${bw - 2}" height="${n / mx * barH}" rx="1.5" fill="${ink3}" fill-opacity="0.38"/>` : "").join("");
+    s += `<line x1="${L}" x2="${R}" y1="${base}" y2="${base}" stroke="${line}"/>`;
+    [lo, (lo + hi) / 2, hi].forEach((v, k) => { s += `<text x="${x(v)}" y="${H - 4}" font-size="11.5" fill="${ink3}" text-anchor="${["start", "middle", "end"][k]}">ρ = ${v.toFixed(2)}</text>`; });
+    s += `<text x="${L}" y="${H - 20}" font-size="11.5" fill="${ink3}">← less like the consensus</text><text x="${R}" y="${H - 20}" font-size="11.5" fill="${ink3}" text-anchor="end">more like it →</text>`;
+    // rebuilt tables: ticks on the axis, labels spread over rows so they never collide
+    const rowsEnd = [-1e9, -1e9, -1e9];
+    rebuilt.slice().sort((a, b) => a.rho - b.rho).forEach(r => {
+      const xx = x(r.rho), wl = r.t.short.length * 6.6 + 8;
+      let row = rowsEnd.findIndex(e => xx - wl / 2 > e);
+      if (row < 0) row = rowsEnd.indexOf(Math.min(...rowsEnd));
+      rowsEnd[row] = xx + wl / 2;
+      const yy = base + 16 + row * 14;
+      s += `<line x1="${xx}" x2="${xx}" y1="${base - 7}" y2="${yy - 10}" stroke="${ink2}" stroke-width="1.2" stroke-opacity="${row ? 0.6 : 1}"/><text x="${xx}" y="${yy}" font-size="11" text-anchor="middle" fill="${ink2}" paint-order="stroke" stroke="${card}" stroke-width="3">${esc(r.t.short)}</text>`;
+    });
+    const mxx = x(mine.rho);
+    s += `<line x1="${mxx}" x2="${mxx}" y1="22" y2="${base}" stroke="${acc}" stroke-width="3"/><text x="${Math.min(Math.max(mxx, L + 62), R - 62)}" y="14" font-size="12.5" font-weight="700" text-anchor="middle" fill="${acc}">#1 recipe · ${fmtBel(mine.p)}</text>`;
+    const svg = document.getElementById("hist");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    svg.innerHTML = s;
+    document.getElementById("histCap").innerHTML = `Grey: ${S} believable league tables ${fname ? "of " + esc(fieldNoun(fname)) : "of all UK universities"}, by how closely they follow the shared standing. Ticks: the six real tables' rebuilt recipes. Blue: the #1 recipe.`;
+    // odds
+    const j = sm.pos.get(c.i);
+    const ranked = c.field.map((i, k) => [i, sm.first[k]]).sort((a, b) => b[1] - a[1]);
+    const show = ranked.slice(0, 6);
+    if (!show.some(d => d[0] === c.i)) show.push([c.i, sm.first[j]]);
+    const top = Math.max(...show.map(d => d[1])) || 1;
+    document.getElementById("oddsCap").innerHTML = `How often a believable league table ${fname ? "of " + esc(fieldNoun(fname)) : ""} puts ${esc(uni.short)} first, in the top 3 and in the top 10. ${S * SIMS} simulated tables.`;
+    document.getElementById("odds").innerHTML = `<div class="tiles" style="margin-top:4px">${[["#1", sm.first[j]], ["Top 3", sm.top3[j]], ["Top 10", sm.top10[j]]].map(([k, v]) => `<div class="tile"><div class="k">${k}</div><div class="v">${fmtOdds(v)}</div></div>`).join("")}</div>
+      <p class="cap" style="margin:14px 0 6px">Most likely #1 in a believable table</p>
+      <table class="rank">${show.map(([i, v]) => `<tr class="${i === c.i ? "me" : ""}"><td style="width:42%">${esc(D.unis[i].short)}</td><td><span style="display:inline-block;height:10px;border-radius:3px;background:${i === c.i ? acc : ink3};width:${Math.max(1, v / top * 100)}%;vertical-align:middle"></span></td><td style="width:64px;text-align:right">${fmtOdds(v)}</td></tr>`).join("")}</table>`;
+  }
+
+  function renderModel() {
+    if (!B) return;
+    const d = B.diagnostics;
+    document.getElementById("diag").textContent = `${d.chains} chains × ${d.draws} draws, largest R-hat ${d.max_rhat.toFixed(2)}, ${d.divergences} divergences`;
+    document.getElementById("nuText").innerHTML = `<b>How noisy is each table?</b> Noise relative to the spread of standings (posterior median): ${B.tables.slice().sort((a, b) => a.nu - b.nu).map(t => `${esc(t.short)} ${t.nu.toFixed(2)}`).join(", ")}. Believable tables follow the shared standing at ρ = ${B.rho_sim.median.toFixed(2)} (90%: ${B.rho_sim.lo.toFixed(2)} to ${B.rho_sim.hi.toFixed(2)}).`;
+    const rows = B.beta.slice().sort((a, b) => b.mean - a.mean);
+    const lo = Math.min(-0.1, ...rows.map(r => r.lo)), hi = Math.max(0.1, ...rows.map(r => r.hi));
+    const svg = document.getElementById("betaPlot"), W = Math.max(340, Math.round(svg.parentNode.clientWidth) || 520);
+    const labW = 180, R = W - 14, rowH = 21, top = 8, H = top + rows.length * rowH + 22;
+    const x = v => labW + (v - lo) / (hi - lo) * (R - labW);
+    const ink2 = css("--ink-2"), ink3 = css("--ink-3"), line = css("--line"), up = css("--up"), down = css("--down");
+    let s = `<line x1="${x(0)}" x2="${x(0)}" y1="${top}" y2="${H - 18}" stroke="${line}"/>`;
+    rows.forEach((r, k) => {
+      const y = top + k * rowH + 10, sure = r.lo > 0 || r.hi < 0, col = !sure ? ink3 : r.mean > 0 ? up : down;
+      s += `<text x="${labW - 8}" y="${y + 4}" font-size="12.5" text-anchor="end" fill="${ink2}">${esc(r.label)}</text>`;
+      s += `<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="2"/><circle cx="${x(r.mean)}" cy="${y}" r="4" fill="${col}"/>`;
+    });
+    s += `<text x="${x(lo)}" y="${H - 4}" font-size="11" fill="${ink3}">${lo.toFixed(1)}</text><text x="${x(0)}" y="${H - 4}" font-size="11" fill="${ink3}" text-anchor="middle">0</text><text x="${x(hi)}" y="${H - 4}" font-size="11" fill="${ink3}" text-anchor="end">+${hi.toFixed(1)}</text>`;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    svg.innerHTML = s;
+  }
+
   // ---------------------------------------------------------------- playground
   const sliders = document.getElementById("sliders");
   sliders.innerHTML = ["standard", "creative"].map(kind =>
@@ -440,9 +580,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     document.getElementById("liveName").textContent = D.unis[state.u].short;
     document.getElementById("liveRank").textContent = tot ? ord(pos) : "–";
     document.getElementById("liveOf").textContent = tot ? `of ${field.length}` : "add some weight";
+    const bel = B && tot ? believe(w, field) : null, g = bel ? grade(bel.p) : null;
+    document.getElementById("liveBel").innerHTML = bel ? `Believability <b style="color:var(${g[1]})">${fmtBel(bel.p)}</b> · ${g[0].toLowerCase()}` : "";
     document.getElementById("liveTop").innerHTML = tot ? r.slice(0, 5).map(d => `<li class="${d.i === state.u ? "me" : ""}">${esc(D.unis[d.i].short)}</li>`).join("") + (pos > 5 ? `<li value="${pos}" class="me">${esc(D.unis[state.u].short)}</li>` : "") : "";
   }
-  sliders.addEventListener("input", live);
+  let pending = false;
+  sliders.addEventListener("input", () => { if (!pending) { pending = true; requestAnimationFrame(() => { pending = false; live(); }); } });
   fieldSel.addEventListener("change", live);
   document.getElementById("fromTable").addEventListener("click", () => { loadPlayground(current.base, null); });
   document.getElementById("fromRecipe").addEventListener("click", () => { loadPlayground(current.w, current.sol.field); });
@@ -468,7 +611,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   readHash();
   update();
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", update);
+  renderModel();
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { update(); renderModel(); });
+  let resizeT;
+  window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(renderModel, 150); });
   window.addEventListener("hashchange", () => { readHash(); update(); });
 })();
 </script>
