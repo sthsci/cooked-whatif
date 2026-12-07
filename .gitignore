@@ -4,3 +4,6 @@ __pycache__/
 universities/data/bonsai_output/intermediate_*/
 universities/data/bonsai_output/preprocessed/
 universities/data/bonsai_output/zscorefiltered_*/
+eu/data/bonsai_output/intermediate_*/
+eu/data/bonsai_output/preprocessed/
+eu/data/bonsai_output/zscorefiltered_*/

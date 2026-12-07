@@ -1,0 +1,899 @@
+leiden_id,rank_europe,name,short,country,p,p_top10,pp_top10,ror
+325,1,University College London,Univ Coll London,GB,21689,3458,15.9,02jx3x895
+339,2,University of Oxford,Univ Oxford,GB,17913,3191,17.8,052gg0110
+109,3,University of Copenhagen,Univ Copenhagen,DK,16078,2051,12.8,035b05819
+282,4,University of Cambridge,Univ Cambridge,GB,15387,2685,17.4,013meh722
+318,5,Imperial College London,Imperial Coll London,GB,14498,2555,17.6,041kmwe10
+43,6,Katholieke Universiteit Leuven,Katholieke Univ Leuven,BE,14272,1874,13.1,05f950310
+446,7,Sapienza University of Rome,Sapienza Univ Rome,IT,13483,1532,11.4,02be6w209
+42,8,Ghent University,Ghent Univ,BE,12021,1459,12.1,00cv9y106
+436,9,University of Padova,Univ Padova,IT,11957,1374,11.5,00240q980
+260,10,Technical University of Munich,Tech Univ Munich,DE,11634,1363,11.7,02kkvpp62
+846,11,King's College London,King's Coll London,GB,11330,1716,15.1,0220mzb33
+332,12,The University of Manchester,Univ Manchester,GB,11284,1522,13.5,027m9bs27
+409,13,University of Bologna,Univ Bologna,IT,11210,1234,11.0,01111rn36
+493,14,Utrecht University,Utrecht Univ,NL,11100,1678,15.1,04pp8hn57
+296,15,The University of Edinburgh,Univ Edinburgh,GB,10660,1520,14.3,01nrxwf90
+435,16,University of Naples Federico II,Univ Naples Federico II,IT,10570,1349,12.8,05290cv24
+703,17,ETH Zürich,ETH Zürich,CH,10512,1966,18.7,05a28rw58
+485,18,University of Groningen,Univ Groningen,NL,10492,1503,14.3,012p63287
+10551,19,Université de Paris-Cité (EPE),Univ Paris-Cité (EPE),FR,10474,1427,13.6,05f82e368
+561,20,University of Porto,Univ Porto,PT,10362,1012,9.8,043pwc612
+704,21,University of Zurich,Univ Zurich,CH,10330,1524,14.8,02crff812
+429,22,University of Milan,Univ Milan,IT,10103,1159,11.5,00wjc7c48
+337,23,University of Nottingham,Univ Nottingham,GB,10095,1232,12.2,01ee9ar58
+102,24,Aarhus University,Aarhus Univ,DK,10031,1214,12.1,01aj84f44
+10553,25,Université Paris-Saclay (EPE),Univ Paris-Saclay (EPE),FR,10029,1047,10.4,03xjwb503
+32912,26,Universidade de Lisboa,Univ Lisboa,PT,9946,965,9.7,01c27hj86
+679,27,Lund University,Lund Univ,SE,9686,1084,11.2,012a77v79
+499,28,University of Oslo,Univ Oslo,NO,9635,1146,11.9,01xtthb56
+123,29,University of Helsinki,Univ Helsinki,FI,9525,1107,11.6,040af2s02
+246,30,Heidelberg University,Heidelberg Univ,DE,9463,1215,12.8,038t36y30
+259,31,Ludwig-Maximilians-Universität München,Ludwig-Maximilians-Univ München,DE,9389,1249,13.3,05591te55
+684,32,Karolinska Institutet,Karolinska Inst,SE,9380,1431,15.3,056d84691
+210,33,RWTH Aachen University,RWTH Aachen Univ,DE,9370,912,9.7,04xfq0f34
+426,34,Politecnico di Milano,Politec Milano,IT,9189,922,10.0,01nffqt88
+482,35,Delft University of Technology,Delft Univ Technol,NL,8788,1201,13.7,02e2c7k09
+18682,36,Sorbonne University,Sorbonne Univ,FR,8741,998,11.4,02en5vm52
+490,37,Erasmus University Rotterdam,Erasmus Univ Rotterdam,NL,8741,1326,15.2,057w15z03
+502,38,Norwegian University of Science and Technology,Norwegian Univ Sci & Technol,NO,8697,1010,11.6,05xg72x27
+489,39,Radboud University,Radboud Univ,NL,8525,1225,14.4,016xsfp80
+689,40,Uppsala University,Uppsala Univ,SE,8392,987,11.8,048a87296
+277,41,University of Birmingham,Univ Birmingham,GB,8285,1221,14.7,03angcq70
+487,42,Leiden University,Leiden Univ,NL,8246,1209,14.7,027bh9e22
+243,43,Universität Hamburg,Univ Hamburg,DE,8242,980,11.9,00g30e956
+1142,44,Lomonosov Moscow State University,Lomonosov Moscow State Univ,RU,8212,228,2.8,010pmpe69
+315,45,University of Liverpool,Univ Liverpool,GB,8172,1041,12.7,04xs57h96
+419,46,University of Florence,Univ Florence,IT,8139,924,11.4,04jr1s763
+228,47,Technische Universität Dresden,Tech Univ Dresden,DE,8043,844,10.5,042aqky30
+1475,48,University of Belgrade,Univ Belgrade,RS,7922,482,6.1,02qsmb048
+309,49,University of Leeds,Univ Leeds,GB,7799,1083,13.9,024mrxd33
+479,50,University of Amsterdam,Univ Amsterdam,NL,7761,1200,15.5,04dkp9463
+626,51,University of Barcelona,Univ Barcelona,ES,7729,860,11.1,021018s57
+1399,52,Karlsruhe Institute of Technology,Karlsruhe Inst Technol,DE,7718,682,8.8,04t3en479
+362,53,National and Kapodistrian University of Athens,Natl & Kapodistrian Univ Athens,GR,7717,883,11.4,04gnjpq42
+371,54,Aristotle University of Thessaloniki,Aristotle Univ Thessaloniki,GR,7681,764,9.9,02j61yw88
+280,55,University of Bristol,Univ Bristol,GB,7537,1061,14.1,0524sp257
+693,56,University of Bern,Univ Bern,CH,7489,1032,13.8,02k7v4d05
+673,57,University of Gothenburg,Univ Gothenburg,SE,7478,916,12.3,01tm6cn81
+232,58,Friedrich-Alexander-Universität Erlangen-Nürnberg,Friedrich-Alexander-Univ Erlangen-Nürnberg,DE,7473,757,10.1,00f7hpc57
+649,59,Complutense University of Madrid,Complutense Univ Madrid,ES,7438,656,8.8,02p0gd045
+348,60,The University of Sheffield,Univ Sheffield,GB,7423,943,12.7,05krs5044
+301,61,University of Glasgow,Univ Glasgow,GB,7361,1058,14.4,00vtgdb53
+454,62,University of Turin,Univ Turin,IT,7340,885,12.1,048tbm396
+95,63,Charles University,Charles Univ,CZ,7319,619,8.5,024d6js02
+441,64,University of Pisa,Univ Pisa,IT,7311,862,11.8,03ad39j10
+78,65,University of Zagreb,Univ Zagreb,HR,6966,468,6.7,00mv6sv71
+665,66,University of Seville,Univ Seville,ES,6965,657,9.4,03yxnpp24
+638,67,University of Granada,Univ Granada,ES,6772,682,10.1,04njjy449
+516,68,Jagiellonian University,Jagiellonian Univ,PL,6579,519,7.9,03bqmcz70
+2641,69,Aix-Marseille University,Aix-Marseille Univ,FR,6572,647,9.8,035xkbk20
+349,70,University of Southampton,Univ Southampton,GB,6528,846,13.0,01ryk1543
+111,71,Technical University of Denmark,Tech Univ Denmark,DK,6491,782,12.0,04qtj9h94
+494,72,Wageningen University & Research,Wageningen Univ & Res,NL,6471,935,14.5,04qw24q55
+400,73,University College Dublin,Univ Coll Dublin,IE,6471,827,12.8,05m7pjf47
+625,74,Universitat Autònoma de Barcelona,Univ Aut Barcelona,ES,6389,681,10.7,052g8jq94
+488,75,Maastricht University,Maastricht Univ,NL,6373,850,13.3,02jz4aj89
+668,76,University of Valencia,Univ Valencia,ES,6338,662,10.5,043nxc105
+696,77,University of Geneva,Univ Geneva,CH,6117,853,14.0,01swzsf04
+697,78,Ecole Polytechnique Fédérale de Lausanne,Ecole Polytech Fed Lausanne,CH,6079,992,16.3,02s376052
+549,79,University of Coimbra,Univ Coimbra,PT,6072,622,10.2,04z8k9a98
+335,80,Newcastle University,Newcastle Univ,GB,6025,822,13.6,01kj2bm70
+619,81,University of Ljubljana,Univ Ljubljana,SI,6001,521,8.7,05njb9z20
+216,82,Humboldt-Universität zu Berlin,Humboldt Univ Berlin,DE,5987,789,13.2,01hcx6992
+480,83,Vrije Universiteit Amsterdam,Vrije Univ Amsterdam,NL,5979,906,15.2,008xxew50
+215,84,Freie Universität Berlin,Freie Univ Berlin,DE,5949,756,12.7,046ak2485
+236,85,University of Freiburg,Univ Freiburg,DE,5929,715,12.1,0245cg223
+514,86,AGH University of Science and Technology,AGH Univ Sci & Technol,PL,5923,375,6.3,00bas1c41
+453,87,Politecnico di Torino,Politec Torino,IT,5905,590,10.0,00bgk9508
+112,88,University of Southern Denmark,Univ Southern Denmark,DK,5897,678,11.5,03yrrjy16
+690,89,University of Basel,Univ Basel,CH,5810,838,14.4,02s6k3f65
+33166,90,"University of Health Sciences, Turkey",Univ Hlth Sci - Turkey,TR,5796,200,3.5,03k7bde87
+101,91,Aalborg University,Aalborg Univ,DK,5783,659,11.4,04m5j1k67
+220,92,University of Bonn,Univ Bonn,DE,5717,685,12.0,041nas322
+421,93,University of Genoa,Univ Genoa,IT,5715,575,10.1,0107c5v14
+849,94,Cardiff University,Cardiff Univ,GB,5688,747,13.1,03kk7td41
+648,95,Universidad Autónoma de Madrid,Univ Aut Madrid,ES,5674,609,10.7,01cby8j38
+289,96,The University of Warwick,Univ Warwick,GB,5672,753,13.3,01a77tt86
+270,97,Eberhard Karls University of Tübingen,Eberhard Karls Univ Tübingen,DE,5541,647,11.7,03a1kwz48
+698,98,University of Lausanne,Univ Lausanne,CH,5505,779,14.2,019whta54
+711,99,Hacettepe University,Hacettepe Univ,TR,5438,357,6.6,04kwvgz42
+24,100,University of Vienna,Univ Vienna,AT,5433,714,13.1,03prydq77
+299,101,University of Exeter,Univ Exeter,GB,5391,857,15.9,03yghzc09
+427,102,Università Cattolica del Sacro Cuore,Univ Cattolica Sacro Cuore,IT,5339,671,12.6,03h7r5v07
+235,103,Goethe University Frankfurt,Goethe Univ Frankfurt,DE,5315,636,12.0,04cvxnb49
+883,104,University of Münster,Univ Münster,DE,5304,667,12.6,00pd74e08
+644,105,University of the Basque Country,Univ Basque Country,ES,5290,500,9.4,000xsnr85
+252,106,University of Cologne,Univ Cologne,DE,5234,619,11.8,00rcxh774
+1317,107,Medical University of Vienna,Med Univ Vienna,AT,5217,647,12.4,05n3x4p02
+667,108,Universitat Politècnica de València,Univ Politec València,ES,5204,441,8.5,01460j859
+437,109,University of Palermo,Univ Palermo,IT,5148,567,11.0,044k9ta02
+627,110,"Universitat Politècnica de Catalunya, BarcelonaTech",Univ Politec Catalunya - BarcelonaTech,ES,5109,464,9.1,03mb6wj31
+238,111,Georg-August-Universität Göttingen,Georg-August-Univ Göttingen,DE,5107,677,13.3,01y9bpm73
+10561,112,Université Grenoble Alpes,Univ Grenoble Alpes,FR,5103,437,8.6,02rx3b187
+407,113,University of Bari Aldo Moro,Univ Bari Aldo Moro,IT,5103,690,13.5,027ynra39
+70011,114,University of Montpellier (EPE),Univ Montpellier (EPE),FR,5101,514,10.1,051escj72
+1034,115,Queen Mary University of London,Queen Mary Univ London,GB,5031,821,16.3,026zzn846
+547,116,University of Aveiro,Univ Aveiro,PT,5017,474,9.5,00nt41z93
+685,117,KTH Royal Institute of Technology,KTH Royal Inst Technol,SE,5011,596,11.9,026vcq606
+399,118,"Trinity College Dublin, The University of Dublin",Trinity Coll Dublin,IE,4982,620,12.5,02tyrky19
+447,119,University of Rome Tor Vergata,Univ Rome Tor Vergata,IT,4981,517,10.4,02p77k626
+7268,120,University of Bordeaux,Univ Bordeaux,FR,4927,507,10.3,057qpr032
+35,121,University of Antwerp,Univ Antwerp,BE,4877,548,11.2,008x57b05
+2662,122,Claude Bernard Lyon 1 University,Claude Bernard Lyon 1 Univ,FR,4870,501,10.3,029brtt94
+233,123,University of Duisburg-Essen,Univ Duisburg-Essen,DE,4818,497,10.3,04mz5ra38
+219,124,Ruhr-Universität Bochum,Ruhr-Univ Bochum,DE,4815,491,10.2,04tsk2644
+497,125,University of Bergen,Univ Bergen,NO,4806,538,11.2,03zga2b32
+483,126,Eindhoven University of Technology,Eindhoven Univ Technol,NL,4762,593,12.4,02c2kyt77
+548,127,University of Minho,Univ Minho,PT,4697,444,9.5,037wpkx04
+687,128,Stockholm University,Stockholm Univ,SE,4647,570,12.3,05f0yaq80
+416,129,University of Catania,Univ Catania,IT,4628,572,12.4,03a64bh57
+730,130,İstanbul Technical University,İstanbul Tech Univ,TR,4587,315,6.9,059636586
+257,131,Johannes Gutenberg University Mainz,Johannes Gutenberg Univ Mainz,DE,4546,577,12.7,023b0x485
+651,132,Technical University of Madrid,Tech Univ Madrid,ES,4482,372,8.3,03n6nwv02
+10554,133,Université PSL,Univ PSL,FR,4436,547,12.3,013cjyk83
+677,134,Linköping University,Linköping Univ,SE,4426,477,10.8,05ynxx418
+430,135,University of Milano-Bicocca,Univ Milano-Bicocca,IT,4361,469,10.8,01ynf4891
+273,136,Julius-Maximilians-Universität Würzburg,Julius-Maximilians-Univ Würzburg,DE,4359,540,12.4,00fbnyb24
+671,137,University of Zaragoza,Univ Zaragoza,ES,4312,387,9.0,012a91z28
+813,138,University of Salerno,Univ Salerno,IT,4305,497,11.6,0192m2k53
+229,139,Heinrich Heine University Düsseldorf,Heinrich Heine Univ Düsseldorf,DE,4280,473,11.0,024z2rq82
+781,140,Queen's University Belfast,Queen's Univ Belfast,GB,4276,630,14.7,00hswnk62
+357,141,University of York,Univ York,GB,4259,523,12.3,04m01e293
+538,142,University of Warsaw,Univ Warsaw,PL,4233,348,8.2,039bjqg32
+133,143,University of Turku,Univ Turku,FI,4232,437,10.3,05vghhr25
+254,144,Leipzig University,Leipzig Univ,DE,4231,486,11.5,03s7gtk40
+484,145,University of Twente,Univ Twente,NL,4226,487,11.5,006hf6230
+1143,146,Saint Petersburg State University,St Petersburg State Univ,RU,4217,120,2.9,023znxa73
+1400,147,Aalto University,Aalto Univ,FI,4217,544,12.9,020hwjq30
+217,148,Technische Universität Berlin,Tech Univ Berlin,DE,4150,425,10.2,03v4gjf40
+45,149,Université Catholique de Louvain,Univ Catholique Louvain,BE,4129,441,10.7,02495e989
+293,150,Durham University,Durham Univ,GB,4107,569,13.9,01v29qb04
+269,151,University of Stuttgart,Univ Stuttgart,DE,4095,305,7.5,04vnq7t77
+369,152,University of Patras,Univ Patras,GR,4041,400,9.9,017wvtq80
+226,153,Technische Universität Darmstadt,Tech Univ Darmstadt,DE,4019,351,8.7,05n911h24
+707,154,Ankara University,Ankara Univ,TR,3999,212,5.3,01wntqw50
+19,155,Vienna University of Technology,Vienna Univ Technol,AT,3957,322,8.1,04d836q62
+2701,156,Université de Lorraine,Univ Lorraine,FR,3955,323,8.2,04vfs2w97
+34448,157,Tampere University,Tampere Univ,FI,3916,408,10.4,033003e23
+688,158,Umeå University,Umeå Univ,SE,3883,374,9.6,05kb8h459
+36,159,Vrije Universiteit Brussel,Vrije Univ Brussel,BE,3875,419,10.8,006e5kg04
+128,160,University of Oulu,Univ Oulu,FI,3872,457,11.8,03yj89h83
+710,161,Gazi University,Gazi Univ,TR,3868,299,7.7,054xkpr46
+439,162,University of Pavia,Univ Pavia,IT,3859,444,11.5,00s6t1f81
+40,163,Université Libre de Bruxelles,Univ Libre Bruxelles,BE,3858,389,10.1,01r9htc13
+672,164,Chalmers University of Technology,Chalmers Univ Technol,SE,3858,464,12.0,040wg7k59
+433,165,University of Campania ,Univ Campania Luigi Vanvitelli,IT,3823,521,13.6,
+424,166,University of Messina,Univ Messina,IT,3765,468,12.4,05ctdxz19
+539,167,Warsaw University of Technology,Warsaw Univ Technol,PL,3732,185,5.0,00y0xnp53
+2634,168,University of Strasbourg,Univ Strasbourg,FR,3727,378,10.1,00pg6eq24
+247,169,Friedrich Schiller University Jena,Friedrich Schiller Univ Jena,DE,3660,382,10.4,05qpz1x62
+44,170,University of Liège,Univ Liège,BE,3641,353,9.7,00afp2z80
+84,171,Masaryk University,Masaryk Univ,CZ,3634,310,8.5,02j46qs45
+395,172,University College Cork,Univ Coll Cork,IE,3628,422,11.6,03265fv13
+737,173,Ege University,Ege Univ,TR,3627,208,5.7,02eaafc18
+461,174,University of Verona,Univ Verona,IT,3622,424,11.7,039bp8j42
+302,175,University of Strathclyde,Univ Strathclyde,GB,3619,437,12.1,00n3w3b69
+10,176,University of Innsbruck,Univ Innsbruck,AT,3607,396,11.0,054pv6659
+438,177,University of Parma,Univ Parma,IT,3592,378,10.5,02k7wn190
+251,178,Kiel University,Kiel Univ,DE,3584,352,9.8,04v76ef78
+70010,179,Université de Lille (EPE),Univ Lille (EPE),FR,3570,321,9.0,02kzqn938
+363,180,National Technical University of Athens,Natl Tech Univ Athens,GR,3525,353,10.0,03cx6bg69
+431,181,University of Modena and Reggio Emilia,Univ Modena & Reggio Emilia,IT,3520,350,10.0,02d4c4y02
+812,182,University of Perugia,Univ Perugia,IT,3502,360,10.3,00x27da85
+245,183,Gottfried Wilhelm Leibniz Universität Hannover,Gottfried Wilhelm Leibniz Univ Hannover,DE,3492,320,9.2,0304hq317
+559,184,Universidade Nova de Lisboa,Univ Nova Lisboa,PT,3484,372,10.7,02xankh89
+373,185,University of Thessaly,Univ Thessaly,GR,3468,300,8.6,04v4g9h31
+509,186,Silesian University of Technology,Silesian Univ Technol,PL,3394,276,8.1,02dyjk442
+731,187,İstanbul University,İstanbul Univ,TR,3394,167,4.9,03a5qrr21
+276,188,University of Bath,Univ Bath,GB,3383,494,14.6,002h8g185
+634,189,University of Castilla-La Mancha,Univ Castilla-La Mancha,ES,3372,343,10.2,05r78ng12
+654,190,University of Malaga,Univ Malaga,ES,3350,280,8.3,036b2ww28
+656,191,University of Murcia,Univ Murcia,ES,3342,306,9.2,03p3aeb86
+664,192,University of Santiago de Compostela,Univ Santiago Compostela,ES,3341,329,9.8,030eybx10
+455,193,University of Trento,Univ Trento,IT,3330,346,10.4,05trd4x28
+55,194,University of Novi Sad,Univ Novi Sad,RS,3328,216,6.5,00xa57a59
+70034,195,Université de Toulouse (EPE),Univ Toulouse (EPE),FR,3292,350,10.6,01ahyrz84
+266,196,Universität Regensburg,Univ Regensburg,DE,3236,332,10.2,01eezs655
+662,197,University of Salamanca,Univ Salamanca,ES,3210,270,8.4,02f40zc51
+303,198,University of Surrey,Univ Surrey,GB,3191,489,15.3,00ks66431
+330,199,Loughborough University,Loughborough Univ,GB,3171,405,12.8,04vg4w365
+405,200,Università Politecnica delle Marche,Univ Politec Marche,IT,3157,403,12.8,00x69rs40
+311,201,University of Leicester,Univ Leicester,GB,3156,425,13.5,04h699437
+1477,202,University of Eastern Finland,Univ Eastern Finland,FI,3152,357,11.3,00cyydd11
+735,203,Yıldız Technical University,Yıldız Tech Univ,TR,3149,262,8.3,0547yzj13
+794,204,Lancaster University,Lancaster Univ,GB,3129,411,13.1,04f2nsd36
+885,205,Ulm University,Ulm Univ,DE,3098,318,10.2,032000t02
+402,206,University of Galway,Univ Galway,IE,3095,395,12.8,03bea9k73
+723,207,Atatürk University,Atatürk Univ,TR,3090,229,7.4,03je5c526
+522,208,Adam Mickiewicz University in Poznań,Adam Mickiewicz Univ Poznań,PL,3036,235,7.7,04g6bbq64
+411,209,University of Cagliari,Univ Cagliari,IT,3000,279,9.3,003109y17
+536,210,Medical University of Warsaw,Med Univ Warsaw,PL,2989,313,10.5,04p2y4s44
+622,211,University of Alicante,Univ Alicante,ES,2979,264,8.8,05t8bcz72
+97,212,Czech Technical University in Prague,Czech Tech Univ Prague,CZ,2971,159,5.3,03kqpb082
+70014,213,Université de Rennes (EPE),Univ Rennes (EPE),FR,2961,252,8.5,015m7wh34
+657,214,University of Oviedo,Univ Oviedo,ES,2950,243,8.2,006gksa02
+854,215,Swedish University of Agricultural Sciences,Swed Univ Agr Sci,SE,2939,374,12.7,02yy8x990
+267,216,Saarland University,Saarland Univ,DE,2937,296,10.1,01jdpyv68
+237,217,Justus Liebig University Giessen,Justus Liebig Univ Giessen,DE,2921,298,10.2,033eqas34
+244,218,Hannover Medical School,Hannover Med Sch,DE,2918,316,10.8,00f2yqf98
+10560,219,Université Côte d'Azur,Univ Côte d'Azur,FR,2905,303,10.4,019tgvf94
+796,220,Northumbria University,Northumbria Univ,GB,2890,369,12.8,049e6bc10
+378,221,Budapest University of Technology and Economics,Budapest Univ Technol & Econ,HU,2885,193,6.7,02w42ss30
+670,222,Universidade de Vigo,Univ Vigo,ES,2855,310,10.8,05rdf8595
+1371,223,HSE University,HSE Univ,RU,2853,179,6.3,055f7t516
+410,224,Brescia University,Brescia Univ,IT,2837,336,11.8,02q2d2610
+227,225,TU Dortmund University,TU Dortmund Univ,DE,2835,259,9.1,01k97gp34
+320,226,London School of Hygiene & Tropical Medicine,London Sch Hyg & Trop Med,GB,2818,449,15.9,00a0jsq62
+385,227,University of Debrecen,Univ Debrecen,HU,2809,204,7.3,02xf66n48
+531,228,Nicolaus Copernicus University in Toruń,Nicolaus Copernicus Univ Toruń,PL,2809,221,7.9,0102mm775
+418,229,University of Ferrara,Univ Ferrara,IT,2790,309,11.1,041zkgm14
+125,230,University of Jyväskylä,Univ Jyväskylä,FI,2776,286,10.3,05n3dz165
+33893,231,İstanbul University Cerrahpaşa,İstanbul Univ Cerrahpaşa,TR,2772,143,5.2,01dzn5f42
+785,232,University of Sussex,Univ Sussex,GB,2751,393,14.3,00ayhx656
+10552,233,Institut Polytechnique de Paris (EPE),Inst Polytech Paris (EPE),FR,2745,254,9.3,042tfbd02
+608,234,Comenius University in Bratislava,Comenius Univ Bratislava,SK,2718,230,8.4,0587ef340
+501,235,UiT The Arctic University of Norway,UiT Arctic Univ Norway,NO,2717,268,9.9,00wge5k78
+382,236,Eötvös Loránd University,Eötvös Loránd Univ,HU,2711,193,7.1,01jsq2704
+472,237,Vilnius University,Vilnius Univ,LT,2711,176,6.5,03nadee84
+1037,238,London School of Economics and Political Science,London Sch Econ & Polit Sci,GB,2711,437,16.1,0090zs177
+70012,239,Nantes Université (EPE),Nantes Univ (EPE),FR,2709,248,9.1,03gnr7b55
+354,240,Swansea University,Swansea Univ,GB,2697,343,12.7,053fq8t95
+10109,241,University of Calabria,Univ Calabria,IT,2680,322,12.0,02rc97e94
+275,242,University of Aberdeen,Univ Aberdeen,GB,2653,290,10.9,016476m91
+525,243,Poznań University of Medical Sciences,Poznań Univ Med Sci,PL,2646,291,11.0,02zbb2597
+117,244,University of Tartu,Univ Tartu,EE,2645,244,9.2,03z77qz90
+736,245,Dokuz Eylül University,Dokuz Eylül Univ,TR,2638,135,5.1,00dbd8b73
+732,246,Marmara University,Marmara Univ,TR,2635,131,5.0,02kswqa67
+222,247,Technische Universität Braunschweig,Tech Univ Braunschweig,DE,2635,190,7.2,010nsgg66
+223,248,University of Bremen,Univ Bremen,DE,2623,219,8.4,04ers2y35
+391,249,University of Szeged,Univ Szeged,HU,2622,207,7.9,01pnej532
+456,250,University of Trieste,Univ Trieste,IT,2622,268,10.2,02n742c10
+265,251,University of Potsdam,Univ Potsdam,DE,2620,334,12.8,03bnmw459
+623,252,University of Extremadura,Univ Extremadura,ES,2601,179,6.9,0174shg90
+655,253,Rey Juan Carlos University,Rey Juan Carlos Univ,ES,2592,224,8.7,01v5cv687
+543,254,Wrocław Medical University,Wrocław Med Univ,PL,2587,350,13.5,01qpw1b93
+800,255,University of Reading,Univ Reading,GB,2576,345,13.4,05v62cm79
+880,256,Philipps-Universität Marburg,Philipps-Univ Marburg,DE,2576,261,10.1,01rdrb571
+506,257,Gdańsk University of Technology,Gdańsk Univ Technol,PL,2561,292,11.4,006x4sc24
+451,258,University of Siena,Univ Siena,IT,2557,264,10.3,01tevnk56
+712,259,Middle East Technical University,Middle East Tech Univ,TR,2524,192,7.6,014weej12
+256,260,Otto von Guericke University Magdeburg,Otto von Guericke Univ Magdeburg,DE,2508,214,8.5,00ggpsq73
+511,261,Medical University of Silesia,Med Univ Silesia,PL,2477,210,8.5,005k7hp45
+10084,262,Ural Federal University,Ural Fed Univ,RU,2456,123,5.0,00hs7dr46
+8,263,Graz University of Technology,Graz Univ Technol,AT,2453,192,7.8,00d7xrm67
+884,264,University of Rostock,Univ Rostock,DE,2450,179,7.3,03zdwsf69
+740,265,Erciyes University,Erciyes Univ,TR,2443,203,8.3,047g8vk19
+802,266,University of St Andrews,Univ St Andrews,GB,2432,295,12.1,02wn5qz54
+422,267,University of L'Aquila,Univ l'Aquila,IT,2427,253,10.4,01j9p1r26
+540,268,Warsaw University of Life Sciences,Warsaw Univ Life Sci,PL,2420,219,9.0,05srvzs48
+403,269,University of Limerick,Univ Limerick,IE,2405,297,12.4,00a0n9e72
+715,270,Akdeniz University,Akdeniz Univ,TR,2395,191,8.0,01m59r132
+218,271,Bielefeld University,Bielefeld Univ,DE,2386,256,10.7,02hpadn98
+417,272,Gabriele D'Annunzio University,Gabriele d'Annunzio Univ,IT,2379,302,12.7,00qjgza05
+669,273,University of Valladolid,Univ Valladolid,ES,2372,211,8.9,01fvbaw18
+55403,274,"City St George's, University of London",City St George's - Univ London,GB,2363,339,14.3,047ybhc09
+659,275,University of Navarra,Univ Navarra,ES,2355,254,10.8,02rxc7m23
+635,276,University of Cordoba,Univ Cordoba,ES,2341,203,8.7,05yc77b46
+526,277,Poznań University of Technology,Poznań Univ Technol,PL,2329,147,6.3,00p7p3302
+959,278,Medical University of Łódź,Med Univ Łódź,PL,2316,285,12.3,02t4ekc95
+365,279,University of Ioannina,Univ Ioannina,GR,2295,203,8.8,01qg3j183
+521,280,University of Warmia and Mazury in Olsztyn,Univ Warmia & Mazury Olsztyn,PL,2291,170,7.4,05s4feg49
+876,281,Martin Luther University Halle-Wittenberg,Martin Luther Univ Halle-Wittenberg,DE,2276,213,9.3,05gqaka33
+958,282,Medical University of Lublin,Med Univ Lublin,PL,2275,303,13.3,016f61126
+642,283,Universidad de La Laguna,Univ La Laguna,ES,2272,173,7.6,01r9z8p25
+666,284,Universitat Rovira i Virgili,Univ Rovira & Virgili,ES,2254,215,9.5,00g5sqv46
+976,285,University of Medicine and Pharmacy ,Univ Med & Pharma Carol Davila Bucharest,RO,2244,288,12.8,
+797,286,University of East Anglia,Univ East Anglia,GB,2237,303,13.5,026k5mg93
+989,287,Carlos III University of Madrid,Carlos III Univ Madrid,ES,2233,221,9.9,03ths8210
+473,288,University of Luxembourg,Univ Luxembourg,LU,2226,281,12.6,036x5ad56
+82,289,Brno University of Technology,Brno Univ Technol,CZ,2214,155,7.0,03613d656
+628,290,Pompeu Fabra University,Pompeu Fabra Univ,ES,2212,283,12.8,04n0g0b29
+384,291,Semmelweis University,Semmelweis Univ,HU,2198,266,12.1,01g9ty582
+739,292,Selçuk University,Selçuk Univ,TR,2167,150,6.9,045hgzm75
+621,293,University of Alcalá,Univ Alcalá,ES,2148,227,10.6,04pmn0e78
+517,294,Łódź University of Technology,Łódź Univ Technol,PL,2142,138,6.4,00s8fpf52
+705,295,Çukurova University,Çukurova Univ,TR,2126,116,5.5,05wxkj555
+571,296,Polytechnic University of Bucharest,Polytech Univ Bucharest,RO,2125,152,7.2,0558j5q12
+287,297,University of Ulster,Univ Ulster,GB,2120,253,12.0,01yp9g959
+214,298,University of Bayreuth,Univ Bayreuth,DE,2105,237,11.2,0234wmv40
+818,299,Vita-Salute San Raffaele University,Vita-Salute San Raffaele Univ,IT,2102,315,15.0,01gmqr298
+457,300,University of Udine,Univ Udine,IT,2077,204,9.8,05ht0mh31
+572,301,Babeș-Bolyai University,Babeș-Bolyai Univ,RO,2074,178,8.6,02rmd1t30
+331,302,Manchester Metropolitan University,Manchester Metropolitan Univ,GB,2069,272,13.1,02hstj355
+620,303,University of Maribor,Univ Maribor,SI,2063,176,8.5,01d5jce07
+2875,304,Peter the Great St. Petersburg Polytechnic University,Peter Great St Petersburg Polytech Univ,RU,2061,85,4.1,02x91aj62
+89,305,Palacký University Olomouc,Palacký Univ Olomouc,CZ,2029,145,7.1,04qxnmv42
+631,306,University of Cádiz,Univ Cádiz,ES,2026,155,7.7,04mxxkb11
+1315,307,Medical University of Graz,Med Univ Graz,AT,2019,254,12.6,02n0bts35
+1015,308,Koç University,Koç Univ,TR,2014,205,10.2,00jzwgz36
+718,309,Bursa Uludağ University,Bursa Uludağ Univ,TR,2014,121,6.0,03tg3eb07
+518,310,University of Łódź,Univ Łódź,PL,2011,179,8.9,05cq64r17
+722,311,Fırat University,Fırat Univ,TR,2003,172,8.6,05teb7b63
+10060,312,"Kazan Federal University, Volga",Kazan Fed Univ - Volga,RU,1999,88,4.4,05256ym39
+367,313,Democritus University of Thrace,Democritus Univ Thrace,GR,1998,178,8.9,03bfqnx40
+545,314,Wrocław University of Science and Technology,Wrocław Univ Sci & Technol,PL,1992,129,6.5,008fyn775
+21,315,"University of Natural Resources and Life Sciences, Vienna",Univ Nat Resources & Life Sci - Vienna,AT,1984,214,10.8,057ff4y42
+291,316,University of Dundee,Univ Dundee,GB,1976,263,13.3,03h2bxq36
+355,317,Brunel University London,Brunel Univ London,GB,1966,266,13.5,00dn4t376
+663,318,University of Cantabria,Univ Cantabria,ES,1962,183,9.3,046ffzj20
+747,319,Samsun Ondokuz Mayıs University,Samsun Ondokuz Mayıs Univ,TR,1954,144,7.4,028k5qw24
+14,320,Johannes Kepler University Linz,Johannes Kepler Univ Linz,AT,1944,178,9.1,052r2xn60
+1002,321,Universidad de Almería,Univ Almería,ES,1941,191,9.8,003d3xx08
+749,322,Karadeniz Technical University,Karadeniz Tech Univ,TR,1933,173,9.0,03z8fyr40
+960,323,Medical University of Gdańsk,Med Univ Gdańsk,PL,1932,199,10.3,019sbgd69
+70001,324,Université Clermont-Auvergne (EPE),Univ Clermont-Auvergne (EPE),FR,1929,168,8.7,01a8ajp46
+314,325,Liverpool John Moores University,Liverpool John Moores Univ,GB,1927,249,12.9,04zfme737
+283,326,University of Kent,Univ Kent,GB,1918,229,11.9,00xkeyj56
+401,327,Dublin City University,Dublin City Univ,IE,1900,246,13.0,04a1a1e81
+290,328,Cranfield University,Cranfield Univ,GB,1896,241,12.7,05cncd958
+448,329,Roma Tre University,Roma Tre Univ,IT,1885,165,8.8,05vf0dg29
+18960,330,Nazarbayev University,Nazarbayev Univ,KZ,1884,190,10.1,052bx8q98
+706,331,Sakarya University,Sakarya Univ,TR,1882,166,8.8,04ttnw109
+18676,332,Humanitas University,Humanitas Univ,IT,1878,294,15.7,020dggs04
+741,333,Kocaeli University,Kocaeli Univ,TR,1876,108,5.8,0411seq30
+336,334,Nottingham Trent University,Nottingham Trent Univ,GB,1857,262,14.1,04xyxjd90
+500,335,University of Stavanger,Univ Stavanger,NO,1855,209,11.3,02qte9q33
+70018,336,Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau,Rheinland-Pfälzische Tech Univ Kaiserslautern-Landau,DE,1847,142,7.7,01qrts582
+344,337,University of Portsmouth,Univ Portsmouth,GB,1845,257,14.0,03ykbk197
+10080,338,Tomsk State University,Tomsk State Univ,RU,1840,71,3.9,02he2nc27
+998,339,Miguel Hernández University,Miguel Hernández Univ,ES,1836,155,8.5,01azzms13
+6,340,University of Graz,Univ Graz,AT,1834,197,10.8,01faaaf77
+99,341,Czech University of Life Sciences Prague,Czech Univ Life Sci Prague,CZ,1820,201,11.0,0415vcw02
+491,342,Tilburg University,Tilburg Univ,NL,1818,227,12.5,04b8v1s79
+678,343,Luleå University of Technology,Luleå Univ Technol,SE,1816,206,11.3,016st3p78
+261,344,Carl von Ossietzky University of Oldenburg,Carl von Ossietzky Univ Oldenburg,DE,1816,143,7.9,033n9gh91
+640,345,University of Jaén,Univ Jaén,ES,1800,201,11.2,0122p5f64
+878,346,University of Luebeck,Univ Luebeck,DE,1795,189,10.6,00t3r8h32
+239,347,University of Greifswald,Univ Greifswald,DE,1789,176,9.8,00r1edq15
+75,348,University of Split,Univ Split,HR,1785,136,7.6,00m31ft63
+389,349,University of Pécs,Univ Pécs,HU,1784,162,9.1,037b5pv06
+964,350,Poznań University of Life Sciences,Poznań Univ Life Sci,PL,1779,155,8.7,03tth1e03
+253,351,University of Konstanz,Univ Konstanz,DE,1768,232,13.1,0546hnb39
+286,352,University of Essex,Univ Essex,GB,1764,234,13.3,02nkf1q06
+1003,353,Universitat Jaume I,Univ Jaume I,ES,1751,165,9.4,02ws1xc11
+512,354,University of Silesia in Katowice,Univ Silesia Katowice,PL,1744,88,5.1,0104rcc94
+507,355,University of Gdańsk,Univ Gdańsk,PL,1733,135,7.8,011dv8m48
+2882,356,Southern Federal University,Southern Fed Univ,RU,1720,73,4.2,01tv9ph92
+25056,357,University of West Attica,Univ West Attica,GR,1701,147,8.6,00r2r5k05
+641,358,University of A Coruña,Univ A Coruña,ES,1695,124,7.3,01qckj285
+394,359,University of Iceland,Univ Iceland,IS,1687,140,8.3,01db6h964
+1033,360,Eskişehir Osmangazi University,Eskişehir Osmangazi Univ,TR,1683,90,5.4,01dzjez04
+288,361,Coventry University,Coventry Univ,GB,1669,171,10.2,01tgmhj36
+423,362,Università del Salento,Univ Salento,IT,1649,195,11.8,03fc1k060
+682,363,Örebro University,Örebro Univ,SE,1644,158,9.6,05kytsw45
+92,364,VŠB - Technical University of Ostrava,VŠB - Tech Univ Ostrava,CZ,1643,118,7.2,05x8mcb75
+341,365,University of Plymouth,Univ Plymouth,GB,1643,195,11.9,008n7pv89
+877,366,University of Hohenheim,Univ Hohenheim,DE,1641,157,9.5,00b1c9541
+450,367,University of Sassari,Univ Sassari,IT,1635,173,10.6,01bnjbv91
+809,368,University ,Univ Catanzaro,IT,1634,207,12.6,
+542,369,University of Wrocław,Univ Wrocław,PL,1623,109,6.7,00yae6e25
+807,370,Politecnico di Bari,Politec Bari,IT,1622,205,12.7,03c44v465
+3736,371,University of Nis,Univ Nis,RS,1621,89,5.5,00965bg92
+658,372,University of the Balearic Islands,Univ Balearic Islands,ES,1617,154,9.5,03e10x626
+614,373,Technical University of Košice,Tech Univ Košice,SK,1614,89,5.5,05xm08015
+9692,374,Novosibirsk State University,Novosibirsk State Univ,RU,1595,48,3.0,04t2ss102
+295,375,Heriot-Watt University,Heriot-Watt Univ,GB,1594,193,12.1,04mghma93
+334,376,The Open University,Open Univ,GB,1593,170,10.7,05mzfcs16
+550,377,University of Beira Interior,Univ Beira Interior,PT,1592,188,11.8,03nf36p02
+576,378,"Iuliu Hațieganu University of Medicine and Pharmacy, Cluj-Napoca",Iuliu Hațieganu Univ Med & Pharma - Cluj-Napoca,RO,1590,204,12.8,051h0cw83
+53047,379,Near East University,Near East Univ,CY,1589,144,9.0,02x8svs93
+81,380,University of Cyprus,Univ Cyprus,CY,1578,154,9.8,02qjrjx09
+810,381,University of Eastern Piedmont Amedeo Avogadro,Univ Eastern Piedmont Amedeo Avogadro,IT,1557,169,10.8,04387x656
+115,382,Tallinn University of Technology,Tallinn Univ Technol,EE,1553,129,8.3,0443cwa12
+250,383,University of Kassel,Univ Kassel,DE,1550,115,7.4,04zc7p361
+637,384,University of Girona,Univ Girona,ES,1546,145,9.4,01xdxns91
+475,385,University of Malta,Univ Malta,MT,1543,104,6.7,03a62bv60
+570,386,University of Bucharest,Univ Bucharest,RO,1540,143,9.3,02x2v6p15
+1045,387,Royal College of Surgeons in Ireland,Royal Coll Surgeons Ireland,IE,1537,192,12.5,01hxy9878
+16448,388,Necmettin Erbakan University,Necmettin Erbakan Univ,TR,1528,106,6.9,013s3zh21
+643,389,University of Las Palmas de Gran Canaria,Univ Las Palmas Gran Canaria,ES,1527,105,6.9,01teme464
+947,390,Medical University of Białystok,Med Univ Białystok,PL,1526,202,13.3,00y4ya841
+695,391,University of Fribourg,Univ Fribourg,CH,1522,184,12.1,022fs9h90
+743,392,İnönü University,İnönü Univ,TR,1516,83,5.5,04asck240
+466,393,Kaunas University of Technology,Kaunas Univ Technol,LT,1515,119,7.9,01me6gb93
+750,394,Yüzüncü Yıl University,Yüzüncü Yıl Univ,TR,1515,89,5.9,041jyzp61
+53829,395,IM Sechenov First Moscow State Medical University,Sechenov Univ,RU,1508,139,9.2,02yqqv993
+10058,396,ITMO University,ITMO Univ,RU,1503,81,5.4,04txgxn49
+366,397,University of Crete,Univ Crete,GR,1502,167,11.1,00dr28g20
+611,398,Slovak University of Technology in Bratislava,Slovak Univ Technol Bratislava,SK,1502,59,3.9,0561ghm58
+616,399,University of Žilina,Univ Žilina,SK,1500,81,5.4,031wwwj55
+2594,400,Université de Tours,Univ Tours,FR,1495,131,8.8,02wwzvj46
+98,401,"University of Chemistry and Technology, Prague",Univ Chem & Technol - Prague,CZ,1493,94,6.3,05ggn0a85
+10068,402,RUDN University,RUDN Univ,RU,1489,107,7.2,02dn9h927
+1025,403,Cumhuriyet University,Cumhuriyet Univ,TR,1486,105,7.0,04f81fm77
+2546,404,Université Paris-Est Créteil Val de Marne,Univ Paris-Est Créteil Val de Marne,FR,1482,153,10.4,05ggc9x40
+70023,405,Université Bourgogne Europe (EPE),Univ Bourgogne Europe (EPE),FR,1475,145,9.8,00g700j37
+281,406,"University of the West of England, Bristol",Univ West England - Bristol,GB,1467,162,11.0,02nwg5t34
+793,407,University of Huddersfield,Univ Huddersfield,GB,1457,185,12.7,05t1h8f27
+963,408,University of Life Sciences in Lublin,Univ Life Sci Lublin,PL,1448,102,7.0,03hq67y94
+74,409,University of Rijeka,Univ Rijeka,HR,1446,99,6.9,05r8dqr10
+975,410,"West Pomeranian University of Technology, Szczecin",West Pomeranian Univ Technol - Szczecin,PL,1438,70,4.9,0596m7f19
+719,411,Pamukkale University,Pamukkale Univ,TR,1436,75,5.2,01etz1309
+745,412,Mersin University,Mersin Univ,TR,1435,97,6.8,04nqdwb39
+811,413,University of Insubria,Univ Insubria,IT,1429,170,11.9,00s409261
+495,414,Norwegian University of Life Sciences,Norwegian Univ Life Sci,NO,1426,147,10.3,04a1mvv97
+790,415,Aston University,Aston Univ,GB,1426,224,15.7,05j0ve876
+10548,416,Gustave Eiffel University,Gustave Eiffel Univ,FR,1415,105,7.4,03x42jk29
+936,417,Cracow University of Technology,Cracow Univ Technol,PL,1407,107,7.6,00pdej676
+386,418,Hungarian University of Agriculture and Life Sciences,Hungarian Univ Agr & Life Sci,HU,1404,125,8.9,01394d192
+263,419,Paderborn University,Paderborn Univ,DE,1391,132,9.5,058kzsd48
+420,420,University of Foggia,Univ Foggia,IT,1388,181,13.0,01xtv3204
+31215,421,Polytechnic of Porto,Polytech Porto,PT,1381,98,7.1,04988re48
+459,422,Ca' Foscari University of Venice,Ca' Foscari Univ Venice,IT,1372,116,8.4,04yzxz566
+1011,423,Çanakkale Onsekiz Mart University,Çanakkale Onsekiz Mart Univ,TR,1370,78,5.7,05rsv8p09
+305,424,University of Hull,Univ Hull,GB,1369,151,11.0,04nkhwh30
+10248,425,University of Sarajevo,Univ Sarajevo,BA,1368,47,3.4,02hhwgd43
+224,426,Chemnitz University of Technology,Chemnitz Univ Technol,DE,1364,93,6.8,00a208s56
+127,427,Lappeenranta–Lahti University of Technology LUT,LUT Univ,FI,1361,188,13.8,0208vgz68
+646,428,University of Lleida,Univ Lleida,ES,1360,124,9.1,050c3cw24
+962,429,University of Agriculture in Kraków,Univ Agr Kraków,PL,1350,80,5.9,012dxyr07
+815,430,Università Campus Bio-Medico di Roma,Univ Campus Bio-Medico Roma,IT,1349,182,13.5,04gqx4x78
+73,431,Josip Juraj Strossmayer University of Osijek,Josip Juraj Strossmayer Univ Osijek,HR,1348,111,8.2,05sw4wc49
+41,432,Hasselt University,Hasselt Univ,BE,1341,142,10.6,04nbhqj75
+211,433,University of Augsburg,Univ Augsburg,DE,1338,155,11.6,03p14d497
+541,434,Wrocław University of Environmental and Life Sciences,Wrocław Univ Environ & Life Sci,PL,1337,101,7.6,05cs8k179
+10713,435,Oslo Metropolitan University,Oslo Metropolitan Univ,NO,1328,162,12.2,04q12yn84
+18621,436,İstanbul Medipol University,İstanbul Medipol Univ,TR,1325,110,8.3,037jwzz50
+725,437,Gaziantep University,Gaziantep Univ,TR,1323,81,6.1,020vvc407
+268,438,University of Siegen,Univ Siegen,DE,1322,123,9.3,02azyry73
+528,439,Rzeszów University of Technology,Rzeszów Univ Technol,PL,1322,84,6.3,056xse072
+353,440,"Royal Holloway, University of London",Royal Holloway - Univ London,GB,1322,166,12.5,04g2vpn86
+2881,441,Moscow Institute of Physics and Technology,Moscow Inst Phys & Technol,RU,1312,54,4.2,00v0z9322
+1316,442,Medical University of Innsbruck,Med Univ Innsbruck,AT,1310,154,11.7,03pt86f80
+18067,443,University of Kragujevac,Univ Kragujevac,RS,1307,111,8.5,04f7vj627
+529,444,Pomeranian Medical University in Szczecin,Pomeranian Med Univ Szczecin,PL,1291,162,12.5,01v1rak05
+562,445,University of Trás-os-Montes and Alto Douro,Univ Trás-os-Montes & Alto Douro,PT,1283,139,10.8,03qc8vh97
+55501,446,L'Institut Agro,Inst Agro,FR,1275,119,9.4,01dkyve95
+957,447,University of Rzeszów,Univ Rzeszów,PL,1275,128,10.0,03pfsnq21
+70024,448,Université de Bretagne Occidentale (EPE),Univ Bretagne Occidentale (EPE),FR,1271,92,7.3,0372th171
+806,449,Free University of Bozen-Bolzano,Free Univ Bozen-Bolzano,IT,1270,132,10.4,012ajp527
+708,450,Bilkent University,Bilkent Univ,TR,1268,102,8.1,02vh8a032
+586,451,"Victor Babeş University of Medicine and Pharmacy, Timisoara",Victor Babeş Univ Med & Pharma - Timisoara,RO,1267,147,11.6,00afdp487
+565,452,Transilvania University of Brasov,Transilvania Univ Brasov,RO,1266,103,8.1,01cg9ws23
+9988,453,ISCTE - University Institute of Lisbon,ISCTE - Univ Inst Lisbon,PT,1262,127,10.1,014837179
+650,454,National Distance Education University,Natl Distance Educ Univ,ES,1256,96,7.6,02msb5n36
+645,455,Universidad de León,Univ León,ES,1254,132,10.5,02tzt0b78
+313,456,University of Lincoln,Univ Lincoln,GB,1254,137,10.9,03yeq9x20
+2831,457,Lithuanian University of Health Sciences,Lithuanian Univ Hlth Sci,LT,1250,84,6.7,0069bkg23
+519,458,Maria Curie-Sklodowska University,Maria Curie-Sklodowska Univ,PL,1249,70,5.6,015h0qg34
+343,459,Bournemouth University,Bournemouth Univ,GB,1244,124,10.0,05wwcw481
+471,460,Vilnius Gediminas Technical University,Vilnius Gediminas Tech Univ,LT,1243,66,5.3,02x3e4q36
+977,461,Grigore T. Popa University of Medicine and Pharmacy Iași,Grigore T Popa Univ Med & Pharma Iași,RO,1240,153,12.3,03hd30t45
+1478,462,Linnaeus University,Linnaeus Univ,SE,1231,116,9.5,00j9qag85
+306,463,Keele University,Keele Univ,GB,1226,128,10.4,00340yn33
+1389,464,University of Agder,Univ Agder,NO,1225,169,13.8,03x297z98
+574,465,Technical University of Cluj-Napoca,Tech Univ Cluj-Napoca,RO,1223,89,7.2,03r8nwp71
+464,466,University of Latvia,Univ Latvia,LV,1222,57,4.7,05g3mes96
+359,467,Agricultural University of Athens,Agr Univ Athens,GR,1222,118,9.7,03xawq568
+2847,468,Taras Shevchenko National University of Kyiv,Taras Shevchenko Natl Univ Kyiv,UA,1217,35,2.9,02aaqv166
+304,469,University of Hertfordshire,Univ Hertfordshire,GB,1211,145,12.0,0267vjk41
+553,470,University of Algarve,Univ Algarve,PT,1211,117,9.6,014g34x36
+15,471,University of Salzburg,Univ Salzburg,AT,1205,109,9.1,05gs8cd61
+18998,472,İzmir Kâtip Çelebi University,İzmir Kâtip Çelebi Univ,TR,1202,59,4.9,024nx4843
+579,473,Alexandru Ioan Cuza University of Iaşi,Alexandru Ioan Cuza Univ Iaşi,RO,1201,89,7.4,022kvet57
+2630,474,University of Rouen,Univ Rouen,FR,1197,95,8.0,03nhjew95
+347,475,Sheffield Hallam University,Sheffield Hallam Univ,GB,1197,125,10.5,019wt1929
+205,476,The Bucharest University of Economic Studies,Bucharest Univ Econ Stud,RO,1194,91,7.6,04yvncj21
+18167,477,Gebze Technical University,Gebze Tech Univ,TR,1190,79,6.6,01sdnnq10
+368,478,University of the Aegean,Univ Aegean,GR,1190,96,8.1,03zsp3p94
+942,479,Lublin University of Technology,Lublin Univ Technol,PL,1190,103,8.7,024zjzd49
+726,480,Süleyman Demirel University,Süleyman Demirel Univ,TR,1183,85,7.2,04fjtte88
+53027,481,Skolkovo Institute of Science and Technology,Skolkovo Inst Sci & Technol,RU,1179,89,7.5,03f9nc143
+761,482,International Hellenic University,Intl Hellenic Univ,GR,1174,149,12.7,00708jp83
+70022,483,Université Marie & Louis Pasteur (EPE),Univ Marie & Louis Pasteur (EPE),FR,1173,118,10.0,04asdee31
+351,484,University of Stirling,Univ Stirling,GB,1171,146,12.4,045wgfr59
+118,485,Åbo Akademi University,Åbo Akademi Univ,FI,1170,114,9.7,029pk6x14
+12,486,Montanuniversität Leoben,Montanuniv Leoben,AT,1165,88,7.6,02fhfw393
+404,487,"National University of Ireland, Maynooth",Natl Univ Ireland - Maynooth,IE,1162,127,10.9,048nfjm95
+1016,488,Başkent University,Başkent Univ,TR,1158,42,3.6,02v9bqx10
+882,489,Technische Universität Bergakademie Freiberg,Tech Univ Bergakad Freiberg,DE,1156,72,6.2,031vc2293
+2604,490,University of Caen Normandy,Univ Caen Normandy,FR,1148,92,8.0,051kpcy16
+18893,491,Recep Tayyip Erdoğan University,Recep Tayyip Erdoğan Univ,TR,1146,81,7.1,0468j1635
+272,492,University of Wuppertal,Univ Wuppertal,DE,1133,98,8.6,00613ak93
+727,493,Boğaziçi University,Boğaziçi Univ,TR,1124,107,9.5,03z9tma90
+2660,494,University of Angers,Univ Angers,FR,1122,113,10.1,04yrqp957
+19100,495,Düzce University,Düzce Univ,TR,1112,117,10.5,04175wc52
+15067,496,Sant'Anna School for Advanced Studies,St Anna Sch Adv Stud,IT,1105,154,13.9,025602r80
+310,497,De Montfort University,De Montfort Univ,GB,1096,111,10.1,0312pnr83
+1023,498,Muğla Sıtkı Koçman University,Muğla Sıtkı Koçman Univ,TR,1089,55,5.1,05n2cz176
+9694,499,National Research Nuclear University MEPhI,Moscow Engn Phys Inst,RU,1089,35,3.2,04w8z7f34
+85,500,Mendel University,Mendel Univ,CZ,1084,77,7.1,058aeep47
+2621,501,University of Poitiers,Univ Poitiers,FR,1079,90,8.3,04xhy8q59
+551,502,University of Évora,Univ Évora,PT,1076,72,6.7,02gyps716
+556,503,Catholic University of Portugal,Cath Univ Portugal,PT,1071,132,12.3,03b9snr86
+2623,504,University of Reims Champagne-Ardenne,Univ Reims Champagne-Ardenne,FR,1070,60,5.6,03hypw319
+19102,505,Karabük University,Karabük Univ,TR,1070,109,10.2,04wy7gp54
+412,506,University of Camerino,Univ Camerino,IT,1070,109,10.2,0005w8d69
+1010,507,Celal Bayar University,Celal Bayar Univ,TR,1069,65,6.1,053f2w588
+326,508,University of Greenwich,Univ Greenwich,GB,1069,163,15.3,00bmj0a71
+165,509,al-Farabi Kazakh National University,Al-Farabi Kazakh Natl Univ,KZ,1056,61,5.7,03q0vrn42
+1013,510,Eastern Mediterranean University,Eastern Mediterranean Univ,CY,1055,134,12.7,00excyz84
+10074,511,South Ural State University,South Ural State Univ,RU,1044,86,8.2,03sfk2504
+720,512,Dicle University,Dicle Univ,TR,1037,64,6.2,0257dtg16
+285,513,Anglia Ruskin University,Anglia Ruskin Univ,GB,1035,110,10.7,0009t4v78
+1024,514,Harran University,Harran Univ,TR,1035,97,9.4,057qfs197
+534,515,"Military University of Technology, Warsaw",Mil Univ Technol - Warsaw,PL,1031,78,7.6,05fct5h31
+62,516,Sofia University St. Kliment Ohridski,Sofia Univ - Bulgaria,BG,1030,45,4.4,02jv3k292
+639,517,Universidad de Huelva,Univ Huelva,ES,1030,78,7.6,03a1kt624
+2649,518,University of Picardie Jules Verne,Univ Picardie Jules Verne,FR,1027,83,8.0,01gyxrk03
+434,519,Parthenope University of Naples,Parthenope Univ Naples,IT,1024,167,16.3,05pcv4v03
+462,520,Università degli Studi della Tuscia,Univ Tuscia,IT,1023,101,9.9,03svwq685
+33090,521,Ankara Yıldırım Beyazıt Üniversitesi,Ankara Yıldırım Beyazıt Univ,TR,1021,66,6.5,05ryemn72
+929,522,Riga Technical University,Riga Tech Univ,LV,1019,57,5.6,00twb6c09
+107,523,Copenhagen Business School,Copenhagen Bus Sch,DK,1019,167,16.4,04sppb023
+940,524,Częstochowa University of Technology,Częstochowa Univ Technol,PL,1019,56,5.5,046awyn59
+16362,525,National University of Science and Technology MISIS,Natl Univ Sci & Technol MISIS,RU,1018,54,5.3,019vsm959
+1032,526,Adnan Menderes University,Adnan Menderes Univ,TR,1016,50,4.9,03n7yzv56
+2783,527,Bordeaux INP,Bordeaux INP,FR,1014,77,7.6,054qv7y42
+999,528,Universidad Pablo de Olavide,Univ Pablo Olavide,ES,1013,86,8.4,02z749649
+18679,529,University College of Southeast Norway,Univ Coll Southeast Norway,NO,1012,113,11.1,05ecg5h20
+442,530,Mediterranea University of Reggio Calabria,Mediterranea Univ Reggio Calabria,IT,1008,88,8.7,041sz8d87
+408,531,University of Bergamo,Univ Bergamo,IT,1007,88,8.7,02mbd5571
+338,532,Oxford Brookes University,Oxford Brookes Univ,GB,1006,110,10.9,04v2twj65
+660,533,Public University of Navarra,Publ Univ Navarra,ES,1001,111,11.1,02z0cah89
+262,534,Osnabrück University,Osnabrück Univ,DE,997,99,10.0,04qmmjx98
+868,535,Malmö University,Malmö Univ,SE,996,100,10.0,05wp7an13
+1035,536,"Birkbeck, University of London",Birkbeck - Univ London,GB,995,143,14.4,02mb95055
+2883,537,Lobachevsky State University of Nizhni Novgorod,Lobachevsky State Univ Nizhni Novgorod,RU,992,38,3.9,01bb1zm18
+848,538,Bangor University,Bangor Univ,GB,989,125,12.6,006jb1a24
+345,539,University of Central Lancashire,Univ Cent Lancashire,GB,983,102,10.3,010jbqd54
+1004,540,University of Burgos,Univ Burgos,ES,979,85,8.7,049da5t36
+504,541,Białystok University of Technology,Białystok Univ Technol,PL,979,57,5.8,02bzfsy61
+346,542,The University of Salford,Univ Salford,GB,965,119,12.4,01tmqtf75
+308,543,Leeds Beckett University,Leeds Beckett Univ,GB,963,102,10.6,02xsh5r57
+699,544,Università della Svizzera italiana,Univ Svizzera italiana,CH,962,130,13.5,03c4atk17
+279,545,University of Brighton,Univ Brighton,GB,961,94,9.8,04kp2b655
+1008,546,Abant İzzet Baysal University,Abant İzzet Baysal Univ,TR,960,76,7.9,01x1kqx83
+783,547,University of Bradford,Univ Bradford,GB,955,114,12.0,00vs8d940
+22,548,University of Veterinary Medicine Vienna,Univ Vet Med Vienna,AT,952,96,10.1,01w6qp003
+1386,549,University of Mons,Univ Mons,BE,950,95,10.0,02qnnz951
+888,550,Technische Universität Ilmenau,Tech Univ Ilmenau,DE,947,62,6.5,01weqhp73
+898,551,Medical University of Sofia,Med Univ Sofia,BG,946,57,6.0,01n9zy652
+734,552,Sabancı University,Sabancı Univ,TR,938,121,12.9,049asqa32
+748,553,Tokat Gaziosmanpaşa University,Tokat Gaziosmanpaşa Univ,TR,938,78,8.3,01rpe9k96
+808,554,University of Basilicata,Univ Basilicata,IT,934,102,11.0,03tc05689
+879,555,University of Mannheim,Univ Mannheim,DE,934,128,13.7,031bsb921
+18901,556,Lviv Polytechnic National University,Lviv Polytech Natl Univ,UA,928,40,4.3,0542q3127
+1043,557,University of the Bundeswehr Munich,Univ Bundeswehr Munich,DE,928,59,6.4,05kkv3f82
+787,558,Birmingham City University,Birmingham City Univ,GB,927,105,11.3,00t67pt25
+721,559,Trakya University,Trakya Univ,TR,923,36,3.9,00xa0xn82
+1022,560,Kahramanmaraş Sütçü İmam University,Kahramanmaraş Sütçü İmam Univ,TR,922,57,6.2,03gn5cg19
+887,561,Witten/Herdecke University,Witten/Herdecke Univ,DE,913,105,11.5,00yq55g44
+530,562,University of Szczecin,Univ Szczecin,PL,911,63,6.9,05vmz5070
+788,563,University of Derby,Univ Derby,GB,906,96,10.6,02yhrrk59
+632,564,Universidad Politécnica de Cartagena,Univ Politec Cartagena,ES,905,65,7.2,02k5kx966
+113,565,Roskilde University,Roskilde Univ,DK,903,93,10.3,014axpa37
+87,566,University of South Bohemia in České Budějovice,Univ South Bohemia České Budějovice,CZ,903,84,9.4,033n3pw66
+1007,567,Bülent Ecevit University,Bülent Ecevit Univ,TR,899,69,7.7,01dvabv26
+759,568,Ss. Cyril and Methodius University in Skopje,Ss Cyril & Methodius Univ Skopje,MK,898,37,4.2,02wk2vx54
+31910,569,Western Norway University of Applied Sciences,Western Norway Univ Appl Sci,NO,896,73,8.1,05phns765
+297,570,Edinburgh Napier University,Edinburgh Napier Univ,GB,892,118,13.2,03zjvnn91
+467,571,Vytautas Magnus University,Vytautas Magnus Univ,LT,892,67,7.5,04y7eh037
+53293,572,Eskisehir Technical University,Eskisehir Tech Univ,TR,892,53,5.9,00gcgqv39
+874,573,University of Veterinary Medicine Hannover,Univ Vet Med Hannover,DE,891,66,7.4,015qjqf64
+967,574,University of Oradea,Univ Oradea,RO,889,131,14.7,00wzhv093
+1027,575,Afyon Kocatepe University,Afyon Kocatepe Univ,TR,888,56,6.4,03a1crh56
+584,576,Politehnica University of Timișoara,Politehnica Univ Timişoara,RO,887,57,6.5,02v91gy68
+702,577,University of St Gallen,Univ St Gallen,CH,887,125,14.1,0561a3s31
+33269,578,Technological University Dublin,Technol Univ Dublin,IE,883,111,12.6,04t0qbt32
+33074,579,İstanbul Medeniyet University,İstanbul Medeniyet Univ,TR,876,52,6.0,05j1qpr59
+2848,580,National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”,Kyiv Polytech Inst,UA,875,26,2.9,00syn5v21
+2703,581,University of Orléans,Univ Orléans,FR,872,94,10.8,014zrew76
+746,582,Niğde Ömer Halisdemir University,Niğde Ömer Halisdemir Univ,TR,871,52,5.9,03ejnre35
+18165,583,Namık Kemal University,Namık Kemal Univ,TR,869,34,4.0,01a0mk874
+738,584,İzmir Institute of Technology,İzmir Inst Technol,TR,869,54,6.2,03stptj97
+55785,585,"George Emil Palade University of Medicine, Pharmacy, Science, and Technology of Târgu Mureş",G.E. Palade Univ Med Pharm Sci & Technol Târgu Mureş,RO,864,101,11.7,03gwbzf29
+33056,586,Aksaray University,Aksaray Univ,TR,860,52,6.1,026db3d50
+333,587,Teesside University,Teesside Univ,GB,859,128,14.9,03z28gk75
+716,588,Bahçeşehir University,Bahçeşehir Univ,TR,854,61,7.2,00yze4d93
+580,589,Gheorghe Asachi Technical University of Iaşi,Gheorghe Asachi Tech Univ Iaşi,RO,849,52,6.1,014zxnz40
+30337,590,University of Hradec Králové,Univ Hradec Králové,CZ,849,124,14.6,05k238v14
+2868,591,Polytechnic Institute of Bragança,Polytech Inst Bragança,PT,849,73,8.6,00prsav78
+2802,592,Ecole Normale Supérieure de Lyon,École Normale Sup - Lyon,FR,843,94,11.2,04zmssz18
+388,593,University of Miskolc,Univ Miskolc,HU,833,52,6.2,038g7dk46
+33068,594,Erzincan Binali Yıldırım University,Erzincan Binali Yıldırım Univ,TR,825,55,6.7,02h1e8605
+428,595,Bocconi University,Bocconi Univ,IT,825,141,17.1,05crjpb27
+91,596,University of Ostrava,Univ Ostrava,CZ,817,49,6.0,00pyqav47
+33163,597,Burdur Mehmet Akif Ersoy University,Burdur Mehmet Akif Ersoy Univ,TR,812,45,5.5,04xk0dc21
+966,598,Universității „Dunărea de Jos” din Galați,Univ Galati,RO,809,83,10.2,052sta926
+33077,599,Kastamonu University,Kastamonu Univ,TR,806,69,8.6,015scty35
+613,600,Pavol Jozef Šafárik University in Košice,Pavol Jozef Šafárik Univ Košice,SK,804,63,7.9,039965637
+370,601,University of Piraeus,Univ Piraeus,GR,804,77,9.5,02qs84g94
+413,602,University of Molise,Univ Molise,IT,803,87,10.8,04z08z627
+31908,603,Nord University,Nord Univ,NO,803,90,11.2,030mwrt98
+10343,604,Paracelsus Medical University,Paracelsus Med Univ,AT,796,88,11.0,03z3mg085
+2773,605,Institut National des Sciences Appliquées - INSA Lyon,Inst Natl Sci Appl Lyon,FR,795,64,8.0,050jn9y42
+100,606,Tomas Bata University in Zlín,Tomas Bata Univ Zlín,CZ,795,42,5.3,04nayfw11
+208,607,University of Western Macedonia,Univ Western Macedonia,GR,793,76,9.6,00a5pe906
+1360,608,SISSA - Scuola Internazionale Superiore di Studi Avanzati,SISSA,IT,792,106,13.3,004fze387
+192,609,University of Nicosia,Univ Nicosia,CY,790,104,13.2,04v18t651
+629,610,Ramon Llull University,Ramon Llull Univ,ES,788,80,10.2,04p9k2z50
+30572,611,Brandenburg University of Technology Cottbus-Senftenberg,Brandenburg Univ Technol Cottbus-Senftenberg,DE,786,54,6.8,02wxx3e24
+33070,612,Giresun University,Giresun Univ,TR,779,63,8.1,05szaq822
+458,613,University of Urbino Carlo Bo,Univ Urbino Carlo Bo,IT,778,73,9.4,04q4kt073
+94,614,University of West Bohemia,Univ West Bohemia,CZ,775,41,5.3,040t43x18
+2779,615,Institut National Polytechnique de Toulouse,Inst Natl Polytech Toulouse,FR,774,62,8.0,033p9g875
+322,616,Middlesex University,Middlesex Univ,GB,772,91,11.8,01rv4p989
+1038,617,"Royal Veterinary College, University of London",Royal Vet Coll - Univ London,GB,770,94,12.2,01wka8n18
+676,618,Karlstad University,Karlstad Univ,SE,769,79,10.3,05s754026
+1369,619,Polytechnical Institute of Leiria,Polytech Inst Leiria,PT,768,69,9.0,010dvvh94
+16361,620,Don State Technical University,Don State Tech Univ,RU,766,16,2.0,00x5je630
+1017,621,Yeditepe University,Yeditepe Univ,TR,765,49,6.4,025mx2575
+190,622,Cyprus University of Technology,Cyprus Univ Technol,CY,755,83,11.0,05qt8tf94
+372,623,University of Macedonia,Univ Macedonia,GR,754,66,8.8,05fg6gr82
+1000,624,University of La Rioja,Univ La Rioja,ES,753,54,7.1,0553yr311
+1006,625,Balıkesir University,Balıkesir Univ,TR,753,42,5.5,02tv7db43
+225,626,Clausthal University of Technology,Clausthal Univ Technol,DE,745,43,5.8,04qb8nc58
+70031,627,Université Jean Monnet (EPE),Univ Jean Monnet (EPE),FR,741,67,9.1,030bahv93
+674,628,Jönköping University,Jönköping Univ,SE,741,79,10.7,03t54am93
+33088,629,Uşak University,Uşak Univ,TR,741,33,4.4,05es91y67
+701,630,University of Neuchâtel,Univ Neuchâtel,CH,738,85,11.5,00vasag41
+300,631,Glasgow Caledonian University,Glasgow Caledonian Univ,GB,736,85,11.6,03dvm1235
+53256,632,Bauman Moscow State Technical University,Bauman Moscow State Tech Univ,RU,735,40,5.4,00pb8h375
+546,633,University of Zielona Góra,Univ Zielona Góra,PL,735,61,8.3,04fzm7v55
+894,634,Medical University - Plovdiv,Med Univ - Plovdiv,BG,732,44,6.0,02kzxd152
+23,635,Vienna University of Economics and Business,Vienna Univ Econ & Bus,AT,730,108,14.8,03yn8s215
+2903,636,University of Deusto,Univ Deusto,ES,730,80,10.9,00ne6sr39
+381,637,Corvinus University of Budapest,Corvinus Univ Budapest,HU,729,61,8.4,01vxfm326
+88,638,Technical University of Liberec,Tech Univ Liberec,CZ,727,44,6.1,02jtk7k02
+55784,639,Universidade Lusófona,Univ Lusófona,PT,724,61,8.5,05xxfer42
+53769,640,Konya Technical University,Konya Tech Univ,TR,723,48,6.7,02s82rs08
+2864,641,Politécnico de Lisboa,Politec Lisboa,PT,723,49,6.7,04ea70f07
+93,642,University of Pardubice,Univ Pardubice,CZ,723,46,6.3,01chzd453
+392,643,University of Pannonia,Univ Pannonia,HU,722,50,6.9,03y5egs41
+2578,644,Université Sorbonne Paris Nord,Univ Sorbonne Paris Nord,FR,721,62,8.7,0199hds37
+981,645,Slovak University of Agriculture in Nitra,Slovak Univ Agr Nitra,SK,721,40,5.6,03rfvyw43
+15200,646,The Institute of Cancer Research,Inst Cancer Res,GB,719,136,18.9,043jzw605
+624,647,Universitat Oberta de Catalunya,Univ Oberta Catalunya,ES,717,73,10.1,01f5wp925
+2873,648,"Moscow Aviation Institute, National Research University",Moscow Aviat Inst,RU,717,28,4.0,033zpbv42
+255,649,Leuphana University of Lüneburg,Leuphana Univ Lüneburg,DE,716,104,14.5,02w2y2t16
+33492,650,University of Montenegro,Univ Montenegro,ME,714,34,4.8,02drrjp49
+33060,651,Bartın University,Bartın Univ,TR,713,90,12.6,03te4vd35
+356,652,University of Wolverhampton,Univ Wolverhampton,GB,712,69,9.6,01k2y1055
+578,653,University of Craiova,Univ Craiova,RO,709,57,8.1,03s251g81
+329,654,University of Westminster,Univ Westminster,GB,703,78,11.1,04ycpbx82
+585,655,West University of Timişoara,West Univ Timişoara,RO,701,73,10.4,0583a0t97
+387,656,Széchenyi István University,Széchenyi István Univ,HU,700,72,10.2,04091f946
+10050,657,Siberian Federal University,Siberian Fed Univ,RU,697,26,3.8,05fw97k56
+1042,658,German Sport University Cologne,German Sport Univ Cologne,DE,697,72,10.3,0189raq88
+1030,659,Kırıkkale University,Kırıkkale Univ,TR,696,45,6.5,01zhwwf82
+2658,660,University of Limoges,Univ Limoges,FR,692,47,6.7,02cp04407
+853,661,Mid Sweden University,Mid Sweden Univ,SE,688,52,7.6,019k1pd13
+714,662,Mustafa Kemal University,Mustafa Kemal Univ,TR,687,36,5.2,056hcgc41
+886,663,University of Trier,Univ Trier,DE,686,64,9.3,02778hg05
+440,664,Scuola Normale Superiore,Scuola Normale Superiore,IT,680,93,13.7,03aydme10
+18078,665,Bezmiâlem Foundation University,Bezmiâlem Fnd Univ,TR,678,29,4.3,04z60tq39
+55624,666,L. N. Gumilyov Eurasian National University,L N Gumilyov Eurasian Natl Univ,KZ,676,46,6.8,0242cby63
+32054,667,University of Prishtina ,Univ Prishtina,XK,675,36,5.3,
+33150,668,İstinye University,İstinye Univ,TR,673,79,11.7,03081nz23
+33065,669,Yozgat Bozok University,Yozgat Bozok Univ,TR,673,54,8.0,04qvdf239
+212,670,University of Bamberg,Univ Bamberg,DE,668,64,9.6,01c1w6d29
+34481,671,Cyprus International University,Cyprus Intl Univ,CY,667,98,14.7,04mk5mk38
+33080,672,Adıyaman University,Adıyaman Univ,TR,666,39,5.8,02s4gkg68
+33076,673,Karamanoğlu Mehmetbey University,Karamanoğlu Mehmetbey Univ,TR,666,59,8.9,037vvf096
+33164,674,Ordu University,Ordu Univ,TR,664,37,5.6,04r0hn449
+321,675,London South Bank University,London South Bank Univ,GB,660,73,11.1,02vwnat91
+2714,676,Université Savoie Mont Blanc,Univ Savoie Mont Blanc,FR,660,62,9.4,04gqg1a07
+582,677,Lucian Blaga University of Sibiu,Lucian Blaga Univ Sibiu,RO,658,67,10.2,026gdz537
+414,678,University of Cassino and Southern Lazio,Univ Cassino & Southern Lazio,IT,654,74,11.3,04nxkaq16
+2874,679,Tomsk Polytechnic University,Tomsk Polytech Univ,RU,653,37,5.6,00a45v709
+182,680,Belarusian State University,Belarusian State Univ,BY,650,14,2.2,021036w13
+33095,681,Bursa Technical University,Bursa Tech Univ,TR,646,39,6.0,03rdpn141
+364,682,Technical University of Crete,Tech Univ Crete,GR,646,59,9.2,03f8bz564
+912,683,University of the Peloponnese,Univ Peloponnese,GR,640,47,7.4,04d4d3c02
+575,684,University of Agricultural Sciences and Veterinary Medicine Cluj-Napoca,Univ Agr Sci & Vet Med Cluj-Napoca,RO,639,105,16.4,05hak1h47
+814,685,Università degli Studi del Sannio di Benevento,Univ Sannio,IT,637,64,10.1,04vc81p87
+943,686,Opole University of Technology,Opole Univ Technol,PL,634,65,10.3,05sj5k538
+48,687,University of Namur,Univ Namur,BE,630,53,8.4,03d1maw17
+340,688,University of the West of Scotland,Univ West Scotland,GB,623,79,12.7,04w3d2v20
+1036,689,"Goldsmiths, University of London",Goldsmiths - Univ London,GB,618,86,14.0,01khx4a30
+18271,690,Cardiff Metropolitan University,Cardiff Metropolitan Univ,GB,617,71,11.5,00bqvf857
+242,691,Hamburg University of Technology,Hamburg Univ Technol,DE,616,52,8.5,04bs1pb34
+617,692,University of Primorska,Univ Primorska,SI,614,54,8.8,05xefg082
+932,693,Rīga Stradiņš University,Rīga Stradiņš Univ,LV,614,52,8.4,03nadks56
+1329,694,Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg,Helmut-Schmidt-Univ/Univ Bundeswehr Hamburg,DE,613,37,6.0,04e8jbs38
+10547,695,CY Cergy Paris Université,CY Cergy Paris Univ,FR,612,52,8.5,043htjv09
+2668,696,Arts et Métiers ParisTech,Arts & Métiers ParisTech,FR,612,50,8.2,018pp1107
+11,697,University of Klagenfurt,Univ Klagenfurt,AT,612,65,10.6,05q9m0937
+55522,698,Samara National Research University,Samara Natl Res Univ,RU,609,37,6.1,05ggagb37
+33081,699,Kırşehir Ahi Evran University,Kırşehir Ahi Evran Univ,TR,608,36,5.9,05rrfpt58
+2778,700,École Centrale de Lille,École Centrale Lille,FR,605,58,9.5,01x441g73
+307,701,Kingston University,Kingston Univ,GB,604,59,9.8,05bbqza97
+55512,702,Moscow Power Engineering Institute,Moscow Power Engn Inst,RU,604,9,1.5,05sa6gg87
+18272,703,Edge Hill University,Edge Hill Univ,GB,603,72,11.9,028ndzd53
+55550,704,Moscow State University of Civil Engineering,Moscow State Univ Civil Engn,RU,600,9,1.5,00em04n91
+847,705,Aberystwyth University,Aberystwyth Univ,GB,600,67,11.2,015m2p889
+2838,706,İstanbul Aydın University,İstanbul Aydın Univ,TR,598,39,6.5,00qsyw664
+2691,707,Université Paris I - Panthéon-Sorbonne,Univ Paris I Panthéon-Sorbonne,FR,594,49,8.3,002t25c44
+55524,708,Financial University under the Government of the Russian Federation,Financial Univ,RU,594,39,6.5,01hnrbb29
+652,709,Comillas Pontifical University,Comillas Pontif Univ,ES,592,50,8.5,017mdc710
+18148,710,Saratov Chernyshevsky State University,Saratov State Univ,RU,588,21,3.6,05jcsqx24
+2852,711,V.N. Karazin Kharkiv National University,VN Karazin Kharkiv Natl Univ,UA,583,11,1.9,03ftejk10
+55553,712,D. Mendeleyev University of Chemical Technology of Russia,D Mendeleyev Univ Chem Technol Russia,RU,582,14,2.4,05w13qg40
+33083,713,Siirt University,Siirt Univ,TR,581,52,9.0,05ptwtz25
+452,714,University of Teramo,Univ Teramo,IT,580,58,10.0,01yetye73
+135,715,University of Vaasa,Univ Vaasa,FI,579,111,19.1,03769b225
+53655,716,Hellenic Mediterranean University,Hellenic Mediterranean Univ,GR,577,58,10.1,039ce0m20
+2704,717,University of Pau and Pays de l'Adour,Univ Pau & Pays de l'Adour,FR,577,46,7.9,01frn9647
+2795,718,Sciences Po,Sci Po,FR,575,67,11.6,05fe7ax82
+954,719,Jan Kochanowski University of Kielce,Jan Kochanowski Univ Kielce,PL,574,45,7.9,00krbh354
+10026,720,Hittite University,Hittite Univ,TR,573,35,6.1,01x8m3269
+449,721,European University Institute,European Univ Inst,IT,564,102,18.2,0031wrj91
+32057,722,Warsaw School of Economics,Warsaw Sch Econ,PL,563,33,5.8,032cph770
+241,723,University of Hagen,Univ Hagen,DE,560,39,6.9,04tkkr536
+274,724,Robert Gordon University,Robert Gordon Univ,GB,559,72,12.8,04f0qj703
+980,725,University of Medicine and Pharmacy of Craiova,Univ Med & Pharma Craiova,RO,557,54,9.6,031d5vw30
+951,726,University of Białystok,Univ Białystok,PL,547,29,5.3,01qaqcf60
+911,727,Hellenic Open University,Hellenic Open Univ,GR,544,40,7.3,02kq26x23
+2577,728,Paris West University Nanterre La Défense,Paris West Univ Nanterre la Défense,FR,543,37,6.9,013bkhk48
+602,729,Óbuda University,Óbuda Univ,HU,537,43,8.1,00ax71d21
+32508,730,Liverpool School of Tropical Medicine,Liverpool Sch Trop Med,GB,536,88,16.4,03svjbs84
+996,731,Universitat Internacional de Catalunya,Univ Intl Catalunya,ES,533,60,11.2,00tse2b39
+33057,732,Amasya University,Amasya Univ,TR,532,49,9.3,00sbx0y13
+33063,733,Bilecik Şeyh Edebali University,Bilecik Şeyh Edebali Univ,TR,528,39,7.3,00dzfx204
+486,734,Open University of the Netherlands,Open Univ Netherlands,NL,526,62,11.8,018dfmf50
+1014,735,Anadolu University,Anadolu Univ,TR,521,38,7.2,05nz37n09
+524,736,Poznań University of Economics and Business,Poznań Univ Econ & Bus,PL,516,35,6.8,0532c1x92
+30798,737,Tallinn University,Tallinn Univ,EE,515,37,7.2,05mey9k78
+33064,738,Bingöl University,Bingöl Univ,TR,510,60,11.7,03hx84x94
+2901,739,Universidad Católica San Antonio de Murcia,Univ Católica San Antonio Murcia,ES,509,52,10.2,05b1rsv17
+31124,740,Conservatoire national des arts et métiers,Conservatoire natl arts & métiers,FR,508,46,9.0,0175hh227
+544,741,Wrocław University of Economics,Wrocław Univ Econ,PL,508,35,6.8,013sm1c65
+798,742,University of East London,Univ East London,GB,508,64,12.5,057jrqr44
+1031,743,Kafkas University,Kafkas Univ,TR,506,31,6.2,04v302n28
+18957,744,Far Eastern Federal University,Far Eastern Fed Univ,RU,505,32,6.3,0412y9z21
+742,745,Kütahya Dumlupınar University,Kütahya Dumlupınar Univ,TR,503,39,7.8,03jtrja12
+950,746,University of Opole,Univ Opole,PL,502,35,7.0,04gbpnx96
+55443,747,Kazan State Technological University,Kazan State Technol Univ,RU,502,11,2.3,03shav252
+33061,748,Batman University,Batman Univ,TR,497,65,13.1,051tsqh55
+10266,749,Yerevan State University,Yerevan State Univ,AM,496,14,2.8,00s8vne50
+1048,750,University of the Azores,Univ Azores,PT,494,34,6.9,04276xd64
+909,751,Harokopio University,Harokopio Univ,GR,490,46,9.4,02k5gp281
+33105,752,İstanbul Gelişim University,İstanbul Gelişim Univ,TR,490,31,6.4,0188hvh39
+33896,753,Samsun University,Samsun Univ,TR,488,29,6.0,02brte405
+10002,754,Stefan cel Mare University of Suceava,Stefan cel Mare Univ Suceava,RO,488,57,11.7,035pkj773
+10313,755,Ivane Javakhishvili Tbilisi State University,Ivane Javakhishvili Tbilisi State Univ,GE,483,16,3.2,05fd1hd85
+33067,756,Çankırı Karatekin University,Çankırı Karatekin Univ,TR,483,43,9.0,011y7xt38
+2839,757,Muş Alparslan University,Muş Alparslan Univ,TR,481,36,7.5,009axq942
+2692,758,Artois University,Artois Univ,FR,476,40,8.4,053x9s498
+70122,759,North-Caucasus Federal University,North-Caucasus Fed Univ,RU,472,16,3.5,05g1k4d79
+520,760,John Paul II Catholic University of Lublin,John Paul II Cath Univ Lublin,PL,472,35,7.5,04qyefj88
+600,761,Voronezh State University,Voronezh State Univ,RU,469,10,2.1,0543j5e78
+2853,762,Sumy State University,Sumy State Univ,UA,467,40,8.6,01w60n236
+264,763,University of Passau,Univ Passau,DE,465,46,9.9,05ydjnb78
+328,764,University of South Wales,Univ South Wales,GB,459,42,9.1,02mzn7s88
+33146,765,Bandırma Onyedi Eylül University,Bandırma Onyedi Eylül Univ,TR,458,57,12.6,02mtr7g38
+10296,766,European University Cyprus,European Univ Cyprus,CY,457,64,13.9,04xp48827
+2718,767,University of Toulon,Univ Toulon,FR,455,36,7.9,02m9kbe37
+653,768,CEU San Pablo University,CEU San Pablo Univ,ES,449,37,8.3,00tvate34
+18617,769,Ivan Franko National University of Lviv,Ivan Franko Natl Univ Lviv,UA,446,6,1.4,01s7y5e82
+2685,770,University of Technology of Compiègne,Univ Technol Compiègne,FR,445,34,7.5,04y5kwa70
+1029,771,Atılım University,Atılım Univ,TR,444,38,8.6,04pd3v454
+33069,772,Erzurum Technical University,Erzurum Tech Univ,TR,444,56,12.5,038pb1155
+786,773,Canterbury Christ Church University,Canterbury Christ Church Univ,GB,442,45,10.1,0489ggv38
+2890,774,Francisco de Vitoria University,Francisco Vitoria Univ,ES,440,43,9.7,03ha64j07
+33082,775,Osmaniye Korkut Ata University,Osmaniye Korkut Ata Univ,TR,438,56,12.7,03h8sa373
+63,776,Technical University of Sofia,Tech Univ Sofia,BG,433,18,4.2,052prhs50
+33071,777,Gümüşhane University,Gümüşhane Univ,TR,432,29,6.7,00r9t7n55
+18850,778,Samara State Technical University,Samara Polytech,RU,429,17,3.9,05t58bx13
+10056,779,Belgorod State University,Belgorod State Univ,RU,428,16,3.7,044cm3z84
+700,780,University of Lucerne,Univ Lucerne,CH,427,40,9.4,00kgrkn83
+10104,781,Kharkiv Polytechnic Institute,Kharkiv Polytech Inst,UA,423,10,2.3,00yp5c433
+3041,782,University of Upper Alsace,Univ Upper Alsace,FR,421,37,8.9,04k8k6n84
+55558,783,Volgograd State Technical University,Volgograd State Tech Univ,RU,421,7,1.7,041szz343
+16365,784,Perm National Research Polytechnic University,Perm Natl Res Polytech Univ,RU,420,13,3.0,05c0ns027
+33084,785,Sinop University,Sinop Univ,TR,419,22,5.4,004ah3r71
+376,786,Reykjavík University,Reykjavík Univ,IS,418,44,10.4,05d2kyx68
+53257,787,Tyumen State University,Tyumen State Univ,RU,417,14,3.4,05vehv290
+515,788,Kraków University of Economics,Kraków Univ Econ,PL,416,29,7.0,0262te083
+10649,789,Université Polytechnique Hauts-de-France,Univ Polytech Hauts-de-France,FR,415,30,7.2,02ezch769
+18684,790,IMT Atlantique Bretagne Pays de la Loire,IMT Atlantique Bretagne Pays Loire,FR,414,36,8.8,030hj3061
+55599,791,Plekhanov Russian University of Economics,Plekhanov Russian Univ Econ,RU,413,21,5.1,04pbtsc74
+709,792,Çankaya University,Çankaya Univ,TR,412,31,7.5,056wqre19
+55441,793,Pirogov Russian National Research Medical University,Pirogov Russian Natl Res Med Univ,RU,409,19,4.5,018159086
+70019,794,University of Koblenz,Univ Koblenz,DE,405,46,11.3,0433e6t24
+1319,795,SWPS University,SWPS Univ,PL,403,26,6.5,0407f1r36
+70016,796,Université Toulouse Capitole (EPE),Univ Toulouse Capitole (EPE),FR,401,39,9.6,027ankh97
+33089,797,Yalova University,Yalova Univ,TR,394,24,6.2,01x18ax09
+55672,798,Saint Petersburg State Electrotechnical University,St Petersburg State Electrotech Univ,RU,391,18,4.5,023bq8521
+979,799,Ovidius University,Ovidius Univ,RO,387,29,7.5,050ccpd76
+16369,800,Immanuel Kant Baltic Federal University,Immanuel Kant Baltic Fed Univ,RU,387,27,6.9,0421w8947
+2716,801,University of La Rochelle,Univ La Rochelle,FR,384,31,8.0,04mv1z119
+2863,802,Instituto Politécnico de Coimbra,Inst Politec Coimbra,PT,382,29,7.5,01n8x4993
+824,803,Università degli studi di Enna ,Univ Enna Kore,IT,381,46,12.1,
+2793,804,École Centrale de Lyon,École Centrale Lyon,FR,380,27,7.0,05s6rge65
+938,805,University of Science and Technology in Bydgoszcz,Univ Sci & Technol Bydgoszcz,PL,379,24,6.2,049eq0c58
+997,806,University of Vic - Central University of Catalonia,Univ Vic - Cent Univ Catalonia,ES,378,38,10.0,006zjws59
+19231,807,Azerbaijan State University of Economics (UNEC),Azerbaijan State Univ Econ (UNEC),AZ,375,38,10.3,000y2g343
+598,808,Perm State University,Perm State Univ,RU,373,4,1.1,029njb796
+18907,809,National University ,Natl Univ Kyiv Aviat Inst,UA,373,7,1.8,
+31136,810,School for Advanced Studies in the Social Sciences (EHESS),Sch Adv Stud Social Sci (EHESS),FR,372,32,8.6,02d9dg697
+535,811,Cardinal Stefan Wyszyński University in Warsaw,Cardinal Stefan Wyszyński Univ Warsaw,PL,370,27,7.3,05sdyjv16
+18164,812,Nevşehir Hacı Bektaş Veli University,Nevşehir Hacı Bektaş Veli Univ,TR,370,30,8.1,019jds967
+10149,813,VetAgro Sup,VetAgro Sup,FR,367,36,9.7,01c7wz417
+30965,814,École centrale de Marseille,École centrale Marseille,FR,366,32,8.8,040baw385
+2717,815,Le Mans Université,Le Mans Univ,FR,363,27,7.4,01mtcc283
+10250,816,Satbayev Kazakh National Technical University,Satbayev Kazakh Natl Tech Univ,KZ,354,14,3.8,020cpsb96
+2617,817,Université Catholique de Lille,Univ Catholique Lille,FR,354,36,10.1,025s1b152
+2689,818,Université Paris 8,Univ Paris 8,FR,352,21,6.0,04wez5e68
+70155,819,Northern (Arctic) Federal University,Northern (Arctic) Fed Univ,RU,351,7,2.0,017kqpz20
+18663,820,Altai State University,Altai State Univ,RU,350,7,1.9,04m4wwh75
+70,821,Medical University of Varna ,Med Univ Varna,BG,349,19,5.4,
+33073,822,Iğdır University,Iğdır Univ,TR,348,34,9.9,05jstgx72
+2866,823,Viana do Castelo Polytechnic Institute,Viana do Castelo Polytech Inst,PT,347,29,8.3,03w6kry90
+717,824,İzmir University of Economics,İzmir Univ Econ,TR,346,21,6.0,04hjr4202
+33091,825,Acıbadem University ,Acıbadem Univ,TR,346,23,6.6,01rp2a061
+2698,826,Université du Littoral Côte d'Opale,Univ Littoral Côte d'Opale,FR,345,21,6.2,02gdcg342
+2916,827,University of Economics in Katowice,Univ Econ Katowice,PL,344,26,7.5,01vxt3d40
+2887,828,Universidad Católica de Valencia San Vicente Mártir,Univ Cat Valencia San Vicente Mártir,ES,340,30,8.7,03d7a9c68
+33161,829,Kırklareli University,Kırklareli Univ,TR,339,16,4.9,00jb0e673
+2637,830,University of Toulouse-Jean Jaurès,Univ Toulouse-Jean Jaurès,FR,331,22,6.7,04ezk3x31
+2664,831,Université Lumière Lyon 2,Univ Lumière Lyon 2,FR,331,27,8.1,03rth4p18
+18613,832,National University of Life and Environmental Sciences of Ukraine,Natl Univ Life & Environ Sci Ukraine,UA,328,9,2.6,0441cbj57
+33062,833,Bayburt University,Bayburt Univ,TR,327,23,7.1,050ed7z50
+33112,834,Nişantaşı University,Nişantaşı Univ,TR,327,37,11.3,04tah3159
+2705,835,University of Perpignan Via Domitia,Univ Perpignan Via Domitia,FR,326,25,7.7,03am2jy38
+18162,836,Üsküdar University,Üsküdar Univ,TR,323,10,3.0,02dzjmc73
+10360,837,Université des Antilles,Univ Antilles,FR,322,21,6.5,02ryfmr77
+10028,838,Ağrı İbrahim Çeçen University,Ağrı İbrahim Çeçen Univ,TR,322,27,8.5,054y2mb78
+53772,839,Tarsus University,Tarsus Univ,TR,320,30,9.4,0397szj42
+33108,840,İstanbul Commerce University,İstanbul Commerce Univ,TR,320,24,7.5,02v3kkq53
+33058,841,Artvin Çoruh University,Artvin Çoruh Univ,TR,318,31,9.7,02wcpmn42
+55439,842,Kuban State University,Kuban State Univ,RU,313,4,1.2,01yqewm58
+31009,843,Collège de France,Collège de France,FR,312,48,15.4,04ex24z53
+949,844,Pedagogical University of Kraków,Pedagogical Univ Kraków,PL,312,20,6.5,030mz2444
+1019,845,Maltepe University,Maltepe Univ,TR,308,10,3.2,004dg2369
+2628,846,University of La Réunion,Univ La Réunion,FR,307,21,6.7,005ypkf75
+10311,847,Institut National des Sciences Appliquées - INSA Rouen,Inst Natl Sci Appl Rouen,FR,306,22,7.0,020ws7586
+55641,848,Moscow State Institute of International Relations,Moscow State Inst Intl Relations,RU,302,15,5.0,04zn7jb34
+33162,849,Mardin Artuklu University,Mardin Artuklu Univ,TR,301,23,7.5,0396cd675
+32,850,Baku State University,Baku State Univ,AZ,296,14,4.7,054gw3b40
+2777,851,Institut National des Sciences Appliquées - INSA Toulouse,Inst Natl Sci Appl Toulouse,FR,293,28,9.6,01h8pf755
+55557,852,Ufa State Petroleum Technological University,Ufa State Petrol Technol Univ,RU,289,6,2.1,01ae6h598
+55638,853,Suleyman Demirel University,Suleyman Demirel Univ,KZ,281,13,4.7,02s8x5a25
+2710,854,Avignon University,Avignon Univ,FR,277,20,7.4,00mfpxb84
+2627,855,University of Rennes 2,Univ Rennes 2,FR,268,23,8.5,01m84wm78
+55889,856,Astana Medical University,Astana Med Univ,KZ,262,14,5.4,038mavt60
+55683,857,Kemerovo State University,Kemerovo State Univ,RU,261,10,3.9,036yvre49
+9902,858,Ilia State University,Ilia State Univ,GE,256,17,6.7,051qn8h41
+2699,859,University of Le Havre,Univ Le Havre,FR,256,13,5.1,05v509s40
+18120,860,Ecole Nationale Supérieure des Mines de St-Etienne,Mines St-Etienne,FR,254,19,7.6,05a1dws80
+2715,861,Université Bretagne Sud,Univ Bretagne Sud,FR,247,19,7.9,04ed7fw48
+55227,862,Ufa University of Science and Technology,Ufa Univ Sci & Technol,RU,245,4,1.8,02wnaj108
+70171,863,Moscow Polytechnic University,Moscow Polytech Univ,RU,244,6,2.5,03paz2a60
+70056,864,National Research Mordovia State University,Natl Res Mordovia State Univ,RU,242,11,4.6,0262qgk29
+18836,865,National University of Public Service,Natl Univ Publ Service,HU,236,9,3.7,040yeqy86
+31655,866,Università Telematica San Raffaele,Univ Telematica San Raffaele,IT,230,34,14.6,02rwycx38
+31416,867,École nationale supérieure de mécanique et d'aérotechnique de Poitiers,École Natl Sup Mécanique & Aérotech Poitiers,FR,226,14,6.3,04jx68594
+55696,868,Irkutsk National Research Technical University,Irkutsk Natl Res Tech Univ,RU,222,8,3.4,01zzkcm34
+2850,869,Bogomolets National Medical University,Bogomolets Natl Med Univ,UA,221,14,6.5,03edafd86
+55226,870,Ukrainian State University of Science and Technologies,Ukrainian State Univ Sci & Technol,UA,218,7,3.0,052pe2w94
+18150,871,Kozma Minin State Pedagogical University of Nizhny Novgorod,Minin Univ,RU,217,3,1.4,05mm0yv21
+55881,872,Russian State Agrarian University - Moscow Timiryazev Agricultural Academy,Russian State Agrarian Univ - Moscow Timiryazev Agr Acad,RU,216,8,3.6,02b4gv182
+30567,873,Hamburg University of Applied Sciences,Hamburg Univ Appl Sci,DE,204,21,10.3,00fkqwx76
+70032,874,University de Montpellier Paul-Valéry (EPE),Univ Montpellier Paul-Valéry (EPE),FR,197,19,9.4,05pbb8783
+33148,875,Alanya Alaaddin Keykubat University,Alanya Alaaddin Keykubat Univ,TR,190,9,4.9,01zxaph45
+2686,876,University of Paris III - Sorbonne Nouvelle,Univ Paris III Sorbonne Nouvelle,FR,189,13,6.6,03z6jp965
+10072,877,Russian Presidential Academy of National Economy and Public Administration,Russian Acad Natl Econ & Publ Admin,RU,189,8,4.3,04xnm9a92
+10284,878,Uzhhorod National University,Uzhhorod Natl Univ,UA,188,6,3.0,01x3jjv63
+30979,879,École des mines d'Alès,École Mines Alès,FR,185,14,7.6,03e8rf594
+18655,880,Herzen University,Herzen Univ,RU,182,4,2.1,01e5ckr65
+18616,881,Yuri Fedkovich Chernivtsi National University,Chernivtsi Univ,UA,175,7,4.2,044n25186
+70092,882,Danylo Halytsky Lviv National Medical University,Danylo Halytsky Lviv Natl Med Univ,UA,172,14,7.9,0027cag10
+18657,883,Pavlov First Saint Petersburg State Medical University,Pavlov First St Petersburg State Med Univ,RU,172,7,3.8,04g525b43
+55993,884,Abai Kazakh National Pedagogical University,Abai Kazakh Natl Pedagogical Univ,KZ,165,13,7.9,02bvvhn54
+56084,885,Russian University of Transport,Russian Univ Transport,RU,164,4,2.4,05gba0366
+18932,886,Vasyl Stefanyk Precarpathian National University,Vasyl Stefanyk Precarpathian Natl Univ,UA,164,18,11.1,0576vga12
+18936,887,National University Zaporizhzhia Polytechnic,Natl Univ Zaporizhzhia Polytech,UA,158,3,2.0,
+10150,888,École Nationale des Travaux Publics de l'État,École Natl Travaux Publics 'État,FR,154,10,6.3,05r0ccb59
+70089,889,Samara State Medical University,Samara State Med Univ,RU,150,6,4.1,02z5czc07
+2785,890,Ecole Supérieure de Chimie Physique Electronique - CPE Lyon,École Sup Chimie Phys Electronique - Lyon,FR,149,14,9.1,01cbtr271
+18618,891,Oles Honchar Dnipro National University,Oles Honchar Dnipro Natl Univ,UA,142,1,0.9,00qk1f078
+55875,892,Siberian State Medical University,Siberian State Med Univ,RU,141,4,3.0,01yecy831
+18898,893,Kyiv National University of Trade and Economics,Kyiv Natl Univ Trade & Econ,UA,135,3,2.5,03r6hpz93
+70175,894,Bashkir State Medical University,Bashkir State Med Univ,RU,134,11,8.6,02w1g0f30
+70137,895,Moscow State Pedagogical University,Moscow State Pedagogical Univ,RU,119,2,1.3,03a9mf398
+18656,896,Kazan State Medical University,Kazan State Med Univ,RU,114,3,3.0,013pk4y14
+70173,897,Volgograd State Medical University,Volgograd State Med Univ,RU,111,3,2.3,04q6a0352
+2665,898,Jean Moulin University Lyon 3,Jean Moulin Univ Lyon 3,FR,108,8,7.7,05b5c0584

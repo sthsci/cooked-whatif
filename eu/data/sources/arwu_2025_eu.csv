@@ -1,0 +1,254 @@
+rank,name,country,slug
+13,Paris-Saclay University,FR,paris-saclay-university
+34,PSL University,FR,psl-university
+35,University of Copenhagen,DK,university-of-copenhagen
+42,University of Munich,DE,university-of-munich
+43,Sorbonne University,FR,sorbonne-university
+45,Technical University of Munich,DE,technical-university-of-munich
+50,Karolinska Institute,SE,karolinska-institute
+51,Heidelberg University,DE,heidelberg-university
+56,Utrecht University,NL,utrecht-university
+60,Université Paris Cité,FR,university-of-paris
+68,University of Bonn,DE,university-of-bonn
+73,University of Groningen,NL,university-of-groningen
+76,KU Leuven,BE,ku-leuven
+85,Aarhus University,DK,aarhus-university
+91,Ghent University,BE,ghent-university
+93,Uppsala University,SE,uppsala-university
+94,University of Helsinki,FI,university-of-helsinki
+100,Stockholm University,SE,stockholm-university
+101-150,Erasmus University Rotterdam,NL,erasmus-university-rotterdam
+101-150,Leiden University,NL,leiden-university
+101-150,Lund University,SE,lund-university
+101-150,Radboud University Nijmegen,NL,radboud-university-nijmegen
+101-150,Sapienza University of Rome,IT,sapienza-university-of-rome
+101-150,Université libre de Bruxelles (ULB),BE,universit-libre-de-bruxelles-ulb
+101-150,University of Amsterdam,NL,university-of-amsterdam
+101-150,University of Freiburg,DE,university-of-freiburg
+101-150,University of Strasbourg,FR,university-of-strasbourg
+101-150,University of Vienna,AT,university-of-vienna
+151-200,Aix Marseille University,FR,aix-marseille-university
+151-200,Delft University of Technology,NL,delft-university-of-technology
+151-200,Goethe University Frankfurt,DE,goethe-university-frankfurt
+151-200,Technical University of Denmark,DK,technical-university-of-denmark
+151-200,Université Grenoble Alpes,FR,universit-grenoble-alpes
+151-200,University of Barcelona,ES,university-of-barcelona
+151-200,University of Cologne,DE,university-of-cologne
+151-200,University of Goettingen,DE,university-of-goettingen
+151-200,University of Gothenburg,SE,university-of-gothenburg
+151-200,University of Mainz,DE,university-of-mainz
+151-200,University of Milan,IT,university-of-milan
+151-200,University of Montpellier,FR,university-of-montpellier
+151-200,University of Muenster,DE,university-of-muenster
+151-200,University of Padua,IT,university-of-padua
+151-200,University of Tuebingen,DE,university-of-tuebingen
+151-200,Vrije Universiteit Amsterdam,NL,vrije-universiteit-amsterdam
+151-200,Wageningen University & Research,NL,wageningen-university-research
+201-300,Catholic University of Louvain,BE,catholic-university-of-louvain
+201-300,Claude Bernard University Lyon 1,FR,claude-bernard-university-lyon-1
+201-300,Dresden University of Technology,DE,tu-dresden
+201-300,Heinrich Heine University Duesseldorf,DE,heinrich-heine-university-duesseldorf
+201-300,Institut Polytechnique de Paris,FR,institut-polytechnique-de-paris
+201-300,Kiel University,DE,university-of-kiel
+201-300,KTH Royal Institute of Technology,SE,kth-royal-institute-of-technology
+201-300,Medical University of Vienna,AT,medical-university-of-vienna
+201-300,Ruhr University Bochum,DE,university-of-bochum
+201-300,RWTH Aachen University,DE,rwth-aachen-university
+201-300,Technical University of Berlin,DE,technical-university-of-berlin
+201-300,Trinity College Dublin,IE,trinity-college-dublin
+201-300,University of Bologna,IT,university-of-bologna
+201-300,University of Bordeaux,FR,university-of-bordeaux
+201-300,University of Erlangen-Nuremberg,DE,university-of-erlangen-nuremberg
+201-300,University of Hamburg,DE,university-of-hamburg
+201-300,University of Innsbruck,AT,university-of-innsbruck
+201-300,University of Leipzig,DE,university-of-leipzig
+201-300,University of Lisbon,PT,university-of-lisbon
+201-300,University of Lorraine,FR,university-of-lorraine
+201-300,University of Naples Federico II,IT,university-of-naples-federico-ii
+201-300,University of Pisa,IT,university-of-pisa
+201-300,University of Porto,PT,university-of-porto
+201-300,University of Turin,IT,university-of-turin
+201-300,University of Valencia,ES,university-of-valencia
+201-300,University of Wuerzburg,DE,university-of-wuerzburg
+201-300,Vienna University of Technology,AT,vienna-university-of-technology
+301-400,Aalborg University,DK,aalborg-university
+301-400,Autonomous University of Barcelona,ES,autonomous-university-of-barcelona
+301-400,Autonomous University of Madrid,ES,autonomous-university-of-madrid
+301-400,Chalmers University of Technology,SE,chalmers-university-of-technology
+301-400,Charles University,CZ,charles-university-in-prague
+301-400,Complutense University of Madrid,ES,complutense-university-of-madrid
+301-400,Ecole Normale Superieure - Lyon,FR,ecole-normale-superieure-lyon
+301-400,Eindhoven University of Technology,NL,eindhoven-university-of-technology
+301-400,Karlsruhe Institute of Technology (KIT),DE,karlsruhe-institute-of-technology-kit
+301-400,Linkoping University,SE,linkoping-university
+301-400,Maastricht University,NL,maastricht-university
+301-400,Paul Sabatier University (Toulouse 3),FR,paul-sabatier-university-toulouse-3
+301-400,Polytechnic University of Milan,IT,polytechnic-university-of-milan
+301-400,Pompeu Fabra University,ES,pompeu-fabra-university
+301-400,University College Cork,IE,university-college-cork
+301-400,University College Dublin,IE,university-college-dublin
+301-400,University of Antwerp,BE,university-of-antwerp
+301-400,University of Duisburg-Essen,DE,university-of-duisburg-essen-1
+301-400,University of Florence,IT,university-of-florence
+301-400,University of Genoa,IT,university-of-genoa
+301-400,University of Granada,ES,university-of-granada
+301-400,University of Marburg,DE,university-of-marburg
+301-400,University of Milano-Bicocca,IT,university-of-milano-bicocca
+301-400,University of Potsdam,DE,university-of-potsdam
+301-400,University of Southern Denmark,DK,university-of-southern-denmark
+301-400,University of Stuttgart,DE,university-of-stuttgart
+301-400,University of the Basque Country,ES,university-of-the-basque-country
+301-400,University of Trento,IT,university-of-trento
+301-400,University of Ulm,DE,university-of-ulm
+301-400,Vrije Universiteit Brussel,BE,vrije-universiteit-brussel-vub
+401-500,Aalto University,FI,aalto-university
+401-500,Catholic University of the Sacred Heart,IT,catholic-university-of-the-sacred-heart
+401-500,Hannover Medical School,DE,hannover-medical-school
+401-500,Leibniz University Hannover,DE,leibniz-university-hannover
+401-500,Masaryk University,CZ,masaryk-university
+401-500,Medical University of Graz,AT,medical-university-of-graz
+401-500,Medical University of Innsbruck,AT,medical-university-of-innsbruck
+401-500,Polytechnic University of Valencia,ES,polytechnic-university-of-valencia
+401-500,Saarland University,DE,saarland-university
+401-500,Swedish University of Agricultural Sciences,SE,swedish-university-of-agricultural-sciences
+401-500,Technical University Darmstadt,DE,technical-university-darmstadt
+401-500,Toulouse Capitole University,FR,university-of-toulouse-1
+401-500,Umea University,SE,umea-university
+401-500,University of Aveiro,PT,university-of-aveiro
+401-500,University of Bari,IT,university-of-bari
+401-500,University of Bayreuth,DE,university-of-bayreuth
+401-500,University of Côte d'Azur,FR,university-of-cte-dazur
+401-500,University of Jena,DE,university-of-jena
+401-500,University of Konstanz,DE,university-of-konstanz
+401-500,University of Liege,BE,university-of-liege
+401-500,University of Lille,FR,university-of-lille
+401-500,University of Oulu,FI,university-of-oulu
+401-500,University of Pavia,IT,university-of-pavia
+401-500,University of Regensburg,DE,university-of-regensburg
+401-500,University of Rennes,FR,university-of-rennes-1
+401-500,University of Rome Tor Vergata,IT,university-of-roma-tor-vergata
+401-500,University of Seville,ES,university-of-seville
+401-500,University of Szeged,HU,university-of-szeged
+401-500,University of Turku,FI,university-of-turku
+401-500,University of Verona,IT,university-of-verona
+401-500,University of Warsaw,PL,university-of-warsaw
+401-500,Vita-Salute San Raffaele University,IT,vita-salute-san-raffaele-university
+501-600,Aristotle University of Thessaloniki,GR,aristotle-university-of-thessaloniki
+501-600,Eotvos Lorand University,HU,eotvos-lorand-university
+501-600,Jagiellonian University,PL,jagiellonian-university
+501-600,National and Kapodistrian University of Athens,GR,national-and-kapodistrian-university-of-athens
+501-600,Tampere University,FI,tampere-university
+501-600,University of Bremen,DE,university-of-bremen
+501-600,University of Campania Luigi Vanvitelli,IT,university-of-campania-luigi-vanvitelli
+501-600,University of Catania,IT,university-of-catania
+501-600,University of Coimbra,PT,university-of-coimbra
+501-600,University of Galway,IE,national-university-of-ireland-galway
+501-600,University of Giessen,DE,university-of-giessen
+501-600,University of Halle-Wittenberg,DE,university-of-halle-wittenberg
+501-600,University of Ljubljana,SI,university-of-ljubljana
+501-600,University of Luebeck,DE,university-of-luebeck
+501-600,University of Minho,PT,university-of-minho
+501-600,University of Nantes,FR,university-of-nantes
+501-600,University of Navarra,ES,university-of-navarra
+501-600,University of Parma,IT,university-of-parma
+501-600,University of Perugia,IT,university-of-perugia
+501-600,University of Rostock,DE,university-of-rostock
+501-600,University of Salamanca,ES,university-of-salamanca
+501-600,University of Santiago Compostela,ES,university-of-santiago-compostela
+501-600,University of Tartu,EE,university-of-tartu
+501-600,University of Twente,NL,university-of-twente
+501-600,University of Zaragoza,ES,university-of-zaragoza
+501-600,Vilnius University,LT,vilnius-university
+601-700,Brescia University,IT,brescia-university
+601-700,Graz University of Technology,AT,graz-university-of-technology
+601-700,Marche Polytechnic University,IT,marche-polytechnic-university
+601-700,Polytechnic University of Madrid,ES,polytechnic-university-of-madrid
+601-700,Polytechnic University of Turin,IT,polytechnic-university-of-turin
+601-700,Semmelweis University,HU,semmelweis-university
+601-700,Technical University of Braunschweig,DE,technical-university-of-braunschweig
+601-700,Technical University of Dortmund,DE,technical-university-of-dortmund
+601-700,University of Alicante,ES,university-of-alicante
+601-700,University of Augsburg,DE,university-of-augsburg
+601-700,University of Burgundy Europe,FR,university-of-burgundy
+601-700,University of Eastern Finland,FI,university-of-eastern-finland
+601-700,University of Ferrara,IT,university-of-ferrara
+601-700,University of Graz,AT,university-of-graz
+601-700,University of Luxembourg,LU,university-of-luxembourg
+601-700,University of Murcia,ES,university-of-murcia
+601-700,"University of Natural Resources and Life Sciences, Vienna",AT,university-of-natural-resources-and-life-sciences-vienna
+601-700,University of Oldenburg,DE,university-of-oldenburg
+601-700,University of Oviedo,ES,university-of-oviedo
+601-700,University of Salerno,IT,university-of-salerno
+601-700,University of Siena,IT,university-of-siena
+601-700,University of Trieste,IT,university-of-trieste
+601-700,University of Zagreb,HR,university-of-zagreb
+601-700,University Rovira i Virgili,ES,university-rovira-i-virgili
+701-800,Bielefeld University,DE,bielefeld-university
+701-800,Copenhagen Business School,DK,copenhagen-business-school
+701-800,Humanitas University,IT,humanitas-university
+701-800,Lulea University of Technology,SE,lulea-university-of-technology
+701-800,NOVA University Lisbon,PT,nova-university-lisbon
+701-800,Palacký University Olomouc,CZ,palack-university-olomouc
+701-800,Paris-East Créteil University,FR,universit-paris-est-crteil-val-de-marne-2
+701-800,Polytechnic University of Catalonia,ES,polytechnic-university-of-catalonia
+701-800,Scuola Normale Superiore - Pisa,IT,scuola-normale-superiore-pisa
+701-800,Stockholm School of Economics,SE,stockholm-school-of-economics
+701-800,Tilburg University,NL,tilburg-university
+701-800,University of Alcala,ES,university-of-alcal
+701-800,University of Calabria,IT,university-of-calabria
+701-800,University of Cantabria,ES,university-of-cantabria
+701-800,University of Clermont Auvergne,FR,university-of-clermont-auvergne
+701-800,University of Extremadura,ES,university-of-extremadura
+701-800,University of Jyvaskyla,FI,university-of-jyvaskyla
+701-800,University of La Laguna,ES,university-of-la-laguna
+701-800,University of Limerick,IE,university-of-limerick
+701-800,University of Mannheim,DE,university-of-mannheim
+701-800,University of Palermo(Italy),IT,university-of-palermo
+701-800,University of the Balearic Islands,ES,university-of-the-balearic-islands
+801-900,AGH University of Krakow,PL,agh-university-of-science-and-technology
+801-900,Budapest University of Technology and Economics,HU,budapest-university-of-technology-and-economics
+801-900,Czech Technical University in Prague,CZ,czech-technical-university-in-prague
+801-900,Czech University of Life Sciences Prague,CZ,czech-university-of-life-sciences-prague
+801-900,INSA Toulouse,FR,insa-toulouse
+801-900,Johannes Kepler University Linz,AT,johannes-kepler-university-linz
+801-900,Maynooth University,IE,national-university-of-ireland-maynooth
+801-900,Politecnico di Bari,IT,politecnico-di-bari
+801-900,University of Cagliari,IT,university-of-cagliari
+801-900,University of Crete,GR,university-of-crete
+801-900,University of Cyprus,CY,university-of-cyprus
+801-900,University of Jaen,ES,university-of-jaen
+801-900,University of Kassel,DE,university-of-kassel
+801-900,University of Lleida,ES,universitat-de-lleida
+801-900,University of Magdeburg,DE,university-of-magdeburg
+801-900,University of Malaga,ES,university-of-malaga
+801-900,University of Messina,IT,university-of-messina
+801-900,University of Modena and Reggio Emilia,IT,university-of-modena-and-reggio-emilia
+801-900,University of Poitiers,FR,university-of-poitiers
+801-900,University of Versailles Saint-Quentin-en-Yvelines,FR,university-of-versailles-saint-quentin-en-yvelines
+801-900,University of Vigo,ES,university-of-vigo
+801-900,University Savoie Mont Blanc,FR,university-of-savoy
+901-1000,Adam Mickiewicz University,PL,adam-mickiewicz-university
+901-1000,Carlos III University of Madrid,ES,carlos-iii-university-of-madrid
+901-1000,Comenius University in Bratislava,SK,comenius-university-bratislava
+901-1000,Free University of Bozen-Bolzano,IT,free-university-of-bozen-bolzano
+901-1000,Hamburg University of Technology,DE,hamburg-university-of-technology
+901-1000,Jaume I University,ES,universitat-jaume-i
+901-1000,Linnaeus University,SE,linnaeus-university
+901-1000,Nicolaus Copernicus University,PL,nicolaus-copernicus-university
+901-1000,Orebro University,SE,orebro-university
+901-1000,RCSI University of Medicine and Health Sciences,IE,royal-college-of-surgeons-ireland
+901-1000,Roma Tre University,IT,roma-tre-university
+901-1000,University of Beira Interior,PT,university-of-beira-interior
+901-1000,University of Cadiz,ES,universidad-de-cadiz
+901-1000,University of Castilla-La Mancha,ES,university-of-castilla-la-mancha
+901-1000,University of Chieti-Pescara,IT,university-of-chieti-pescara
+901-1000,University of Cordoba,ES,university-of-cordoba
+901-1000,University of Eastern Piedmont,IT,university-of-eastern-piedmont
+901-1000,University of Girona,ES,university-of-girona
+901-1000,University of Hohenheim,DE,university-of-hohenheim
+901-1000,University of Las Palmas de Gran Canaria,ES,universidad-de-las-palmas-de-gran-canaria
+901-1000,University of Patras,GR,university-of-patras
+901-1000,University of Picardie Jules Verne,FR,university-of-picardie-jules-verne
+901-1000,University of Wuppertal,DE,university-of-wuppertal
+901-1000,Warsaw University of Technology,PL,warsaw-university-of-technology
+901-1000,Wroclaw University of Science and Technology,PL,wroclaw-university-of-science-and-technology

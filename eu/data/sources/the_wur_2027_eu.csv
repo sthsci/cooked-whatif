@@ -1,0 +1,503 @@
+rank_order,rank,name,country,url
+250,25,Technical University of Munich,DE,/world-university-rankings/technical-university-munich
+410,41,LMU Munich,DE,/world-university-rankings/lmu-munich
+450,=45,KU Leuven,BE,/world-university-rankings/ku-leuven
+460,=45,Universität Heidelberg,DE,/world-university-rankings/universitat-heidelberg
+500,50,Delft University of Technology,NL,/world-university-rankings/delft-university-technology
+550,55,Karolinska Institute,SE,/world-university-rankings/karolinska-institute
+570,57,Paris Sciences et Lettres – PSL Research University Paris,FR,/world-university-rankings/paris-sciences-et-lettres-psl-research-university-paris
+630,=62,University of Amsterdam,NL,/world-university-rankings/university-amsterdam
+660,=66,Wageningen University & Research,NL,/world-university-rankings/wageningen-university-research
+690,69,Leiden University,NL,/world-university-rankings/leiden-university
+750,=75,Institut Polytechnique de Paris,FR,/world-university-rankings/institut-polytechnique-de-paris
+780,78,Université Paris-Saclay,FR,/world-university-rankings/universite-paris-saclay
+810,81,University of Copenhagen,DK,/world-university-rankings/university-copenhagen
+870,87,University of Groningen,NL,/world-university-rankings/university-groningen
+890,89,University of Bonn,DE,/world-university-rankings/university-bonn
+900,90,RWTH Aachen University,DE,/world-university-rankings/rwth-aachen-university
+910,91,Humboldt University of Berlin,DE,/world-university-rankings/humboldt-university-berlin
+940,94,Charité – Universitätsmedizin Berlin,DE,/world-university-rankings/charite-universitatsmedizin-berlin
+950,95,University of Vienna,AT,/world-university-rankings/university-vienna
+970,=97,Aarhus University,DK,/world-university-rankings/aarhus-university
+1030,=101,University of Tübingen,DE,/world-university-rankings/university-tubingen
+1040,=104,Lund University,SE,/world-university-rankings/lund-university
+1060,=106,KTH Royal Institute of Technology,SE,/world-university-rankings/kth-royal-institute-technology
+1090,109,Erasmus University Rotterdam,NL,/world-university-rankings/erasmus-university-rotterdam
+1100,110,Technical University of Denmark,DK,/world-university-rankings/technical-university-denmark
+1120,=111,University of Bologna,IT,/world-university-rankings/university-bologna
+1130,=113,Free University of Berlin,DE,/world-university-rankings/free-university-berlin
+1160,=116,Ghent University,BE,/world-university-rankings/ghent-university
+1190,=118,University of Helsinki,FI,/world-university-rankings/university-helsinki
+1300,=129,University of Hamburg,DE,/world-university-rankings/university-hamburg
+1330,=133,Maastricht University,NL,/world-university-rankings/maastricht-university
+1340,=133,University of Göttingen,DE,/world-university-rankings/university-gottingen
+1350,=133,Uppsala University,SE,/world-university-rankings/uppsala-university
+1400,=139,University of Freiburg,DE,/world-university-rankings/university-freiburg
+1430,=143,Karlsruhe Institute of Technology,DE,/world-university-rankings/karlsruhe-institute-technology
+1450,=143,University of Barcelona,ES,/world-university-rankings/university-barcelona
+1480,=147,Sapienza University of Rome,IT,/world-university-rankings/sapienza-university-rome
+1490,=147,Scuola Normale Superiore di Pisa,IT,/world-university-rankings/scuola-normale-superiore-di-pisa
+1580,=157,Politecnico di Milano,IT,/world-university-rankings/politecnico-di-milano
+1620,=161,Radboud University Nijmegen,NL,/world-university-rankings/radboud-university-nijmegen
+1640,=163,University of Cologne,DE,/world-university-rankings/university-cologne
+1680,=168,TU Dresden,DE,/world-university-rankings/tu-dresden
+1710,=171,Technical University of Berlin,DE,/world-university-rankings/technical-university-berlin
+1720,=171,Trinity College Dublin,IE,/world-university-rankings/trinity-college-dublin
+1750,175,Universitat Autònoma de Barcelona (UAB),ES,/world-university-rankings/universitat-autonoma-de-barcelona-uab
+1770,=176,Vrije Universiteit Amsterdam,NL,/world-university-rankings/vrije-universiteit-amsterdam
+1800,=180,Eindhoven University of Technology,NL,/world-university-rankings/eindhoven-university-technology
+1810,=180,Medical University of Vienna,AT,/world-university-rankings/medical-university-vienna
+1820,182,University of Würzburg,DE,/world-university-rankings/university-wurzburg
+1830,=183,Aalto University,FI,/world-university-rankings/aalto-university
+1870,=185,University of Antwerp,BE,/world-university-rankings/university-antwerp
+1930,193,Goethe University Frankfurt,DE,/world-university-rankings/goethe-university-frankfurt
+1950,=194,University of Münster,DE,/world-university-rankings/university-munster
+2010,=201,Université Paris Cité,FR,/world-university-rankings/universite-paris-cite
+2030,=201,University of Erlangen-Nuremberg,DE,/world-university-rankings/university-erlangen-nuremberg
+2040,=201,University of Twente,NL,/world-university-rankings/university-twente
+2060,=205,Pompeu Fabra University,ES,/world-university-rankings/pompeu-fabra-university
+2080,=205,Université Catholique de Louvain,BE,/world-university-rankings/universite-catholique-de-louvain
+2140,=212,University College Dublin,IE,/world-university-rankings/university-college-dublin
+2170,217,Friedrich Schiller University Jena,DE,/world-university-rankings/friedrich-schiller-university-jena
+2190,=219,University of Gothenburg,SE,/world-university-rankings/university-gothenburg
+2210,221,Medical University of Graz,AT,/world-university-rankings/medical-university-graz
+2240,=224,Aalborg University,DK,/world-university-rankings/aalborg-university
+2270,=224,University of Mannheim,DE,/world-university-rankings/university-mannheim
+2290,=224,University of Padua,IT,/world-university-rankings/university-padua
+2310,=231,EURECOM,FR,/world-university-rankings/eurecom
+2320,=231,Stockholm University,SE,/world-university-rankings/stockholm-university
+2390,=239,Medical University of Innsbruck,AT,/world-university-rankings/medical-university-innsbruck
+2410,=239,Ulm University,DE,/world-university-rankings/ulm-university
+2430,=242,Linköping University,SE,/world-university-rankings/linkoping-university
+2470,=247,Semmelweis University,HU,/world-university-rankings/semmelweis-university
+2490,=247,University of Potsdam,DE,/world-university-rankings/university-potsdam
+2510,=247,Vita-Salute San Raffaele University,IT,/world-university-rankings/vita-salute-san-raffaele-university
+2520,=252,Université Libre de Bruxelles,BE,/world-university-rankings/universite-libre-de-bruxelles
+2530,=252,University of Luxembourg,LU,/world-university-rankings/university-luxembourg
+2580,=257,Chalmers University of Technology,SE,/world-university-rankings/chalmers-university-technology
+2600,=257,Sant’Anna School of Advanced Studies – Pisa,IT,/world-university-rankings/santanna-school-advanced-studies-pisa
+2610,=261,Ruhr University Bochum,DE,/world-university-rankings/ruhr-university-bochum
+2620,=261,Vrije Universiteit Brussel,BE,/world-university-rankings/vrije-universiteit-brussel
+2670,=267,Humanitas University,IT,/world-university-rankings/humanitas-university
+2680,=267,RCSI University of Medicine and Health Sciences,IE,/world-university-rankings/rcsi-university-medicine-and-health-sciences
+2690,=269,Central European University,AT,/world-university-rankings/central-european-university
+2750,=275,University of Konstanz,DE,/world-university-rankings/university-konstanz
+2760,=275,University of Navarra,ES,/world-university-rankings/university-navarra
+2780,=277,University of Southern Denmark,DK,/world-university-rankings/university-southern-denmark
+2850,=284,Dublin City University,IE,/world-university-rankings/dublin-city-university
+2860,=284,Heinrich Heine University Düsseldorf,DE,/world-university-rankings/heinrich-heine-university-dusseldorf
+2880,=284,Technical University of Darmstadt,DE,/world-university-rankings/technical-university-darmstadt
+2900,=284,University of Oulu,FI,/world-university-rankings/university-oulu
+2930,=292,University of Duisburg-Essen,DE,/world-university-rankings/university-duisburg-essen
+2980,=296,Johannes Gutenberg University of Mainz,DE,/world-university-rankings/johannes-gutenberg-university-mainz
+3100,301–325,TU Wien,AT,/world-university-rankings/tu-wien
+3110,301–325,Università Cattolica del Sacro Cuore,IT,/world-university-rankings/universita-cattolica-del-sacro-cuore
+3160,301–325,University College Cork,IE,/world-university-rankings/university-college-cork
+3170,301–325,University of Bayreuth,DE,/world-university-rankings/university-bayreuth
+3200,301–325,University of Innsbruck,AT,/world-university-rankings/university-innsbruck
+3220,301–325,University of Stuttgart,DE,/world-university-rankings/university-stuttgart
+3290,326–350,École Normale Supérieure de Lyon,FR,/world-university-rankings/ecole-normale-superieure-de-lyon
+3340,326–350,LUT University,FI,/world-university-rankings/lut-university
+3400,326–350,Tampere University,FI,/world-university-rankings/tampere-university
+3420,326–350,Tilburg University,NL,/world-university-rankings/tilburg-university
+3480,326–350,University of Galway,IE,/world-university-rankings/university-galway
+3500,326–350,University of Liège,BE,/world-university-rankings/university-liege
+3510,326–350,University of Rome II – Tor Vergata,IT,/world-university-rankings/university-rome-ii-tor-vergata
+3520,351–375,Autonomous University of Madrid,ES,/world-university-rankings/autonomous-university-madrid
+3570,351–375,Hasselt University,BE,/world-university-rankings/hasselt-university
+3590,351–375,Leibniz University Hannover,DE,/world-university-rankings/leibniz-university-hannover
+3640,351–375,Umeå University,SE,/world-university-rankings/umea-university
+3650,351–375,University of Bremen,DE,/world-university-rankings/university-bremen
+3680,351–375,University of Florence,IT,/world-university-rankings/university-florence
+3700,351–375,University of Milan,IT,/world-university-rankings/university-milan
+3740,351–375,University of Trento,IT,/world-university-rankings/university-trento
+3750,351–375,University of Turku,FI,/world-university-rankings/university-turku
+3790,376–400,Constructor University,DE,/world-university-rankings/constructor-university
+3870,376–400,Swedish University of Agricultural Sciences,SE,/world-university-rankings/swedish-university-agricultural-sciences
+3910,376–400,University of Hohenheim,DE,/world-university-rankings/university-hohenheim
+3930,376–400,University of Lisbon,PT,/world-university-rankings/university-lisbon
+3940,376–400,University of Marburg,DE,/world-university-rankings/university-marburg
+3950,376–400,University of Naples Federico II,IT,/world-university-rankings/university-naples-federico-ii
+3970,376–400,University of Siena,IT,/world-university-rankings/university-siena
+3990,376–400,University of Tartu,EE,/world-university-rankings/university-tartu
+4010,376–400,University of Turin,IT,/world-university-rankings/university-turin
+4120,401–450,Complutense University of Madrid,ES,/world-university-rankings/complutense-university-madrid
+4130,401–450,Free University of Bozen-Bolzano,IT,/world-university-rankings/free-university-bozen-bolzano
+4150,401–450,Graz University of Technology,AT,/world-university-rankings/graz-university-technology
+4160,401–450,Institut Agro,FR,/world-university-rankings/institut-agro
+4190,401–450,Johannes Kepler University of Linz,AT,/world-university-rankings/johannes-kepler-university-linz
+4200,401–450,Justus Liebig University Giessen,DE,/world-university-rankings/justus-liebig-university-giessen
+4230,401–450,Marche Polytechnic University,IT,/world-university-rankings/marche-polytechnic-university
+4240,401–450,Montpellier University,FR,/world-university-rankings/montpellier-university
+4280,401–450,Polytechnic University of Turin,IT,/world-university-rankings/polytechnic-university-turin
+4320,401–450,Saarland University,DE,/world-university-rankings/saarland-university
+4360,401–450,Université Grenoble Alpes,FR,/world-university-rankings/universite-grenoble-alpes
+4380,401–450,University of Brescia,IT,/world-university-rankings/university-brescia
+4410,401–450,University of Coimbra,PT,/world-university-rankings/university-coimbra
+4430,401–450,University of Genoa,IT,/world-university-rankings/university-genoa
+4450,401–450,University of Kiel,DE,/world-university-rankings/university-kiel
+4460,401–450,University of Pavia,IT,/world-university-rankings/university-pavia
+4470,401–450,University of Pisa,IT,/world-university-rankings/university-pisa
+4480,401–450,University of Porto,PT,/world-university-rankings/university-porto
+4530,451–500,Ca’ Foscari University of Venice,IT,/world-university-rankings/ca-foscari-university-venice
+4540,451–500,Campus Bio-Medico University of Rome,IT,/world-university-rankings/campus-bio-medico-university-rome
+4570,451–500,Charles University,CZ,/world-university-rankings/charles-university
+4640,451–500,IMT Atlantique,FR,/world-university-rankings/imt-atlantique
+4650,451–500,National and Kapodistrian University of Athens,GR,/world-university-rankings/national-and-kapodistrian-university-athens
+4780,451–500,TU Dortmund University,DE,/world-university-rankings/tu-dortmund-university
+4830,451–500,University of Eastern Finland,FI,/world-university-rankings/university-eastern-finland
+4880,451–500,University of Milan-Bicocca,IT,/world-university-rankings/university-milan-bicocca
+4900,451–500,University of Regensburg,DE,/world-university-rankings/university-regensburg
+4940,451–500,University of Vaasa,FI,/world-university-rankings/university-vaasa
+4950,451–500,Verona University,IT,/world-university-rankings/verona-university
+4990,451–500,Wroclaw Medical University,PL,/world-university-rankings/wroclaw-medical-university
+5090,501–550,Cyprus University of Technology,CY,/world-university-rankings/cyprus-university-technology
+5180,501–550,Leuphana University of Lüneburg,DE,/world-university-rankings/leuphana-university-luneburg
+5220,501–550,Maynooth University,IE,/world-university-rankings/maynooth-university
+5250,501–550,NOVA University of Lisbon,PT,/world-university-rankings/nova-university-lisbon
+5260,501–550,Roskilde University,DK,/world-university-rankings/roskilde-university
+5350,501–550,University of Cyprus,CY,/world-university-rankings/university-cyprus
+5360,501–550,University of Graz,AT,/world-university-rankings/university-graz
+5370,501–550,University of Greifswald,DE,/world-university-rankings/university-greifswald
+5390,501–550,University of Jyväskylä,FI,/world-university-rankings/university-jyvaskyla
+5410,501–550,University of Limerick,IE,/world-university-rankings/university-limerick
+5430,501–550,University of Nicosia,CY,/world-university-rankings/university-nicosia
+5440,501–550,University of Siegen,DE,/world-university-rankings/university-siegen
+5460,501–550,University of Toulouse,FR,/world-university-rankings/university-toulouse
+5480,501–550,University of Valencia,ES,/world-university-rankings/university-valencia
+5620,551–600,Hamburg University of Technology,DE,/world-university-rankings/hamburg-university-technology
+5630,551–600,Jagiellonian University,PL,/world-university-rankings/jagiellonian-university
+5720,551–600,Polytechnic University of Bari,IT,/world-university-rankings/polytechnic-university-bari
+5760,551–600,Sciences Po,FR,/world-university-rankings/sciences-po
+5820,551–600,University of Bordeaux,FR,/world-university-rankings/university-bordeaux
+5840,551–600,University of Catania,IT,/world-university-rankings/university-catania
+5880,551–600,University of Klagenfurt,AT,/world-university-rankings/university-klagenfurt
+5900,551–600,University of Messina,IT,/world-university-rankings/university-messina
+5910,551–600,University of Modena and Reggio Emilia,IT,/world-university-rankings/university-modena-and-reggio-emilia
+5920,551–600,University of Palermo,IT,/world-university-rankings/university-palermo
+5950,551–600,University of Trieste,IT,/world-university-rankings/university-trieste
+6100,601–650,Gabriele d‘Annunzio University,IT,/world-university-rankings/gabriele-dannunzio-university
+6200,601–650,Masaryk University,CZ,/world-university-rankings/masaryk-university
+6270,601–650,Paderborn University,DE,/world-university-rankings/paderborn-university
+6290,601–650,RPTU University Kaiserslautern-Landau,DE,/world-university-rankings/rptu-university-kaiserslautern-landau
+6330,601–650,Universitat Politècnica de Catalunya,ES,/world-university-rankings/universitat-politecnica-de-catalunya
+6370,601–650,University of Cassino and Southern Lazio (Unicas),IT,/world-university-rankings/university-cassino-and-southern-lazio-unicas
+6390,601–650,University of Minho,PT,/world-university-rankings/university-minho
+6440,601–650,University of Passau,DE,/world-university-rankings/university-passau
+6450,601–650,University of Wuppertal,DE,/world-university-rankings/university-wuppertal
+6590,651–700,BOKU University,AT,/world-university-rankings/boku-university
+6600,651–700,Centrale Nantes,FR,/world-university-rankings/centrale-nantes
+6650,651–700,École des Mines de Saint-Étienne,FR,/world-university-rankings/ecole-des-mines-de-saint-etienne
+6660,651–700,École Nationale des Travaux Publics de l’État (ENTPE),FR,/world-university-rankings/ecole-nationale-des-travaux-publics-de-letat-entpe
+6680,651–700,Harokopio University of Athens,GR,/world-university-rankings/harokopio-university-athens
+6710,651–700,ISCTE-University Institute of Lisbon,PT,/world-university-rankings/iscte-university-institute-lisbon
+6780,651–700,Örebro University,SE,/world-university-rankings/orebro-university
+6790,651–700,Otto von Guericke University of Magdeburg,DE,/world-university-rankings/otto-von-guericke-university-magdeburg
+6840,651–700,TU Braunschweig,DE,/world-university-rankings/tu-braunschweig
+6890,651–700,University of Bari Aldo Moro,IT,/world-university-rankings/university-bari-aldo-moro
+6900,651–700,University of Calabria,IT,/world-university-rankings/university-calabria
+6920,651–700,University of Ferrara,IT,/world-university-rankings/university-ferrara
+6930,651–700,University of Granada,ES,/world-university-rankings/university-granada
+6950,651–700,University of Lille,FR,/world-university-rankings/university-lille
+6980,651–700,University of Salerno,IT,/world-university-rankings/university-salerno
+7150,701–800,Claude Bernard University Lyon 1,FR,/world-university-rankings/claude-bernard-university-lyon-1
+7200,701–800,European University Cyprus,CY,/world-university-rankings/european-university-cyprus
+7320,701–800,Jönköping University,SE,/world-university-rankings/jonkoping-university
+7450,701–800,Nantes Université,FR,/world-university-rankings/nantes-universite
+7500,701–800,Obuda University,HU,/world-university-rankings/obuda-university
+7530,701–800,Paris Lodron Universität Salzburg,AT,/world-university-rankings/paris-lodron-universitat-salzburg
+7540,701–800,Polytechnic University of Valencia,ES,/world-university-rankings/polytechnic-university-valencia
+7580,701–800,Rovira i Virgili University,ES,/world-university-rankings/rovira-i-virgili-university
+7750,701–800,Université Côte d’Azur,FR,/world-university-rankings/universite-cote-dazur
+7780,701–800,University of Aveiro,PT,/world-university-rankings/university-aveiro
+7790,701–800,University of Beira Interior,PT,/world-university-rankings/university-beira-interior
+7810,701–800,University of Cagliari,IT,/world-university-rankings/university-cagliari
+7820,701–800,University of Crete,GR,/world-university-rankings/university-crete
+7870,701–800,University of Insubria,IT,/world-university-rankings/university-insubria
+7890,701–800,University of L’Aquila,IT,/world-university-rankings/university-laquila
+7920,701–800,University of Mons,BE,/world-university-rankings/university-mons
+7940,701–800,University of Perugia,IT,/world-university-rankings/university-perugia
+7980,701–800,University of Tuscia,IT,/world-university-rankings/university-tuscia
+8100,801–1000,Amedeo Avogadro University of Eastern Piedmont,IT,/world-university-rankings/amedeo-avogadro-university-eastern-piedmont
+8140,801–1000,Aristotle University of Thessaloniki,GR,/world-university-rankings/aristotle-university-thessaloniki
+8150,801–1000,Arts et Métiers,FR,/world-university-rankings/arts-et-metiers
+8220,801–1000,Brandenburg University of Technology Cottbus-Senftenberg (BTU),DE,/world-university-rankings/brandenburg-university-technology-cottbus-senftenberg-btu
+8230,801–1000,Bucharest University of Economic Studies,RO,/world-university-rankings/bucharest-university-economic-studies
+8250,801–1000,Carlos III University of Madrid,ES,/world-university-rankings/carlos-iii-university-madrid
+8260,801–1000,Catholic University of Portugal,PT,/world-university-rankings/catholic-university-portugal
+8300,801–1000,Czech University of Life Sciences Prague (CZU),CZ,/world-university-rankings/czech-university-life-sciences-prague-czu
+8320,801–1000,École Centrale de Lyon,FR,/world-university-rankings/ecole-centrale-de-lyon
+8350,801–1000,Eötvös Loránd University,HU,/world-university-rankings/eotvos-lorand-university
+8470,801–1000,Halmstad University,SE,/world-university-rankings/halmstad-university
+8500,801–1000,IMT Nord Europe,FR,/world-university-rankings/imt-nord-europe
+8700,801–1000,Marie and Louis Pasteur University,FR,/world-university-rankings/marie-and-louis-pasteur-university
+8720,801–1000,Medical University of Lodz,PL,/world-university-rankings/medical-university-lodz
+8740,801–1000,Montanuniversität Leoben,AT,/world-university-rankings/montanuniversitat-leoben
+8810,801–1000,National Institute of Applied Sciences of Lyon (INSA Lyon),FR,/world-university-rankings/national-institute-applied-sciences-lyon-insa-lyon
+8850,801–1000,National Technical University of Athens,GR,/world-university-rankings/national-technical-university-athens
+8940,801–1000,Open University of Catalonia,ES,/world-university-rankings/open-university-catalonia
+8970,801–1000,Panthéon-Sorbonne University – Paris 1,FR,/world-university-rankings/pantheon-sorbonne-university-paris-1
+8980,801–1000,Parthenope University of Naples,IT,/world-university-rankings/parthenope-university-naples
+9040,801–1000,Riga Technical University,LV,/world-university-rankings/riga-technical-university
+9190,801–1000,Tallinn University of Technology,EE,/world-university-rankings/tallinn-university-technology
+9280,801–1000,Universidad Europea,ES,/world-university-rankings/universidad-europea
+9290,801–1000,Università degli Studi del Molise,IT,/world-university-rankings/universita-degli-studi-del-molise
+9310,801–1000,Universitat Internacional de Catalunya,ES,/world-university-rankings/universitat-internacional-de-catalunya
+9320,801–1000,Universitat Ramon Llull,ES,/world-university-rankings/universitat-ramon-llull
+9330,801–1000,Université Bourgogne Europe,FR,/world-university-rankings/university-burgundy
+9370,801–1000,University of Alcalá,ES,/world-university-rankings/university-alcala
+9390,801–1000,University of Bucharest,RO,/world-university-rankings/university-bucharest
+9430,801–1000,University of Debrecen,HU,/world-university-rankings/university-debrecen
+9470,801–1000,University of Foggia,IT,/world-university-rankings/university-foggia
+9490,801–1000,University of Girona,ES,/world-university-rankings/university-girona
+9510,801–1000,University of Hagen,DE,/world-university-rankings/university-hagen
+9520,801–1000,University of Hradec Králové,CZ,/world-university-rankings/university-hradec-kralove
+9550,801–1000,University of Jaén,ES,/world-university-rankings/university-jaen
+9570,801–1000,University of Ljubljana,SI,/world-university-rankings/university-ljubljana
+9580,801–1000,University of Lleida,ES,/world-university-rankings/university-lleida
+9600,801–1000,University of Malta,MT,/world-university-rankings/university-malta
+9620,801–1000,University of Medicine and Pharmacy Carol Davila,RO,/world-university-rankings/university-medicine-and-pharmacy-carol-davila
+9630,801–1000,University of Namur,BE,/world-university-rankings/university-namur
+9640,801–1000,University of Nova Gorica,SI,/world-university-rankings/university-nova-gorica
+9650,801–1000,University of Parma,IT,/world-university-rankings/university-parma
+9660,801–1000,University of Patras,GR,/world-university-rankings/university-patras
+9680,801–1000,University of Rennes 1,FR,/world-university-rankings/university-rennes-1
+9710,801–1000,University of Rome III,IT,/world-university-rankings/university-rome-iii
+9720,801–1000,University of Salamanca,ES,/world-university-rankings/university-salamanca
+9730,801–1000,University of Salento,IT,/world-university-rankings/university-salento
+9750,801–1000,University of Santiago de Compostela,ES,/world-university-rankings/university-santiago-de-compostela
+9760,801–1000,University of Seville,ES,/world-university-rankings/university-seville
+9790,801–1000,University of the Basque Country,ES,/world-university-rankings/university-basque-country
+9830,801–1000,University of Udine,IT,/world-university-rankings/university-udine
+9850,801–1000,University of Vigo,ES,/world-university-rankings/university-vigo
+9860,801–1000,University of Warsaw,PL,/world-university-rankings/university-warsaw
+9920,801–1000,Vilnius University,LT,/world-university-rankings/vilnius-university
+10020,1001–1200,"Adam Mickiewicz University, Poznań",PL,/world-university-rankings/adam-mickiewicz-university-poznan
+10040,1001–1200,AGH University of Krakow,PL,/world-university-rankings/agh-university-krakow
+10320,1001–1200,Clausthal University of Technology,DE,/world-university-rankings/clausthal-university-technology
+10340,1001–1200,Corvinus University of Budapest,HU,/world-university-rankings/corvinus-university-budapest
+10350,1001–1200,Czech Technical University in Prague,CZ,/world-university-rankings/czech-technical-university-prague
+10500,1001–1200,Gdańsk University of Technology,PL,/world-university-rankings/gdansk-university-technology
+10740,1001–1200,Iuliu Haţieganu University of Medicine and Pharmacy Cluj-Napoca,RO,/world-university-rankings/iuliu-hatieganu-university-medicine-and-pharmacy-cluj-napoca
+10770,1001–1200,Jaume I University,ES,/world-university-rankings/jaume-i-university
+10800,1001–1200,Kaunas University of Technology,LT,/world-university-rankings/kaunas-university-technology
+10920,1001–1200,Lithuanian University of Health Sciences,LT,/world-university-rankings/lithuanian-university-health-sciences
+10940,1001–1200,Medical University of Gdańsk,PL,/world-university-rankings/medical-university-gdansk
+10950,1001–1200,Medical University of Warsaw,PL,/world-university-rankings/medical-university-warsaw
+11020,1001–1200,National Veterinary School of Alfort (EnvA),FR,/world-university-rankings/national-veterinary-school-alfort-enva
+11090,1001–1200,Palacký University Olomouc,CZ,/world-university-rankings/palacky-university-olomouc
+11210,1001–1200,Silesian University of Technology,PL,/world-university-rankings/silesian-university-technology
+11280,1001–1200,Tallinn University,EE,/world-university-rankings/tallinn-university
+11320,1001–1200,Technical University of Madrid,ES,/world-university-rankings/technical-university-madrid
+11330,1001–1200,Technological University Dublin,IE,/world-university-rankings/technological-university-dublin
+11450,1001–1200,Université de Bretagne Occidentale,FR,/world-university-rankings/universite-de-bretagne-occidentale
+11480,1001–1200,University North,HR,/world-university-rankings/university-north
+11490,1001–1200,University of Algarve,PT,/world-university-rankings/university-algarve
+11500,1001–1200,University of Alicante,ES,/world-university-rankings/university-alicante
+11510,1001–1200,University of Angers,FR,/world-university-rankings/university-angers
+11520,1001–1200,University of Camerino (Unicam),IT,/world-university-rankings/university-camerino-unicam
+11530,1001–1200,University of Castilla-La Mancha,ES,/world-university-rankings/university-castilla-la-mancha
+11540,1001–1200,University of Clermont Auvergne,FR,/world-university-rankings/university-clermont-auvergne
+11560,1001–1200,University of Córdoba,ES,/world-university-rankings/university-cordoba
+11630,1001–1200,University of La Laguna,ES,/world-university-rankings/university-la-laguna
+11650,1001–1200,University of Latvia,LV,/world-university-rankings/university-latvia
+11660,1001–1200,University of Medicine and Pharmacy of Craiova,RO,/world-university-rankings/university-medicine-and-pharmacy-craiova
+11690,1001–1200,University of Oviedo,ES,/world-university-rankings/university-oviedo
+11700,1001–1200,University of Pécs,HU,/world-university-rankings/university-pecs
+11720,1001–1200,University of Piraeus,GR,/world-university-rankings/university-piraeus
+11760,1001–1200,University of Sannio,IT,/world-university-rankings/university-sannio
+11770,1001–1200,University of Sassari,IT,/world-university-rankings/university-sassari
+11780,1001–1200,University of Savoie Mont Blanc,FR,/world-university-rankings/university-savoie-mont-blanc
+11800,1001–1200,University of Szeged,HU,/world-university-rankings/university-szeged
+11830,1001–1200,University of Technology of Compiègne,FR,/world-university-rankings/university-technology-compiegne
+11840,1001–1200,University of the Aegean,GR,/world-university-rankings/university-aegean
+11850,1001–1200,University of the Azores,PT,/world-university-rankings/university-azores
+11860,1001–1200,University of the Balearic Islands,ES,/world-university-rankings/university-balearic-islands
+11870,1001–1200,University of Thessaly,GR,/world-university-rankings/university-thessaly
+11880,1001–1200,University of Tours,FR,/world-university-rankings/university-tours
+11890,1001–1200,University of Vic – Central University of Catalonia,ES,/world-university-rankings/university-vic-central-university-catalonia
+11920,1001–1200,University of Zaragoza,ES,/world-university-rankings/university-zaragoza
+11940,1001–1200,VSB – Technical University of Ostrava,CZ,/world-university-rankings/vsb-technical-university-ostrava
+12110,1201–1400,Athens University of Economics and Business,GR,/world-university-rankings/athens-university-economics-and-business
+12130,1201–1400,Babeş-Bolyai University,RO,/world-university-rankings/babes-bolyai-university
+12240,1201–1400,Brno University of Technology,CZ,/world-university-rankings/brno-university-technology
+12340,1201–1400,Comenius University Bratislava,SK,/world-university-rankings/comenius-university-bratislava
+12350,1201–1400,CY Cergy Paris University,FR,/world-university-rankings/cy-cergy-paris-university
+12370,1201–1400,Democritus University of Thrace,GR,/world-university-rankings/democritus-university-thrace
+12410,1201–1400,Estonian University of Life Sciences,EE,/world-university-rankings/estonian-university-life-sciences
+12540,1201–1400,Hungarian University of Agriculture and Life Sciences,HU,/world-university-rankings/hungarian-university-agriculture-and-life-sciences
+12870,1201–1400,Medical University of Silesia in Katowice,PL,/world-university-rankings/medical-university-silesia-katowice
+12890,1201–1400,Mendel University in Brno,CZ,/world-university-rankings/mendel-university-brno
+12900,1201–1400,Miguel Hernández University of Elche,ES,/world-university-rankings/miguel-hernandez-university-elche
+13020,1201–1400,Nicolaus Copernicus University in Toruń,PL,/world-university-rankings/nicolaus-copernicus-university-torun
+13070,1201–1400,"Paul-Valéry University, Montpellier 3",FR,/world-university-rankings/paul-valery-university-montpellier-3
+13120,1201–1400,Poznan University of Medical Sciences,PL,/world-university-rankings/poznan-university-medical-sciences
+13140,1201–1400,Public University of Navarre,ES,/world-university-rankings/public-university-navarre
+13160,1201–1400,Riga Stradiņš University,LV,/world-university-rankings/riga-stradins-university
+13260,1201–1400,SGH Warsaw School of Economics,PL,/world-university-rankings/sgh-warsaw-school-economics
+13480,1201–1400,Université d’Orléans,FR,/world-university-rankings/universite-dorleans
+13510,1201–1400,University of A Coruña,ES,/world-university-rankings/university-coruna
+13520,1201–1400,University of Almería,ES,/world-university-rankings/university-almeria
+13630,1201–1400,University of Ioannina,GR,/world-university-rankings/university-ioannina
+13690,1201–1400,University of León,ES,/world-university-rankings/university-leon
+13700,1201–1400,University of Macedonia,GR,/world-university-rankings/university-macedonia
+13710,1201–1400,University of Malaga,ES,/world-university-rankings/university-malaga
+13730,1201–1400,University of Maribor,SI,/world-university-rankings/university-maribor
+13830,1201–1400,University of South Bohemia in České Budějovice,CZ,/world-university-rankings/university-south-bohemia-ceske-budejovice
+13880,1201–1400,University of Teramo,IT,/world-university-rankings/university-teramo
+13920,1201–1400,University of Trás-os-Montes and Alto Douro,PT,/world-university-rankings/university-tras-os-montes-and-alto-douro
+13940,1201–1400,University of Valladolid,ES,/world-university-rankings/university-valladolid
+13960,1201–1400,University of Wrocław,PL,/world-university-rankings/university-wroclaw
+13970,1201–1400,University of Zagreb,HR,/world-university-rankings/university-zagreb
+13980,1201–1400,USAMV Cluj-Napoca,RO,/world-university-rankings/usamv-cluj-napoca
+14150,1401–1600,Budapest University of Technology and Economics,HU,/world-university-rankings/budapest-university-technology-and-economics
+14240,1401–1600,"Egas Moniz – Cooperativa de Ensino Superior, CRL",PT,/world-university-rankings/egas-moniz-cooperativa-de-ensino-superior-crl
+14380,1401–1600,Hellenic Open University,GR,/world-university-rankings/hellenic-open-university
+14700,1401–1600,Lucian Blaga University of Sibiu,RO,/world-university-rankings/lucian-blaga-university-sibiu
+14730,1401–1600,Medical University of Bialystok,PL,/world-university-rankings/medical-university-bialystok
+14740,1401–1600,Medical University of Lublin,PL,/world-university-rankings/medical-university-lublin
+14840,1401–1600,National University of Distance Education (UNED),ES,/world-university-rankings/national-university-distance-education-uned
+14900,1401–1600,Opole University of Technology,PL,/world-university-rankings/opole-university-technology
+14950,1401–1600,Poznań University of Life Sciences,PL,/world-university-rankings/poznan-university-life-sciences
+15080,1401–1600,Slovak University of Agriculture in Nitra,SK,/world-university-rankings/slovak-university-agriculture-nitra
+15090,1401–1600,Slovak University of Technology in Bratislava,SK,/world-university-rankings/slovak-university-technology-bratislava
+15140,1401–1600,SWPS University,PL,/world-university-rankings/swps-university
+15150,1401–1600,Technical University of Crete,GR,/world-university-rankings/technical-university-crete
+15190,1401–1600,The John Paul II Catholic University of Lublin,PL,/world-university-rankings/john-paul-ii-catholic-university-lublin
+15270,1401–1600,Tomas Bata University in Zlín,CZ,/world-university-rankings/tomas-bata-university-zlin
+15290,1401–1600,Universidad Católica San Antonio de Murcia (UCAM),ES,/world-university-rankings/universidad-catolica-san-antonio-de-murcia-ucam
+15360,1401–1600,Universidade Lusófona,PT,/world-university-rankings/universidade-lusofona
+15370,1401–1600,Universidad Francisco de Vitoria,ES,/world-university-rankings/universidad-francisco-de-vitoria
+15380,1401–1600,Universidad Loyola,ES,/world-university-rankings/universidad-loyola
+15400,1401–1600,Université de Poitiers,FR,/world-university-rankings/universite-de-poitiers
+15410,1401–1600,Université Polytechnique Hauts-de-France,FR,/world-university-rankings/universite-polytechnique-hauts-de-france
+15420,1401–1600,Université Sorbonne Nouvelle,FR,/world-university-rankings/universite-sorbonne-nouvelle
+15500,1401–1600,University of Burgos,ES,/world-university-rankings/university-burgos
+15510,1401–1600,University of Cadiz,ES,/world-university-rankings/university-cadiz
+15520,1401–1600,"University of Chemistry and Technology, Prague",CZ,/world-university-rankings/university-chemistry-and-technology-prague
+15560,1401–1600,University of Deusto,ES,/world-university-rankings/university-deusto
+15570,1401–1600,University of Évora,PT,/world-university-rankings/university-evora
+15580,1401–1600,University of Gdańsk,PL,/world-university-rankings/university-gdansk
+15660,1401–1600,University of Las Palmas de Gran Canaria,ES,/world-university-rankings/university-las-palmas-de-gran-canaria
+15750,1401–1600,University of Rouen Normandie,FR,/world-university-rankings/university-rouen-normandie
+15780,1401–1600,University of Split,HR,/world-university-rankings/university-split
+15800,1401–1600,University of Technology of Troyes,FR,/world-university-rankings/university-technology-troyes
+15830,1401–1600,University of Urbino Carlo Bo,IT,/world-university-rankings/university-urbino-carlo-bo
+15860,1401–1600,University of Žilina,SK,/world-university-rankings/university-zilina
+15870,1401–1600,University Rey Juan Carlos,ES,/world-university-rankings/university-rey-juan-carlos
+15890,1401–1600,VILNIUS TECH (Vilnius Gediminas Technical University),LT,/world-university-rankings/vilnius-tech-vilnius-gediminas-technical-university
+15910,1401–1600,Vytautas Magnus University,LT,/world-university-rankings/vytautas-magnus-university
+15920,1401–1600,Warsaw University of Technology,PL,/world-university-rankings/warsaw-university-technology
+15930,1401–1600,West University of Timişoara,RO,/world-university-rankings/west-university-timisoara
+15950,1401–1600,Wrocław University of Science and Technology (Wrocław Tech),PL,/world-university-rankings/wroclaw-university-science-and-technology-wroclaw-tech
+16120,1601–1800,Atlantic Technological University,IE,/world-university-rankings/atlantic-technological-university
+16220,1601–1800,CEU Universities,ES,/world-university-rankings/ceu-universities
+16260,1601–1800,PK Krakow University of Technology,PL,/world-university-rankings/pk-krakow-university-technology
+16310,1601–1800,Dunarea de Jos University of Galati,RO,/world-university-rankings/dunarea-de-jos-university-galati
+16490,1601–1800,"George Emil Palade University of Medicine, Pharmacy, Science, and Technology of Targu Mures",RO,/world-university-rankings/george-emil-palade-university-medicine-pharmacy-science-and-technology
+16590,1601–1800,Instituto Politécnico de Viana do Castelo,PT,/world-university-rankings/instituto-politecnico-de-viana-do-castelo
+16600,1601–1800,International Hellenic University,GR,/world-university-rankings/international-hellenic-university
+16810,1601–1800,Lodz University of Technology,PL,/world-university-rankings/lodz-university-technology
+16840,1601–1800,Maria Curie-Skłodowska University (UMCS),PL,/world-university-rankings/maria-curie-sklodowska-university-umcs
+16960,1601–1800,"National Institute of Applied Sciences, Strasbourg (INSA Strasbourg)",FR,/world-university-rankings/national-institute-applied-sciences-strasbourg-insa-strasbourg
+17050,1601–1800,Paris Nanterre University,FR,/world-university-rankings/paris-nanterre-university
+17070,1601–1800,Pavol Jozef Šafárik University in Košice,SK,/world-university-rankings/pavol-jozef-safarik-university-kosice
+17090,1601–1800,Polytechnic Institute of Porto,PT,/world-university-rankings/polytechnic-institute-porto
+17100,1601–1800,Polytechnic University of Bucharest,RO,/world-university-rankings/polytechnic-university-bucharest
+17130,1601–1800,Poznan University of Technology,PL,/world-university-rankings/poznan-university-technology
+17140,1601–1800,Prague University of Economics and Business (VŠE),CZ,/world-university-rankings/prague-university-economics-and-business-vse
+17210,1601–1800,Sofia University,BG,/world-university-rankings/sofia-university
+17260,1601–1800,Széchenyi István University,HU,/world-university-rankings/szechenyi-istvan-university
+17300,1601–1800,Technical University in Zvolen,SK,/world-university-rankings/technical-university-zvolen
+17310,1601–1800,Technical University of Cartagena,ES,/world-university-rankings/technical-university-cartagena
+17320,1601–1800,Technical University of Cluj-Napoca,RO,/world-university-rankings/technical-university-cluj-napoca
+17330,1601–1800,Technical University of Košice,SK,/world-university-rankings/technical-university-kosice
+17370,1601–1800,Transilvania University of Brașov,RO,/world-university-rankings/transilvania-university-brasov
+17410,1601–1800,UNIR – International University of La Rioja,ES,/world-university-rankings/unir-international-university-la-rioja-0
+17640,1601–1800,University of La Rochelle,FR,/world-university-rankings/university-la-rochelle
+17650,1601–1800,University of Lodz,PL,/world-university-rankings/university-lodz
+17660,1601–1800,University of Macerata (UNIMC),IT,/world-university-rankings/university-macerata-unimc
+17720,1601–1800,University of Ostrava,CZ,/world-university-rankings/university-ostrava
+17730,1601–1800,University of Pannonia,HU,/world-university-rankings/university-pannonia
+17740,1601–1800,University of Pardubice,CZ,/world-university-rankings/university-pardubice
+17750,1601–1800,University of Pau and Pays de l’Adour,FR,/world-university-rankings/university-pau-and-pays-de-ladour
+17760,1601–1800,University of Primorska,SI,/world-university-rankings/university-primorska
+17780,1601–1800,University of Rijeka,HR,/world-university-rankings/university-rijeka
+17810,1601–1800,University of Silesia in Katowice,PL,/world-university-rankings/university-silesia-katowice
+17840,1601–1800,University of Szczecin,PL,/world-university-rankings/university-szczecin
+17910,1601–1800,University of Warmia and Mazury in Olsztyn,PL,/world-university-rankings/university-warmia-and-mazury-olsztyn
+17920,1601–1800,University of West Attica,GR,/world-university-rankings/university-west-attica
+17930,1601–1800,University of Western Macedonia,GR,/world-university-rankings/university-western-macedonia
+17970,1601–1800,Warsaw University of Life Sciences – SGGW,PL,/world-university-rankings/warsaw-university-life-sciences-sggw
+17980,1601–1800,Wrocław University of Environmental and Life Sciences,PL,/world-university-rankings/wroclaw-university-environmental-and-life-sciences
+18070,1801–2000,Alexandru Ioan Cuza University,RO,/world-university-rankings/alexandru-ioan-cuza-university
+18220,1801–2000,Bialystok University of Technology,PL,/world-university-rankings/bialystok-university-technology
+18260,1801–2000,Cardinal Stefan Wyszyński University in Warsaw,PL,/world-university-rankings/cardinal-stefan-wyszynski-university-warsaw
+18280,1801–2000,Czestochowa University of Technology (CUT),PL,/world-university-rankings/czestochowa-university-technology-cut
+18430,1801–2000,Grigore T. Popa University of Medicine and Pharmacy Iasi,RO,/world-university-rankings/grigore-t-popa-university-medicine-and-pharmacy-iasi
+18480,1801–2000,Ionian University,GR,/world-university-rankings/ionian-university
+18710,1801–2000,Lublin University of Technology,PL,/world-university-rankings/lublin-university-technology
+18750,1801–2000,Matej Bel University,SK,/world-university-rankings/matej-bel-university
+19000,1801–2000,Pázmány Péter Catholic University,HU,/world-university-rankings/pazmany-peter-catholic-university
+19020,1801–2000,Polytechnic University of Timişoara,RO,/world-university-rankings/polytechnic-university-timisoara
+19290,1801–2000,Technical University of Liberec,CZ,/world-university-rankings/technical-university-liberec
+19300,1801–2000,Technical University of Sofia,BG,/world-university-rankings/technical-university-sofia
+19650,1801–2000,University of Craiova,RO,/world-university-rankings/university-craiova
+19740,1801–2000,University of Leiria and Oeste,PT,/world-university-rankings/university-leiria-and-oeste
+19750,1801–2000,University of Life Sciences in Lublin,PL,/world-university-rankings/university-life-sciences-lublin
+19790,1801–2000,University of Miskolc,HU,/world-university-rankings/university-miskolc
+19830,1801–2000,University of Oradea,RO,/world-university-rankings/university-oradea
+19870,1801–2000,University of Rzeszów,PL,/world-university-rankings/university-rzeszow
+19900,1801–2000,University of the Peloponnese,GR,/world-university-rankings/university-peloponnese
+19930,1801–2000,University of West Bohemia,CZ,/world-university-rankings/university-west-bohemia
+19950,1801–2000,University of Zadar,HR,/world-university-rankings/university-zadar
+20030,1801–2000,Wroclaw University of Economics and Business,PL,/world-university-rankings/wroclaw-university-economics-and-business
+20650,2001+,Gdynia Maritime University,PL,/world-university-rankings/gdynia-maritime-university
+20670,2001+,Gheorghe Asachi Technical University of Iaşi,RO,/world-university-rankings/gheorghe-asachi-technical-university-iasi
+20890,2001+,Jan Evangelista Purkyně University,CZ,/world-university-rankings/jan-evangelista-purkyne-university
+20900,2001+,Jan Kochanowski University in Kielce,PL,/world-university-rankings/jan-kochanowski-university-kielce
+20930,2001+,Jean Moulin University – Lyon 3,FR,/world-university-rankings/jean-moulin-university-lyon-3
+21110,2001+,Latvia University of Life Sciences and Technologies,LV,/world-university-rankings/latvia-university-life-sciences-and-technologies
+21530,2001+,Ovidius University of Constanța,RO,/world-university-rankings/ovidius-university-constanta
+21590,2001+,Polytechnic Institute of Setúbal,PT,/world-university-rankings/polytechnic-institute-setubal
+21700,2001+,Rzeszów University of Technology,PL,/world-university-rankings/rzeszow-university-technology
+21950,2001+,Trakia University,BG,/world-university-rankings/trakia-university
+22460,2001+,University of Agronomic Sciences and Veterinary Medicine of Bucharest,RO,/world-university-rankings/university-agronomic-sciences-and-veterinary-medicine-bucharest
+9000640,Reporter,Anglo-American University,CZ,/world-university-rankings/anglo-american-university
+9000830,Reporter,“Aurel Vlaicu” University of Arad,RO,/world-university-rankings/aurel-vlaicu-university-arad
+9001340,Reporter,Catholic University of Ávila,ES,/world-university-rankings/catholic-university-avila
+9001480,Reporter,CESI,FR,/world-university-rankings/cesi
+9001840,Reporter,EAE Business School,ES,/world-university-rankings/eae-business-school
+9002140,Reporter,ESIC University,ES,/world-university-rankings/esic-university
+9002150,Reporter,Eszterházy Károly Catholic University,HU,/world-university-rankings/eszterhazy-karoly-catholic-university
+9002350,Reporter,Frederick University,CY,/world-university-rankings/frederick-university
+9002600,Reporter,Häme University of Applied Sciences,FI,/world-university-rankings/hame-university-applied-sciences
+9002710,Reporter,Iași University of Life Sciences,RO,/world-university-rankings/iasi-university-life-sciences
+9002780,Reporter,IMT Mines Alès,FR,/world-university-rankings/imt-mines-ales
+9002990,Reporter,International Science and Technology University,PL,/world-university-rankings/international-science-and-technology-university
+9003030,Reporter,Ion Mincu University of Architecture and Urbanism,RO,/world-university-rankings/ion-mincu-university-architecture-and-urbanism
+9003200,Reporter,John von Neumann University,HU,/world-university-rankings/john-von-neumann-university
+9004030,Reporter,Maritime University of Szczecin,PL,/world-university-rankings/maritime-university-szczecin
+9004090,Reporter,Metropolitan College,GR,/world-university-rankings/metropolitan-college
+9004890,Reporter,Panteion University of Social and Political Sciences,GR,/world-university-rankings/panteion-university-social-and-political-sciences
+9005270,Reporter,Riga Nordic University,LV,/world-university-rankings/riga-nordic-university
+9005300,Reporter,Rome Business School,IT,/world-university-rankings/rome-business-school
+9005540,Reporter,Sapientia Hungarian University of Transylvania,RO,/world-university-rankings/sapientia-hungarian-university-transylvania
+9005610,Reporter,Scuola Internazionale Superiore di Studi Avanzati (SISSA),IT,/world-university-rankings/scuola-internazionale-superiore-di-studi-avanzati-sissa
+9006190,Reporter,Technische Hochschule Ingolstadt,DE,/world-university-rankings/technische-hochschule-ingolstadt
+9006430,Reporter,Transport and Telecommunication Institute,LV,/world-university-rankings/transport-and-telecommunication-institute
+9006580,Reporter,Universidad Alfonso X el Sabio,ES,/world-university-rankings/universidad-alfonso-x-el-sabio
+9006950,Reporter,Universita IULM,IT,/world-university-rankings/universita-iulm
+9007490,Reporter,University of Dubrovnik,HR,/world-university-rankings/university-dubrovnik
+9007500,Reporter,University of Economics in Bratislava,SK,/world-university-rankings/university-economics-bratislava
+9007510,Reporter,University of Economics – Varna,BG,/world-university-rankings/university-economics-varna
+9007670,Reporter,University of Limassol,CY,/world-university-rankings/university-limassol
+9007750,Reporter,University of National and World Economy,BG,/world-university-rankings/university-national-and-world-economy
+9007770,Reporter,University of Oil and Gas of Ploiești,RO,/world-university-rankings/university-oil-and-gas-ploiesti
+9007870,Reporter,University of Sopron,HU,/world-university-rankings/university-sopron
+9008160,Reporter,Valahia University of Targoviste,RO,/world-university-rankings/valahia-university-targoviste
+9008180,Reporter,Vasile Alecsandri University of Bacău,RO,/world-university-rankings/vasile-alecsandri-university-bacau
+9008230,Reporter,VIZJA University,PL,/world-university-rankings/vizja-university
+9008290,Reporter,Western University “Vasile Goldiş” of Arad,RO,/world-university-rankings/western-university-vasile-goldis-arad
+9008310,Reporter,WHU: Beisheim,DE,/world-university-rankings/whu-beisheim
+9008370,Reporter,WSB Academy,PL,/world-university-rankings/wsb-academy
