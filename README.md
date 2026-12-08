@@ -11,7 +11,7 @@ Interactive maps of UK and EU higher education, scored by how much of graduates'
 | Page | What it shows | Folder |
 |---|---|---|
 | [UK universities](https://sthsci.github.io/cooked-whatif/universities/) | All 149 UK universities as the sum of their courses: AI exposure, fame and 18 more measures, with PCA, UMAP and a Bonsai tree | [`universities/`](universities/README.md) |
-| [Make your university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | Pick any UK university: the smallest change to a real league table's recipe that puts it top, with a fudge meter, a weights playground and a Bayesian believability score | [`universities/`](universities/README.md) |
+| [Make your university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | Pick any UK or EU university: the smallest change to a real league table's recipe that puts it top (six UK tables; THE, ARWU and Leiden for the EU), with a fudge meter, a weights playground and a Bayesian believability score | [`universities/`](universities/README.md), [`eu/`](eu/README.md) |
 | [EU universities](https://sthsci.github.io/cooked-whatif/eu/) | 766 universities across the 27 EU countries from ETER: AI exposure from each university's graduates by field of study, fame and 18 more measures, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings | [`eu/`](eu/README.md) |
 | [Imperial programmes](https://sthsci.github.io/cooked-whatif/imperial/) | Every Imperial undergraduate, taught master's, MRes and doctoral programme on AI exposure × pay | [`imperial/`](imperial/README.md) |
 | [Imperial explorer](https://sthsci.github.io/cooked-whatif/imperial/explore.html) | The same programmes across 15 dimensions in 1D, 2D or 3D, with PCA | [`imperial/`](imperial/README.md) |
@@ -30,7 +30,8 @@ index.html          home page, with a live preview of each edition
 assets/             shared by every page: figure style panel and export (figure.js),
                     navigation (nav.js), shared CSS (site.css), engravings (art.js)
 universities/       UK universities edition: page, data.js, data and build scripts
-eu/                 EU universities edition: page, data.js, preview.js, ETER and ranking data, build scripts
+eu/                 EU universities edition: page, data.js, preview.js, EU data for the Make it #1 page,
+                    ETER and ranking data, build scripts
 imperial/           Imperial programmes edition: map, explorer, data.js, data and build scripts
 oxford/             Oxford programmes: page, data.js, course list and generated data
 cambridge/          Cambridge programmes: page, data.js, course list and generated data

@@ -129,6 +129,53 @@ What comes out:
 
 The rankings use the same kind of bibliometric data as several measures here, so part of this agreement is built in.
 
+## Make your university #1
+
+The [Make it #1 page](https://sthsci.github.io/cooked-whatif/universities/number-one.html#e=eu) has an EU edition next to the UK one: press **EU** at the top, or type any EU university. It takes a real table's recipe and changes it as little as possible until the chosen university comes top, with the same method as the UK edition ([UK README](../universities/README.md#make-your-university-1)). `scripts/number_one.py` builds it, reusing the UK solver.
+
+- **Rebuilding the tables.** THE 2027, ARWU 2025 and Leiden 2026 are rebuilt from our nearest equivalents of what each says it measures:
+  - THE gets nine measures: global profile, papers, highly cited share, international and industry co-authorship, EU research projects, doctorates per graduate, international graduates and staff per student;
+  - ARWU, which counts prizes, highly cited researchers and papers, gets profile, papers and highly cited share;
+  - Leiden gets papers, highly cited share and the two co-authorship measures.
+
+  Non-negative weights, none above 50%, are fitted to each table's order of the EU universities it ranks (THE 450, ARWU 250, Leiden 521). Banded positions count as the middle of the band. Each measure is centred on the universities the table ranks, because the world tables rank only the research-heavy part of the 766. The rebuilt recipes follow the real tables at Spearman ρ:
+  - THE 0.92: papers 25%, highly cited share 19%, industry co-authorship 11%, profile 11%, the rest under 10% each;
+  - ARWU 0.83: papers 50%, profile 30%, highly cited share 20%;
+  - Leiden 0.91: papers 50%, highly cited share 30%, industry co-authorship 14%, international co-authorship 6%.
+- **23 measures.**
+  - The nine above.
+  - Fourteen creative ones a table might add: Erasmus exchange, low AI exposure, hands-on work, small size or scale, field breadth or specialist focus, gender balance, STEM, arts and humanities, health or business and law share, age or youth.
+
+  They are standardised across the 766 and capped at 4 standard deviations, so one extreme value (a doctoral school's doctorates per graduate, say) cannot carry a ranking alone. A missing value counts as average.
+- **288 peer groups**, for when no recipe works across the whole EU:
+  - country and region;
+  - membership of a European Universities alliance, and each alliance with at least five members here;
+  - size band (thirds by graduates);
+  - profile (specialist, multi-field, STEM-, arts-, health- or business-led, universities of applied sciences);
+  - founding year (before 1800, since 1970);
+  - pairs of a place and a kind.
+- **Result.** With the least fudge across the three tables:
+  - 41 universities reach #1 by re-weighting a table's own measures;
+  - 417 need a measure the tables don't use;
+  - 306 need a smaller field, most often multi-field universities, universities founded since 1970, or Central and Eastern Europe;
+  - 2 need anything goes. Bergamo comes first only on arts and humanities share, among universities with less of it; Vistula University needs a recipe that is mostly youth, among multi-field universities in Poland.
+
+  THE is the most pliable starting point: it is the least-fudge table for 611 universities, against 101 for ARWU and 54 for Leiden.
+
+### How believable is it? (Bayesian)
+
+`scripts/believable.py` fits the UK edition's model to the three EU tables: a hidden standing per university, partly explained by 20 of the measures (one of each opposite pair), seen by each table as a noisy, stretched copy, with the tables' noise levels sharing a log-normal prior.
+
+- **Fit.** NUTS in PyMC, 4 chains × 2,000 draws after 3,000 tuning steps, compiled with Numba. Largest R-hat 1.008, smallest bulk ESS about 330 (the scale of the university-level deviations, which is close to zero), no divergences.
+- **What it finds.** Table noise relative to the spread of standings: Leiden 0.08, ARWU 0.29, THE 0.77. Leiden is close to a count of highly cited papers, which our measures capture almost exactly, so the model trusts it most. The shared standing therefore leans on research volume (+0.67 SD) and highly cited share (+0.13); every other measure is within ±0.03.
+- **Believability.**
+  - With only three tables, the noise of a new table is loosely pinned down, so believable tables vary widely: they follow the shared standing at ρ 0.94 (90% between 0.44 and 1.00).
+  - The rebuilt real recipes score 34% (THE), 62% (ARWU) and 50% (Leiden).
+  - Across the 766 least-fudge recipes, the four grades (as for the UK) get 98, 407, 169 and 92 universities.
+- **Honest odds** of #1 among all EU universities: Copenhagen 23%, KU Leuven 10%, Utrecht 10%, Karolinska 7%.
+
+Rebuild with `python3 scripts/number_one.py` (writes `number-one-data.js`) and then `python3 scripts/believable.py` (writes `believable-data.js`; needs PyMC and Numba, about 4 minutes).
+
 ## Caveats
 
 - **AI exposure is not job loss.** The Microsoft score measures how much of a job's work people already do successfully with an AI chatbot (US Bing Copilot use, 2024). The field-to-job mixes are judgement calls made with Claude, built on US occupations, and are not EU survey data.
@@ -147,6 +194,8 @@ python3 scripts/build_table.py          # data/universities.csv, fields.csv, det
 python3 scripts/analyse.py prepare      # data/bonsai_input/
 BONSAI_DIR=... PYTHON=... scripts/run_bonsai.sh   # data/bonsai_output/ (see the script for setup)
 python3 scripts/analyse.py finish       # PCA, UMAP, families, rankings; writes data.js and preview.js
+python3 scripts/number_one.py           # number-one-data.js for the Make it #1 page (EU edition)
+python3 scripts/believable.py           # believable-data.js: Bayesian believability and honest odds (PyMC + Numba)
 ```
 
 The Eurostat table (`data/sources/eurostat_educ_uoe_grad02_2022.json`) is the JSON-stat download of `educ_uoe_grad02` for 2022, ISCED 6 and 7, all detailed fields. The UK edition's Microsoft score files in `../universities/data/sources/` are reused.

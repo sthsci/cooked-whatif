@@ -3,8 +3,8 @@
 
 1. Reconstruct each league table (Complete University Guide, Guardian, Times, QS, THE, ARWU) as a recipe: non-negative
    weights on our nearest equivalents of the things the table says it measures (TABLE_PROXIES), fitted by
-   non-negative least squares to the table's order of UK universities. The Guardian gets no research measure, ARWU
-   only research and reputation, and so on. This is how each table behaves on our data, not its published method.
+   non-negative least squares to the table's order of the UK universities it ranks (measures centred on those).
+   The Guardian gets no research measure, ARWU only research and reputation, and so on. This is how each table behaves on our data, not its published method.
 2. For each university and each table, find the weights closest to the table's recipe (fewest points of weight moved)
    under which the university comes first. If that is impossible, escalate:
      level 1  Tweak             re-weight the table's own measures, every UK university in the field
@@ -148,7 +148,10 @@ def reconstruct(U, Z):
         r = np.array([np.nan if u["dims"].get(field) is None else float(u["dims"][field]) for u in U])
         ok = ~np.isnan(r)
         y = norm.ppf((rankdata(-r[ok]) - 0.5) / ok.sum())  # normal scores of standing, best = highest
-        w = fit_capped(Z[ok][:, std_idx], y, CAP)
+        # centre the measures on the universities this table ranks: world tables rank only the research-heavy part
+        # of the field, and a measure on which they are all above average would otherwise add a constant the fit can't use
+        X = Z[ok][:, std_idx]
+        w = fit_capped(X - X.mean(0), y, CAP)
         full = np.zeros(Z.shape[1])
         full[std_idx] = w
         rho = spearmanr(Z[ok] @ full, -r[ok])[0]
