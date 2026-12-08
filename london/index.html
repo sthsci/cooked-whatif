@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Exposure of University of London Degrees</title>
+<title>AI Exposure of Degrees at University of London Members</title>
 <meta name="description" content="The University of London's member institutions, split into the subjects they teach. Each mark is one subject at one institution, such as Law at LSE or Medicine at King's. It is placed by how much of its graduates' typical work AI can already do (→) and what those graduates earn five years on (↑). A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,8 +150,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <nav class="top" id="nav" data-base="../" data-current="london"></nav>
   <header>
     <div>
-      <h1>How exposed to AI is your <br>University of London degree?</h1>
-      <p class="lede">The University of London's member institutions, split into the subjects they teach. Each mark is one subject at one institution, such as Law at LSE or Medicine at King's. It is placed by how much of its graduates' typical work AI can already do (→) and what those graduates earn five years on (↑).</p>
+      <h1 id="title">How exposed to AI is your degree <br>at a University of London member?</h1>
+      <p class="lede">The University of London is a federation, not a single university: each member institution is a university in its own right and awards its own degrees. Pick one from the menu, or compare them all, split into the subjects they teach. Each mark is one subject at one institution, such as Law at LSE or Medicine at King's. It is placed by how much of its graduates' typical work AI can already do (→) and what those graduates earn five years on (↑).</p>
     </div>
     <p class="credit">Original idea and chart: <b>“How cooked is your job?” by @Ananth7e</b>. This page is a recreation of that chart for the University of London's member institutions, built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @Ananth7e or the University of London or any of its member institutions.</p>
   </header>
@@ -281,7 +281,41 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
   const facEl = document.getElementById("faculty");
   facEl.innerHTML = `<option value="all">${esc(META.groupLabel)}</option>` + FACULTIES.map(f => `<option>${esc(f)}</option>`).join("");
-  facEl.addEventListener("change", () => { state.faculty = facEl.value; update(true); });
+  facEl.addEventListener("change", () => { setMember(facEl.value); update(true); });
+
+  // each member institution has its own address, london/#m=ucl, used by the site menu
+  const slug = s => s.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const SLUG_OF = new Map(P.map(p => [p.faculty, slug(p.inst)]));
+  const BY_SLUG = new Map(P.map(p => [slug(p.inst), p.faculty]));
+  const NAV_NAME = new Map(((window.SiteNav || {}).LONDON || []).map(([k, n]) => [k, n]));
+  const nameOf = fac => NAV_NAME.get(SLUG_OF.get(fac)) || (P.find(p => p.faculty === fac) || {}).inst || fac;
+  const titleEl = document.getElementById("title"), title0 = titleEl.innerHTML, doc0 = document.title;
+  function readHash() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (!h.includes("=")) return { m: "", p: h };
+    const q = new URLSearchParams(h);
+    return { m: q.get("m") || "", p: q.get("p") || "" };
+  }
+  function writeHash() {
+    const q = [];
+    if (state.faculty !== "all") q.push("m=" + SLUG_OF.get(state.faculty));
+    if (state.pinned) q.push("p=" + encodeURIComponent(state.pinned.id));
+    const next = q.length ? "#" + q.join("&") : "";
+    if (next !== location.hash) history.replaceState(null, "", next || location.pathname + location.search);
+  }
+  function setMember(fac) {
+    state.faculty = fac; facEl.value = fac;
+    const name = fac === "all" ? "" : nameOf(fac);
+    titleEl.innerHTML = name ? `How exposed to AI is your <br>${esc(name)} degree?` : title0;
+    document.title = name ? `AI Exposure of ${name} Degrees` : doc0;
+    writeHash();
+    if (window.SiteNav) window.SiteNav.render();
+  }
+  window.addEventListener("hashchange", () => {
+    const h = readHash(), fac = BY_SLUG.get(h.m) || "all";
+    if (fac !== state.faculty) { setMember(fac); update(true); }
+    const p = BY_ID.get(h.p); if (p && p !== state.pinned) pin(p, true);
+  });
   const searchEl = document.getElementById("search");
   searchEl.addEventListener("input", () => { state.query = searchEl.value.trim().toLowerCase(); update(false); });
   searchEl.addEventListener("keydown", e => {
@@ -595,22 +629,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   function pin(p, bringIntoView) {
     state.pinned = p; state.hover = null;
-    history.replaceState(null, "", "#" + p.id);
     if (bringIntoView) {
       if (!inFilter(p)) { resetFilters(); }
       const sx = zx(p.x), sy = zy(p.y);
       if (sx < M.l || sx > W - M.r || sy < M.t || sy > H - M.b) svg.call(zoom.transform, d3.zoomIdentity);
       chartEl.scrollIntoView({ behavior: "smooth", block: "center" });
     }
+    writeHash();
     drawFocus(); showCard(); scheduleLabels();
   }
   function unpin() {
     if (!state.pinned) return;
-    state.pinned = null; history.replaceState(null, "", location.pathname + location.search);
+    state.pinned = null; writeHash();
     drawFocus(); showCard(); scheduleLabels();
   }
   function resetFilters() {
-    Object.keys(LEVELS).forEach(k => state.levels.add(k)); state.faculty = "all"; facEl.value = "all";
+    Object.keys(LEVELS).forEach(k => state.levels.add(k)); setMember("all");
     chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true"));
     dodge(); draw(); renderTable();
   }
@@ -721,9 +755,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   window.__refreshFig = panel.refreshPlaceholders;
   document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
   FK.onChange(() => { layout(); showCard(); renderTable(); panel.refreshPlaceholders(); });
+  const h0 = readHash();
+  if (BY_SLUG.has(h0.m)) setMember(BY_SLUG.get(h0.m));
   layout(); renderTable();
-  const fromHash = BY_ID.get(decodeURIComponent(location.hash.slice(1)));
-  if (fromHash) pin(fromHash);
+  const fromHash = BY_ID.get(h0.p);
+  if (fromHash && inFilter(fromHash)) pin(fromHash);
 })();
 </script>
 </body>

@@ -4,7 +4,9 @@
 
 > **Credit.** This page recreates **“How cooked is your job?” by @Ananth7e**. It was rebuilt with Claude (Opus 5.5) as a test, and is not affiliated with or endorsed by @Ananth7e or the University of London or any of its member institutions.
 
-The federal University of London has 12 member institutions: UCL, King's College London, LSE, Queen Mary, City St George's, St George's, Royal Holloway, Goldsmiths, Birkbeck, SOAS, the Royal Veterinary College and the Royal Central School of Speech and Drama. Their course lists run to thousands of programmes, so this page maps each member by subject instead.
+The federal University of London has 12 member institutions: UCL, King's College London, LSE, Queen Mary, City St George's, St George's, Royal Holloway, Goldsmiths, Birkbeck, SOAS, the Royal Veterinary College and the Royal Central School of Speech and Drama. The University of London is a federation, not a single university: each member is a university in its own right and awards its own degrees. Their course lists run to thousands of programmes, so this page maps each member by subject instead.
+
+Each member has its own view, linked from the site menu under *UK universities → University of London*: `london/#m=ucl`, `#m=kcl`, `#m=lse`, `#m=qmul`, `#m=city-st-georges`, `#m=st-georges`, `#m=royal-holloway`, `#m=goldsmiths`, `#m=birkbeck`, `#m=soas`, `#m=rvc` and `#m=central`. The heading then names the member ("your UCL degree").
 
 ## Marks
 

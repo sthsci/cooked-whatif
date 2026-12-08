@@ -16,13 +16,21 @@
     ["cambridge", "cambridge/", "Cambridge"],
     ["london", "london/", "University of London"],
   ];
-  // the bar, in order: a page key, or a menu of page keys (a string entry inside a menu is a small heading)
+  // The University of London is a federation, not one university: its entry opens into its member institutions,
+  // each a view of the London page filtered to that member (london/#m=slug)
+  const LONDON = [["ucl", "UCL"], ["kcl", "King's College London"], ["lse", "LSE"], ["qmul", "Queen Mary"],
+    ["city-st-georges", "City St George's"], ["st-georges", "St George's"], ["royal-holloway", "Royal Holloway"],
+    ["goldsmiths", "Goldsmiths"], ["birkbeck", "Birkbeck"], ["soas", "SOAS"], ["rvc", "Royal Veterinary College"],
+    ["central", "Royal Central School of Speech and Drama"]];
+  // the bar, in order: a page key, or a menu of page keys (a string entry inside a menu is a small heading,
+  // an object an entry that expands into its own list)
   const BAR = [
     "home",
     { key: "uk", label: "UK universities", items: [
       ["universities", "All UK universities"],
       "Programmes by university",
-      "imperial", "imperial-explore", "oxford", "cambridge", "london"] },
+      "imperial", "imperial-explore", "oxford", "cambridge",
+      { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }] },
     "number-one", "eu", "us", "world",
   ];
   // pages that exist on the live site; a page can override with window.SITE_PAGES
@@ -37,14 +45,23 @@ nav.top .navmenu > button::after { content: ""; width: 0; height: 0; border: 4px
 nav.top .navmenu.open > button::after { transform: rotate(180deg); }
 nav.top .navmenu > button:hover, nav.top .navmenu.open > button { color: var(--ink); }
 nav.top .navmenu > button.current { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
-nav.top .navmenu .menu { display: none; position: absolute; top: calc(100% + 6px); left: -12px; z-index: 50; min-width: 210px; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+nav.top .navmenu .menu { display: none; position: absolute; top: calc(100% + 6px); left: -12px; z-index: 50; min-width: 230px; max-height: calc(100vh - 70px); overflow-y: auto; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
 nav.top .navmenu .menu::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
 nav.top .navmenu.open .menu { display: block; }
 nav.top .navmenu .menu a { display: block; padding: 6px 10px; border-radius: 6px; border: 0; white-space: nowrap; color: var(--ink-2); }
 nav.top .navmenu .menu a:hover, nav.top .navmenu .menu a:focus-visible { background: var(--chip); color: var(--ink); outline: none; }
 nav.top .navmenu .menu a[aria-current] { color: var(--ink); font-weight: 650; border: 0; background: var(--chip); }
 nav.top .navmenu .menu .sub { padding: 8px 10px 3px; margin-top: 4px; border-top: 1px solid var(--line); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
-nav.top .navmenu .menu .sub + a, nav.top .navmenu .menu .sub ~ a { padding-left: 16px; }
+nav.top .navmenu .menu .sub ~ a, nav.top .navmenu .menu .subtoggle { padding-left: 16px; }
+nav.top .navmenu .menu .subtoggle { display: flex; align-items: center; gap: 6px; width: 100%; padding-top: 6px; padding-bottom: 6px; padding-right: 10px; border: 0; border-radius: 6px; background: none; font: inherit; color: var(--ink-2); text-align: left; cursor: pointer; white-space: nowrap; }
+nav.top .navmenu .menu .subtoggle::before { content: ""; border: 4px solid transparent; border-left: 5px solid currentColor; border-right: 0; opacity: .7; transition: transform .15s; }
+nav.top .navmenu .menu .subtoggle[aria-expanded="true"]::before { transform: rotate(90deg); }
+nav.top .navmenu .menu .subtoggle:hover, nav.top .navmenu .menu .subtoggle:focus-visible { background: var(--chip); color: var(--ink); outline: none; }
+nav.top .navmenu .menu .subtoggle.current { color: var(--ink); font-weight: 650; }
+nav.top .navmenu .menu .subtoggle .hint { margin-left: auto; padding-left: 10px; font-size: 11px; font-weight: 400; color: var(--ink-3); }
+nav.top .navmenu .menu .subitems { margin: 0 0 4px 22px; padding-left: 6px; border-left: 1px solid var(--line); }
+nav.top .navmenu .menu .subitems[hidden] { display: none; }
+nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
 `;
 
   function render() {
@@ -57,37 +74,54 @@ nav.top .navmenu .menu .sub + a, nav.top .navmenu .menu .sub ~ a { padding-left:
     const cur = nav.dataset.current;
     const have = window.SITE_PAGES || LIVE;
     const link = (key, label, attrs = "") => `<a href="${base}${BY[key].href}"${key === cur ? ' aria-current="page"' : ""}${attrs}>${label || BY[key].label}</a>`;
+    const member = (location.hash.match(/(?:^#|&)m=([^&]+)/) || [])[1] || "";
+    // an entry that expands into its own list (the University of London's members); open on its own pages
+    const expander = it => {
+      const here = it.key === cur, at = (m, attrs = "") => here && member === m ? ' aria-current="page"' : "";
+      return `<button type="button" class="subtoggle${here ? " current" : ""}" aria-expanded="${here}" aria-controls="navsub-${it.key}">${it.label}<span class="hint">${it.hint}</span></button>` +
+        `<div class="subitems" id="navsub-${it.key}"${here ? "" : " hidden"}><a href="${base}${BY[it.key].href}"${at("")}>${it.all}</a>` +
+        it.members.map(([m, name]) => `<a href="${base}${BY[it.key].href}#m=${m}"${at(m)}>${name}</a>`).join("") + `</div>`;
+    };
     nav.innerHTML = BAR.map(entry => {
       if (typeof entry === "string") return have.includes(entry) ? link(entry) : "";
-      const items = entry.items.map(it => Array.isArray(it) ? it : typeof it === "string" && BY[it] ? [it, null] : it)
-        .filter(it => typeof it === "string" || have.includes(it[0]));
-      const keys = items.filter(Array.isArray).map(it => it[0]);
+      const items = entry.items.map(it => typeof it === "string" && BY[it] ? [it, null] : it)
+        .filter(it => typeof it === "string" || have.includes(Array.isArray(it) ? it[0] : it.key));
+      const keys = items.filter(it => typeof it !== "string").map(it => Array.isArray(it) ? it[0] : it.key);
       if (!keys.length) return "";
       const id = `navmenu-${entry.key}`, here = keys.includes(cur);
       return `<span class="navmenu" data-menu="${entry.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${entry.label}</button>` +
-        `<span class="menu" id="${id}">${items.map(it => Array.isArray(it) ? link(it[0], it[1]) : `<div class="sub">${it}</div>`).join("")}</span></span>`;
+        `<span class="menu" id="${id}">${items.map(it => typeof it === "string" ? `<div class="sub">${it}</div>` : Array.isArray(it) ? link(it[0], it[1]) : expander(it)).join("")}</span></span>`;
     }).join("") + `<a href="https://github.com/sthsci/cooked-whatif">GitHub</a>`;
     nav.querySelectorAll(".navmenu").forEach(wire);
   }
 
   function wire(box) {
-    const btn = box.querySelector("button"), links = () => [...box.querySelectorAll(".menu a")];
+    const btn = box.querySelector(":scope > button");
+    const links = () => [...box.querySelectorAll(".menu a, .menu .subtoggle")].filter(e => e.getClientRects().length);
     let shut = 0;
     const set = open => { clearTimeout(shut); box.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); };
     // with a mouse, hovering has already opened it, so a click keeps it open; touch and keyboard toggle
     btn.addEventListener("click", e => set(e.pointerType === "mouse" ? true : !box.classList.contains("open")));
     box.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") set(true); });
     box.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { clearTimeout(shut); shut = setTimeout(() => set(false), 220); } });
+    box.querySelectorAll(".subtoggle").forEach(t => t.addEventListener("click", () => {
+      const open = t.getAttribute("aria-expanded") !== "true";
+      t.setAttribute("aria-expanded", String(open)); document.getElementById(t.getAttribute("aria-controls")).hidden = !open;
+    }));
     box.addEventListener("keydown", e => {
+      if (e.key === "ArrowDown") set(true);
       const ls = links(), i = ls.indexOf(document.activeElement);
       if (e.key === "Escape") { set(false); btn.focus(); }
-      else if (e.key === "ArrowDown") { e.preventDefault(); set(true); ls[Math.min(i + 1, ls.length - 1)].focus(); }
+      else if (e.key === "ArrowDown") { e.preventDefault(); ls[Math.min(i + 1, ls.length - 1)].focus(); }
       else if (e.key === "ArrowUp") { e.preventDefault(); if (i > 0) ls[i - 1].focus(); else { set(false); btn.focus(); } }
     });
-    box.addEventListener("focusout", e => { if (!box.contains(e.relatedTarget)) set(false); });
-    document.addEventListener("pointerdown", e => { if (!box.contains(e.target)) set(false); });
+    box.addEventListener("focusout", e => { if (e.relatedTarget && !box.contains(e.relatedTarget)) set(false); });
+    box.close = () => set(false);
   }
+  // a press anywhere else closes an open menu; a new #m= (a member picked on the London page) redraws the bar
+  document.addEventListener("pointerdown", e => document.querySelectorAll("nav.top .navmenu.open").forEach(b => { if (!b.contains(e.target) && b.close) b.close(); }));
+  window.addEventListener("hashchange", render);
 
-  window.SiteNav = { render, PAGES };
+  window.SiteNav = { render, PAGES, LONDON };
   if (document.readyState !== "loading") render(); else document.addEventListener("DOMContentLoaded", render);
 })();
