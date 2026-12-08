@@ -1,5 +1,6 @@
 /* One navigation bar for every page of the site. Each page has
-   <nav class="top" id="nav" data-current="..."></nav> and loads this script; links are relative to the site root. */
+   <nav class="top" id="nav" data-current="..."></nav> and loads this script; links are relative to the site root.
+   The UK pages sit under one "UK universities" menu. */
 (function () {
   "use strict";
   const PAGES = [
@@ -15,18 +16,78 @@
     ["cambridge", "cambridge/", "Cambridge"],
     ["london", "london/", "University of London"],
   ];
+  // the bar, in order: a page key, or a menu of page keys (a string entry inside a menu is a small heading)
+  const BAR = [
+    "home",
+    { key: "uk", label: "UK universities", items: [
+      ["universities", "All UK universities"],
+      "Programmes by university",
+      "imperial", "imperial-explore", "oxford", "cambridge", "london"] },
+    "number-one", "eu", "us", "world",
+  ];
   // pages that exist on the live site; a page can override with window.SITE_PAGES
   const LIVE = ["home", "universities", "number-one", "eu", "us", "world", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
+  const BY = Object.fromEntries(PAGES.map(([key, href, label]) => [key, { href, label }]));
+
+  const CSS = `
+nav.top { flex-wrap: wrap; row-gap: 6px; }
+nav.top .navmenu { position: relative; display: inline-flex; }
+nav.top .navmenu > button { font: inherit; color: var(--ink-2); background: none; border: 0; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+nav.top .navmenu > button::after { content: ""; width: 0; height: 0; border: 4px solid transparent; border-top: 5px solid currentColor; border-bottom: 0; margin-top: 1px; opacity: .7; transition: transform .15s; }
+nav.top .navmenu.open > button::after { transform: rotate(180deg); }
+nav.top .navmenu > button:hover, nav.top .navmenu.open > button { color: var(--ink); }
+nav.top .navmenu > button.current { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+nav.top .navmenu .menu { display: none; position: absolute; top: calc(100% + 6px); left: -12px; z-index: 50; min-width: 210px; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+nav.top .navmenu .menu::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+nav.top .navmenu.open .menu { display: block; }
+nav.top .navmenu .menu a { display: block; padding: 6px 10px; border-radius: 6px; border: 0; white-space: nowrap; color: var(--ink-2); }
+nav.top .navmenu .menu a:hover, nav.top .navmenu .menu a:focus-visible { background: var(--chip); color: var(--ink); outline: none; }
+nav.top .navmenu .menu a[aria-current] { color: var(--ink); font-weight: 650; border: 0; background: var(--chip); }
+nav.top .navmenu .menu .sub { padding: 8px 10px 3px; margin-top: 4px; border-top: 1px solid var(--line); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
+nav.top .navmenu .menu .sub + a, nav.top .navmenu .menu .sub ~ a { padding-left: 16px; }
+`;
+
   function render() {
     const nav = document.getElementById("nav");
     if (!nav) return;
+    if (!document.getElementById("navmenu-css")) {
+      const st = document.createElement("style"); st.id = "navmenu-css"; st.textContent = CSS; document.head.appendChild(st);
+    }
     const base = nav.dataset.base || "";
     const cur = nav.dataset.current;
     const have = window.SITE_PAGES || LIVE;
-    nav.innerHTML = PAGES.filter(p => have.includes(p[0])).map(([key, href, label]) =>
-      `<a href="${base}${href}"${key === cur ? ' aria-current="page"' : ""}>${label}</a>`).join("") +
-      `<a href="https://github.com/sthsci/cooked-whatif">GitHub</a>`;
+    const link = (key, label, attrs = "") => `<a href="${base}${BY[key].href}"${key === cur ? ' aria-current="page"' : ""}${attrs}>${label || BY[key].label}</a>`;
+    nav.innerHTML = BAR.map(entry => {
+      if (typeof entry === "string") return have.includes(entry) ? link(entry) : "";
+      const items = entry.items.map(it => Array.isArray(it) ? it : typeof it === "string" && BY[it] ? [it, null] : it)
+        .filter(it => typeof it === "string" || have.includes(it[0]));
+      const keys = items.filter(Array.isArray).map(it => it[0]);
+      if (!keys.length) return "";
+      const id = `navmenu-${entry.key}`, here = keys.includes(cur);
+      return `<span class="navmenu" data-menu="${entry.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${entry.label}</button>` +
+        `<span class="menu" id="${id}">${items.map(it => Array.isArray(it) ? link(it[0], it[1]) : `<div class="sub">${it}</div>`).join("")}</span></span>`;
+    }).join("") + `<a href="https://github.com/sthsci/cooked-whatif">GitHub</a>`;
+    nav.querySelectorAll(".navmenu").forEach(wire);
   }
+
+  function wire(box) {
+    const btn = box.querySelector("button"), links = () => [...box.querySelectorAll(".menu a")];
+    let shut = 0;
+    const set = open => { clearTimeout(shut); box.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); };
+    // with a mouse, hovering has already opened it, so a click keeps it open; touch and keyboard toggle
+    btn.addEventListener("click", e => set(e.pointerType === "mouse" ? true : !box.classList.contains("open")));
+    box.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") set(true); });
+    box.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { clearTimeout(shut); shut = setTimeout(() => set(false), 220); } });
+    box.addEventListener("keydown", e => {
+      const ls = links(), i = ls.indexOf(document.activeElement);
+      if (e.key === "Escape") { set(false); btn.focus(); }
+      else if (e.key === "ArrowDown") { e.preventDefault(); set(true); ls[Math.min(i + 1, ls.length - 1)].focus(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); if (i > 0) ls[i - 1].focus(); else { set(false); btn.focus(); } }
+    });
+    box.addEventListener("focusout", e => { if (!box.contains(e.relatedTarget)) set(false); });
+    document.addEventListener("pointerdown", e => { if (!box.contains(e.target)) set(false); });
+  }
+
   window.SiteNav = { render, PAGES };
   if (document.readyState !== "loading") render(); else document.addEventListener("DOMContentLoaded", render);
 })();
