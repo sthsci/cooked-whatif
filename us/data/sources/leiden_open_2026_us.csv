@@ -1,0 +1,289 @@
+leiden_id,rank_na,name,short,country,p,p_top10,pp_top10,ror
+1187,1,Harvard University,Harvard Univ,US,38092,7053,18.5,03vek6s52
+1173,3,Johns Hopkins University,Johns Hopkins Univ,US,22180,3124,14.1,00za53h95
+1166,4,University of Michigan,Univ Michigan,US,21183,2865,13.5,00jmfr291
+1296,5,Stanford University,Stanford Univ,US,19824,3817,19.3,00f54p054
+1272,6,University of Pennsylvania,Univ Penn,US,18879,2794,14.8,00b30xv10
+1226,8,Cornell University,Cornell Univ,US,16560,2598,15.7,05bnh6r87
+1202,9,Ohio State University,Ohio State Univ,US,16120,1790,11.1,00rs6vg23
+1292,10,"University of Washington, Seattle",Univ Washington - Seattle,US,15912,2118,13.3,00cvxb145
+1214,11,University of Florida,Univ Florida,US,15311,1560,10.2,02y3ad647
+1307,12,Pennsylvania State University,Penn State Univ,US,15102,1646,10.9,04p491231
+1237,13,"University of California, Los Angeles",Univ California - Los Angeles,US,14725,2216,15.0,046rm7j60
+1255,14,Columbia University,Columbia Univ,US,14567,2239,15.4,00hj8s172
+1251,15,Yale University,Yale Univ,US,14561,2365,16.2,03v76x132
+1288,16,"University of California, San Diego",Univ California - San Diego,US,14116,2184,15.5,0168r3w48
+1241,17,"University of Wisconsin, Madison",Univ Wisconsin - Madison,US,14078,1648,11.7,01y2jtd41
+1208,18,Duke University,Duke Univ,US,14037,1937,13.8,00py81415
+1275,19,University of Pittsburgh,Univ Pittsburgh,US,13937,1667,12.0,01an3r305
+1260,22,New York University,NYU,US,13504,1919,14.2,0190ak572
+1197,23,Case Western Reserve University,Case Western Reserve Univ,US,13497,1547,11.5,051fd9666
+1247,24,"University of Minnesota, Twin Cities",Univ Minnesota - Twin Cities,US,12881,1443,11.2,017zqws13
+1199,25,"Texas A&M University, College Station",Texas A&M Univ - Coll Station,US,12755,1356,10.6,01f5ytq51
+1192,26,Northwestern University,Northwestern Univ,US,12017,1753,14.6,000e0be47
+1189,27,"University of North Carolina, Chapel Hill",Univ North Carolina - Chapel Hill,US,12017,1499,12.5,0130frc33
+1193,28,University of Chicago,Univ Chicago,US,11725,1720,14.7,024mw5h28
+1308,29,"University of Illinois, Urbana-Champaign",Univ Illinois - Urbana-Champaign,US,11496,1378,12.0,047426m28
+1205,30,"University of California, Davis",Univ California - Davis,US,11274,1379,12.2,05rrcem69
+1289,31,"University of California, San Francisco",Univ California - San Francisco,US,11269,1866,16.6,043mz5j54
+1230,32,Purdue University,Purdue Univ,US,11176,1172,10.5,02dqehb95
+1238,33,University of Southern California,Univ Southern California,US,10914,1405,12.9,03taz7m60
+1172,34,University of Texas at Austin,Univ Texas - Austin,US,10598,1344,12.7,00hj54h04
+1188,36,Massachusetts Institute of Technology,MIT,US,10305,2365,23.0,042nb2s44
+1249,38,Vanderbilt University,Vanderbilt Univ,US,10100,1352,13.4,02vm5rt34
+1168,39,Emory University,Emory Univ,US,10028,1178,11.7,03czfpz43
+9826,40,"Rutgers, The State University of New Jersey",Rutgers - State Univ New Jersey,US,9860,1048,10.6,05vt9qd57
+1294,41,Washington University in St. Louis,Washington Univ St Louis,US,9776,1511,15.5,01yc7t268
+1231,42,Michigan State University,Michigan State Univ,US,9592,1130,11.8,05hs6h993
+1176,43,"University of California, Berkeley",Univ California - Berkeley,US,9591,1733,18.1,01an7q238
+1286,44,University of Utah,Univ Utah,US,9454,976,10.3,03r0ha626
+1206,47,"University of Colorado, Denver",Univ Colorado - Denver,US,9092,1001,11.0,02hh7en24
+1303,50,Arizona State University,Arizona State Univ,US,8433,942,11.2,03efmqc40
+1305,51,University of Arizona,Univ Arizona,US,8416,920,10.9,03m2x1q45
+1225,52,"University of California, Irvine",Univ California - Irvine,US,8380,1038,12.4,04gyf1771
+1281,53,North Carolina State University,North Carolina State Univ,US,8188,857,10.5,04tj63d06
+1195,54,University of Cincinnati,Univ Cincinnati,US,8019,765,9.5,01e3m7079
+1180,56,Boston University,Boston Univ,US,7871,1056,13.4,05qwgg493
+1178,57,Virginia Polytechnic Institute and State University,Virginia Tech,US,7690,820,10.7,02smfhw86
+1245,58,University of Miami,Univ Miami,US,7518,832,11.1,02dgjyy92
+1169,59,Georgia Institute of Technology,Georgia Inst Technol,US,7483,938,12.5,01zkghx44
+1198,60,"University of Maryland, College Park",Univ Maryland - College Park,US,7462,1005,13.5,047s2c258
+1191,61,University of Virginia,Univ Virginia,US,7273,843,11.6,0153tk833
+1258,62,"Icahn School of Medicine, Mount Sinai",Icahn Sch Med - Mt Sinai,US,7181,1013,14.1,04a9tmd77
+1224,63,University of Iowa,Univ Iowa,US,6903,664,9.6,036jqmy94
+1177,64,"University of Alabama, Birmingham",Univ Alabama - Birmingham,US,6901,733,10.6,008s83205
+1167,65,"University of Georgia, Athens",Univ Georgia - Athens,US,6891,688,10.0,00te3t702
+1278,66,Brown University,Brown Univ,US,6870,826,12.0,05gq02987
+1194,67,"University of Illinois, Chicago",Univ Illinois - Chicago,US,6791,734,10.8,02mpq6x41
+2334,68,The University of Texas MD Anderson Cancer Center,Univ Texas - MD Anderson Canc Ctr,US,6785,1189,17.5,04twxam07
+1219,69,Baylor College of Medicine,Baylor Coll Med,US,6706,818,12.2,02pttbw34
+1299,70,University of Connecticut,Univ Connecticut,US,6670,730,10.9,02der9h97
+1233,71,University of Kentucky,Univ Kentucky,US,6220,553,8.9,02k3smh20
+1302,72,"University of South Florida, Tampa",Univ South Florida - Tampa,US,6089,540,8.9,032db5x82
+1228,73,"University of Tennessee, Knoxville",Univ Tennessee - Knoxville,US,6045,616,10.2,020f3ap87
+1277,74,Princeton University,Princeton Univ,US,5953,1258,21.1,00hx57361
+1184,75,"University of Colorado, Boulder",Univ Colorado - Boulder,US,5817,784,13.5,02ttsq026
+1232,76,University of Kansas,Univ Kansas,US,5694,500,8.8,001tmjg57
+1164,77,Iowa State University,Iowa State Univ,US,5660,530,9.4,04rswrd78
+1285,78,University of Rochester,Univ Rochester,US,5657,613,10.8,022kthw22
+1553,80,University of Texas Southwestern Medical Center at Dallas,Univ Texas - Southwestern Med Ctr - Dallas,US,5606,819,14.6,05byvp690
+1200,81,"University of Missouri, Columbia",Univ Missouri - Columbia,US,5401,515,9.5,02ymw8z06
+1213,83,Colorado State University,Colorado State Univ,US,5360,538,10.0,03k1gpj17
+1185,85,"University at Buffalo, The State University of New York",Univ Buffalo - SUNY,US,5284,499,9.4,01y64my43
+1269,86,California Institute of Technology,Caltech,US,5239,994,19.0,05dxps055
+1201,89,"University of South Carolina, Columbia",Univ South Carolina - Columbia,US,5097,531,10.4,02b6qw903
+1174,90,"University of Maryland, Baltimore",Univ Maryland - Baltimore,US,5096,526,10.3,04rq5mt64
+1283,91,Virginia Commonwealth University,Virginia Commonwealth Univ,US,5038,486,9.6,02nkdxk79
+1240,92,Texas Tech University,Texas Tech Univ,US,5014,437,8.7,0405mnx93
+1265,93,University of Oklahoma,Univ Oklahoma,US,4927,486,9.9,02aqsxs83
+1276,95,Oregon Health & Science University,Oregon Hlth & Sci Univ,US,4785,563,11.8,009avj582
+1462,96,University of Central Florida,Univ Cent Florida,US,4739,516,10.9,036nfer12
+1309,98,George Washington University,George Washington Univ,US,4507,480,10.6,00y4zzh67
+1301,99,Florida State University,Florida State Univ,US,4504,474,10.5,05g3dte14
+1290,100,"University of California, Santa Barbara",Univ California - Santa Barbara,US,4474,684,15.3,02t274463
+1207,101,Wayne State University,Wayne State Univ,US,4444,388,8.7,01070mq45
+1280,102,Washington State University,Washington State Univ,US,4418,422,9.6,05dk0ce17
+1170,103,Auburn University,Auburn Univ,US,4356,364,8.3,02v80fc35
+1298,104,"Stony Brook University, The State University of New York",Stony Brook Univ - SUNY,US,4322,476,11.0,05qghxh33
+1274,105,Carnegie Mellon University,Carnegie Mellon Univ,US,4287,602,14.0,05x2bcf33
+1221,106,University of Houston,Univ Houston,US,4237,454,10.7,048sx0r50
+1203,107,Oregon State University,Oregon State Univ,US,4172,376,9.0,00ysfqy60
+1179,108,"Indiana University, Bloomington",Indiana Univ - Bloomington,US,4152,468,11.3,02k40bc56
+1248,109,West Virginia University,West Virginia Univ,US,4138,333,8.0,011vxgd24
+1183,110,Tufts University,Tufts Univ,US,4127,493,11.9,05wvpxv85
+1165,111,University of Massachusetts Amherst,Univ Massachusetts Amherst,US,4116,488,11.9,0072zz521
+1284,113,"University of California, Riverside",Univ California - Riverside,US,4036,481,11.9,03nawhv43
+1310,114,Georgetown University,Georgetown Univ,US,4005,399,10.0,05vzafd60
+1196,115,Clemson University,Clemson Univ,US,3986,386,9.7,037s24f05
+1263,116,University of Delaware,Univ Delaware,US,3949,419,10.6,01sbq1a82
+1234,117,"University of Nebraska, Lincoln",Univ Nebraska - Lincoln,US,3922,384,9.8,043mer456
+1311,118,Wake Forest University,Wake Forest Univ,US,3862,347,9.0,0207ad724
+1222,119,University of Texas Health Science Center at Houston,Univ Texas - Hlth Sci Ctr - Houston,US,3791,402,10.6,03gds6c39
+1182,120,"Northeastern University, USA",Northeastern Univ - USA,US,3723,486,13.1,04t5xt781
+1246,122,Medical College of Wisconsin,Med Coll Wisconsin,US,3679,318,8.6,00qqv6244
+1163,123,University of New Mexico,Univ New Mexico,US,3653,349,9.5,05fs6jp91
+1540,124,Florida International University,Florida Intl Univ,US,3643,329,9.0,02gz6gg07
+1175,125,Louisiana State University,Louisiana State Univ,US,3640,334,9.2,05ect4e57
+1270,126,Temple University,Temple Univ,US,3569,418,11.7,00kx1jb78
+1190,128,Medical University of South Carolina,Med Univ South Carolina,US,3475,367,10.6,012jban78
+1306,129,"University of Alabama, Tuscaloosa",Univ Alabama - Tuscaloosa,US,3475,303,8.7,03xrrjk67
+1242,130,Kansas State University,Kansas State Univ,US,3400,262,7.7,05p1j8758
+1239,131,University of Louisville,Univ Louisville,US,3383,293,8.7,01ckdn478
+1266,132,University of Notre Dame,Univ Notre Dame,US,3332,359,10.8,00mkhxb43
+1474,133,George Mason University,George Mason Univ,US,3292,327,9.9,02jqj7156
+1469,135,Rush University,Rush Univ,US,3259,335,10.3,01k9xac83
+1253,137,Tulane University,Tulane Univ,US,3166,361,11.4,04vmvtb21
+3472,138,University of North Texas,Univ North Texas,US,3162,304,9.6,00v97ad02
+3471,141,University of Nebraska Medical Center,Univ Nebraska Med Ctr,US,3069,345,11.2,00thqtb16
+1463,142,Drexel University,Drexel Univ,US,3044,280,9.2,04bdffz58
+1271,143,Thomas Jefferson University,Thomas Jefferson Univ,US,3037,330,10.9,00ysqcn41
+1220,145,Rice University,Rice Univ,US,2921,490,16.8,008zs3103
+1279,146,Brigham Young University,Brigham Young Univ,US,2920,236,8.1,047rhhm47
+1218,147,"University of Hawaii, Manoa",Univ Hawaii - Manoa,US,2914,298,10.2,01wspgy28
+1216,148,Dartmouth College,Dartmouth Coll,US,2909,343,11.8,049s0rh22
+1465,150,Georgia State University,Georgia State Univ,US,2788,297,10.7,03qt6ba18
+1473,151,Mississippi State University,Mississippi State Univ,US,2782,229,8.2,0432jq872
+1470,152,University of Mississippi,Univ Mississippi,US,2738,237,8.7,02teq1165
+1297,153,"Oklahoma State University, Stillwater",Oklahoma State Univ - Stillwater,US,2711,229,8.5,01g9vbr38
+1212,154,"University of Arkansas, Fayetteville",Univ Arkansas - Fayetteville,US,2662,228,8.6,05jbt9m15
+1282,155,"University of Nevada, Reno",Univ Nevada - Reno,US,2618,267,10.2,01keh0577
+1204,156,University of Texas at Dallas,Univ Texas - Dallas,US,2562,270,10.5,049emcs32
+1466,157,Utah State University,Utah State Univ,US,2494,205,8.2,00h6set76
+1312,158,UMass Chan Medical School,UMass Chan Med Sch,US,2437,351,14.4,0464eyp60
+1291,159,"University of California, Santa Cruz",Univ California - Santa Cruz,US,2412,313,13.0,03s65by71
+3482,160,"University of Nevada, Las Vegas",Univ Nevada - Las Vegas,US,2412,212,8.8,0406gha72
+34728,161,Albert Einstein College of Medicine,Albert Einstein Coll Med,US,2412,311,12.9,05cf8a891
+1555,162,University of Texas at Arlington,Univ Texas - Arlington,US,2404,209,8.7,019kgqr73
+1186,163,University of Vermont,Univ Vermont,US,2372,210,8.8,0155zta11
+1215,164,University of Texas Medical Branch at Galveston,Univ Texas - Med Branch - Galveston,US,2367,224,9.5,016tfm930
+1235,165,"University of Arkansas for Medical Sciences, Little Rock",Univ Arkansas Med Sci - Little Rock,US,2315,168,7.3,00xcryt71
+10113,167,Augusta University,Augusta Univ,US,2205,223,10.1,012mef835
+1300,169,Syracuse University,Syracuse Univ,US,2186,220,10.1,025r5qe02
+1209,170,University of Oregon,Univ Oregon,US,2158,253,11.7,0293rh119
+3483,171,"University of North Carolina, Charlotte",Univ North Carolina - Charlotte,US,2156,191,8.8,04dawnj30
+1287,172,University of Texas at San Antonio,Univ Texas - San Antonio,US,2147,223,10.4,01kd65564
+1467,173,San Diego State University,San Diego State Univ,US,2117,185,8.7,0264fdx42
+1468,175,University of Toledo,Univ Toledo,US,2022,203,10.0,01pbdzh19
+1293,176,St Louis University,St Louis Univ,US,2018,177,8.8,01p7jjy08
+3552,177,University of Tennessee Health Science Center,Univ Tennessee Hlth Sci Ctr,US,2008,181,9.0,0011qv509
+3514,178,Florida Atlantic University,Florida Atlantic Univ,US,1983,192,9.7,05p8w6387
+3517,179,Baylor University,Baylor Univ,US,1966,158,8.1,005781934
+1552,180,University of Texas Health Science Center at San Antonio,Univ Texas - Hlth Sci Ctr - San Antonio,US,1939,225,11.6,02f6dcw23
+1539,181,East Carolina University,East Carolina Univ,US,1926,147,7.6,01vx35703
+3498,183,Uniformed Services University of the Health Sciences,Uniformed Services Univ Hlth Sci,US,1869,137,7.3,04r3kq386
+3470,184,North Dakota State University,North Dakota State Univ,US,1864,173,9.3,05h1bnb22
+1557,185,University of Texas at El Paso,Univ Texas - El Paso,US,1843,107,5.8,04d5vba33
+3488,186,"University of Missouri, Kansas City",Univ Missouri - Kansas City,US,1781,166,9.3,01w0d5g70
+1243,187,Loyola University Chicago,Loyola Univ Chicago,US,1769,143,8.1,04b6x2g63
+3456,188,University of Wyoming,Univ Wyoming,US,1752,148,8.5,01485tq96
+3484,190,Kent State University,Kent State Univ,US,1708,158,9.2,049pfb863
+18085,191,Texas State University,Texas State Univ,US,1677,148,8.8,05h9q1g27
+3485,192,Boston College,Boston Coll,US,1650,248,15.0,02n2fzt79
+3492,194,"Binghamton University, State University of New York",Binghamton Univ - SUNY,US,1641,134,8.2,008rmbt77
+53048,195,Rowan University,Rowan Univ,US,1634,115,7.0,049v69k10
+3497,196,Colorado School of Mines,Colorado Sch Mines,US,1629,156,9.6,04raf6v53
+3496,197,Old Dominion University,Old Dominion Univ,US,1625,143,8.8,04zjtrb98
+3495,198,Missouri University of Science & Technology,Missouri Univ Sci & Technol,US,1606,177,11.0,00scwqd12
+3491,199,University of Memphis,Univ Memphis,US,1599,114,7.1,01cq23130
+1471,200,"University of Wisconsin, Milwaukee",Univ Wisconsin - Milwaukee,US,1580,128,8.1,031q21x57
+3490,201,University of Idaho,Univ Idaho,US,1556,134,8.6,03hbp5t65
+3503,203,University of Rhode Island,Univ Rhode Island,US,1518,135,8.9,013ckk937
+3486,204,New Mexico State University,New Mexico State Univ,US,1506,108,7.2,00hpz7z43
+3487,206,Loma Linda University,Loma Linda Univ,US,1502,131,8.7,04bj28v14
+3475,207,Lehigh University,Lehigh Univ,US,1478,152,10.3,012afjb06
+53060,208,Nova Southeastern University,Nova Southeastern Univ,US,1475,131,8.9,042bbge36
+3523,209,"Upstate Medical University, State University of New York",Upstate Med Univ - SUNY,US,1462,111,7.6,040kfrw16
+3476,210,Ohio University,Ohio Univ,US,1451,107,7.4,01jr3y717
+3532,211,Oakland University,Oakland Univ,US,1448,108,7.4,01ythxj32
+9846,212,Northern Arizona University,Northern Arizona Univ,US,1446,160,11.0,0272j5188
+1304,214,Rensselaer Polytechnic Institute,Rensselaer Polytech Inst,US,1435,134,9.3,01rtyzb94
+1464,215,"University at Albany, The State University of New York",Univ Albany - SUNY,US,1423,149,10.5,012zs8222
+3515,216,"University of North Carolina, Greensboro",Univ North Carolina - Greensboro,US,1414,120,8.5,04fnxsj42
+1262,217,Yeshiva University,Yeshiva Univ,US,1403,128,9.2,045x93337
+3477,218,Montana State University,Montana State Univ,US,1379,108,7.8,02w0trx84
+9818,219,University of Massachusetts Lowell,Univ Massachusetts Lowell,US,1357,141,10.4,03hamhx47
+1472,220,University of New Hampshire,Univ New Hampshire,US,1356,142,10.5,01rmh9n78
+3499,221,Miami University,Miami Univ,US,1336,106,8.0,05nbqxr67
+3508,222,New Jersey Institute of Technology,New Jersey Inst Technol,US,1335,148,11.1,05e74xb87
+3527,223,University of Denver,Univ Denver,US,1323,132,10.0,04w7skc03
+18430,224,"University of California, Merced",Univ California - Merced,US,1321,149,11.3,00d9ah105
+18423,225,Hofstra University,Hofstra Univ,US,1320,123,9.3,03pm18j10
+3479,226,"Southern Illinois University, Carbondale",Southern Illinois Univ - Carbondale,US,1316,87,6.6,049kefs16
+3502,227,Portland State University,Portland State Univ,US,1311,117,8.9,00yn2fy02
+10407,228,The University of Texas Rio Grande Valley,Univ Texas Rio Grande Valley,US,1292,97,7.5,02p5xjf12
+3494,229,Michigan Technological University,Michigan Technol Univ,US,1257,122,9.7,0036rpn28
+1527,230,New York Medical College,New York Med Coll,US,1249,101,8.1,03dkvy735
+3500,233,"University of Maine, Orono",Univ Maine - Orono,US,1228,107,8.7,01adr0w49
+3537,236,Rochester Institute of Technology,Rochester Inst Technol,US,1189,85,7.2,00v4yb702
+3535,237,Western Michigan University,Western Michigan Univ,US,1178,72,6.1,04j198w64
+3506,238,"University of Maryland, Baltimore County",Univ Maryland - Baltimore County,US,1168,93,7.9,02qskvh78
+9814,239,University of Massachusetts Boston,Univ Massachusetts Boston,US,1168,118,10.1,04ydmy275
+3525,240,Howard University,Howard Univ,US,1149,76,6.6,05gt1vc06
+3516,241,University of North Dakota,Univ North Dakota,US,1126,115,10.2,04a5szx83
+3507,242,University of Montana,Univ Montana,US,1096,124,11.3,0078xmk34
+18452,243,Kennesaw State University,Kennesaw State Univ,US,1091,82,7.5,00jeqjx33
+1252,244,"LSU Health Sciences Center, New Orleans",LSU Hlth Sci Ctr - New Orleans,US,1090,81,7.4,01qv8fp92
+9834,246,Worcester Polytechnic Institute,Worcester Polytech Inst,US,1076,92,8.6,05ejpqr48
+18525,247,San Jose State University,San Jose State Univ,US,1072,76,7.1,04qyvz380
+3540,248,Stevens Institute of Technology,Stevens Inst Technol,US,1065,143,13.4,02z43xh36
+9852,249,Boise State University,Boise State Univ,US,1064,101,9.5,02e3zdp86
+18413,250,Texas Tech University Health Sciences Center,Texas Tech Univ Hlth Sci Ctr,US,1045,91,8.7,033ztpr93
+3511,251,Creighton University,Creighton Univ,US,1041,62,5.9,05wf30g94
+9874,254,Georgia Southern University,Georgia Southern Univ,US,1027,62,6.1,04agmb972
+3466,255,"The Graduate Center, City University of New York",Grad Ctr - CUNY,US,1025,120,11.7,00awd9g61
+3512,259,Marquette University,Marquette Univ,US,1002,91,9.1,04gr4te78
+3524,260,Southern Methodist University,Southern Methodist Univ,US,1000,111,11.1,042tdr378
+3504,261,Northern Illinois University,Northern Illinois Univ,US,982,75,7.7,012wxa772
+3521,262,Illinois State University,Illinois State Univ,US,971,51,5.2,050kcr883
+3481,264,University of Akron,Univ Akron,US,965,88,9.1,02kyckx55
+3501,265,Wright State University,Wright State Univ,US,962,66,6.9,04qk6pt94
+9824,266,Villanova University,Villanova Univ,US,956,77,8.1,02g7kd627
+3529,267,University of South Alabama,Univ South Alabama,US,952,64,6.7,01s7b5y08
+1318,268,Brandeis University,Brandeis Univ,US,937,114,12.1,05abbep66
+3509,270,Illinois Institute of Technology,Illinois Inst Technol,US,931,90,9.6,037t3ry66
+3528,271,South Dakota State University,South Dakota State Univ,US,931,81,8.7,015jmes13
+3513,272,Bowling Green State University,Bowling Green State Univ,US,928,72,7.7,00ay7va13
+18081,273,Fordham University,Fordham Univ,US,921,93,10.1,03qnxaf80
+3531,274,SUNY Downstate Health Sciences University,Downstate Hlth Sci Univ -SUNY,US,914,79,8.6,0041qmd21
+9842,275,American University,American Univ,US,910,97,10.6,052w4zt36
+9858,276,Central Michigan University,Cent Michigan Univ,US,905,79,8.7,02xawj266
+18424,277,North Carolina A & T State University,North Carolina A & T State Univ,US,898,85,9.5,02aze4h65
+3518,278,"University of Alaska, Fairbanks",Univ Alaska - Fairbanks,US,895,74,8.3,01j7nq853
+1268,279,"University of Nebraska, Omaha",Univ Nebraska - Omaha,US,891,84,9.4,04yrkc140
+52618,282,Chapman University,Chapman Univ,US,826,80,9.7,0452jzg20
+9855,283,University of Louisiana at Lafayette,Univ Louisiana - Lafayette,US,825,64,7.7,01x8rc503
+9878,284,Texas Christian University,Texas Christian Univ,US,822,58,7.1,054b0b564
+9836,285,"California State University, Fullerton",Cal State Univ Fullerton,US,814,58,7.2,02avqqw26
+55514,287,Seattle University,Seattle Univ,US,799,72,9.0,02jqc0m91
+9844,288,"California State University, Long Beach",Cal State Univ Long Beach,US,778,62,8.0,0080fxk18
+3510,289,College of William and Mary,Coll William & Mary,US,770,61,7.9,03hsf0573
+9866,290,University of North Carolina at Wilmington,Univ North Carolina Wilmington,US,764,41,5.4,02t0qr014
+18082,291,Ball State University,Ball State Univ,US,763,50,6.5,00k6tx165
+19104,292,Towson University,Towson Univ,US,762,48,6.3,044w7a341
+3539,293,East Tennessee State University,East Tennessee State Univ,US,759,58,7.7,05rfqv493
+18515,294,Montclair State University,Montclair State Univ,US,752,57,7.5,01nxc2t48
+3534,295,"University of Alabama, Huntsville",Univ Alabama - Huntsville,US,751,55,7.3,02zsxwr40
+18524,297,Appalachian State University,Appalachian State Univ,US,748,56,7.5,051m4vc48
+9870,298,"California State University, Northridge",Cal State Univ Northridge,US,724,56,7.8,005f5hv41
+9850,299,San Francisco State University,San Francisco State Univ,US,720,55,7.6,05ykr0121
+9860,300,DePaul University,DePaul Univ,US,716,55,7.7,04xtx5t16
+53061,301,Marshall University,Marshall Univ,US,707,40,5.7,02erqft81
+1261,302,Rockefeller University,Rockefeller Univ,US,706,205,29.0,0420db125
+55939,303,Pennsylvania Western University,Pennsylvania Western Univ,US,704,74,10.5,01w8vjw54
+9848,304,University of Dayton,Univ Dayton,US,699,46,6.6,021v3qy27
+3522,307,Clarkson University,Clarkson Univ,US,680,55,8.0,03rwgpn18
+53309,308,Embry-Riddle Aeronautical University,Embry-Riddle Aeronautical Univ,US,679,51,7.5,010jskt71
+142,310,James Madison University,James Madison Univ,US,667,38,5.8,028pmsz77
+18420,311,Florida Institute of Technology,Florida Inst Technol,US,662,57,8.5,04atsbb87
+18398,312,University of South Dakota,Univ South Dakota,US,660,50,7.6,0043h8f16
+18519,313,University of Colorado Colorado Springs,Univ Colorado Colorado Springs,US,656,41,6.2,054spjc55
+3458,316,City College of New York,City Coll New York,US,643,61,9.4,00wmhkr98
+53305,317,Western University of Health Sciences,Western Univ Hlth Sci,US,639,75,11.8,05167c961
+55560,318,Johnson University,Johnson Univ,US,631,65,10.3,04dpnfr42
+53059,319,University of North Florida,Univ North Florida,US,626,50,7.9,01j903a45
+16438,320,Cleveland State University,Cleveland State Univ,US,623,61,9.8,002tx1f22
+53868,321,Midwestern University,Midwestern Univ,US,611,33,5.4,046yatd98
+9840,322,Eastern Virginia Medical School,Eastern Virginia Med Sch,US,608,52,8.6,056hr4255
+3530,323,"University of Missouri, St Louis",Univ Missouri - St Louis,US,607,51,8.4,037cnag11
+18436,324,Marymount University,Marymount Univ,US,604,24,3.9,0008kv292
+18099,325,St. John's University,St John's Univ,US,603,66,10.9,00bgtad15
+10201,327,"University of Minnesota, Duluth",Univ Minnesota - Duluth,US,592,39,6.5,01hy4qx27
+18086,328,Wichita State University,Wichita State Univ,US,590,41,7.0,00c4e7y75
+18528,329,Santa Clara University,Santa Clara Univ,US,585,51,8.8,03ypqe447
+10233,330,Florida Agricultural and Mechanical University,Florida A&M Univ,US,583,64,11.0,00c4wc133
+18456,331,California State University - Fresno,California State Univ - Fresno,US,578,35,6.1,03enmdz06
+53301,332,"University of Tennessee, Chattanooga",Univ Tennessee - Chattanooga,US,543,35,6.4,00nqb1v70
+18458,333,University of San Francisco,Univ San Francisco,US,538,51,9.4,029m7xn54
+18439,334,University of San Diego,Univ San Diego,US,536,47,8.8,03jbbze48
+18503,335,University of Massachusetts Dartmouth,Univ Massachusetts Dartmouth,US,531,47,8.9,00fzmm222
+18459,336,Idaho State University,Idaho State Univ,US,519,37,7.1,0162z8b04
+18373,338,University of Northern Colorado,Univ Northern Colorado,US,509,31,6.0,016bysn57
+18087,342,University of Tulsa,Univ Tulsa,US,477,46,9.6,04wn28048
+53303,345,"California State Polytechnic University, Pomona",Cal Poly Pomona,US,459,34,7.4,05by5hm18
+18375,346,Palo Alto University,Palo Alto Univ,US,453,47,10.4,04f812k67
+3459,347,"Hunter College, City University of New York",Hunter Coll - CUNY,US,429,31,7.2,00g2xk477
+3473,351,University of North Texas Health Science Center,Univ North Texas Hlth Sci Ctr,US,386,37,9.7,05msxaq47
+70088,358,University of Indianapolis,Univ Indianapolis,US,311,25,8.0,052133d12
+70079,359,Philadelphia University,Philadelphia Univ,US,298,36,12.0,03zzmyz63
+9872,360,Catholic University of America,Cath Univ America,US,271,21,7.7,047yk3s18
+18520,364,The University of America,Univ America,US,171,13,7.4,03s0c9350

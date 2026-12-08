@@ -2,7 +2,7 @@
 
 An interactive map of 766 universities across the 27 EU countries, each treated as the sum of its graduates' fields of study. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 18 more measures of students, research, internationalisation and field mix. PCA, UMAP and a **Bonsai** tree then show which universities really resemble each other, across borders. THE, ARWU and the Leiden Ranking sit beside the analysis.
 
-**Live: [sthsci.github.io/cooked-whatif/eu](https://sthsci.github.io/cooked-whatif/eu/)** · part of [cooked-whatif](../README.md), after the [UK universities edition](../universities/README.md)
+**Live: [sthsci.github.io/cooked-whatif/eu](https://sthsci.github.io/cooked-whatif/eu/)** · part of [cooked-whatif](../README.md), after the [UK universities edition](../universities/README.md); see also the [US edition](../us/README.md)
 
 > **Acknowledgement.** The idea comes from the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. That chart placed Chinese universities by fame (名气大 ↔ 谁啊?) and by how “cooked” they are (值 ↔ 凉了). This page is a recreation of that idea for universities in the European Union, built with Claude (Opus 5.5) as a test. The scoring follows the [Imperial programmes edition](../imperial/), itself a recreation of “How cooked is your job?” by @Ananth7e. This project is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the ETER consortium, Eurostat, the European Commission or the ranking organisations.
 

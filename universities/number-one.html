@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Make your university #1</title>
-<meta name="description" content="Pick any UK or EU university and see the smallest change to a real league table's recipe that puts it top: Complete University Guide, Guardian, Times, QS, THE and ARWU for the UK; THE, ARWU and Leiden for the EU. Built with Claude as a test.">
+<meta name="description" content="Pick any UK, EU or US university and see the smallest change to a real league table's recipe that puts it top: Complete University Guide, Guardian, Times, QS, THE and ARWU for the UK; THE, ARWU and Leiden for the EU and the US. Built with Claude as a test.">
 <script src="../assets/nav.js"></script>
 <style>
 :root {
@@ -125,16 +125,16 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <span class="kicker">League-table workshop</span>
     <h1>Make your university #1</h1>
-    <p class="lede">Every league table is a recipe: a few measures, each given a weight. Pick a university in the UK or the EU. We take a real league table's recipe and change it as little as possible until that university comes top, escalating only when we have to.</p>
+    <p class="lede">Every league table is a recipe: a few measures, each given a weight. Pick a university in the UK, the EU or the US. We take a real league table's recipe and change it as little as possible until that university comes top, escalating only when we have to.</p>
     <p class="credit">An original page for this site, built with Claude (Opus 5.5) as a test. It is a demonstration of how much a ranking depends on its recipe, not a ranking of anyone.</p>
   </header>
 
   <div class="controls">
     <label>Universities in
-      <span class="seg" id="edSeg" role="group" aria-label="Edition"><button type="button" data-e="uk">UK</button><button type="button" data-e="eu">EU</button></span>
+      <span class="seg" id="edSeg" role="group" aria-label="Edition"><button type="button" data-e="uk">UK</button><button type="button" data-e="eu">EU</button><button type="button" data-e="us">US</button></span>
     </label>
     <label>University
-      <input type="search" id="uni" list="uniList" placeholder="Type a UK or EU university" autocomplete="off">
+      <input type="search" id="uni" list="uniList" placeholder="Type a UK, EU or US university" autocomplete="off">
       <datalist id="uniList"></datalist>
     </label>
     <button class="btn" id="surprise" type="button">Surprise me</button>
@@ -216,15 +216,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div>
         <p data-ed="uk"><b>Rebuilding the real tables (UK).</b> Each league table is rebuilt as a recipe on our own measures. For each table we pick our nearest equivalents of the things it says it measures: entry grades, student satisfaction (NSS), research quality (REF GPA) and volume, graduate outcomes (LEO pay, in work or study, further study), and reputation (Wikipedia page views). The Guardian gets no research measure; ARWU gets only research and reputation. Non-negative weights are then fitted to each table's order of the UK universities it ranks, with no weight above 50% and each measure centred on those universities (the world tables rank only the research-heavy part of the field). The table below shows how closely each rebuilt recipe follows the real table (Spearman ρ).</p>
         <p data-ed="eu" hidden><b>Rebuilding the real tables (EU).</b> The three tables are rebuilt on ETER and Leiden measures: global profile (the number of Wikipedia language editions with an article on the university), papers, share of highly cited papers, international and industry co-authorship, EU research projects, doctorates per graduate, international graduates and academic staff per student. THE gets all nine; ARWU, which counts prizes, highly cited researchers and papers, gets profile, papers and highly cited papers; Leiden gets papers, highly cited papers and co-authorship. Non-negative weights, none above 50%, are fitted to each table's order of the EU universities it ranks, with each measure centred on those universities; a banded position (THE 801–1000, say) counts as the middle of the band. Measures are standardised across all <span class="ed-n">766</span> universities and capped at 4 standard deviations, so one extreme value cannot carry a ranking alone. The table below shows how closely each rebuilt recipe follows the real table (Spearman ρ).</p>
+        <p data-ed="us" hidden><b>Rebuilding the real tables (US).</b> The three tables are rebuilt on IPEDS, College Scorecard, Leiden and OpenAlex measures: global profile (Wikipedia language editions), papers, share of highly cited papers, doctorates per graduate, international graduates and faculty per student. THE gets all six; ARWU gets profile, papers and highly cited papers; Leiden gets papers and highly cited papers. Non-negative weights, none above 50%, are fitted to each table's order of the US universities it ranks, with each measure centred on those universities; a banded position counts as the middle of the band. Measures are standardised across all <span class="ed-n">698</span> universities and capped at 4 standard deviations. The table below shows how closely each rebuilt recipe follows the real table (Spearman ρ).</p>
         <table class="recipes" id="recipeTable"></table>
       </div>
       <div>
         <p><b>Finding the smallest change.</b> For a chosen university and table, a linear program finds the weights closest to the table's recipe (fewest points of weight moved) under which the university scores more than every other university in the field. No weight may exceed 50%, so every recipe mixes at least two measures. If no such weights exist, we escalate:</p>
         <p data-ed="uk"><b>1 · Tweak</b>: re-weight the table's own measures. <b>2 · Reframe</b>: bring in other measures: pay growth, value added, low AI exposure, hands-on work, small size or scale, subject breadth or focus, gender balance, subject mix. <b>3 · Redraw the field</b>: compare only with a peer group, such as a nation, region, size band or mission group, trying the largest group first. Size bands count UK-domiciled first-degree graduates in LEO, so universities with mostly international students, such as LSE, count as small. <b>4 · Anything goes</b>: single-measure rankings. "Start from: Least fudge" picks the table that needs the lowest level, then the widest field, then the fewest points moved.</p>
         <p data-ed="eu" hidden><b>1 · Tweak</b>: re-weight the table's own measures. <b>2 · Reframe</b>: bring in other measures: Erasmus exchange, low AI exposure, hands-on work, small size or scale, field breadth or focus, gender balance, field mix, age or youth. <b>3 · Redraw the field</b>: compare only with a peer group, such as a country, region of Europe, European Universities alliance, size band, profile or age group, trying the largest group first. Size bands count bachelor's and master's graduates in ETER. <b>4 · Anything goes</b>: single-measure rankings. "Start from: Least fudge" picks the table that needs the lowest level, then the widest field, then the fewest points moved.</p>
+        <p data-ed="us" hidden><b>1 · Tweak</b>: re-weight the table's own measures. <b>2 · Reframe</b>: bring in other measures: graduate pay, pay above the field mix, graduation rate, selectivity, Pell grant students, low AI exposure, hands-on work, small size or scale, field breadth or focus, gender balance, field mix, age or youth. <b>3 · Redraw the field</b>: compare only with a peer group, such as a state, Census region, Carnegie class, public or private universities, AAU members, HBCUs, land-grant universities, a size band, profile or age group, trying the largest group first. Size bands count bachelor's, master's and professional graduates in IPEDS. <b>4 · Anything goes</b>: single-measure rankings. "Start from: Least fudge" picks the table that needs the lowest level, then the widest field, then the fewest points moved.</p>
         <p data-ed="uk"><b>Caveats.</b> The believability score uses the same tables twice, once to learn what they share and once as the yardstick, so real tables look a little more believable than a truly new one would. Our measures are stand-ins: no university-level data here on spending per student, staff-to-student ratios, citations or prizes. A missing measure counts as average. World tables are rebuilt from UK universities only. AI exposure is Microsoft Research's AI applicability score of graduates' typical jobs, not a forecast of jobs being replaced.</p>
         <p data-ed="eu" hidden><b>Caveats.</b> The believability score uses the same tables twice, so real tables look a little more believable than a truly new one would. With only three tables, the model knows less about how far a typical table strays, so believable tables vary more than in the UK edition. The tables rank only part of the field (<span id="euCoverage"></span>), and world tables are rebuilt from EU universities only. Global profile counts Wikipedia language editions, which machine-translated stubs can inflate. ETER figures are national statistics, so staff and international numbers are not fully comparable between countries. A missing measure counts as average (staff per student is missing for 172 institutions). AI exposure is Microsoft Research's AI applicability score of the typical jobs for each field of study, not a forecast of jobs being replaced.</p>
       </div>
+        <p data-ed="us" hidden><b>Caveats.</b> The believability score uses the same tables twice, so real tables look a little more believable than a truly new one would. The tables rank only part of the field (<span id="usCoverage"></span>), mostly research universities, and world tables are rebuilt from US universities only. Research for universities outside the Leiden Ranking is estimated from OpenAlex. Pay and graduation rates from the College Scorecard cover students with federal aid and first-time full-time students. A missing measure counts as average. AI exposure is Microsoft Research's AI applicability score of the typical jobs for each field of study, not a forecast of jobs being replaced.</p>
       <div class="method" style="grid-column: 1 / -1; margin-top: 8px">
        <div>
         <p><b>How believable? A Bayesian model.</b> Each university has a hidden standing, partly explained by our measures. Each of the <span class="ed-count">six</span> tables sees the universities it ranks as a noisy, stretched copy of that standing, with its own offset, scale and noise; the noise levels of the tables share a common prior. The model is fitted in PyMC (NUTS, <span id="diag"></span>). A <i>believable league table</i> is a fresh draw: a posterior draw of the standings plus noise at the level a new table would have. Believability is the share of 200 such tables that agree with the shared standing (Spearman ρ, within the field) less than the recipe does. Honest odds are how often those tables put a university first, top 3 or top 10.</p>
@@ -250,20 +253,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             crossorigin="anonymous" async></script>
   </section>
 
-  <footer><b>UK edition.</b> League-table positions from each university's Wikipedia rankings box (Complete University Guide 2027, Guardian 2027, Times 2027, QS 2027, THE 2026, ARWU 2026); DfE LEO graduate outcomes 2022-23 (OGL v3.0); OfS NSS 2026; REF 2021; Wikipedia page views. <b>EU edition.</b> ETER, European Tertiary Education Register (CC BY 4.0); Eurostat graduates by field (educ_uoe_grad02); CWTS Leiden Ranking Open Edition 2026 (CC0); THE World University Rankings 2027 and ARWU 2025 positions only; Wikidata (CC0). <b>Both.</b> Microsoft Research <i>Working with AI</i> (CC BY 4.0). Not affiliated with or endorsed by any university, league-table publisher, the ETER consortium or the European Commission. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+  <footer><b>UK edition.</b> League-table positions from each university's Wikipedia rankings box (Complete University Guide 2027, Guardian 2027, Times 2027, QS 2027, THE 2026, ARWU 2026); DfE LEO graduate outcomes 2022-23 (OGL v3.0); OfS NSS 2026; REF 2021; Wikipedia page views. <b>EU edition.</b> ETER, European Tertiary Education Register (CC BY 4.0); Eurostat graduates by field (educ_uoe_grad02); CWTS Leiden Ranking Open Edition 2026 (CC0); THE World University Rankings 2027 and ARWU 2025 positions only; Wikidata (CC0). <b>Both.</b> Microsoft Research <i>Working with AI</i> (CC BY 4.0). <b>US edition.</b> IPEDS 2022–23 and the College Scorecard (US Department of Education); CWTS Leiden Ranking Open Edition 2026 and OpenAlex (CC0); THE World University Rankings 2027 and ARWU 2025 positions only; Wikidata (CC0). Not affiliated with or endorsed by any university, league-table publisher, the ETER consortium, the European Commission or the US Department of Education. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
 </div>
 
 <script src="number-one-data.js"></script>
 <script src="../eu/number-one-data.js"></script>
+<script src="../us/number-one-data.js"></script>
 <script src="believable-data.js"></script>
 <script>
 (function () {
   "use strict";
-  // Two editions share the page: the UK (six tables) and the EU (THE, ARWU, Leiden). Each has its own measures,
-  // tables, peer groups and Bayesian draws; the EU draws are only fetched when the EU edition is first shown.
+  // Three editions share the page: the UK (six tables), the EU and the US (THE, ARWU, Leiden each). Each has its own
+  // measures, tables, peer groups and Bayesian draws; EU and US draws are only fetched when that edition is first shown.
   const EDITIONS = {
     uk: { key: "uk", D: window.NUMBER_ONE, bvar: "BELIEVE", bsrc: "believable-data.js", place: "UK", poss: "the UK's", start: "Bath", label: () => "UK" },
     eu: { key: "eu", D: window.NUMBER_ONE_EU, bvar: "BELIEVE_EU", bsrc: "../eu/believable-data.js", place: "EU", poss: "the EU's", start: "Bologna", label: u => u.country },
+    us: { key: "us", D: window.NUMBER_ONE_US, bvar: "BELIEVE_US", bsrc: "../us/believable-data.js", place: "US", poss: "the US's", start: "Purdue", label: u => u.country },
   };
   const LEVEL_TEXT = [
     "Re-weight the table's own measures",
@@ -278,7 +283,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const pct = x => Math.round(x * 100);
   const trunc = (s, n) => s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s;
   // lower-case a measure's name mid-sentence, keeping acronyms (EU, STEM, NSS) and proper nouns
-  const lower = s => s.replace(/\b[A-Z][a-z]+\b/g, w => w === "Erasmus" ? w : w.toLowerCase());
+  const lower = s => s.replace(/\b[A-Z][a-z]+\b/g, w => w === "Erasmus" || w === "Pell" ? w : w.toLowerCase());
   const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 
   // ---------------------------------------------------------------- edition state
@@ -328,7 +333,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     document.querySelectorAll(".ed-n").forEach(el => { el.textContent = N; });
     edSeg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.e === ed)));
     seg.innerHTML = [["auto", "Least fudge"]].concat(D.tables.map(t => [t.key, t.short])).map(([k, l]) => `<button type="button" data-t="${k}">${esc(l)}</button>`).join("");
-    if (ed === "eu") document.getElementById("euCoverage").textContent = D.tables.map(t => `${t.short} ranks ${t.n}`).join(", ") + ` of the ${N}`;
+    if (ed !== "uk") document.getElementById(ed + "Coverage").textContent = D.tables.map(t => `${t.short} ranks ${t.n}`).join(", ") + ` of the ${N}`;
     buildSliders();
     renderRecipeTable();
     renderModel();
@@ -388,7 +393,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ---------------------------------------------------------------- controls
   const state = { u: null, t: "auto" };
   const expanded = new Set();
-  const lookup = { uk: new Map(), eu: new Map() };
+  const lookup = { uk: new Map(), eu: new Map(), us: new Map() };
   Object.values(EDITIONS).forEach(e => e.D.unis.forEach((u, i) => { [u.local, u.short, u.name].forEach(n => { if (n) lookup[e.key].set(fold(n), i); }); }));
   document.getElementById("uniList").innerHTML = Object.values(EDITIONS).map(e => e.D.unis.map(u => `<option value="${esc(u.name)}" label="${esc(e.label(u))}">`).join("")).join("");
   const edSeg = document.getElementById("edSeg"), seg = document.getElementById("tableSeg"), input = document.getElementById("uni");
@@ -402,7 +407,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   seg.addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { state.t = b.dataset.t; update(); } });
   function pick() {  // the typed name, in this edition first
     const k = fold(input.value);
-    for (const ed of [E.key, E.key === "uk" ? "eu" : "uk"]) {
+    for (const ed of [E.key, ...Object.keys(EDITIONS).filter(k => k !== E.key)]) {
       const i = lookup[ed].get(k);
       if (i == null) continue;
       if (ed === E.key && i === state.u) return;
@@ -420,7 +425,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const h = new URLSearchParams(location.hash.slice(1));
     const id = h.get("u"), t = h.get("t"), e = h.get("e");
     let ed = EDITIONS[e] ? e : null, i = -1;
-    for (const k of ed ? [ed] : ["uk", "eu"]) {
+    for (const k of ed ? [ed] : Object.keys(EDITIONS)) {
       const j = EDITIONS[k].D.unis.findIndex(u => u.id === id);
       if (j >= 0) { ed = k; i = j; break; }
     }
@@ -568,7 +573,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const body = after.slice(0, 15).map((d, k) => {
       const ch = bpos.get(d.i) - (k + 1);
       const cell = j => D.missing[d.i].includes(j) ? `<span class="same">no data</span>` : `top ${Math.max(1, Math.round((1 - pctl(d.i, j)) * 100))}%`;
-      const where = E.key === "eu" ? ` <span class="same">· ${esc(D.unis[d.i].country)}</span>` : "";
+      const where = E.key !== "uk" ? ` <span class="same">· ${esc(D.unis[d.i].country)}</span>` : "";
       return `<tr class="${d.i === c.i ? "me" : ""}"><td>${k + 1}</td><td>${esc(D.unis[d.i].name)}${where}</td><td class="${ch > 0 ? "up" : ch < 0 ? "down" : "same"}">${ch > 0 ? "▲ " + ch : ch < 0 ? "▼ " + (-ch) : "–"}</td>${keys.map(j => `<td>${cell(j)}</td>`).join("")}</tr>`;
     }).join("");
     document.getElementById("newTable").innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
@@ -629,7 +634,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (!B) { document.getElementById("diag").textContent = "loading"; document.getElementById("nuText").innerHTML = ""; svg.innerHTML = ""; return; }
     const d = B.diagnostics;
     document.getElementById("diag").textContent = `${d.chains} chains × ${d.draws} draws, largest R-hat ${d.max_rhat.toFixed(2)}, ${d.divergences} divergences`;
-    document.getElementById("nuText").innerHTML = `<b>How noisy is each ${E.place} table?</b> Noise relative to the spread of standings (posterior median): ${B.tables.slice().sort((a, b) => a.nu - b.nu).map(t => `${esc(t.short)} ${t.nu.toFixed(2)}`).join(", ")}. Believable tables follow the shared standing at ρ = ${B.rho_sim.median.toFixed(2)} (90%: ${B.rho_sim.lo.toFixed(2)} to ${B.rho_sim.hi.toFixed(2)}).${E.key === "eu" ? " Leiden is close to a count of highly cited papers, which our measures capture almost exactly, so the model trusts it most and the shared standing leans heavily on research volume." : ""}`;
+    document.getElementById("nuText").innerHTML = `<b>How noisy is each ${E.place} table?</b> Noise relative to the spread of standings (posterior median): ${B.tables.slice().sort((a, b) => a.nu - b.nu).map(t => `${esc(t.short)} ${t.nu.toFixed(2)}`).join(", ")}. Believable tables follow the shared standing at ρ = ${B.rho_sim.median.toFixed(2)} (90%: ${B.rho_sim.lo.toFixed(2)} to ${B.rho_sim.hi.toFixed(2)}).${E.key !== "uk" ? " Leiden is close to a count of highly cited papers, which our measures capture almost exactly, so the model trusts it most and the shared standing leans heavily on research volume." : ""}`;
     const rows = B.beta.slice().sort((a, b) => b.mean - a.mean);
     const lo = Math.min(-0.1, ...rows.map(r => r.lo)), hi = Math.max(0.1, ...rows.map(r => r.hi));
     const W = Math.max(340, Math.round(svg.parentNode.clientWidth) || 520);

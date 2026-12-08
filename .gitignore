@@ -7,3 +7,7 @@ universities/data/bonsai_output/zscorefiltered_*/
 eu/data/bonsai_output/intermediate_*/
 eu/data/bonsai_output/preprocessed/
 eu/data/bonsai_output/zscorefiltered_*/
+us/data/sources/raw/
+us/data/bonsai_output/intermediate_*/
+us/data/bonsai_output/preprocessed/
+us/data/bonsai_output/zscorefiltered_*/

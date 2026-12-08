@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Exposure of UK and EU Degrees</title>
-<meta name="description" content="How exposed to AI is your degree? Interactive maps of UK and EU universities and of the programmes at Imperial, Oxford, Cambridge and the University of London, scored by how much of their graduates' typical work AI can already do. Recreations of charts by @Ananth7e and @lesliedqbb, built with Claude as a test.">
+<title>AI Exposure of UK, EU and US Degrees</title>
+<meta name="description" content="How exposed to AI is your degree? Interactive maps of UK, EU and US universities and of the programmes at Imperial, Oxford, Cambridge and the University of London, scored by how much of their graduates' typical work AI can already do. Recreations of charts by @Ananth7e and @lesliedqbb, built with Claude as a test.">
 <script src="assets/figure.js"></script>
 <script src="assets/nav.js"></script>
 <style>
@@ -71,7 +71,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <nav class="top" id="nav" data-base="" data-current="home"></nav>
   <header>
     <h1>How exposed to AI is your degree?</h1>
-    <p class="lede">Interactive maps of UK and EU higher education, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Pick a university-wide view or dive into one university's programmes.</p>
+    <p class="lede">Interactive maps of UK, EU and US higher education, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Pick a university-wide view or dive into one university's programmes.</p>
   </header>
 
   <div class="editions" id="editions">
@@ -90,7 +90,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div class="links"><a class="go" href="eu/">Open the map</a><a href="eu/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
     </article>
     <article class="ed">
-      <span class="kick">League-table workshop · 149 UK and 766 EU universities</span>
+      <span class="kick" id="kUS">US universities · 50 states and DC</span>
+      <h2>How exposed to AI are US universities?</h2>
+      <svg id="pvUS" viewBox="0 0 420 220" role="img" aria-label="Preview: US universities by AI exposure and fame"></svg>
+      <p>The same map for US universities, from IPEDS and the College Scorecard: AI exposure from each university's graduates by field of study, fame, research, pay, selectivity, graduation rates and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+      <div class="links"><a class="go" href="us/">Open the map</a><a href="us/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+    </article>
+    <article class="ed">
+      <span class="kick">League-table workshop · 149 UK, 766 EU and 698 US universities</span>
       <h2>Make your university #1</h2>
       <div class="mock" aria-hidden="true">
         <span class="mk">Press release · for example</span>
@@ -98,8 +105,19 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <span>The Momentum &amp; Employability Index: the Complete University Guide's recipe with 35 points of weight moved.</span>
         <span class="meter4"><i class="l0"></i><i class="l1 on"></i><i class="l2"></i><i class="l3"></i></span>
       </div>
-      <p>Pick any university in the UK or the EU. We take a real league table's recipe (six UK tables, or THE, ARWU and Leiden for the EU) and change it as little as possible until that university comes top, then show how much fudge it took.</p>
+      <p>Pick any university in the UK, the EU or the US. We take a real league table's recipe (six UK tables, or THE, ARWU and Leiden for the EU and the US) and change it as little as possible until that university comes top, then show how much fudge it took.</p>
       <div class="links"><a class="go" href="universities/number-one.html">Make it #1</a></div>
+    </article>
+    <article class="ed">
+      <span class="kick">League-table workshop · 1,613 universities</span>
+      <h2>Design the world's #1 university</h2>
+      <div class="mock" aria-hidden="true">
+        <span class="mk">My world university ranking · for example</span>
+        <b>#1 Harvard University</b>
+        <span>The Research Power &amp; Citation Impact Ranking: research volume 50%, highly cited papers 50%, of 1,613 universities in the UK, the EU and the US.</span>
+      </div>
+      <p>Set your own weights on ten measures shared by every university in the UK, EU and US editions (research, citations, global profile, AI exposure, hands-on work, age, gender balance and field mix), see which comes top, and download its card.</p>
+      <div class="links"><a class="go" href="world/">Design your ranking</a></div>
     </article>
     <article class="ed">
       <span class="kick">Imperial College London · 265 programmes</span>
@@ -153,6 +171,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <script src="london/data.js"></script>
 <script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
 <script src="eu/preview.js"></script>
+<script src="us/preview.js"></script>
 <script>
 (function () {
   "use strict";
@@ -183,6 +202,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(ED_EU.fame === "pageviews" ? 0 : 1, 5);  // with sitelinks, the very top is an outlier (see the EU notes)
       preview("#pvEU", pts, "x", "y", { logY: true, yLabel: ED_EU.fame === "pageviews" ? "↑ fame (Wikipedia views)" : "↑ fame (Wikipedia languages)", labels: lab });
       document.querySelector("#kEU").textContent = `EU universities · ${ED_EU.n} · 27 countries`;
+    }
+    if (window.ED_US) {
+      const rc = { NE: "--ug", MW: "--pgt", S: "--mres", W: "--pgr" };
+      const pts = ED_US.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
+      const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4);
+      preview("#pvUS", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: lab });
+      document.querySelector("#kUS").textContent = `US universities · ${ED_US.n} · 50 states and DC`;
     }
     const col = { UG: "--ug", PGT: "--pgt", MRES: "--mres", PGR: "--pgr" };
     [["#pvImp", window.ED_IMP], ["#pvOx", window.ED_OX, "#kOx", "University of Oxford · {n} programmes"], ["#pvCam", window.ED_CAM, "#kCam", "University of Cambridge · {n} programmes"], ["#pvLon", window.ED_LON]].forEach(([sel, ed, kick, tpl]) => {

@@ -1,18 +1,20 @@
 # How exposed to AI is your degree?
 
-Interactive maps of UK and EU higher education, scored by how much of graduates' typical work AI can already do ("AI exposure"), alongside pay, entry grades, research, fame and more.
+Interactive maps of UK, EU and US higher education, scored by how much of graduates' typical work AI can already do ("AI exposure"), alongside pay, entry grades, research, fame and more.
 
 **Live: [sthsci.github.io/cooked-whatif](https://sthsci.github.io/cooked-whatif/)**
 
-> **Credits.** The university maps recreate the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. The programme maps recreate **“How cooked is your job?” by @Ananth7e**. All credit for those ideas belongs to them. Everything in this repository was rebuilt with Claude (Opus 5.5) as a test of what the model could make from a screenshot. It is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat or the European Commission.
+> **Credits.** The university maps recreate the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. The programme maps recreate **“How cooked is your job?” by @Ananth7e**. All credit for those ideas belongs to them. Everything in this repository was rebuilt with Claude (Opus 5.5) as a test of what the model could make from a screenshot. It is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission or the US Department of Education.
 
 ## Editions
 
 | Page | What it shows | Folder |
 |---|---|---|
 | [UK universities](https://sthsci.github.io/cooked-whatif/universities/) | All 149 UK universities as the sum of their courses: AI exposure, fame and 18 more measures, with PCA, UMAP and a Bonsai tree | [`universities/`](universities/README.md) |
-| [Make your university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | Pick any UK or EU university: the smallest change to a real league table's recipe that puts it top (six UK tables; THE, ARWU and Leiden for the EU), with a fudge meter, a weights playground and a Bayesian believability score | [`universities/`](universities/README.md), [`eu/`](eu/README.md) |
+| [Make your university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | Pick any UK, EU or US university: the smallest change to a real league table's recipe that puts it top (six UK tables; THE, ARWU and Leiden for the EU and the US), with a fudge meter, a weights playground and a Bayesian believability score | [`universities/`](universities/README.md), [`eu/`](eu/README.md), [`us/`](us/README.md) |
+| [Design the world's #1](https://sthsci.github.io/cooked-whatif/world/) | Set your own weights on ten measures shared by 1,613 UK, EU and US universities, see which comes top, and download its card as a PNG | [`world/`](world/README.md) |
 | [EU universities](https://sthsci.github.io/cooked-whatif/eu/) | 766 universities across the 27 EU countries from ETER: AI exposure from each university's graduates by field of study, fame and 18 more measures, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings | [`eu/`](eu/README.md) |
+| [US universities](https://sthsci.github.io/cooked-whatif/us/) | 698 universities across the 50 states and DC from IPEDS and the College Scorecard: AI exposure from each university's graduates by field of study, fame, pay, selectivity and 16 more measures, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings | [`us/`](us/README.md) |
 | [Imperial programmes](https://sthsci.github.io/cooked-whatif/imperial/) | Every Imperial undergraduate, taught master's, MRes and doctoral programme on AI exposure × pay | [`imperial/`](imperial/README.md) |
 | [Imperial explorer](https://sthsci.github.io/cooked-whatif/imperial/explore.html) | The same programmes across 15 dimensions in 1D, 2D or 3D, with PCA | [`imperial/`](imperial/README.md) |
 | [Oxford programmes](https://sthsci.github.io/cooked-whatif/oxford/) | All 460 courses in Oxford's undergraduate A-Z and graduate course finder on AI exposure × pay, by division | [`oxford/`](oxford/README.md) |
@@ -32,6 +34,9 @@ assets/             shared by every page: figure style panel and export (figure.
 universities/       UK universities edition: page, data.js, data and build scripts
 eu/                 EU universities edition: page, data.js, preview.js, EU data for the Make it #1 page,
                     ETER and ranking data, build scripts
+us/                 US universities edition: page, data.js, preview.js, US data for the Make it #1 page,
+                    IPEDS, College Scorecard and ranking data, build scripts
+world/              Design the world's #1: page, data.js (the UK, EU and US pool), build scripts
 imperial/           Imperial programmes edition: map, explorer, data.js, data and build scripts
 oxford/             Oxford programmes: page, data.js, course list and generated data
 cambridge/          Cambridge programmes: page, data.js, course list and generated data

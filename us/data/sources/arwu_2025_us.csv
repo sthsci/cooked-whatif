@@ -1,0 +1,184 @@
+rank,name,slug
+1,Harvard University,harvard-university
+2,Stanford University,stanford-university
+3,Massachusetts Institute of Technology,massachusetts-institute-of-technology-mit
+5,"University of California, Berkeley",university-of-california-berkeley
+7,Princeton University,princeton-university
+8,Columbia University,columbia-university
+9,California Institute of Technology,california-institute-of-technology
+10,University of Chicago,university-of-chicago
+11,Yale University,yale-university
+12,Cornell University,cornell-university
+14,University of Pennsylvania,university-of-pennsylvania
+16,"University of California, Los Angeles",university-of-california-los-angeles
+17,University of Washington,university-of-washington
+19,Johns Hopkins University,johns-hopkins-university
+20,"University of California, San Diego",university-of-california-san-diego
+21,"University of California, San Francisco",university-of-california-san-francisco
+26,Washington University in St Louis,washington-university-in-st-louis
+28,New York University,new-york-university
+29,Rockefeller University,rockefeller-university
+31,Northwestern University,northwestern-university
+33,"University of Michigan, Ann Arbor",university-of-michigan-ann-arbor
+36,"University of Wisconsin, Madison",university-of-wisconsin-madison
+39,University of North Carolina at Chapel Hill,university-of-north-carolina-at-chapel-hill
+46,Duke University,duke-university
+49,The University of Texas at Austin,the-university-of-texas-at-austin
+51,"University of Minnesota, Twin Cities",university-of-minnesota-twin-cities
+53,"University of Illinois Urbana, Champaign",university-of-illinois-at-urbana-champaign
+55,"University of Maryland, College Park",university-of-maryland-college-park
+58,University of Texas Southwestern Medical Center,the-university-of-texas-southwestern-medical-center-at-dallas
+62,University of Colorado Boulder,university-of-colorado-at-boulder
+62,Vanderbilt University,vanderbilt-university
+68,University of Southern California,university-of-southern-california
+70,"University of California, Santa Barbara",university-of-california-santa-barbara
+79,"University of California, Irvine",university-of-california-irvine
+83,"Ohio State University, Columbus",the-ohio-state-university-columbus
+86,The University of Texas MD Anderson Cancer Center,the-university-of-texas-m-d-anderson-cancer-center
+88,University of Pittsburgh,university-of-pittsburgh
+101-150,Boston University,boston-university
+101-150,Brown University,brown-university
+101-150,Carnegie Mellon University,carnegie-mellon-university
+101-150,Emory University,emory-university
+101-150,Icahn School of Medicine at Mount Sinai,icahn-school-of-medicine-at-mount-sinai
+101-150,"Indiana University, Bloomington",indiana-university-bloomington
+101-150,"Mayo Clinic College of Medicine and Science, Minnesota",mayo-clinic-college-of-medicine-and-science
+101-150,"Pennsylvania State University, University Park",pennsylvania-state-university-university-park
+101-150,"Purdue University, West Lafayette",purdue-university-west-lafayette
+101-150,Rice University,rice-university
+101-150,"University of California, Davis",university-of-california-davis
+151-200,Arizona State University,arizona-state-university
+151-200,Case Western Reserve University,case-western-reserve-university
+151-200,Georgia Institute of Technology,georgia-institute-of-technology
+151-200,Michigan State University,michigan-state-university
+151-200,"Rutgers, The State University of New Jersey - New Brunswick",rutgers-the-state-university-of-new-jersey-new-brunswick
+151-200,University of Arizona,university-of-arizona
+151-200,"University of California, Santa Cruz",university-of-california-santa-cruz
+151-200,University of Florida,university-of-florida
+151-200,University of Massachusetts Chan Medical School,university-of-massachusetts-medical-school-worcester
+151-200,University of Utah,university-of-utah
+201-300,Baylor College of Medicine,baylor-college-of-medicine
+201-300,George Mason University,george-mason-university
+201-300,North Carolina State University at Raleigh,north-carolina-state-university-raleigh
+201-300,Northeastern University (Boston),northeastern-university-boston
+201-300,Oregon Health & Science University,oregon-health-and-science-university
+201-300,Oregon State University,oregon-state-university
+201-300,Texas A&M University,texas-a-m-university
+201-300,"The University of Tennessee, Knoxville",university-of-tennessee-knoxville
+201-300,The University of Texas Health Science Center at Houston,the-university-of-texas-health-science-center-at-houston
+201-300,Tufts University,tufts-university
+201-300,"University of California, Riverside",university-of-california-riverside
+201-300,University of Colorado at Denver,university-of-colorado-at-denver
+201-300,University of Connecticut,university-of-connecticut
+201-300,University of Delaware,university-of-delaware
+201-300,University of Houston,university-of-houston
+201-300,"University of Massachusetts, Amherst",university-of-massachusetts-amherst
+201-300,"University of Missouri, Columbia",university-of-missouri-columbia
+201-300,University of Rochester,university-of-rochester
+201-300,University of Virginia,university-of-virginia
+201-300,Virginia Polytechnic Institute and State University,virginia-polytechnic-institute-and-state-university
+301-400,Albert Einstein College of Medicine,albert-einstein-college-of-medicine
+301-400,Brandeis University,brandeis-university
+301-400,Colorado State University,colorado-state-university
+301-400,Dartmouth College,dartmouth-college
+301-400,Florida State University,florida-state-university
+301-400,George Washington University,the-george-washington-university
+301-400,Stony Brook University,stony-brook-university
+301-400,The University of Georgia,the-university-of-georgia
+301-400,University of Alabama at Birmingham,university-of-alabama-at-birmingham
+301-400,University of Cincinnati,university-of-cincinnati
+301-400,University of Hawaii at Manoa,university-of-hawaii-at-manoa
+301-400,University of Iowa,university-of-iowa
+301-400,University of Kansas,university-of-kansas
+301-400,University of Kentucky,university-of-kentucky
+301-400,University of Miami,university-of-miami
+301-400,"University of Nebraska, Lincoln",university-of-nebraska-lincoln
+301-400,University of Notre Dame,university-of-notre-dame
+301-400,Virginia Commonwealth University,virginia-commonwealth-university
+401-500,CUNY Graduate School and University Center,cuny-graduate-school-and-university-center
+401-500,Georgetown University,georgetown-university
+401-500,"Indiana University, Indianapolis",indiana-university-purdue-university-at-indianapolis
+401-500,Iowa State University,iowa-state-university
+401-500,"Louisiana State University, Baton Rouge",louisiana-state-university-baton-rouge
+401-500,Temple University,temple-university
+401-500,The University of Texas at Dallas,the-university-of-texas-at-dallas
+401-500,University of Central Florida,university-of-central-florida
+401-500,University of Illinois Chicago,university-of-illinois-at-chicago
+401-500,"University of Maryland, Baltimore",university-of-maryland-baltimore
+401-500,"University of Oklahoma, Norman",university-of-oklahoma-norman
+401-500,"University of South Carolina, Columbia",university-of-south-carolina-columbia-1
+401-500,University of South Florida,university-of-south-florida
+401-500,University of Vermont,university-of-vermont
+401-500,Washington State University,washington-state-university
+501-600,Auburn University,auburn-university
+501-600,Boston College,boston-college
+501-600,Drexel University,drexel-university
+501-600,Medical College of Wisconsin,medical-college-of-wisconsin
+501-600,Medical University of South Carolina,medical-university-of-south-carolina
+501-600,Northern Arizona University,northern-arizona-university
+501-600,Saint Louis University (USA),saint-louis-university
+501-600,San Diego State University,san-diego-state-university
+501-600,Texas Tech University,texas-tech-university
+501-600,The City College of New York,the-city-college-of-new-york
+501-600,"The University of New Mexico, Albuquerque",the-university-of-new-mexico-albuquerque
+501-600,The University of Texas Health Science Center at San Antonio,the-university-of-texas-health-science-center-at-san-antonio
+501-600,The University of Texas Medical Branch at Galveston,the-university-of-texas-medical-branch-at-galveston
+501-600,Tulane University,tulane-university
+501-600,"University at Buffalo, the State University of New York",university-at-buffalo-the-state-university-of-new-york
+501-600,University of Arkansas at Fayetteville,university-of-arkansas-at-fayetteville
+501-600,"University of California, Merced",university-of-california-merced
+501-600,University of Maine,university-of-maine
+501-600,"University of Nevada, Las Vegas",university-of-nevada-las-vegas-1
+501-600,"University of Nevada, Reno",university-of-nevada-reno
+501-600,University of Oregon,university-of-oregon
+501-600,Utah State University,utah-state-university
+501-600,Wake Forest University,wake-forest-university
+501-600,West Virginia University,west-virginia-university
+601-700,Baylor University,baylor-university
+601-700,Binghamton University,binghamton-university
+601-700,Clemson University,clemson-university
+601-700,Colorado School of Mines,colorado-school-of-mines
+601-700,Florida International University,florida-international-university
+601-700,Georgia State University,georgia-state-university
+601-700,Kansas State University,kansas-state-university
+601-700,Mississippi State University,mississippi-state-university
+601-700,Rensselaer Polytechnic Institute,rensselaer-polytechnic-institute
+601-700,Rush University,rush-university
+601-700,Thomas Jefferson University,thomas-jefferson-university
+601-700,University of Louisville,university-of-louisville
+601-700,University of New Hampshire,university-of-new-hampshire
+601-700,University of North Texas,university-of-north-texas
+601-700,University of Toledo,university-of-toledo
+601-700,University of Wyoming,university-of-wyoming
+601-700,Wayne State University,wayne-state-university
+701-800,Brigham Young University,brigham-young-university
+701-800,Kent State University,kent-state-university
+701-800,Oklahoma State University,oklahoma-state-university
+701-800,Southern Methodist University,southern-methodist-university
+701-800,SUNY Downstate Health Sciences University,state-university-of-new-york-health-science-center-at-brooklyn
+701-800,"The University of Alabama, Tuscaloosa",the-university-of-alabama-tuscaloosa
+701-800,The University of Texas at Arlington,the-university-of-texas-at-arlington
+701-800,The University of Texas at San Antonio,the-university-of-texas-at-san-antonio
+701-800,University at Albany,university-at-albany-state-university-of-new-york
+701-800,"University of Maryland, Baltimore County",university-of-maryland-baltimore-county
+801-900,Augusta University,augusta-university
+801-900,"Montana State University, Bozeman",montana-state-university-bozeman
+801-900,New Jersey Institute of Technology,new-jersey-institute-of-technology
+801-900,Ohio University,ohio-university
+801-900,Old Dominion University,old-dominion-university
+801-900,Syracuse University,syracuse-university
+801-900,The University of Texas at El Paso,university-of-texas-at-el-paso
+801-900,"University of Missouri, Kansas City",university-of-missouri-kansas-city-1
+801-900,University of Nebraska Medical Center,university-of-nebraska-medical-center
+801-900,University of Oklahoma Health Sciences Center,university-of-oklahoma-health-sciences-center
+801-900,University of Rhode Island,university-of-rhode-island
+801-900,"University of Wisconsin, Milwaukee",university-of-wisconsin-milwaukee
+901-1000,Amherst College,amherst-college
+901-1000,Lehigh University,lehigh-university
+901-1000,Loyola University Chicago,loyola-university-chicago
+901-1000,Michigan Technological University,michigan-technological-university
+901-1000,North Dakota State University,north-dakota-state-university
+901-1000,"Rutgers University, Newark",rutgers-university-newark
+901-1000,University of Alaska Fairbanks,university-of-alaska-fairbanks
+901-1000,University of Arkansas for Medical Sciences,university-of-arkansas-for-medical-sciences
+901-1000,University of Tennessee Health Science Center,university-of-tennessee-health-science-center

@@ -7,6 +7,8 @@
     ["universities", "universities/", "UK universities"],
     ["number-one", "universities/number-one.html", "Make it #1"],
     ["eu", "eu/", "EU universities"],
+    ["us", "us/", "US universities"],
+    ["world", "world/", "World #1"],
     ["imperial", "imperial/", "Imperial"],
     ["imperial-explore", "imperial/explore.html", "Imperial explorer"],
     ["oxford", "oxford/", "Oxford"],
@@ -14,7 +16,7 @@
     ["london", "london/", "University of London"],
   ];
   // pages that exist on the live site; a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "number-one", "eu", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
+  const LIVE = ["home", "universities", "number-one", "eu", "us", "world", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
   function render() {
     const nav = document.getElementById("nav");
     if (!nav) return;
