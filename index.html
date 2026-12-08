@@ -41,7 +41,18 @@ nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2p
 header { padding: 36px 0 10px; max-width: 860px; }
 h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 0; font-weight: 780; }
 .lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
-.editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; padding: 26px 0 8px; }
+.editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; padding: 14px 0 8px; }
+.jump { display: flex; flex-wrap: wrap; gap: 6px 8px; padding: 22px 0 0; }
+.jump a { text-decoration: none; font-size: 13px; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
+.jump a:hover { color: var(--ink); border-color: var(--ink-3); }
+section.group { padding: 30px 0 0; scroll-margin-top: 12px; }
+.ghead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+.ghead h2 { margin: 0; font-size: 22px; letter-spacing: -.015em; }
+.ghead p { margin: 0; color: var(--ink-3); font-size: 14px; max-width: 720px; }
+#programmes .editions { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.members { display: flex; flex-wrap: wrap; gap: 5px; }
+.members a { text-decoration: none; font-size: 12px; color: var(--ink-2); background: var(--chip); border-radius: 999px; padding: 2px 9px; }
+.members a:hover { color: var(--ink); background: var(--chip-on); }
 .ed { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow); }
 .ed h2 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
 .ed .kick { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
@@ -71,83 +82,101 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <nav class="top" id="nav" data-base="" data-current="home"></nav>
   <header>
     <h1>How exposed to AI is your degree?</h1>
-    <p class="lede">Interactive maps of UK, EU and US higher education, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Pick a university-wide view or dive into one university's programmes.</p>
+    <p class="lede">Interactive maps of UK, EU and US higher education, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Start with a region, bend a league table, or dive into one university's programmes.</p>
   </header>
 
-  <div class="editions" id="editions">
-    <article class="ed">
-      <span class="kick">All UK universities · 149</span>
-      <h2>How exposed to AI is your university?</h2>
-      <svg id="pvUnis" viewBox="0 0 420 220" role="img" aria-label="Preview: UK universities by AI exposure and fame"></svg>
-      <p>Each university as the sum of its courses: AI exposure and fame, plus 18 more measures from the DfE's LEO graduate data, the NSS and REF 2021. Explore them with PCA, UMAP and a Bonsai tree.</p>
-      <div class="links"><a class="go" href="universities/">Open the map</a><a href="universities/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick" id="kEU">EU universities · 27 countries</span>
-      <h2>How exposed to AI are EU universities?</h2>
-      <svg id="pvEU" viewBox="0 0 420 220" role="img" aria-label="Preview: EU universities by AI exposure and fame"></svg>
-      <p>The same map for universities across the 27 EU countries, from the European Tertiary Education Register: AI exposure from each university's mix of graduates by field, fame, research, internationalisation and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
-      <div class="links"><a class="go" href="eu/">Open the map</a><a href="eu/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick" id="kUS">US universities · 50 states and DC</span>
-      <h2>How exposed to AI are US universities?</h2>
-      <svg id="pvUS" viewBox="0 0 420 220" role="img" aria-label="Preview: US universities by AI exposure and fame"></svg>
-      <p>The same map for US universities, from IPEDS and the College Scorecard: AI exposure from each university's graduates by field of study, fame, research, pay, selectivity, graduation rates and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
-      <div class="links"><a class="go" href="us/">Open the map</a><a href="us/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick">League-table workshop · 149 UK, 766 EU and 698 US universities</span>
-      <h2>Make your university #1</h2>
-      <div class="mock" aria-hidden="true">
-        <span class="mk">Press release · for example</span>
-        <b>University of Bath is the UK's #1 university</b>
-        <span>The Momentum &amp; Employability Index: the Complete University Guide's recipe with 35 points of weight moved.</span>
-        <span class="meter4"><i class="l0"></i><i class="l1 on"></i><i class="l2"></i><i class="l3"></i></span>
-      </div>
-      <p>Pick any university in the UK, the EU or the US. We take a real league table's recipe (six UK tables, or THE, ARWU and Leiden for the EU and the US) and change it as little as possible until that university comes top, then show how much fudge it took.</p>
-      <div class="links"><a class="go" href="universities/number-one.html">Make it #1</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick">League-table workshop · 1,613 universities</span>
-      <h2>Design the world's #1 university</h2>
-      <div class="mock" aria-hidden="true">
-        <span class="mk">My world university ranking · for example</span>
-        <b>#1 Harvard University</b>
-        <span>The Research Power &amp; Citation Impact Ranking: research volume 50%, highly cited papers 50%, of 1,613 universities in the UK, the EU and the US.</span>
-      </div>
-      <p>Set your own weights on ten measures shared by every university in the UK, EU and US editions (research, citations, global profile, AI exposure, hands-on work, age, gender balance and field mix), see which comes top, and download its card.</p>
-      <div class="links"><a class="go" href="world/">Design your ranking</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick">Imperial College London · 265 programmes</span>
-      <h2>How exposed to AI is your Imperial degree?</h2>
-      <svg id="pvImp" viewBox="0 0 420 220" role="img" aria-label="Preview: Imperial programmes by AI exposure and pay"></svg>
-      <p>Every undergraduate, taught master's, MRes and doctoral programme, from its typical graduate jobs. The map is joined by a 15-dimension explorer with PCA.</p>
-      <div class="links"><a class="go" href="imperial/">Open the map</a><a href="imperial/explore.html">Explorer</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick" id="kOx">University of Oxford · programmes</span>
-      <h2>How exposed to AI is your Oxford degree?</h2>
-      <svg id="pvOx" viewBox="0 0 420 220" role="img" aria-label="Preview: Oxford programmes by AI exposure and pay"></svg>
-      <p>Every undergraduate course and every course in Oxford's graduate finder, from PPE to DPhils and Centres for Doctoral Training, linked to typical graduate jobs through its subject. Filter by division.</p>
-      <div class="links"><a class="go" href="oxford/">Open the map</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick" id="kCam">University of Cambridge · programmes</span>
-      <h2>How exposed to AI is your Cambridge degree?</h2>
-      <svg id="pvCam" viewBox="0 0 420 220" role="img" aria-label="Preview: Cambridge programmes by AI exposure and pay"></svg>
-      <p>Every course in Cambridge's undergraduate and postgraduate course finders, from Triposes to PhDs, linked to typical graduate jobs through its subject. Filter by School.</p>
-      <div class="links"><a class="go" href="cambridge/">Open the map</a></div>
-    </article>
-    <article class="ed">
-      <span class="kick" id="kLon">University of London · 12 member institutions</span>
-      <h2>How exposed to AI is your London degree?</h2>
-      <svg id="pvLon" viewBox="0 0 420 220" role="img" aria-label="Preview: University of London member subjects by AI exposure and pay"></svg>
-      <p>The federal University's member institutions, from UCL, King's and LSE to SOAS and the Royal Veterinary College. Each mark is one subject at one member, with that member's graduate pay.</p>
-      <div class="links"><a class="go" href="london/">Open the map</a></div>
-    </article>
-  </div>
+  <div class="jump" aria-label="On this page"><a href="#regions">Universities by region</a><a href="#workshop">League-table workshop</a><a href="#programmes">UK programmes by university</a></div>
+
+  <section class="group" id="regions">
+    <div class="ghead"><h2>Universities by region</h2><p>Every university as the sum of its graduates' fields of study, placed by AI exposure, fame and about 20 more measures, with PCA, UMAP, a Bonsai tree and the world rankings alongside.</p></div>
+    <div class="editions">
+      <article class="ed">
+        <span class="kick">All UK universities · 149</span>
+        <h2>How exposed to AI is your university?</h2>
+        <svg id="pvUnis" viewBox="0 0 420 220" role="img" aria-label="Preview: UK universities by AI exposure and fame"></svg>
+        <p>Each university as the sum of its courses: AI exposure and fame, plus 18 more measures from the DfE's LEO graduate data, the NSS and REF 2021. Explore them with PCA, UMAP and a Bonsai tree.</p>
+        <div class="links"><a class="go" href="universities/">Open the map</a><a href="universities/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="kEU">EU universities · 27 countries</span>
+        <h2>How exposed to AI are EU universities?</h2>
+        <svg id="pvEU" viewBox="0 0 420 220" role="img" aria-label="Preview: EU universities by AI exposure and fame"></svg>
+        <p>The same map for universities across the 27 EU countries, from the European Tertiary Education Register: AI exposure from each university's mix of graduates by field, fame, research, internationalisation and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+        <div class="links"><a class="go" href="eu/">Open the map</a><a href="eu/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="kUS">US universities · 50 states and DC</span>
+        <h2>How exposed to AI are US universities?</h2>
+        <svg id="pvUS" viewBox="0 0 420 220" role="img" aria-label="Preview: US universities by AI exposure and fame"></svg>
+        <p>The same map for US universities, from IPEDS and the College Scorecard: AI exposure from each university's graduates by field of study, fame, research, pay, selectivity, graduation rates and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+        <div class="links"><a class="go" href="us/">Open the map</a><a href="us/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="group" id="workshop">
+    <div class="ghead"><h2>League-table workshop</h2><p>Rankings are recipes. Bend a real one until your university comes top, or write your own and download the winner's card.</p></div>
+    <div class="editions">
+      <article class="ed">
+        <span class="kick">League-table workshop · 149 UK, 766 EU and 698 US universities</span>
+        <h2>Make your university #1</h2>
+        <div class="mock" aria-hidden="true">
+          <span class="mk">Press release · for example</span>
+          <b>University of Bath is the UK's #1 university</b>
+          <span>The Momentum &amp; Employability Index: the Complete University Guide's recipe with 35 points of weight moved.</span>
+          <span class="meter4"><i class="l0"></i><i class="l1 on"></i><i class="l2"></i><i class="l3"></i></span>
+        </div>
+        <p>Pick any university in the UK, the EU or the US. We take a real league table's recipe (six UK tables, or THE, ARWU and Leiden for the EU and the US) and change it as little as possible until that university comes top, then show how much fudge it took.</p>
+        <div class="links"><a class="go" href="universities/number-one.html">Make it #1</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick">League-table workshop · 1,613 universities</span>
+        <h2>Design the world's #1 university</h2>
+        <div class="mock" aria-hidden="true">
+          <span class="mk">My world university ranking · for example</span>
+          <b>#1 Harvard University</b>
+          <span>The Research Power &amp; Citation Impact Ranking: research volume 50%, highly cited papers 50%, of 1,613 universities in the UK, the EU and the US.</span>
+        </div>
+        <p>Set your own weights on ten measures shared by every university in the UK, EU and US editions (research, citations, global profile, AI exposure, hands-on work, age, gender balance and field mix), see which comes top, and download its card.</p>
+        <div class="links"><a class="go" href="world/">Design your ranking</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="group" id="programmes">
+    <div class="ghead"><h2>UK programmes, university by university</h2><p>Every course at one university, placed by the AI exposure of its graduates' typical jobs and what they earn.</p></div>
+    <div class="editions">
+      <article class="ed">
+        <span class="kick">Imperial College London · 265 programmes</span>
+        <h2>How exposed to AI is your Imperial degree?</h2>
+        <svg id="pvImp" viewBox="0 0 420 220" role="img" aria-label="Preview: Imperial programmes by AI exposure and pay"></svg>
+        <p>Every undergraduate, taught master's, MRes and doctoral programme, from its typical graduate jobs. The map is joined by a 15-dimension explorer with PCA.</p>
+        <div class="links"><a class="go" href="imperial/">Open the map</a><a href="imperial/explore.html">Explorer</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="kOx">University of Oxford · programmes</span>
+        <h2>How exposed to AI is your Oxford degree?</h2>
+        <svg id="pvOx" viewBox="0 0 420 220" role="img" aria-label="Preview: Oxford programmes by AI exposure and pay"></svg>
+        <p>Every undergraduate course and every course in Oxford's graduate finder, from PPE to DPhils and Centres for Doctoral Training, linked to typical graduate jobs through its subject. Filter by division.</p>
+        <div class="links"><a class="go" href="oxford/">Open the map</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="kCam">University of Cambridge · programmes</span>
+        <h2>How exposed to AI is your Cambridge degree?</h2>
+        <svg id="pvCam" viewBox="0 0 420 220" role="img" aria-label="Preview: Cambridge programmes by AI exposure and pay"></svg>
+        <p>Every course in Cambridge's undergraduate and postgraduate course finders, from Triposes to PhDs, linked to typical graduate jobs through its subject. Filter by School.</p>
+        <div class="links"><a class="go" href="cambridge/">Open the map</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="kLon">University of London · 12 member institutions</span>
+        <h2>How exposed to AI is your London degree?</h2>
+        <svg id="pvLon" viewBox="0 0 420 220" role="img" aria-label="Preview: University of London member subjects by AI exposure and pay"></svg>
+        <p>The University of London is a federation, not a single university: each member awards its own degrees. Each mark is one subject at one member, with that member's graduate pay. Open all of them, or one member:</p>
+        <div class="members" id="lonMembers"></div>
+        <div class="links"><a class="go" href="london/">Open the map</a></div>
+      </article>
+    </div>
+  </section>
 
   <section>
     <h2>About</h2>
@@ -175,6 +204,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <script>
 (function () {
   "use strict";
+  const lm = document.getElementById("lonMembers");
+  if (lm && window.SiteNav) lm.innerHTML = SiteNav.LONDON.map(([k, n]) => `<a href="london/#m=${k}">${n}</a>`).join("");
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   function preview(sel, pts, xKey, yKey, opts) {
     const svg = d3.select(sel); svg.selectAll("*").remove();
