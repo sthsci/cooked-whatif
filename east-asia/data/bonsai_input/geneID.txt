@@ -1,0 +1,13 @@
+ai
+physical
+women
+breadth
+stem
+health
+arts_hums
+business
+pubs
+top10
+fame
+size
+age

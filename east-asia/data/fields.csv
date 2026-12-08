@@ -1,0 +1,3388 @@
+id,narrow,field,share,ai,physical
+TW-0001,041,Business and administration,0.3277,0.2767,11.4
+TW-0001,031,Social and behavioural sciences,0.1891,0.2639,17.7
+TW-0001,023,Languages,0.1685,0.3101,16.8
+TW-0001,042,Law,0.091,0.198,17.9
+TW-0001,061,ICT,0.063,0.2812,4.9
+TW-0001,032,Journalism and information,0.057,0.3087,17.6
+TW-0001,022,Humanities,0.0481,0.2651,21.2
+TW-0001,054,Mathematics and statistics,0.0336,0.2846,5.2
+TW-0001,011,Education,0.0219,0.1825,34.9
+TW-0002,071,Engineering,0.3559,0.2221,26.4
+TW-0002,011,Education,0.0938,0.181,36.4
+TW-0002,053,Physical sciences,0.0849,0.2394,27.4
+TW-0002,041,Business and administration,0.0824,0.269,11.1
+TW-0002,031,Social and behavioural sciences,0.0755,0.2655,11.4
+TW-0002,061,ICT,0.0716,0.2812,4.9
+TW-0002,023,Languages,0.0607,0.2934,20.1
+TW-0002,021,Arts,0.0592,0.2333,31.4
+TW-0002,022,Humanities,0.041,0.2637,24.1
+TW-0002,051,Biological sciences,0.0296,0.2285,29.6
+TW-0002,054,Mathematics and statistics,0.0291,0.265,7.3
+TW-0002,091,Health,0.0138,0.1433,37.2
+TW-0002,009,Other or unknown,0.002,0.2572,25.6
+TW-0002,052,Environment,0.0005,0.2518,16.2
+TW-0003,071,Engineering,0.157,0.2278,26.0
+TW-0003,031,Social and behavioural sciences,0.1313,0.2718,14.6
+TW-0003,041,Business and administration,0.1211,0.2603,11.5
+TW-0003,091,Health,0.1161,0.1396,40.8
+TW-0003,081,Agriculture,0.0723,0.1911,34.7
+TW-0003,023,Languages,0.0654,0.3066,17.5
+TW-0003,042,Law,0.0524,0.198,17.9
+TW-0003,053,Physical sciences,0.0516,0.2407,22.8
+TW-0003,061,ICT,0.0477,0.2812,4.9
+TW-0003,073,Architecture and construction,0.0392,0.2001,8.5
+TW-0003,022,Humanities,0.0375,0.2648,21.8
+TW-0003,051,Biological sciences,0.0326,0.2285,29.6
+TW-0003,084,Veterinary,0.0188,0.1467,66.0
+TW-0003,082,Forestry,0.0132,0.1266,34.9
+TW-0003,092,Welfare,0.0116,0.2627,8.2
+TW-0003,054,Mathematics and statistics,0.0113,0.265,7.3
+TW-0003,032,Journalism and information,0.0108,0.2672,35.5
+TW-0003,021,Arts,0.0088,0.2102,37.6
+TW-0003,009,Other or unknown,0.0011,0.2572,25.6
+TW-0003,101,Personal services,0.0003,0.2651,24.1
+TW-0004,011,Education,0.2461,0.187,32.8
+TW-0004,023,Languages,0.1496,0.3027,18.3
+TW-0004,031,Social and behavioural sciences,0.1053,0.2386,26.1
+TW-0004,071,Engineering,0.0944,0.2356,23.7
+TW-0004,021,Arts,0.0897,0.2374,31.6
+TW-0004,053,Physical sciences,0.0892,0.2432,23.8
+TW-0004,051,Biological sciences,0.0469,0.2285,29.6
+TW-0004,054,Mathematics and statistics,0.0375,0.265,7.3
+TW-0004,101,Personal services,0.0323,0.1817,33.6
+TW-0004,022,Humanities,0.0302,0.2637,24.1
+TW-0004,041,Business and administration,0.0287,0.257,12.7
+TW-0004,061,ICT,0.0266,0.2812,4.9
+TW-0004,032,Journalism and information,0.0235,0.3087,17.6
+TW-0005,071,Engineering,0.3654,0.2188,26.8
+TW-0005,091,Health,0.0955,0.1464,40.5
+TW-0005,073,Architecture and construction,0.0891,0.204,7.8
+TW-0005,031,Social and behavioural sciences,0.0714,0.2685,14.7
+TW-0005,041,Business and administration,0.0594,0.2525,12.4
+TW-0005,053,Physical sciences,0.0523,0.2445,23.4
+TW-0005,023,Languages,0.0515,0.296,19.6
+TW-0005,061,ICT,0.0459,0.2812,4.9
+TW-0005,054,Mathematics and statistics,0.0398,0.281,5.6
+TW-0005,051,Biological sciences,0.032,0.2285,29.6
+TW-0005,042,Law,0.0278,0.198,17.9
+TW-0005,022,Humanities,0.0169,0.2637,24.1
+TW-0005,072,Manufacturing and processing,0.0169,0.2098,16.3
+TW-0005,104,Transport services,0.0154,0.1729,28.1
+TW-0005,021,Arts,0.0143,0.241,29.3
+TW-0005,009,Other or unknown,0.0064,0.2572,25.6
+TW-0006,071,Engineering,0.1987,0.2226,26.2
+TW-0006,081,Agriculture,0.1324,0.1913,34.5
+TW-0006,041,Business and administration,0.1113,0.2711,11.9
+TW-0006,023,Languages,0.0998,0.2985,19.1
+TW-0006,051,Biological sciences,0.0797,0.2285,29.6
+TW-0006,053,Physical sciences,0.0581,0.2518,22.9
+TW-0006,073,Architecture and construction,0.0518,0.2015,8.3
+TW-0006,022,Humanities,0.0432,0.2637,24.1
+TW-0006,054,Mathematics and statistics,0.0374,0.265,7.3
+TW-0006,084,Veterinary,0.0336,0.1467,66.0
+TW-0006,061,ICT,0.0307,0.2812,4.9
+TW-0006,082,Forestry,0.0298,0.1266,34.9
+TW-0006,072,Manufacturing and processing,0.0274,0.2051,48.2
+TW-0006,052,Environment,0.023,0.2518,16.2
+TW-0006,031,Social and behavioural sciences,0.0221,0.285,4.1
+TW-0006,042,Law,0.0211,0.198,17.9
+TW-0007,071,Engineering,0.4067,0.2274,22.9
+TW-0007,091,Health,0.1978,0.1359,42.4
+TW-0007,061,ICT,0.0888,0.2812,4.9
+TW-0007,053,Physical sciences,0.0564,0.2532,22.0
+TW-0007,041,Business and administration,0.0521,0.2686,11.2
+TW-0007,051,Biological sciences,0.0415,0.2285,29.6
+TW-0007,073,Architecture and construction,0.0356,0.2001,8.5
+TW-0007,023,Languages,0.0271,0.3168,15.5
+TW-0007,022,Humanities,0.0207,0.2637,24.1
+TW-0007,054,Mathematics and statistics,0.0207,0.265,7.3
+TW-0007,032,Journalism and information,0.0191,0.3087,17.6
+TW-0007,104,Transport services,0.0191,0.1729,28.1
+TW-0007,009,Other or unknown,0.0144,0.2572,25.6
+TW-0008,071,Engineering,0.3099,0.2304,25.0
+TW-0008,061,ICT,0.1474,0.2812,4.9
+TW-0008,053,Physical sciences,0.1446,0.2311,22.7
+TW-0008,041,Business and administration,0.1088,0.2707,10.9
+TW-0008,023,Languages,0.0888,0.3058,17.7
+TW-0008,031,Social and behavioural sciences,0.064,0.2714,11.1
+TW-0008,073,Architecture and construction,0.0558,0.2001,8.5
+TW-0008,054,Mathematics and statistics,0.0441,0.265,7.3
+TW-0008,051,Biological sciences,0.0241,0.2285,29.6
+TW-0008,022,Humanities,0.0124,0.2637,24.1
+TW-0009,071,Engineering,0.3118,0.2277,25.5
+TW-0009,041,Business and administration,0.172,0.2642,11.8
+TW-0009,053,Physical sciences,0.1183,0.2428,23.6
+TW-0009,061,ICT,0.1048,0.2971,15.5
+TW-0009,023,Languages,0.0806,0.299,19.0
+TW-0009,021,Arts,0.0735,0.2102,37.6
+TW-0009,051,Biological sciences,0.0654,0.2285,29.6
+TW-0009,054,Mathematics and statistics,0.0385,0.265,7.3
+TW-0009,031,Social and behavioural sciences,0.0233,0.243,25.9
+TW-0009,009,Other or unknown,0.0116,0.2572,25.6
+TW-0012,071,Engineering,0.3604,0.2234,24.8
+TW-0012,104,Transport services,0.2613,0.1729,28.1
+TW-0012,061,ICT,0.0778,0.2812,4.9
+TW-0012,072,Manufacturing and processing,0.0758,0.2051,48.2
+TW-0012,083,Fisheries,0.0738,0.1662,46.2
+TW-0012,051,Biological sciences,0.0472,0.2285,29.6
+TW-0012,041,Business and administration,0.0445,0.257,12.7
+TW-0012,021,Arts,0.0199,0.241,29.3
+TW-0012,053,Physical sciences,0.0199,0.2209,19.9
+TW-0012,042,Law,0.0193,0.198,17.9
+TW-0013,031,Social and behavioural sciences,0.1757,0.264,16.1
+TW-0013,071,Engineering,0.1639,0.2313,25.5
+TW-0013,041,Business and administration,0.142,0.2657,11.0
+TW-0013,061,ICT,0.0951,0.2812,4.9
+TW-0013,042,Law,0.0807,0.198,17.9
+TW-0013,053,Physical sciences,0.0801,0.2427,22.1
+TW-0013,022,Humanities,0.0569,0.266,19.5
+TW-0013,023,Languages,0.0569,0.3004,18.7
+TW-0013,092,Welfare,0.0325,0.2627,8.2
+TW-0013,032,Journalism and information,0.0306,0.3087,17.6
+TW-0013,051,Biological sciences,0.025,0.2285,29.6
+TW-0013,054,Mathematics and statistics,0.0238,0.265,7.3
+TW-0013,101,Personal services,0.0188,0.1817,33.6
+TW-0013,011,Education,0.0181,0.1825,34.9
+TW-0014,023,Languages,0.1947,0.2975,19.3
+TW-0014,011,Education,0.1672,0.1906,31.2
+TW-0014,021,Arts,0.1661,0.251,28.0
+TW-0014,071,Engineering,0.1123,0.2326,25.7
+TW-0014,053,Physical sciences,0.0825,0.2508,23.4
+TW-0014,054,Mathematics and statistics,0.079,0.265,7.3
+TW-0014,041,Business and administration,0.0458,0.257,12.7
+TW-0014,061,ICT,0.0458,0.2812,4.9
+TW-0014,051,Biological sciences,0.0401,0.2285,29.6
+TW-0014,101,Personal services,0.0344,0.1817,33.6
+TW-0014,031,Social and behavioural sciences,0.0321,0.243,25.9
+TW-0015,071,Engineering,0.1858,0.2289,23.2
+TW-0015,041,Business and administration,0.1481,0.2591,11.3
+TW-0015,011,Education,0.1346,0.1871,32.8
+TW-0015,053,Physical sciences,0.1104,0.2555,20.9
+TW-0015,023,Languages,0.1059,0.2957,19.6
+TW-0015,031,Social and behavioural sciences,0.1041,0.2322,26.3
+TW-0015,061,ICT,0.0916,0.2812,4.9
+TW-0015,054,Mathematics and statistics,0.0575,0.265,7.3
+TW-0015,021,Arts,0.035,0.241,29.3
+TW-0015,051,Biological sciences,0.0269,0.2285,29.6
+TW-0017,041,Business and administration,0.4986,0.2642,11.7
+TW-0017,042,Law,0.1396,0.198,17.9
+TW-0017,031,Social and behavioural sciences,0.1017,0.276,8.8
+TW-0017,092,Welfare,0.0505,0.2627,8.2
+TW-0017,023,Languages,0.0494,0.3023,18.4
+TW-0017,071,Engineering,0.0482,0.2326,25.7
+TW-0017,061,ICT,0.0327,0.2812,4.9
+TW-0017,054,Mathematics and statistics,0.0304,0.2971,3.9
+TW-0017,101,Personal services,0.0304,0.2651,24.1
+TW-0017,022,Humanities,0.0184,0.2637,24.1
+TW-0018,081,Agriculture,0.1409,0.1911,34.8
+TW-0018,041,Business and administration,0.1361,0.2722,11.7
+TW-0018,011,Education,0.1045,0.1807,36.8
+TW-0018,071,Engineering,0.0819,0.2412,22.1
+TW-0018,023,Languages,0.081,0.3033,18.2
+TW-0018,051,Biological sciences,0.0575,0.2285,29.6
+TW-0018,031,Social and behavioural sciences,0.0494,0.2532,16.1
+TW-0018,061,ICT,0.0479,0.2812,4.9
+TW-0018,082,Forestry,0.047,0.1266,34.9
+TW-0018,053,Physical sciences,0.045,0.2552,21.0
+TW-0018,072,Manufacturing and processing,0.0431,0.2051,48.2
+TW-0018,073,Architecture and construction,0.0393,0.2045,7.7
+TW-0018,021,Arts,0.0335,0.2291,32.5
+TW-0018,084,Veterinary,0.023,0.1467,66.0
+TW-0018,022,Humanities,0.0225,0.2637,24.1
+TW-0018,083,Fisheries,0.0172,0.1662,46.2
+TW-0018,054,Mathematics and statistics,0.0168,0.265,7.3
+TW-0018,101,Personal services,0.0134,0.2651,24.1
+TW-0019,042,Law,0.1632,0.198,17.9
+TW-0019,071,Engineering,0.1577,0.2242,28.0
+TW-0019,061,ICT,0.103,0.2812,4.9
+TW-0019,041,Business and administration,0.093,0.2694,11.1
+TW-0019,053,Physical sciences,0.0893,0.2508,23.4
+TW-0019,101,Personal services,0.0857,0.2296,28.2
+TW-0019,023,Languages,0.0802,0.3168,15.5
+TW-0019,073,Architecture and construction,0.0729,0.2039,7.9
+TW-0019,031,Social and behavioural sciences,0.051,0.285,4.1
+TW-0019,054,Mathematics and statistics,0.0438,0.265,7.3
+TW-0019,021,Arts,0.0319,0.241,29.3
+TW-0019,051,Biological sciences,0.0283,0.2285,29.6
+TW-0020,041,Business and administration,0.1796,0.2611,11.7
+TW-0020,031,Social and behavioural sciences,0.116,0.2486,20.8
+TW-0020,011,Education,0.1119,0.1808,36.6
+TW-0020,061,ICT,0.0984,0.2812,4.9
+TW-0020,023,Languages,0.0913,0.2915,20.4
+TW-0020,071,Engineering,0.0895,0.219,29.4
+TW-0020,021,Arts,0.0677,0.2357,30.7
+TW-0020,053,Physical sciences,0.0506,0.254,21.6
+TW-0020,022,Humanities,0.0465,0.2637,24.1
+TW-0020,052,Environment,0.0318,0.2518,16.2
+TW-0020,054,Mathematics and statistics,0.0277,0.265,7.3
+TW-0020,042,Law,0.0247,0.198,17.9
+TW-0020,051,Biological sciences,0.0236,0.2285,29.6
+TW-0020,101,Personal services,0.0236,0.2651,24.1
+TW-0020,092,Welfare,0.0171,0.2627,8.2
+TW-0021,041,Business and administration,0.1902,0.2653,11.6
+TW-0021,011,Education,0.1332,0.1825,34.9
+TW-0021,031,Social and behavioural sciences,0.1253,0.2606,16.8
+TW-0021,061,ICT,0.1253,0.2821,5.1
+TW-0021,071,Engineering,0.1157,0.2167,30.1
+TW-0021,023,Languages,0.0859,0.3001,18.8
+TW-0021,101,Personal services,0.0631,0.2651,24.1
+TW-0021,092,Welfare,0.0535,0.2627,8.2
+TW-0021,053,Physical sciences,0.0438,0.2279,35.8
+TW-0021,073,Architecture and construction,0.0386,0.2001,8.5
+TW-0021,022,Humanities,0.0254,0.2637,24.1
+TW-0022,071,Engineering,0.5564,0.2224,26.5
+TW-0022,061,ICT,0.1247,0.2812,4.9
+TW-0022,073,Architecture and construction,0.1183,0.2043,7.8
+TW-0022,041,Business and administration,0.0847,0.257,12.7
+TW-0022,021,Arts,0.06,0.241,29.3
+TW-0022,023,Languages,0.052,0.3168,15.5
+TW-0022,009,Other or unknown,0.004,0.2572,25.6
+TW-0023,071,Engineering,0.483,0.2254,24.4
+TW-0023,021,Arts,0.1649,0.2638,25.3
+TW-0023,041,Business and administration,0.1495,0.2608,11.7
+TW-0023,061,ICT,0.0976,0.2812,4.9
+TW-0023,073,Architecture and construction,0.0587,0.2044,7.8
+TW-0023,023,Languages,0.0432,0.3168,15.5
+TW-0023,009,Other or unknown,0.0031,0.2572,25.6
+TW-0024,071,Engineering,0.2016,0.2275,23.3
+TW-0024,081,Agriculture,0.1832,0.1918,33.9
+TW-0024,041,Business and administration,0.0918,0.2595,12.4
+TW-0024,101,Personal services,0.0852,0.2394,26.3
+TW-0024,092,Welfare,0.0703,0.2364,20.7
+TW-0024,072,Manufacturing and processing,0.0662,0.2051,48.2
+TW-0024,082,Forestry,0.06,0.1266,34.9
+TW-0024,073,Architecture and construction,0.0487,0.2001,8.5
+TW-0024,083,Fisheries,0.038,0.1662,46.2
+TW-0024,084,Veterinary,0.0344,0.1467,66.0
+TW-0024,061,ICT,0.0328,0.2812,4.9
+TW-0024,052,Environment,0.0226,0.2518,16.2
+TW-0024,021,Arts,0.0221,0.241,29.3
+TW-0024,051,Biological sciences,0.0221,0.2285,29.6
+TW-0024,023,Languages,0.021,0.3168,15.5
+TW-0025,071,Engineering,0.6483,0.2191,26.6
+TW-0025,061,ICT,0.0968,0.2812,4.9
+TW-0025,021,Arts,0.0934,0.2692,24.4
+TW-0025,073,Architecture and construction,0.0779,0.2029,8.0
+TW-0025,041,Business and administration,0.0361,0.257,12.7
+TW-0025,023,Languages,0.0252,0.3168,15.5
+TW-0025,022,Humanities,0.0223,0.2637,24.1
+TW-0028,021,Arts,1.0,0.2413,30.7
+TW-0029,021,Arts,0.8993,0.2435,29.9
+TW-0029,032,Journalism and information,0.1007,0.3087,17.6
+TW-0030,011,Education,0.2529,0.1761,39.8
+TW-0030,061,ICT,0.1852,0.2821,5.1
+TW-0030,101,Personal services,0.1197,0.2223,29.0
+TW-0030,021,Arts,0.0812,0.2559,27.3
+TW-0030,023,Languages,0.076,0.2997,18.9
+TW-0030,053,Physical sciences,0.0728,0.2064,38.2
+TW-0030,092,Welfare,0.0447,0.2251,20.0
+TW-0030,054,Mathematics and statistics,0.0427,0.265,7.3
+TW-0030,051,Biological sciences,0.0416,0.2285,29.6
+TW-0030,031,Social and behavioural sciences,0.0385,0.243,25.9
+TW-0030,041,Business and administration,0.0291,0.257,12.7
+TW-0030,072,Manufacturing and processing,0.0156,0.2051,48.2
+TW-0031,071,Engineering,0.4182,0.2238,26.1
+TW-0031,081,Agriculture,0.1608,0.1907,35.3
+TW-0031,073,Architecture and construction,0.0833,0.2001,8.5
+TW-0031,031,Social and behavioural sciences,0.0814,0.285,4.1
+TW-0031,072,Manufacturing and processing,0.0747,0.2051,48.2
+TW-0031,101,Personal services,0.0596,0.2651,24.1
+TW-0031,061,ICT,0.0445,0.2812,4.9
+TW-0031,023,Languages,0.0397,0.3168,15.5
+TW-0031,082,Forestry,0.0378,0.1266,34.9
+TW-0032,071,Engineering,0.5432,0.2241,26.2
+TW-0032,041,Business and administration,0.1314,0.2641,11.8
+TW-0032,061,ICT,0.0934,0.2812,4.9
+TW-0032,021,Arts,0.0773,0.241,29.3
+TW-0032,073,Architecture and construction,0.0677,0.2036,7.9
+TW-0032,023,Languages,0.047,0.2812,22.4
+TW-0032,101,Personal services,0.0399,0.2651,24.1
+TW-0033,071,Engineering,0.6562,0.231,24.2
+TW-0033,041,Business and administration,0.0912,0.2724,10.6
+TW-0033,061,ICT,0.0859,0.2812,4.9
+TW-0033,021,Arts,0.0516,0.3087,17.6
+TW-0033,023,Languages,0.037,0.3168,15.5
+TW-0033,051,Biological sciences,0.037,0.2285,29.6
+TW-0033,081,Agriculture,0.0247,0.1918,33.9
+TW-0033,073,Architecture and construction,0.0163,0.2105,6.6
+TW-0036,011,Education,0.2278,0.1802,37.0
+TW-0036,071,Engineering,0.1525,0.2,27.9
+TW-0036,023,Languages,0.125,0.2987,19.1
+TW-0036,021,Arts,0.1218,0.2209,34.7
+TW-0036,041,Business and administration,0.0943,0.257,12.7
+TW-0036,061,ICT,0.0922,0.2812,4.9
+TW-0036,031,Social and behavioural sciences,0.0784,0.232,26.3
+TW-0036,051,Biological sciences,0.0424,0.2285,29.6
+TW-0036,052,Environment,0.0339,0.2518,16.2
+TW-0036,054,Mathematics and statistics,0.0318,0.265,7.3
+TW-0037,011,Education,0.3568,0.1819,35.9
+TW-0037,021,Arts,0.2666,0.2364,30.5
+TW-0037,023,Languages,0.1525,0.2939,20.0
+TW-0037,031,Social and behavioural sciences,0.1141,0.235,26.2
+TW-0037,053,Physical sciences,0.057,0.2064,38.2
+TW-0037,061,ICT,0.0531,0.2812,4.9
+TW-0039,011,Education,0.3908,0.179,37.2
+TW-0039,021,Arts,0.1725,0.2326,31.5
+TW-0039,061,ICT,0.1186,0.2812,4.9
+TW-0039,023,Languages,0.1173,0.3029,18.2
+TW-0039,031,Social and behavioural sciences,0.1146,0.2335,26.2
+TW-0039,041,Business and administration,0.0863,0.257,12.7
+TW-0042,101,Personal services,0.2899,0.2523,25.2
+TW-0042,071,Engineering,0.2347,0.2326,25.7
+TW-0042,061,ICT,0.1262,0.2812,4.9
+TW-0042,072,Manufacturing and processing,0.1045,0.2051,48.2
+TW-0042,104,Transport services,0.0789,0.1729,28.1
+TW-0042,041,Business and administration,0.071,0.257,12.7
+TW-0042,023,Languages,0.0473,0.3168,15.5
+TW-0042,083,Fisheries,0.0473,0.1662,46.2
+TW-0043,071,Engineering,0.6335,0.223,23.6
+TW-0043,041,Business and administration,0.1517,0.257,12.7
+TW-0043,061,ICT,0.1419,0.2812,4.9
+TW-0043,023,Languages,0.0331,0.3168,15.5
+TW-0043,022,Humanities,0.0233,0.2637,24.1
+TW-0043,073,Architecture and construction,0.0165,0.2105,6.6
+TW-0044,101,Personal services,0.6077,0.2215,29.1
+TW-0044,011,Education,0.3923,0.1935,29.8
+TW-0046,091,Health,0.5433,0.1216,32.2
+TW-0046,092,Welfare,0.1614,0.1826,39.7
+TW-0046,041,Business and administration,0.1079,0.257,12.7
+TW-0046,061,ICT,0.0669,0.2812,4.9
+TW-0046,101,Personal services,0.0669,0.2121,30.1
+TW-0046,031,Social and behavioural sciences,0.0346,0.2254,26.5
+TW-0046,011,Education,0.0189,0.1984,27.5
+TW-0047,101,Personal services,0.7361,0.2228,27.7
+TW-0047,104,Transport services,0.1132,0.1729,28.1
+TW-0047,023,Languages,0.0799,0.3168,15.5
+TW-0047,041,Business and administration,0.0708,0.257,12.7
+TW-0048,101,Personal services,0.1611,0.2651,24.1
+TW-0048,041,Business and administration,0.1554,0.257,12.7
+TW-0048,071,Engineering,0.1277,0.2285,22.9
+TW-0048,092,Welfare,0.1151,0.22,21.7
+TW-0048,073,Architecture and construction,0.1059,0.2066,7.4
+TW-0048,023,Languages,0.0863,0.3026,18.3
+TW-0048,031,Social and behavioural sciences,0.0656,0.2944,13.4
+TW-0048,061,ICT,0.0644,0.2812,4.9
+TW-0048,042,Law,0.0437,0.198,17.9
+TW-0048,072,Manufacturing and processing,0.0391,0.2051,48.2
+TW-0048,091,Health,0.0357,0.1201,31.7
+TW-0049,101,Personal services,0.4815,0.1965,31.9
+TW-0049,011,Education,0.2907,0.1984,27.5
+TW-0049,021,Arts,0.1481,0.273,24.9
+TW-0049,041,Business and administration,0.0796,0.257,12.7
+TW-0050,041,Business and administration,0.378,0.2735,11.5
+TW-0050,101,Personal services,0.1292,0.2029,41.9
+TW-0050,023,Languages,0.1186,0.3115,16.6
+TW-0050,021,Arts,0.1066,0.2499,27.7
+TW-0050,061,ICT,0.0761,0.2812,4.9
+TW-0050,071,Engineering,0.0668,0.2301,24.0
+TW-0050,091,Health,0.0624,0.1201,31.7
+TW-0050,092,Welfare,0.0538,0.1472,44.6
+TW-0050,054,Mathematics and statistics,0.0086,0.2971,3.9
+TW-0051,041,Business and administration,0.6265,0.2718,11.6
+TW-0051,021,Arts,0.1595,0.2644,25.2
+TW-0051,061,ICT,0.1305,0.2812,4.9
+TW-0051,023,Languages,0.0834,0.3168,15.5
+TW-0052,041,Business and administration,0.3319,0.2667,12.2
+TW-0052,011,Education,0.1559,0.1792,37.6
+TW-0052,023,Languages,0.1157,0.3093,17.0
+TW-0052,061,ICT,0.095,0.2827,5.3
+TW-0052,071,Engineering,0.0676,0.2326,25.7
+TW-0052,053,Physical sciences,0.0658,0.2547,21.3
+TW-0052,022,Humanities,0.0451,0.2637,24.1
+TW-0052,021,Arts,0.039,0.2687,25.7
+TW-0052,101,Personal services,0.0317,0.2651,24.1
+TW-0052,031,Social and behavioural sciences,0.0219,0.243,25.9
+TW-0052,054,Mathematics and statistics,0.0183,0.265,7.3
+TW-0052,009,Other or unknown,0.0122,0.2572,25.6
+TW-0053,071,Engineering,0.4311,0.2314,23.9
+TW-0053,041,Business and administration,0.2181,0.2715,11.1
+TW-0053,061,ICT,0.0829,0.2812,4.9
+TW-0053,023,Languages,0.0645,0.3168,15.5
+TW-0053,073,Architecture and construction,0.0584,0.2001,8.5
+TW-0053,104,Transport services,0.0464,0.1729,28.1
+TW-0053,101,Personal services,0.0316,0.2651,24.1
+TW-0053,083,Fisheries,0.0235,0.1662,46.2
+TW-0053,072,Manufacturing and processing,0.0233,0.2051,48.2
+TW-0053,021,Arts,0.015,0.241,29.3
+TW-0053,051,Biological sciences,0.0053,0.2285,29.6
+TW-1001,041,Business and administration,0.2334,0.2691,12.1
+TW-1001,071,Engineering,0.1055,0.2129,25.7
+TW-1001,031,Social and behavioural sciences,0.101,0.2763,13.2
+TW-1001,023,Languages,0.0896,0.3059,17.7
+TW-1001,061,ICT,0.0651,0.2812,4.9
+TW-1001,092,Welfare,0.051,0.2315,18.0
+TW-1001,042,Law,0.0493,0.198,17.9
+TW-1001,021,Arts,0.0458,0.2315,31.8
+TW-1001,054,Mathematics and statistics,0.0424,0.2866,5.0
+TW-1001,081,Agriculture,0.0421,0.1918,33.9
+TW-1001,053,Physical sciences,0.0407,0.2458,26.1
+TW-1001,072,Manufacturing and processing,0.0293,0.2051,48.2
+TW-1001,051,Biological sciences,0.0262,0.2285,29.6
+TW-1001,022,Humanities,0.0245,0.2651,21.3
+TW-1001,101,Personal services,0.0234,0.2115,28.7
+TW-1001,073,Architecture and construction,0.0224,0.2105,6.6
+TW-1001,052,Environment,0.0083,0.2518,16.2
+TW-1002,023,Languages,0.1304,0.3094,17.0
+TW-1002,041,Business and administration,0.1237,0.2649,11.8
+TW-1002,021,Arts,0.0953,0.2379,30.1
+TW-1002,061,ICT,0.0786,0.2819,5.0
+TW-1002,101,Personal services,0.0736,0.2039,30.4
+TW-1002,031,Social and behavioural sciences,0.0686,0.2521,17.4
+TW-1002,091,Health,0.0673,0.1295,38.1
+TW-1002,022,Humanities,0.0573,0.2657,19.9
+TW-1002,032,Journalism and information,0.0562,0.3007,21.1
+TW-1002,042,Law,0.0556,0.198,17.9
+TW-1002,053,Physical sciences,0.0452,0.2453,26.4
+TW-1002,054,Mathematics and statistics,0.0374,0.282,5.5
+TW-1002,092,Welfare,0.0332,0.2091,28.8
+TW-1002,051,Biological sciences,0.0326,0.2285,29.6
+TW-1002,071,Engineering,0.0188,0.2326,25.7
+TW-1002,072,Manufacturing and processing,0.0113,0.2051,48.2
+TW-1002,073,Architecture and construction,0.0086,0.2105,6.6
+TW-1002,011,Education,0.0063,0.1825,34.9
+TW-1003,041,Business and administration,0.2912,0.2659,11.8
+TW-1003,023,Languages,0.2313,0.3073,17.4
+TW-1003,031,Social and behavioural sciences,0.1584,0.2701,14.1
+TW-1003,042,Law,0.0915,0.198,17.9
+TW-1003,061,ICT,0.0774,0.2812,4.9
+TW-1003,092,Welfare,0.0394,0.2627,8.2
+TW-1003,053,Physical sciences,0.0346,0.2457,26.2
+TW-1003,022,Humanities,0.0312,0.2653,20.8
+TW-1003,021,Arts,0.0186,0.2102,37.6
+TW-1003,051,Biological sciences,0.0171,0.2285,29.6
+TW-1003,054,Mathematics and statistics,0.0093,0.265,7.3
+TW-1004,071,Engineering,0.309,0.2235,24.2
+TW-1004,041,Business and administration,0.1932,0.267,12.0
+TW-1004,073,Architecture and construction,0.085,0.2046,7.7
+TW-1004,061,ICT,0.0823,0.282,5.2
+TW-1004,053,Physical sciences,0.0651,0.2504,23.6
+TW-1004,023,Languages,0.0637,0.2985,19.1
+TW-1004,021,Arts,0.0548,0.2763,23.2
+TW-1004,031,Social and behavioural sciences,0.0408,0.2254,26.5
+TW-1004,042,Law,0.0312,0.198,17.9
+TW-1004,051,Biological sciences,0.0275,0.2285,29.6
+TW-1004,054,Mathematics and statistics,0.0275,0.265,7.3
+TW-1004,011,Education,0.0166,0.1825,34.9
+TW-1004,022,Humanities,0.0033,0.2637,24.1
+TW-1005,041,Business and administration,0.2265,0.2646,11.4
+TW-1005,023,Languages,0.1795,0.3124,16.4
+TW-1005,071,Engineering,0.1318,0.2205,26.5
+TW-1005,061,ICT,0.1093,0.2812,4.9
+TW-1005,031,Social and behavioural sciences,0.0706,0.2878,6.9
+TW-1005,032,Journalism and information,0.0583,0.294,23.9
+TW-1005,054,Mathematics and statistics,0.0445,0.2879,4.8
+TW-1005,053,Physical sciences,0.0414,0.2395,27.6
+TW-1005,073,Architecture and construction,0.0381,0.2033,8.0
+TW-1005,011,Education,0.0283,0.1825,34.9
+TW-1005,022,Humanities,0.0254,0.2637,24.1
+TW-1005,104,Transport services,0.0245,0.1729,28.1
+TW-1005,101,Personal services,0.0218,0.2651,24.1
+TW-1006,041,Business and administration,0.2161,0.2695,12.0
+TW-1006,023,Languages,0.1113,0.3094,17.0
+TW-1006,032,Journalism and information,0.0823,0.3087,17.6
+TW-1006,021,Arts,0.0813,0.2333,31.8
+TW-1006,071,Engineering,0.0687,0.2223,26.7
+TW-1006,042,Law,0.0676,0.198,17.9
+TW-1006,031,Social and behavioural sciences,0.0652,0.2588,17.8
+TW-1006,101,Personal services,0.0611,0.225,34.3
+TW-1006,061,ICT,0.0579,0.2812,4.9
+TW-1006,053,Physical sciences,0.03,0.2374,21.5
+TW-1006,073,Architecture and construction,0.0295,0.2105,6.6
+TW-1006,011,Education,0.0287,0.1934,29.8
+TW-1006,092,Welfare,0.0271,0.2627,8.2
+TW-1006,051,Biological sciences,0.0193,0.2285,29.6
+TW-1006,081,Agriculture,0.0182,0.1902,35.9
+TW-1006,022,Humanities,0.0169,0.2653,20.8
+TW-1006,054,Mathematics and statistics,0.0102,0.265,7.3
+TW-1006,082,Forestry,0.0086,0.1266,34.9
+TW-1007,071,Engineering,0.3597,0.221,26.0
+TW-1007,041,Business and administration,0.3324,0.2739,11.6
+TW-1007,073,Architecture and construction,0.0833,0.2058,7.5
+TW-1007,061,ICT,0.0739,0.2812,4.9
+TW-1007,031,Social and behavioural sciences,0.039,0.285,4.1
+TW-1007,054,Mathematics and statistics,0.0344,0.2821,5.5
+TW-1007,023,Languages,0.0344,0.3048,17.9
+TW-1007,104,Transport services,0.0262,0.1729,28.1
+TW-1007,021,Arts,0.009,0.241,29.3
+TW-1007,009,Other or unknown,0.0044,0.2572,25.6
+TW-1007,052,Environment,0.0034,0.2518,16.2
+TW-1008,041,Business and administration,0.2624,0.2617,11.5
+TW-1008,023,Languages,0.1716,0.3065,17.5
+TW-1008,061,ICT,0.0865,0.2812,4.9
+TW-1008,101,Personal services,0.0642,0.2651,24.1
+TW-1008,092,Welfare,0.0585,0.2627,8.2
+TW-1008,054,Mathematics and statistics,0.0568,0.265,7.3
+TW-1008,042,Law,0.0546,0.198,17.9
+TW-1008,091,Health,0.0515,0.2487,28.0
+TW-1008,071,Engineering,0.0511,0.2326,25.7
+TW-1008,051,Biological sciences,0.0415,0.2285,29.6
+TW-1008,053,Physical sciences,0.0367,0.2279,35.8
+TW-1008,032,Journalism and information,0.0301,0.3087,17.6
+TW-1008,052,Environment,0.0218,0.2518,16.2
+TW-1008,011,Education,0.0127,0.1825,34.9
+TW-1009,091,Health,0.4254,0.1296,41.5
+TW-1009,071,Engineering,0.2393,0.2285,26.6
+TW-1009,061,ICT,0.1604,0.2812,4.9
+TW-1009,041,Business and administration,0.0746,0.257,12.7
+TW-1009,051,Biological sciences,0.0678,0.2285,29.6
+TW-1009,021,Arts,0.0326,0.241,29.3
+TW-1010,071,Engineering,0.3883,0.2264,25.1
+TW-1010,061,ICT,0.257,0.2812,4.9
+TW-1010,041,Business and administration,0.2456,0.257,12.7
+TW-1010,023,Languages,0.0438,0.2998,18.8
+TW-1010,031,Social and behavioural sciences,0.0266,0.243,25.9
+TW-1010,021,Arts,0.0178,0.241,29.3
+TW-1010,022,Humanities,0.0165,0.2637,24.1
+TW-1010,052,Environment,0.0044,0.2518,16.2
+TW-1011,071,Engineering,0.3612,0.2256,19.5
+TW-1011,041,Business and administration,0.2052,0.2623,12.0
+TW-1011,061,ICT,0.163,0.2812,4.9
+TW-1011,073,Architecture and construction,0.1167,0.2072,7.3
+TW-1011,101,Personal services,0.0936,0.2296,27.1
+TW-1011,023,Languages,0.0453,0.3168,15.5
+TW-1011,021,Arts,0.0151,0.241,29.3
+TW-1012,021,Arts,0.2202,0.2682,24.6
+TW-1012,091,Health,0.214,0.1196,39.4
+TW-1012,101,Personal services,0.1728,0.222,26.2
+TW-1012,071,Engineering,0.1265,0.23,23.3
+TW-1012,041,Business and administration,0.1235,0.2636,10.9
+TW-1012,023,Languages,0.0473,0.3168,15.5
+TW-1012,051,Biological sciences,0.0319,0.2285,29.6
+TW-1012,061,ICT,0.0309,0.2812,4.9
+TW-1012,032,Journalism and information,0.0175,0.3087,17.6
+TW-1012,103,Security services,0.0154,0.1363,55.3
+TW-1014,091,Health,0.2442,0.1278,41.8
+TW-1014,041,Business and administration,0.2032,0.2621,11.8
+TW-1014,071,Engineering,0.1705,0.2224,26.5
+TW-1014,061,ICT,0.1123,0.2812,4.9
+TW-1014,101,Personal services,0.0872,0.236,26.4
+TW-1014,021,Arts,0.0646,0.2666,24.9
+TW-1014,023,Languages,0.0398,0.3168,15.5
+TW-1014,051,Biological sciences,0.0398,0.2285,29.6
+TW-1014,032,Journalism and information,0.0203,0.3087,17.6
+TW-1014,073,Architecture and construction,0.018,0.2001,8.5
+TW-1015,041,Business and administration,0.2568,0.2739,12.5
+TW-1015,021,Arts,0.2414,0.3087,17.6
+TW-1015,032,Journalism and information,0.1763,0.3087,17.6
+TW-1015,023,Languages,0.0805,0.3108,16.7
+TW-1015,061,ICT,0.0752,0.2812,4.9
+TW-1015,031,Social and behavioural sciences,0.0721,0.2607,16.7
+TW-1015,101,Personal services,0.0563,0.2651,24.1
+TW-1015,042,Law,0.0413,0.198,17.9
+TW-1016,041,Business and administration,0.3551,0.2666,11.6
+TW-1016,021,Arts,0.1073,0.2821,22.2
+TW-1016,023,Languages,0.1038,0.3048,17.9
+TW-1016,061,ICT,0.0924,0.2812,4.9
+TW-1016,032,Journalism and information,0.0723,0.3087,17.6
+TW-1016,101,Personal services,0.0598,0.241,26.2
+TW-1016,031,Social and behavioural sciences,0.057,0.247,23.6
+TW-1016,071,Engineering,0.053,0.2299,23.9
+TW-1016,042,Law,0.0331,0.198,17.9
+TW-1016,073,Architecture and construction,0.0253,0.2105,6.6
+TW-1016,051,Biological sciences,0.0244,0.2285,29.6
+TW-1016,054,Mathematics and statistics,0.0166,0.2971,3.9
+TW-1017,041,Business and administration,0.328,0.2737,11.5
+TW-1017,021,Arts,0.2584,0.2586,26.4
+TW-1017,023,Languages,0.0967,0.3146,16.0
+TW-1017,101,Personal services,0.0946,0.2333,26.8
+TW-1017,092,Welfare,0.0817,0.2393,19.3
+TW-1017,061,ICT,0.0757,0.2812,4.9
+TW-1017,051,Biological sciences,0.0525,0.2285,29.6
+TW-1017,073,Architecture and construction,0.0125,0.2105,6.6
+TW-1018,041,Business and administration,0.2799,0.2666,11.0
+TW-1018,071,Engineering,0.1231,0.2178,22.8
+TW-1018,092,Welfare,0.1151,0.2029,31.6
+TW-1018,021,Arts,0.1059,0.2811,22.4
+TW-1018,073,Architecture and construction,0.104,0.2068,7.3
+TW-1018,061,ICT,0.0906,0.2899,10.6
+TW-1018,101,Personal services,0.0639,0.2651,24.1
+TW-1018,032,Journalism and information,0.052,0.3087,17.6
+TW-1018,023,Languages,0.0317,0.3168,15.5
+TW-1018,053,Physical sciences,0.0191,0.2279,35.8
+TW-1018,104,Transport services,0.0145,0.1729,28.1
+TW-1019,091,Health,0.7314,0.1465,41.9
+TW-1019,051,Biological sciences,0.0656,0.2285,29.6
+TW-1019,053,Physical sciences,0.0551,0.2279,35.8
+TW-1019,031,Social and behavioural sciences,0.0542,0.2254,26.5
+TW-1019,092,Welfare,0.0472,0.2627,8.2
+TW-1019,041,Business and administration,0.0464,0.257,12.7
+TW-1020,022,Humanities,0.1709,0.2637,24.1
+TW-1020,041,Business and administration,0.1488,0.2747,11.7
+TW-1020,021,Arts,0.1151,0.2623,26.0
+TW-1020,031,Social and behavioural sciences,0.1081,0.2657,20.4
+TW-1020,071,Engineering,0.0907,0.2326,25.7
+TW-1020,101,Personal services,0.0686,0.2397,27.0
+TW-1020,061,ICT,0.0651,0.2859,6.6
+TW-1020,023,Languages,0.0523,0.2939,20.0
+TW-1020,011,Education,0.0488,0.1593,50.2
+TW-1020,032,Journalism and information,0.0477,0.3087,17.6
+TW-1020,051,Biological sciences,0.0419,0.2285,29.6
+TW-1020,073,Architecture and construction,0.0419,0.2105,6.6
+TW-1021,041,Business and administration,0.3478,0.2647,12.1
+TW-1021,023,Languages,0.1544,0.3108,16.7
+TW-1021,101,Personal services,0.1183,0.2651,24.1
+TW-1021,061,ICT,0.0996,0.2812,4.9
+TW-1021,042,Law,0.0837,0.198,17.9
+TW-1021,022,Humanities,0.0534,0.2652,21.0
+TW-1021,032,Journalism and information,0.0462,0.3087,17.6
+TW-1021,031,Social and behavioural sciences,0.039,0.285,4.1
+TW-1021,054,Mathematics and statistics,0.0317,0.265,7.3
+TW-1021,021,Arts,0.026,0.2102,37.6
+TW-1022,071,Engineering,0.4092,0.2274,26.5
+TW-1022,061,ICT,0.2086,0.2812,4.9
+TW-1022,021,Arts,0.2005,0.2723,23.9
+TW-1022,041,Business and administration,0.1373,0.257,12.7
+TW-1022,023,Languages,0.0444,0.3168,15.5
+TW-1023,071,Engineering,0.2827,0.2344,24.5
+TW-1023,041,Business and administration,0.2285,0.2608,12.1
+TW-1023,061,ICT,0.1438,0.2812,4.9
+TW-1023,021,Arts,0.1102,0.2702,25.0
+TW-1023,101,Personal services,0.0749,0.2345,26.7
+TW-1023,023,Languages,0.0612,0.3168,15.5
+TW-1023,092,Welfare,0.049,0.1808,39.9
+TW-1023,032,Journalism and information,0.0336,0.3087,17.6
+TW-1023,051,Biological sciences,0.0161,0.2285,29.6
+TW-1024,071,Engineering,0.3411,0.2293,24.0
+TW-1024,101,Personal services,0.2115,0.2285,25.9
+TW-1024,041,Business and administration,0.1554,0.2719,12.4
+TW-1024,021,Arts,0.1373,0.2887,21.1
+TW-1024,061,ICT,0.136,0.2812,4.9
+TW-1024,092,Welfare,0.0187,0.1911,38.5
+TW-1025,101,Personal services,0.2736,0.1918,42.7
+TW-1025,092,Welfare,0.1779,0.2344,19.5
+TW-1025,091,Health,0.1508,0.2247,31.3
+TW-1025,051,Biological sciences,0.0722,0.2285,29.6
+TW-1025,061,ICT,0.0713,0.304,20.0
+TW-1025,071,Engineering,0.0619,0.1989,23.6
+TW-1025,072,Manufacturing and processing,0.0528,0.2051,48.2
+TW-1025,041,Business and administration,0.0497,0.257,12.7
+TW-1025,102,Hygiene and occupational health,0.0348,0.1907,28.3
+TW-1025,023,Languages,0.0199,0.3168,15.5
+TW-1025,073,Architecture and construction,0.0194,0.2001,8.5
+TW-1025,052,Environment,0.0158,0.2518,16.2
+TW-1026,041,Business and administration,0.3822,0.279,12.9
+TW-1026,021,Arts,0.2968,0.2454,29.0
+TW-1026,101,Personal services,0.125,0.2407,28.5
+TW-1026,092,Welfare,0.0876,0.24,19.0
+TW-1026,061,ICT,0.0666,0.2859,6.6
+TW-1026,071,Engineering,0.0259,0.2326,25.7
+TW-1026,023,Languages,0.016,0.3168,15.5
+TW-1027,091,Health,0.6268,0.1244,36.4
+TW-1027,092,Welfare,0.0751,0.2399,19.1
+TW-1027,061,ICT,0.0645,0.2812,4.9
+TW-1027,041,Business and administration,0.0613,0.257,12.7
+TW-1027,023,Languages,0.0486,0.2874,21.2
+TW-1027,032,Journalism and information,0.0423,0.3087,17.6
+TW-1027,031,Social and behavioural sciences,0.0307,0.2254,26.5
+TW-1027,051,Biological sciences,0.0264,0.2285,29.6
+TW-1027,071,Engineering,0.0243,0.2208,17.7
+TW-1028,091,Health,0.7615,0.1502,42.0
+TW-1028,041,Business and administration,0.0709,0.257,12.7
+TW-1028,051,Biological sciences,0.0591,0.2285,29.6
+TW-1028,092,Welfare,0.044,0.1472,44.6
+TW-1028,071,Engineering,0.0344,0.2208,17.7
+TW-1028,072,Manufacturing and processing,0.0301,0.2051,48.2
+TW-1029,091,Health,0.6078,0.1237,45.7
+TW-1029,051,Biological sciences,0.1263,0.2285,29.6
+TW-1029,092,Welfare,0.0663,0.2627,8.2
+TW-1029,102,Hygiene and occupational health,0.0398,0.1907,28.3
+TW-1029,031,Social and behavioural sciences,0.0349,0.2254,26.5
+TW-1029,041,Business and administration,0.0314,0.257,12.7
+TW-1029,061,ICT,0.0279,0.2812,4.9
+TW-1029,053,Physical sciences,0.0258,0.2064,38.2
+TW-1029,101,Personal services,0.0216,0.2082,28.9
+TW-1029,023,Languages,0.0181,0.3168,15.5
+TW-1030,071,Engineering,0.4157,0.236,24.3
+TW-1030,041,Business and administration,0.2036,0.2707,12.1
+TW-1030,021,Arts,0.1515,0.28,22.5
+TW-1030,061,ICT,0.1354,0.2812,4.9
+TW-1030,101,Personal services,0.0607,0.2651,24.1
+TW-1030,023,Languages,0.0331,0.3168,15.5
+TW-1031,091,Health,0.5277,0.1234,35.3
+TW-1031,092,Welfare,0.087,0.1472,44.6
+TW-1031,101,Personal services,0.0864,0.1749,43.4
+TW-1031,011,Education,0.0661,0.1593,50.2
+TW-1031,102,Hygiene and occupational health,0.0554,0.1907,28.3
+TW-1031,051,Biological sciences,0.0503,0.2285,29.6
+TW-1031,041,Business and administration,0.0492,0.257,12.7
+TW-1031,071,Engineering,0.0475,0.1978,28.9
+TW-1031,061,ICT,0.0237,0.2812,4.9
+TW-1031,023,Languages,0.0068,0.3168,15.5
+TW-1032,071,Engineering,0.3495,0.2287,23.2
+TW-1032,041,Business and administration,0.171,0.2729,12.0
+TW-1032,101,Personal services,0.1624,0.2144,33.9
+TW-1032,061,ICT,0.1183,0.2812,4.9
+TW-1032,092,Welfare,0.1108,0.1811,39.9
+TW-1032,021,Arts,0.0355,0.3087,17.6
+TW-1032,023,Languages,0.0263,0.3168,15.5
+TW-1032,073,Architecture and construction,0.0263,0.2001,8.5
+TW-1033,041,Business and administration,0.1784,0.2626,11.7
+TW-1033,023,Languages,0.088,0.3168,15.5
+TW-1033,021,Arts,0.0864,0.2726,23.8
+TW-1033,101,Personal services,0.0831,0.2295,28.2
+TW-1033,091,Health,0.0807,0.1208,34.4
+TW-1033,104,Transport services,0.0662,0.1729,28.1
+TW-1033,092,Welfare,0.0638,0.2306,18.3
+TW-1033,051,Biological sciences,0.0573,0.2285,29.6
+TW-1033,061,ICT,0.0549,0.2812,4.9
+TW-1033,032,Journalism and information,0.0492,0.3087,17.6
+TW-1033,031,Social and behavioural sciences,0.0347,0.2254,26.5
+TW-1033,102,Hygiene and occupational health,0.0282,0.1907,28.3
+TW-1033,022,Humanities,0.0258,0.2649,21.7
+TW-1033,052,Environment,0.025,0.2518,16.2
+TW-1033,072,Manufacturing and processing,0.0242,0.2051,48.2
+TW-1033,103,Security services,0.0218,0.1363,55.3
+TW-1033,073,Architecture and construction,0.0161,0.2105,6.6
+TW-1033,071,Engineering,0.0129,0.2152,26.9
+TW-1033,081,Agriculture,0.0032,0.1918,33.9
+TW-1034,091,Health,0.3512,0.1233,32.8
+TW-1034,101,Personal services,0.2214,0.1661,48.3
+TW-1034,092,Welfare,0.0844,0.1765,40.5
+TW-1034,071,Engineering,0.0799,0.2036,22.3
+TW-1034,072,Manufacturing and processing,0.0787,0.2051,48.2
+TW-1034,061,ICT,0.0572,0.2812,4.9
+TW-1034,051,Biological sciences,0.0519,0.2285,29.6
+TW-1034,041,Business and administration,0.0333,0.257,12.7
+TW-1034,021,Arts,0.0227,0.241,29.3
+TW-1034,023,Languages,0.0193,0.3168,15.5
+TW-1035,091,Health,0.8434,0.1665,37.9
+TW-1035,051,Biological sciences,0.1137,0.2285,29.6
+TW-1035,102,Hygiene and occupational health,0.0374,0.1907,28.3
+TW-1035,041,Business and administration,0.0056,0.257,12.7
+TW-1036,041,Business and administration,0.3189,0.2729,12.4
+TW-1036,071,Engineering,0.2823,0.2291,23.1
+TW-1036,061,ICT,0.138,0.2983,16.2
+TW-1036,101,Personal services,0.114,0.2082,28.9
+TW-1036,021,Arts,0.0742,0.2806,22.4
+TW-1036,023,Languages,0.0429,0.3168,15.5
+TW-1036,073,Architecture and construction,0.0298,0.2001,8.5
+TW-1037,071,Engineering,0.3061,0.2341,22.9
+TW-1037,101,Personal services,0.2156,0.2124,35.5
+TW-1037,041,Business and administration,0.1925,0.2599,12.4
+TW-1037,073,Architecture and construction,0.0828,0.2045,7.7
+TW-1037,092,Welfare,0.0693,0.1957,37.8
+TW-1037,021,Arts,0.0542,0.2837,21.9
+TW-1037,061,ICT,0.0508,0.2819,5.0
+TW-1037,023,Languages,0.0286,0.3168,15.5
+TW-1038,101,Personal services,0.473,0.1946,39.8
+TW-1038,071,Engineering,0.2209,0.2184,24.2
+TW-1038,041,Business and administration,0.1229,0.257,12.7
+TW-1038,104,Transport services,0.0575,0.1729,28.1
+TW-1038,061,ICT,0.0455,0.2812,4.9
+TW-1038,073,Architecture and construction,0.0426,0.2001,8.5
+TW-1038,021,Arts,0.0376,0.241,29.3
+TW-1039,021,Arts,0.2686,0.2514,28.5
+TW-1039,031,Social and behavioural sciences,0.2085,0.2254,26.5
+TW-1039,032,Journalism and information,0.1272,0.3087,17.6
+TW-1039,092,Welfare,0.1166,0.2627,8.2
+TW-1039,042,Law,0.1025,0.198,17.9
+TW-1039,023,Languages,0.0848,0.3168,15.5
+TW-1039,101,Personal services,0.0495,0.2082,28.9
+TW-1039,022,Humanities,0.0424,0.2675,16.4
+TW-1040,071,Engineering,0.3,0.2399,22.7
+TW-1040,101,Personal services,0.2173,0.1957,44.0
+TW-1040,041,Business and administration,0.163,0.2729,13.3
+TW-1040,021,Arts,0.1506,0.2615,25.7
+TW-1040,073,Architecture and construction,0.0889,0.2001,8.5
+TW-1040,023,Languages,0.0432,0.3168,15.5
+TW-1040,061,ICT,0.037,0.2814,4.9
+TW-1041,071,Engineering,0.7597,0.2198,26.4
+TW-1041,021,Arts,0.1344,0.28,22.5
+TW-1041,041,Business and administration,0.1059,0.257,12.7
+TW-1042,071,Engineering,0.3227,0.2396,22.8
+TW-1042,101,Personal services,0.2413,0.2551,27.0
+TW-1042,023,Languages,0.1221,0.3168,15.5
+TW-1042,061,ICT,0.0872,0.2857,6.0
+TW-1042,073,Architecture and construction,0.0843,0.2055,7.6
+TW-1042,032,Journalism and information,0.0698,0.3087,17.6
+TW-1042,041,Business and administration,0.064,0.257,12.7
+TW-1042,021,Arts,0.0087,0.3087,17.6
+TW-1043,091,Health,0.3457,0.1978,29.4
+TW-1043,092,Welfare,0.208,0.2401,19.0
+TW-1043,101,Personal services,0.1934,0.2401,26.2
+TW-1043,081,Agriculture,0.0645,0.1918,33.9
+TW-1043,071,Engineering,0.0596,0.1989,23.6
+TW-1043,073,Architecture and construction,0.0498,0.2105,6.6
+TW-1043,031,Social and behavioural sciences,0.04,0.243,25.9
+TW-1043,021,Arts,0.0371,0.3087,17.6
+TW-1043,023,Languages,0.002,0.3168,15.5
+TW-1045,041,Business and administration,0.3229,0.2784,12.6
+TW-1045,021,Arts,0.3212,0.2809,22.4
+TW-1045,061,ICT,0.1696,0.285,6.2
+TW-1045,101,Personal services,0.0851,0.2651,24.1
+TW-1045,023,Languages,0.0608,0.3168,15.5
+TW-1045,092,Welfare,0.0405,0.2026,36.9
+TW-1046,021,Arts,0.3772,0.2739,23.6
+TW-1046,041,Business and administration,0.2377,0.2632,11.9
+TW-1046,073,Architecture and construction,0.1489,0.2071,7.3
+TW-1046,061,ICT,0.1203,0.2812,4.9
+TW-1046,101,Personal services,0.0988,0.2651,24.1
+TW-1046,023,Languages,0.0172,0.3168,15.5
+TW-1047,091,Health,0.5971,0.1142,42.7
+TW-1047,011,Education,0.164,0.1593,50.2
+TW-1047,072,Manufacturing and processing,0.0679,0.2051,48.2
+TW-1047,041,Business and administration,0.0484,0.2813,13.5
+TW-1047,092,Welfare,0.0484,0.1472,44.6
+TW-1047,061,ICT,0.0402,0.2812,4.9
+TW-1047,071,Engineering,0.0251,0.1989,23.6
+TW-1047,023,Languages,0.0088,0.3168,15.5
+TW-1048,091,Health,0.2072,0.1256,41.4
+TW-1048,021,Arts,0.1836,0.2718,24.0
+TW-1048,041,Business and administration,0.1654,0.2643,11.3
+TW-1048,092,Welfare,0.1022,0.2181,22.3
+TW-1048,061,ICT,0.0836,0.2812,4.9
+TW-1048,031,Social and behavioural sciences,0.0474,0.2254,26.5
+TW-1048,051,Biological sciences,0.0455,0.2285,29.6
+TW-1048,011,Education,0.039,0.1593,50.2
+TW-1048,042,Law,0.0372,0.198,17.9
+TW-1048,032,Journalism and information,0.0339,0.3087,17.6
+TW-1048,023,Languages,0.0223,0.3168,15.5
+TW-1048,071,Engineering,0.0181,0.2208,17.7
+TW-1048,084,Veterinary,0.0144,0.1467,66.0
+TW-1049,041,Business and administration,0.2253,0.2574,12.7
+TW-1049,023,Languages,0.224,0.3071,17.4
+TW-1049,042,Law,0.1373,0.198,17.9
+TW-1049,101,Personal services,0.116,0.2187,28.0
+TW-1049,021,Arts,0.0627,0.2928,20.3
+TW-1049,104,Transport services,0.06,0.1729,28.1
+TW-1049,061,ICT,0.056,0.2812,4.9
+TW-1049,032,Journalism and information,0.044,0.3087,17.6
+TW-1049,051,Biological sciences,0.0373,0.2285,29.6
+TW-1049,091,Health,0.0347,0.1235,45.5
+TW-1049,022,Humanities,0.0027,0.2637,24.1
+TW-1050,031,Social and behavioural sciences,0.25,0.2498,19.3
+TW-1050,041,Business and administration,0.1316,0.257,12.7
+TW-1050,032,Journalism and information,0.125,0.3087,17.6
+TW-1050,022,Humanities,0.0877,0.2643,22.8
+TW-1050,061,ICT,0.0877,0.2812,4.9
+TW-1050,092,Welfare,0.0855,0.2627,8.2
+TW-1050,021,Arts,0.0789,0.241,29.3
+TW-1050,101,Personal services,0.0768,0.2082,28.9
+TW-1050,023,Languages,0.0768,0.3056,17.7
+TW-1051,021,Arts,0.4862,0.26,26.4
+TW-1051,101,Personal services,0.3051,0.1776,45.6
+TW-1051,041,Business and administration,0.0764,0.2684,12.5
+TW-1051,092,Welfare,0.0764,0.2034,36.5
+TW-1051,023,Languages,0.0303,0.3168,15.5
+TW-1051,061,ICT,0.0256,0.2812,4.9
+TW-1052,041,Business and administration,0.3086,0.257,12.7
+TW-1052,071,Engineering,0.2877,0.2201,23.6
+TW-1052,101,Personal services,0.2436,0.2257,28.7
+TW-1052,021,Arts,0.1299,0.2621,26.2
+TW-1052,061,ICT,0.0302,0.2938,9.4
+TW-1053,091,Health,0.5441,0.1275,38.0
+TW-1053,101,Personal services,0.167,0.2338,26.8
+TW-1053,041,Business and administration,0.0947,0.257,12.7
+TW-1053,071,Engineering,0.0666,0.2125,20.0
+TW-1053,084,Veterinary,0.0403,0.1467,66.0
+TW-1053,061,ICT,0.0375,0.2812,4.9
+TW-1053,072,Manufacturing and processing,0.03,0.2051,48.2
+TW-1053,092,Welfare,0.0084,0.1472,44.6
+TW-1053,023,Languages,0.0075,0.3168,15.5
+TW-1053,021,Arts,0.0038,0.241,29.3
+TW-1054,101,Personal services,0.5119,0.2167,28.2
+TW-1054,041,Business and administration,0.2451,0.2583,12.5
+TW-1054,023,Languages,0.1026,0.3168,15.5
+TW-1054,021,Arts,0.0788,0.3087,17.6
+TW-1054,061,ICT,0.0508,0.2843,5.7
+TW-1054,071,Engineering,0.0108,0.2326,25.7
+TW-1055,091,Health,0.5506,0.1227,39.1
+TW-1055,101,Personal services,0.1272,0.2403,21.7
+TW-1055,051,Biological sciences,0.1247,0.2285,29.6
+TW-1055,092,Welfare,0.082,0.176,40.6
+TW-1055,102,Hygiene and occupational health,0.0569,0.1907,28.3
+TW-1055,071,Engineering,0.0368,0.2098,20.7
+TW-1055,041,Business and administration,0.0218,0.257,12.7
+TW-1056,101,Personal services,0.384,0.2222,27.7
+TW-1056,071,Engineering,0.3252,0.2404,22.5
+TW-1056,021,Arts,0.2239,0.2716,24.4
+TW-1056,023,Languages,0.0621,0.3168,15.5
+TW-1056,061,ICT,0.0033,0.2812,4.9
+TW-1056,073,Architecture and construction,0.0016,0.2001,8.5
+TW-1057,041,Business and administration,0.7325,0.2761,12.0
+TW-1057,061,ICT,0.1128,0.2812,4.9
+TW-1057,023,Languages,0.0944,0.3168,15.5
+TW-1057,021,Arts,0.0603,0.3087,17.6
+TW-1060,071,Engineering,0.3841,0.2284,25.1
+TW-1060,101,Personal services,0.2927,0.2082,28.9
+TW-1060,041,Business and administration,0.1565,0.2952,14.0
+TW-1060,092,Welfare,0.1321,0.1472,44.6
+TW-1060,061,ICT,0.0325,0.2812,4.9
+TW-1060,021,Arts,0.002,0.241,29.3
+TW-1061,071,Engineering,0.4159,0.2275,25.1
+TW-1061,041,Business and administration,0.1759,0.2787,13.4
+TW-1061,073,Architecture and construction,0.113,0.2105,6.6
+TW-1061,051,Biological sciences,0.1065,0.2285,29.6
+TW-1061,101,Personal services,0.0796,0.2109,28.7
+TW-1061,061,ICT,0.0372,0.2812,4.9
+TW-1061,104,Transport services,0.0257,0.1729,28.1
+TW-1061,021,Arts,0.0231,0.241,29.3
+TW-1061,072,Manufacturing and processing,0.0231,0.2051,48.2
+TW-1062,041,Business and administration,0.3529,0.2683,12.0
+TW-1062,101,Personal services,0.2963,0.2289,27.2
+TW-1062,061,ICT,0.1398,0.2812,4.9
+TW-1062,021,Arts,0.1171,0.241,29.3
+TW-1062,042,Law,0.0616,0.198,17.9
+TW-1062,023,Languages,0.0316,0.3168,15.5
+TW-1062,071,Engineering,0.0006,0.2446,20.7
+TW-1063,092,Welfare,0.4325,0.233,22.3
+TW-1063,101,Personal services,0.2634,0.2118,36.6
+TW-1063,061,ICT,0.1992,0.2812,4.9
+TW-1063,041,Business and administration,0.0917,0.2952,14.0
+TW-1063,023,Languages,0.0131,0.3168,15.5
+TW-1064,091,Health,0.3457,0.1201,31.7
+TW-1064,092,Welfare,0.284,0.2627,8.2
+TW-1064,101,Personal services,0.1755,0.2355,29.2
+TW-1064,041,Business and administration,0.1138,0.257,12.7
+TW-1064,051,Biological sciences,0.0511,0.2285,29.6
+TW-1064,061,ICT,0.0298,0.2812,4.9
+TW-1065,101,Personal services,0.3828,0.236,28.2
+TW-1065,071,Engineering,0.2628,0.233,24.7
+TW-1065,011,Education,0.1154,0.1593,50.2
+TW-1065,103,Security services,0.1126,0.1363,55.3
+TW-1065,061,ICT,0.0842,0.2812,4.9
+TW-1065,041,Business and administration,0.0165,0.257,12.7
+TW-1065,091,Health,0.0137,0.1201,31.7
+TW-1065,021,Arts,0.0119,0.3087,17.6
+TW-1069,071,Engineering,0.5245,0.2382,21.8
+TW-1069,041,Business and administration,0.1816,0.257,12.7
+TW-1069,023,Languages,0.1338,0.3168,15.5
+TW-1069,061,ICT,0.1039,0.2836,5.7
+TW-1069,021,Arts,0.0287,0.3087,17.6
+TW-1069,101,Personal services,0.0275,0.2651,24.1
+TW-1070,091,Health,0.7822,0.1201,31.7
+TW-1070,092,Welfare,0.1133,0.1822,39.7
+TW-1070,101,Personal services,0.0649,0.1001,71.4
+TW-1070,051,Biological sciences,0.0397,0.2285,29.6
+TW-1071,101,Personal services,0.3745,0.2207,31.6
+TW-1071,071,Engineering,0.2472,0.2379,23.5
+TW-1071,041,Business and administration,0.1541,0.2695,13.1
+TW-1071,021,Arts,0.137,0.2359,32.4
+TW-1071,023,Languages,0.0536,0.3168,15.5
+TW-1071,061,ICT,0.0335,0.2812,4.9
+TW-1073,021,Arts,0.3194,0.2484,29.3
+TW-1073,101,Personal services,0.3068,0.2307,27.0
+TW-1073,041,Business and administration,0.2976,0.264,13.0
+TW-1073,061,ICT,0.0629,0.2862,6.7
+TW-1073,023,Languages,0.0134,0.3168,15.5
+TW-1075,023,Languages,0.6772,0.314,16.1
+TW-1075,031,Social and behavioural sciences,0.0837,0.2767,17.7
+TW-1075,041,Business and administration,0.0707,0.2585,12.8
+TW-1075,011,Education,0.066,0.1825,34.9
+TW-1075,032,Journalism and information,0.0595,0.3087,17.6
+TW-1075,061,ICT,0.0419,0.2812,4.9
+TW-1075,101,Personal services,0.0009,0.2651,24.1
+TW-1076,071,Engineering,0.3378,0.2254,25.2
+TW-1076,041,Business and administration,0.194,0.257,12.7
+TW-1076,101,Personal services,0.1672,0.1001,71.4
+TW-1076,061,ICT,0.1271,0.2812,4.9
+TW-1076,073,Architecture and construction,0.1003,0.2105,6.6
+TW-1076,021,Arts,0.0736,0.3087,17.6
+TW-1078,041,Business and administration,0.5905,0.2679,11.8
+TW-1078,061,ICT,0.1399,0.2921,11.7
+TW-1078,023,Languages,0.1353,0.3168,15.5
+TW-1078,021,Arts,0.072,0.3087,17.6
+TW-1078,101,Personal services,0.0623,0.2651,24.1
+TW-1080,101,Personal services,0.2483,0.22,27.9
+TW-1080,041,Business and administration,0.2334,0.257,12.7
+TW-1080,073,Architecture and construction,0.1574,0.2001,8.5
+TW-1080,061,ICT,0.1167,0.2841,5.6
+TW-1080,021,Arts,0.095,0.241,29.3
+TW-1080,071,Engineering,0.0678,0.2446,20.7
+TW-1080,023,Languages,0.0448,0.3168,15.5
+TW-1080,081,Agriculture,0.0366,0.1882,38.4
+TW-1082,032,Journalism and information,0.8093,0.3087,17.6
+TW-1082,021,Arts,0.1907,0.2173,35.8
+TW-1083,092,Welfare,0.357,0.2112,24.4
+TW-1083,104,Transport services,0.2273,0.1729,28.1
+TW-1083,101,Personal services,0.1738,0.2393,26.3
+TW-1083,021,Arts,0.0963,0.2473,28.9
+TW-1083,071,Engineering,0.0775,0.2152,26.9
+TW-1083,081,Agriculture,0.0481,0.1918,33.9
+TW-1083,072,Manufacturing and processing,0.0201,0.2051,48.2
+TW-1084,071,Engineering,0.4982,0.2344,23.2
+TW-1084,041,Business and administration,0.1979,0.257,12.7
+TW-1084,091,Health,0.174,0.1201,31.7
+TW-1084,021,Arts,0.081,0.241,29.3
+TW-1084,061,ICT,0.0489,0.2812,4.9
+TW-1168,092,Welfare,0.56,0.2026,36.9
+TW-1168,071,Engineering,0.1333,0.2343,21.4
+TW-1168,101,Personal services,0.1317,0.2334,26.8
+TW-1168,041,Business and administration,0.1167,0.257,12.7
+TW-1168,061,ICT,0.0383,0.2812,4.9
+TW-1168,021,Arts,0.02,0.241,29.3
+TW-1183,101,Personal services,0.3532,0.183,42.0
+TW-1183,071,Engineering,0.2503,0.2332,23.7
+TW-1183,021,Arts,0.1732,0.2336,32.7
+TW-1183,061,ICT,0.1245,0.2812,4.9
+TW-1183,041,Business and administration,0.0514,0.2952,14.0
+TW-1183,072,Manufacturing and processing,0.0474,0.2331,34.4
+TW-1185,091,Health,0.3969,0.1166,34.2
+TW-1185,092,Welfare,0.3615,0.1882,38.9
+TW-1185,101,Personal services,0.2077,0.2008,35.7
+TW-1185,072,Manufacturing and processing,0.0338,0.2051,48.2
+TW-3002,101,Personal services,0.2934,0.1956,32.0
+TW-3002,011,Education,0.2622,0.1792,37.6
+TW-3002,021,Arts,0.1206,0.2425,31.0
+TW-3002,041,Business and administration,0.0582,0.257,12.7
+TW-3002,023,Languages,0.0405,0.2812,22.4
+TW-3002,022,Humanities,0.0396,0.2637,24.1
+TW-3002,031,Social and behavioural sciences,0.0337,0.2254,26.5
+TW-3002,061,ICT,0.032,0.2812,4.9
+TW-3002,054,Mathematics and statistics,0.027,0.265,7.3
+TW-3002,091,Health,0.0245,0.1235,45.5
+TW-3002,073,Architecture and construction,0.0236,0.2105,6.6
+TW-3002,052,Environment,0.0228,0.2518,16.2
+TW-3002,053,Physical sciences,0.0219,0.2064,38.2
+KR-2748,091,Health,0.7257,0.1275,35.8
+KR-2748,092,Welfare,0.1214,0.2627,8.2
+KR-2748,011,Education,0.085,0.1752,39.7
+KR-2748,041,Business and administration,0.0534,0.2601,15.3
+KR-2748,071,Engineering,0.0073,0.2326,25.7
+KR-2748,021,Arts,0.0049,0.241,29.3
+KR-2748,072,Manufacturing and processing,0.0024,0.2051,48.2
+KR-63,041,Business and administration,0.1815,0.2571,12.7
+KR-63,091,Health,0.1568,0.1279,41.1
+KR-63,071,Engineering,0.139,0.2185,24.7
+KR-63,061,ICT,0.0921,0.284,5.6
+KR-63,021,Arts,0.0744,0.2341,31.4
+KR-63,023,Languages,0.0683,0.2972,19.3
+KR-63,031,Social and behavioural sciences,0.0535,0.2598,15.4
+KR-63,073,Architecture and construction,0.0475,0.2066,7.4
+KR-63,032,Journalism and information,0.0322,0.3087,17.6
+KR-63,072,Manufacturing and processing,0.0294,0.2076,30.1
+KR-63,042,Law,0.0257,0.198,17.9
+KR-63,054,Mathematics and statistics,0.0231,0.2796,5.7
+KR-63,051,Biological sciences,0.0184,0.2285,29.6
+KR-63,053,Physical sciences,0.0175,0.2402,29.2
+KR-63,101,Personal services,0.0163,0.1817,33.6
+KR-63,092,Welfare,0.0147,0.2627,8.2
+KR-63,011,Education,0.0096,0.1593,50.2
+KR-72,041,Business and administration,0.2231,0.2592,13.0
+KR-72,091,Health,0.2196,0.118,42.8
+KR-72,011,Education,0.1436,0.1984,27.5
+KR-72,092,Welfare,0.0978,0.2627,8.2
+KR-72,101,Personal services,0.0786,0.2035,31.1
+KR-72,021,Arts,0.0665,0.26,26.7
+KR-72,071,Engineering,0.0567,0.2244,23.9
+KR-72,073,Architecture and construction,0.0474,0.2046,7.7
+KR-72,051,Biological sciences,0.0214,0.2285,29.6
+KR-72,061,ICT,0.0176,0.2812,4.9
+KR-72,072,Manufacturing and processing,0.0157,0.2051,48.2
+KR-72,104,Transport services,0.0121,0.1729,28.1
+KR-46,041,Business and administration,0.1635,0.2601,12.0
+KR-46,031,Social and behavioural sciences,0.1256,0.2577,18.2
+KR-46,023,Languages,0.1082,0.2977,19.2
+KR-46,091,Health,0.0889,0.1545,32.7
+KR-46,061,ICT,0.088,0.2908,8.1
+KR-46,051,Biological sciences,0.0871,0.2285,29.6
+KR-46,071,Engineering,0.0664,0.2191,25.3
+KR-46,022,Humanities,0.0469,0.2667,18.1
+KR-46,092,Welfare,0.0433,0.2627,8.2
+KR-46,021,Arts,0.0361,0.2194,35.1
+KR-46,053,Physical sciences,0.0325,0.2458,26.2
+KR-46,101,Personal services,0.0306,0.257,12.7
+KR-46,042,Law,0.0258,0.198,17.9
+KR-46,072,Manufacturing and processing,0.0246,0.2174,42.2
+KR-46,054,Mathematics and statistics,0.018,0.265,7.3
+KR-46,011,Education,0.0144,0.1825,34.9
+KR-51,041,Business and administration,0.2851,0.2579,12.5
+KR-51,031,Social and behavioural sciences,0.1464,0.2455,25.3
+KR-51,092,Welfare,0.107,0.2627,8.2
+KR-51,071,Engineering,0.089,0.2251,20.7
+KR-51,021,Arts,0.0871,0.2679,25.9
+KR-51,073,Architecture and construction,0.0699,0.2001,8.5
+KR-51,061,ICT,0.0641,0.2874,7.0
+KR-51,011,Education,0.0605,0.1747,40.1
+KR-51,023,Languages,0.0577,0.3168,15.5
+KR-51,101,Personal services,0.0277,0.1817,33.6
+KR-51,022,Humanities,0.0055,0.2675,16.4
+KR-3,071,Engineering,0.2042,0.2217,23.3
+KR-3,041,Business and administration,0.1191,0.2602,13.5
+KR-3,091,Health,0.0873,0.1405,38.9
+KR-3,021,Arts,0.0633,0.2497,28.5
+KR-3,011,Education,0.0618,0.195,29.4
+KR-3,061,ICT,0.0559,0.2855,6.1
+KR-3,073,Architecture and construction,0.0502,0.2022,8.1
+KR-3,072,Manufacturing and processing,0.0444,0.2087,22.7
+KR-3,031,Social and behavioural sciences,0.0442,0.2629,14.9
+KR-3,023,Languages,0.0436,0.2992,19.0
+KR-3,051,Biological sciences,0.0419,0.2285,29.6
+KR-3,053,Physical sciences,0.0365,0.2365,20.3
+KR-3,081,Agriculture,0.0361,0.1903,35.8
+KR-3,101,Personal services,0.0267,0.223,25.4
+KR-3,022,Humanities,0.0176,0.2645,22.4
+KR-3,052,Environment,0.0176,0.2518,16.2
+KR-3,054,Mathematics and statistics,0.0164,0.2838,5.3
+KR-3,082,Forestry,0.015,0.1266,34.9
+KR-3,032,Journalism and information,0.0072,0.3087,17.6
+KR-3,092,Welfare,0.0065,0.2627,8.2
+KR-3,084,Veterinary,0.0047,0.1467,66.0
+KR-52,071,Engineering,0.1658,0.2185,26.5
+KR-52,041,Business and administration,0.152,0.2592,14.6
+KR-52,021,Arts,0.1248,0.2604,26.0
+KR-52,051,Biological sciences,0.0832,0.2285,29.6
+KR-52,061,ICT,0.063,0.286,6.2
+KR-52,031,Social and behavioural sciences,0.0547,0.283,6.9
+KR-52,023,Languages,0.0475,0.2899,20.7
+KR-52,032,Journalism and information,0.043,0.2988,21.9
+KR-52,073,Architecture and construction,0.0418,0.2035,7.9
+KR-52,053,Physical sciences,0.0402,0.2351,27.7
+KR-52,091,Health,0.0348,0.1275,40.1
+KR-52,011,Education,0.0316,0.1843,35.4
+KR-52,022,Humanities,0.0219,0.2644,22.7
+KR-52,054,Mathematics and statistics,0.0182,0.2844,5.2
+KR-52,072,Manufacturing and processing,0.0168,0.2062,40.7
+KR-52,101,Personal services,0.016,0.215,29.8
+KR-52,081,Agriculture,0.0143,0.1917,34.0
+KR-52,084,Veterinary,0.0085,0.1467,66.0
+KR-52,092,Welfare,0.0084,0.2627,8.2
+KR-52,104,Transport services,0.0064,0.1729,28.1
+KR-52,052,Environment,0.0049,0.2518,16.2
+KR-52,050,"Natural sciences, mathematics and statistics (general)",0.0016,0.2064,38.2
+KR-52,082,Forestry,0.0003,0.1266,34.9
+KR-54,091,Health,0.5049,0.1228,43.7
+KR-54,041,Business and administration,0.0838,0.2586,12.3
+KR-54,021,Arts,0.0824,0.2711,24.1
+KR-54,071,Engineering,0.0697,0.2334,23.2
+KR-54,011,Education,0.0676,0.1726,41.4
+KR-54,061,ICT,0.0563,0.2873,6.8
+KR-54,051,Biological sciences,0.05,0.2285,29.6
+KR-54,092,Welfare,0.0324,0.2627,8.2
+KR-54,031,Social and behavioural sciences,0.0278,0.2938,13.6
+KR-54,101,Personal services,0.0246,0.2175,29.5
+KR-54,023,Languages,0.0004,0.3168,15.5
+KR-56,041,Business and administration,0.1864,0.2595,13.5
+KR-56,101,Personal services,0.124,0.2347,27.6
+KR-56,071,Engineering,0.1217,0.2142,23.7
+KR-56,031,Social and behavioural sciences,0.1025,0.266,14.6
+KR-56,021,Arts,0.0929,0.2568,26.8
+KR-56,023,Languages,0.091,0.3034,18.1
+KR-56,073,Architecture and construction,0.0873,0.2058,7.5
+KR-56,061,ICT,0.0528,0.2871,6.4
+KR-56,051,Biological sciences,0.0277,0.2285,29.6
+KR-56,042,Law,0.0199,0.198,17.9
+KR-56,072,Manufacturing and processing,0.0189,0.2075,31.0
+KR-56,053,Physical sciences,0.0159,0.2387,30.0
+KR-56,092,Welfare,0.0131,0.2627,8.2
+KR-56,032,Journalism and information,0.0115,0.2672,35.5
+KR-56,054,Mathematics and statistics,0.0103,0.265,7.3
+KR-56,022,Humanities,0.0093,0.2637,24.1
+KR-56,011,Education,0.0078,0.1593,50.2
+KR-56,091,Health,0.007,0.1438,40.3
+KR-35,071,Engineering,0.2457,0.2225,24.3
+KR-35,073,Architecture and construction,0.1462,0.2059,7.5
+KR-35,041,Business and administration,0.1306,0.2645,16.3
+KR-35,051,Biological sciences,0.0684,0.2285,29.6
+KR-35,061,ICT,0.0622,0.2829,5.3
+KR-35,072,Manufacturing and processing,0.0607,0.2086,24.5
+KR-35,081,Agriculture,0.049,0.1895,36.7
+KR-35,053,Physical sciences,0.0451,0.2209,19.9
+KR-35,091,Health,0.042,0.1289,34.9
+KR-35,101,Personal services,0.0358,0.2472,15.5
+KR-35,082,Forestry,0.0303,0.1266,34.9
+KR-35,092,Welfare,0.0264,0.2627,8.2
+KR-35,031,Social and behavioural sciences,0.0171,0.285,4.1
+KR-35,023,Languages,0.0156,0.3026,18.3
+KR-35,052,Environment,0.014,0.2518,16.2
+KR-35,021,Arts,0.0109,0.241,29.3
+KR-59,071,Engineering,0.1822,0.2214,21.9
+KR-59,011,Education,0.1761,0.1938,30.1
+KR-59,041,Business and administration,0.1594,0.2615,13.2
+KR-59,091,Health,0.0937,0.1294,35.4
+KR-59,021,Arts,0.0745,0.2861,21.5
+KR-59,061,ICT,0.0637,0.2854,6.1
+KR-59,101,Personal services,0.0564,0.1957,32.0
+KR-59,031,Social and behavioural sciences,0.0544,0.2605,18.5
+KR-59,073,Architecture and construction,0.0415,0.2001,8.5
+KR-59,092,Welfare,0.033,0.2627,8.2
+KR-59,072,Manufacturing and processing,0.026,0.2084,40.8
+KR-59,042,Law,0.0135,0.198,17.9
+KR-59,023,Languages,0.0097,0.2999,18.8
+KR-59,022,Humanities,0.009,0.2637,24.1
+KR-59,104,Transport services,0.0043,0.1729,28.1
+KR-59,051,Biological sciences,0.0027,0.2285,29.6
+KR-60,091,Health,0.5339,0.1156,42.4
+KR-60,041,Business and administration,0.1521,0.257,12.7
+KR-60,061,ICT,0.0703,0.2853,5.9
+KR-60,011,Education,0.062,0.1593,50.2
+KR-60,073,Architecture and construction,0.0447,0.2001,8.5
+KR-60,021,Arts,0.0364,0.241,29.3
+KR-60,101,Personal services,0.0351,0.2136,30.0
+KR-60,092,Welfare,0.0198,0.2627,8.2
+KR-60,072,Manufacturing and processing,0.0179,0.2062,40.8
+KR-60,031,Social and behavioural sciences,0.0134,0.292,14.0
+KR-60,071,Engineering,0.0058,0.2326,25.7
+KR-60,053,Physical sciences,0.0042,0.2209,19.9
+KR-60,032,Journalism and information,0.0038,0.3087,17.6
+KR-60,023,Languages,0.0006,0.3168,15.5
+KR-5,071,Engineering,0.2017,0.2218,25.0
+KR-5,041,Business and administration,0.1133,0.2606,15.7
+KR-5,091,Health,0.0718,0.1268,43.3
+KR-5,011,Education,0.0656,0.1977,27.8
+KR-5,072,Manufacturing and processing,0.0635,0.2139,31.7
+KR-5,023,Languages,0.0609,0.2993,18.9
+KR-5,061,ICT,0.057,0.2847,5.8
+KR-5,051,Biological sciences,0.054,0.2285,29.6
+KR-5,073,Architecture and construction,0.0524,0.2031,8.0
+KR-5,053,Physical sciences,0.0513,0.2427,22.1
+KR-5,021,Arts,0.0376,0.2267,33.1
+KR-5,081,Agriculture,0.0263,0.1904,35.6
+KR-5,031,Social and behavioural sciences,0.026,0.2551,21.6
+KR-5,101,Personal services,0.0188,0.2258,24.6
+KR-5,092,Welfare,0.0175,0.2627,8.2
+KR-5,054,Mathematics and statistics,0.0166,0.2827,5.4
+KR-5,022,Humanities,0.0161,0.2649,21.6
+KR-5,032,Journalism and information,0.0159,0.2906,25.4
+KR-5,052,Environment,0.0122,0.2518,16.2
+KR-5,082,Forestry,0.0099,0.1266,34.9
+KR-5,084,Veterinary,0.0093,0.1467,66.0
+KR-5,104,Transport services,0.0024,0.1729,28.1
+KR-7,071,Engineering,0.1818,0.2198,24.6
+KR-7,041,Business and administration,0.1268,0.2608,13.9
+KR-7,011,Education,0.1015,0.1949,29.4
+KR-7,091,Health,0.0634,0.1474,33.6
+KR-7,073,Architecture and construction,0.0615,0.2051,7.6
+KR-7,023,Languages,0.0586,0.299,19.0
+KR-7,051,Biological sciences,0.0533,0.2285,29.6
+KR-7,072,Manufacturing and processing,0.0511,0.2095,30.5
+KR-7,081,Agriculture,0.0504,0.1909,34.9
+KR-7,031,Social and behavioural sciences,0.0443,0.2617,17.3
+KR-7,053,Physical sciences,0.0397,0.2288,26.7
+KR-7,061,ICT,0.0267,0.2872,6.5
+KR-7,042,Law,0.0209,0.198,17.9
+KR-7,092,Welfare,0.0178,0.2627,8.2
+KR-7,054,Mathematics and statistics,0.0168,0.2813,5.6
+KR-7,022,Humanities,0.0161,0.265,21.5
+KR-7,101,Personal services,0.0152,0.2455,22.2
+KR-7,104,Transport services,0.0145,0.1729,28.1
+KR-7,082,Forestry,0.0115,0.1266,34.9
+KR-7,021,Arts,0.0099,0.2454,29.4
+KR-7,052,Environment,0.0094,0.2518,16.2
+KR-7,084,Veterinary,0.0085,0.1467,66.0
+KR-7,083,Fisheries,0.0003,0.1662,46.2
+KR-62,041,Business and administration,0.2172,0.2623,14.2
+KR-62,021,Arts,0.1445,0.2584,27.0
+KR-62,071,Engineering,0.0778,0.2164,22.8
+KR-62,023,Languages,0.074,0.2989,19.0
+KR-62,091,Health,0.0684,0.1696,33.9
+KR-62,031,Social and behavioural sciences,0.0549,0.2508,19.5
+KR-62,061,ICT,0.0509,0.285,6.0
+KR-62,073,Architecture and construction,0.0434,0.2074,7.2
+KR-62,022,Humanities,0.0372,0.2637,24.1
+KR-62,032,Journalism and information,0.0338,0.2882,26.4
+KR-62,072,Manufacturing and processing,0.0316,0.2072,33.0
+KR-62,101,Personal services,0.0316,0.2031,31.2
+KR-62,092,Welfare,0.0286,0.2627,8.2
+KR-62,053,Physical sciences,0.0227,0.2452,26.4
+KR-62,042,Law,0.0214,0.198,17.9
+KR-62,054,Mathematics and statistics,0.0197,0.2887,4.8
+KR-62,051,Biological sciences,0.0145,0.2285,29.6
+KR-62,011,Education,0.0145,0.1743,41.5
+KR-62,052,Environment,0.006,0.2518,16.2
+KR-62,084,Veterinary,0.0036,0.1467,66.0
+KR-62,081,Agriculture,0.0036,0.1918,33.9
+KR-244,091,Health,0.5129,0.1217,39.3
+KR-244,101,Personal services,0.1321,0.2303,28.1
+KR-244,071,Engineering,0.1223,0.2185,23.7
+KR-244,104,Transport services,0.0532,0.1729,28.1
+KR-244,092,Welfare,0.0531,0.2627,8.2
+KR-244,061,ICT,0.0408,0.2844,6.0
+KR-244,041,Business and administration,0.0392,0.257,12.7
+KR-244,021,Arts,0.0186,0.3087,17.6
+KR-244,031,Social and behavioural sciences,0.0173,0.2944,13.4
+KR-244,072,Manufacturing and processing,0.0106,0.2089,20.8
+KR-256,011,Education,1.0,0.1825,34.9
+KR-64,071,Engineering,0.2806,0.2166,22.5
+KR-64,021,Arts,0.1676,0.3019,18.8
+KR-64,041,Business and administration,0.1465,0.257,12.7
+KR-64,091,Health,0.1337,0.1205,36.3
+KR-64,073,Architecture and construction,0.0787,0.2023,8.1
+KR-64,101,Personal services,0.0612,0.2006,31.5
+KR-64,092,Welfare,0.0401,0.2627,8.2
+KR-64,061,ICT,0.0386,0.2871,6.4
+KR-64,011,Education,0.0262,0.1825,34.9
+KR-64,031,Social and behavioural sciences,0.0175,0.2254,26.5
+KR-64,072,Manufacturing and processing,0.0077,0.2051,48.2
+KR-64,053,Physical sciences,0.0015,0.2209,19.9
+KR-66,041,Business and administration,0.1853,0.26,14.4
+KR-66,071,Engineering,0.1059,0.2224,24.1
+KR-66,101,Personal services,0.1046,0.2193,27.9
+KR-66,021,Arts,0.1046,0.237,31.4
+KR-66,091,Health,0.0883,0.1397,41.0
+KR-66,061,ICT,0.0778,0.286,6.1
+KR-66,031,Social and behavioural sciences,0.0711,0.28,13.0
+KR-66,023,Languages,0.07,0.2981,19.2
+KR-66,053,Physical sciences,0.0535,0.2541,19.4
+KR-66,051,Biological sciences,0.0349,0.2285,29.6
+KR-66,072,Manufacturing and processing,0.0225,0.2127,30.7
+KR-66,000,Generic programmes,0.0176,0.2572,25.6
+KR-66,073,Architecture and construction,0.0164,0.2057,7.5
+KR-66,022,Humanities,0.0154,0.2657,20.0
+KR-66,054,Mathematics and statistics,0.0141,0.2676,7.0
+KR-66,052,Environment,0.0072,0.2518,16.2
+KR-66,050,"Natural sciences, mathematics and statistics (general)",0.005,0.2064,38.2
+KR-66,082,Forestry,0.0028,0.1266,34.9
+KR-66,081,Agriculture,0.0028,0.1882,38.4
+KR-68,041,Business and administration,0.2587,0.2625,14.0
+KR-68,021,Arts,0.1555,0.2516,28.4
+KR-68,071,Engineering,0.1155,0.2173,25.3
+KR-68,023,Languages,0.0768,0.3,18.8
+KR-68,091,Health,0.0672,0.1361,37.9
+KR-68,031,Social and behavioural sciences,0.066,0.2606,16.4
+KR-68,101,Personal services,0.0399,0.1817,33.6
+KR-68,011,Education,0.0381,0.1916,31.3
+KR-68,061,ICT,0.0343,0.2851,5.9
+KR-68,073,Architecture and construction,0.0312,0.2037,7.9
+KR-68,072,Manufacturing and processing,0.0215,0.2126,36.6
+KR-68,042,Law,0.0168,0.198,17.9
+KR-68,092,Welfare,0.0139,0.2627,8.2
+KR-68,022,Humanities,0.0137,0.2651,21.2
+KR-68,052,Environment,0.0121,0.2518,16.2
+KR-68,032,Journalism and information,0.0117,0.2672,35.5
+KR-68,054,Mathematics and statistics,0.0117,0.2829,5.4
+KR-68,051,Biological sciences,0.0092,0.2285,29.6
+KR-68,053,Physical sciences,0.0063,0.2279,35.8
+KR-69,041,Business and administration,0.165,0.257,12.8
+KR-69,071,Engineering,0.1456,0.2246,24.4
+KR-69,031,Social and behavioural sciences,0.1309,0.2693,15.7
+KR-69,023,Languages,0.1173,0.2993,18.9
+KR-69,061,ICT,0.0622,0.2887,7.1
+KR-69,011,Education,0.0585,0.1962,28.5
+KR-69,051,Biological sciences,0.0495,0.2285,29.6
+KR-69,072,Manufacturing and processing,0.0465,0.2084,24.4
+KR-69,091,Health,0.0434,0.1395,40.8
+KR-69,054,Mathematics and statistics,0.0367,0.2865,5.0
+KR-69,022,Humanities,0.0304,0.2644,22.6
+KR-69,053,Physical sciences,0.0277,0.2492,19.7
+KR-69,073,Architecture and construction,0.0261,0.2105,6.6
+KR-69,032,Journalism and information,0.0261,0.3087,17.6
+KR-69,101,Personal services,0.0163,0.1817,33.6
+KR-69,052,Environment,0.0106,0.2518,16.2
+KR-69,021,Arts,0.0073,0.241,29.3
+KR-71,091,Health,0.3681,0.1298,35.0
+KR-71,011,Education,0.1575,0.1843,34.9
+KR-71,041,Business and administration,0.1239,0.2657,13.0
+KR-71,022,Humanities,0.1186,0.2675,16.4
+KR-71,092,Welfare,0.0956,0.2627,8.2
+KR-71,021,Arts,0.0673,0.2516,29.2
+KR-71,051,Biological sciences,0.023,0.2285,29.6
+KR-71,023,Languages,0.0142,0.3097,16.9
+KR-71,052,Environment,0.0088,0.2518,16.2
+KR-71,071,Engineering,0.0088,0.1989,23.6
+KR-71,031,Social and behavioural sciences,0.0071,0.243,25.9
+KR-71,072,Manufacturing and processing,0.0035,0.2051,48.2
+KR-71,053,Physical sciences,0.0035,0.2279,35.8
+KR-251,011,Education,1.0,0.1839,34.3
+KR-74,071,Engineering,0.2702,0.2196,27.0
+KR-74,061,ICT,0.1837,0.2887,7.3
+KR-74,041,Business and administration,0.1746,0.2596,14.9
+KR-74,032,Journalism and information,0.0582,0.3087,17.6
+KR-74,023,Languages,0.0552,0.2928,20.2
+KR-74,042,Law,0.0485,0.198,17.9
+KR-74,053,Physical sciences,0.0442,0.2503,23.7
+KR-74,073,Architecture and construction,0.0318,0.2049,7.7
+KR-74,072,Manufacturing and processing,0.0318,0.2089,20.8
+KR-74,031,Social and behavioural sciences,0.0299,0.2303,26.3
+KR-74,022,Humanities,0.0291,0.2637,24.1
+KR-74,054,Mathematics and statistics,0.0216,0.265,7.3
+KR-74,101,Personal services,0.0151,0.1817,33.6
+KR-74,052,Environment,0.0062,0.2518,16.2
+KR-381,071,Engineering,0.6646,0.2339,24.9
+KR-381,053,Physical sciences,0.118,0.2496,24.0
+KR-381,072,Manufacturing and processing,0.1118,0.2089,20.8
+KR-381,051,Biological sciences,0.0932,0.2285,29.6
+KR-381,052,Environment,0.0124,0.2518,16.2
+KR-231,091,Health,0.2176,0.1259,33.8
+KR-231,041,Business and administration,0.1947,0.2595,13.4
+KR-231,073,Architecture and construction,0.0961,0.2058,7.5
+KR-231,021,Arts,0.0893,0.2697,24.3
+KR-231,092,Welfare,0.0821,0.2627,8.2
+KR-231,071,Engineering,0.0732,0.234,24.1
+KR-231,011,Education,0.0684,0.1674,45.2
+KR-231,101,Personal services,0.0523,0.2023,31.3
+KR-231,032,Journalism and information,0.0362,0.2672,35.5
+KR-231,061,ICT,0.0306,0.285,5.9
+KR-231,072,Manufacturing and processing,0.0253,0.2051,48.2
+KR-231,023,Languages,0.0177,0.2812,22.4
+KR-231,031,Social and behavioural sciences,0.0165,0.2275,26.4
+KR-76,091,Health,0.3335,0.1202,38.2
+KR-76,021,Arts,0.1915,0.302,18.7
+KR-76,011,Education,0.174,0.1836,35.4
+KR-76,101,Personal services,0.1076,0.2651,24.1
+KR-76,041,Business and administration,0.0701,0.257,12.7
+KR-76,092,Welfare,0.0438,0.2627,8.2
+KR-76,031,Social and behavioural sciences,0.0213,0.2254,26.5
+KR-76,084,Veterinary,0.0163,0.1467,66.0
+KR-76,081,Agriculture,0.0163,0.1918,33.9
+KR-76,072,Manufacturing and processing,0.0156,0.2051,48.2
+KR-76,042,Law,0.005,0.198,17.9
+KR-76,061,ICT,0.0038,0.2812,4.9
+KR-76,071,Engineering,0.0013,0.2208,17.7
+KR-1,071,Engineering,0.134,0.2201,23.5
+KR-1,091,Health,0.1308,0.1039,46.3
+KR-1,041,Business and administration,0.126,0.2625,15.5
+KR-1,051,Biological sciences,0.0899,0.2285,29.6
+KR-1,061,ICT,0.0819,0.2879,6.8
+KR-1,021,Arts,0.0578,0.2355,30.8
+KR-1,072,Manufacturing and processing,0.0538,0.2078,28.5
+KR-1,092,Welfare,0.0514,0.2627,8.2
+KR-1,011,Education,0.0441,0.1593,50.2
+KR-1,023,Languages,0.0413,0.2991,19.0
+KR-1,031,Social and behavioural sciences,0.0357,0.2647,14.6
+KR-1,053,Physical sciences,0.0341,0.2731,11.0
+KR-1,073,Architecture and construction,0.0321,0.2035,7.9
+KR-1,101,Personal services,0.0233,0.1817,33.6
+KR-1,042,Law,0.0161,0.198,17.9
+KR-1,083,Fisheries,0.0152,0.1662,46.2
+KR-1,022,Humanities,0.0152,0.2647,22.1
+KR-1,052,Environment,0.0108,0.2518,16.2
+KR-1,054,Mathematics and statistics,0.0064,0.265,7.3
+KR-21,011,Education,0.144,0.1972,28.1
+KR-21,041,Business and administration,0.109,0.2634,13.5
+KR-21,071,Engineering,0.101,0.2361,22.8
+KR-21,101,Personal services,0.079,0.2255,21.5
+KR-21,061,ICT,0.072,0.2873,6.7
+KR-21,091,Health,0.0705,0.1263,33.9
+KR-21,072,Manufacturing and processing,0.067,0.2104,29.8
+KR-21,022,Humanities,0.055,0.2643,22.9
+KR-21,051,Biological sciences,0.054,0.2285,29.6
+KR-21,023,Languages,0.043,0.2926,20.2
+KR-21,073,Architecture and construction,0.039,0.2001,8.5
+KR-21,021,Arts,0.034,0.2311,32.0
+KR-21,042,Law,0.029,0.198,17.9
+KR-21,082,Forestry,0.0225,0.1266,34.9
+KR-21,081,Agriculture,0.0225,0.1882,38.4
+KR-21,031,Social and behavioural sciences,0.018,0.285,4.1
+KR-21,053,Physical sciences,0.0165,0.2416,27.8
+KR-21,054,Mathematics and statistics,0.015,0.2971,3.9
+KR-21,052,Environment,0.009,0.2518,16.2
+KR-8,071,Engineering,0.2249,0.2264,24.4
+KR-8,011,Education,0.1786,0.1942,29.7
+KR-8,041,Business and administration,0.1009,0.2596,14.0
+KR-8,021,Arts,0.0737,0.2655,25.2
+KR-8,091,Health,0.0564,0.1228,41.7
+KR-8,053,Physical sciences,0.053,0.2396,19.6
+KR-8,073,Architecture and construction,0.0501,0.2055,7.6
+KR-8,061,ICT,0.0442,0.2862,6.5
+KR-8,072,Manufacturing and processing,0.0403,0.2098,28.1
+KR-8,023,Languages,0.0369,0.3026,18.3
+KR-8,101,Personal services,0.0197,0.2439,26.5
+KR-8,081,Agriculture,0.0191,0.1896,36.6
+KR-8,022,Humanities,0.0186,0.2637,24.1
+KR-8,051,Biological sciences,0.0157,0.2285,29.6
+KR-8,031,Social and behavioural sciences,0.0132,0.2748,9.4
+KR-8,092,Welfare,0.0129,0.2627,8.2
+KR-8,082,Forestry,0.0115,0.1266,34.9
+KR-8,042,Law,0.0111,0.198,17.9
+KR-8,054,Mathematics and statistics,0.0089,0.265,7.3
+KR-8,084,Veterinary,0.0059,0.1467,66.0
+KR-8,052,Environment,0.0043,0.2518,16.2
+KR-9,071,Engineering,0.1794,0.2144,25.4
+KR-9,041,Business and administration,0.1083,0.2625,15.5
+KR-9,073,Architecture and construction,0.1044,0.2025,8.1
+KR-9,061,ICT,0.0928,0.2871,6.8
+KR-9,023,Languages,0.0797,0.2978,19.2
+KR-9,051,Biological sciences,0.0642,0.2285,29.6
+KR-9,021,Arts,0.0607,0.2312,31.9
+KR-9,091,Health,0.0538,0.1281,34.6
+KR-9,092,Welfare,0.0449,0.2627,8.2
+KR-9,022,Humanities,0.0325,0.2644,22.6
+KR-9,072,Manufacturing and processing,0.0325,0.2117,38.9
+KR-9,083,Fisheries,0.0247,0.1662,46.2
+KR-9,042,Law,0.024,0.198,17.9
+KR-9,101,Personal services,0.0209,0.1817,33.6
+KR-9,053,Physical sciences,0.0201,0.2438,27.2
+KR-9,104,Transport services,0.0178,0.1729,28.1
+KR-9,052,Environment,0.0139,0.2518,16.2
+KR-9,031,Social and behavioural sciences,0.0131,0.285,4.1
+KR-9,054,Mathematics and statistics,0.0124,0.265,7.3
+KR-10,071,Engineering,0.573,0.23,23.7
+KR-10,061,ICT,0.1417,0.2855,6.1
+KR-10,072,Manufacturing and processing,0.1178,0.2092,20.9
+KR-10,073,Architecture and construction,0.0931,0.2001,8.5
+KR-10,041,Business and administration,0.0351,0.257,12.7
+KR-10,054,Mathematics and statistics,0.0215,0.265,7.3
+KR-10,052,Environment,0.015,0.2518,16.2
+KR-10,053,Physical sciences,0.0029,0.2508,23.4
+KR-11,071,Engineering,0.1585,0.2063,24.1
+KR-11,041,Business and administration,0.1327,0.2621,13.6
+KR-11,073,Architecture and construction,0.1007,0.2064,7.4
+KR-11,091,Health,0.0852,0.163,32.2
+KR-11,061,ICT,0.068,0.289,7.5
+KR-11,072,Manufacturing and processing,0.0565,0.211,29.6
+KR-11,053,Physical sciences,0.0557,0.2218,22.0
+KR-11,011,Education,0.0483,0.1954,28.9
+KR-11,092,Welfare,0.045,0.2627,8.2
+KR-11,023,Languages,0.0434,0.2997,18.9
+KR-11,021,Arts,0.0381,0.2271,33.0
+KR-11,022,Humanities,0.0344,0.2637,24.1
+KR-11,031,Social and behavioural sciences,0.0278,0.2665,13.7
+KR-11,042,Law,0.0238,0.198,17.9
+KR-11,101,Personal services,0.0229,0.1817,33.6
+KR-11,051,Biological sciences,0.0188,0.2285,29.6
+KR-11,104,Transport services,0.0152,0.1729,28.1
+KR-11,082,Forestry,0.0098,0.1266,34.9
+KR-11,081,Agriculture,0.0098,0.1882,38.4
+KR-11,052,Environment,0.0053,0.2518,16.2
+KR-12,071,Engineering,0.4491,0.2152,26.9
+KR-12,104,Transport services,0.4491,0.1729,28.1
+KR-12,073,Architecture and construction,0.0534,0.2105,6.6
+KR-12,051,Biological sciences,0.0384,0.2285,29.6
+KR-12,072,Manufacturing and processing,0.005,0.2098,16.3
+KR-12,053,Physical sciences,0.005,0.2209,19.9
+KR-13,071,Engineering,0.3154,0.2204,24.1
+KR-13,041,Business and administration,0.1441,0.2594,13.6
+KR-13,031,Social and behavioural sciences,0.061,0.2808,11.2
+KR-13,072,Manufacturing and processing,0.0584,0.2082,25.8
+KR-13,023,Languages,0.0536,0.3019,18.4
+KR-13,061,ICT,0.053,0.288,6.8
+KR-13,073,Architecture and construction,0.0412,0.2001,8.5
+KR-13,051,Biological sciences,0.0309,0.2285,29.6
+KR-13,053,Physical sciences,0.0301,0.2379,24.0
+KR-13,083,Fisheries,0.0286,0.1662,46.2
+KR-13,091,Health,0.0271,0.1283,40.5
+KR-13,021,Arts,0.0235,0.2682,24.6
+KR-13,011,Education,0.0212,0.1805,36.7
+KR-13,022,Humanities,0.0192,0.2637,24.1
+KR-13,042,Law,0.018,0.198,17.9
+KR-13,052,Environment,0.0179,0.2518,16.2
+KR-13,054,Mathematics and statistics,0.0166,0.2816,5.5
+KR-13,101,Personal services,0.0135,0.1817,33.6
+KR-13,104,Transport services,0.0129,0.1729,28.1
+KR-13,032,Journalism and information,0.0095,0.3087,17.6
+KR-13,092,Welfare,0.0043,0.2627,8.2
+KR-20,071,Engineering,0.1365,0.2135,25.3
+KR-20,041,Business and administration,0.1313,0.2629,15.5
+KR-20,011,Education,0.1038,0.1984,27.5
+KR-20,091,Health,0.1027,0.1615,33.2
+KR-20,021,Arts,0.0687,0.2702,24.5
+KR-20,073,Architecture and construction,0.0626,0.2068,7.3
+KR-20,023,Languages,0.0557,0.2961,19.6
+KR-20,072,Manufacturing and processing,0.0519,0.2068,36.2
+KR-20,092,Welfare,0.0473,0.2627,8.2
+KR-20,081,Agriculture,0.0469,0.1902,35.9
+KR-20,061,ICT,0.0416,0.2895,7.5
+KR-20,031,Social and behavioural sciences,0.0298,0.285,4.1
+KR-20,042,Law,0.0237,0.198,17.9
+KR-20,082,Forestry,0.0206,0.1266,34.9
+KR-20,022,Humanities,0.0191,0.2652,21.0
+KR-20,101,Personal services,0.0173,0.2061,30.8
+KR-20,051,Biological sciences,0.013,0.2285,29.6
+KR-20,053,Physical sciences,0.0118,0.2245,28.1
+KR-20,052,Environment,0.0095,0.2518,16.2
+KR-20,104,Transport services,0.005,0.1729,28.1
+KR-20,084,Veterinary,0.0011,0.1467,66.0
+KR-28,041,Business and administration,0.2282,0.2613,14.2
+KR-28,071,Engineering,0.2228,0.2218,24.2
+KR-28,021,Arts,0.0659,0.232,31.7
+KR-28,023,Languages,0.0641,0.2988,19.0
+KR-28,051,Biological sciences,0.0566,0.2285,29.6
+KR-28,061,ICT,0.0461,0.2889,7.2
+KR-28,072,Manufacturing and processing,0.0458,0.2122,27.5
+KR-28,073,Architecture and construction,0.0391,0.2034,7.9
+KR-28,101,Personal services,0.0325,0.1817,33.6
+KR-28,022,Humanities,0.0319,0.2641,23.2
+KR-28,031,Social and behavioural sciences,0.0316,0.2675,20.0
+KR-28,042,Law,0.0235,0.198,17.9
+KR-28,054,Mathematics and statistics,0.0217,0.289,4.7
+KR-28,011,Education,0.0205,0.1696,43.5
+KR-28,091,Health,0.0202,0.129,34.9
+KR-28,092,Welfare,0.0175,0.2627,8.2
+KR-28,032,Journalism and information,0.0157,0.3087,17.6
+KR-28,052,Environment,0.0072,0.2518,16.2
+KR-28,104,Transport services,0.0051,0.1729,28.1
+KR-28,053,Physical sciences,0.0042,0.2738,10.9
+KR-34,071,Engineering,0.4107,0.2141,24.5
+KR-34,041,Business and administration,0.1312,0.2581,13.7
+KR-34,091,Health,0.0928,0.1291,40.8
+KR-34,061,ICT,0.0824,0.2852,6.0
+KR-34,073,Architecture and construction,0.0628,0.2045,7.7
+KR-34,023,Languages,0.0477,0.299,19.0
+KR-34,101,Personal services,0.042,0.2273,28.4
+KR-34,092,Welfare,0.0286,0.2627,8.2
+KR-34,021,Arts,0.0241,0.236,30.6
+KR-34,011,Education,0.0224,0.1657,46.0
+KR-34,072,Manufacturing and processing,0.0137,0.2051,48.2
+KR-34,052,Environment,0.0123,0.2518,16.2
+KR-34,051,Biological sciences,0.0118,0.2285,29.6
+KR-34,104,Transport services,0.0106,0.1729,28.1
+KR-34,032,Journalism and information,0.0067,0.3087,17.6
+KR-33,071,Engineering,0.4102,0.2214,24.4
+KR-33,104,Transport services,0.1828,0.1729,28.1
+KR-33,041,Business and administration,0.0727,0.2603,15.5
+KR-33,031,Social and behavioural sciences,0.0696,0.2823,12.4
+KR-33,051,Biological sciences,0.0686,0.2285,29.6
+KR-33,042,Law,0.0398,0.198,17.9
+KR-33,061,ICT,0.0336,0.2894,7.4
+KR-33,072,Manufacturing and processing,0.0264,0.2089,20.8
+KR-33,023,Languages,0.0257,0.3092,17.0
+KR-33,073,Architecture and construction,0.0226,0.2001,8.5
+KR-33,101,Personal services,0.0199,0.1817,33.6
+KR-33,052,Environment,0.0151,0.2518,16.2
+KR-33,054,Mathematics and statistics,0.013,0.2971,3.9
+KR-39,071,Engineering,0.312,0.2256,22.5
+KR-39,073,Architecture and construction,0.1582,0.202,8.2
+KR-39,041,Business and administration,0.1262,0.2623,11.3
+KR-39,061,ICT,0.097,0.2889,7.3
+KR-39,023,Languages,0.0959,0.3026,18.3
+KR-39,021,Arts,0.059,0.2581,26.3
+KR-39,072,Manufacturing and processing,0.0573,0.2089,20.8
+KR-39,051,Biological sciences,0.0562,0.2285,29.6
+KR-39,031,Social and behavioural sciences,0.0325,0.285,4.1
+KR-39,101,Personal services,0.0055,0.1817,33.6
+KR-78,041,Business and administration,0.2406,0.2618,13.3
+KR-78,071,Engineering,0.1637,0.2304,24.5
+KR-78,021,Arts,0.1335,0.2438,29.6
+KR-78,031,Social and behavioural sciences,0.0645,0.2727,15.7
+KR-78,023,Languages,0.062,0.2977,19.2
+KR-78,061,ICT,0.0535,0.2814,4.9
+KR-78,072,Manufacturing and processing,0.0534,0.2085,23.3
+KR-78,042,Law,0.0504,0.198,17.9
+KR-78,073,Architecture and construction,0.0394,0.2044,7.8
+KR-78,051,Biological sciences,0.0293,0.2285,29.6
+KR-78,032,Journalism and information,0.0271,0.3087,17.6
+KR-78,101,Personal services,0.0252,0.1817,33.6
+KR-78,022,Humanities,0.0139,0.2637,24.1
+KR-78,053,Physical sciences,0.012,0.2653,15.5
+KR-78,054,Mathematics and statistics,0.011,0.265,7.3
+KR-78,011,Education,0.0104,0.1825,34.9
+KR-78,052,Environment,0.0054,0.2518,16.2
+KR-78,091,Health,0.0049,0.1438,40.3
+KR-80,091,Health,0.2783,0.125,38.3
+KR-80,101,Personal services,0.1731,0.2548,25.3
+KR-80,021,Arts,0.1232,0.2783,23.4
+KR-80,071,Engineering,0.1194,0.2229,26.2
+KR-80,092,Welfare,0.1182,0.2627,8.2
+KR-80,061,ICT,0.0468,0.2893,7.4
+KR-80,104,Transport services,0.0384,0.1729,28.1
+KR-80,011,Education,0.0328,0.1825,34.9
+KR-80,072,Manufacturing and processing,0.0287,0.2073,32.5
+KR-80,041,Business and administration,0.0164,0.257,12.7
+KR-80,031,Social and behavioural sciences,0.0148,0.2944,13.4
+KR-80,022,Humanities,0.0099,0.2637,24.1
+KR-241,091,Health,0.6717,0.1248,41.2
+KR-241,071,Engineering,0.103,0.2231,23.1
+KR-241,101,Personal services,0.073,0.2161,29.7
+KR-241,092,Welfare,0.0472,0.2627,8.2
+KR-241,031,Social and behavioural sciences,0.03,0.2254,26.5
+KR-241,021,Arts,0.0258,0.2922,20.9
+KR-241,072,Manufacturing and processing,0.0172,0.2051,48.2
+KR-241,041,Business and administration,0.0172,0.257,12.7
+KR-241,011,Education,0.0129,0.1593,50.2
+KR-241,061,ICT,0.0021,0.2938,9.4
+KR-81,011,Education,0.188,0.1825,34.9
+KR-81,041,Business and administration,0.1791,0.2577,12.5
+KR-81,092,Welfare,0.1722,0.2627,8.2
+KR-81,091,Health,0.1526,0.1246,42.7
+KR-81,101,Personal services,0.1033,0.1817,33.6
+KR-81,021,Arts,0.0886,0.2715,25.2
+KR-81,061,ICT,0.0571,0.2871,6.4
+KR-81,031,Social and behavioural sciences,0.0344,0.2254,26.5
+KR-81,022,Humanities,0.0138,0.2675,16.4
+KR-81,023,Languages,0.0108,0.3168,15.5
+KR-216,091,Health,0.5444,0.1255,36.2
+KR-216,041,Business and administration,0.0759,0.257,12.7
+KR-216,071,Engineering,0.0743,0.2113,23.7
+KR-216,101,Personal services,0.0743,0.1817,33.6
+KR-216,023,Languages,0.0646,0.2812,22.4
+KR-216,011,Education,0.0598,0.1719,41.9
+KR-216,021,Arts,0.042,0.3087,17.6
+KR-216,092,Welfare,0.0355,0.2627,8.2
+KR-216,072,Manufacturing and processing,0.0291,0.2051,48.2
+KR-245,041,Business and administration,0.2778,0.2651,14.7
+KR-245,021,Arts,0.1634,0.2887,21.3
+KR-245,091,Health,0.1518,0.1155,45.8
+KR-245,061,ICT,0.0912,0.2849,6.0
+KR-245,092,Welfare,0.0901,0.2627,8.2
+KR-245,071,Engineering,0.0743,0.2288,23.1
+KR-245,073,Architecture and construction,0.0416,0.205,7.7
+KR-245,023,Languages,0.0414,0.3096,17.0
+KR-245,053,Physical sciences,0.0269,0.2209,19.9
+KR-245,101,Personal services,0.0211,0.1817,33.6
+KR-245,031,Social and behavioural sciences,0.0203,0.243,25.9
+KR-82,041,Business and administration,0.1339,0.2583,13.9
+KR-82,071,Engineering,0.1285,0.2152,26.5
+KR-82,021,Arts,0.1065,0.2304,32.6
+KR-82,023,Languages,0.0989,0.2972,19.3
+KR-82,091,Health,0.0783,0.1238,44.3
+KR-82,031,Social and behavioural sciences,0.0529,0.2721,12.4
+KR-82,073,Architecture and construction,0.049,0.2057,7.5
+KR-82,051,Biological sciences,0.0477,0.2285,29.6
+KR-82,061,ICT,0.0429,0.2827,5.2
+KR-82,032,Journalism and information,0.032,0.3087,17.6
+KR-82,072,Manufacturing and processing,0.0318,0.2126,33.7
+KR-82,101,Personal services,0.0298,0.1817,33.6
+KR-82,011,Education,0.0284,0.1948,29.2
+KR-82,042,Law,0.0276,0.198,17.9
+KR-82,081,Agriculture,0.0256,0.1911,34.7
+KR-82,092,Welfare,0.0224,0.2627,8.2
+KR-82,053,Physical sciences,0.0218,0.2398,29.4
+KR-82,022,Humanities,0.0195,0.2642,23.1
+KR-82,054,Mathematics and statistics,0.0175,0.279,5.8
+KR-82,082,Forestry,0.0048,0.1266,34.9
+KR-88,091,Health,0.1818,0.1443,38.3
+KR-88,041,Business and administration,0.1626,0.2613,13.0
+KR-88,021,Arts,0.1059,0.2516,28.2
+KR-88,071,Engineering,0.1,0.22,25.3
+KR-88,011,Education,0.0894,0.1884,32.7
+KR-88,061,ICT,0.0817,0.2862,6.3
+KR-88,092,Welfare,0.0572,0.2627,8.2
+KR-88,031,Social and behavioural sciences,0.0447,0.2463,21.5
+KR-88,073,Architecture and construction,0.0358,0.2058,7.5
+KR-88,072,Manufacturing and processing,0.0302,0.2065,38.2
+KR-88,051,Biological sciences,0.0298,0.2285,29.6
+KR-88,023,Languages,0.0278,0.2989,19.0
+KR-88,032,Journalism and information,0.0185,0.2834,28.5
+KR-88,101,Personal services,0.0173,0.2457,26.3
+KR-88,022,Humanities,0.0089,0.2659,19.6
+KR-88,042,Law,0.0044,0.198,17.9
+KR-88,052,Environment,0.0024,0.2518,16.2
+KR-88,082,Forestry,0.0006,0.1266,34.9
+KR-88,081,Agriculture,0.0006,0.1882,38.4
+KR-88,053,Physical sciences,0.0004,0.2279,35.8
+KR-382,101,Personal services,1.0,0.257,12.7
+KR-253,011,Education,1.0,0.1825,34.9
+KR-84,011,Education,0.1442,0.1909,31.3
+KR-84,041,Business and administration,0.1363,0.2581,12.5
+KR-84,023,Languages,0.1281,0.3048,17.9
+KR-84,092,Welfare,0.1032,0.2627,8.2
+KR-84,091,Health,0.0849,0.1349,37.0
+KR-84,071,Engineering,0.0694,0.2203,25.9
+KR-84,021,Arts,0.0692,0.2668,24.9
+KR-84,031,Social and behavioural sciences,0.0692,0.2626,13.8
+KR-84,061,ICT,0.0576,0.2877,6.9
+KR-84,073,Architecture and construction,0.0282,0.2022,8.2
+KR-84,101,Personal services,0.0233,0.1909,32.6
+KR-84,072,Manufacturing and processing,0.0178,0.2078,29.6
+KR-84,032,Journalism and information,0.0159,0.2953,23.4
+KR-84,042,Law,0.0131,0.198,17.9
+KR-84,053,Physical sciences,0.0097,0.2231,24.9
+KR-84,051,Biological sciences,0.0095,0.2285,29.6
+KR-84,054,Mathematics and statistics,0.0061,0.2971,3.9
+KR-84,081,Agriculture,0.0056,0.1884,38.1
+KR-84,082,Forestry,0.0053,0.1266,34.9
+KR-84,052,Environment,0.002,0.2518,16.2
+KR-84,022,Humanities,0.001,0.2637,24.1
+KR-84,084,Veterinary,0.0004,0.1467,66.0
+KR-61,091,Health,0.3097,0.1346,39.6
+KR-61,071,Engineering,0.1803,0.2208,17.7
+KR-61,092,Welfare,0.1336,0.2627,8.2
+KR-61,101,Personal services,0.1018,0.2295,28.2
+KR-61,072,Manufacturing and processing,0.0548,0.2051,48.2
+KR-61,021,Arts,0.0493,0.2793,22.7
+KR-61,041,Business and administration,0.0357,0.2571,12.7
+KR-61,051,Biological sciences,0.0344,0.2285,29.6
+KR-61,081,Agriculture,0.0208,0.1903,35.7
+KR-61,011,Education,0.0201,0.1825,34.9
+KR-61,031,Social and behavioural sciences,0.0156,0.2254,26.5
+KR-61,084,Veterinary,0.0123,0.1467,66.0
+KR-61,082,Forestry,0.0084,0.1266,34.9
+KR-61,061,ICT,0.0078,0.2871,6.4
+KR-61,054,Mathematics and statistics,0.0071,0.2971,3.9
+KR-61,022,Humanities,0.0058,0.2637,24.1
+KR-61,053,Physical sciences,0.0013,0.2279,35.8
+KR-61,073,Architecture and construction,0.0006,0.2105,6.6
+KR-61,023,Languages,0.0006,0.3026,18.3
+KR-95,091,Health,0.2117,0.1289,40.6
+KR-95,041,Business and administration,0.1695,0.2664,15.1
+KR-95,021,Arts,0.0877,0.262,25.8
+KR-95,061,ICT,0.0802,0.2877,6.9
+KR-95,073,Architecture and construction,0.0668,0.2023,8.1
+KR-95,071,Engineering,0.0589,0.2242,20.1
+KR-95,031,Social and behavioural sciences,0.0589,0.2756,15.6
+KR-95,023,Languages,0.0537,0.2961,19.6
+KR-95,101,Personal services,0.0399,0.1817,33.6
+KR-95,092,Welfare,0.0386,0.2627,8.2
+KR-95,072,Manufacturing and processing,0.0291,0.207,34.7
+KR-95,032,Journalism and information,0.0236,0.3087,17.6
+KR-95,042,Law,0.0196,0.198,17.9
+KR-95,011,Education,0.0196,0.1717,42.1
+KR-95,022,Humanities,0.0151,0.2637,24.1
+KR-95,054,Mathematics and statistics,0.0098,0.2971,3.9
+KR-95,051,Biological sciences,0.0092,0.2285,29.6
+KR-95,053,Physical sciences,0.0079,0.2279,35.8
+KR-95,052,Environment,0.0003,0.2518,16.2
+KR-97,021,Arts,0.143,0.2856,21.8
+KR-97,041,Business and administration,0.1163,0.2592,14.6
+KR-97,092,Welfare,0.1056,0.2627,8.2
+KR-97,071,Engineering,0.101,0.2159,22.4
+KR-97,023,Languages,0.1005,0.3063,17.6
+KR-97,031,Social and behavioural sciences,0.0778,0.2528,20.8
+KR-97,073,Architecture and construction,0.067,0.2061,7.4
+KR-97,091,Health,0.0607,0.1225,34.8
+KR-97,061,ICT,0.0505,0.2871,6.4
+KR-97,032,Journalism and information,0.0477,0.2939,24.0
+KR-97,101,Personal services,0.0306,0.1817,33.6
+KR-97,072,Manufacturing and processing,0.0233,0.2077,29.5
+KR-97,022,Humanities,0.0216,0.265,21.5
+KR-97,042,Law,0.0216,0.198,17.9
+KR-97,051,Biological sciences,0.0142,0.2285,29.6
+KR-97,053,Physical sciences,0.0096,0.2279,35.8
+KR-97,011,Education,0.0051,0.1825,34.9
+KR-97,054,Mathematics and statistics,0.004,0.265,7.3
+KR-99,041,Business and administration,0.1368,0.264,15.8
+KR-99,023,Languages,0.1351,0.2971,19.4
+KR-99,061,ICT,0.1102,0.2846,5.9
+KR-99,021,Arts,0.1073,0.2575,26.4
+KR-99,031,Social and behavioural sciences,0.0997,0.2477,22.8
+KR-99,091,Health,0.0785,0.234,29.7
+KR-99,022,Humanities,0.0718,0.2644,22.6
+KR-99,054,Mathematics and statistics,0.0481,0.2869,4.9
+KR-99,053,Physical sciences,0.0308,0.2275,34.7
+KR-99,032,Journalism and information,0.0296,0.2672,35.5
+KR-99,051,Biological sciences,0.0296,0.2285,29.6
+KR-99,092,Welfare,0.0279,0.2627,8.2
+KR-99,101,Personal services,0.027,0.2123,25.1
+KR-99,011,Education,0.0262,0.1593,50.2
+KR-99,042,Law,0.0177,0.198,17.9
+KR-99,072,Manufacturing and processing,0.0131,0.2059,43.1
+KR-99,071,Engineering,0.0106,0.2326,25.7
+KR-100,041,Business and administration,0.241,0.2624,14.3
+KR-100,071,Engineering,0.1513,0.2156,24.9
+KR-100,023,Languages,0.0816,0.2974,19.3
+KR-100,021,Arts,0.0688,0.2635,25.9
+KR-100,091,Health,0.0659,0.1425,35.1
+KR-100,061,ICT,0.0611,0.2897,7.6
+KR-100,011,Education,0.0581,0.1907,31.8
+KR-100,031,Social and behavioural sciences,0.0422,0.2753,11.9
+KR-100,022,Humanities,0.0367,0.2656,20.3
+KR-100,072,Manufacturing and processing,0.0325,0.2074,31.4
+KR-100,042,Law,0.0303,0.198,17.9
+KR-100,032,Journalism and information,0.0234,0.3087,17.6
+KR-100,051,Biological sciences,0.0212,0.2285,29.6
+KR-100,092,Welfare,0.0201,0.2627,8.2
+KR-100,073,Architecture and construction,0.0201,0.2054,7.6
+KR-100,054,Mathematics and statistics,0.0181,0.2884,4.8
+KR-100,101,Personal services,0.0137,0.1817,33.6
+KR-100,053,Physical sciences,0.0108,0.2429,27.7
+KR-100,052,Environment,0.0029,0.2518,16.2
+KR-102,021,Arts,0.3052,0.2501,28.8
+KR-102,041,Business and administration,0.1815,0.2598,12.0
+KR-102,023,Languages,0.15,0.2968,19.4
+KR-102,061,ICT,0.081,0.2861,6.1
+KR-102,091,Health,0.0554,0.1835,36.6
+KR-102,092,Welfare,0.0512,0.2627,8.2
+KR-102,032,Journalism and information,0.0389,0.2831,28.6
+KR-102,054,Mathematics and statistics,0.0305,0.2971,3.9
+KR-102,031,Social and behavioural sciences,0.0269,0.2814,6.0
+KR-102,071,Engineering,0.022,0.2208,17.7
+KR-102,101,Personal services,0.0169,0.1817,33.6
+KR-102,053,Physical sciences,0.0162,0.2279,35.8
+KR-102,022,Humanities,0.0123,0.2637,24.1
+KR-102,072,Manufacturing and processing,0.012,0.2051,48.2
+KR-235,041,Business and administration,0.2084,0.2645,16.5
+KR-235,071,Engineering,0.156,0.2231,22.7
+KR-235,021,Arts,0.1294,0.2983,19.4
+KR-235,091,Health,0.1063,0.1297,36.7
+KR-235,061,ICT,0.0967,0.2864,6.4
+KR-235,073,Architecture and construction,0.0817,0.2064,7.4
+KR-235,031,Social and behavioural sciences,0.0487,0.2654,19.3
+KR-235,023,Languages,0.0378,0.2873,21.3
+KR-235,092,Welfare,0.0293,0.2627,8.2
+KR-235,101,Personal services,0.0266,0.1924,32.4
+KR-235,022,Humanities,0.0232,0.2637,24.1
+KR-235,011,Education,0.0232,0.1593,50.2
+KR-235,032,Journalism and information,0.0204,0.3087,17.6
+KR-235,072,Manufacturing and processing,0.0061,0.2051,48.2
+KR-235,104,Transport services,0.0061,0.1729,28.1
+KR-103,021,Arts,0.2306,0.2798,22.9
+KR-103,041,Business and administration,0.1909,0.2633,14.5
+KR-103,091,Health,0.156,0.119,42.1
+KR-103,061,ICT,0.0968,0.2838,5.6
+KR-103,101,Personal services,0.0735,0.2075,30.7
+KR-103,092,Welfare,0.0624,0.2627,8.2
+KR-103,071,Engineering,0.0555,0.2322,25.1
+KR-103,073,Architecture and construction,0.0481,0.2046,7.7
+KR-103,023,Languages,0.0386,0.3049,17.9
+KR-103,032,Journalism and information,0.0227,0.3087,17.6
+KR-103,072,Manufacturing and processing,0.0206,0.2068,35.6
+KR-103,051,Biological sciences,0.0026,0.2285,29.6
+KR-103,031,Social and behavioural sciences,0.0016,0.2944,13.4
+KR-104,091,Health,0.2812,0.1303,37.2
+KR-104,071,Engineering,0.1281,0.2033,23.3
+KR-104,073,Architecture and construction,0.1065,0.2052,7.6
+KR-104,041,Business and administration,0.0831,0.257,12.7
+KR-104,021,Arts,0.0692,0.2638,26.7
+KR-104,101,Personal services,0.0623,0.192,32.4
+KR-104,031,Social and behavioural sciences,0.0619,0.2541,21.5
+KR-104,023,Languages,0.0562,0.2856,21.6
+KR-104,011,Education,0.0492,0.1655,46.1
+KR-104,092,Welfare,0.0292,0.2627,8.2
+KR-104,061,ICT,0.0265,0.2877,6.7
+KR-104,032,Journalism and information,0.0146,0.3087,17.6
+KR-104,051,Biological sciences,0.0115,0.2285,29.6
+KR-104,072,Manufacturing and processing,0.0104,0.2051,48.2
+KR-104,084,Veterinary,0.005,0.1467,66.0
+KR-104,081,Agriculture,0.005,0.1918,33.9
+KR-105,041,Business and administration,0.2642,0.259,13.9
+KR-105,071,Engineering,0.1949,0.2181,24.3
+KR-105,021,Arts,0.0738,0.2325,31.6
+KR-105,073,Architecture and construction,0.0677,0.2062,7.4
+KR-105,101,Personal services,0.0528,0.1845,33.3
+KR-105,031,Social and behavioural sciences,0.0481,0.2671,15.8
+KR-105,051,Biological sciences,0.045,0.2285,29.6
+KR-105,023,Languages,0.0418,0.2997,18.9
+KR-105,091,Health,0.0397,0.1293,35.0
+KR-105,061,ICT,0.0338,0.2871,6.4
+KR-105,072,Manufacturing and processing,0.033,0.2072,33.3
+KR-105,022,Humanities,0.0253,0.265,21.5
+KR-105,053,Physical sciences,0.0192,0.2393,27.6
+KR-105,092,Welfare,0.0187,0.2627,8.2
+KR-105,032,Journalism and information,0.0184,0.3087,17.6
+KR-105,054,Mathematics and statistics,0.0078,0.265,7.3
+KR-105,011,Education,0.0071,0.1825,34.9
+KR-105,052,Environment,0.0045,0.2518,16.2
+KR-105,082,Forestry,0.002,0.1266,34.9
+KR-105,081,Agriculture,0.002,0.1882,38.4
+KR-105,104,Transport services,0.0003,0.1729,28.1
+KR-106,071,Engineering,0.2607,0.2123,23.7
+KR-106,041,Business and administration,0.2414,0.257,12.7
+KR-106,091,Health,0.1311,0.121,35.2
+KR-106,021,Arts,0.1164,0.2773,23.0
+KR-106,073,Architecture and construction,0.1017,0.2001,8.5
+KR-106,061,ICT,0.0619,0.2846,5.9
+KR-106,092,Welfare,0.0392,0.2627,8.2
+KR-106,101,Personal services,0.0244,0.2106,30.3
+KR-106,011,Education,0.0221,0.1593,50.2
+KR-106,104,Transport services,0.0011,0.1729,28.1
+KR-107,041,Business and administration,0.2489,0.2621,13.7
+KR-107,071,Engineering,0.1561,0.2181,24.3
+KR-107,091,Health,0.1192,0.1231,41.1
+KR-107,061,ICT,0.1075,0.2848,5.8
+KR-107,073,Architecture and construction,0.0632,0.2045,7.7
+KR-107,021,Arts,0.0595,0.2374,30.8
+KR-107,023,Languages,0.0507,0.2977,19.2
+KR-107,101,Personal services,0.0396,0.196,32.0
+KR-107,072,Manufacturing and processing,0.0293,0.2077,29.5
+KR-107,032,Journalism and information,0.0287,0.2901,25.6
+KR-107,092,Welfare,0.0267,0.2627,8.2
+KR-107,011,Education,0.0223,0.1762,39.1
+KR-107,051,Biological sciences,0.0196,0.2285,29.6
+KR-107,053,Physical sciences,0.0078,0.2279,35.8
+KR-107,031,Social and behavioural sciences,0.0064,0.285,4.1
+KR-107,042,Law,0.0061,0.198,17.9
+KR-107,104,Transport services,0.0049,0.1729,28.1
+KR-107,052,Environment,0.0034,0.2518,16.2
+KR-109,041,Business and administration,0.2282,0.2592,14.6
+KR-109,071,Engineering,0.1598,0.2183,24.8
+KR-109,023,Languages,0.1053,0.2937,20.0
+KR-109,021,Arts,0.0899,0.2479,28.9
+KR-109,061,ICT,0.0816,0.2874,6.7
+KR-109,031,Social and behavioural sciences,0.0585,0.2817,10.2
+KR-109,092,Welfare,0.0484,0.2627,8.2
+KR-109,073,Architecture and construction,0.0373,0.207,7.3
+KR-109,032,Journalism and information,0.0373,0.296,23.1
+KR-109,101,Personal services,0.0345,0.1817,33.6
+KR-109,042,Law,0.0243,0.198,17.9
+KR-109,022,Humanities,0.0219,0.265,21.5
+KR-109,072,Manufacturing and processing,0.0213,0.208,27.1
+KR-109,051,Biological sciences,0.0145,0.2285,29.6
+KR-109,053,Physical sciences,0.0142,0.2449,26.6
+KR-109,052,Environment,0.0092,0.2518,16.2
+KR-109,054,Mathematics and statistics,0.0089,0.265,7.3
+KR-109,091,Health,0.0049,0.1438,40.3
+KR-112,021,Arts,0.2569,0.2501,28.7
+KR-112,041,Business and administration,0.1456,0.2598,13.9
+KR-112,011,Education,0.109,0.1921,31.1
+KR-112,071,Engineering,0.0953,0.2265,21.6
+KR-112,073,Architecture and construction,0.064,0.2059,7.5
+KR-112,042,Law,0.0457,0.198,17.9
+KR-112,023,Languages,0.045,0.2946,19.8
+KR-112,061,ICT,0.045,0.2888,7.2
+KR-112,032,Journalism and information,0.0427,0.3087,17.6
+KR-112,092,Welfare,0.0404,0.2627,8.2
+KR-112,022,Humanities,0.0351,0.2666,18.3
+KR-112,051,Biological sciences,0.0343,0.2285,29.6
+KR-112,101,Personal services,0.0305,0.2276,28.4
+KR-112,031,Social and behavioural sciences,0.003,0.2944,13.4
+KR-112,053,Physical sciences,0.003,0.2279,35.8
+KR-112,091,Health,0.0019,0.1438,40.3
+KR-112,072,Manufacturing and processing,0.0019,0.2051,48.2
+KR-112,054,Mathematics and statistics,0.0008,0.265,7.3
+KR-113,041,Business and administration,0.1426,0.2601,15.3
+KR-113,061,ICT,0.1132,0.2868,6.7
+KR-113,021,Arts,0.1106,0.2919,20.8
+KR-113,091,Health,0.0875,0.1255,33.8
+KR-113,071,Engineering,0.0832,0.2143,25.4
+KR-113,101,Personal services,0.0803,0.2361,27.4
+KR-113,073,Architecture and construction,0.0755,0.2079,7.1
+KR-113,023,Languages,0.0687,0.2903,20.7
+KR-113,072,Manufacturing and processing,0.0404,0.2123,37.1
+KR-113,051,Biological sciences,0.0385,0.2285,29.6
+KR-113,092,Welfare,0.0377,0.2627,8.2
+KR-113,042,Law,0.0355,0.198,17.9
+KR-113,031,Social and behavioural sciences,0.034,0.2304,26.1
+KR-113,011,Education,0.0196,0.1593,50.2
+KR-113,082,Forestry,0.0091,0.1266,34.9
+KR-113,081,Agriculture,0.0091,0.1882,38.4
+KR-113,104,Transport services,0.0063,0.1729,28.1
+KR-113,022,Humanities,0.003,0.2675,16.4
+KR-113,053,Physical sciences,0.003,0.2279,35.8
+KR-113,054,Mathematics and statistics,0.0023,0.265,7.3
+KR-178,021,Arts,0.1744,0.2366,31.0
+KR-178,091,Health,0.1732,0.1192,42.6
+KR-178,101,Personal services,0.1576,0.2308,28.0
+KR-178,041,Business and administration,0.1229,0.257,12.7
+KR-178,092,Welfare,0.1129,0.2627,8.2
+KR-178,061,ICT,0.0836,0.2877,6.7
+KR-178,011,Education,0.0721,0.1738,40.7
+KR-178,022,Humanities,0.0404,0.2675,16.4
+KR-178,023,Languages,0.0351,0.3168,15.5
+KR-178,071,Engineering,0.0279,0.2326,25.7
+KR-114,091,Health,0.5804,0.1244,41.8
+KR-114,041,Business and administration,0.2234,0.2636,18.2
+KR-114,092,Welfare,0.0792,0.2627,8.2
+KR-114,011,Education,0.0496,0.1825,34.9
+KR-114,071,Engineering,0.0361,0.2228,24.2
+KR-114,061,ICT,0.0225,0.2938,9.4
+KR-114,052,Environment,0.0089,0.2518,16.2
+KR-254,011,Education,1.0,0.1925,30.6
+KR-14,071,Engineering,0.2384,0.2221,24.9
+KR-14,041,Business and administration,0.0946,0.2598,15.1
+KR-14,021,Arts,0.0783,0.234,31.6
+KR-14,023,Languages,0.0738,0.2979,19.2
+KR-14,011,Education,0.0638,0.1942,29.7
+KR-14,031,Social and behavioural sciences,0.0574,0.2687,15.1
+KR-14,091,Health,0.0519,0.1708,32.1
+KR-14,053,Physical sciences,0.0516,0.2429,23.4
+KR-14,051,Biological sciences,0.0508,0.2285,29.6
+KR-14,072,Manufacturing and processing,0.0472,0.2115,27.2
+KR-14,061,ICT,0.0398,0.2897,7.6
+KR-14,073,Architecture and construction,0.0308,0.2078,7.1
+KR-14,101,Personal services,0.0243,0.2306,25.3
+KR-14,054,Mathematics and statistics,0.0203,0.2812,5.6
+KR-14,022,Humanities,0.02,0.2652,21.1
+KR-14,032,Journalism and information,0.0169,0.2858,27.4
+KR-14,104,Transport services,0.0129,0.1729,28.1
+KR-14,092,Welfare,0.0125,0.2627,8.2
+KR-14,081,Agriculture,0.0075,0.1897,36.5
+KR-14,082,Forestry,0.0043,0.1266,34.9
+KR-14,084,Veterinary,0.0032,0.1467,66.0
+KR-115,023,Languages,0.4769,0.3026,18.3
+KR-115,041,Business and administration,0.1846,0.261,14.9
+KR-115,031,Social and behavioural sciences,0.0895,0.2765,15.3
+KR-115,101,Personal services,0.0819,0.2279,28.4
+KR-115,061,ICT,0.0688,0.288,6.8
+KR-115,092,Welfare,0.0286,0.2627,8.2
+KR-115,032,Journalism and information,0.0231,0.3087,17.6
+KR-115,011,Education,0.0199,0.1984,27.5
+KR-115,071,Engineering,0.0155,0.2326,25.7
+KR-115,022,Humanities,0.0056,0.2637,24.1
+KR-115,054,Mathematics and statistics,0.0056,0.2971,3.9
+KR-116,091,Health,0.1685,0.1475,35.9
+KR-116,061,ICT,0.1573,0.2871,6.4
+KR-116,023,Languages,0.1089,0.304,18.0
+KR-116,021,Arts,0.0951,0.2307,32.1
+KR-116,051,Biological sciences,0.0838,0.2285,29.6
+KR-116,041,Business and administration,0.0691,0.257,12.7
+KR-116,031,Social and behavioural sciences,0.0484,0.2295,26.4
+KR-116,073,Architecture and construction,0.0398,0.2105,6.6
+KR-116,072,Manufacturing and processing,0.0385,0.2073,33.5
+KR-116,101,Personal services,0.0354,0.1817,33.6
+KR-116,011,Education,0.0328,0.1593,50.2
+KR-116,082,Forestry,0.0294,0.1266,34.9
+KR-116,081,Agriculture,0.0294,0.1882,38.4
+KR-116,092,Welfare,0.0233,0.2627,8.2
+KR-116,022,Humanities,0.0225,0.2675,16.4
+KR-116,053,Physical sciences,0.0177,0.2209,19.9
+KR-117,021,Arts,0.2479,0.2577,27.0
+KR-117,041,Business and administration,0.1584,0.2583,12.4
+KR-117,071,Engineering,0.1296,0.2133,25.8
+KR-117,061,ICT,0.1259,0.2862,6.3
+KR-117,011,Education,0.0556,0.195,29.1
+KR-117,023,Languages,0.0419,0.2992,19.0
+KR-117,091,Health,0.0361,0.1268,34.1
+KR-117,101,Personal services,0.0357,0.1817,33.6
+KR-117,031,Social and behavioural sciences,0.0307,0.287,6.1
+KR-117,032,Journalism and information,0.0281,0.2879,26.5
+KR-117,022,Humanities,0.0191,0.2637,24.1
+KR-117,072,Manufacturing and processing,0.0173,0.2168,42.5
+KR-117,051,Biological sciences,0.017,0.2285,29.6
+KR-117,073,Architecture and construction,0.0155,0.203,8.0
+KR-117,042,Law,0.0155,0.198,17.9
+KR-117,092,Welfare,0.0148,0.2627,8.2
+KR-117,052,Environment,0.0108,0.2518,16.2
+KR-119,091,Health,0.2028,0.1424,38.4
+KR-119,041,Business and administration,0.1364,0.2604,14.2
+KR-119,101,Personal services,0.0907,0.1997,31.6
+KR-119,021,Arts,0.0697,0.2839,21.9
+KR-119,071,Engineering,0.0686,0.224,23.2
+KR-119,011,Education,0.0592,0.1705,42.9
+KR-119,061,ICT,0.0427,0.2892,7.4
+KR-119,073,Architecture and construction,0.0409,0.2044,7.8
+KR-119,092,Welfare,0.0397,0.2627,8.2
+KR-119,031,Social and behavioural sciences,0.039,0.2753,15.2
+KR-119,042,Law,0.0375,0.198,17.9
+KR-119,023,Languages,0.0304,0.2975,19.3
+KR-119,072,Manufacturing and processing,0.03,0.2081,27.5
+KR-119,081,Agriculture,0.0217,0.1905,35.5
+KR-119,032,Journalism and information,0.0195,0.3087,17.6
+KR-119,022,Humanities,0.015,0.2637,24.1
+KR-119,051,Biological sciences,0.0135,0.2285,29.6
+KR-119,053,Physical sciences,0.012,0.2209,19.9
+KR-119,054,Mathematics and statistics,0.0112,0.2971,3.9
+KR-119,082,Forestry,0.0079,0.1266,34.9
+KR-119,084,Veterinary,0.0064,0.1467,66.0
+KR-119,052,Environment,0.0052,0.2518,16.2
+KR-120,031,Social and behavioural sciences,0.2145,0.2677,13.3
+KR-120,041,Business and administration,0.1968,0.257,12.7
+KR-120,071,Engineering,0.177,0.2226,26.5
+KR-120,023,Languages,0.1251,0.3006,18.7
+KR-120,032,Journalism and information,0.0828,0.3087,17.6
+KR-120,061,ICT,0.0612,0.2871,6.4
+KR-120,053,Physical sciences,0.0486,0.2517,22.9
+KR-120,022,Humanities,0.045,0.2656,20.2
+KR-120,051,Biological sciences,0.0276,0.2285,29.6
+KR-120,054,Mathematics and statistics,0.0216,0.265,7.3
+KR-121,021,Arts,0.401,0.2791,23.4
+KR-121,041,Business and administration,0.1518,0.2666,13.3
+KR-121,061,ICT,0.1348,0.2843,5.7
+KR-121,071,Engineering,0.0694,0.2305,24.3
+KR-121,073,Architecture and construction,0.047,0.2067,7.3
+KR-121,031,Social and behavioural sciences,0.0436,0.2767,17.7
+KR-121,054,Mathematics and statistics,0.0381,0.265,7.3
+KR-121,023,Languages,0.0374,0.3046,17.9
+KR-121,051,Biological sciences,0.0354,0.2285,29.6
+KR-121,092,Welfare,0.0252,0.2627,8.2
+KR-121,042,Law,0.0068,0.198,17.9
+KR-121,022,Humanities,0.0061,0.2637,24.1
+KR-121,072,Manufacturing and processing,0.0034,0.2089,20.8
+KR-36,071,Engineering,0.4089,0.2243,22.6
+KR-36,073,Architecture and construction,0.1273,0.2021,8.2
+KR-36,021,Arts,0.1125,0.2548,26.9
+KR-36,041,Business and administration,0.1016,0.257,12.7
+KR-36,061,ICT,0.0789,0.2888,7.2
+KR-36,023,Languages,0.0448,0.2951,19.8
+KR-36,072,Manufacturing and processing,0.0432,0.2082,25.6
+KR-36,053,Physical sciences,0.0243,0.2279,35.8
+KR-36,101,Personal services,0.0234,0.1817,33.6
+KR-36,022,Humanities,0.0181,0.2637,24.1
+KR-36,052,Environment,0.0093,0.2518,16.2
+KR-36,091,Health,0.0076,0.1438,40.3
+KR-255,011,Education,1.0,0.1825,34.9
+KR-19,071,Engineering,0.138,0.2064,22.7
+KR-19,031,Social and behavioural sciences,0.1027,0.2776,9.6
+KR-19,011,Education,0.093,0.1978,27.8
+KR-19,051,Biological sciences,0.0924,0.2285,29.6
+KR-19,091,Health,0.0811,0.1609,33.6
+KR-19,021,Arts,0.08,0.2258,33.4
+KR-19,022,Humanities,0.0771,0.2645,22.4
+KR-19,041,Business and administration,0.0689,0.257,12.7
+KR-19,023,Languages,0.0558,0.294,20.0
+KR-19,072,Manufacturing and processing,0.0361,0.2117,25.1
+KR-19,053,Physical sciences,0.0314,0.2451,22.1
+KR-19,061,ICT,0.0308,0.2871,6.4
+KR-19,073,Architecture and construction,0.0241,0.2042,7.8
+KR-19,054,Mathematics and statistics,0.0168,0.2778,5.9
+KR-19,101,Personal services,0.0161,0.2576,13.6
+KR-19,081,Agriculture,0.0122,0.1901,36.0
+KR-19,032,Journalism and information,0.0091,0.3087,17.6
+KR-19,052,Environment,0.0087,0.2518,16.2
+KR-19,104,Transport services,0.0073,0.1729,28.1
+KR-19,084,Veterinary,0.0066,0.1467,66.0
+KR-19,092,Welfare,0.0061,0.2627,8.2
+KR-19,082,Forestry,0.0056,0.1266,34.9
+KR-40,041,Business and administration,0.2514,0.2593,12.1
+KR-40,071,Engineering,0.1805,0.2221,25.5
+KR-40,031,Social and behavioural sciences,0.1135,0.2791,11.6
+KR-40,073,Architecture and construction,0.0947,0.2061,7.5
+KR-40,023,Languages,0.0526,0.2954,19.7
+KR-40,021,Arts,0.0493,0.2331,31.4
+KR-40,061,ICT,0.0404,0.2871,6.4
+KR-40,054,Mathematics and statistics,0.036,0.2798,5.7
+KR-40,053,Physical sciences,0.0343,0.2407,19.0
+KR-40,092,Welfare,0.0316,0.2627,8.2
+KR-40,022,Humanities,0.0288,0.2656,20.3
+KR-40,072,Manufacturing and processing,0.0205,0.2089,20.8
+KR-40,101,Personal services,0.0199,0.1817,33.6
+KR-40,052,Environment,0.0183,0.2518,16.2
+KR-40,051,Biological sciences,0.0161,0.2285,29.6
+KR-40,082,Forestry,0.0061,0.1266,34.9
+KR-40,081,Agriculture,0.0061,0.1882,38.4
+KR-125,011,Education,0.3071,0.172,42.8
+KR-125,021,Arts,0.168,0.2102,37.6
+KR-125,022,Humanities,0.1444,0.2675,16.4
+KR-125,023,Languages,0.1391,0.3026,18.3
+KR-125,092,Welfare,0.1155,0.2627,8.2
+KR-125,041,Business and administration,0.1024,0.257,12.7
+KR-125,061,ICT,0.0236,0.2871,6.4
+KR-126,032,Journalism and information,0.1619,0.3037,19.8
+KR-126,041,Business and administration,0.1348,0.257,12.7
+KR-126,023,Languages,0.1348,0.2967,19.4
+KR-126,021,Arts,0.1001,0.2561,26.7
+KR-126,092,Welfare,0.082,0.2627,8.2
+KR-126,061,ICT,0.0782,0.2868,6.9
+KR-126,072,Manufacturing and processing,0.0427,0.2142,43.7
+KR-126,071,Engineering,0.0351,0.2326,25.7
+KR-126,091,Health,0.0288,0.1438,40.3
+KR-126,031,Social and behavioural sciences,0.0285,0.285,4.1
+KR-126,051,Biological sciences,0.0271,0.2285,29.6
+KR-126,053,Physical sciences,0.0264,0.2279,35.8
+KR-126,022,Humanities,0.0243,0.265,21.5
+KR-126,101,Personal services,0.0243,0.1817,33.6
+KR-126,011,Education,0.0208,0.1825,34.9
+KR-126,082,Forestry,0.017,0.1266,34.9
+KR-126,081,Agriculture,0.017,0.1882,38.4
+KR-126,054,Mathematics and statistics,0.016,0.265,7.3
+KR-128,011,Education,0.2093,0.1926,30.7
+KR-128,041,Business and administration,0.1961,0.2646,13.1
+KR-128,092,Welfare,0.096,0.2627,8.2
+KR-128,091,Health,0.0831,0.1438,40.3
+KR-128,021,Arts,0.0814,0.2879,21.2
+KR-128,061,ICT,0.0758,0.2849,5.8
+KR-128,072,Manufacturing and processing,0.0678,0.2094,46.1
+KR-128,101,Personal services,0.0556,0.2234,28.9
+KR-128,071,Engineering,0.0355,0.2156,19.1
+KR-128,051,Biological sciences,0.032,0.2285,29.6
+KR-128,031,Social and behavioural sciences,0.0264,0.2254,26.5
+KR-128,073,Architecture and construction,0.0229,0.2105,6.6
+KR-128,023,Languages,0.0097,0.3026,18.3
+KR-128,052,Environment,0.0083,0.2518,16.2
+KR-129,071,Engineering,0.1567,0.2261,24.3
+KR-129,091,Health,0.1238,0.1155,45.6
+KR-129,041,Business and administration,0.1066,0.2595,14.9
+KR-129,023,Languages,0.0903,0.3026,18.3
+KR-129,061,ICT,0.0818,0.2865,6.4
+KR-129,101,Personal services,0.0681,0.2267,28.5
+KR-129,022,Humanities,0.0598,0.2656,20.2
+KR-129,051,Biological sciences,0.0539,0.2285,29.6
+KR-129,073,Architecture and construction,0.0533,0.208,7.1
+KR-129,031,Social and behavioural sciences,0.0453,0.2495,22.7
+KR-129,072,Manufacturing and processing,0.0376,0.2075,31.2
+KR-129,092,Welfare,0.0373,0.2627,8.2
+KR-129,032,Journalism and information,0.0373,0.3087,17.6
+KR-129,021,Arts,0.0261,0.3071,17.9
+KR-129,042,Law,0.0219,0.198,17.9
+KR-131,041,Business and administration,0.1996,0.261,16.1
+KR-131,061,ICT,0.1743,0.2863,6.4
+KR-131,021,Arts,0.1205,0.2383,31.2
+KR-131,092,Welfare,0.1021,0.2627,8.2
+KR-131,011,Education,0.0874,0.1811,37.5
+KR-131,071,Engineering,0.0842,0.2244,20.1
+KR-131,023,Languages,0.0837,0.2972,19.4
+KR-131,022,Humanities,0.0524,0.2675,16.4
+KR-131,101,Personal services,0.0377,0.2651,24.1
+KR-131,073,Architecture and construction,0.0304,0.2105,6.6
+KR-131,031,Social and behavioural sciences,0.0276,0.2944,13.4
+KR-132,061,ICT,0.3119,0.2841,5.7
+KR-132,041,Business and administration,0.2572,0.257,12.7
+KR-132,023,Languages,0.1478,0.3026,18.3
+KR-132,031,Social and behavioural sciences,0.096,0.2584,19.6
+KR-132,092,Welfare,0.0883,0.2627,8.2
+KR-132,032,Journalism and information,0.0806,0.3087,17.6
+KR-132,071,Engineering,0.0144,0.2326,25.7
+KR-132,022,Humanities,0.0038,0.2675,16.4
+KR-133,071,Engineering,0.1813,0.2262,26.0
+KR-133,041,Business and administration,0.1574,0.257,12.7
+KR-133,031,Social and behavioural sciences,0.11,0.2722,11.2
+KR-133,023,Languages,0.0795,0.2981,19.2
+KR-133,021,Arts,0.0578,0.259,26.9
+KR-133,061,ICT,0.0554,0.2819,5.0
+KR-133,072,Manufacturing and processing,0.0549,0.2116,24.6
+KR-133,022,Humanities,0.0425,0.2655,20.3
+KR-133,051,Biological sciences,0.038,0.2285,29.6
+KR-133,032,Journalism and information,0.0335,0.2898,25.7
+KR-133,011,Education,0.0326,0.1954,28.9
+KR-133,053,Physical sciences,0.0317,0.249,24.4
+KR-133,101,Personal services,0.0305,0.2199,23.0
+KR-133,073,Architecture and construction,0.0286,0.2039,7.8
+KR-133,054,Mathematics and statistics,0.0286,0.2857,5.1
+KR-133,091,Health,0.0218,0.2159,31.4
+KR-133,092,Welfare,0.0157,0.2627,8.2
+KR-133,052,Environment,0.0001,0.2518,16.2
+KR-136,021,Arts,0.2224,0.2451,29.5
+KR-136,071,Engineering,0.0858,0.224,19.9
+KR-136,023,Languages,0.0815,0.2993,18.9
+KR-136,091,Health,0.075,0.1262,33.9
+KR-136,041,Business and administration,0.074,0.257,12.7
+KR-136,031,Social and behavioural sciences,0.0669,0.2689,13.8
+KR-136,011,Education,0.0493,0.1869,33.9
+KR-136,072,Manufacturing and processing,0.0468,0.2142,34.9
+KR-136,042,Law,0.0463,0.198,17.9
+KR-136,051,Biological sciences,0.0428,0.2285,29.6
+KR-136,101,Personal services,0.0418,0.2162,24.1
+KR-136,054,Mathematics and statistics,0.0403,0.2926,4.3
+KR-136,061,ICT,0.039,0.2911,8.2
+KR-136,053,Physical sciences,0.0272,0.2257,30.8
+KR-136,022,Humanities,0.0237,0.2637,24.1
+KR-136,032,Journalism and information,0.0232,0.3087,17.6
+KR-136,092,Welfare,0.0141,0.2627,8.2
+KR-137,091,Health,0.2433,0.1302,38.1
+KR-137,041,Business and administration,0.1424,0.2649,13.2
+KR-137,071,Engineering,0.1276,0.2117,21.6
+KR-137,021,Arts,0.1105,0.256,26.9
+KR-137,101,Personal services,0.0579,0.2266,28.5
+KR-137,061,ICT,0.0545,0.289,7.3
+KR-137,092,Welfare,0.0371,0.2627,8.2
+KR-137,023,Languages,0.0356,0.3168,15.5
+KR-137,073,Architecture and construction,0.0319,0.2052,7.6
+KR-137,032,Journalism and information,0.0312,0.3087,17.6
+KR-137,051,Biological sciences,0.0245,0.2285,29.6
+KR-137,084,Veterinary,0.0171,0.1467,66.0
+KR-137,081,Agriculture,0.0171,0.1918,33.9
+KR-137,022,Humanities,0.0171,0.2637,24.1
+KR-137,053,Physical sciences,0.0171,0.2279,35.8
+KR-137,042,Law,0.0156,0.198,17.9
+KR-137,072,Manufacturing and processing,0.0141,0.2051,48.2
+KR-137,052,Environment,0.0056,0.2518,16.2
+KR-138,061,ICT,0.205,0.2869,6.7
+KR-138,041,Business and administration,0.1948,0.258,13.6
+KR-138,071,Engineering,0.1803,0.2208,24.8
+KR-138,021,Arts,0.0769,0.233,32.3
+KR-138,073,Architecture and construction,0.0617,0.2038,7.9
+KR-138,051,Biological sciences,0.0525,0.2285,29.6
+KR-138,072,Manufacturing and processing,0.0368,0.2082,25.9
+KR-138,023,Languages,0.0366,0.2959,19.6
+KR-138,053,Physical sciences,0.0311,0.2487,24.6
+KR-138,032,Journalism and information,0.0281,0.3087,17.6
+KR-138,054,Mathematics and statistics,0.0222,0.2842,5.2
+KR-138,042,Law,0.0155,0.198,17.9
+KR-138,101,Personal services,0.0144,0.2287,28.3
+KR-138,031,Social and behavioural sciences,0.0111,0.285,4.1
+KR-138,022,Humanities,0.0092,0.2637,24.1
+KR-138,011,Education,0.0089,0.1825,34.9
+KR-138,104,Transport services,0.0081,0.1729,28.1
+KR-138,091,Health,0.0068,0.1438,40.3
+KR-92,041,Business and administration,0.5092,0.2571,12.9
+KR-92,091,Health,0.1505,0.1284,34.7
+KR-92,101,Personal services,0.127,0.2127,30.1
+KR-92,021,Arts,0.0798,0.2714,24.4
+KR-92,011,Education,0.0759,0.187,33.4
+KR-92,071,Engineering,0.0314,0.2152,26.9
+KR-92,104,Transport services,0.0236,0.1729,28.1
+KR-92,092,Welfare,0.0013,0.2627,8.2
+KR-92,061,ICT,0.0013,0.2871,6.4
+KR-243,091,Health,0.2553,0.1198,36.2
+KR-243,011,Education,0.1698,0.1807,37.8
+KR-243,092,Welfare,0.1312,0.2627,8.2
+KR-243,071,Engineering,0.1148,0.2165,25.9
+KR-243,101,Personal services,0.0799,0.2041,31.1
+KR-243,021,Arts,0.0756,0.3087,17.6
+KR-243,041,Business and administration,0.0685,0.2572,12.7
+KR-243,073,Architecture and construction,0.0599,0.2001,8.5
+KR-243,031,Social and behavioural sciences,0.0257,0.2254,26.5
+KR-243,072,Manufacturing and processing,0.0143,0.2051,48.2
+KR-243,061,ICT,0.005,0.2938,9.4
+KR-140,021,Arts,0.1819,0.2415,30.5
+KR-140,071,Engineering,0.1541,0.2166,26.1
+KR-140,061,ICT,0.0908,0.2881,7.1
+KR-140,023,Languages,0.0785,0.2987,19.0
+KR-140,101,Personal services,0.0715,0.2173,29.6
+KR-140,041,Business and administration,0.0662,0.2589,12.2
+KR-140,072,Manufacturing and processing,0.058,0.2115,27.5
+KR-140,073,Architecture and construction,0.0568,0.2024,8.1
+KR-140,054,Mathematics and statistics,0.0439,0.2971,3.9
+KR-140,091,Health,0.0331,0.1275,34.3
+KR-140,042,Law,0.0299,0.198,17.9
+KR-140,032,Journalism and information,0.0258,0.3087,17.6
+KR-140,031,Social and behavioural sciences,0.0234,0.2869,6.0
+KR-140,053,Physical sciences,0.0223,0.2303,34.5
+KR-140,092,Welfare,0.0205,0.2627,8.2
+KR-140,051,Biological sciences,0.0187,0.2285,29.6
+KR-140,022,Humanities,0.0158,0.2637,24.1
+KR-140,052,Environment,0.0088,0.2518,16.2
+KR-141,041,Business and administration,0.1579,0.2633,12.9
+KR-141,021,Arts,0.1269,0.2366,31.3
+KR-141,023,Languages,0.1207,0.2983,19.1
+KR-141,031,Social and behavioural sciences,0.1005,0.2784,12.5
+KR-141,071,Engineering,0.0949,0.2208,28.5
+KR-141,061,ICT,0.0639,0.288,7.1
+KR-141,042,Law,0.0564,0.198,17.9
+KR-141,091,Health,0.043,0.2277,30.4
+KR-141,032,Journalism and information,0.0426,0.2886,26.3
+KR-141,011,Education,0.0323,0.188,32.3
+KR-141,054,Mathematics and statistics,0.0288,0.2836,5.3
+KR-141,053,Physical sciences,0.028,0.2505,23.6
+KR-141,101,Personal services,0.0262,0.2603,17.4
+KR-141,092,Welfare,0.0241,0.2627,8.2
+KR-141,051,Biological sciences,0.0237,0.2285,29.6
+KR-141,072,Manufacturing and processing,0.0164,0.2184,41.7
+KR-141,022,Humanities,0.0138,0.2637,24.1
+KR-142,091,Health,0.1779,0.1287,42.7
+KR-142,071,Engineering,0.1766,0.2136,24.9
+KR-142,041,Business and administration,0.1717,0.2605,13.8
+KR-142,061,ICT,0.1045,0.2877,6.9
+KR-142,101,Personal services,0.0481,0.1817,33.6
+KR-142,051,Biological sciences,0.0464,0.2285,29.6
+KR-142,092,Welfare,0.0421,0.2627,8.2
+KR-142,023,Languages,0.0367,0.2939,20.0
+KR-142,011,Education,0.0318,0.1684,44.2
+KR-142,031,Social and behavioural sciences,0.029,0.2671,15.1
+KR-142,021,Arts,0.0279,0.3087,17.6
+KR-142,072,Manufacturing and processing,0.0251,0.2073,32.3
+KR-142,032,Journalism and information,0.0249,0.3087,17.6
+KR-142,022,Humanities,0.0176,0.2637,24.1
+KR-142,042,Law,0.0142,0.198,17.9
+KR-142,053,Physical sciences,0.0133,0.2279,35.8
+KR-142,073,Architecture and construction,0.0124,0.2105,6.6
+KR-143,041,Business and administration,0.3231,0.264,14.1
+KR-143,071,Engineering,0.1948,0.2157,24.4
+KR-143,061,ICT,0.1221,0.2859,6.2
+KR-143,023,Languages,0.0857,0.2951,19.8
+KR-143,031,Social and behavioural sciences,0.0472,0.2782,9.4
+KR-143,042,Law,0.0401,0.198,17.9
+KR-143,072,Manufacturing and processing,0.0283,0.2089,20.8
+KR-143,073,Architecture and construction,0.0245,0.2076,7.2
+KR-143,054,Mathematics and statistics,0.0242,0.2843,5.2
+KR-143,022,Humanities,0.0217,0.2665,18.5
+KR-143,092,Welfare,0.0214,0.2627,8.2
+KR-143,053,Physical sciences,0.0183,0.2419,28.2
+KR-143,021,Arts,0.0155,0.2594,27.6
+KR-143,101,Personal services,0.014,0.1817,33.6
+KR-143,051,Biological sciences,0.013,0.2285,29.6
+KR-143,011,Education,0.0059,0.1825,34.9
+KR-144,071,Engineering,0.2509,0.2172,21.1
+KR-144,041,Business and administration,0.1394,0.2655,13.3
+KR-144,011,Education,0.1227,0.191,31.7
+KR-144,091,Health,0.1163,0.1172,43.6
+KR-144,101,Personal services,0.0728,0.2421,26.7
+KR-144,092,Welfare,0.069,0.2627,8.2
+KR-144,021,Arts,0.0597,0.2504,27.9
+KR-144,023,Languages,0.0288,0.2961,19.6
+KR-144,061,ICT,0.0245,0.2923,8.8
+KR-144,072,Manufacturing and processing,0.0191,0.2072,32.8
+KR-144,032,Journalism and information,0.0181,0.2672,35.5
+KR-144,051,Biological sciences,0.0141,0.2285,29.6
+KR-144,073,Architecture and construction,0.0127,0.2078,7.1
+KR-144,084,Veterinary,0.0111,0.1467,66.0
+KR-144,081,Agriculture,0.0111,0.1918,33.9
+KR-144,031,Social and behavioural sciences,0.0101,0.2875,6.6
+KR-144,022,Humanities,0.0087,0.2637,24.1
+KR-144,104,Transport services,0.0064,0.1729,28.1
+KR-144,042,Law,0.0047,0.198,17.9
+KR-2712,091,Health,0.293,0.1166,45.6
+KR-2712,041,Business and administration,0.2343,0.257,12.7
+KR-2712,071,Engineering,0.105,0.2235,24.0
+KR-2712,021,Arts,0.0965,0.2649,25.2
+KR-2712,061,ICT,0.0564,0.2812,4.9
+KR-2712,092,Welfare,0.0558,0.2627,8.2
+KR-2712,011,Education,0.0433,0.1593,50.2
+KR-2712,072,Manufacturing and processing,0.0371,0.2145,43.6
+KR-2712,023,Languages,0.0295,0.2812,22.4
+KR-2712,101,Personal services,0.0289,0.1817,33.6
+KR-2712,032,Journalism and information,0.0203,0.3087,17.6
+KR-146,071,Engineering,0.2687,0.2283,23.8
+KR-146,041,Business and administration,0.1532,0.2578,12.5
+KR-146,061,ICT,0.1353,0.2827,5.4
+KR-146,031,Social and behavioural sciences,0.0666,0.2585,17.3
+KR-146,023,Languages,0.0615,0.2925,20.2
+KR-146,091,Health,0.0615,0.1529,31.2
+KR-146,051,Biological sciences,0.0573,0.2285,29.6
+KR-146,032,Journalism and information,0.0419,0.3087,17.6
+KR-146,073,Architecture and construction,0.0401,0.207,7.3
+KR-146,022,Humanities,0.0387,0.2637,24.1
+KR-146,053,Physical sciences,0.0293,0.2519,22.8
+KR-146,072,Manufacturing and processing,0.021,0.2089,20.8
+KR-146,054,Mathematics and statistics,0.0149,0.265,7.3
+KR-146,052,Environment,0.0068,0.2518,16.2
+KR-146,101,Personal services,0.0033,0.1817,33.6
+KR-147,041,Business and administration,0.238,0.257,12.8
+KR-147,061,ICT,0.1825,0.2864,6.6
+KR-147,071,Engineering,0.1697,0.2155,23.7
+KR-147,023,Languages,0.1174,0.2971,19.4
+KR-147,021,Arts,0.0854,0.2534,28.1
+KR-147,011,Education,0.0555,0.1714,43.2
+KR-147,073,Architecture and construction,0.0502,0.2105,6.6
+KR-147,054,Mathematics and statistics,0.0427,0.2971,3.9
+KR-147,091,Health,0.0192,0.1438,40.3
+KR-147,072,Manufacturing and processing,0.0192,0.2051,48.2
+KR-147,022,Humanities,0.0128,0.2675,16.4
+KR-147,052,Environment,0.0043,0.2518,16.2
+KR-147,101,Personal services,0.0021,0.2234,28.9
+KR-147,104,Transport services,0.0011,0.1729,28.1
+KR-149,041,Business and administration,0.1977,0.2612,13.3
+KR-149,031,Social and behavioural sciences,0.1444,0.2749,11.8
+KR-149,071,Engineering,0.1118,0.2252,24.8
+KR-149,091,Health,0.1009,0.1263,43.4
+KR-149,023,Languages,0.0808,0.299,19.0
+KR-149,051,Biological sciences,0.0495,0.2285,29.6
+KR-149,053,Physical sciences,0.048,0.2514,21.5
+KR-149,022,Humanities,0.0437,0.2651,21.2
+KR-149,021,Arts,0.0428,0.2401,30.9
+KR-149,061,ICT,0.0361,0.2863,6.2
+KR-149,073,Architecture and construction,0.0331,0.2044,7.8
+KR-149,054,Mathematics and statistics,0.0296,0.2859,5.1
+KR-149,072,Manufacturing and processing,0.0295,0.211,24.6
+KR-149,032,Journalism and information,0.0158,0.2875,26.7
+KR-149,011,Education,0.0156,0.1892,31.8
+KR-149,101,Personal services,0.0128,0.2104,25.6
+KR-149,092,Welfare,0.0049,0.2627,8.2
+KR-149,052,Environment,0.0031,0.2518,16.2
+KR-151,071,Engineering,0.2198,0.2185,26.6
+KR-151,041,Business and administration,0.1574,0.2601,14.3
+KR-151,031,Social and behavioural sciences,0.0942,0.2775,12.6
+KR-151,021,Arts,0.0762,0.2427,30.0
+KR-151,023,Languages,0.0718,0.2957,19.6
+KR-151,073,Architecture and construction,0.0637,0.2049,7.7
+KR-151,072,Manufacturing and processing,0.0601,0.2131,28.1
+KR-151,011,Education,0.0479,0.1879,33.0
+KR-151,061,ICT,0.0404,0.2887,7.2
+KR-151,091,Health,0.0313,0.1989,33.4
+KR-151,051,Biological sciences,0.0283,0.2285,29.6
+KR-151,053,Physical sciences,0.0266,0.2388,27.5
+KR-151,101,Personal services,0.0242,0.2122,25.6
+KR-151,022,Humanities,0.0184,0.2645,22.5
+KR-151,054,Mathematics and statistics,0.0169,0.285,5.2
+KR-151,032,Journalism and information,0.011,0.3087,17.6
+KR-151,052,Environment,0.0045,0.2518,16.2
+KR-151,082,Forestry,0.0033,0.1266,34.9
+KR-151,081,Agriculture,0.0033,0.1882,38.4
+KR-151,104,Transport services,0.0007,0.1729,28.1
+KR-3193,091,Health,0.1832,0.1253,39.9
+KR-3193,021,Arts,0.1816,0.2898,21.0
+KR-3193,041,Business and administration,0.1475,0.259,13.6
+KR-3193,101,Personal services,0.1001,0.2056,30.9
+KR-3193,092,Welfare,0.0881,0.2627,8.2
+KR-3193,031,Social and behavioural sciences,0.0741,0.243,25.9
+KR-3193,072,Manufacturing and processing,0.0511,0.2051,48.2
+KR-3193,061,ICT,0.0464,0.2877,6.7
+KR-3193,071,Engineering,0.0411,0.2279,25.4
+KR-3193,023,Languages,0.0254,0.3026,18.3
+KR-3193,022,Humanities,0.0187,0.2637,24.1
+KR-3193,042,Law,0.0147,0.198,17.9
+KR-3193,073,Architecture and construction,0.0134,0.2058,7.5
+KR-3193,053,Physical sciences,0.0134,0.2209,19.9
+KR-3193,032,Journalism and information,0.0013,0.3087,17.6
+KR-156,101,Personal services,0.4608,0.184,33.4
+KR-156,021,Arts,0.172,0.2563,28.1
+KR-156,041,Business and administration,0.1137,0.257,12.7
+KR-156,091,Health,0.0403,0.1438,40.3
+KR-156,022,Humanities,0.0399,0.2637,24.1
+KR-156,092,Welfare,0.0253,0.2627,8.2
+KR-156,011,Education,0.0215,0.1825,34.9
+KR-156,051,Biological sciences,0.0207,0.2285,29.6
+KR-156,061,ICT,0.0207,0.2883,7.0
+KR-156,071,Engineering,0.0204,0.2052,24.0
+KR-156,052,Environment,0.0165,0.2518,16.2
+KR-156,023,Languages,0.0138,0.3137,16.2
+KR-156,072,Manufacturing and processing,0.0119,0.2051,48.2
+KR-156,031,Social and behavioural sciences,0.0115,0.2464,25.1
+KR-156,054,Mathematics and statistics,0.0108,0.2971,3.9
+KR-157,091,Health,0.2685,0.1574,33.7
+KR-157,041,Business and administration,0.1396,0.2576,12.8
+KR-157,101,Personal services,0.1211,0.1878,32.9
+KR-157,031,Social and behavioural sciences,0.099,0.2614,19.7
+KR-157,071,Engineering,0.0761,0.2235,20.8
+KR-157,092,Welfare,0.0561,0.2627,8.2
+KR-157,011,Education,0.0532,0.1872,32.7
+KR-157,073,Architecture and construction,0.0428,0.2096,6.8
+KR-157,051,Biological sciences,0.0355,0.2285,29.6
+KR-157,021,Arts,0.034,0.2857,21.7
+KR-157,061,ICT,0.0214,0.2873,6.5
+KR-157,032,Journalism and information,0.0192,0.3087,17.6
+KR-157,072,Manufacturing and processing,0.0188,0.2051,48.2
+KR-157,023,Languages,0.0148,0.2812,22.4
+KR-240,041,Business and administration,0.2858,0.257,12.7
+KR-240,091,Health,0.2173,0.1357,40.9
+KR-240,071,Engineering,0.1425,0.2069,22.9
+KR-240,021,Arts,0.084,0.2795,22.6
+KR-240,072,Manufacturing and processing,0.0784,0.2051,48.2
+KR-240,061,ICT,0.0777,0.2847,5.8
+KR-240,092,Welfare,0.0331,0.2627,8.2
+KR-240,073,Architecture and construction,0.0255,0.2001,8.5
+KR-240,101,Personal services,0.0255,0.1817,33.6
+KR-240,011,Education,0.0223,0.1593,50.2
+KR-240,000,Generic programmes,0.008,0.2572,25.6
+KR-250,071,Engineering,0.562,0.2171,22.7
+KR-250,061,ICT,0.147,0.2871,6.4
+KR-250,041,Business and administration,0.0836,0.257,12.7
+KR-250,053,Physical sciences,0.072,0.2518,22.9
+KR-250,051,Biological sciences,0.0346,0.2285,29.6
+KR-250,072,Manufacturing and processing,0.0317,0.2089,20.8
+KR-250,073,Architecture and construction,0.0288,0.2105,6.6
+KR-250,054,Mathematics and statistics,0.0259,0.265,7.3
+KR-250,021,Arts,0.0086,0.241,29.3
+KR-250,050,"Natural sciences, mathematics and statistics (general)",0.0058,0.2064,38.2
+KR-158,071,Engineering,0.2305,0.227,25.0
+KR-158,041,Business and administration,0.174,0.2582,12.4
+KR-158,023,Languages,0.0805,0.2973,19.3
+KR-158,021,Arts,0.0785,0.2464,28.7
+KR-158,073,Architecture and construction,0.0652,0.2028,8.0
+KR-158,091,Health,0.054,0.1251,33.4
+KR-158,072,Manufacturing and processing,0.0516,0.2124,28.1
+KR-158,092,Welfare,0.0455,0.2627,8.2
+KR-158,101,Personal services,0.0407,0.2167,25.0
+KR-158,061,ICT,0.0379,0.2876,6.6
+KR-158,053,Physical sciences,0.0322,0.2463,25.9
+KR-158,031,Social and behavioural sciences,0.0262,0.2892,8.3
+KR-158,051,Biological sciences,0.0254,0.2285,29.6
+KR-158,022,Humanities,0.0181,0.2652,21.0
+KR-158,042,Law,0.0145,0.198,17.9
+KR-158,104,Transport services,0.0143,0.1729,28.1
+KR-158,054,Mathematics and statistics,0.0109,0.265,7.3
+KR-159,091,Health,0.1748,0.1441,39.5
+KR-159,041,Business and administration,0.138,0.2579,13.5
+KR-159,071,Engineering,0.1319,0.2155,26.1
+KR-159,011,Education,0.0855,0.1908,31.7
+KR-159,073,Architecture and construction,0.0808,0.2041,7.8
+KR-159,021,Arts,0.0663,0.2588,26.2
+KR-159,092,Welfare,0.0627,0.2627,8.2
+KR-159,061,ICT,0.0614,0.2879,6.8
+KR-159,101,Personal services,0.0391,0.1817,33.6
+KR-159,023,Languages,0.0223,0.2948,19.8
+KR-159,032,Journalism and information,0.0221,0.3087,17.6
+KR-159,031,Social and behavioural sciences,0.0216,0.2813,12.7
+KR-159,081,Agriculture,0.0203,0.1896,36.6
+KR-159,051,Biological sciences,0.0167,0.2285,29.6
+KR-159,022,Humanities,0.0156,0.2649,21.6
+KR-159,072,Manufacturing and processing,0.0145,0.2053,46.5
+KR-159,082,Forestry,0.0121,0.1266,34.9
+KR-159,084,Veterinary,0.0082,0.1467,66.0
+KR-159,054,Mathematics and statistics,0.0043,0.2944,4.1
+KR-159,053,Physical sciences,0.0018,0.2279,35.8
+KR-160,091,Health,0.3095,0.1261,33.9
+KR-160,092,Welfare,0.1305,0.2627,8.2
+KR-160,041,Business and administration,0.1284,0.257,12.7
+KR-160,101,Personal services,0.1116,0.1912,32.5
+KR-160,071,Engineering,0.1116,0.2088,20.7
+KR-160,011,Education,0.0989,0.1771,38.5
+KR-160,023,Languages,0.0442,0.2893,20.9
+KR-160,072,Manufacturing and processing,0.0337,0.2051,48.2
+KR-160,022,Humanities,0.0274,0.2675,16.4
+KR-160,061,ICT,0.0042,0.2938,9.4
+KR-154,092,Welfare,0.3291,0.2627,8.2
+KR-154,091,Health,0.2343,0.1249,41.3
+KR-154,101,Personal services,0.112,0.2207,29.2
+KR-154,021,Arts,0.0745,0.3087,17.6
+KR-154,071,Engineering,0.0438,0.2188,26.7
+KR-154,011,Education,0.0415,0.179,37.3
+KR-154,041,Business and administration,0.0394,0.257,12.7
+KR-154,072,Manufacturing and processing,0.0335,0.2061,40.8
+KR-154,061,ICT,0.0288,0.2812,4.9
+KR-154,031,Social and behavioural sciences,0.0266,0.245,25.4
+KR-154,023,Languages,0.0224,0.2812,22.4
+KR-154,073,Architecture and construction,0.0053,0.2001,8.5
+KR-154,104,Transport services,0.0045,0.1729,28.1
+KR-154,051,Biological sciences,0.0032,0.2285,29.6
+KR-154,042,Law,0.0011,0.198,17.9
+KR-161,091,Health,0.6323,0.1243,42.5
+KR-161,092,Welfare,0.0845,0.2627,8.2
+KR-161,021,Arts,0.07,0.2788,22.8
+KR-161,071,Engineering,0.0591,0.2233,25.2
+KR-161,041,Business and administration,0.0391,0.257,12.7
+KR-161,022,Humanities,0.0309,0.2637,24.1
+KR-161,072,Manufacturing and processing,0.0305,0.2051,48.2
+KR-161,011,Education,0.0209,0.1593,50.2
+KR-161,061,ICT,0.0164,0.2812,4.9
+KR-161,052,Environment,0.0164,0.2518,16.2
+KR-163,091,Health,0.1294,0.1585,38.0
+KR-163,021,Arts,0.1259,0.232,32.1
+KR-163,031,Social and behavioural sciences,0.1186,0.267,15.9
+KR-163,011,Education,0.1065,0.1909,31.2
+KR-163,041,Business and administration,0.0945,0.257,12.7
+KR-163,023,Languages,0.0804,0.2981,19.2
+KR-163,071,Engineering,0.0668,0.2081,29.4
+KR-163,061,ICT,0.0581,0.2876,6.6
+KR-163,032,Journalism and information,0.0451,0.3011,20.9
+KR-163,022,Humanities,0.0377,0.2653,20.9
+KR-163,072,Manufacturing and processing,0.032,0.214,32.6
+KR-163,101,Personal services,0.0266,0.2117,25.3
+KR-163,054,Mathematics and statistics,0.0243,0.2842,5.2
+KR-163,051,Biological sciences,0.0214,0.2285,29.6
+KR-163,073,Architecture and construction,0.0128,0.2001,8.5
+KR-163,092,Welfare,0.0086,0.2627,8.2
+KR-163,053,Physical sciences,0.0071,0.2738,10.9
+KR-163,052,Environment,0.0041,0.2518,16.2
+KR-164,091,Health,0.2487,0.1372,39.9
+KR-164,071,Engineering,0.1591,0.2148,23.5
+KR-164,041,Business and administration,0.1284,0.257,12.7
+KR-164,073,Architecture and construction,0.0717,0.2068,7.3
+KR-164,051,Biological sciences,0.0691,0.2285,29.6
+KR-164,061,ICT,0.0678,0.2864,6.2
+KR-164,092,Welfare,0.0632,0.2627,8.2
+KR-164,072,Manufacturing and processing,0.042,0.2078,28.7
+KR-164,011,Education,0.0352,0.1709,42.6
+KR-164,101,Personal services,0.0261,0.1836,33.1
+KR-164,022,Humanities,0.0254,0.2637,24.1
+KR-164,023,Languages,0.0179,0.3168,15.5
+KR-164,021,Arts,0.0169,0.2304,32.2
+KR-164,032,Journalism and information,0.0163,0.3087,17.6
+KR-164,053,Physical sciences,0.0085,0.2279,35.8
+KR-164,054,Mathematics and statistics,0.0026,0.2971,3.9
+KR-164,042,Law,0.0007,0.198,17.9
+KR-164,031,Social and behavioural sciences,0.0003,0.243,25.9
+KR-2660,071,Engineering,0.2246,0.221,23.0
+KR-2660,041,Business and administration,0.1568,0.2623,16.5
+KR-2660,023,Languages,0.0875,0.3001,18.8
+KR-2660,061,ICT,0.0762,0.2892,7.4
+KR-2660,101,Personal services,0.0634,0.1986,28.9
+KR-2660,073,Architecture and construction,0.0583,0.2049,7.7
+KR-2660,031,Social and behavioural sciences,0.052,0.2787,10.8
+KR-2660,051,Biological sciences,0.05,0.2285,29.6
+KR-2660,021,Arts,0.0447,0.2541,27.0
+KR-2660,011,Education,0.0445,0.1911,31.7
+KR-2660,053,Physical sciences,0.0331,0.2541,21.6
+KR-2660,032,Journalism and information,0.0303,0.2931,24.3
+KR-2660,042,Law,0.0225,0.198,17.9
+KR-2660,072,Manufacturing and processing,0.0195,0.216,24.8
+KR-2660,092,Welfare,0.0154,0.2627,8.2
+KR-2660,054,Mathematics and statistics,0.013,0.265,7.3
+KR-2660,104,Transport services,0.0047,0.1729,28.1
+KR-2660,052,Environment,0.0033,0.2518,16.2
+KR-169,071,Engineering,0.2757,0.2189,26.1
+KR-169,041,Business and administration,0.1711,0.2614,15.5
+KR-169,061,ICT,0.0796,0.2872,6.6
+KR-169,023,Languages,0.0415,0.3034,18.1
+KR-169,011,Education,0.0402,0.1956,28.8
+KR-169,072,Manufacturing and processing,0.0401,0.2084,24.5
+KR-169,031,Social and behavioural sciences,0.0379,0.2813,10.9
+KR-169,021,Arts,0.0374,0.2456,28.7
+KR-169,053,Physical sciences,0.0369,0.2367,24.7
+KR-169,073,Architecture and construction,0.0358,0.203,8.0
+KR-169,022,Humanities,0.0352,0.2644,22.6
+KR-169,101,Personal services,0.0311,0.2236,24.6
+KR-169,091,Health,0.0301,0.1248,33.3
+KR-169,051,Biological sciences,0.0297,0.2285,29.6
+KR-169,054,Mathematics and statistics,0.0216,0.2814,5.5
+KR-169,032,Journalism and information,0.0205,0.3087,17.6
+KR-169,104,Transport services,0.0154,0.1729,28.1
+KR-169,092,Welfare,0.0141,0.2627,8.2
+KR-169,052,Environment,0.0062,0.2518,16.2
+KR-23,071,Engineering,0.2031,0.2117,24.7
+KR-23,041,Business and administration,0.0957,0.2577,13.3
+KR-23,011,Education,0.08,0.1934,30.1
+KR-23,023,Languages,0.0768,0.2986,19.1
+KR-23,051,Biological sciences,0.064,0.2285,29.6
+KR-23,031,Social and behavioural sciences,0.063,0.2751,10.9
+KR-23,072,Manufacturing and processing,0.0584,0.2158,30.2
+KR-23,091,Health,0.0518,0.1643,34.4
+KR-23,021,Arts,0.0461,0.23,32.2
+KR-23,061,ICT,0.0431,0.2859,6.3
+KR-23,073,Architecture and construction,0.0376,0.2045,7.7
+KR-23,053,Physical sciences,0.0371,0.2338,23.7
+KR-23,022,Humanities,0.0314,0.2646,22.3
+KR-23,081,Agriculture,0.0216,0.1905,35.5
+KR-23,054,Mathematics and statistics,0.0196,0.2855,5.1
+KR-23,032,Journalism and information,0.0175,0.2913,25.1
+KR-23,083,Fisheries,0.0128,0.1662,46.2
+KR-23,101,Personal services,0.0112,0.257,12.7
+KR-23,082,Forestry,0.0078,0.1266,34.9
+KR-23,084,Veterinary,0.0069,0.1467,66.0
+KR-23,052,Environment,0.0068,0.2518,16.2
+KR-23,104,Transport services,0.0044,0.1729,28.1
+KR-23,050,"Natural sciences, mathematics and statistics (general)",0.0029,0.2064,38.2
+KR-23,092,Welfare,0.0003,0.2627,8.2
+KR-25,071,Engineering,0.2028,0.2208,24.7
+KR-25,041,Business and administration,0.1129,0.2618,15.1
+KR-25,051,Biological sciences,0.0839,0.2285,29.6
+KR-25,031,Social and behavioural sciences,0.0697,0.2685,15.8
+KR-25,072,Manufacturing and processing,0.0614,0.2125,26.9
+KR-25,023,Languages,0.0591,0.2997,18.9
+KR-25,091,Health,0.0579,0.1344,39.6
+KR-25,011,Education,0.0552,0.1974,28.0
+KR-25,073,Architecture and construction,0.0518,0.2029,8.0
+KR-25,061,ICT,0.0469,0.2869,6.6
+KR-25,021,Arts,0.0429,0.2304,32.1
+KR-25,053,Physical sciences,0.0253,0.2378,25.3
+KR-25,081,Agriculture,0.0243,0.1908,35.1
+KR-25,022,Humanities,0.0184,0.2648,21.8
+KR-25,032,Journalism and information,0.0174,0.2833,28.5
+KR-25,092,Welfare,0.014,0.2627,8.2
+KR-25,101,Personal services,0.014,0.2417,19.5
+KR-25,052,Environment,0.0136,0.2518,16.2
+KR-25,054,Mathematics and statistics,0.0135,0.2866,5.0
+KR-25,082,Forestry,0.0067,0.1266,34.9
+KR-25,084,Veterinary,0.006,0.1467,66.0
+KR-25,104,Transport services,0.0026,0.1729,28.1
+KR-171,041,Business and administration,0.2451,0.2592,13.1
+KR-171,091,Health,0.1414,0.1332,40.2
+KR-171,071,Engineering,0.0966,0.2274,22.1
+KR-171,011,Education,0.0919,0.1959,28.7
+KR-171,021,Arts,0.0712,0.2612,26.6
+KR-171,061,ICT,0.0673,0.2865,6.5
+KR-171,101,Personal services,0.0466,0.1817,33.6
+KR-171,023,Languages,0.0433,0.296,19.6
+KR-171,073,Architecture and construction,0.0419,0.2033,8.0
+KR-171,072,Manufacturing and processing,0.0369,0.2119,36.6
+KR-171,092,Welfare,0.0314,0.2627,8.2
+KR-171,031,Social and behavioural sciences,0.03,0.2282,25.4
+KR-171,022,Humanities,0.0195,0.2652,21.1
+KR-171,032,Journalism and information,0.0157,0.2672,35.5
+KR-171,042,Law,0.0086,0.198,17.9
+KR-171,052,Environment,0.0064,0.2518,16.2
+KR-171,081,Agriculture,0.0062,0.1918,33.9
+KR-27,041,Business and administration,0.217,0.263,13.2
+KR-27,011,Education,0.1315,0.1911,30.9
+KR-27,071,Engineering,0.0847,0.2133,25.2
+KR-27,091,Health,0.0633,0.1575,32.3
+KR-27,023,Languages,0.0544,0.2997,18.9
+KR-27,051,Biological sciences,0.053,0.2285,29.6
+KR-27,021,Arts,0.0492,0.2397,30.4
+KR-27,031,Social and behavioural sciences,0.049,0.2772,12.1
+KR-27,073,Architecture and construction,0.0379,0.2026,8.1
+KR-27,053,Physical sciences,0.0379,0.233,25.2
+KR-27,101,Personal services,0.0363,0.2216,29.1
+KR-27,061,ICT,0.0363,0.2884,7.0
+KR-27,072,Manufacturing and processing,0.0352,0.2135,31.2
+KR-27,092,Welfare,0.0271,0.2627,8.2
+KR-27,022,Humanities,0.0265,0.2655,20.3
+KR-27,054,Mathematics and statistics,0.0238,0.2803,5.7
+KR-27,081,Agriculture,0.0135,0.1904,35.6
+KR-27,084,Veterinary,0.0084,0.1467,66.0
+KR-27,082,Forestry,0.0051,0.1266,34.9
+KR-27,052,Environment,0.0051,0.2518,16.2
+KR-27,104,Transport services,0.0038,0.1729,28.1
+KR-27,042,Law,0.0005,0.198,17.9
+KR-27,083,Fisheries,0.0005,0.1662,46.2
+KR-172,071,Engineering,0.2034,0.2205,23.1
+KR-172,041,Business and administration,0.1153,0.2586,14.1
+KR-172,091,Health,0.0761,0.1483,40.9
+KR-172,021,Arts,0.0753,0.2655,25.2
+KR-172,023,Languages,0.0702,0.2984,19.1
+KR-172,011,Education,0.0689,0.1934,29.9
+KR-172,061,ICT,0.0673,0.2882,6.9
+KR-172,031,Social and behavioural sciences,0.056,0.2799,10.3
+KR-172,073,Architecture and construction,0.0472,0.2029,8.0
+KR-172,042,Law,0.0431,0.198,17.9
+KR-172,101,Personal services,0.0386,0.1871,33.0
+KR-172,051,Biological sciences,0.0377,0.2285,29.6
+KR-172,072,Manufacturing and processing,0.0224,0.2077,29.6
+KR-172,022,Humanities,0.0199,0.264,23.4
+KR-172,092,Welfare,0.0178,0.2627,8.2
+KR-172,032,Journalism and information,0.0139,0.3087,17.6
+KR-172,054,Mathematics and statistics,0.0101,0.288,4.8
+KR-172,053,Physical sciences,0.0064,0.2279,35.8
+KR-172,104,Transport services,0.0053,0.1729,28.1
+KR-172,052,Environment,0.0052,0.2518,16.2
+KR-173,041,Business and administration,0.1969,0.2593,14.7
+KR-173,021,Arts,0.1845,0.2743,24.3
+KR-173,101,Personal services,0.1337,0.2508,25.7
+KR-173,091,Health,0.0988,0.1269,34.1
+KR-173,071,Engineering,0.0874,0.2253,25.7
+KR-173,011,Education,0.0746,0.1725,41.5
+KR-173,061,ICT,0.0601,0.2862,6.5
+KR-173,081,Agriculture,0.0484,0.1918,33.9
+KR-173,032,Journalism and information,0.0417,0.302,20.5
+KR-173,073,Architecture and construction,0.041,0.2073,7.2
+KR-173,084,Veterinary,0.0101,0.1467,66.0
+KR-173,042,Law,0.0094,0.198,17.9
+KR-173,092,Welfare,0.0074,0.2627,8.2
+KR-173,072,Manufacturing and processing,0.0037,0.223,39.5
+KR-173,052,Environment,0.001,0.2518,16.2
+KR-173,022,Humanities,0.0007,0.2637,24.1
+KR-173,053,Physical sciences,0.0007,0.2279,35.8
+KR-175,041,Business and administration,0.2298,0.2597,13.4
+KR-175,021,Arts,0.1352,0.2479,29.4
+KR-175,071,Engineering,0.1125,0.2251,22.5
+KR-175,091,Health,0.0911,0.1566,32.7
+KR-175,031,Social and behavioural sciences,0.071,0.2631,15.9
+KR-175,023,Languages,0.0595,0.298,19.2
+KR-175,061,ICT,0.0553,0.2817,5.0
+KR-175,032,Journalism and information,0.039,0.3021,20.4
+KR-175,051,Biological sciences,0.0355,0.2285,29.6
+KR-175,072,Manufacturing and processing,0.0348,0.2075,30.6
+KR-175,073,Architecture and construction,0.0297,0.2046,7.7
+KR-175,011,Education,0.0206,0.1888,32.7
+KR-175,054,Mathematics and statistics,0.0194,0.2833,5.3
+KR-175,022,Humanities,0.0182,0.265,21.5
+KR-175,101,Personal services,0.0157,0.1817,33.6
+KR-175,053,Physical sciences,0.0144,0.2515,23.0
+KR-175,092,Welfare,0.0118,0.2627,8.2
+KR-175,081,Agriculture,0.0064,0.1918,33.9
+KR-175,042,Law,0.0002,0.198,17.9
+KR-239,091,Health,0.2437,0.1236,37.4
+KR-239,101,Personal services,0.1762,0.2302,28.1
+KR-239,071,Engineering,0.1487,0.224,23.8
+KR-239,041,Business and administration,0.0963,0.2571,12.9
+KR-239,021,Arts,0.0887,0.2821,22.6
+KR-239,061,ICT,0.0612,0.2871,6.4
+KR-239,051,Biological sciences,0.0525,0.2285,29.6
+KR-239,092,Welfare,0.0437,0.2627,8.2
+KR-239,104,Transport services,0.0338,0.1729,28.1
+KR-239,072,Manufacturing and processing,0.0213,0.2089,20.8
+KR-239,081,Agriculture,0.015,0.1918,33.9
+KR-239,022,Humanities,0.0112,0.2637,24.1
+KR-239,023,Languages,0.0075,0.2812,22.4
+KR-260,011,Education,1.0,0.197,28.1
+KR-187,091,Health,0.3155,0.1518,33.9
+KR-187,041,Business and administration,0.1282,0.257,12.7
+KR-187,101,Personal services,0.1223,0.1817,33.6
+KR-187,054,Mathematics and statistics,0.0835,0.2971,3.9
+KR-187,072,Manufacturing and processing,0.0816,0.2079,29.6
+KR-187,051,Biological sciences,0.0777,0.2285,29.6
+KR-187,032,Journalism and information,0.0777,0.3087,17.6
+KR-187,031,Social and behavioural sciences,0.066,0.2254,26.5
+KR-187,053,Physical sciences,0.0476,0.2209,19.9
+KR-249,091,Health,0.3867,0.1212,32.1
+KR-249,041,Business and administration,0.1502,0.257,12.7
+KR-249,021,Arts,0.1084,0.2818,23.1
+KR-249,092,Welfare,0.1034,0.2627,8.2
+KR-249,071,Engineering,0.0906,0.2188,20.9
+KR-249,011,Education,0.0542,0.1593,50.2
+KR-249,101,Personal services,0.0409,0.2651,24.1
+KR-249,061,ICT,0.0246,0.2853,5.9
+KR-249,104,Transport services,0.0236,0.1729,28.1
+KR-249,072,Manufacturing and processing,0.0172,0.2051,48.2
+KR-284,041,Business and administration,0.2563,0.2645,14.4
+KR-284,021,Arts,0.1368,0.2524,28.7
+KR-284,092,Welfare,0.1212,0.2627,8.2
+KR-284,061,ICT,0.113,0.2871,6.4
+KR-284,071,Engineering,0.1048,0.2265,21.6
+KR-284,091,Health,0.0815,0.1219,32.3
+KR-284,073,Architecture and construction,0.0762,0.2001,8.5
+KR-284,051,Biological sciences,0.0491,0.2285,29.6
+KR-284,032,Journalism and information,0.0229,0.3087,17.6
+KR-284,011,Education,0.0131,0.1984,27.5
+KR-284,031,Social and behavioural sciences,0.0106,0.285,4.1
+KR-284,072,Manufacturing and processing,0.0061,0.2051,48.2
+KR-284,101,Personal services,0.0057,0.2651,24.1
+KR-284,023,Languages,0.0025,0.3026,18.3
+KR-179,041,Business and administration,0.2448,0.2659,13.9
+KR-179,021,Arts,0.1432,0.2709,24.2
+KR-179,071,Engineering,0.1021,0.231,25.7
+KR-179,061,ICT,0.0889,0.2873,6.5
+KR-179,073,Architecture and construction,0.0807,0.2037,7.9
+KR-179,091,Health,0.0725,0.1189,42.8
+KR-179,042,Law,0.0415,0.198,17.9
+KR-179,032,Journalism and information,0.0415,0.2889,26.1
+KR-179,101,Personal services,0.036,0.2326,27.8
+KR-179,051,Biological sciences,0.0341,0.2285,29.6
+KR-179,053,Physical sciences,0.0222,0.2209,19.9
+KR-179,023,Languages,0.0206,0.3042,18.0
+KR-179,092,Welfare,0.0198,0.2627,8.2
+KR-179,031,Social and behavioural sciences,0.0167,0.2944,13.4
+KR-179,011,Education,0.0143,0.1984,27.5
+KR-179,072,Manufacturing and processing,0.0119,0.2089,20.8
+KR-179,104,Transport services,0.0085,0.1729,28.1
+KR-179,022,Humanities,0.0005,0.2637,24.1
+KR-246,091,Health,0.3916,0.1164,36.1
+KR-246,031,Social and behavioural sciences,0.1093,0.2944,13.4
+KR-246,041,Business and administration,0.0986,0.257,12.7
+KR-246,092,Welfare,0.095,0.2627,8.2
+KR-246,071,Engineering,0.0796,0.2152,26.9
+KR-246,101,Personal services,0.0794,0.2613,24.5
+KR-246,104,Transport services,0.0597,0.1729,28.1
+KR-246,021,Arts,0.0538,0.241,29.3
+KR-246,072,Manufacturing and processing,0.026,0.2051,48.2
+KR-246,073,Architecture and construction,0.0072,0.2105,6.6
+KR-180,011,Education,0.3415,0.1817,37.2
+KR-180,022,Humanities,0.2988,0.2675,16.4
+KR-180,092,Welfare,0.1921,0.2627,8.2
+KR-180,021,Arts,0.1463,0.2102,37.6
+KR-180,031,Social and behavioural sciences,0.0213,0.2254,26.5
+KR-29,071,Engineering,0.1422,0.2194,25.7
+KR-29,041,Business and administration,0.1308,0.259,14.4
+KR-29,023,Languages,0.0748,0.2966,19.5
+KR-29,072,Manufacturing and processing,0.0745,0.2175,28.1
+KR-29,053,Physical sciences,0.0727,0.2426,21.2
+KR-29,031,Social and behavioural sciences,0.0643,0.2731,13.5
+KR-29,011,Education,0.056,0.1973,28.0
+KR-29,091,Health,0.0522,0.1626,32.7
+KR-29,051,Biological sciences,0.0498,0.2285,29.6
+KR-29,061,ICT,0.0465,0.2883,7.0
+KR-29,021,Arts,0.0438,0.2236,34.0
+KR-29,073,Architecture and construction,0.0432,0.203,8.0
+KR-29,022,Humanities,0.0287,0.2652,21.1
+KR-29,054,Mathematics and statistics,0.027,0.2754,6.2
+KR-29,101,Personal services,0.0239,0.2256,22.8
+KR-29,032,Journalism and information,0.023,0.2943,23.8
+KR-29,081,Agriculture,0.0114,0.1906,35.3
+KR-29,052,Environment,0.0105,0.2518,16.2
+KR-29,084,Veterinary,0.0077,0.1467,66.0
+KR-29,092,Welfare,0.0071,0.2627,8.2
+KR-29,104,Transport services,0.0061,0.1729,28.1
+KR-29,082,Forestry,0.0037,0.1266,34.9
+KR-30,071,Engineering,0.1573,0.2155,25.2
+KR-30,041,Business and administration,0.1198,0.257,12.7
+KR-30,011,Education,0.083,0.1976,27.9
+KR-30,073,Architecture and construction,0.0801,0.203,8.0
+KR-30,061,ICT,0.0765,0.2862,6.5
+KR-30,031,Social and behavioural sciences,0.0675,0.2657,14.3
+KR-30,023,Languages,0.0549,0.2993,18.9
+KR-30,091,Health,0.0547,0.1722,32.5
+KR-30,081,Agriculture,0.0518,0.1904,35.6
+KR-30,072,Manufacturing and processing,0.044,0.2111,30.0
+KR-30,051,Biological sciences,0.0422,0.2285,29.6
+KR-30,053,Physical sciences,0.0386,0.2487,22.7
+KR-30,022,Humanities,0.0209,0.2653,20.9
+KR-30,054,Mathematics and statistics,0.0202,0.2822,5.5
+KR-30,082,Forestry,0.02,0.1266,34.9
+KR-30,021,Arts,0.0188,0.241,29.3
+KR-30,052,Environment,0.015,0.2518,16.2
+KR-30,101,Personal services,0.0137,0.257,12.7
+KR-30,092,Welfare,0.0119,0.2627,8.2
+KR-30,084,Veterinary,0.009,0.1467,66.0
+KR-186,021,Arts,0.2215,0.256,27.2
+KR-186,041,Business and administration,0.1804,0.2709,16.0
+KR-186,061,ICT,0.1748,0.2855,6.4
+KR-186,092,Welfare,0.1424,0.2627,8.2
+KR-186,071,Engineering,0.1345,0.2221,25.7
+KR-186,031,Social and behavioural sciences,0.0475,0.243,25.9
+KR-186,023,Languages,0.038,0.3168,15.5
+KR-186,052,Environment,0.0222,0.2518,16.2
+KR-186,072,Manufacturing and processing,0.015,0.2089,20.8
+KR-186,022,Humanities,0.0142,0.2675,16.4
+KR-186,073,Architecture and construction,0.0095,0.2105,6.6
+KR-188,071,Engineering,0.4139,0.2255,25.9
+KR-188,061,ICT,0.2872,0.2871,6.4
+KR-188,072,Manufacturing and processing,0.0997,0.2089,20.8
+KR-188,053,Physical sciences,0.0878,0.2508,23.4
+KR-188,051,Biological sciences,0.0811,0.2285,29.6
+KR-188,054,Mathematics and statistics,0.0304,0.265,7.3
+KR-37,071,Engineering,0.2677,0.2191,26.0
+KR-37,073,Architecture and construction,0.1385,0.2038,7.9
+KR-37,041,Business and administration,0.0912,0.257,12.7
+KR-37,051,Biological sciences,0.0752,0.2285,29.6
+KR-37,061,ICT,0.0718,0.2851,5.9
+KR-37,081,Agriculture,0.0553,0.191,34.8
+KR-37,021,Arts,0.046,0.2857,21.6
+KR-37,072,Manufacturing and processing,0.0443,0.2108,41.5
+KR-37,042,Law,0.0439,0.198,17.9
+KR-37,023,Languages,0.0405,0.291,20.5
+KR-37,101,Personal services,0.0338,0.1817,33.6
+KR-37,091,Health,0.0296,0.1438,40.3
+KR-37,092,Welfare,0.0211,0.2627,8.2
+KR-37,054,Mathematics and statistics,0.0127,0.265,7.3
+KR-37,082,Forestry,0.0114,0.1266,34.9
+KR-37,032,Journalism and information,0.0093,0.3087,17.6
+KR-37,052,Environment,0.0072,0.2518,16.2
+KR-37,053,Physical sciences,0.0004,0.2209,19.9
+KR-247,071,Engineering,0.4823,0.2289,23.7
+KR-247,061,ICT,0.2193,0.2843,5.8
+KR-247,072,Manufacturing and processing,0.1037,0.2089,20.8
+KR-247,041,Business and administration,0.0917,0.257,12.7
+KR-247,051,Biological sciences,0.0515,0.2285,29.6
+KR-247,021,Arts,0.0491,0.241,29.3
+KR-247,052,Environment,0.0024,0.2518,16.2
+KR-374,071,Engineering,0.3359,0.2314,24.1
+KR-374,061,ICT,0.3255,0.2871,6.4
+KR-374,051,Biological sciences,0.0942,0.2285,29.6
+KR-374,053,Physical sciences,0.0762,0.2529,22.3
+KR-374,054,Mathematics and statistics,0.0554,0.265,7.3
+KR-374,072,Manufacturing and processing,0.0422,0.2089,20.8
+KR-374,021,Arts,0.0235,0.241,29.3
+KR-374,022,Humanities,0.0125,0.2637,24.1
+KR-374,073,Architecture and construction,0.0125,0.2001,8.5
+KR-374,041,Business and administration,0.0069,0.257,12.7
+KR-374,031,Social and behavioural sciences,0.0069,0.2254,26.5
+KR-374,104,Transport services,0.0042,0.1729,28.1
+KR-374,101,Personal services,0.0042,0.2651,24.1
+KR-31,011,Education,1.0,0.1937,29.8
+KR-189,071,Engineering,0.5562,0.2286,26.3
+KR-189,061,ICT,0.2191,0.2894,7.5
+KR-189,041,Business and administration,0.1439,0.257,12.7
+KR-189,073,Architecture and construction,0.0808,0.2104,6.7
+KR-192,023,Languages,0.517,0.3006,18.7
+KR-192,041,Business and administration,0.1423,0.2624,14.2
+KR-192,031,Social and behavioural sciences,0.1204,0.2799,14.8
+KR-192,071,Engineering,0.0532,0.2275,24.1
+KR-192,022,Humanities,0.0265,0.265,21.5
+KR-192,011,Education,0.0255,0.1958,28.7
+KR-192,053,Physical sciences,0.0238,0.2485,24.7
+KR-192,054,Mathematics and statistics,0.0205,0.2769,6.0
+KR-192,061,ICT,0.0192,0.2891,7.3
+KR-192,051,Biological sciences,0.0175,0.2285,29.6
+KR-192,021,Arts,0.0093,0.3087,17.6
+KR-192,091,Health,0.0082,0.1149,54.1
+KR-192,101,Personal services,0.0071,0.1817,33.6
+KR-192,052,Environment,0.0048,0.2518,16.2
+KR-192,032,Journalism and information,0.0047,0.3087,17.6
+KR-32,101,Personal services,0.833,0.1817,33.6
+KR-32,011,Education,0.0646,0.1825,34.9
+KR-32,092,Welfare,0.0592,0.2627,8.2
+KR-32,021,Arts,0.0323,0.3087,17.6
+KR-32,041,Business and administration,0.0108,0.257,12.7
+KR-194,071,Engineering,0.3203,0.221,26.5
+KR-194,061,ICT,0.2042,0.288,7.3
+KR-194,101,Personal services,0.1741,0.2651,24.1
+KR-194,104,Transport services,0.1604,0.1729,28.1
+KR-194,041,Business and administration,0.0842,0.257,12.7
+KR-194,072,Manufacturing and processing,0.0569,0.2089,20.8
+KR-195,041,Business and administration,0.2149,0.26,13.5
+KR-195,071,Engineering,0.0938,0.2296,24.3
+KR-195,023,Languages,0.0827,0.2955,19.7
+KR-195,061,ICT,0.0726,0.2878,6.8
+KR-195,011,Education,0.0707,0.1955,28.9
+KR-195,031,Social and behavioural sciences,0.0688,0.2767,10.2
+KR-195,021,Arts,0.0663,0.2494,27.8
+KR-195,101,Personal services,0.0639,0.2381,27.2
+KR-195,073,Architecture and construction,0.0481,0.2036,7.9
+KR-195,091,Health,0.0368,0.1268,34.1
+KR-195,092,Welfare,0.0332,0.2627,8.2
+KR-195,042,Law,0.0274,0.198,17.9
+KR-195,051,Biological sciences,0.0255,0.2285,29.6
+KR-195,054,Mathematics and statistics,0.0245,0.2807,5.6
+KR-195,032,Journalism and information,0.0236,0.2917,24.9
+KR-195,072,Manufacturing and processing,0.0214,0.2071,34.0
+KR-195,022,Humanities,0.013,0.2657,20.1
+KR-195,053,Physical sciences,0.013,0.2279,35.8
+KR-196,061,ICT,0.2158,0.2871,6.4
+KR-196,071,Engineering,0.1389,0.2187,21.6
+KR-196,041,Business and administration,0.1176,0.257,12.7
+KR-196,092,Welfare,0.1034,0.2627,8.2
+KR-196,021,Arts,0.0982,0.241,29.3
+KR-196,042,Law,0.0801,0.198,17.9
+KR-196,051,Biological sciences,0.0698,0.2285,29.6
+KR-196,032,Journalism and information,0.0685,0.3087,17.6
+KR-196,023,Languages,0.0672,0.3168,15.5
+KR-196,052,Environment,0.0355,0.2518,16.2
+KR-196,022,Humanities,0.0052,0.2637,24.1
+KR-197,071,Engineering,0.3888,0.2334,22.4
+KR-197,041,Business and administration,0.2241,0.2581,13.7
+KR-197,061,ICT,0.0888,0.2835,5.6
+KR-197,092,Welfare,0.0879,0.2627,8.2
+KR-197,073,Architecture and construction,0.0793,0.206,7.5
+KR-197,021,Arts,0.0621,0.273,23.8
+KR-197,032,Journalism and information,0.0397,0.3087,17.6
+KR-197,022,Humanities,0.0241,0.2637,24.1
+KR-197,101,Personal services,0.0052,0.2651,24.1
+KR-198,041,Business and administration,0.1549,0.2666,12.7
+KR-198,031,Social and behavioural sciences,0.1394,0.2571,19.8
+KR-198,054,Mathematics and statistics,0.0902,0.2971,3.9
+KR-198,032,Journalism and information,0.0889,0.3087,17.6
+KR-198,091,Health,0.0848,0.1272,33.9
+KR-198,051,Biological sciences,0.0653,0.2285,29.6
+KR-198,061,ICT,0.0643,0.2831,5.5
+KR-198,023,Languages,0.0593,0.3027,18.3
+KR-198,092,Welfare,0.0478,0.2627,8.2
+KR-198,011,Education,0.0458,0.1825,34.9
+KR-198,042,Law,0.0397,0.198,17.9
+KR-198,101,Personal services,0.0316,0.1817,33.6
+KR-198,071,Engineering,0.0276,0.2326,25.7
+KR-198,072,Manufacturing and processing,0.0273,0.2068,35.7
+KR-198,022,Humanities,0.0202,0.2648,21.8
+KR-198,053,Physical sciences,0.0128,0.2279,35.8
+KR-199,101,Personal services,0.2168,0.2481,26.1
+KR-199,071,Engineering,0.1961,0.2175,23.3
+KR-199,091,Health,0.188,0.1221,41.7
+KR-199,021,Arts,0.1072,0.2628,25.6
+KR-199,104,Transport services,0.0881,0.1729,28.1
+KR-199,041,Business and administration,0.0508,0.257,12.7
+KR-199,061,ICT,0.0407,0.2826,5.2
+KR-199,023,Languages,0.0282,0.3165,15.6
+KR-199,072,Manufacturing and processing,0.0257,0.2089,20.8
+KR-199,092,Welfare,0.02,0.2627,8.2
+KR-199,051,Biological sciences,0.0122,0.2285,29.6
+KR-199,022,Humanities,0.0114,0.2637,24.1
+KR-199,073,Architecture and construction,0.0071,0.2001,8.5
+KR-199,032,Journalism and information,0.0071,0.3087,17.6
+KR-199,031,Social and behavioural sciences,0.0004,0.243,25.9
+KR-200,021,Arts,0.2547,0.2504,27.9
+KR-200,061,ICT,0.2459,0.2871,6.4
+KR-200,031,Social and behavioural sciences,0.2104,0.2436,25.6
+KR-200,022,Humanities,0.1205,0.2637,24.1
+KR-200,071,Engineering,0.1156,0.2387,20.0
+KR-200,041,Business and administration,0.0469,0.2571,12.9
+KR-200,023,Languages,0.0052,0.2919,20.4
+KR-200,072,Manufacturing and processing,0.0007,0.2331,34.4
+KR-201,021,Arts,0.3076,0.2605,26.8
+KR-201,041,Business and administration,0.2063,0.258,12.8
+KR-201,032,Journalism and information,0.0976,0.3087,17.6
+KR-201,091,Health,0.0902,0.1201,31.7
+KR-201,023,Languages,0.0737,0.3026,18.3
+KR-201,092,Welfare,0.0681,0.2627,8.2
+KR-201,061,ICT,0.0635,0.2872,6.7
+KR-201,022,Humanities,0.0608,0.2675,16.4
+KR-201,101,Personal services,0.0166,0.2651,24.1
+KR-201,071,Engineering,0.0157,0.2326,25.7
+KR-202,061,ICT,0.1848,0.2877,6.7
+KR-202,041,Business and administration,0.1723,0.2706,13.5
+KR-202,023,Languages,0.1629,0.2953,19.7
+KR-202,031,Social and behavioural sciences,0.146,0.2547,19.1
+KR-202,022,Humanities,0.1196,0.2651,21.3
+KR-202,054,Mathematics and statistics,0.0696,0.2851,5.1
+KR-202,092,Welfare,0.0679,0.2627,8.2
+KR-202,101,Personal services,0.0259,0.1817,33.6
+KR-202,071,Engineering,0.025,0.2326,25.7
+KR-202,032,Journalism and information,0.017,0.3087,17.6
+KR-202,011,Education,0.0071,0.1593,50.2
+KR-202,091,Health,0.0018,0.1438,40.3
+KR-203,071,Engineering,0.2201,0.2245,24.3
+KR-203,041,Business and administration,0.172,0.2606,12.6
+KR-203,021,Arts,0.1058,0.2311,32.3
+KR-203,061,ICT,0.1014,0.2872,6.6
+KR-203,031,Social and behavioural sciences,0.0714,0.2784,10.8
+KR-203,073,Architecture and construction,0.0565,0.2045,7.7
+KR-203,072,Manufacturing and processing,0.0513,0.2114,23.7
+KR-203,023,Languages,0.0488,0.2995,18.9
+KR-203,053,Physical sciences,0.0276,0.2559,19.0
+KR-203,091,Health,0.0275,0.1437,36.8
+KR-203,051,Biological sciences,0.0262,0.2285,29.6
+KR-203,101,Personal services,0.0254,0.2092,30.5
+KR-203,022,Humanities,0.0213,0.264,23.5
+KR-203,032,Journalism and information,0.0187,0.3087,17.6
+KR-203,011,Education,0.0128,0.1929,30.1
+KR-203,054,Mathematics and statistics,0.0111,0.265,7.3
+KR-203,104,Transport services,0.002,0.1729,28.1
+KR-207,041,Business and administration,0.3049,0.2614,11.5
+KR-207,021,Arts,0.1705,0.2501,28.6
+KR-207,061,ICT,0.1008,0.2837,5.5
+KR-207,073,Architecture and construction,0.084,0.2047,7.7
+KR-207,092,Welfare,0.0762,0.2627,8.2
+KR-207,032,Journalism and information,0.0762,0.3087,17.6
+KR-207,091,Health,0.0452,0.1235,45.5
+KR-207,023,Languages,0.0413,0.2905,20.6
+KR-207,022,Humanities,0.0388,0.2675,16.4
+KR-207,011,Education,0.0349,0.1593,50.2
+KR-207,051,Biological sciences,0.0271,0.2285,29.6
+KR-208,041,Business and administration,0.2788,0.257,12.7
+KR-208,091,Health,0.1962,0.1223,41.5
+KR-208,021,Arts,0.1516,0.2706,24.8
+KR-208,071,Engineering,0.0967,0.206,25.6
+KR-208,101,Personal services,0.0696,0.2058,30.9
+KR-208,073,Architecture and construction,0.0495,0.2059,7.5
+KR-208,061,ICT,0.038,0.2866,6.5
+KR-208,011,Education,0.0304,0.1626,48.0
+KR-208,092,Welfare,0.0245,0.2627,8.2
+KR-208,072,Manufacturing and processing,0.0228,0.2051,48.2
+KR-208,023,Languages,0.0196,0.2954,19.7
+KR-208,031,Social and behavioural sciences,0.0103,0.2254,26.5
+KR-208,032,Journalism and information,0.0103,0.3087,17.6
+KR-208,051,Biological sciences,0.0016,0.2285,29.6
+KR-211,071,Engineering,0.2306,0.2221,23.2
+KR-211,021,Arts,0.1316,0.2902,20.8
+KR-211,041,Business and administration,0.1276,0.2589,14.3
+KR-211,061,ICT,0.0994,0.2861,6.3
+KR-211,091,Health,0.0751,0.131,38.4
+KR-211,092,Welfare,0.0534,0.2627,8.2
+KR-211,051,Biological sciences,0.053,0.2285,29.6
+KR-211,073,Architecture and construction,0.0446,0.2038,7.9
+KR-211,101,Personal services,0.0406,0.2208,29.2
+KR-211,023,Languages,0.0318,0.295,19.8
+KR-211,031,Social and behavioural sciences,0.03,0.234,26.2
+KR-211,072,Manufacturing and processing,0.0256,0.2067,36.3
+KR-211,011,Education,0.0146,0.1593,50.2
+KR-211,032,Journalism and information,0.0124,0.3087,17.6
+KR-211,084,Veterinary,0.0102,0.1467,66.0
+KR-211,081,Agriculture,0.0102,0.1918,33.9
+KR-211,022,Humanities,0.004,0.2675,16.4
+KR-211,052,Environment,0.0038,0.2518,16.2
+KR-211,042,Law,0.0015,0.198,17.9
+KR-282,021,Arts,0.3392,0.2442,30.7
+KR-282,091,Health,0.1678,0.1231,40.9
+KR-282,092,Welfare,0.1357,0.2627,8.2
+KR-282,071,Engineering,0.0963,0.2154,23.2
+KR-282,101,Personal services,0.0903,0.2179,29.5
+KR-282,041,Business and administration,0.0539,0.257,12.7
+KR-282,011,Education,0.0316,0.1593,50.2
+KR-282,061,ICT,0.0288,0.2892,7.4
+KR-282,073,Architecture and construction,0.0242,0.2105,6.6
+KR-282,072,Manufacturing and processing,0.0181,0.2051,48.2
+KR-282,042,Law,0.0102,0.198,17.9
+KR-282,104,Transport services,0.0039,0.1729,28.1
+KR-212,021,Arts,0.3241,0.2791,22.8
+KR-212,041,Business and administration,0.1824,0.264,12.6
+KR-212,071,Engineering,0.1731,0.2265,26.4
+KR-212,061,ICT,0.0986,0.285,5.9
+KR-212,073,Architecture and construction,0.0753,0.208,7.1
+KR-212,042,Law,0.0354,0.198,17.9
+KR-212,011,Education,0.0312,0.1952,29.0
+KR-212,023,Languages,0.0275,0.2968,19.4
+KR-212,072,Manufacturing and processing,0.027,0.2089,20.8
+KR-212,031,Social and behavioural sciences,0.0124,0.285,4.1
+KR-212,101,Personal services,0.0074,0.1817,33.6
+KR-212,000,Generic programmes,0.0037,0.2572,25.6
+KR-212,104,Transport services,0.0019,0.1729,28.1
+HK-HKU,091,Health,0.1718,0.1319,41.4
+HK-HKU,031,Social and behavioural sciences,0.1486,0.2622,17.2
+HK-HKU,041,Business and administration,0.1088,0.2645,11.9
+HK-HKU,071,Engineering,0.1046,0.2205,21.1
+HK-HKU,023,Languages,0.0873,0.2999,18.8
+HK-HKU,073,Architecture and construction,0.053,0.2082,7.1
+HK-HKU,051,Biological sciences,0.0491,0.2285,29.6
+HK-HKU,054,Mathematics and statistics,0.0491,0.2778,5.9
+HK-HKU,061,ICT,0.0462,0.2841,5.6
+HK-HKU,042,Law,0.0444,0.198,17.9
+HK-HKU,053,Physical sciences,0.0421,0.2449,22.7
+HK-HKU,011,Education,0.0346,0.1874,33.5
+HK-HKU,022,Humanities,0.0253,0.2653,20.8
+HK-HKU,092,Welfare,0.0165,0.2627,8.2
+HK-HKU,021,Arts,0.0124,0.2484,28.6
+HK-HKU,032,Journalism and information,0.0062,0.3087,17.6
+HK-CUHK,091,Health,0.1792,0.1396,38.2
+HK-CUHK,041,Business and administration,0.1683,0.2645,11.9
+HK-CUHK,031,Social and behavioural sciences,0.1086,0.2622,17.2
+HK-CUHK,023,Languages,0.088,0.2996,18.9
+HK-CUHK,071,Engineering,0.0879,0.2205,21.1
+HK-CUHK,054,Mathematics and statistics,0.0618,0.2778,5.9
+HK-CUHK,051,Biological sciences,0.057,0.2285,29.6
+HK-CUHK,053,Physical sciences,0.0459,0.2449,22.7
+HK-CUHK,061,ICT,0.0449,0.2841,5.6
+HK-CUHK,022,Humanities,0.0286,0.2653,20.8
+HK-CUHK,011,Education,0.027,0.1874,33.5
+HK-CUHK,032,Journalism and information,0.027,0.3087,17.6
+HK-CUHK,073,Architecture and construction,0.0257,0.2066,7.4
+HK-CUHK,021,Arts,0.0194,0.2484,28.6
+HK-CUHK,042,Law,0.0187,0.198,17.9
+HK-CUHK,092,Welfare,0.0121,0.2627,8.2
+HK-HKUST,041,Business and administration,0.3248,0.2645,11.9
+HK-HKUST,071,Engineering,0.3061,0.2205,21.1
+HK-HKUST,054,Mathematics and statistics,0.0763,0.2778,5.9
+HK-HKUST,053,Physical sciences,0.0747,0.2449,22.7
+HK-HKUST,051,Biological sciences,0.0665,0.2285,29.6
+HK-HKUST,031,Social and behavioural sciences,0.0499,0.2622,17.2
+HK-HKUST,061,ICT,0.0488,0.2841,5.6
+HK-HKUST,073,Architecture and construction,0.034,0.2001,8.5
+HK-HKUST,022,Humanities,0.008,0.2653,20.8
+HK-HKUST,092,Welfare,0.0055,0.2627,8.2
+HK-HKUST,023,Languages,0.0034,0.2812,22.4
+HK-HKUST,021,Arts,0.002,0.2484,28.6
+HK-PolyU,071,Engineering,0.263,0.2205,21.1
+HK-PolyU,041,Business and administration,0.2368,0.2645,11.9
+HK-PolyU,091,Health,0.1672,0.137,38.9
+HK-PolyU,021,Arts,0.0738,0.2484,28.6
+HK-PolyU,073,Architecture and construction,0.0669,0.206,7.5
+HK-PolyU,061,ICT,0.0518,0.2841,5.6
+HK-PolyU,053,Physical sciences,0.0359,0.2449,22.7
+HK-PolyU,023,Languages,0.0357,0.3016,18.5
+HK-PolyU,031,Social and behavioural sciences,0.026,0.2622,17.2
+HK-PolyU,054,Mathematics and statistics,0.0195,0.2778,5.9
+HK-PolyU,051,Biological sciences,0.0166,0.2285,29.6
+HK-PolyU,022,Humanities,0.0038,0.2653,20.8
+HK-PolyU,092,Welfare,0.0029,0.2627,8.2
+HK-CityU,041,Business and administration,0.3586,0.2645,11.9
+HK-CityU,031,Social and behavioural sciences,0.1226,0.2622,17.2
+HK-CityU,061,ICT,0.1163,0.2841,5.6
+HK-CityU,071,Engineering,0.0944,0.2205,21.1
+HK-CityU,023,Languages,0.0743,0.3004,18.7
+HK-CityU,021,Arts,0.0441,0.2484,28.6
+HK-CityU,032,Journalism and information,0.0372,0.3087,17.6
+HK-CityU,053,Physical sciences,0.0353,0.2449,22.7
+HK-CityU,054,Mathematics and statistics,0.0251,0.2778,5.9
+HK-CityU,022,Humanities,0.0178,0.2653,20.8
+HK-CityU,091,Health,0.0176,0.137,38.9
+HK-CityU,073,Architecture and construction,0.0167,0.204,7.8
+HK-CityU,042,Law,0.0137,0.198,17.9
+HK-CityU,092,Welfare,0.0136,0.2627,8.2
+HK-CityU,051,Biological sciences,0.0127,0.2285,29.6
+HK-HKBU,041,Business and administration,0.2278,0.2645,11.9
+HK-HKBU,021,Arts,0.1397,0.2484,28.6
+HK-HKBU,031,Social and behavioural sciences,0.1236,0.2622,17.2
+HK-HKBU,023,Languages,0.0974,0.2959,19.6
+HK-HKBU,032,Journalism and information,0.0881,0.3087,17.6
+HK-HKBU,022,Humanities,0.0705,0.2653,20.8
+HK-HKBU,061,ICT,0.0638,0.2841,5.6
+HK-HKBU,011,Education,0.0594,0.1874,33.5
+HK-HKBU,051,Biological sciences,0.0409,0.2285,29.6
+HK-HKBU,053,Physical sciences,0.0341,0.2449,22.7
+HK-HKBU,054,Mathematics and statistics,0.0209,0.2778,5.9
+HK-HKBU,091,Health,0.02,0.137,38.9
+HK-HKBU,092,Welfare,0.0137,0.2627,8.2
+HK-LingU,041,Business and administration,0.3098,0.2645,11.9
+HK-LingU,023,Languages,0.2612,0.2988,19.0
+HK-LingU,031,Social and behavioural sciences,0.2341,0.2622,17.2
+HK-LingU,022,Humanities,0.1061,0.2653,20.8
+HK-LingU,061,ICT,0.0301,0.2841,5.6
+HK-LingU,092,Welfare,0.026,0.2627,8.2
+HK-LingU,021,Arts,0.017,0.2484,28.6
+HK-LingU,054,Mathematics and statistics,0.0105,0.2778,5.9
+HK-LingU,053,Physical sciences,0.0039,0.2449,22.7
+HK-LingU,071,Engineering,0.0012,0.2205,21.1
+HK-LingU,073,Architecture and construction,0.0001,0.2001,8.5
+HK-EdUHK,011,Education,0.5331,0.1874,33.5
+HK-EdUHK,023,Languages,0.1634,0.3019,18.4
+HK-EdUHK,031,Social and behavioural sciences,0.1107,0.2622,17.2
+HK-EdUHK,021,Arts,0.0762,0.2484,28.6
+HK-EdUHK,053,Physical sciences,0.0194,0.2449,22.7
+HK-EdUHK,054,Mathematics and statistics,0.0194,0.2778,5.9
+HK-EdUHK,071,Engineering,0.0185,0.2205,21.1
+HK-EdUHK,092,Welfare,0.0123,0.2627,8.2
+HK-EdUHK,022,Humanities,0.0114,0.2653,20.8
+HK-EdUHK,061,ICT,0.0106,0.2841,5.6
+HK-EdUHK,051,Biological sciences,0.01,0.2285,29.6
+HK-EdUHK,041,Business and administration,0.0081,0.2645,11.9
+HK-EdUHK,042,Law,0.0025,0.198,17.9
+HK-EdUHK,091,Health,0.0025,0.137,38.9
+HK-EdUHK,073,Architecture and construction,0.0021,0.2001,8.5

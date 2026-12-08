@@ -96,8 +96,33 @@ def us_rows():
     return out
 
 
+# editions added later share one layout (data/universities.csv and data/sources/openalex.csv in their folder);
+# key, folder, how to write the place
+NEW_EDITIONS = [
+    ("ca", "canada", lambda r: f"{r.province_name}, Canada"),
+    ("anz", "anz", lambda r: r.where if r.country == "New Zealand" else f"{r.where}, Australia"),
+    ("ea", "east-asia", lambda r: r.country if not isinstance(r.where, str) or not r.where or r.where == r.country else f"{r.where}, {r.country}"),
+]
+
+
+def new_rows():
+    out = []
+    for ed, folder, place in NEW_EDITIONS:
+        f = TOP / folder / "data" / "universities.csv"
+        if not f.exists():
+            continue
+        u = pd.read_csv(f, dtype={"id": str, "ror": str})
+        for r in u.itertuples():
+            out.append(dict(id=f"{ed}:{r.id}", ed=ed, src_id=r.id, name=r.name, short=r.short, where=place(r),
+                            country=getattr(r, "country", None) or {"ca": "Canada"}.get(ed, ""),
+                            ai=r.ai, physical=r.physical, women=r.women, stem=r.stem, health=r.health, arts_hums=r.arts_hums,
+                            fame=r.fame, founded=None if pd.isna(r.founded) else int(r.founded),
+                            ror=(r.ror if isinstance(r.ror, str) else "").rsplit("/", 1)[-1], leiden_p=r.leiden_p, leiden_pp10=r.leiden_pp10))
+    return out
+
+
 def main():
-    w = pd.DataFrame(uk_rows() + eu_rows() + us_rows())
+    w = pd.DataFrame(uk_rows() + eu_rows() + us_rows() + new_rows())
     # Leiden for the UK (the EU and US tables carry their own)
     lei = pd.read_csv(TOP / "eu" / "data" / "sources" / "leiden_open_2026_europe.csv", dtype={"ror": str})
     lei = lei[lei.country == "GB"].drop_duplicates("ror").set_index("ror")
@@ -105,8 +130,9 @@ def main():
     w.loc[uk, "leiden_p"] = w.ror[uk].map(lambda x: float(str(lei.p[x]).replace(",", "")))
     w.loc[uk, "leiden_pp10"] = w.ror[uk].map(lambda x: float(lei.pp_top10[x]))
     # OpenAlex for everyone with a ROR
-    oa = pd.concat([pd.read_csv(ROOT / "data" / "sources" / "openalex_uk_eu.csv", dtype={"ror": str}),
-                    pd.read_csv(TOP / "us" / "data" / "sources" / "openalex.csv", dtype={"ror": str})]).drop_duplicates("ror").set_index("ror")
+    oa_files = [ROOT / "data" / "sources" / "openalex_uk_eu.csv", TOP / "us" / "data" / "sources" / "openalex.csv"] + \
+        [TOP / folder / "data" / "sources" / "openalex.csv" for _, folder, _ in NEW_EDITIONS]
+    oa = pd.concat([pd.read_csv(f, dtype={"ror": str}) for f in oa_files if f.exists()]).drop_duplicates("ror").set_index("ror")
     w["oa_works"] = w.ror.map(oa.works_2021_2024)
     w["oa_cite"] = w.ror.map(oa.mean_citedness_2yr)
     both = w.leiden_p.notna() & (w.oa_works > 0)

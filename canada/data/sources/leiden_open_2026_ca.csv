@@ -1,0 +1,40 @@
+leiden_id,rank_na,name,short,country,p,p_top10,pp_top10,ror
+1083,2,University of Toronto,Univ Toronto,CA,27176,3479,12.8,03dbr7087
+1084,7,University of British Columbia,Univ British Columbia,CA,16745,2088,12.5,03rmrcq20
+1076,20,McGill University,McGill Univ,CA,13794,1746,12.7,01pxwe438
+1070,21,University of Alberta,Univ Alberta,CA,13516,1453,10.7,0160cpw27
+1069,37,University of Calgary,Univ Calgary,CA,10175,1157,11.4,03yjb2x39
+1077,45,Université de Montréal,Univ Montréal,CA,9296,945,10.2,0161xgx34
+1079,46,University of Ottawa,Univ Ottawa,CA,9188,990,10.8,03c4mmv16
+1075,48,Western University,Western Univ,CA,9058,976,10.8,02grkyz14
+1073,49,McMaster University,McMaster Univ,CA,8884,1149,12.9,02fa3aq29
+1086,55,University of Waterloo,Univ Waterloo,CA,7963,899,11.3,01aff2v68
+1082,79,Université Laval,Univ Laval,CA,5631,513,9.1,04sjchr03
+1072,82,Dalhousie University,Dalhousie Univ,CA,5386,550,10.2,01e6qks80
+1074,84,Queen's University,Queen's Univ,CA,5311,544,10.2,02y72wh86
+1087,87,University of Manitoba,Univ Manitoba,CA,5188,464,8.9,02gfys938
+1081,94,University of Saskatchewan,Univ Saskatchewan,CA,4922,480,9.7,010x8gc63
+1071,97,University of Guelph,Univ Guelph,CA,4678,477,10.2,01r7awg59
+1440,112,York University,York Univ,CA,4104,402,9.8,05fq50484
+1439,121,Concordia University,Concordia Univ,CA,3703,416,11.2,0420zvk78
+1068,127,Simon Fraser University,Simon Fraser Univ,CA,3496,361,10.3,0213rcc28
+1078,134,Carleton University,Carleton Univ,CA,3269,335,10.3,02qtvee93
+1441,136,Memorial University of Newfoundland,Mem Univ Newfoundland,CA,3185,326,10.2,04haebc03
+1085,140,University of Victoria,Univ Victoria,CA,3084,359,11.6,04s5mat29
+3573,144,Toronto Metropolitan University,Toronto Metropolitan Univ,CA,2929,286,9.8,05g13zd79
+1438,149,Université de Sherbrooke,Univ Sherbrooke,CA,2841,247,8.7,00kybxq39
+1526,166,Université du Québec à Montréal,Univ Québec Montréal,CA,2243,214,9.6,002rjbv21
+375,182,University of Windsor,Univ Windsor,CA,1870,167,8.9,01gw3d370
+3574,202,University of New Brunswick,Univ New Brunswick,CA,1522,147,9.6,05nkf0n29
+3581,205,Brock University,Brock Univ,CA,1502,132,8.8,056am2717
+3582,213,University of Regina,Univ Regina,CA,1436,126,8.7,03dzc0485
+18534,231,University of Ontario Institute of Technology,Univ Ontario Inst Technol,CA,1246,122,9.8,016zre027
+21014,234,École de technologie supérieure,ÉTS,CA,1206,122,10.1,0020snb74
+3591,245,Wilfrid Laurier University,Wilfrid Laurier Univ,CA,1077,92,8.5,00fn7gb05
+16482,252,Institut national de la recherche scientifique,Inst natl recherche sci,CA,1034,112,10.8,04td37d32
+9418,263,Lakehead University,Lakehead Univ,CA,969,80,8.3,023p7mg82
+18050,269,Université du Québec à Trois-Rivières,Univ Québec Trois-Rivières,CA,936,88,9.4,02xrw9r68
+3583,281,University of Lethbridge,Univ Lethbridge,CA,830,62,7.5,044j76961
+3585,309,Trent University,Trent Univ,CA,671,46,6.8,03ygmq230
+18334,315,Université du Québec à Chicoutimi,Univ Québec Chicoutimi,CA,645,62,9.6,00y3hzd62
+18335,354,Université du Québec en Outaouais,Univ Québec Outaouais,CA,348,22,6.3,011pqxa69

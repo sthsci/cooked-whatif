@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Design the world's #1 university</title>
-<meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 1,613 universities in the UK, the EU and the US, see which comes top, and download its card. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 1,967 universities in the UK, the EU, the US, Canada, Taiwan, South Korea and Hong Kong, see which comes top, and download its card. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
@@ -15,7 +15,7 @@
   --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
   --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
   --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a;
+  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -23,7 +23,7 @@
     color-scheme: dark;
     --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
     --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --uk: #3987e5; --eu: #d95926; --us: #199e70;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
   }
 }
 * { box-sizing: border-box; }
@@ -85,6 +85,7 @@ table.rank tr.me td { background: color-mix(in srgb, var(--accent) 12%, transpar
 table.rank .why { color: var(--ink-3); font-size: 12.5px; }
 .ed { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: 1px; }
 .ed.uk { background: var(--uk); } .ed.eu { background: var(--eu); } .ed.us { background: var(--us); }
+.ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); }
 .find { margin-top: 14px; font-size: 14px; color: var(--ink-2); }
 .find b { color: var(--ink); }
 .method { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
@@ -100,7 +101,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <span class="kicker">League-table workshop</span>
     <h1>Design the world's #1 university</h1>
-    <p class="lede"><span id="nAll">1,613</span> universities in the UK, the EU and the US, on ten measures all three share. Set the weights, see which university comes top, and download its card.</p>
+    <p class="lede"><span id="nAll">1,967</span> universities in <span id="poolAll">the UK, the EU, the US, Canada and East Asia</span>, on ten measures they all share. Set the weights, see which university comes top, and download its card.</p>
     <p class="credit">After the chart <b>“你的大学要凉了吗？” by @lesliedqbb</b>, which mapped Chinese universities by fame and how “cooked” they are, and <b>“How cooked is your job?” by @Ananth7e</b>, which inspired the AI exposure scoring. An original page for this site, built with Claude (Opus 5.5) as a test. It shows how much a ranking depends on its recipe; it is not a ranking of anyone, and neither author has any connection to it.</p>
   </header>
 
@@ -151,13 +152,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <h2>How it works</h2>
     <div class="method">
       <div>
-        <p><b>The pool.</b> Every university in the three editions of this site: <span id="nUK">149</span> in the <a href="../universities/">UK</a> (providers with graduate outcomes data), <span id="nEU">766</span> in the <a href="../eu/">EU</a> (ETER) and <span id="nUS">698</span> in the <a href="../us/">US</a> (IPEDS). Each edition chose its universities in its own way, so the pool is broad but not a census of the world.</p>
+        <p><b>The pool.</b> <span id="poolDesc">Every university in the UK, EU and US editions of this site.</span> Each edition chose its universities in its own way, so the pool is broad but not a census of the world.</p>
         <p><b>The score.</b> Each measure is standardised across the whole pool (z-scores, capped at ±3 so one extreme value cannot carry a ranking alone). A university's score is the weighted average of its ten standardised measures with your weights. A missing value counts as average; the card says so when that happens for a measure you weighted. Switching an edition off only removes its universities; the standardisation stays the same.</p>
         <p><b>How solid is the #1?</b> We shake each of your weights at random by up to ±25%, 300 times, and count how often the same university stays top.</p>
       </div>
       <div>
         <p><b>The measures.</b> <i>Research volume</i>: papers 2021–2024 in the CWTS Leiden Ranking Open Edition 2026 (full counting), or, for the <span id="nEst">702</span> universities Leiden does not cover, works OpenAlex records for the same years, scaled to Leiden's count (OpenAlex counts about <span id="ratio">4.7</span> works per Leiden paper). <i>Highly cited papers</i>: Leiden's share of papers in the world's top 10% most cited, or OpenAlex's two-year mean citedness calibrated to it. <i>Global profile</i>: Wikipedia language editions with an article. <i>Low AI exposure</i> and <i>hands-on work</i>: Microsoft Research's AI applicability score and physical-task share of each field's typical graduate jobs, averaged over the university's graduates by field, as in each edition. <i>Age</i>: years since founding. <i>Gender balance</i>: closeness of the share of women graduates to 50%. <i>STEM, health and arts &amp; humanities</i>: shares of graduates (STEM leaves out medicine and health).</p>
-        <p><b>Left out.</b> Size and international students: the UK figures used here (LEO) count only UK-domiciled graduates, so they would not compare. Each edition measures its own fields slightly differently (UK subjects, EU ISCED fields, US CIP codes), so small differences in field shares are not meaningful. AI exposure measures how much of a job's tasks AI chatbots already help with, not whether a job will be replaced.</p>
+        <p><b>Left out.</b> Size and international students: the UK figures used here (LEO) count only UK-domiciled graduates, so they would not compare. Each edition measures its own fields slightly differently (UK subjects, ISCED fields in the EU and East Asia, CIP codes in the US and Canada), so small differences in field shares are not meaningful. AI exposure measures how much of a job's tasks AI chatbots already help with, not whether a job will be replaced.</p>
       </div>
     </div>
   </section>
@@ -173,7 +174,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             crossorigin="anonymous" async></script>
   </section>
 
-  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr (free reuse; KOGL Type 1); Hong Kong: University Grants Committee via DATA.GOV.HK. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
 </div>
 
 <script src="data.js"></script>
@@ -181,7 +182,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 (function () {
   "use strict";
   const D = window.WORLD, M = D.measures, K = M.length, U = D.unis;
-  const ED = { uk: { name: "UK", long: "the UK", page: "../universities/" }, eu: { name: "EU", long: "the EU", page: "../eu/" }, us: { name: "US", long: "the US", page: "../us/" } };
+  // every edition the site has; the page shows those the data contains, in this order
+  const ED_ALL = {
+    uk: { name: "UK", long: "the UK", page: "../universities/", suffix: ", UK", n1: true, src: "LEO", desc: "providers with graduate outcomes data" },
+    eu: { name: "EU", long: "the EU", page: "../eu/", n1: true, src: "ETER", desc: "ETER" },
+    us: { name: "US", long: "the US", page: "../us/", suffix: ", US", n1: true, src: "IPEDS", desc: "IPEDS" },
+    ca: { name: "Canada", long: "Canada", page: "../canada/", src: "Statistics Canada", desc: "Statistics Canada" },
+    anz: { name: "Aus & NZ", long: "Australia and New Zealand", page: "../anz/", src: "Australian Dept of Education, NZ TEC", desc: "Australian Department of Education and New Zealand TEC" },
+    ea: { name: "East Asia", long: "East Asia", page: "../east-asia/", src: "Taiwan MOE, Korea MOE, HK UGC", desc: "Taiwan, South Korea and Hong Kong, from their education ministries and Hong Kong's UGC" },
+  };
+  const ED = Object.fromEntries(Object.entries(ED_ALL).filter(([k]) => D.counts[k]));
+  const ORDER = Object.keys(ED);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fold = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const nf = n => n.toLocaleString("en-GB");
@@ -197,7 +208,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ["Fair and famous", { balance: 4, profile: 4, impact: 2 }],
     ["A bit of everything", Object.fromEntries(M.map(m => [m.key, 1]))],
   ];
-  const state = { w: new Array(K).fill(0), eds: new Set(["uk", "eu", "us"]), title: "" };
+  const state = { w: new Array(K).fill(0), eds: new Set(ORDER), title: "" };
   const setPreset = p => { state.w = M.map(m => p[m.key] || 0); };
 
   // ---------------------------------------------------------------- controls
@@ -254,8 +265,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     return `The ${words.join(" & ")} Ranking`;
   };
   const rankName = () => state.title || autoTitle();
-  const placeOf = u => u.ed === "uk" ? `${u.where}, UK` : u.ed === "us" ? `${u.where}, US` : u.where;
-  const poolText = () => { const e = ["uk", "eu", "us"].filter(k => state.eds.has(k)).map(k => ED[k].long); return e.length > 1 ? e.slice(0, -1).join(", ") + " and " + e[e.length - 1] : e[0]; };
+  const placeOf = u => u.where + (ED[u.ed].suffix || "");
+  const andList = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
+  const poolText = () => andList(ORDER.filter(k => state.eds.has(k)).map(k => ED[k].long));
   const fmtRaw = (j, v) => {
     if (v == null) return "n/a";
     switch (M[j].fmt) {
@@ -294,7 +306,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div class="where"><span class="ed ${u.ed}">${ED[u.ed].name}</span> ${esc(placeOf(u))} · #1 of ${nf(ord.length)}</div>
       <div class="robust">Stays #1 in <b>${Math.round(rob * 100)}%</b> of nearby recipes. Runner-up: ${esc(U[ord[1]].short)}.</div>`;
     document.getElementById("top").innerHTML = ord.slice(0, 20).map((i, r) => `<tr${i === findIdx ? ' class="me"' : ""}><td class="n">${r + 1}</td><td><b>${esc(U[i].name)}</b></td><td><span class="ed ${U[i].ed}">${ED[U[i].ed].name}</span> ${esc(U[i].where)}</td><td class="why">${esc(strongest(i, 2).join(", "))}</td></tr>`).join("");
-    const byEd = ["uk", "eu", "us"].filter(k => state.eds.has(k)).map(k => `${ord.slice(0, 20).filter(i => U[i].ed === k).length} ${ED[k].name}`).join(", ");
+    const byEd = ORDER.filter(k => state.eds.has(k)).map(k => `${ord.slice(0, 20).filter(i => U[i].ed === k).length} ${ED[k].name}`).join(", ");
     document.getElementById("topSub").textContent = `Under ${rankName()}, of ${nf(ord.length)} universities in ${poolText()}. The top 20: ${byEd}.`;
     renderFind();
     drawCard();
@@ -313,15 +325,15 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const u = U[findIdx];
     if (!state.eds.has(u.ed)) { el.innerHTML = `${esc(u.name)} is in the ${ED[u.ed].name} edition, which is switched off.`; return; }
     const r = current.ord.indexOf(findIdx) + 1;
-    const n1 = u.ed === "uk" ? `../universities/number-one.html#e=uk&u=${encodeURIComponent(u.src)}` : `../universities/number-one.html#e=${u.ed}&u=${encodeURIComponent(u.src)}`;
-    el.innerHTML = `Your recipe puts <b>${esc(u.name)}</b> at <b>#${nf(r)}</b> of ${nf(current.n)}. ${r > 1 ? `Its best measures here: ${esc(strongest(findIdx, 3).join(", ") || "none of the weighted ones")}. ` : ""}<a href="${n1}">What would make it #1 in a real league table? →</a> · <a href="${ED[u.ed].page}#p=${encodeURIComponent(u.src)}">See it on the ${ED[u.ed].name} map →</a>`;
+    const n1 = ED[u.ed].n1 ? `<a href="../universities/number-one.html#e=${u.ed}&u=${encodeURIComponent(u.src)}">What would make it #1 in a real league table? →</a> · ` : "";
+    el.innerHTML = `Your recipe puts <b>${esc(u.name)}</b> at <b>#${nf(r)}</b> of ${nf(current.n)}. ${r > 1 ? `Its best measures here: ${esc(strongest(findIdx, 3).join(", ") || "none of the weighted ones")}. ` : ""}${n1}<a href="${ED[u.ed].page}#p=${encodeURIComponent(u.src)}">See it on the ${ED[u.ed].name} map →</a>`;
   }
 
   // ---------------------------------------------------------------- the card
   const cv = document.getElementById("card");
   const SERIF = '"Old Standard TT", Georgia, "Times New Roman", serif';
   const SANS = 'ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
-  const C = { bg: "#fbfaf7", ink: "#111110", ink2: "#52514e", ink3: "#8a8882", line: "#c9c7c1", bar: "#dedcd6", accent: "#2a78d6", uk: "#2a78d6", eu: "#eb6834", us: "#1baf7a" };
+  const C = { bg: "#fbfaf7", ink: "#111110", ink2: "#52514e", ink3: "#8a8882", line: "#c9c7c1", bar: "#dedcd6", accent: "#2a78d6", uk: "#2a78d6", eu: "#eb6834", us: "#1baf7a", ca: "#c8364b", anz: "#7c5cc4", ea: "#c99212" };
   function wrap(ctx, text, width) {
     const words = text.split(/\s+/), lines = []; let line = "";
     for (const w of words) { const t = line ? line + " " + w : w; if (ctx.measureText(t).width > width && line) { lines.push(line); line = w; } else line = t; }
@@ -400,10 +412,15 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     current.ord.slice(1, 5).forEach((i, r) => {
       y += 40; const v = U[i];
       ctx.fillStyle = C.ink3; ctx.font = `700 26px ${SANS}`; ctx.fillText(String(r + 2), X, y);
-      ctx.fillStyle = C.ink; ctx.font = `400 26px ${SANS}`;
-      let nm = v.name; while (ctx.measureText(nm).width > IW - 360 && nm.length > 10) nm = nm.slice(0, -2);
-      ctx.fillText(nm === v.name ? nm : nm.trimEnd() + "…", X + 44, y);
-      ctx.fillStyle = C.ink3; ctx.textAlign = "right"; ctx.fillText(placeOf(v), X + IW, y); ctx.textAlign = "left";
+      ctx.font = `400 26px ${SANS}`;
+      // name on the left, place on the right: shorten the place to its last part, then the name, until both fit
+      const gap = 28, avail = IW - 44;
+      let pl = placeOf(v);
+      if (ctx.measureText(v.name).width + gap + ctx.measureText(pl).width > avail && pl.includes(", ")) pl = pl.split(", ").slice(-1)[0];
+      const room = avail - gap - ctx.measureText(pl).width;
+      let nm = v.name; while (ctx.measureText(nm + "…").width > room && nm.length > 10) nm = nm.slice(0, -1);
+      ctx.fillStyle = C.ink; ctx.fillText(nm === v.name ? nm : nm.trimEnd() + "…", X + 44, y);
+      ctx.fillStyle = C.ink3; ctx.textAlign = "right"; ctx.fillText(pl, X + IW, y); ctx.textAlign = "left";
     });
     // footer
     y = H - 196; ctx.fillStyle = C.line; ctx.fillRect(X, y, IW, 1);
@@ -411,8 +428,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ctx.fillStyle = C.ink2; ctx.font = `400 20px ${SANS}`;
     ctx.fillText("After “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e.", X, y + 78);
     ctx.fillText("Rebuilt with Claude (Opus 5.5) as a test. Not a ranking of anyone, and not endorsed by any university.", X, y + 106);
-    ctx.fillStyle = C.ink3; ctx.font = `400 18px ${SANS}`;
-    ctx.fillText("Data: CWTS Leiden Ranking 2026, OpenAlex, Wikidata, Microsoft Research Working with AI, LEO, ETER, IPEDS.", X, y + 134);
+    // data line: the shared sources plus those of the editions in this pool, shrunk to fit
+    const dataLine = "Data: CWTS Leiden Ranking 2026, OpenAlex, Wikidata, Microsoft Research Working with AI, " + ORDER.filter(k => state.eds.has(k)).map(k => ED[k].src).join(", ") + ".";
+    let fs = 18; ctx.font = `400 ${fs}px ${SANS}`;
+    while (ctx.measureText(dataLine).width > IW && fs > 13) { fs -= 1; ctx.font = `400 ${fs}px ${SANS}`; }
+    ctx.fillStyle = C.ink3; ctx.fillText(dataLine, X, y + 134);
     cv.setAttribute("aria-label", `Card: ${u.name} is #1 of ${current.n} universities in ${poolText()} under ${rankName()}.`);
   }
   function drawEmpty() {
@@ -439,7 +459,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ---------------------------------------------------------------- link to a recipe
   function writeHash() {
     const w = M.map((m, j) => state.w[j] ? `${m.key}.${state.w[j]}` : "").filter(Boolean).join(",");
-    const ed = ["uk", "eu", "us"].filter(k => state.eds.has(k)).join(".");
+    const ed = ORDER.filter(k => state.eds.has(k)).join(".");
     history.replaceState(null, "", `#w=${w}&ed=${ed}${state.title ? "&t=" + encodeURIComponent(state.title) : ""}`);
   }
   function readHash() {
@@ -453,7 +473,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
 
   document.getElementById("nAll").textContent = nf(D.n);
-  ["UK", "EU", "US"].forEach(k => { document.getElementById("n" + k).textContent = nf(D.counts[k.toLowerCase()]); });
+  document.getElementById("poolAll").textContent = andList(ORDER.map(k => ED[k].long));
+  document.getElementById("poolDesc").innerHTML = `Every university in the ${["", "one", "two", "three", "four", "five", "six"][ORDER.length] || ORDER.length} regional editions of this site: ` +
+    andList(ORDER.map(k => `${nf(D.counts[k])} in <a href="${ED[k].page}">${ED[k].long}</a> (${ED[k].desc})`)) + ".";
   document.getElementById("nEst").textContent = nf(D.research.est);
   document.getElementById("ratio").textContent = (1 / D.research.ratio).toFixed(1);
   if (!readHash()) setPreset(PRESETS[0][1]);

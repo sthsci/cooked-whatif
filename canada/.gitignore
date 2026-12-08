@@ -1,0 +1,7 @@
+# downloaded source files (Statistics Canada tables, several GB unzipped): re-download with the commands in README.md
+data/sources/raw/
+# Bonsai intermediates
+data/bonsai_output/intermediate_*/
+data/bonsai_output/preprocessed/
+data/bonsai_output/zscorefiltered_*/
+__pycache__/

@@ -10,6 +10,9 @@
     ["eu", "eu/", "EU universities"],
     ["us", "us/", "US universities"],
     ["world", "world/", "World #1"],
+    ["canada", "canada/", "Canada"],
+    ["anz", "anz/", "Australia & New Zealand"],
+    ["east-asia", "east-asia/", "East Asia"],
     ["imperial", "imperial/", "Imperial"],
     ["imperial-explore", "imperial/explore.html", "Imperial explorer"],
     ["oxford", "oxford/", "Oxford"],
@@ -31,10 +34,12 @@
       "Programmes by university",
       "imperial", "imperial-explore", "oxford", "cambridge",
       { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }] },
-    "number-one", "eu", "us", "world",
+    { key: "regions", label: "Regions", items: [
+      ["eu", "EU universities"], ["us", "US universities"], "canada", "anz", "east-asia"] },
+    "number-one", "world",
   ];
-  // pages that exist on the live site; a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "number-one", "eu", "us", "world", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
+  // pages that exist on the live site (a menu lists only these); a page can override with window.SITE_PAGES
+  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "east-asia", "world", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
   const BY = Object.fromEntries(PAGES.map(([key, href, label]) => [key, { href, label }]));
 
   const CSS = `

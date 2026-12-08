@@ -1,0 +1,1475 @@
+id,cip2,field,share,ai,physical
+ca056,13,Education,0.2558,0.1874,32.6
+ca056,52,Business,0.1186,0.2725,14.5
+ca056,31,Recreation & kinesiology,0.0889,0.1697,37.8
+ca056,26,Biology,0.0889,0.2281,29.5
+ca056,42,Psychology,0.0823,0.2254,26.5
+ca056,45,Social sciences,0.0648,0.2583,20.6
+ca056,11,Computer science,0.0428,0.2819,5.1
+ca056,30,Interdisciplinary studies,0.0417,0.185,38.9
+ca056,03,Natural resources,0.0329,0.1985,23.2
+ca056,51,Health professions,0.0296,0.128,44.7
+ca056,39,Theology,0.0274,0.2536,10.6
+ca056,40,Physical sciences,0.0274,0.2291,28.1
+ca056,19,Family & consumer sciences,0.0241,0.1946,37.3
+ca056,50,Visual & performing arts,0.0209,0.2167,35.9
+ca056,23,English,0.0198,0.2812,22.4
+ca056,27,Mathematics & statistics,0.0143,0.265,7.3
+ca056,54,History,0.0132,0.2637,24.1
+ca056,38,Philosophy & religion,0.0033,0.2675,16.4
+ca056,05,Area & gender studies,0.0011,0.3168,15.5
+ca056,16,Languages,0.0011,0.3168,15.5
+ca056,55,French language & literature,0.0011,0.2812,22.4
+ca068,11,Computer science,0.3197,0.2812,4.9
+ca068,52,Business,0.1739,0.2576,13.6
+ca068,44,Public administration & social work,0.1049,0.2627,8.2
+ca068,26,Biology,0.0946,0.2285,29.6
+ca068,42,Psychology,0.0895,0.2254,26.5
+ca068,45,Social sciences,0.0716,0.2746,10.8
+ca068,22,Law,0.0537,0.198,17.9
+ca068,50,Visual & performing arts,0.023,0.2239,33.9
+ca068,30,Interdisciplinary studies,0.0179,0.2572,25.6
+ca068,19,Family & consumer sciences,0.0153,0.2026,36.9
+ca068,23,English,0.0128,0.2812,22.4
+ca068,03,Natural resources,0.0102,0.1985,23.2
+ca068,05,Area & gender studies,0.0051,0.243,25.9
+ca068,10,Communications technology,0.0051,0.3087,17.6
+ca068,54,History,0.0026,0.2637,24.1
+ca039,51,Health professions,0.3615,0.1241,31.2
+ca039,52,Business,0.2298,0.2678,16.2
+ca039,42,Psychology,0.1075,0.2254,26.5
+ca039,24,Liberal arts,0.1031,0.2572,25.6
+ca039,30,Interdisciplinary studies,0.0428,0.2572,25.6
+ca039,44,Public administration & social work,0.0324,0.2654,8.6
+ca039,13,Education,0.0302,0.1825,34.9
+ca039,11,Computer science,0.023,0.2871,6.4
+ca039,45,Social sciences,0.0165,0.2584,22.2
+ca039,09,Communication & journalism,0.0132,0.3087,17.6
+ca039,43,Security & law enforcement,0.0126,0.1363,55.3
+ca039,23,English,0.0082,0.2812,22.4
+ca039,26,Biology,0.0082,0.2285,29.6
+ca039,54,History,0.0049,0.2637,24.1
+ca039,04,Architecture,0.0016,0.2105,6.6
+ca039,05,Area & gender studies,0.0016,0.243,25.9
+ca039,27,Mathematics & statistics,0.0016,0.265,7.3
+ca039,55,French language & literature,0.0011,0.2812,22.4
+ca060,45,Social sciences,0.2485,0.2361,18.5
+ca060,52,Business,0.1837,0.274,13.9
+ca060,11,Computer science,0.1642,0.2812,4.9
+ca060,13,Education,0.134,0.1859,33.3
+ca060,42,Psychology,0.0557,0.2254,26.5
+ca060,26,Biology,0.0497,0.2276,29.4
+ca060,30,Interdisciplinary studies,0.0467,0.2596,24.8
+ca060,50,Visual & performing arts,0.0452,0.2266,33.2
+ca060,23,English,0.0181,0.2812,22.4
+ca060,40,Physical sciences,0.0136,0.2585,19.2
+ca060,24,Liberal arts,0.009,0.2572,25.6
+ca060,54,History,0.009,0.2637,24.1
+ca060,01,Agriculture,0.006,0.1918,33.9
+ca060,16,Languages,0.006,0.3168,15.5
+ca060,38,Philosophy & religion,0.003,0.2675,16.4
+ca060,03,Natural resources,0.0015,0.1985,23.2
+ca060,09,Communication & journalism,0.0015,0.3087,17.6
+ca060,27,Mathematics & statistics,0.0015,0.265,7.3
+ca060,31,Recreation & kinesiology,0.0015,0.1697,37.8
+ca060,55,French language & literature,0.0015,0.2812,22.4
+ca061,13,Education,0.2997,0.1842,34.1
+ca061,51,Health professions,0.1938,0.1202,32.0
+ca061,52,Business,0.0684,0.2688,16.1
+ca061,24,Liberal arts,0.0668,0.2572,25.6
+ca061,45,Social sciences,0.0619,0.254,21.7
+ca061,26,Biology,0.0521,0.2285,29.6
+ca061,31,Recreation & kinesiology,0.0505,0.1697,37.8
+ca061,42,Psychology,0.0472,0.2254,26.5
+ca061,50,Visual & performing arts,0.0407,0.2151,36.3
+ca061,11,Computer science,0.0228,0.2812,4.9
+ca061,40,Physical sciences,0.0212,0.2374,27.6
+ca061,54,History,0.0163,0.2637,24.1
+ca061,23,English,0.0147,0.2812,22.4
+ca061,43,Security & law enforcement,0.0098,0.1363,55.3
+ca061,03,Natural resources,0.0081,0.1985,23.2
+ca061,05,Area & gender studies,0.0081,0.243,25.9
+ca061,27,Mathematics & statistics,0.0065,0.265,7.3
+ca061,30,Interdisciplinary studies,0.0065,0.2191,35.0
+ca061,55,French language & literature,0.0049,0.2812,22.4
+ca026,52,Business,0.2283,0.2673,13.6
+ca026,13,Education,0.1907,0.1859,33.4
+ca026,31,Recreation & kinesiology,0.1269,0.1754,36.9
+ca026,51,Health professions,0.1072,0.1634,31.1
+ca026,45,Social sciences,0.0808,0.2601,18.0
+ca026,19,Family & consumer sciences,0.0472,0.2026,36.9
+ca026,42,Psychology,0.0432,0.2254,26.5
+ca026,26,Biology,0.0257,0.2274,29.4
+ca026,30,Interdisciplinary studies,0.0251,0.222,32.8
+ca026,50,Visual & performing arts,0.0222,0.2403,30.4
+ca026,11,Computer science,0.0213,0.2813,4.9
+ca026,05,Area & gender studies,0.019,0.243,25.9
+ca026,54,History,0.0103,0.2637,24.1
+ca026,24,Liberal arts,0.0087,0.2572,25.6
+ca026,27,Mathematics & statistics,0.0083,0.2901,4.6
+ca026,40,Physical sciences,0.0081,0.2321,23.7
+ca026,23,English,0.0078,0.2812,22.4
+ca026,09,Communication & journalism,0.0058,0.3087,17.6
+ca026,16,Languages,0.0049,0.3168,15.5
+ca026,38,Philosophy & religion,0.0027,0.2675,16.4
+ca026,03,Natural resources,0.0025,0.1985,23.2
+ca026,55,French language & literature,0.0018,0.2812,22.4
+ca026,01,Agriculture,0.0013,0.2051,48.2
+ca026,44,Public administration & social work,0.0002,0.2944,13.4
+ca058,52,Business,0.2314,0.2471,21.9
+ca058,51,Health professions,0.193,0.1677,24.4
+ca058,45,Social sciences,0.1463,0.283,6.3
+ca058,15,Engineering technology,0.1079,0.23,21.5
+ca058,13,Education,0.0899,0.1838,34.3
+ca058,42,Psychology,0.0432,0.2254,26.5
+ca058,50,Visual & performing arts,0.0396,0.2373,30.3
+ca058,26,Biology,0.0384,0.2285,29.6
+ca058,16,Languages,0.0168,0.3168,15.5
+ca058,03,Natural resources,0.0144,0.1985,23.2
+ca058,31,Recreation & kinesiology,0.0132,0.1697,37.8
+ca058,09,Communication & journalism,0.0096,0.3087,17.6
+ca058,30,Interdisciplinary studies,0.0084,0.2153,23.9
+ca058,23,English,0.0072,0.2812,22.4
+ca058,54,History,0.0072,0.2637,24.1
+ca058,04,Architecture,0.006,0.2105,6.6
+ca058,40,Physical sciences,0.006,0.2279,35.8
+ca058,19,Family & consumer sciences,0.0036,0.2026,36.9
+ca058,22,Law,0.0036,0.198,17.9
+ca058,27,Mathematics & statistics,0.0036,0.265,7.3
+ca058,55,French language & literature,0.0036,0.2812,22.4
+ca058,05,Area & gender studies,0.0024,0.243,25.9
+ca058,38,Philosophy & religion,0.0024,0.2675,16.4
+ca058,43,Security & law enforcement,0.0012,0.1363,55.3
+ca058,44,Public administration & social work,0.0012,0.2627,8.2
+ca064,52,Business,0.3979,0.2644,20.6
+ca064,50,Visual & performing arts,0.1979,0.2689,25.0
+ca064,09,Communication & journalism,0.0737,0.3087,17.6
+ca064,42,Psychology,0.0695,0.2254,26.5
+ca064,30,Interdisciplinary studies,0.0463,0.2549,26.1
+ca064,19,Family & consumer sciences,0.0421,0.2026,36.9
+ca064,31,Recreation & kinesiology,0.0421,0.1697,37.8
+ca064,13,Education,0.04,0.1867,33.0
+ca064,51,Health professions,0.0379,0.1438,40.3
+ca064,22,Law,0.0379,0.1733,29.0
+ca064,24,Liberal arts,0.0126,0.2572,25.6
+ca064,03,Natural resources,0.0021,0.1985,23.2
+ca017,14,Engineering,0.1637,0.2153,20.6
+ca017,45,Social sciences,0.1451,0.2647,18.1
+ca017,52,Business,0.1242,0.2686,13.3
+ca017,42,Psychology,0.0845,0.2254,26.5
+ca017,11,Computer science,0.0729,0.2839,5.8
+ca017,30,Interdisciplinary studies,0.0566,0.2618,20.0
+ca017,26,Biology,0.0496,0.2277,29.4
+ca017,09,Communication & journalism,0.0477,0.3087,17.6
+ca017,44,Public administration & social work,0.0419,0.2774,10.6
+ca017,22,Law,0.0387,0.1976,18.1
+ca017,50,Visual & performing arts,0.025,0.2481,28.7
+ca017,04,Architecture,0.0206,0.2105,6.6
+ca017,19,Family & consumer sciences,0.0142,0.2026,36.9
+ca017,54,History,0.0124,0.2637,24.1
+ca017,03,Natural resources,0.0121,0.1985,23.2
+ca017,27,Mathematics & statistics,0.0121,0.2785,5.9
+ca017,05,Area & gender studies,0.0118,0.2869,19.7
+ca017,23,English,0.0116,0.2812,22.4
+ca017,51,Health professions,0.0115,0.1594,42.6
+ca017,40,Physical sciences,0.011,0.2463,21.5
+ca017,16,Languages,0.0086,0.3168,15.5
+ca017,24,Liberal arts,0.0077,0.2572,25.6
+ca017,10,Communications technology,0.007,0.3087,17.6
+ca017,38,Philosophy & religion,0.0041,0.2675,16.4
+ca017,01,Agriculture,0.0019,0.2051,48.2
+ca017,43,Security & law enforcement,0.0016,0.1363,55.3
+ca017,55,French language & literature,0.001,0.2812,22.4
+ca017,13,Education,0.0006,0.1984,27.5
+ca017,46,Construction trades,0.0003,0.2001,8.5
+ca015,52,Business,0.2979,0.2511,12.3
+ca015,14,Engineering,0.2255,0.2237,19.9
+ca015,45,Social sciences,0.077,0.2743,13.1
+ca015,50,Visual & performing arts,0.0765,0.2596,26.6
+ca015,11,Computer science,0.0753,0.2853,6.3
+ca015,42,Psychology,0.0359,0.2254,26.5
+ca015,13,Education,0.0334,0.1867,33.0
+ca015,44,Public administration & social work,0.0332,0.2666,8.8
+ca015,26,Biology,0.0306,0.2272,29.3
+ca015,23,English,0.0173,0.2812,22.4
+ca015,51,Health professions,0.0161,0.1289,44.4
+ca015,31,Recreation & kinesiology,0.016,0.1981,33.7
+ca015,16,Languages,0.0115,0.3168,15.5
+ca015,38,Philosophy & religion,0.0083,0.2675,16.4
+ca015,09,Communication & journalism,0.0066,0.3087,17.6
+ca015,27,Mathematics & statistics,0.0061,0.2775,6.0
+ca015,40,Physical sciences,0.0059,0.2503,23.7
+ca015,03,Natural resources,0.0051,0.1985,23.2
+ca015,30,Interdisciplinary studies,0.0049,0.2554,20.3
+ca015,10,Communications technology,0.0042,0.3087,17.6
+ca015,54,History,0.0041,0.2637,24.1
+ca015,04,Architecture,0.003,0.2105,6.6
+ca015,24,Liberal arts,0.0028,0.2572,25.6
+ca015,05,Area & gender studies,0.0016,0.3107,16.4
+ca015,39,Theology,0.0009,0.2536,10.6
+ca015,55,French language & literature,0.0003,0.2812,22.4
+ca063,42,Psychology,0.2068,0.2254,26.5
+ca063,13,Education,0.1863,0.1825,34.9
+ca063,11,Computer science,0.0974,0.2901,7.8
+ca063,26,Biology,0.094,0.2285,29.6
+ca063,45,Social sciences,0.0855,0.245,25.4
+ca063,52,Business,0.0684,0.2805,18.2
+ca063,51,Health professions,0.0598,0.2236,15.9
+ca063,23,English,0.0513,0.2812,22.4
+ca063,27,Mathematics & statistics,0.0342,0.265,7.3
+ca063,50,Visual & performing arts,0.0291,0.2102,37.6
+ca063,03,Natural resources,0.0256,0.1985,23.2
+ca063,54,History,0.0256,0.2637,24.1
+ca063,40,Physical sciences,0.0171,0.2279,35.8
+ca063,55,French language & literature,0.0154,0.2812,22.4
+ca063,38,Philosophy & religion,0.0034,0.2675,16.4
+ca024,51,Health professions,0.1786,0.1449,37.0
+ca024,14,Engineering,0.1397,0.2028,21.4
+ca024,11,Computer science,0.133,0.2823,5.2
+ca024,52,Business,0.1059,0.2756,14.5
+ca024,26,Biology,0.0797,0.2216,28.1
+ca024,44,Public administration & social work,0.058,0.2684,9.1
+ca024,45,Social sciences,0.0463,0.2778,10.6
+ca024,22,Law,0.0448,0.198,17.9
+ca024,04,Architecture,0.0375,0.2105,6.6
+ca024,42,Psychology,0.0279,0.2254,26.5
+ca024,31,Recreation & kinesiology,0.0275,0.1907,34.7
+ca024,01,Agriculture,0.0234,0.1912,34.6
+ca024,03,Natural resources,0.023,0.1985,23.2
+ca024,40,Physical sciences,0.0145,0.2321,24.1
+ca024,30,Interdisciplinary studies,0.013,0.2067,29.9
+ca024,27,Mathematics & statistics,0.013,0.2842,5.2
+ca024,50,Visual & performing arts,0.0082,0.2257,34.4
+ca024,24,Liberal arts,0.0067,0.2572,25.6
+ca024,54,History,0.0063,0.2637,24.1
+ca024,23,English,0.0054,0.2812,22.4
+ca024,38,Philosophy & religion,0.003,0.2675,16.4
+ca024,16,Languages,0.0017,0.3168,15.5
+ca024,05,Area & gender studies,0.0011,0.2725,21.8
+ca024,55,French language & literature,0.0011,0.2812,22.4
+ca024,25,Library science,0.0004,0.2672,35.5
+ca024,43,Security & law enforcement,0.0002,0.1363,55.3
+ca066,50,Visual & performing arts,0.8252,0.2484,28.0
+ca066,10,Communications technology,0.1481,0.3087,17.6
+ca066,30,Interdisciplinary studies,0.0243,0.2572,25.6
+ca066,24,Liberal arts,0.0024,0.2572,25.6
+ca042,52,Business,0.3022,0.2649,14.7
+ca042,42,Psychology,0.137,0.2254,26.5
+ca042,51,Health professions,0.1305,0.1201,31.7
+ca042,45,Social sciences,0.1216,0.255,22.4
+ca042,44,Public administration & social work,0.0632,0.2627,8.2
+ca042,26,Biology,0.059,0.2285,29.6
+ca042,50,Visual & performing arts,0.0519,0.2242,33.8
+ca042,11,Computer science,0.046,0.2812,4.9
+ca042,09,Communication & journalism,0.0272,0.3087,17.6
+ca042,23,English,0.0189,0.2812,22.4
+ca042,54,History,0.0124,0.2637,24.1
+ca042,40,Physical sciences,0.0089,0.2585,19.2
+ca042,27,Mathematics & statistics,0.0089,0.265,7.3
+ca042,19,Family & consumer sciences,0.0077,0.2026,36.9
+ca042,38,Philosophy & religion,0.0047,0.2675,16.4
+ca071,40,Physical sciences,0.6186,0.228,18.7
+ca071,26,Biology,0.1546,0.2285,29.6
+ca071,45,Social sciences,0.1134,0.2194,11.9
+ca071,14,Engineering,0.0619,0.1861,23.1
+ca071,51,Health professions,0.0412,0.1318,45.1
+ca071,30,Interdisciplinary studies,0.0103,0.2572,25.6
+ca054,52,Business,0.3006,0.2538,12.8
+ca054,45,Social sciences,0.1898,0.2396,24.3
+ca054,51,Health professions,0.1262,0.1226,32.5
+ca054,50,Visual & performing arts,0.0732,0.2398,29.6
+ca054,38,Philosophy & religion,0.0636,0.2675,16.4
+ca054,11,Computer science,0.0626,0.2871,6.4
+ca054,42,Psychology,0.0491,0.2254,26.5
+ca054,24,Liberal arts,0.0328,0.2572,25.6
+ca054,23,English,0.0289,0.2812,22.4
+ca054,26,Biology,0.0193,0.2285,29.6
+ca054,54,History,0.0183,0.2637,24.1
+ca054,01,Agriculture,0.0125,0.1898,36.3
+ca054,09,Communication & journalism,0.0106,0.3087,17.6
+ca054,30,Interdisciplinary studies,0.0077,0.2572,25.6
+ca054,27,Mathematics & statistics,0.0019,0.265,7.3
+ca054,05,Area & gender studies,0.001,0.3168,15.5
+ca054,41,Science technology,0.001,0.2285,29.6
+ca054,44,Public administration & social work,0.001,0.2944,13.4
+ca031,13,Education,0.2764,0.1872,32.7
+ca031,14,Engineering,0.1535,0.2131,18.8
+ca031,51,Health professions,0.0903,0.1302,30.7
+ca031,11,Computer science,0.0876,0.2812,4.9
+ca031,52,Business,0.0722,0.2754,15.9
+ca031,45,Social sciences,0.0577,0.2535,21.3
+ca031,44,Public administration & social work,0.0467,0.2627,8.2
+ca031,03,Natural resources,0.0314,0.1553,30.3
+ca031,31,Recreation & kinesiology,0.0291,0.1877,35.2
+ca031,42,Psychology,0.0271,0.2254,26.5
+ca031,22,Law,0.0232,0.198,17.9
+ca031,30,Interdisciplinary studies,0.0212,0.2421,27.1
+ca031,26,Biology,0.0208,0.2257,29.0
+ca031,24,Liberal arts,0.0141,0.2572,25.6
+ca031,40,Physical sciences,0.0118,0.2331,21.8
+ca031,54,History,0.0098,0.2637,24.1
+ca031,23,English,0.009,0.2812,22.4
+ca031,05,Area & gender studies,0.0063,0.243,25.9
+ca031,50,Visual & performing arts,0.0035,0.2307,32.0
+ca031,27,Mathematics & statistics,0.0031,0.265,7.3
+ca031,09,Communication & journalism,0.0024,0.3087,17.6
+ca031,38,Philosophy & religion,0.0016,0.2675,16.4
+ca031,55,French language & literature,0.0008,0.2812,22.4
+ca031,47,Mechanic & repair,0.0004,0.2446,20.7
+ca035,51,Health professions,0.214,0.1243,32.7
+ca035,52,Business,0.1452,0.2774,17.1
+ca035,44,Public administration & social work,0.0854,0.2632,8.3
+ca035,30,Interdisciplinary studies,0.0832,0.2577,18.3
+ca035,13,Education,0.0811,0.1855,33.5
+ca035,42,Psychology,0.0599,0.2254,26.5
+ca035,31,Recreation & kinesiology,0.0548,0.1702,37.6
+ca035,14,Engineering,0.0467,0.2242,21.4
+ca035,26,Biology,0.0433,0.2279,29.5
+ca035,04,Architecture,0.0391,0.2105,6.6
+ca035,45,Social sciences,0.0365,0.2497,22.3
+ca035,43,Security & law enforcement,0.0187,0.1363,55.3
+ca035,40,Physical sciences,0.0149,0.2299,21.8
+ca035,60,Health residencies,0.0093,0.1433,37.2
+ca035,11,Computer science,0.0089,0.2818,5.1
+ca035,22,Law,0.0085,0.198,17.9
+ca035,54,History,0.0081,0.2637,24.1
+ca035,09,Communication & journalism,0.0072,0.3087,17.6
+ca035,55,French language & literature,0.0068,0.2812,22.4
+ca035,23,English,0.0051,0.2812,22.4
+ca035,05,Area & gender studies,0.0047,0.2497,25.0
+ca035,38,Philosophy & religion,0.0042,0.2675,16.4
+ca035,24,Liberal arts,0.0038,0.2572,25.6
+ca035,50,Visual & performing arts,0.0038,0.2458,29.5
+ca035,16,Languages,0.0025,0.3168,15.5
+ca035,03,Natural resources,0.0021,0.1985,23.2
+ca035,27,Mathematics & statistics,0.0021,0.265,7.3
+ca011,51,Health professions,0.1572,0.1412,37.5
+ca011,14,Engineering,0.1113,0.2168,21.5
+ca011,52,Business,0.1106,0.2752,13.4
+ca011,45,Social sciences,0.1002,0.281,12.1
+ca011,26,Biology,0.0822,0.2268,29.2
+ca011,42,Psychology,0.0697,0.2254,26.5
+ca011,30,Interdisciplinary studies,0.0545,0.2459,25.4
+ca011,11,Computer science,0.0488,0.2833,5.6
+ca011,13,Education,0.0447,0.1892,31.8
+ca011,22,Law,0.0286,0.198,17.9
+ca011,50,Visual & performing arts,0.0267,0.2159,36.0
+ca011,40,Physical sciences,0.0245,0.25,18.1
+ca011,27,Mathematics & statistics,0.0171,0.2753,6.2
+ca011,23,English,0.0154,0.2812,22.4
+ca011,31,Recreation & kinesiology,0.0152,0.1697,37.8
+ca011,44,Public administration & social work,0.0151,0.2722,9.7
+ca011,54,History,0.0131,0.2637,24.1
+ca011,04,Architecture,0.0125,0.2105,6.6
+ca011,03,Natural resources,0.0104,0.1985,23.2
+ca011,38,Philosophy & religion,0.0094,0.2675,16.4
+ca011,01,Agriculture,0.0079,0.1938,37.2
+ca011,16,Languages,0.0079,0.3168,15.5
+ca011,19,Family & consumer sciences,0.0069,0.1438,40.3
+ca011,60,Health residencies,0.0027,0.1433,37.2
+ca011,05,Area & gender studies,0.0021,0.2951,18.6
+ca011,55,French language & literature,0.0017,0.2812,22.4
+ca011,24,Liberal arts,0.0016,0.2572,25.6
+ca011,10,Communications technology,0.001,0.3087,17.6
+ca011,09,Communication & journalism,0.0006,0.3087,17.6
+ca011,61,Medical residencies,0.0004,0.1433,37.2
+ca010,51,Health professions,0.2192,0.1484,35.7
+ca010,52,Business,0.1623,0.2649,13.2
+ca010,14,Engineering,0.1335,0.2188,21.2
+ca010,26,Biology,0.1318,0.2285,29.6
+ca010,45,Social sciences,0.0748,0.268,15.9
+ca010,30,Interdisciplinary studies,0.053,0.2489,25.8
+ca010,15,Engineering technology,0.0369,0.2446,20.7
+ca010,42,Psychology,0.0366,0.2254,26.5
+ca010,31,Recreation & kinesiology,0.0266,0.1697,37.8
+ca010,27,Mathematics & statistics,0.0251,0.2882,4.8
+ca010,09,Communication & journalism,0.0125,0.3087,17.6
+ca010,19,Family & consumer sciences,0.0118,0.2026,36.9
+ca010,44,Public administration & social work,0.0113,0.2692,9.2
+ca010,40,Physical sciences,0.0104,0.244,21.3
+ca010,11,Computer science,0.0103,0.2812,4.9
+ca010,23,English,0.0084,0.2812,22.4
+ca010,50,Visual & performing arts,0.0081,0.2286,32.6
+ca010,54,History,0.0072,0.2637,24.1
+ca010,38,Philosophy & religion,0.0068,0.2675,16.4
+ca010,03,Natural resources,0.0039,0.1985,23.2
+ca010,39,Theology,0.0035,0.2551,11.3
+ca010,16,Languages,0.0018,0.3168,15.5
+ca010,55,French language & literature,0.0017,0.2812,22.4
+ca010,24,Liberal arts,0.0016,0.2572,25.6
+ca010,05,Area & gender studies,0.0011,0.243,25.9
+ca028,13,Education,0.1606,0.1839,34.3
+ca028,52,Business,0.1557,0.2734,16.3
+ca028,14,Engineering,0.1322,0.2195,19.9
+ca028,51,Health professions,0.109,0.1338,32.2
+ca028,26,Biology,0.067,0.2237,28.6
+ca028,45,Social sciences,0.0609,0.2578,19.1
+ca028,30,Interdisciplinary studies,0.0388,0.2571,24.6
+ca028,42,Psychology,0.0359,0.2254,26.5
+ca028,11,Computer science,0.0357,0.2816,5.0
+ca028,44,Public administration & social work,0.0322,0.2627,8.2
+ca028,31,Recreation & kinesiology,0.0293,0.1829,35.9
+ca028,40,Physical sciences,0.0235,0.2316,23.4
+ca028,23,English,0.022,0.2812,22.4
+ca028,50,Visual & performing arts,0.0206,0.2193,35.1
+ca028,03,Natural resources,0.0188,0.1985,23.2
+ca028,27,Mathematics & statistics,0.0119,0.2744,6.3
+ca028,55,French language & literature,0.0093,0.2812,22.4
+ca028,54,History,0.0087,0.2637,24.1
+ca028,16,Languages,0.0064,0.3168,15.5
+ca028,38,Philosophy & religion,0.0055,0.2675,16.4
+ca028,05,Area & gender studies,0.0046,0.2522,24.6
+ca028,09,Communication & journalism,0.0046,0.3087,17.6
+ca028,43,Security & law enforcement,0.0029,0.1363,55.3
+ca028,15,Engineering technology,0.0026,0.2446,20.7
+ca028,24,Liberal arts,0.0012,0.2572,25.6
+ca028,01,Agriculture,0.0003,0.1918,33.9
+ca067,42,Psychology,0.2087,0.2254,26.5
+ca067,26,Biology,0.1481,0.2285,29.6
+ca067,45,Social sciences,0.1286,0.2745,15.8
+ca067,52,Business,0.1141,0.257,12.7
+ca067,50,Visual & performing arts,0.085,0.226,33.3
+ca067,49,Transportation,0.0558,0.1729,28.1
+ca067,40,Physical sciences,0.0558,0.2419,28.3
+ca067,23,English,0.051,0.2812,22.4
+ca067,03,Natural resources,0.0291,0.1985,23.2
+ca067,11,Computer science,0.0194,0.2812,4.9
+ca067,27,Mathematics & statistics,0.0194,0.265,7.3
+ca067,54,History,0.0194,0.2637,24.1
+ca067,16,Languages,0.017,0.3168,15.5
+ca067,30,Interdisciplinary studies,0.017,0.2393,26.7
+ca067,05,Area & gender studies,0.0097,0.2984,18.1
+ca067,38,Philosophy & religion,0.0097,0.2675,16.4
+ca067,24,Liberal arts,0.0073,0.2572,25.6
+ca067,55,French language & literature,0.0049,0.2812,22.4
+ca036,52,Business,0.2924,0.2724,13.8
+ca036,51,Health professions,0.1249,0.1227,34.1
+ca036,13,Education,0.0748,0.1825,34.9
+ca036,09,Communication & journalism,0.068,0.3035,16.2
+ca036,45,Social sciences,0.0653,0.243,25.9
+ca036,31,Recreation & kinesiology,0.059,0.1697,37.8
+ca036,42,Psychology,0.0553,0.2254,26.5
+ca036,43,Security & law enforcement,0.0432,0.1363,55.3
+ca036,44,Public administration & social work,0.0406,0.2726,9.8
+ca036,11,Computer science,0.0379,0.2858,6.1
+ca036,03,Natural resources,0.0263,0.1985,23.2
+ca036,23,English,0.0195,0.2812,22.4
+ca036,26,Biology,0.0184,0.2285,29.6
+ca036,50,Visual & performing arts,0.0184,0.241,29.3
+ca036,24,Liberal arts,0.0174,0.2572,25.6
+ca036,30,Interdisciplinary studies,0.0137,0.2064,38.2
+ca036,54,History,0.0126,0.2637,24.1
+ca036,40,Physical sciences,0.0121,0.2258,31.0
+ca053,13,Education,0.4561,0.1858,33.4
+ca053,52,Business,0.1437,0.2546,17.7
+ca053,19,Family & consumer sciences,0.1234,0.1847,37.9
+ca053,09,Communication & journalism,0.0665,0.2973,14.6
+ca053,42,Psychology,0.0627,0.2254,26.5
+ca053,24,Liberal arts,0.0415,0.2572,25.6
+ca053,30,Interdisciplinary studies,0.0251,0.2357,30.9
+ca053,51,Health professions,0.0241,0.1438,40.3
+ca053,26,Biology,0.0203,0.2285,29.6
+ca053,45,Social sciences,0.0096,0.2533,23.4
+ca053,23,English,0.0068,0.2812,22.4
+ca053,54,History,0.0058,0.2637,24.1
+ca053,27,Mathematics & statistics,0.0039,0.265,7.3
+ca053,40,Physical sciences,0.0039,0.2279,35.8
+ca053,05,Area & gender studies,0.0029,0.243,25.9
+ca053,55,French language & literature,0.0029,0.2812,22.4
+ca053,44,Public administration & social work,0.001,0.2944,13.4
+ca044,13,Education,0.3205,0.1907,31.1
+ca044,51,Health professions,0.2454,0.1201,31.7
+ca044,52,Business,0.1366,0.2563,13.1
+ca044,31,Recreation & kinesiology,0.0486,0.1697,37.8
+ca044,45,Social sciences,0.0343,0.2477,23.3
+ca044,26,Biology,0.0315,0.2196,27.7
+ca044,19,Family & consumer sciences,0.0293,0.2026,36.9
+ca044,42,Psychology,0.0229,0.2254,26.5
+ca044,43,Security & law enforcement,0.0229,0.1363,55.3
+ca044,44,Public administration & social work,0.0215,0.2627,8.2
+ca044,23,English,0.02,0.2812,22.4
+ca044,54,History,0.0172,0.2637,24.1
+ca044,30,Interdisciplinary studies,0.0093,0.2572,25.6
+ca044,27,Mathematics & statistics,0.0079,0.265,7.3
+ca044,50,Visual & performing arts,0.0079,0.241,29.3
+ca044,03,Natural resources,0.0072,0.1985,23.2
+ca044,05,Area & gender studies,0.0072,0.243,25.9
+ca044,24,Liberal arts,0.0064,0.2572,25.6
+ca044,11,Computer science,0.0021,0.2812,4.9
+ca044,38,Philosophy & religion,0.0014,0.2675,16.4
+ca055,50,Visual & performing arts,0.7986,0.2436,28.8
+ca055,04,Architecture,0.1295,0.2105,6.6
+ca055,30,Interdisciplinary studies,0.0627,0.2572,25.6
+ca055,23,English,0.0092,0.2812,22.4
+ca033,14,Engineering,0.2051,0.2274,22.4
+ca033,51,Health professions,0.1994,0.1377,39.1
+ca033,11,Computer science,0.1434,0.2863,6.4
+ca033,13,Education,0.1353,0.1825,34.9
+ca033,52,Business,0.1087,0.257,12.7
+ca033,45,Social sciences,0.0609,0.2485,24.6
+ca033,42,Psychology,0.0466,0.2254,26.5
+ca033,26,Biology,0.0323,0.2285,29.6
+ca033,09,Communication & journalism,0.0172,0.3087,17.6
+ca033,22,Law,0.0168,0.198,17.9
+ca033,30,Interdisciplinary studies,0.0131,0.2672,20.1
+ca033,43,Security & law enforcement,0.0102,0.1363,55.3
+ca033,40,Physical sciences,0.0078,0.2448,26.7
+ca033,27,Mathematics & statistics,0.0016,0.265,7.3
+ca033,24,Liberal arts,0.0008,0.2572,25.6
+ca033,31,Recreation & kinesiology,0.0008,0.1697,37.8
+ca013,52,Business,0.2055,0.2706,15.1
+ca013,14,Engineering,0.1071,0.2199,21.4
+ca013,51,Health professions,0.1049,0.1509,36.7
+ca013,45,Social sciences,0.1034,0.2753,11.8
+ca013,13,Education,0.0966,0.1838,34.3
+ca013,26,Biology,0.0876,0.228,29.5
+ca013,11,Computer science,0.0364,0.2825,5.2
+ca013,50,Visual & performing arts,0.0323,0.2575,27.3
+ca013,30,Interdisciplinary studies,0.0293,0.256,25.6
+ca013,42,Psychology,0.0288,0.2254,26.5
+ca013,22,Law,0.0278,0.198,17.9
+ca013,31,Recreation & kinesiology,0.0231,0.1697,37.8
+ca013,40,Physical sciences,0.0202,0.2378,25.3
+ca013,54,History,0.018,0.2637,24.1
+ca013,23,English,0.0154,0.2812,22.4
+ca013,27,Mathematics & statistics,0.0125,0.2789,5.8
+ca013,44,Public administration & social work,0.0104,0.2944,13.4
+ca013,03,Natural resources,0.0095,0.1985,23.2
+ca013,38,Philosophy & religion,0.0091,0.2675,16.4
+ca013,05,Area & gender studies,0.0054,0.2553,24.2
+ca013,16,Languages,0.0044,0.3168,15.5
+ca013,09,Communication & journalism,0.0042,0.3087,17.6
+ca013,04,Architecture,0.0036,0.2105,6.6
+ca013,55,French language & literature,0.0022,0.2812,22.4
+ca013,24,Liberal arts,0.0012,0.2572,25.6
+ca013,10,Communications technology,0.001,0.3087,17.6
+ca052,52,Business,0.4944,0.2618,17.7
+ca052,03,Natural resources,0.1421,0.1985,23.2
+ca052,09,Communication & journalism,0.1383,0.3028,16.0
+ca052,43,Security & law enforcement,0.0953,0.1363,55.3
+ca052,30,Interdisciplinary studies,0.0766,0.2572,25.6
+ca052,13,Education,0.0402,0.1825,34.9
+ca052,24,Liberal arts,0.0103,0.2572,25.6
+ca052,40,Physical sciences,0.0028,0.2209,19.9
+ca046,52,Business,0.455,0.2743,13.1
+ca046,45,Social sciences,0.1611,0.2567,19.2
+ca046,42,Psychology,0.1185,0.2254,26.5
+ca046,11,Computer science,0.0695,0.2863,6.7
+ca046,26,Biology,0.0506,0.2285,29.6
+ca046,30,Interdisciplinary studies,0.0237,0.251,23.6
+ca046,13,Education,0.0229,0.1984,27.5
+ca046,40,Physical sciences,0.0205,0.2472,20.0
+ca046,23,English,0.0174,0.2812,22.4
+ca046,14,Engineering,0.0142,0.2208,17.7
+ca046,03,Natural resources,0.0118,0.1985,23.2
+ca046,54,History,0.0103,0.2637,24.1
+ca046,05,Area & gender studies,0.0095,0.2861,19.9
+ca046,16,Languages,0.0063,0.3168,15.5
+ca046,38,Philosophy & religion,0.0032,0.2675,16.4
+ca046,27,Mathematics & statistics,0.0024,0.265,7.3
+ca046,51,Health professions,0.0016,0.1235,45.5
+ca046,22,Law,0.0008,0.198,17.9
+ca046,55,French language & literature,0.0008,0.2812,22.4
+ca018,52,Business,0.161,0.2798,17.4
+ca018,45,Social sciences,0.1595,0.2614,16.2
+ca018,13,Education,0.1092,0.184,34.2
+ca018,11,Computer science,0.0889,0.2812,4.9
+ca018,42,Psychology,0.0645,0.2254,26.5
+ca018,09,Communication & journalism,0.0624,0.3087,17.6
+ca018,51,Health professions,0.0564,0.1635,40.9
+ca018,26,Biology,0.046,0.2285,29.6
+ca018,50,Visual & performing arts,0.0398,0.2407,29.8
+ca018,14,Engineering,0.0359,0.2249,20.5
+ca018,03,Natural resources,0.0246,0.1985,23.2
+ca018,30,Interdisciplinary studies,0.024,0.2621,20.5
+ca018,24,Liberal arts,0.0171,0.2572,25.6
+ca018,23,English,0.0166,0.2812,22.4
+ca018,27,Mathematics & statistics,0.0158,0.2825,5.4
+ca018,31,Recreation & kinesiology,0.0155,0.1697,37.8
+ca018,40,Physical sciences,0.0153,0.2412,24.3
+ca018,54,History,0.0128,0.2637,24.1
+ca018,16,Languages,0.0094,0.3168,15.5
+ca018,44,Public administration & social work,0.0067,0.2944,13.4
+ca018,38,Philosophy & religion,0.0051,0.2675,16.4
+ca018,22,Law,0.0045,0.198,17.9
+ca018,05,Area & gender studies,0.0035,0.243,25.9
+ca018,55,French language & literature,0.0027,0.2812,22.4
+ca018,43,Security & law enforcement,0.0014,0.1363,55.3
+ca018,01,Agriculture,0.0006,0.1882,38.4
+ca018,10,Communications technology,0.0006,0.3087,17.6
+ca047,13,Education,0.2791,0.1826,34.9
+ca047,51,Health professions,0.1932,0.128,35.0
+ca047,52,Business,0.1486,0.2748,12.5
+ca047,31,Recreation & kinesiology,0.0933,0.1697,37.8
+ca047,42,Psychology,0.0512,0.2254,26.5
+ca047,11,Computer science,0.0504,0.2813,4.9
+ca047,45,Social sciences,0.0413,0.2664,18.6
+ca047,26,Biology,0.0215,0.2285,29.6
+ca047,19,Family & consumer sciences,0.0206,0.1438,40.3
+ca047,40,Physical sciences,0.019,0.2344,28.0
+ca047,30,Interdisciplinary studies,0.0173,0.258,23.8
+ca047,23,English,0.0091,0.2812,22.4
+ca047,27,Mathematics & statistics,0.0091,0.265,7.3
+ca047,54,History,0.0091,0.2637,24.1
+ca047,44,Public administration & social work,0.0083,0.2944,13.4
+ca047,38,Philosophy & religion,0.0066,0.2675,16.4
+ca047,01,Agriculture,0.0058,0.1918,33.9
+ca047,50,Visual & performing arts,0.0058,0.2102,37.6
+ca047,03,Natural resources,0.0041,0.1985,23.2
+ca047,05,Area & gender studies,0.0033,0.243,25.9
+ca047,16,Languages,0.0025,0.3168,15.5
+ca047,55,French language & literature,0.0008,0.2812,22.4
+ca065,13,Education,0.2463,0.1825,34.9
+ca065,45,Social sciences,0.2163,0.2527,22.3
+ca065,42,Psychology,0.2099,0.2254,26.5
+ca065,44,Public administration & social work,0.1199,0.2627,8.2
+ca065,23,English,0.0664,0.2812,22.4
+ca065,09,Communication & journalism,0.0364,0.3087,17.6
+ca065,30,Interdisciplinary studies,0.0278,0.2572,25.6
+ca065,54,History,0.0278,0.2637,24.1
+ca065,05,Area & gender studies,0.015,0.243,25.9
+ca065,38,Philosophy & religion,0.0128,0.2675,16.4
+ca065,24,Liberal arts,0.0086,0.2572,25.6
+ca065,55,French language & literature,0.0064,0.2812,22.4
+ca065,16,Languages,0.0043,0.3168,15.5
+ca065,27,Mathematics & statistics,0.0021,0.265,7.3
+ca041,52,Business,0.2986,0.2755,16.9
+ca041,13,Education,0.1693,0.1842,34.1
+ca041,51,Health professions,0.1264,0.1398,38.2
+ca041,22,Law,0.0606,0.198,17.9
+ca041,11,Computer science,0.0561,0.2823,5.1
+ca041,24,Liberal arts,0.0515,0.2572,25.6
+ca041,03,Natural resources,0.0429,0.1985,23.2
+ca041,42,Psychology,0.0355,0.2254,26.5
+ca041,44,Public administration & social work,0.0338,0.2643,8.4
+ca041,26,Biology,0.0303,0.2274,29.4
+ca041,45,Social sciences,0.0177,0.2538,20.3
+ca041,30,Interdisciplinary studies,0.0172,0.2382,29.9
+ca041,09,Communication & journalism,0.0137,0.307,17.1
+ca041,50,Visual & performing arts,0.0126,0.2284,32.7
+ca041,23,English,0.012,0.2812,22.4
+ca041,54,History,0.008,0.2637,24.1
+ca041,40,Physical sciences,0.0057,0.2417,28.4
+ca041,27,Mathematics & statistics,0.004,0.265,7.3
+ca041,14,Engineering,0.0029,0.2326,25.7
+ca041,38,Philosophy & religion,0.0011,0.2675,16.4
+ca008,52,Business,0.26,0.2676,14.0
+ca008,51,Health professions,0.1213,0.1438,29.3
+ca008,14,Engineering,0.1172,0.2164,21.4
+ca008,19,Family & consumer sciences,0.0697,0.1905,37.5
+ca008,50,Visual & performing arts,0.0686,0.2535,27.6
+ca008,09,Communication & journalism,0.0582,0.3063,17.0
+ca008,44,Public administration & social work,0.0453,0.2681,9.1
+ca008,45,Social sciences,0.0386,0.2619,16.4
+ca008,11,Computer science,0.0369,0.2831,5.5
+ca008,26,Biology,0.0324,0.2273,29.3
+ca008,04,Architecture,0.0292,0.2105,6.6
+ca008,10,Communications technology,0.0182,0.3087,17.6
+ca008,30,Interdisciplinary studies,0.0181,0.236,23.7
+ca008,42,Psychology,0.017,0.2254,26.5
+ca008,22,Law,0.0147,0.198,17.9
+ca008,43,Security & law enforcement,0.0126,0.1363,55.3
+ca008,23,English,0.0099,0.2812,22.4
+ca008,05,Area & gender studies,0.0073,0.2441,25.7
+ca008,27,Mathematics & statistics,0.0066,0.265,7.3
+ca008,40,Physical sciences,0.0045,0.2369,31.0
+ca008,54,History,0.0038,0.2637,24.1
+ca008,24,Liberal arts,0.0036,0.2572,25.6
+ca008,38,Philosophy & religion,0.0036,0.2675,16.4
+ca008,03,Natural resources,0.0027,0.1985,23.2
+ca029,52,Business,0.1475,0.2805,18.2
+ca029,51,Health professions,0.1136,0.1201,31.7
+ca029,26,Biology,0.1074,0.2261,29.1
+ca029,45,Social sciences,0.085,0.2536,20.8
+ca029,42,Psychology,0.0772,0.2254,26.5
+ca029,30,Interdisciplinary studies,0.0703,0.2514,25.3
+ca029,13,Education,0.0695,0.183,34.7
+ca029,03,Natural resources,0.0487,0.1985,23.2
+ca029,43,Security & law enforcement,0.0467,0.1363,55.3
+ca029,11,Computer science,0.0371,0.2871,6.4
+ca029,23,English,0.0344,0.2812,22.4
+ca029,19,Family & consumer sciences,0.0278,0.2026,36.9
+ca029,40,Physical sciences,0.0274,0.2437,26.2
+ca029,54,History,0.0239,0.2637,24.1
+ca029,44,Public administration & social work,0.0212,0.2627,8.2
+ca029,05,Area & gender studies,0.0201,0.2515,24.7
+ca029,31,Recreation & kinesiology,0.0097,0.1697,37.8
+ca029,24,Liberal arts,0.0089,0.2572,25.6
+ca029,09,Communication & journalism,0.0073,0.3087,17.6
+ca029,38,Philosophy & religion,0.007,0.2675,16.4
+ca029,55,French language & literature,0.007,0.2812,22.4
+ca029,01,Agriculture,0.0019,0.1918,33.9
+ca029,27,Mathematics & statistics,0.0004,0.265,7.3
+ca070,52,Business,0.6262,0.2573,15.9
+ca070,51,Health professions,0.109,0.2154,13.8
+ca070,09,Communication & journalism,0.0717,0.3004,15.4
+ca070,13,Education,0.0592,0.1875,32.6
+ca070,11,Computer science,0.0467,0.2855,6.0
+ca070,24,Liberal arts,0.0374,0.2572,25.6
+ca070,42,Psychology,0.0187,0.2254,26.5
+ca070,45,Social sciences,0.0125,0.2745,9.6
+ca070,03,Natural resources,0.0093,0.1985,23.2
+ca070,30,Interdisciplinary studies,0.0062,0.2064,38.2
+ca070,55,French language & literature,0.0031,0.2812,22.4
+ca009,51,Health professions,0.1662,0.1455,35.6
+ca009,14,Engineering,0.1369,0.2168,20.7
+ca009,13,Education,0.135,0.1895,31.6
+ca009,52,Business,0.112,0.2766,12.5
+ca009,26,Biology,0.0733,0.2255,29.0
+ca009,42,Psychology,0.0671,0.2254,26.5
+ca009,45,Social sciences,0.0562,0.2718,14.4
+ca009,11,Computer science,0.0556,0.282,5.1
+ca009,31,Recreation & kinesiology,0.0351,0.1787,36.5
+ca009,40,Physical sciences,0.023,0.2394,23.6
+ca009,50,Visual & performing arts,0.022,0.2306,32.4
+ca009,22,Law,0.0199,0.198,17.9
+ca009,27,Mathematics & statistics,0.0149,0.2784,5.9
+ca009,01,Agriculture,0.0145,0.1921,34.9
+ca009,03,Natural resources,0.0122,0.1877,25.0
+ca009,30,Interdisciplinary studies,0.0077,0.1822,35.3
+ca009,25,Library science,0.0075,0.2672,35.5
+ca009,16,Languages,0.0071,0.3168,15.5
+ca009,54,History,0.0069,0.2637,24.1
+ca009,23,English,0.0064,0.2812,22.4
+ca009,05,Area & gender studies,0.006,0.2695,22.2
+ca009,19,Family & consumer sciences,0.0041,0.2128,36.1
+ca009,04,Architecture,0.0038,0.2105,6.6
+ca009,38,Philosophy & religion,0.0028,0.2675,16.4
+ca009,09,Communication & journalism,0.0015,0.3087,17.6
+ca009,44,Public administration & social work,0.0015,0.2627,8.2
+ca009,24,Liberal arts,0.0007,0.2572,25.6
+ca009,55,French language & literature,0.0002,0.2812,22.4
+ca002,14,Engineering,0.1178,0.2143,20.1
+ca002,51,Health professions,0.1031,0.1553,35.6
+ca002,52,Business,0.102,0.2772,14.2
+ca002,45,Social sciences,0.0907,0.2693,14.5
+ca002,42,Psychology,0.0869,0.2254,26.5
+ca002,13,Education,0.0716,0.1889,31.9
+ca002,26,Biology,0.0684,0.2281,29.5
+ca002,11,Computer science,0.0573,0.2831,5.6
+ca002,31,Recreation & kinesiology,0.0402,0.1697,37.8
+ca002,30,Interdisciplinary studies,0.0396,0.2378,28.7
+ca002,03,Natural resources,0.0284,0.1512,30.9
+ca002,50,Visual & performing arts,0.0281,0.2398,30.2
+ca002,27,Mathematics & statistics,0.0215,0.2752,6.2
+ca002,23,English,0.0191,0.2812,22.4
+ca002,40,Physical sciences,0.0191,0.2403,22.0
+ca002,22,Law,0.017,0.198,17.9
+ca002,44,Public administration & social work,0.014,0.2725,9.8
+ca002,19,Family & consumer sciences,0.0125,0.1476,40.0
+ca002,04,Architecture,0.0114,0.2105,6.6
+ca002,05,Area & gender studies,0.0107,0.2926,19.0
+ca002,54,History,0.009,0.2637,24.1
+ca002,25,Library science,0.0063,0.2672,35.5
+ca002,38,Philosophy & religion,0.0054,0.2675,16.4
+ca002,09,Communication & journalism,0.0053,0.3087,17.6
+ca002,01,Agriculture,0.005,0.1977,41.0
+ca002,24,Liberal arts,0.0045,0.2572,25.6
+ca002,16,Languages,0.0038,0.3168,15.5
+ca002,55,French language & literature,0.0011,0.2812,22.4
+ca002,61,Medical residencies,0.0001,0.1433,37.2
+ca014,14,Engineering,0.1744,0.2135,23.3
+ca014,52,Business,0.1322,0.2649,14.2
+ca014,45,Social sciences,0.1021,0.2613,17.1
+ca014,51,Health professions,0.0903,0.1305,33.5
+ca014,13,Education,0.0817,0.1828,34.8
+ca014,26,Biology,0.069,0.2276,29.4
+ca014,44,Public administration & social work,0.062,0.2653,8.6
+ca014,42,Psychology,0.0348,0.2254,26.5
+ca014,11,Computer science,0.0347,0.282,5.2
+ca014,30,Interdisciplinary studies,0.0305,0.2779,14.5
+ca014,31,Recreation & kinesiology,0.0276,0.1697,37.8
+ca014,40,Physical sciences,0.0258,0.2402,23.4
+ca014,22,Law,0.0193,0.198,17.9
+ca014,50,Visual & performing arts,0.0163,0.2296,32.9
+ca014,09,Communication & journalism,0.0147,0.3087,17.6
+ca014,27,Mathematics & statistics,0.0135,0.274,6.3
+ca014,04,Architecture,0.0127,0.2105,6.6
+ca014,23,English,0.0106,0.2812,22.4
+ca014,19,Family & consumer sciences,0.0102,0.2026,36.9
+ca014,54,History,0.0095,0.2637,24.1
+ca014,03,Natural resources,0.0068,0.1985,23.2
+ca014,01,Agriculture,0.0067,0.1582,57.8
+ca014,16,Languages,0.0063,0.3168,15.5
+ca014,38,Philosophy & religion,0.0033,0.2675,16.4
+ca014,05,Area & gender studies,0.0024,0.2963,18.4
+ca014,55,French language & literature,0.0011,0.2812,22.4
+ca014,28,Military science,0.0009,0.1495,40.4
+ca014,24,Liberal arts,0.0007,0.2572,25.6
+ca016,26,Biology,0.1833,0.2254,28.9
+ca016,52,Business,0.1536,0.2732,14.4
+ca016,14,Engineering,0.0793,0.2237,21.4
+ca016,43,Security & law enforcement,0.079,0.1363,55.3
+ca016,42,Psychology,0.0689,0.2254,26.5
+ca016,01,Agriculture,0.0578,0.1787,46.0
+ca016,19,Family & consumer sciences,0.0571,0.1905,37.6
+ca016,45,Social sciences,0.0489,0.2626,17.4
+ca016,13,Education,0.046,0.1825,34.9
+ca016,31,Recreation & kinesiology,0.0395,0.1697,37.8
+ca016,11,Computer science,0.0289,0.2832,5.5
+ca016,24,Liberal arts,0.0251,0.2572,25.6
+ca016,03,Natural resources,0.0241,0.1985,23.2
+ca016,04,Architecture,0.0183,0.2105,6.6
+ca016,50,Visual & performing arts,0.0154,0.2339,31.2
+ca016,09,Communication & journalism,0.0132,0.3054,16.7
+ca016,30,Interdisciplinary studies,0.0117,0.1699,37.7
+ca016,23,English,0.0097,0.2812,22.4
+ca016,51,Health professions,0.0089,0.2332,20.9
+ca016,40,Physical sciences,0.0086,0.2597,18.2
+ca016,54,History,0.0085,0.2637,24.1
+ca016,27,Mathematics & statistics,0.0037,0.289,4.7
+ca016,38,Philosophy & religion,0.0032,0.2675,16.4
+ca016,05,Area & gender studies,0.0025,0.3168,15.5
+ca016,55,French language & literature,0.0025,0.2812,22.4
+ca016,44,Public administration & social work,0.0023,0.2775,10.6
+ca040,52,Business,0.1708,0.2689,13.9
+ca040,51,Health professions,0.1646,0.1605,27.4
+ca040,13,Education,0.1317,0.1963,28.5
+ca040,26,Biology,0.082,0.2285,29.6
+ca040,42,Psychology,0.0759,0.2254,26.5
+ca040,45,Social sciences,0.0664,0.251,20.2
+ca040,31,Recreation & kinesiology,0.0653,0.1697,37.8
+ca040,50,Visual & performing arts,0.0647,0.2248,33.7
+ca040,24,Liberal arts,0.0357,0.2572,25.6
+ca040,11,Computer science,0.0329,0.2812,4.9
+ca040,03,Natural resources,0.0173,0.1985,23.2
+ca040,54,History,0.0173,0.2637,24.1
+ca040,27,Mathematics & statistics,0.0162,0.265,7.3
+ca040,23,English,0.0156,0.2812,22.4
+ca040,40,Physical sciences,0.0106,0.2424,28.0
+ca040,01,Agriculture,0.01,0.1918,33.9
+ca040,55,French language & literature,0.0073,0.2812,22.4
+ca040,05,Area & gender studies,0.0056,0.243,25.9
+ca040,38,Philosophy & religion,0.0045,0.2675,16.4
+ca040,30,Interdisciplinary studies,0.0028,0.2572,25.6
+ca040,16,Languages,0.0017,0.3168,15.5
+ca040,44,Public administration & social work,0.0011,0.2944,13.4
+ca021,51,Health professions,0.1349,0.136,37.5
+ca021,45,Social sciences,0.1197,0.2706,12.3
+ca021,52,Business,0.1049,0.2707,12.8
+ca021,42,Psychology,0.0767,0.2254,26.5
+ca021,13,Education,0.0727,0.1925,30.2
+ca021,14,Engineering,0.0718,0.2196,18.8
+ca021,26,Biology,0.0574,0.2285,29.6
+ca021,44,Public administration & social work,0.0521,0.2636,8.3
+ca021,30,Interdisciplinary studies,0.046,0.2123,36.2
+ca021,11,Computer science,0.0403,0.2812,4.9
+ca021,01,Agriculture,0.0267,0.1938,37.8
+ca021,31,Recreation & kinesiology,0.0252,0.1812,36.1
+ca021,04,Architecture,0.025,0.2105,6.6
+ca021,50,Visual & performing arts,0.0231,0.2372,30.8
+ca021,22,Law,0.0212,0.198,17.9
+ca021,03,Natural resources,0.0195,0.1985,23.2
+ca021,54,History,0.0157,0.2637,24.1
+ca021,19,Family & consumer sciences,0.0121,0.1502,39.9
+ca021,23,English,0.011,0.2812,22.4
+ca021,40,Physical sciences,0.0102,0.2443,20.4
+ca021,27,Mathematics & statistics,0.0074,0.2847,5.2
+ca021,24,Liberal arts,0.0063,0.2572,25.6
+ca021,38,Philosophy & religion,0.0063,0.2675,16.4
+ca021,16,Languages,0.0053,0.3168,15.5
+ca021,05,Area & gender studies,0.0049,0.2572,23.9
+ca021,55,French language & literature,0.0032,0.2812,22.4
+ca021,61,Medical residencies,0.0002,0.1433,37.2
+ca030,52,Business,0.1895,0.2761,16.8
+ca030,51,Health professions,0.1887,0.1253,32.3
+ca030,13,Education,0.1244,0.1844,34.1
+ca030,14,Engineering,0.1041,0.2113,21.8
+ca030,11,Computer science,0.0651,0.2825,5.3
+ca030,26,Biology,0.0464,0.2255,29.0
+ca030,31,Recreation & kinesiology,0.0433,0.1697,37.8
+ca030,42,Psychology,0.0421,0.2254,26.5
+ca030,22,Law,0.0324,0.198,17.9
+ca030,03,Natural resources,0.032,0.1573,29.9
+ca030,45,Social sciences,0.0308,0.267,16.6
+ca030,30,Interdisciplinary studies,0.0199,0.2532,26.5
+ca030,19,Family & consumer sciences,0.0156,0.2026,36.9
+ca030,23,English,0.0133,0.2812,22.4
+ca030,40,Physical sciences,0.0101,0.2407,25.1
+ca030,54,History,0.009,0.2637,24.1
+ca030,27,Mathematics & statistics,0.007,0.2757,6.2
+ca030,24,Liberal arts,0.0062,0.2572,25.6
+ca030,44,Public administration & social work,0.0051,0.2627,8.2
+ca030,55,French language & literature,0.0039,0.2812,22.4
+ca030,50,Visual & performing arts,0.0035,0.241,29.3
+ca030,09,Communication & journalism,0.0031,0.3087,17.6
+ca030,38,Philosophy & religion,0.0023,0.2675,16.4
+ca030,16,Languages,0.0012,0.3168,15.5
+ca030,43,Security & law enforcement,0.0012,0.1363,55.3
+ca059,51,Health professions,0.2147,0.1292,30.4
+ca059,52,Business,0.1401,0.2702,14.2
+ca059,26,Biology,0.1178,0.2262,29.1
+ca059,13,Education,0.0995,0.1867,33.0
+ca059,03,Natural resources,0.0759,0.1687,28.1
+ca059,14,Engineering,0.0681,0.2005,18.6
+ca059,44,Public administration & social work,0.0615,0.2641,8.4
+ca059,42,Psychology,0.055,0.2254,26.5
+ca059,30,Interdisciplinary studies,0.0353,0.2551,23.1
+ca059,45,Social sciences,0.0353,0.2533,17.9
+ca059,23,English,0.0262,0.2812,22.4
+ca059,11,Computer science,0.0157,0.2812,4.9
+ca059,05,Area & gender studies,0.0144,0.243,25.9
+ca059,40,Physical sciences,0.0144,0.2488,24.5
+ca059,54,History,0.0118,0.2637,24.1
+ca059,27,Mathematics & statistics,0.0065,0.265,7.3
+ca059,31,Recreation & kinesiology,0.0052,0.2651,24.1
+ca059,24,Liberal arts,0.0026,0.2572,25.6
+ca006,45,Social sciences,0.1281,0.2634,18.2
+ca006,14,Engineering,0.1238,0.2198,21.8
+ca006,13,Education,0.1175,0.1837,34.4
+ca006,51,Health professions,0.1021,0.1433,36.1
+ca006,52,Business,0.0916,0.2749,12.4
+ca006,26,Biology,0.0678,0.2274,29.4
+ca006,22,Law,0.0629,0.198,17.9
+ca006,30,Interdisciplinary studies,0.0585,0.2557,24.3
+ca006,42,Psychology,0.0412,0.2254,26.5
+ca006,11,Computer science,0.0314,0.2815,5.0
+ca006,09,Communication & journalism,0.0309,0.3072,17.2
+ca006,31,Recreation & kinesiology,0.023,0.1697,37.8
+ca006,44,Public administration & social work,0.0142,0.279,10.9
+ca006,39,Theology,0.0139,0.2595,13.1
+ca006,50,Visual & performing arts,0.0134,0.2202,34.9
+ca006,24,Liberal arts,0.0127,0.2572,25.6
+ca006,16,Languages,0.0123,0.3168,15.5
+ca006,27,Mathematics & statistics,0.0118,0.2771,6.0
+ca006,40,Physical sciences,0.0099,0.2453,22.1
+ca006,54,History,0.0082,0.2637,24.1
+ca006,03,Natural resources,0.0062,0.1985,23.2
+ca006,23,English,0.0054,0.2812,22.4
+ca006,38,Philosophy & religion,0.0042,0.2675,16.4
+ca006,55,French language & literature,0.0027,0.2812,22.4
+ca006,25,Library science,0.0021,0.2672,35.5
+ca006,19,Family & consumer sciences,0.002,0.1438,40.3
+ca006,05,Area & gender studies,0.0019,0.243,25.9
+ca050,52,Business,0.2145,0.2734,17.3
+ca050,13,Education,0.1551,0.1926,30.2
+ca050,51,Health professions,0.0919,0.1211,34.6
+ca050,26,Biology,0.0882,0.2266,29.2
+ca050,42,Psychology,0.0743,0.2254,26.5
+ca050,01,Agriculture,0.065,0.1474,65.6
+ca050,45,Social sciences,0.0548,0.2708,15.8
+ca050,14,Engineering,0.0436,0.2208,17.7
+ca050,31,Recreation & kinesiology,0.0427,0.1697,37.8
+ca050,11,Computer science,0.0306,0.2812,4.9
+ca050,03,Natural resources,0.0176,0.1985,23.2
+ca050,30,Interdisciplinary studies,0.0176,0.2254,20.5
+ca050,40,Physical sciences,0.0176,0.24,29.3
+ca050,19,Family & consumer sciences,0.0149,0.1438,40.3
+ca050,09,Communication & journalism,0.0139,0.2988,14.9
+ca050,23,English,0.0121,0.2812,22.4
+ca050,27,Mathematics & statistics,0.0121,0.2699,6.8
+ca050,54,History,0.0093,0.2637,24.1
+ca050,05,Area & gender studies,0.0074,0.2614,23.3
+ca050,50,Visual & performing arts,0.0046,0.2164,35.9
+ca050,60,Health residencies,0.0046,0.1433,37.2
+ca050,38,Philosophy & religion,0.0037,0.2675,16.4
+ca050,55,French language & literature,0.0028,0.2812,22.4
+ca050,16,Languages,0.0009,0.3168,15.5
+ca032,13,Education,0.1702,0.1891,31.8
+ca032,51,Health professions,0.1662,0.1393,32.2
+ca032,52,Business,0.1345,0.2755,17.1
+ca032,44,Public administration & social work,0.1202,0.2662,8.7
+ca032,14,Engineering,0.0873,0.2124,21.4
+ca032,42,Psychology,0.0615,0.2254,26.5
+ca032,11,Computer science,0.0432,0.2817,5.0
+ca032,45,Social sciences,0.0401,0.2579,19.0
+ca032,31,Recreation & kinesiology,0.0361,0.1697,37.8
+ca032,26,Biology,0.0294,0.2277,29.4
+ca032,50,Visual & performing arts,0.0167,0.258,27.2
+ca032,30,Interdisciplinary studies,0.0139,0.271,16.6
+ca032,40,Physical sciences,0.0127,0.2332,23.7
+ca032,23,English,0.0099,0.2812,22.4
+ca032,60,Health residencies,0.0099,0.1433,37.2
+ca032,27,Mathematics & statistics,0.0087,0.2796,5.7
+ca032,38,Philosophy & religion,0.0063,0.2675,16.4
+ca032,54,History,0.006,0.2637,24.1
+ca032,09,Communication & journalism,0.006,0.3087,17.6
+ca032,24,Liberal arts,0.0056,0.2572,25.6
+ca032,05,Area & gender studies,0.0048,0.243,25.9
+ca032,55,French language & literature,0.0048,0.2812,22.4
+ca032,43,Security & law enforcement,0.004,0.1363,55.3
+ca032,16,Languages,0.0016,0.3168,15.5
+ca032,03,Natural resources,0.0008,0.1985,23.2
+ca027,51,Health professions,0.163,0.1498,34.7
+ca027,52,Business,0.1373,0.2671,13.3
+ca027,13,Education,0.1331,0.1948,29.2
+ca027,01,Agriculture,0.0797,0.1803,43.7
+ca027,14,Engineering,0.0767,0.2151,20.8
+ca027,26,Biology,0.0652,0.2265,29.2
+ca027,45,Social sciences,0.0472,0.2606,19.1
+ca027,11,Computer science,0.0462,0.2812,4.9
+ca027,42,Psychology,0.0432,0.2254,26.5
+ca027,31,Recreation & kinesiology,0.0382,0.1697,37.8
+ca027,22,Law,0.03,0.198,17.9
+ca027,38,Philosophy & religion,0.0202,0.2675,16.4
+ca027,30,Interdisciplinary studies,0.0187,0.1971,27.2
+ca027,40,Physical sciences,0.0182,0.2282,22.4
+ca027,44,Public administration & social work,0.0147,0.2944,13.4
+ca027,50,Visual & performing arts,0.0117,0.2299,32.3
+ca027,23,English,0.0105,0.2812,22.4
+ca027,03,Natural resources,0.008,0.1985,23.2
+ca027,60,Health residencies,0.008,0.1433,37.2
+ca027,54,History,0.0065,0.2637,24.1
+ca027,05,Area & gender studies,0.0057,0.243,25.9
+ca027,16,Languages,0.0057,0.3168,15.5
+ca027,27,Mathematics & statistics,0.0055,0.2766,6.1
+ca027,04,Architecture,0.0045,0.2105,6.6
+ca027,55,French language & literature,0.0015,0.2812,22.4
+ca027,19,Family & consumer sciences,0.0007,0.1438,40.3
+ca001,52,Business,0.131,0.2729,13.1
+ca001,51,Health professions,0.0987,0.1701,33.4
+ca001,14,Engineering,0.0907,0.2201,20.4
+ca001,45,Social sciences,0.0879,0.2613,17.1
+ca001,26,Biology,0.078,0.2265,29.2
+ca001,30,Interdisciplinary studies,0.0703,0.2315,29.3
+ca001,11,Computer science,0.0637,0.2854,6.4
+ca001,42,Psychology,0.0616,0.2254,26.5
+ca001,27,Mathematics & statistics,0.0604,0.2755,6.2
+ca001,13,Education,0.0496,0.1852,33.7
+ca001,50,Visual & performing arts,0.0262,0.2368,31.3
+ca001,44,Public administration & social work,0.0208,0.272,9.7
+ca001,22,Law,0.017,0.198,17.9
+ca001,03,Natural resources,0.0162,0.1916,24.3
+ca001,40,Physical sciences,0.0149,0.2522,20.1
+ca001,38,Philosophy & religion,0.0132,0.2675,16.4
+ca001,09,Communication & journalism,0.0129,0.3078,17.4
+ca001,05,Area & gender studies,0.0128,0.2835,20.2
+ca001,31,Recreation & kinesiology,0.0125,0.1697,37.8
+ca001,54,History,0.0124,0.2637,24.1
+ca001,23,English,0.0121,0.2812,22.4
+ca001,04,Architecture,0.0097,0.2105,6.6
+ca001,16,Languages,0.0086,0.3168,15.5
+ca001,39,Theology,0.0071,0.2522,10.5
+ca001,60,Health residencies,0.0041,0.1433,37.2
+ca001,43,Security & law enforcement,0.0032,0.1363,55.3
+ca001,24,Liberal arts,0.0026,0.2572,25.6
+ca001,55,French language & literature,0.0016,0.2812,22.4
+ca025,45,Social sciences,0.1586,0.2643,13.6
+ca025,14,Engineering,0.1063,0.2207,20.6
+ca025,42,Psychology,0.0869,0.2254,26.5
+ca025,51,Health professions,0.0829,0.1543,26.9
+ca025,52,Business,0.0792,0.2626,15.3
+ca025,13,Education,0.0697,0.1902,31.3
+ca025,44,Public administration & social work,0.0662,0.2688,9.2
+ca025,26,Biology,0.0657,0.2285,29.6
+ca025,11,Computer science,0.0521,0.2819,5.0
+ca025,30,Interdisciplinary studies,0.0397,0.2575,23.7
+ca025,22,Law,0.0344,0.198,17.9
+ca025,50,Visual & performing arts,0.0333,0.2259,33.4
+ca025,23,English,0.0276,0.2812,22.4
+ca025,40,Physical sciences,0.0216,0.243,22.8
+ca025,54,History,0.0194,0.2637,24.1
+ca025,27,Mathematics & statistics,0.017,0.2841,5.2
+ca025,16,Languages,0.0079,0.3168,15.5
+ca025,24,Liberal arts,0.0068,0.2572,25.6
+ca025,03,Natural resources,0.0066,0.1985,23.2
+ca025,05,Area & gender studies,0.0053,0.2799,20.7
+ca025,38,Philosophy & religion,0.0051,0.2675,16.4
+ca025,55,French language & literature,0.0035,0.2812,22.4
+ca025,19,Family & consumer sciences,0.0024,0.2026,36.9
+ca025,31,Recreation & kinesiology,0.0018,0.1697,37.8
+ca007,14,Engineering,0.2079,0.2253,21.8
+ca007,52,Business,0.1476,0.2628,10.6
+ca007,11,Computer science,0.0822,0.2812,4.9
+ca007,30,Interdisciplinary studies,0.0729,0.2317,28.5
+ca007,27,Mathematics & statistics,0.0672,0.2772,6.0
+ca007,51,Health professions,0.0622,0.1808,34.1
+ca007,45,Social sciences,0.0538,0.2595,13.4
+ca007,40,Physical sciences,0.0434,0.2488,22.7
+ca007,31,Recreation & kinesiology,0.0423,0.204,32.9
+ca007,26,Biology,0.0394,0.2285,29.6
+ca007,44,Public administration & social work,0.0286,0.2708,9.5
+ca007,42,Psychology,0.0284,0.2254,26.5
+ca007,04,Architecture,0.0273,0.2105,6.6
+ca007,03,Natural resources,0.025,0.1985,23.2
+ca007,19,Family & consumer sciences,0.0144,0.2026,36.9
+ca007,24,Liberal arts,0.0137,0.2572,25.6
+ca007,22,Law,0.0124,0.198,17.9
+ca007,23,English,0.008,0.2812,22.4
+ca007,09,Communication & journalism,0.0072,0.3087,17.6
+ca007,50,Visual & performing arts,0.0058,0.2323,31.6
+ca007,54,History,0.0042,0.2637,24.1
+ca007,55,French language & literature,0.0021,0.2812,22.4
+ca007,38,Philosophy & religion,0.0017,0.2675,16.4
+ca007,39,Theology,0.001,0.2536,10.6
+ca007,05,Area & gender studies,0.0009,0.2984,18.1
+ca007,16,Languages,0.0003,0.3168,15.5
+ca019,14,Engineering,0.317,0.2259,20.1
+ca019,52,Business,0.1159,0.2686,13.8
+ca019,11,Computer science,0.0936,0.2813,4.9
+ca019,13,Education,0.0755,0.1866,33.0
+ca019,51,Health professions,0.0596,0.1229,32.1
+ca019,44,Public administration & social work,0.0519,0.2627,8.2
+ca019,26,Biology,0.0508,0.2285,29.6
+ca019,45,Social sciences,0.0384,0.265,18.2
+ca019,42,Psychology,0.0366,0.2254,26.5
+ca019,22,Law,0.0366,0.198,17.9
+ca019,30,Interdisciplinary studies,0.0363,0.2503,27.0
+ca019,31,Recreation & kinesiology,0.0282,0.1697,37.8
+ca019,50,Visual & performing arts,0.0103,0.2259,33.5
+ca019,23,English,0.0083,0.2812,22.4
+ca019,54,History,0.0052,0.2637,24.1
+ca019,03,Natural resources,0.0049,0.1985,23.2
+ca019,09,Communication & journalism,0.0049,0.3087,17.6
+ca019,27,Mathematics & statistics,0.0044,0.2757,6.2
+ca019,43,Security & law enforcement,0.0044,0.1363,55.3
+ca019,15,Engineering technology,0.0037,0.2446,20.7
+ca019,40,Physical sciences,0.0037,0.2384,25.9
+ca019,24,Liberal arts,0.0028,0.2572,25.6
+ca019,05,Area & gender studies,0.0021,0.26,23.5
+ca019,55,French language & literature,0.002,0.2812,22.4
+ca019,19,Family & consumer sciences,0.0016,0.2026,36.9
+ca019,38,Philosophy & religion,0.0008,0.2675,16.4
+ca019,16,Languages,0.0007,0.3168,15.5
+ca043,52,Business,0.1435,0.2741,16.0
+ca043,13,Education,0.1406,0.1839,34.3
+ca043,26,Biology,0.109,0.2285,29.6
+ca043,45,Social sciences,0.0864,0.2545,16.0
+ca043,23,English,0.0744,0.2812,22.4
+ca043,11,Computer science,0.0715,0.2831,5.4
+ca043,43,Security & law enforcement,0.0673,0.1363,55.3
+ca043,42,Psychology,0.059,0.2254,26.5
+ca043,31,Recreation & kinesiology,0.0506,0.1697,37.8
+ca043,30,Interdisciplinary studies,0.0316,0.2485,25.5
+ca043,50,Visual & performing arts,0.0316,0.2485,29.7
+ca043,54,History,0.0304,0.2637,24.1
+ca043,51,Health professions,0.0262,0.154,34.5
+ca043,05,Area & gender studies,0.0197,0.2766,21.2
+ca043,27,Mathematics & statistics,0.0149,0.2727,6.5
+ca043,19,Family & consumer sciences,0.0119,0.2026,36.9
+ca043,03,Natural resources,0.0077,0.1653,28.6
+ca043,09,Communication & journalism,0.0071,0.3087,17.6
+ca043,40,Physical sciences,0.006,0.2371,30.9
+ca043,16,Languages,0.0048,0.3168,15.5
+ca043,38,Philosophy & religion,0.0036,0.2675,16.4
+ca043,39,Theology,0.0012,0.2536,10.6
+ca043,55,French language & literature,0.0012,0.2812,22.4
+ca049,24,Liberal arts,0.2217,0.2572,25.6
+ca049,30,Interdisciplinary studies,0.1537,0.2248,33.6
+ca049,52,Business,0.1387,0.2805,18.2
+ca049,13,Education,0.0813,0.1825,34.9
+ca049,51,Health professions,0.0716,0.1201,31.7
+ca049,31,Recreation & kinesiology,0.0707,0.1697,37.8
+ca049,43,Security & law enforcement,0.0636,0.1363,55.3
+ca049,11,Computer science,0.0627,0.2871,6.4
+ca049,44,Public administration & social work,0.0548,0.2627,8.2
+ca049,50,Visual & performing arts,0.0212,0.241,29.3
+ca049,19,Family & consumer sciences,0.0203,0.2026,36.9
+ca049,09,Communication & journalism,0.0159,0.3087,17.6
+ca049,03,Natural resources,0.0106,0.1985,23.2
+ca049,01,Agriculture,0.0053,0.1918,33.9
+ca049,45,Social sciences,0.0044,0.285,4.1
+ca049,49,Transportation,0.0035,0.1729,28.1
+ca012,52,Business,0.22,0.2712,15.4
+ca012,51,Health professions,0.1622,0.1599,34.3
+ca012,45,Social sciences,0.0669,0.2628,16.9
+ca012,13,Education,0.0663,0.1916,30.7
+ca012,30,Interdisciplinary studies,0.0663,0.2481,25.4
+ca012,14,Engineering,0.0615,0.2176,18.2
+ca012,22,Law,0.0441,0.198,17.9
+ca012,42,Psychology,0.0407,0.2254,26.5
+ca012,26,Biology,0.0393,0.2267,29.2
+ca012,50,Visual & performing arts,0.0316,0.2363,30.5
+ca012,11,Computer science,0.0263,0.2845,6.0
+ca012,01,Agriculture,0.0242,0.196,39.1
+ca012,04,Architecture,0.0241,0.2105,6.6
+ca012,44,Public administration & social work,0.0205,0.2639,8.4
+ca012,03,Natural resources,0.0171,0.1529,30.7
+ca012,09,Communication & journalism,0.014,0.2959,14.2
+ca012,16,Languages,0.012,0.3168,15.5
+ca012,31,Recreation & kinesiology,0.011,0.1697,37.8
+ca012,40,Physical sciences,0.0101,0.2456,22.0
+ca012,19,Family & consumer sciences,0.0091,0.2026,36.9
+ca012,55,French language & literature,0.0071,0.2812,22.4
+ca012,27,Mathematics & statistics,0.0054,0.278,5.9
+ca012,38,Philosophy & religion,0.0054,0.2675,16.4
+ca012,10,Communications technology,0.005,0.3087,17.6
+ca012,54,History,0.0041,0.2637,24.1
+ca012,39,Theology,0.0034,0.2535,10.6
+ca012,23,English,0.0015,0.2812,22.4
+ca012,43,Security & law enforcement,0.0005,0.1363,55.3
+ca012,25,Library science,0.0004,0.2672,35.5
+ca057,52,Business,0.2048,0.2747,14.0
+ca057,51,Health professions,0.1484,0.1255,31.9
+ca057,13,Education,0.1427,0.1877,32.5
+ca057,45,Social sciences,0.0552,0.2527,22.6
+ca057,44,Public administration & social work,0.0552,0.2654,8.6
+ca057,26,Biology,0.0529,0.2285,29.6
+ca057,14,Engineering,0.0518,0.2117,16.0
+ca057,22,Law,0.0506,0.198,17.9
+ca057,42,Psychology,0.0414,0.2254,26.5
+ca057,31,Recreation & kinesiology,0.0368,0.1697,37.8
+ca057,11,Computer science,0.0253,0.2829,5.5
+ca057,50,Visual & performing arts,0.0219,0.2248,33.7
+ca057,40,Physical sciences,0.0184,0.2594,18.7
+ca057,03,Natural resources,0.0173,0.1553,30.3
+ca057,24,Liberal arts,0.0173,0.2572,25.6
+ca057,30,Interdisciplinary studies,0.0127,0.2572,25.6
+ca057,55,French language & literature,0.0104,0.2812,22.4
+ca057,09,Communication & journalism,0.0092,0.3087,17.6
+ca057,16,Languages,0.0092,0.3168,15.5
+ca057,54,History,0.0081,0.2637,24.1
+ca057,19,Family & consumer sciences,0.0046,0.1438,40.3
+ca057,27,Mathematics & statistics,0.0046,0.265,7.3
+ca057,23,English,0.0012,0.2812,22.4
+ca004,52,Business,0.1767,0.2761,16.5
+ca004,51,Health professions,0.1574,0.1659,33.2
+ca004,14,Engineering,0.1206,0.2197,21.3
+ca004,45,Social sciences,0.0931,0.2571,19.5
+ca004,26,Biology,0.0624,0.2282,29.5
+ca004,22,Law,0.0505,0.198,17.9
+ca004,30,Interdisciplinary studies,0.0476,0.252,21.7
+ca004,13,Education,0.0476,0.186,33.3
+ca004,42,Psychology,0.0453,0.2254,26.5
+ca004,11,Computer science,0.0323,0.2836,5.7
+ca004,50,Visual & performing arts,0.0286,0.2474,29.2
+ca004,04,Architecture,0.0228,0.2105,6.6
+ca004,09,Communication & journalism,0.0172,0.3055,16.8
+ca004,44,Public administration & social work,0.0141,0.2629,8.2
+ca004,16,Languages,0.0115,0.3168,15.5
+ca004,01,Agriculture,0.01,0.1574,58.4
+ca004,27,Mathematics & statistics,0.009,0.2673,7.1
+ca004,31,Recreation & kinesiology,0.0087,0.1697,37.8
+ca004,40,Physical sciences,0.0081,0.255,21.1
+ca004,43,Security & law enforcement,0.0059,0.1363,55.3
+ca004,54,History,0.0058,0.2637,24.1
+ca004,49,Transportation,0.0056,0.1729,28.1
+ca004,38,Philosophy & religion,0.0044,0.2675,16.4
+ca004,19,Family & consumer sciences,0.004,0.1438,40.3
+ca004,55,French language & literature,0.004,0.2812,22.4
+ca004,05,Area & gender studies,0.0033,0.3168,15.5
+ca004,24,Liberal arts,0.0022,0.2572,25.6
+ca004,23,English,0.0012,0.2812,22.4
+ca004,39,Theology,0.0002,0.2536,10.6
+ca023,52,Business,0.1848,0.2721,13.9
+ca023,51,Health professions,0.1585,0.1351,34.3
+ca023,13,Education,0.144,0.1888,32.0
+ca023,14,Engineering,0.1287,0.2171,20.3
+ca023,22,Law,0.0856,0.198,17.9
+ca023,26,Biology,0.0448,0.2223,28.3
+ca023,42,Psychology,0.0401,0.2254,26.5
+ca023,03,Natural resources,0.0333,0.1985,23.2
+ca023,45,Social sciences,0.0292,0.2777,12.5
+ca023,11,Computer science,0.0235,0.2831,5.5
+ca023,09,Communication & journalism,0.023,0.3004,15.4
+ca023,44,Public administration & social work,0.0201,0.2627,8.2
+ca023,30,Interdisciplinary studies,0.0177,0.2537,25.4
+ca023,31,Recreation & kinesiology,0.0171,0.1697,37.8
+ca023,40,Physical sciences,0.0115,0.2602,18.3
+ca023,50,Visual & performing arts,0.0085,0.2179,35.5
+ca023,55,French language & literature,0.0081,0.2812,22.4
+ca023,54,History,0.0066,0.2637,24.1
+ca023,16,Languages,0.0047,0.3168,15.5
+ca023,38,Philosophy & religion,0.0047,0.2675,16.4
+ca023,27,Mathematics & statistics,0.0038,0.2757,6.2
+ca023,23,English,0.0013,0.2812,22.4
+ca023,10,Communications technology,0.0004,0.3087,17.6
+ca062,51,Health professions,0.3209,0.1216,32.2
+ca062,44,Public administration & social work,0.1868,0.2627,8.2
+ca062,50,Visual & performing arts,0.1307,0.2533,27.1
+ca062,13,Education,0.0985,0.188,32.4
+ca062,52,Business,0.0866,0.2537,15.2
+ca062,14,Engineering,0.0424,0.2201,19.2
+ca062,42,Psychology,0.0407,0.2254,26.5
+ca062,10,Communications technology,0.034,0.3087,17.6
+ca062,11,Computer science,0.0323,0.2812,4.9
+ca062,26,Biology,0.0136,0.1985,23.2
+ca062,24,Liberal arts,0.0085,0.2572,25.6
+ca062,03,Natural resources,0.0051,0.1745,27.1
+ca045,52,Business,0.3336,0.2708,16.3
+ca045,51,Health professions,0.2557,0.1201,31.7
+ca045,42,Psychology,0.1112,0.2254,26.5
+ca045,13,Education,0.0964,0.1844,34.1
+ca045,44,Public administration & social work,0.0793,0.2627,8.2
+ca045,11,Computer science,0.0304,0.2848,6.0
+ca045,45,Social sciences,0.0237,0.2719,8.6
+ca045,30,Interdisciplinary studies,0.0111,0.2572,25.6
+ca045,14,Engineering,0.0104,0.2059,25.0
+ca045,50,Visual & performing arts,0.0104,0.241,29.3
+ca045,09,Communication & journalism,0.0089,0.3042,16.4
+ca045,24,Liberal arts,0.0074,0.2572,25.6
+ca045,26,Biology,0.0074,0.1985,23.2
+ca045,16,Languages,0.0059,0.3168,15.5
+ca045,54,History,0.0052,0.2637,24.1
+ca045,10,Communications technology,0.0015,0.3087,17.6
+ca045,03,Natural resources,0.0007,0.1266,34.9
+ca045,55,French language & literature,0.0007,0.2812,22.4
+ca037,52,Business,0.3895,0.2793,16.1
+ca037,50,Visual & performing arts,0.0855,0.241,29.3
+ca037,13,Education,0.0828,0.1896,31.6
+ca037,11,Computer science,0.0753,0.2813,4.9
+ca037,14,Engineering,0.0753,0.2171,17.0
+ca037,10,Communications technology,0.0721,0.3087,17.6
+ca037,51,Health professions,0.0533,0.1397,31.6
+ca037,44,Public administration & social work,0.0328,0.2627,8.2
+ca037,42,Psychology,0.0301,0.2254,26.5
+ca037,03,Natural resources,0.029,0.1985,23.2
+ca037,31,Recreation & kinesiology,0.0151,0.1697,37.8
+ca037,55,French language & literature,0.014,0.2812,22.4
+ca037,45,Social sciences,0.0129,0.2543,21.3
+ca037,30,Interdisciplinary studies,0.0081,0.2572,25.6
+ca037,26,Biology,0.0075,0.2285,29.6
+ca037,24,Liberal arts,0.0059,0.2572,25.6
+ca037,09,Communication & journalism,0.0032,0.2952,14.0
+ca037,54,History,0.0032,0.2637,24.1
+ca037,40,Physical sciences,0.0022,0.2209,19.9
+ca037,16,Languages,0.0016,0.3168,15.5
+ca037,27,Mathematics & statistics,0.0005,0.265,7.3
+ca020,52,Business,0.3095,0.2689,14.7
+ca020,13,Education,0.1488,0.1909,31.0
+ca020,05,Area & gender studies,0.0903,0.243,25.9
+ca020,09,Communication & journalism,0.08,0.3009,15.5
+ca020,45,Social sciences,0.0499,0.2753,15.5
+ca020,50,Visual & performing arts,0.0463,0.2406,30.1
+ca020,44,Public administration & social work,0.031,0.2669,8.9
+ca020,51,Health professions,0.0284,0.2093,13.5
+ca020,22,Law,0.0256,0.198,17.9
+ca020,42,Psychology,0.0253,0.2254,26.5
+ca020,04,Architecture,0.0238,0.2105,6.6
+ca020,14,Engineering,0.0215,0.2219,18.5
+ca020,26,Biology,0.0195,0.2282,29.5
+ca020,55,French language & literature,0.0159,0.2812,22.4
+ca020,19,Family & consumer sciences,0.0154,0.2331,34.4
+ca020,11,Computer science,0.0128,0.2845,5.7
+ca020,40,Physical sciences,0.0116,0.2234,25.5
+ca020,31,Recreation & kinesiology,0.0111,0.1697,37.8
+ca020,54,History,0.0103,0.2637,24.1
+ca020,03,Natural resources,0.007,0.1967,23.5
+ca020,30,Interdisciplinary studies,0.0053,0.2572,25.6
+ca020,38,Philosophy & religion,0.0048,0.2675,16.4
+ca020,27,Mathematics & statistics,0.0032,0.2819,5.5
+ca020,16,Languages,0.0026,0.3168,15.5
+ca051,52,Business,0.2857,0.2666,16.3
+ca051,13,Education,0.219,0.1836,34.4
+ca051,51,Health professions,0.2095,0.1201,31.7
+ca051,44,Public administration & social work,0.0857,0.2627,8.2
+ca051,26,Biology,0.0657,0.2285,29.6
+ca051,45,Social sciences,0.0362,0.2324,20.4
+ca051,14,Engineering,0.0352,0.219,17.1
+ca051,40,Physical sciences,0.0219,0.2224,23.3
+ca051,03,Natural resources,0.0171,0.1985,23.2
+ca051,11,Computer science,0.0095,0.2812,4.9
+ca051,55,French language & literature,0.0067,0.2812,22.4
+ca051,38,Philosophy & religion,0.0029,0.2675,16.4
+ca051,54,History,0.0029,0.2637,24.1
+ca051,42,Psychology,0.0019,0.2254,26.5
+ca034,51,Health professions,0.2673,0.1248,33.7
+ca034,52,Business,0.2637,0.2697,15.9
+ca034,13,Education,0.1318,0.1885,32.1
+ca034,42,Psychology,0.1135,0.2254,26.5
+ca034,31,Recreation & kinesiology,0.0555,0.2013,33.2
+ca034,14,Engineering,0.0363,0.2162,20.2
+ca034,26,Biology,0.0249,0.2285,29.6
+ca034,16,Languages,0.018,0.3168,15.5
+ca034,11,Computer science,0.0143,0.2812,4.9
+ca034,30,Interdisciplinary studies,0.0143,0.2623,13.6
+ca034,09,Communication & journalism,0.0122,0.3087,17.6
+ca034,40,Physical sciences,0.0094,0.2419,28.3
+ca034,43,Security & law enforcement,0.009,0.1363,55.3
+ca034,55,French language & literature,0.0065,0.2812,22.4
+ca034,50,Visual & performing arts,0.0057,0.241,29.3
+ca034,27,Mathematics & statistics,0.0053,0.265,7.3
+ca034,54,History,0.0045,0.2637,24.1
+ca034,38,Philosophy & religion,0.0033,0.2675,16.4
+ca034,03,Natural resources,0.0024,0.1985,23.2
+ca034,24,Liberal arts,0.0012,0.2572,25.6
+ca034,05,Area & gender studies,0.0008,0.3168,15.5
+ca048,13,Education,0.2826,0.1825,34.9
+ca048,52,Business,0.244,0.2723,19.4
+ca048,24,Liberal arts,0.1881,0.2572,25.6
+ca048,51,Health professions,0.0842,0.1201,31.7
+ca048,30,Interdisciplinary studies,0.0524,0.2056,36.7
+ca048,31,Recreation & kinesiology,0.0344,0.1697,37.8
+ca048,50,Visual & performing arts,0.0335,0.2347,31.0
+ca048,44,Public administration & social work,0.0258,0.2627,8.2
+ca048,04,Architecture,0.0198,0.2105,6.6
+ca048,19,Family & consumer sciences,0.0163,0.2026,36.9
+ca048,03,Natural resources,0.0103,0.1985,23.2
+ca048,45,Social sciences,0.0052,0.2209,19.9
+ca048,01,Agriculture,0.0034,0.1918,33.9
+ca005,52,Business,0.2013,0.2762,15.6
+ca005,51,Health professions,0.1626,0.1396,37.3
+ca005,26,Biology,0.0806,0.2275,29.4
+ca005,45,Social sciences,0.0789,0.2618,18.4
+ca005,14,Engineering,0.0785,0.2206,20.0
+ca005,13,Education,0.0613,0.1911,30.9
+ca005,42,Psychology,0.0423,0.2254,26.5
+ca005,11,Computer science,0.0351,0.2819,5.0
+ca005,30,Interdisciplinary studies,0.0325,0.2549,25.9
+ca005,31,Recreation & kinesiology,0.0324,0.1697,37.8
+ca005,19,Family & consumer sciences,0.0284,0.1917,37.5
+ca005,09,Communication & journalism,0.0231,0.3087,17.6
+ca005,50,Visual & performing arts,0.0182,0.2239,34.4
+ca005,22,Law,0.0178,0.198,17.9
+ca005,44,Public administration & social work,0.0129,0.2753,10.3
+ca005,38,Philosophy & religion,0.0119,0.2675,16.4
+ca005,40,Physical sciences,0.0115,0.243,24.2
+ca005,25,Library science,0.0113,0.2672,35.5
+ca005,23,English,0.0111,0.2812,22.4
+ca005,54,History,0.0098,0.2637,24.1
+ca005,03,Natural resources,0.0083,0.1985,23.2
+ca005,27,Mathematics & statistics,0.0069,0.2752,6.2
+ca005,05,Area & gender studies,0.0048,0.2622,23.2
+ca005,55,French language & literature,0.0045,0.2812,22.4
+ca005,49,Transportation,0.0034,0.1729,28.1
+ca005,39,Theology,0.0027,0.2536,10.6
+ca005,24,Liberal arts,0.0026,0.2572,25.6
+ca005,16,Languages,0.0021,0.3168,15.5
+ca005,61,Medical residencies,0.0012,0.1433,37.2
+ca005,04,Architecture,0.0011,0.2105,6.6
+ca005,43,Security & law enforcement,0.0009,0.1363,55.3
+ca022,52,Business,0.2286,0.2796,17.3
+ca022,45,Social sciences,0.1426,0.2623,18.4
+ca022,44,Public administration & social work,0.0738,0.2644,8.5
+ca022,11,Computer science,0.0633,0.2824,5.2
+ca022,42,Psychology,0.0602,0.2254,26.5
+ca022,24,Liberal arts,0.0564,0.2572,25.6
+ca022,30,Interdisciplinary studies,0.0458,0.2485,27.3
+ca022,13,Education,0.0448,0.1836,34.4
+ca022,43,Security & law enforcement,0.0385,0.1363,55.3
+ca022,26,Biology,0.0341,0.2285,29.6
+ca022,09,Communication & journalism,0.0337,0.3087,17.6
+ca022,51,Health professions,0.0323,0.1609,40.7
+ca022,31,Recreation & kinesiology,0.0316,0.1697,37.8
+ca022,50,Visual & performing arts,0.027,0.2408,31.1
+ca022,27,Mathematics & statistics,0.0183,0.265,7.3
+ca022,54,History,0.013,0.2637,24.1
+ca022,19,Family & consumer sciences,0.011,0.2026,36.9
+ca022,39,Theology,0.0099,0.2536,10.6
+ca022,23,English,0.0095,0.2812,22.4
+ca022,03,Natural resources,0.0091,0.1985,23.2
+ca022,38,Philosophy & religion,0.0075,0.2675,16.4
+ca022,40,Physical sciences,0.0037,0.2407,28.9
+ca022,55,French language & literature,0.0032,0.2812,22.4
+ca022,16,Languages,0.002,0.3168,15.5
+ca003,52,Business,0.2494,0.2711,14.1
+ca003,45,Social sciences,0.1165,0.2626,16.9
+ca003,42,Psychology,0.0812,0.2254,26.5
+ca003,51,Health professions,0.0688,0.166,25.4
+ca003,13,Education,0.0681,0.1825,34.9
+ca003,11,Computer science,0.0592,0.2837,5.5
+ca003,22,Law,0.0554,0.198,17.9
+ca003,31,Recreation & kinesiology,0.0443,0.1697,37.8
+ca003,26,Biology,0.0422,0.228,29.5
+ca003,50,Visual & performing arts,0.042,0.2498,28.9
+ca003,14,Engineering,0.025,0.2223,19.6
+ca003,44,Public administration & social work,0.0232,0.2699,9.4
+ca003,09,Communication & journalism,0.0164,0.3087,17.6
+ca003,24,Liberal arts,0.0141,0.2572,25.6
+ca003,30,Interdisciplinary studies,0.0132,0.2584,22.9
+ca003,03,Natural resources,0.011,0.1985,23.2
+ca003,54,History,0.0098,0.2637,24.1
+ca003,27,Mathematics & statistics,0.0096,0.2752,6.2
+ca003,40,Physical sciences,0.009,0.2464,24.9
+ca003,16,Languages,0.0085,0.3168,15.5
+ca003,55,French language & literature,0.0077,0.2812,22.4
+ca003,23,English,0.0076,0.2812,22.4
+ca003,19,Family & consumer sciences,0.0056,0.2026,36.9
+ca003,38,Philosophy & religion,0.0044,0.2675,16.4
+ca003,05,Area & gender studies,0.0043,0.2583,23.8
+ca003,43,Security & law enforcement,0.0034,0.1363,55.3
+ca038,14,Engineering,0.9973,0.217,19.1
+ca038,15,Engineering technology,0.0027,0.2446,20.7
+ca069,44,Public administration & social work,0.7435,0.2944,13.4
+ca069,52,Business,0.1816,0.2506,15.2
+ca069,51,Health professions,0.0749,0.2448,15.2

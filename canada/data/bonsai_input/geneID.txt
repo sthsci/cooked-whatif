@@ -1,0 +1,16 @@
+ai
+physical
+women
+foreign
+phd_rate
+breadth
+stem
+health
+arts_hums
+business
+pubs
+top10
+student_faculty
+fame
+size
+age
