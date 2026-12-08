@@ -123,6 +123,7 @@ select, input[type="search"] { font: 14px var(--font); color: var(--ink); backgr
 
 .card { position: absolute; z-index: 5; width: 350px; max-width: calc(100% - 20px); background: var(--card); border-radius: 12px; box-shadow: var(--shadow); padding: 14px 16px 12px; font-size: 13px; display: none; }
 .card.on { display: block; }
+.card.on:not(.pinned) { pointer-events: none; }  /* a hover card follows the mouse and never catches it */
 .card .head { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 12px; }
 .card .head .aw { color: var(--ink-3); }
 .card .close { margin-left: auto; border: 0; background: none; color: var(--ink-3); font-size: 20px; line-height: 1; cursor: pointer; padding: 0 2px; display: none; }
@@ -931,13 +932,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const [mx, my] = d3.pointer(ev); const i = delaunay.find(mx, my); const p = visCache[i];
     if (p && Math.hypot(p.sx - mx, p.sy - my) <= 22) setHover(p); else hoverLater();
   });
-  svg.on("pointerleave", ev => { if (!cardEl.contains(ev.relatedTarget)) hoverLater(); });
+  svg.on("pointerleave", () => hoverLater());
   svg.on("click", ev => {
     if (!delaunay) return;
     const [mx, my] = d3.pointer(ev); const i = delaunay.find(mx, my); const p = visCache[i];
     if (p && Math.hypot(p.sx - mx, p.sy - my) <= (ev.pointerType === "touch" ? 28 : 22)) pin(p); else unpin();
   });
-  cardEl.addEventListener("pointerenter", () => { clearTimeout(hoverOff); hoverOff = 0; if (!state.pinned && state.hover) pin(state.hover); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") unpin(); });
 
   function pin(p, scroll) {

@@ -91,6 +91,7 @@ input[type="search"] { width: 240px; max-width: 100%; }
 
 .card { position: absolute; z-index: 5; width: 340px; max-width: calc(100% - 20px); background: var(--card); border-radius: 12px; box-shadow: var(--shadow); padding: 14px 16px 12px; font-size: 13px; display: none; }
 .card.on { display: block; }
+.card.on:not(.pinned) { pointer-events: none; }  /* a hover card follows the mouse and never catches it */
 .card .head { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 12px; }
 .card .head .aw { color: var(--ink-3); }
 .card .close { margin-left: auto; border: 0; background: none; color: var(--ink-3); font-size: 20px; line-height: 1; cursor: pointer; padding: 0 2px; display: none; }
@@ -585,7 +586,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const p = nearest(mx, my);
     if (p) setHover(p); else hoverLater();
   });
-  svg.on("pointerleave", ev => { if (!cardEl.contains(ev.relatedTarget)) hoverLater(); });
+  svg.on("pointerleave", () => hoverLater());
   svg.on("click", ev => {
     const [mx, my] = d3.pointer(ev);
     const p = nearest(mx, my, ev.pointerType === "touch" ? 28 : 22);
@@ -663,7 +664,6 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     let top = sy - 40; if (top + ch > H - 8) top = H - 8 - ch; if (top < 8) top = 8;
     cardEl.style.left = left + "px"; cardEl.style.top = top + "px";
   }
-  cardEl.addEventListener("pointerenter", () => { clearTimeout(hoverOff); hoverOff = 0; if (!state.pinned && state.hover) pin(state.hover); });
 
   // ------------------------------------------------------------------ table
   const tbody = document.getElementById("tbody");
