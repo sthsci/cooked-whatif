@@ -1,0 +1,1761 @@
+table,provider,key,level,completions
+COM.21,University of Auckland,Domestic,Certificates 1,0
+COM.21,University of Auckland,Domestic,Certificates 2,0
+COM.21,University of Auckland,Domestic,Certificates 3,55
+COM.21,University of Auckland,Domestic,Certificates 4,455
+COM.21,University of Auckland,Domestic,Certificates & diplomas 5-7,60
+COM.21,University of Auckland,Domestic,Bachelors degrees 7,4040
+COM.21,University of Auckland,Domestic,Graduate certificates/ diplomas 7,515
+COM.21,University of Auckland,Domestic,Honours & postgrad. cert/dips. 8,2730
+COM.21,University of Auckland,Domestic,Masters 9,1405
+COM.21,University of Auckland,Domestic,Doctorates 10,235
+COM.21,University of Auckland,Domestic,Total,9440
+COM.21,University of Auckland,International,Certificates 1,0
+COM.21,University of Auckland,International,Certificates 2,0
+COM.21,University of Auckland,International,Certificates 3,685
+COM.21,University of Auckland,International,Certificates 4,105
+COM.21,University of Auckland,International,Certificates & diplomas 5-7,15
+COM.21,University of Auckland,International,Bachelors degrees 7,800
+COM.21,University of Auckland,International,Graduate certificates/ diplomas 7,100
+COM.21,University of Auckland,International,Honours & postgrad. cert/dips. 8,335
+COM.21,University of Auckland,International,Masters 9,1545
+COM.21,University of Auckland,International,Doctorates 10,290
+COM.21,University of Auckland,International,Total,3860
+COM.21,University of Auckland,Total,Certificates 1,0
+COM.21,University of Auckland,Total,Certificates 2,0
+COM.21,University of Auckland,Total,Certificates 3,745
+COM.21,University of Auckland,Total,Certificates 4,555
+COM.21,University of Auckland,Total,Certificates & diplomas 5-7,75
+COM.21,University of Auckland,Total,Bachelors degrees 7,4845
+COM.21,University of Auckland,Total,Graduate certificates/ diplomas 7,620
+COM.21,University of Auckland,Total,Honours & postgrad. cert/dips. 8,3065
+COM.21,University of Auckland,Total,Masters 9,2950
+COM.21,University of Auckland,Total,Doctorates 10,525
+COM.21,University of Auckland,Total,Total,13295
+COM.21,University of Waikato,Domestic,Certificates 1,0
+COM.21,University of Waikato,Domestic,Certificates 2,0
+COM.21,University of Waikato,Domestic,Certificates 3,0
+COM.21,University of Waikato,Domestic,Certificates 4,170
+COM.21,University of Waikato,Domestic,Certificates & diplomas 5-7,270
+COM.21,University of Waikato,Domestic,Bachelors degrees 7,1480
+COM.21,University of Waikato,Domestic,Graduate certificates/ diplomas 7,305
+COM.21,University of Waikato,Domestic,Honours & postgrad. cert/dips. 8,600
+COM.21,University of Waikato,Domestic,Masters 9,395
+COM.21,University of Waikato,Domestic,Doctorates 10,35
+COM.21,University of Waikato,Domestic,Total,3215
+COM.21,University of Waikato,International,Certificates 1,0
+COM.21,University of Waikato,International,Certificates 2,0
+COM.21,University of Waikato,International,Certificates 3,175
+COM.21,University of Waikato,International,Certificates 4,40
+COM.21,University of Waikato,International,Certificates & diplomas 5-7,90
+COM.21,University of Waikato,International,Bachelors degrees 7,415
+COM.21,University of Waikato,International,Graduate certificates/ diplomas 7,80
+COM.21,University of Waikato,International,Honours & postgrad. cert/dips. 8,80
+COM.21,University of Waikato,International,Masters 9,810
+COM.21,University of Waikato,International,Doctorates 10,45
+COM.21,University of Waikato,International,Total,1725
+COM.21,University of Waikato,Total,Certificates 1,0
+COM.21,University of Waikato,Total,Certificates 2,0
+COM.21,University of Waikato,Total,Certificates 3,175
+COM.21,University of Waikato,Total,Certificates 4,210
+COM.21,University of Waikato,Total,Certificates & diplomas 5-7,360
+COM.21,University of Waikato,Total,Bachelors degrees 7,1895
+COM.21,University of Waikato,Total,Graduate certificates/ diplomas 7,385
+COM.21,University of Waikato,Total,Honours & postgrad. cert/dips. 8,680
+COM.21,University of Waikato,Total,Masters 9,1205
+COM.21,University of Waikato,Total,Doctorates 10,80
+COM.21,University of Waikato,Total,Total,4935
+COM.21,Massey University,Domestic,Certificates 1,0
+COM.21,Massey University,Domestic,Certificates 2,0
+COM.21,Massey University,Domestic,Certificates 3,0
+COM.21,Massey University,Domestic,Certificates 4,135
+COM.21,Massey University,Domestic,Certificates & diplomas 5-7,670
+COM.21,Massey University,Domestic,Bachelors degrees 7,1955
+COM.21,Massey University,Domestic,Graduate certificates/ diplomas 7,475
+COM.21,Massey University,Domestic,Honours & postgrad. cert/dips. 8,1355
+COM.21,Massey University,Domestic,Masters 9,770
+COM.21,Massey University,Domestic,Doctorates 10,80
+COM.21,Massey University,Domestic,Total,5420
+COM.21,Massey University,International,Certificates 1,0
+COM.21,Massey University,International,Certificates 2,0
+COM.21,Massey University,International,Certificates 3,0
+COM.21,Massey University,International,Certificates 4,60
+COM.21,Massey University,International,Certificates & diplomas 5-7,50
+COM.21,Massey University,International,Bachelors degrees 7,665
+COM.21,Massey University,International,Graduate certificates/ diplomas 7,20
+COM.21,Massey University,International,Honours & postgrad. cert/dips. 8,160
+COM.21,Massey University,International,Masters 9,820
+COM.21,Massey University,International,Doctorates 10,80
+COM.21,Massey University,International,Total,1850
+COM.21,Massey University,Total,Certificates 1,0
+COM.21,Massey University,Total,Certificates 2,0
+COM.21,Massey University,Total,Certificates 3,0
+COM.21,Massey University,Total,Certificates 4,200
+COM.21,Massey University,Total,Certificates & diplomas 5-7,720
+COM.21,Massey University,Total,Bachelors degrees 7,2615
+COM.21,Massey University,Total,Graduate certificates/ diplomas 7,500
+COM.21,Massey University,Total,Honours & postgrad. cert/dips. 8,1515
+COM.21,Massey University,Total,Masters 9,1590
+COM.21,Massey University,Total,Doctorates 10,160
+COM.21,Massey University,Total,Total,7265
+COM.21,Victoria University of Wellington,Domestic,Certificates 1,0
+COM.21,Victoria University of Wellington,Domestic,Certificates 2,0
+COM.21,Victoria University of Wellington,Domestic,Certificates 3,0
+COM.21,Victoria University of Wellington,Domestic,Certificates 4,15
+COM.21,Victoria University of Wellington,Domestic,Certificates & diplomas 5-7,15
+COM.21,Victoria University of Wellington,Domestic,Bachelors degrees 7,2605
+COM.21,Victoria University of Wellington,Domestic,Graduate certificates/ diplomas 7,230
+COM.21,Victoria University of Wellington,Domestic,Honours & postgrad. cert/dips. 8,585
+COM.21,Victoria University of Wellington,Domestic,Masters 9,785
+COM.21,Victoria University of Wellington,Domestic,Doctorates 10,125
+COM.21,Victoria University of Wellington,Domestic,Total,4285
+COM.21,Victoria University of Wellington,International,Certificates 1,0
+COM.21,Victoria University of Wellington,International,Certificates 2,0
+COM.21,Victoria University of Wellington,International,Certificates 3,0
+COM.21,Victoria University of Wellington,International,Certificates 4,60
+COM.21,Victoria University of Wellington,International,Certificates & diplomas 5-7,0
+COM.21,Victoria University of Wellington,International,Bachelors degrees 7,255
+COM.21,Victoria University of Wellington,International,Graduate certificates/ diplomas 7,15
+COM.21,Victoria University of Wellington,International,Honours & postgrad. cert/dips. 8,50
+COM.21,Victoria University of Wellington,International,Masters 9,440
+COM.21,Victoria University of Wellington,International,Doctorates 10,80
+COM.21,Victoria University of Wellington,International,Total,890
+COM.21,Victoria University of Wellington,Total,Certificates 1,0
+COM.21,Victoria University of Wellington,Total,Certificates 2,0
+COM.21,Victoria University of Wellington,Total,Certificates 3,0
+COM.21,Victoria University of Wellington,Total,Certificates 4,70
+COM.21,Victoria University of Wellington,Total,Certificates & diplomas 5-7,15
+COM.21,Victoria University of Wellington,Total,Bachelors degrees 7,2855
+COM.21,Victoria University of Wellington,Total,Graduate certificates/ diplomas 7,245
+COM.21,Victoria University of Wellington,Total,Honours & postgrad. cert/dips. 8,630
+COM.21,Victoria University of Wellington,Total,Masters 9,1225
+COM.21,Victoria University of Wellington,Total,Doctorates 10,200
+COM.21,Victoria University of Wellington,Total,Total,5170
+COM.21,University of Canterbury,Domestic,Certificates 1,0
+COM.21,University of Canterbury,Domestic,Certificates 2,0
+COM.21,University of Canterbury,Domestic,Certificates 3,0
+COM.21,University of Canterbury,Domestic,Certificates 4,205
+COM.21,University of Canterbury,Domestic,Certificates & diplomas 5-7,75
+COM.21,University of Canterbury,Domestic,Bachelors degrees 7,2335
+COM.21,University of Canterbury,Domestic,Graduate certificates/ diplomas 7,145
+COM.21,University of Canterbury,Domestic,Honours & postgrad. cert/dips. 8,975
+COM.21,University of Canterbury,Domestic,Masters 9,710
+COM.21,University of Canterbury,Domestic,Doctorates 10,95
+COM.21,University of Canterbury,Domestic,Total,4505
+COM.21,University of Canterbury,International,Certificates 1,0
+COM.21,University of Canterbury,International,Certificates 2,0
+COM.21,University of Canterbury,International,Certificates 3,0
+COM.21,University of Canterbury,International,Certificates 4,0
+COM.21,University of Canterbury,International,Certificates & diplomas 5-7,5
+COM.21,University of Canterbury,International,Bachelors degrees 7,135
+COM.21,University of Canterbury,International,Graduate certificates/ diplomas 7,65
+COM.21,University of Canterbury,International,Honours & postgrad. cert/dips. 8,60
+COM.21,University of Canterbury,International,Masters 9,400
+COM.21,University of Canterbury,International,Doctorates 10,75
+COM.21,University of Canterbury,International,Total,740
+COM.21,University of Canterbury,Total,Certificates 1,0
+COM.21,University of Canterbury,Total,Certificates 2,0
+COM.21,University of Canterbury,Total,Certificates 3,0
+COM.21,University of Canterbury,Total,Certificates 4,205
+COM.21,University of Canterbury,Total,Certificates & diplomas 5-7,80
+COM.21,University of Canterbury,Total,Bachelors degrees 7,2470
+COM.21,University of Canterbury,Total,Graduate certificates/ diplomas 7,210
+COM.21,University of Canterbury,Total,Honours & postgrad. cert/dips. 8,1035
+COM.21,University of Canterbury,Total,Masters 9,1110
+COM.21,University of Canterbury,Total,Doctorates 10,170
+COM.21,University of Canterbury,Total,Total,5245
+COM.21,Lincoln University,Domestic,Certificates 1,0
+COM.21,Lincoln University,Domestic,Certificates 2,0
+COM.21,Lincoln University,Domestic,Certificates 3,0
+COM.21,Lincoln University,Domestic,Certificates 4,5
+COM.21,Lincoln University,Domestic,Certificates & diplomas 5-7,115
+COM.21,Lincoln University,Domestic,Bachelors degrees 7,320
+COM.21,Lincoln University,Domestic,Graduate certificates/ diplomas 7,20
+COM.21,Lincoln University,Domestic,Honours & postgrad. cert/dips. 8,235
+COM.21,Lincoln University,Domestic,Masters 9,495
+COM.21,Lincoln University,Domestic,Doctorates 10,10
+COM.21,Lincoln University,Domestic,Total,1175
+COM.21,Lincoln University,International,Certificates 1,0
+COM.21,Lincoln University,International,Certificates 2,0
+COM.21,Lincoln University,International,Certificates 3,0
+COM.21,Lincoln University,International,Certificates 4,5
+COM.21,Lincoln University,International,Certificates & diplomas 5-7,25
+COM.21,Lincoln University,International,Bachelors degrees 7,50
+COM.21,Lincoln University,International,Graduate certificates/ diplomas 7,25
+COM.21,Lincoln University,International,Honours & postgrad. cert/dips. 8,35
+COM.21,Lincoln University,International,Masters 9,355
+COM.21,Lincoln University,International,Doctorates 10,25
+COM.21,Lincoln University,International,Total,515
+COM.21,Lincoln University,Total,Certificates 1,0
+COM.21,Lincoln University,Total,Certificates 2,0
+COM.21,Lincoln University,Total,Certificates 3,0
+COM.21,Lincoln University,Total,Certificates 4,15
+COM.21,Lincoln University,Total,Certificates & diplomas 5-7,140
+COM.21,Lincoln University,Total,Bachelors degrees 7,370
+COM.21,Lincoln University,Total,Graduate certificates/ diplomas 7,40
+COM.21,Lincoln University,Total,Honours & postgrad. cert/dips. 8,270
+COM.21,Lincoln University,Total,Masters 9,845
+COM.21,Lincoln University,Total,Doctorates 10,35
+COM.21,Lincoln University,Total,Total,1690
+COM.21,University of Otago,Domestic,Certificates 1,0
+COM.21,University of Otago,Domestic,Certificates 2,0
+COM.21,University of Otago,Domestic,Certificates 3,0
+COM.21,University of Otago,Domestic,Certificates 4,50
+COM.21,University of Otago,Domestic,Certificates & diplomas 5-7,5
+COM.21,University of Otago,Domestic,Bachelors degrees 7,3220
+COM.21,University of Otago,Domestic,Graduate certificates/ diplomas 7,65
+COM.21,University of Otago,Domestic,Honours & postgrad. cert/dips. 8,1300
+COM.21,University of Otago,Domestic,Masters 9,510
+COM.21,University of Otago,Domestic,Doctorates 10,160
+COM.21,University of Otago,Domestic,Total,5235
+COM.21,University of Otago,International,Certificates 1,0
+COM.21,University of Otago,International,Certificates 2,0
+COM.21,University of Otago,International,Certificates 3,0
+COM.21,University of Otago,International,Certificates 4,105
+COM.21,University of Otago,International,Certificates & diplomas 5-7,0
+COM.21,University of Otago,International,Bachelors degrees 7,200
+COM.21,University of Otago,International,Graduate certificates/ diplomas 7,10
+COM.21,University of Otago,International,Honours & postgrad. cert/dips. 8,50
+COM.21,University of Otago,International,Masters 9,165
+COM.21,University of Otago,International,Doctorates 10,105
+COM.21,University of Otago,International,Total,635
+COM.21,University of Otago,Total,Certificates 1,0
+COM.21,University of Otago,Total,Certificates 2,0
+COM.21,University of Otago,Total,Certificates 3,0
+COM.21,University of Otago,Total,Certificates 4,155
+COM.21,University of Otago,Total,Certificates & diplomas 5-7,5
+COM.21,University of Otago,Total,Bachelors degrees 7,3420
+COM.21,University of Otago,Total,Graduate certificates/ diplomas 7,70
+COM.21,University of Otago,Total,Honours & postgrad. cert/dips. 8,1355
+COM.21,University of Otago,Total,Masters 9,675
+COM.21,University of Otago,Total,Doctorates 10,265
+COM.21,University of Otago,Total,Total,5870
+COM.21,Auckland University of Technology,Domestic,Certificates 1,0
+COM.21,Auckland University of Technology,Domestic,Certificates 2,0
+COM.21,Auckland University of Technology,Domestic,Certificates 3,5
+COM.21,Auckland University of Technology,Domestic,Certificates 4,205
+COM.21,Auckland University of Technology,Domestic,Certificates & diplomas 5-7,495
+COM.21,Auckland University of Technology,Domestic,Bachelors degrees 7,3055
+COM.21,Auckland University of Technology,Domestic,Graduate certificates/ diplomas 7,250
+COM.21,Auckland University of Technology,Domestic,Honours & postgrad. cert/dips. 8,785
+COM.21,Auckland University of Technology,Domestic,Masters 9,425
+COM.21,Auckland University of Technology,Domestic,Doctorates 10,85
+COM.21,Auckland University of Technology,Domestic,Total,5290
+COM.21,Auckland University of Technology,International,Certificates 1,0
+COM.21,Auckland University of Technology,International,Certificates 2,0
+COM.21,Auckland University of Technology,International,Certificates 3,5
+COM.21,Auckland University of Technology,International,Certificates 4,5
+COM.21,Auckland University of Technology,International,Certificates & diplomas 5-7,45
+COM.21,Auckland University of Technology,International,Bachelors degrees 7,570
+COM.21,Auckland University of Technology,International,Graduate certificates/ diplomas 7,70
+COM.21,Auckland University of Technology,International,Honours & postgrad. cert/dips. 8,180
+COM.21,Auckland University of Technology,International,Masters 9,1290
+COM.21,Auckland University of Technology,International,Doctorates 10,45
+COM.21,Auckland University of Technology,International,Total,2205
+COM.21,Auckland University of Technology,Total,Certificates 1,0
+COM.21,Auckland University of Technology,Total,Certificates 2,0
+COM.21,Auckland University of Technology,Total,Certificates 3,5
+COM.21,Auckland University of Technology,Total,Certificates 4,210
+COM.21,Auckland University of Technology,Total,Certificates & diplomas 5-7,540
+COM.21,Auckland University of Technology,Total,Bachelors degrees 7,3625
+COM.21,Auckland University of Technology,Total,Graduate certificates/ diplomas 7,320
+COM.21,Auckland University of Technology,Total,Honours & postgrad. cert/dips. 8,965
+COM.21,Auckland University of Technology,Total,Masters 9,1715
+COM.21,Auckland University of Technology,Total,Doctorates 10,135
+COM.21,Auckland University of Technology,Total,Total,7495
+COM.24,University of Auckland,Female,Certificates 1,0
+COM.24,University of Auckland,Female,Certificates 2,0
+COM.24,University of Auckland,Female,Certificates 3,435
+COM.24,University of Auckland,Female,Certificates 4,345
+COM.24,University of Auckland,Female,Certificates & diplomas 5-7,45
+COM.24,University of Auckland,Female,Bachelors degrees 7,2825
+COM.24,University of Auckland,Female,Graduate certificates/ diplomas 7,445
+COM.24,University of Auckland,Female,Honours & postgrad. cert/dips. 8,1890
+COM.24,University of Auckland,Female,Masters 9,1780
+COM.24,University of Auckland,Female,Doctorates 10,275
+COM.24,University of Auckland,Female,Total,8000
+COM.24,University of Auckland,Male,Certificates 1,0
+COM.24,University of Auckland,Male,Certificates 2,0
+COM.24,University of Auckland,Male,Certificates 3,305
+COM.24,University of Auckland,Male,Certificates 4,205
+COM.24,University of Auckland,Male,Certificates & diplomas 5-7,30
+COM.24,University of Auckland,Male,Bachelors degrees 7,1960
+COM.24,University of Auckland,Male,Graduate certificates/ diplomas 7,170
+COM.24,University of Auckland,Male,Honours & postgrad. cert/dips. 8,1150
+COM.24,University of Auckland,Male,Masters 9,1155
+COM.24,University of Auckland,Male,Doctorates 10,250
+COM.24,University of Auckland,Male,Total,5185
+COM.24,University of Auckland,Another gender,Certificates 1,0
+COM.24,University of Auckland,Another gender,Certificates 2,0
+COM.24,University of Auckland,Another gender,Certificates 3,5
+COM.24,University of Auckland,Another gender,Certificates 4,5
+COM.24,University of Auckland,Another gender,Certificates & diplomas 5-7,0
+COM.24,University of Auckland,Another gender,Bachelors degrees 7,60
+COM.24,University of Auckland,Another gender,Graduate certificates/ diplomas 7,5
+COM.24,University of Auckland,Another gender,Honours & postgrad. cert/dips. 8,25
+COM.24,University of Auckland,Another gender,Masters 9,15
+COM.24,University of Auckland,Another gender,Doctorates 10,5
+COM.24,University of Auckland,Another gender,Total,115
+COM.24,University of Auckland,Total,Certificates 1,0
+COM.24,University of Auckland,Total,Certificates 2,0
+COM.24,University of Auckland,Total,Certificates 3,745
+COM.24,University of Auckland,Total,Certificates 4,555
+COM.24,University of Auckland,Total,Certificates & diplomas 5-7,75
+COM.24,University of Auckland,Total,Bachelors degrees 7,4845
+COM.24,University of Auckland,Total,Graduate certificates/ diplomas 7,620
+COM.24,University of Auckland,Total,Honours & postgrad. cert/dips. 8,3065
+COM.24,University of Auckland,Total,Masters 9,2950
+COM.24,University of Auckland,Total,Doctorates 10,525
+COM.24,University of Auckland,Total,Total,13295
+COM.24,University of Waikato,Female,Certificates 1,0
+COM.24,University of Waikato,Female,Certificates 2,0
+COM.24,University of Waikato,Female,Certificates 3,75
+COM.24,University of Waikato,Female,Certificates 4,135
+COM.24,University of Waikato,Female,Certificates & diplomas 5-7,240
+COM.24,University of Waikato,Female,Bachelors degrees 7,1270
+COM.24,University of Waikato,Female,Graduate certificates/ diplomas 7,245
+COM.24,University of Waikato,Female,Honours & postgrad. cert/dips. 8,450
+COM.24,University of Waikato,Female,Masters 9,700
+COM.24,University of Waikato,Female,Doctorates 10,40
+COM.24,University of Waikato,Female,Total,3130
+COM.24,University of Waikato,Male,Certificates 1,0
+COM.24,University of Waikato,Male,Certificates 2,0
+COM.24,University of Waikato,Male,Certificates 3,100
+COM.24,University of Waikato,Male,Certificates 4,75
+COM.24,University of Waikato,Male,Certificates & diplomas 5-7,120
+COM.24,University of Waikato,Male,Bachelors degrees 7,620
+COM.24,University of Waikato,Male,Graduate certificates/ diplomas 7,140
+COM.24,University of Waikato,Male,Honours & postgrad. cert/dips. 8,225
+COM.24,University of Waikato,Male,Masters 9,505
+COM.24,University of Waikato,Male,Doctorates 10,40
+COM.24,University of Waikato,Male,Total,1790
+COM.24,University of Waikato,Another gender,Certificates 1,0
+COM.24,University of Waikato,Another gender,Certificates 2,0
+COM.24,University of Waikato,Another gender,Certificates 3,0
+COM.24,University of Waikato,Another gender,Certificates 4,5
+COM.24,University of Waikato,Another gender,Certificates & diplomas 5-7,5
+COM.24,University of Waikato,Another gender,Bachelors degrees 7,5
+COM.24,University of Waikato,Another gender,Graduate certificates/ diplomas 7,0
+COM.24,University of Waikato,Another gender,Honours & postgrad. cert/dips. 8,5
+COM.24,University of Waikato,Another gender,Masters 9,5
+COM.24,University of Waikato,Another gender,Doctorates 10,0
+COM.24,University of Waikato,Another gender,Total,15
+COM.24,University of Waikato,Total,Certificates 1,0
+COM.24,University of Waikato,Total,Certificates 2,0
+COM.24,University of Waikato,Total,Certificates 3,175
+COM.24,University of Waikato,Total,Certificates 4,210
+COM.24,University of Waikato,Total,Certificates & diplomas 5-7,360
+COM.24,University of Waikato,Total,Bachelors degrees 7,1895
+COM.24,University of Waikato,Total,Graduate certificates/ diplomas 7,385
+COM.24,University of Waikato,Total,Honours & postgrad. cert/dips. 8,680
+COM.24,University of Waikato,Total,Masters 9,1205
+COM.24,University of Waikato,Total,Doctorates 10,80
+COM.24,University of Waikato,Total,Total,4935
+COM.24,Massey University,Female,Certificates 1,0
+COM.24,Massey University,Female,Certificates 2,0
+COM.24,Massey University,Female,Certificates 3,0
+COM.24,Massey University,Female,Certificates 4,115
+COM.24,Massey University,Female,Certificates & diplomas 5-7,385
+COM.24,Massey University,Female,Bachelors degrees 7,1620
+COM.24,Massey University,Female,Graduate certificates/ diplomas 7,355
+COM.24,Massey University,Female,Honours & postgrad. cert/dips. 8,1170
+COM.24,Massey University,Female,Masters 9,965
+COM.24,Massey University,Female,Doctorates 10,100
+COM.24,Massey University,Female,Total,4685
+COM.24,Massey University,Male,Certificates 1,0
+COM.24,Massey University,Male,Certificates 2,0
+COM.24,Massey University,Male,Certificates 3,0
+COM.24,Massey University,Male,Certificates 4,80
+COM.24,Massey University,Male,Certificates & diplomas 5-7,330
+COM.24,Massey University,Male,Bachelors degrees 7,985
+COM.24,Massey University,Male,Graduate certificates/ diplomas 7,140
+COM.24,Massey University,Male,Honours & postgrad. cert/dips. 8,335
+COM.24,Massey University,Male,Masters 9,620
+COM.24,Massey University,Male,Doctorates 10,65
+COM.24,Massey University,Male,Total,2535
+COM.24,Massey University,Another gender,Certificates 1,0
+COM.24,Massey University,Another gender,Certificates 2,0
+COM.24,Massey University,Another gender,Certificates 3,0
+COM.24,Massey University,Another gender,Certificates 4,5
+COM.24,Massey University,Another gender,Certificates & diplomas 5-7,5
+COM.24,Massey University,Another gender,Bachelors degrees 7,15
+COM.24,Massey University,Another gender,Graduate certificates/ diplomas 7,5
+COM.24,Massey University,Another gender,Honours & postgrad. cert/dips. 8,10
+COM.24,Massey University,Another gender,Masters 9,5
+COM.24,Massey University,Another gender,Doctorates 10,5
+COM.24,Massey University,Another gender,Total,45
+COM.24,Massey University,Total,Certificates 1,0
+COM.24,Massey University,Total,Certificates 2,0
+COM.24,Massey University,Total,Certificates 3,0
+COM.24,Massey University,Total,Certificates 4,200
+COM.24,Massey University,Total,Certificates & diplomas 5-7,720
+COM.24,Massey University,Total,Bachelors degrees 7,2615
+COM.24,Massey University,Total,Graduate certificates/ diplomas 7,500
+COM.24,Massey University,Total,Honours & postgrad. cert/dips. 8,1515
+COM.24,Massey University,Total,Masters 9,1590
+COM.24,Massey University,Total,Doctorates 10,160
+COM.24,Massey University,Total,Total,7265
+COM.24,Victoria University of Wellington,Female,Certificates 1,0
+COM.24,Victoria University of Wellington,Female,Certificates 2,0
+COM.24,Victoria University of Wellington,Female,Certificates 3,0
+COM.24,Victoria University of Wellington,Female,Certificates 4,50
+COM.24,Victoria University of Wellington,Female,Certificates & diplomas 5-7,10
+COM.24,Victoria University of Wellington,Female,Bachelors degrees 7,1720
+COM.24,Victoria University of Wellington,Female,Graduate certificates/ diplomas 7,150
+COM.24,Victoria University of Wellington,Female,Honours & postgrad. cert/dips. 8,420
+COM.24,Victoria University of Wellington,Female,Masters 9,745
+COM.24,Victoria University of Wellington,Female,Doctorates 10,115
+COM.24,Victoria University of Wellington,Female,Total,3155
+COM.24,Victoria University of Wellington,Male,Certificates 1,0
+COM.24,Victoria University of Wellington,Male,Certificates 2,0
+COM.24,Victoria University of Wellington,Male,Certificates 3,0
+COM.24,Victoria University of Wellington,Male,Certificates 4,25
+COM.24,Victoria University of Wellington,Male,Certificates & diplomas 5-7,5
+COM.24,Victoria University of Wellington,Male,Bachelors degrees 7,1095
+COM.24,Victoria University of Wellington,Male,Graduate certificates/ diplomas 7,90
+COM.24,Victoria University of Wellington,Male,Honours & postgrad. cert/dips. 8,200
+COM.24,Victoria University of Wellington,Male,Masters 9,475
+COM.24,Victoria University of Wellington,Male,Doctorates 10,80
+COM.24,Victoria University of Wellington,Male,Total,1950
+COM.24,Victoria University of Wellington,Another gender,Certificates 1,0
+COM.24,Victoria University of Wellington,Another gender,Certificates 2,0
+COM.24,Victoria University of Wellington,Another gender,Certificates 3,0
+COM.24,Victoria University of Wellington,Another gender,Certificates 4,0
+COM.24,Victoria University of Wellington,Another gender,Certificates & diplomas 5-7,0
+COM.24,Victoria University of Wellington,Another gender,Bachelors degrees 7,40
+COM.24,Victoria University of Wellington,Another gender,Graduate certificates/ diplomas 7,5
+COM.24,Victoria University of Wellington,Another gender,Honours & postgrad. cert/dips. 8,10
+COM.24,Victoria University of Wellington,Another gender,Masters 9,10
+COM.24,Victoria University of Wellington,Another gender,Doctorates 10,5
+COM.24,Victoria University of Wellington,Another gender,Total,65
+COM.24,Victoria University of Wellington,Total,Certificates 1,0
+COM.24,Victoria University of Wellington,Total,Certificates 2,0
+COM.24,Victoria University of Wellington,Total,Certificates 3,0
+COM.24,Victoria University of Wellington,Total,Certificates 4,70
+COM.24,Victoria University of Wellington,Total,Certificates & diplomas 5-7,15
+COM.24,Victoria University of Wellington,Total,Bachelors degrees 7,2855
+COM.24,Victoria University of Wellington,Total,Graduate certificates/ diplomas 7,245
+COM.24,Victoria University of Wellington,Total,Honours & postgrad. cert/dips. 8,630
+COM.24,Victoria University of Wellington,Total,Masters 9,1225
+COM.24,Victoria University of Wellington,Total,Doctorates 10,200
+COM.24,Victoria University of Wellington,Total,Total,5170
+COM.24,University of Canterbury,Female,Certificates 1,0
+COM.24,University of Canterbury,Female,Certificates 2,0
+COM.24,University of Canterbury,Female,Certificates 3,0
+COM.24,University of Canterbury,Female,Certificates 4,95
+COM.24,University of Canterbury,Female,Certificates & diplomas 5-7,50
+COM.24,University of Canterbury,Female,Bachelors degrees 7,1455
+COM.24,University of Canterbury,Female,Graduate certificates/ diplomas 7,140
+COM.24,University of Canterbury,Female,Honours & postgrad. cert/dips. 8,515
+COM.24,University of Canterbury,Female,Masters 9,675
+COM.24,University of Canterbury,Female,Doctorates 10,85
+COM.24,University of Canterbury,Female,Total,2995
+COM.24,University of Canterbury,Male,Certificates 1,0
+COM.24,University of Canterbury,Male,Certificates 2,0
+COM.24,University of Canterbury,Male,Certificates 3,0
+COM.24,University of Canterbury,Male,Certificates 4,100
+COM.24,University of Canterbury,Male,Certificates & diplomas 5-7,30
+COM.24,University of Canterbury,Male,Bachelors degrees 7,995
+COM.24,University of Canterbury,Male,Graduate certificates/ diplomas 7,65
+COM.24,University of Canterbury,Male,Honours & postgrad. cert/dips. 8,510
+COM.24,University of Canterbury,Male,Masters 9,420
+COM.24,University of Canterbury,Male,Doctorates 10,85
+COM.24,University of Canterbury,Male,Total,2190
+COM.24,University of Canterbury,Another gender,Certificates 1,0
+COM.24,University of Canterbury,Another gender,Certificates 2,0
+COM.24,University of Canterbury,Another gender,Certificates 3,0
+COM.24,University of Canterbury,Another gender,Certificates 4,10
+COM.24,University of Canterbury,Another gender,Certificates & diplomas 5-7,5
+COM.24,University of Canterbury,Another gender,Bachelors degrees 7,20
+COM.24,University of Canterbury,Another gender,Graduate certificates/ diplomas 7,5
+COM.24,University of Canterbury,Another gender,Honours & postgrad. cert/dips. 8,10
+COM.24,University of Canterbury,Another gender,Masters 9,15
+COM.24,University of Canterbury,Another gender,Doctorates 10,0
+COM.24,University of Canterbury,Another gender,Total,60
+COM.24,University of Canterbury,Total,Certificates 1,0
+COM.24,University of Canterbury,Total,Certificates 2,0
+COM.24,University of Canterbury,Total,Certificates 3,0
+COM.24,University of Canterbury,Total,Certificates 4,205
+COM.24,University of Canterbury,Total,Certificates & diplomas 5-7,80
+COM.24,University of Canterbury,Total,Bachelors degrees 7,2470
+COM.24,University of Canterbury,Total,Graduate certificates/ diplomas 7,210
+COM.24,University of Canterbury,Total,Honours & postgrad. cert/dips. 8,1035
+COM.24,University of Canterbury,Total,Masters 9,1110
+COM.24,University of Canterbury,Total,Doctorates 10,170
+COM.24,University of Canterbury,Total,Total,5245
+COM.24,Lincoln University,Female,Certificates 1,0
+COM.24,Lincoln University,Female,Certificates 2,0
+COM.24,Lincoln University,Female,Certificates 3,0
+COM.24,Lincoln University,Female,Certificates 4,5
+COM.24,Lincoln University,Female,Certificates & diplomas 5-7,45
+COM.24,Lincoln University,Female,Bachelors degrees 7,175
+COM.24,Lincoln University,Female,Graduate certificates/ diplomas 7,25
+COM.24,Lincoln University,Female,Honours & postgrad. cert/dips. 8,145
+COM.24,Lincoln University,Female,Masters 9,485
+COM.24,Lincoln University,Female,Doctorates 10,25
+COM.24,Lincoln University,Female,Total,890
+COM.24,Lincoln University,Male,Certificates 1,0
+COM.24,Lincoln University,Male,Certificates 2,0
+COM.24,Lincoln University,Male,Certificates 3,0
+COM.24,Lincoln University,Male,Certificates 4,10
+COM.24,Lincoln University,Male,Certificates & diplomas 5-7,95
+COM.24,Lincoln University,Male,Bachelors degrees 7,195
+COM.24,Lincoln University,Male,Graduate certificates/ diplomas 7,15
+COM.24,Lincoln University,Male,Honours & postgrad. cert/dips. 8,120
+COM.24,Lincoln University,Male,Masters 9,360
+COM.24,Lincoln University,Male,Doctorates 10,10
+COM.24,Lincoln University,Male,Total,795
+COM.24,Lincoln University,Another gender,Certificates 1,0
+COM.24,Lincoln University,Another gender,Certificates 2,0
+COM.24,Lincoln University,Another gender,Certificates 3,0
+COM.24,Lincoln University,Another gender,Certificates 4,0
+COM.24,Lincoln University,Another gender,Certificates & diplomas 5-7,0
+COM.24,Lincoln University,Another gender,Bachelors degrees 7,5
+COM.24,Lincoln University,Another gender,Graduate certificates/ diplomas 7,0
+COM.24,Lincoln University,Another gender,Honours & postgrad. cert/dips. 8,5
+COM.24,Lincoln University,Another gender,Masters 9,5
+COM.24,Lincoln University,Another gender,Doctorates 10,0
+COM.24,Lincoln University,Another gender,Total,5
+COM.24,Lincoln University,Total,Certificates 1,0
+COM.24,Lincoln University,Total,Certificates 2,0
+COM.24,Lincoln University,Total,Certificates 3,0
+COM.24,Lincoln University,Total,Certificates 4,15
+COM.24,Lincoln University,Total,Certificates & diplomas 5-7,140
+COM.24,Lincoln University,Total,Bachelors degrees 7,370
+COM.24,Lincoln University,Total,Graduate certificates/ diplomas 7,40
+COM.24,Lincoln University,Total,Honours & postgrad. cert/dips. 8,270
+COM.24,Lincoln University,Total,Masters 9,845
+COM.24,Lincoln University,Total,Doctorates 10,35
+COM.24,Lincoln University,Total,Total,1690
+COM.24,University of Otago,Female,Certificates 1,0
+COM.24,University of Otago,Female,Certificates 2,0
+COM.24,University of Otago,Female,Certificates 3,0
+COM.24,University of Otago,Female,Certificates 4,70
+COM.24,University of Otago,Female,Certificates & diplomas 5-7,5
+COM.24,University of Otago,Female,Bachelors degrees 7,2100
+COM.24,University of Otago,Female,Graduate certificates/ diplomas 7,45
+COM.24,University of Otago,Female,Honours & postgrad. cert/dips. 8,940
+COM.24,University of Otago,Female,Masters 9,435
+COM.24,University of Otago,Female,Doctorates 10,150
+COM.24,University of Otago,Female,Total,3705
+COM.24,University of Otago,Male,Certificates 1,0
+COM.24,University of Otago,Male,Certificates 2,0
+COM.24,University of Otago,Male,Certificates 3,0
+COM.24,University of Otago,Male,Certificates 4,85
+COM.24,University of Otago,Male,Certificates & diplomas 5-7,0
+COM.24,University of Otago,Male,Bachelors degrees 7,1295
+COM.24,University of Otago,Male,Graduate certificates/ diplomas 7,25
+COM.24,University of Otago,Male,Honours & postgrad. cert/dips. 8,405
+COM.24,University of Otago,Male,Masters 9,235
+COM.24,University of Otago,Male,Doctorates 10,110
+COM.24,University of Otago,Male,Total,2130
+COM.24,University of Otago,Another gender,Certificates 1,0
+COM.24,University of Otago,Another gender,Certificates 2,0
+COM.24,University of Otago,Another gender,Certificates 3,0
+COM.24,University of Otago,Another gender,Certificates 4,5
+COM.24,University of Otago,Another gender,Certificates & diplomas 5-7,5
+COM.24,University of Otago,Another gender,Bachelors degrees 7,20
+COM.24,University of Otago,Another gender,Graduate certificates/ diplomas 7,5
+COM.24,University of Otago,Another gender,Honours & postgrad. cert/dips. 8,5
+COM.24,University of Otago,Another gender,Masters 9,5
+COM.24,University of Otago,Another gender,Doctorates 10,5
+COM.24,University of Otago,Another gender,Total,35
+COM.24,University of Otago,Total,Certificates 1,0
+COM.24,University of Otago,Total,Certificates 2,0
+COM.24,University of Otago,Total,Certificates 3,0
+COM.24,University of Otago,Total,Certificates 4,155
+COM.24,University of Otago,Total,Certificates & diplomas 5-7,5
+COM.24,University of Otago,Total,Bachelors degrees 7,3420
+COM.24,University of Otago,Total,Graduate certificates/ diplomas 7,70
+COM.24,University of Otago,Total,Honours & postgrad. cert/dips. 8,1355
+COM.24,University of Otago,Total,Masters 9,675
+COM.24,University of Otago,Total,Doctorates 10,265
+COM.24,University of Otago,Total,Total,5870
+COM.24,Auckland University of Technology,Female,Certificates 1,0
+COM.24,Auckland University of Technology,Female,Certificates 2,0
+COM.24,Auckland University of Technology,Female,Certificates 3,5
+COM.24,Auckland University of Technology,Female,Certificates 4,75
+COM.24,Auckland University of Technology,Female,Certificates & diplomas 5-7,285
+COM.24,Auckland University of Technology,Female,Bachelors degrees 7,2175
+COM.24,Auckland University of Technology,Female,Graduate certificates/ diplomas 7,205
+COM.24,Auckland University of Technology,Female,Honours & postgrad. cert/dips. 8,635
+COM.24,Auckland University of Technology,Female,Masters 9,835
+COM.24,Auckland University of Technology,Female,Doctorates 10,80
+COM.24,Auckland University of Technology,Female,Total,4280
+COM.24,Auckland University of Technology,Male,Certificates 1,0
+COM.24,Auckland University of Technology,Male,Certificates 2,0
+COM.24,Auckland University of Technology,Male,Certificates 3,5
+COM.24,Auckland University of Technology,Male,Certificates 4,135
+COM.24,Auckland University of Technology,Male,Certificates & diplomas 5-7,250
+COM.24,Auckland University of Technology,Male,Bachelors degrees 7,1445
+COM.24,Auckland University of Technology,Male,Graduate certificates/ diplomas 7,110
+COM.24,Auckland University of Technology,Male,Honours & postgrad. cert/dips. 8,330
+COM.24,Auckland University of Technology,Male,Masters 9,875
+COM.24,Auckland University of Technology,Male,Doctorates 10,55
+COM.24,Auckland University of Technology,Male,Total,3200
+COM.24,Auckland University of Technology,Another gender,Certificates 1,0
+COM.24,Auckland University of Technology,Another gender,Certificates 2,0
+COM.24,Auckland University of Technology,Another gender,Certificates 3,0
+COM.24,Auckland University of Technology,Another gender,Certificates 4,5
+COM.24,Auckland University of Technology,Another gender,Certificates & diplomas 5-7,5
+COM.24,Auckland University of Technology,Another gender,Bachelors degrees 7,5
+COM.24,Auckland University of Technology,Another gender,Graduate certificates/ diplomas 7,5
+COM.24,Auckland University of Technology,Another gender,Honours & postgrad. cert/dips. 8,5
+COM.24,Auckland University of Technology,Another gender,Masters 9,0
+COM.24,Auckland University of Technology,Another gender,Doctorates 10,0
+COM.24,Auckland University of Technology,Another gender,Total,10
+COM.24,Auckland University of Technology,Total,Certificates 1,0
+COM.24,Auckland University of Technology,Total,Certificates 2,0
+COM.24,Auckland University of Technology,Total,Certificates 3,5
+COM.24,Auckland University of Technology,Total,Certificates 4,210
+COM.24,Auckland University of Technology,Total,Certificates & diplomas 5-7,540
+COM.24,Auckland University of Technology,Total,Bachelors degrees 7,3625
+COM.24,Auckland University of Technology,Total,Graduate certificates/ diplomas 7,320
+COM.24,Auckland University of Technology,Total,Honours & postgrad. cert/dips. 8,965
+COM.24,Auckland University of Technology,Total,Masters 9,1715
+COM.24,Auckland University of Technology,Total,Doctorates 10,135
+COM.24,Auckland University of Technology,Total,Total,7495
+COM.25,University of Auckland,Natural and Physical Sciences,Certificates 1,0
+COM.25,University of Auckland,Natural and Physical Sciences,Certificates 2,0
+COM.25,University of Auckland,Natural and Physical Sciences,Certificates 3,50
+COM.25,University of Auckland,Natural and Physical Sciences,Certificates 4,275
+COM.25,University of Auckland,Natural and Physical Sciences,Certificates & diplomas 5-7,15
+COM.25,University of Auckland,Natural and Physical Sciences,Bachelors degrees 7,900
+COM.25,University of Auckland,Natural and Physical Sciences,Graduate certificates/ diplomas 7,20
+COM.25,University of Auckland,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,305
+COM.25,University of Auckland,Natural and Physical Sciences,Masters 9,305
+COM.25,University of Auckland,Natural and Physical Sciences,Doctorates 10,125
+COM.25,University of Auckland,Natural and Physical Sciences,Total,1985
+COM.25,University of Auckland,Information Technology,Certificates 1,0
+COM.25,University of Auckland,Information Technology,Certificates 2,0
+COM.25,University of Auckland,Information Technology,Certificates 3,0
+COM.25,University of Auckland,Information Technology,Certificates 4,0
+COM.25,University of Auckland,Information Technology,Certificates & diplomas 5-7,0
+COM.25,University of Auckland,Information Technology,Bachelors degrees 7,435
+COM.25,University of Auckland,Information Technology,Graduate certificates/ diplomas 7,10
+COM.25,University of Auckland,Information Technology,Honours & postgrad. cert/dips. 8,120
+COM.25,University of Auckland,Information Technology,Masters 9,280
+COM.25,University of Auckland,Information Technology,Doctorates 10,20
+COM.25,University of Auckland,Information Technology,Total,865
+COM.25,University of Auckland,Engineering and Related Technologies,Certificates 1,0
+COM.25,University of Auckland,Engineering and Related Technologies,Certificates 2,0
+COM.25,University of Auckland,Engineering and Related Technologies,Certificates 3,0
+COM.25,University of Auckland,Engineering and Related Technologies,Certificates 4,0
+COM.25,University of Auckland,Engineering and Related Technologies,Certificates & diplomas 5-7,0
+COM.25,University of Auckland,Engineering and Related Technologies,Bachelors degrees 7,35
+COM.25,University of Auckland,Engineering and Related Technologies,Graduate certificates/ diplomas 7,5
+COM.25,University of Auckland,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,750
+COM.25,University of Auckland,Engineering and Related Technologies,Masters 9,315
+COM.25,University of Auckland,Engineering and Related Technologies,Doctorates 10,120
+COM.25,University of Auckland,Engineering and Related Technologies,Total,1220
+COM.25,University of Auckland,Architecture and Building,Certificates 1,0
+COM.25,University of Auckland,Architecture and Building,Certificates 2,0
+COM.25,University of Auckland,Architecture and Building,Certificates 3,0
+COM.25,University of Auckland,Architecture and Building,Certificates 4,0
+COM.25,University of Auckland,Architecture and Building,Certificates & diplomas 5-7,5
+COM.25,University of Auckland,Architecture and Building,Bachelors degrees 7,100
+COM.25,University of Auckland,Architecture and Building,Graduate certificates/ diplomas 7,0
+COM.25,University of Auckland,Architecture and Building,Honours & postgrad. cert/dips. 8,20
+COM.25,University of Auckland,Architecture and Building,Masters 9,110
+COM.25,University of Auckland,Architecture and Building,Doctorates 10,5
+COM.25,University of Auckland,Architecture and Building,Total,235
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Certificates 4,5
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,5
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,60
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,5
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,25
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Masters 9,40
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Doctorates 10,0
+COM.25,University of Auckland,"Agriculture, Environmental and Related Studies",Total,130
+COM.25,University of Auckland,Health,Certificates 1,0
+COM.25,University of Auckland,Health,Certificates 2,0
+COM.25,University of Auckland,Health,Certificates 3,0
+COM.25,University of Auckland,Health,Certificates 4,90
+COM.25,University of Auckland,Health,Certificates & diplomas 5-7,0
+COM.25,University of Auckland,Health,Bachelors degrees 7,585
+COM.25,University of Auckland,Health,Graduate certificates/ diplomas 7,5
+COM.25,University of Auckland,Health,Honours & postgrad. cert/dips. 8,1240
+COM.25,University of Auckland,Health,Masters 9,360
+COM.25,University of Auckland,Health,Doctorates 10,85
+COM.25,University of Auckland,Health,Total,2355
+COM.25,University of Auckland,Education,Certificates 1,0
+COM.25,University of Auckland,Education,Certificates 2,0
+COM.25,University of Auckland,Education,Certificates 3,0
+COM.25,University of Auckland,Education,Certificates 4,15
+COM.25,University of Auckland,Education,Certificates & diplomas 5-7,0
+COM.25,University of Auckland,Education,Bachelors degrees 7,235
+COM.25,University of Auckland,Education,Graduate certificates/ diplomas 7,435
+COM.25,University of Auckland,Education,Honours & postgrad. cert/dips. 8,85
+COM.25,University of Auckland,Education,Masters 9,220
+COM.25,University of Auckland,Education,Doctorates 10,45
+COM.25,University of Auckland,Education,Total,1035
+COM.25,University of Auckland,Management and Commerce,Certificates 1,0
+COM.25,University of Auckland,Management and Commerce,Certificates 2,0
+COM.25,University of Auckland,Management and Commerce,Certificates 3,5
+COM.25,University of Auckland,Management and Commerce,Certificates 4,0
+COM.25,University of Auckland,Management and Commerce,Certificates & diplomas 5-7,5
+COM.25,University of Auckland,Management and Commerce,Bachelors degrees 7,1290
+COM.25,University of Auckland,Management and Commerce,Graduate certificates/ diplomas 7,5
+COM.25,University of Auckland,Management and Commerce,Honours & postgrad. cert/dips. 8,150
+COM.25,University of Auckland,Management and Commerce,Masters 9,875
+COM.25,University of Auckland,Management and Commerce,Doctorates 10,20
+COM.25,University of Auckland,Management and Commerce,Total,2350
+COM.25,University of Auckland,Society and Culture,Certificates 1,0
+COM.25,University of Auckland,Society and Culture,Certificates 2,0
+COM.25,University of Auckland,Society and Culture,Certificates 3,710
+COM.25,University of Auckland,Society and Culture,Certificates 4,295
+COM.25,University of Auckland,Society and Culture,Certificates & diplomas 5-7,50
+COM.25,University of Auckland,Society and Culture,Bachelors degrees 7,1640
+COM.25,University of Auckland,Society and Culture,Graduate certificates/ diplomas 7,140
+COM.25,University of Auckland,Society and Culture,Honours & postgrad. cert/dips. 8,400
+COM.25,University of Auckland,Society and Culture,Masters 9,450
+COM.25,University of Auckland,Society and Culture,Doctorates 10,75
+COM.25,University of Auckland,Society and Culture,Total,3735
+COM.25,University of Auckland,Creative Arts,Certificates 1,0
+COM.25,University of Auckland,Creative Arts,Certificates 2,0
+COM.25,University of Auckland,Creative Arts,Certificates 3,0
+COM.25,University of Auckland,Creative Arts,Certificates 4,0
+COM.25,University of Auckland,Creative Arts,Certificates & diplomas 5-7,10
+COM.25,University of Auckland,Creative Arts,Bachelors degrees 7,440
+COM.25,University of Auckland,Creative Arts,Graduate certificates/ diplomas 7,5
+COM.25,University of Auckland,Creative Arts,Honours & postgrad. cert/dips. 8,40
+COM.25,University of Auckland,Creative Arts,Masters 9,115
+COM.25,University of Auckland,Creative Arts,Doctorates 10,20
+COM.25,University of Auckland,Creative Arts,Total,625
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Certificates 3,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Bachelors degrees 7,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,University of Auckland,"Food, Hospitality and Personal Services",Total,0
+COM.25,University of Auckland,Mixed Field Programmes,Certificates 1,0
+COM.25,University of Auckland,Mixed Field Programmes,Certificates 2,0
+COM.25,University of Auckland,Mixed Field Programmes,Certificates 3,0
+COM.25,University of Auckland,Mixed Field Programmes,Certificates 4,0
+COM.25,University of Auckland,Mixed Field Programmes,Certificates & diplomas 5-7,0
+COM.25,University of Auckland,Mixed Field Programmes,Bachelors degrees 7,0
+COM.25,University of Auckland,Mixed Field Programmes,Graduate certificates/ diplomas 7,0
+COM.25,University of Auckland,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,0
+COM.25,University of Auckland,Mixed Field Programmes,Masters 9,0
+COM.25,University of Auckland,Mixed Field Programmes,Doctorates 10,5
+COM.25,University of Auckland,Mixed Field Programmes,Total,5
+COM.25,University of Auckland,Total,Certificates 1,0
+COM.25,University of Auckland,Total,Certificates 2,0
+COM.25,University of Auckland,Total,Certificates 3,745
+COM.25,University of Auckland,Total,Certificates 4,555
+COM.25,University of Auckland,Total,Certificates & diplomas 5-7,75
+COM.25,University of Auckland,Total,Bachelors degrees 7,4845
+COM.25,University of Auckland,Total,Graduate certificates/ diplomas 7,620
+COM.25,University of Auckland,Total,Honours & postgrad. cert/dips. 8,3065
+COM.25,University of Auckland,Total,Masters 9,2950
+COM.25,University of Auckland,Total,Doctorates 10,525
+COM.25,University of Auckland,Total,Total,13295
+COM.25,University of Waikato,Natural and Physical Sciences,Certificates 1,0
+COM.25,University of Waikato,Natural and Physical Sciences,Certificates 2,0
+COM.25,University of Waikato,Natural and Physical Sciences,Certificates 3,0
+COM.25,University of Waikato,Natural and Physical Sciences,Certificates 4,0
+COM.25,University of Waikato,Natural and Physical Sciences,Certificates & diplomas 5-7,5
+COM.25,University of Waikato,Natural and Physical Sciences,Bachelors degrees 7,160
+COM.25,University of Waikato,Natural and Physical Sciences,Graduate certificates/ diplomas 7,5
+COM.25,University of Waikato,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,15
+COM.25,University of Waikato,Natural and Physical Sciences,Masters 9,35
+COM.25,University of Waikato,Natural and Physical Sciences,Doctorates 10,20
+COM.25,University of Waikato,Natural and Physical Sciences,Total,235
+COM.25,University of Waikato,Information Technology,Certificates 1,0
+COM.25,University of Waikato,Information Technology,Certificates 2,0
+COM.25,University of Waikato,Information Technology,Certificates 3,0
+COM.25,University of Waikato,Information Technology,Certificates 4,0
+COM.25,University of Waikato,Information Technology,Certificates & diplomas 5-7,5
+COM.25,University of Waikato,Information Technology,Bachelors degrees 7,205
+COM.25,University of Waikato,Information Technology,Graduate certificates/ diplomas 7,5
+COM.25,University of Waikato,Information Technology,Honours & postgrad. cert/dips. 8,20
+COM.25,University of Waikato,Information Technology,Masters 9,130
+COM.25,University of Waikato,Information Technology,Doctorates 10,5
+COM.25,University of Waikato,Information Technology,Total,370
+COM.25,University of Waikato,Engineering and Related Technologies,Certificates 1,0
+COM.25,University of Waikato,Engineering and Related Technologies,Certificates 2,0
+COM.25,University of Waikato,Engineering and Related Technologies,Certificates 3,0
+COM.25,University of Waikato,Engineering and Related Technologies,Certificates 4,0
+COM.25,University of Waikato,Engineering and Related Technologies,Certificates & diplomas 5-7,10
+COM.25,University of Waikato,Engineering and Related Technologies,Bachelors degrees 7,5
+COM.25,University of Waikato,Engineering and Related Technologies,Graduate certificates/ diplomas 7,20
+COM.25,University of Waikato,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,120
+COM.25,University of Waikato,Engineering and Related Technologies,Masters 9,70
+COM.25,University of Waikato,Engineering and Related Technologies,Doctorates 10,10
+COM.25,University of Waikato,Engineering and Related Technologies,Total,215
+COM.25,University of Waikato,Architecture and Building,Certificates 1,0
+COM.25,University of Waikato,Architecture and Building,Certificates 2,0
+COM.25,University of Waikato,Architecture and Building,Certificates 3,0
+COM.25,University of Waikato,Architecture and Building,Certificates 4,0
+COM.25,University of Waikato,Architecture and Building,Certificates & diplomas 5-7,0
+COM.25,University of Waikato,Architecture and Building,Bachelors degrees 7,30
+COM.25,University of Waikato,Architecture and Building,Graduate certificates/ diplomas 7,5
+COM.25,University of Waikato,Architecture and Building,Honours & postgrad. cert/dips. 8,5
+COM.25,University of Waikato,Architecture and Building,Masters 9,15
+COM.25,University of Waikato,Architecture and Building,Doctorates 10,0
+COM.25,University of Waikato,Architecture and Building,Total,50
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Certificates 4,0
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,0
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,15
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,0
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,5
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Masters 9,0
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Doctorates 10,5
+COM.25,University of Waikato,"Agriculture, Environmental and Related Studies",Total,15
+COM.25,University of Waikato,Health,Certificates 1,0
+COM.25,University of Waikato,Health,Certificates 2,0
+COM.25,University of Waikato,Health,Certificates 3,0
+COM.25,University of Waikato,Health,Certificates 4,0
+COM.25,University of Waikato,Health,Certificates & diplomas 5-7,5
+COM.25,University of Waikato,Health,Bachelors degrees 7,170
+COM.25,University of Waikato,Health,Graduate certificates/ diplomas 7,0
+COM.25,University of Waikato,Health,Honours & postgrad. cert/dips. 8,145
+COM.25,University of Waikato,Health,Masters 9,90
+COM.25,University of Waikato,Health,Doctorates 10,5
+COM.25,University of Waikato,Health,Total,415
+COM.25,University of Waikato,Education,Certificates 1,0
+COM.25,University of Waikato,Education,Certificates 2,0
+COM.25,University of Waikato,Education,Certificates 3,0
+COM.25,University of Waikato,Education,Certificates 4,0
+COM.25,University of Waikato,Education,Certificates & diplomas 5-7,0
+COM.25,University of Waikato,Education,Bachelors degrees 7,180
+COM.25,University of Waikato,Education,Graduate certificates/ diplomas 7,255
+COM.25,University of Waikato,Education,Honours & postgrad. cert/dips. 8,165
+COM.25,University of Waikato,Education,Masters 9,190
+COM.25,University of Waikato,Education,Doctorates 10,10
+COM.25,University of Waikato,Education,Total,805
+COM.25,University of Waikato,Management and Commerce,Certificates 1,0
+COM.25,University of Waikato,Management and Commerce,Certificates 2,0
+COM.25,University of Waikato,Management and Commerce,Certificates 3,0
+COM.25,University of Waikato,Management and Commerce,Certificates 4,0
+COM.25,University of Waikato,Management and Commerce,Certificates & diplomas 5-7,10
+COM.25,University of Waikato,Management and Commerce,Bachelors degrees 7,550
+COM.25,University of Waikato,Management and Commerce,Graduate certificates/ diplomas 7,55
+COM.25,University of Waikato,Management and Commerce,Honours & postgrad. cert/dips. 8,35
+COM.25,University of Waikato,Management and Commerce,Masters 9,505
+COM.25,University of Waikato,Management and Commerce,Doctorates 10,5
+COM.25,University of Waikato,Management and Commerce,Total,1165
+COM.25,University of Waikato,Society and Culture,Certificates 1,0
+COM.25,University of Waikato,Society and Culture,Certificates 2,0
+COM.25,University of Waikato,Society and Culture,Certificates 3,175
+COM.25,University of Waikato,Society and Culture,Certificates 4,5
+COM.25,University of Waikato,Society and Culture,Certificates & diplomas 5-7,245
+COM.25,University of Waikato,Society and Culture,Bachelors degrees 7,735
+COM.25,University of Waikato,Society and Culture,Graduate certificates/ diplomas 7,45
+COM.25,University of Waikato,Society and Culture,Honours & postgrad. cert/dips. 8,185
+COM.25,University of Waikato,Society and Culture,Masters 9,165
+COM.25,University of Waikato,Society and Culture,Doctorates 10,20
+COM.25,University of Waikato,Society and Culture,Total,1550
+COM.25,University of Waikato,Creative Arts,Certificates 1,0
+COM.25,University of Waikato,Creative Arts,Certificates 2,0
+COM.25,University of Waikato,Creative Arts,Certificates 3,0
+COM.25,University of Waikato,Creative Arts,Certificates 4,0
+COM.25,University of Waikato,Creative Arts,Certificates & diplomas 5-7,5
+COM.25,University of Waikato,Creative Arts,Bachelors degrees 7,205
+COM.25,University of Waikato,Creative Arts,Graduate certificates/ diplomas 7,5
+COM.25,University of Waikato,Creative Arts,Honours & postgrad. cert/dips. 8,15
+COM.25,University of Waikato,Creative Arts,Masters 9,15
+COM.25,University of Waikato,Creative Arts,Doctorates 10,5
+COM.25,University of Waikato,Creative Arts,Total,240
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Certificates 3,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Bachelors degrees 7,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,University of Waikato,"Food, Hospitality and Personal Services",Total,0
+COM.25,University of Waikato,Mixed Field Programmes,Certificates 1,0
+COM.25,University of Waikato,Mixed Field Programmes,Certificates 2,0
+COM.25,University of Waikato,Mixed Field Programmes,Certificates 3,0
+COM.25,University of Waikato,Mixed Field Programmes,Certificates 4,210
+COM.25,University of Waikato,Mixed Field Programmes,Certificates & diplomas 5-7,85
+COM.25,University of Waikato,Mixed Field Programmes,Bachelors degrees 7,0
+COM.25,University of Waikato,Mixed Field Programmes,Graduate certificates/ diplomas 7,0
+COM.25,University of Waikato,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,0
+COM.25,University of Waikato,Mixed Field Programmes,Masters 9,0
+COM.25,University of Waikato,Mixed Field Programmes,Doctorates 10,0
+COM.25,University of Waikato,Mixed Field Programmes,Total,295
+COM.25,University of Waikato,Total,Certificates 1,0
+COM.25,University of Waikato,Total,Certificates 2,0
+COM.25,University of Waikato,Total,Certificates 3,175
+COM.25,University of Waikato,Total,Certificates 4,210
+COM.25,University of Waikato,Total,Certificates & diplomas 5-7,360
+COM.25,University of Waikato,Total,Bachelors degrees 7,1895
+COM.25,University of Waikato,Total,Graduate certificates/ diplomas 7,385
+COM.25,University of Waikato,Total,Honours & postgrad. cert/dips. 8,680
+COM.25,University of Waikato,Total,Masters 9,1205
+COM.25,University of Waikato,Total,Doctorates 10,80
+COM.25,University of Waikato,Total,Total,4935
+COM.25,Massey University,Natural and Physical Sciences,Certificates 1,0
+COM.25,Massey University,Natural and Physical Sciences,Certificates 2,0
+COM.25,Massey University,Natural and Physical Sciences,Certificates 3,0
+COM.25,Massey University,Natural and Physical Sciences,Certificates 4,30
+COM.25,Massey University,Natural and Physical Sciences,Certificates & diplomas 5-7,60
+COM.25,Massey University,Natural and Physical Sciences,Bachelors degrees 7,135
+COM.25,Massey University,Natural and Physical Sciences,Graduate certificates/ diplomas 7,10
+COM.25,Massey University,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,220
+COM.25,Massey University,Natural and Physical Sciences,Masters 9,100
+COM.25,Massey University,Natural and Physical Sciences,Doctorates 10,20
+COM.25,Massey University,Natural and Physical Sciences,Total,575
+COM.25,Massey University,Information Technology,Certificates 1,0
+COM.25,Massey University,Information Technology,Certificates 2,0
+COM.25,Massey University,Information Technology,Certificates 3,0
+COM.25,Massey University,Information Technology,Certificates 4,5
+COM.25,Massey University,Information Technology,Certificates & diplomas 5-7,10
+COM.25,Massey University,Information Technology,Bachelors degrees 7,210
+COM.25,Massey University,Information Technology,Graduate certificates/ diplomas 7,15
+COM.25,Massey University,Information Technology,Honours & postgrad. cert/dips. 8,15
+COM.25,Massey University,Information Technology,Masters 9,55
+COM.25,Massey University,Information Technology,Doctorates 10,5
+COM.25,Massey University,Information Technology,Total,310
+COM.25,Massey University,Engineering and Related Technologies,Certificates 1,0
+COM.25,Massey University,Engineering and Related Technologies,Certificates 2,0
+COM.25,Massey University,Engineering and Related Technologies,Certificates 3,0
+COM.25,Massey University,Engineering and Related Technologies,Certificates 4,0
+COM.25,Massey University,Engineering and Related Technologies,Certificates & diplomas 5-7,20
+COM.25,Massey University,Engineering and Related Technologies,Bachelors degrees 7,50
+COM.25,Massey University,Engineering and Related Technologies,Graduate certificates/ diplomas 7,25
+COM.25,Massey University,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,115
+COM.25,Massey University,Engineering and Related Technologies,Masters 9,310
+COM.25,Massey University,Engineering and Related Technologies,Doctorates 10,25
+COM.25,Massey University,Engineering and Related Technologies,Total,540
+COM.25,Massey University,Architecture and Building,Certificates 1,0
+COM.25,Massey University,Architecture and Building,Certificates 2,0
+COM.25,Massey University,Architecture and Building,Certificates 3,0
+COM.25,Massey University,Architecture and Building,Certificates 4,0
+COM.25,Massey University,Architecture and Building,Certificates & diplomas 5-7,15
+COM.25,Massey University,Architecture and Building,Bachelors degrees 7,120
+COM.25,Massey University,Architecture and Building,Graduate certificates/ diplomas 7,5
+COM.25,Massey University,Architecture and Building,Honours & postgrad. cert/dips. 8,80
+COM.25,Massey University,Architecture and Building,Masters 9,45
+COM.25,Massey University,Architecture and Building,Doctorates 10,5
+COM.25,Massey University,Architecture and Building,Total,260
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Certificates 4,0
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,25
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,155
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,5
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,25
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Masters 9,35
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Doctorates 10,15
+COM.25,Massey University,"Agriculture, Environmental and Related Studies",Total,255
+COM.25,Massey University,Health,Certificates 1,0
+COM.25,Massey University,Health,Certificates 2,0
+COM.25,Massey University,Health,Certificates 3,0
+COM.25,Massey University,Health,Certificates 4,0
+COM.25,Massey University,Health,Certificates & diplomas 5-7,10
+COM.25,Massey University,Health,Bachelors degrees 7,320
+COM.25,Massey University,Health,Graduate certificates/ diplomas 7,50
+COM.25,Massey University,Health,Honours & postgrad. cert/dips. 8,255
+COM.25,Massey University,Health,Masters 9,110
+COM.25,Massey University,Health,Doctorates 10,25
+COM.25,Massey University,Health,Total,770
+COM.25,Massey University,Education,Certificates 1,0
+COM.25,Massey University,Education,Certificates 2,0
+COM.25,Massey University,Education,Certificates 3,0
+COM.25,Massey University,Education,Certificates 4,0
+COM.25,Massey University,Education,Certificates & diplomas 5-7,5
+COM.25,Massey University,Education,Bachelors degrees 7,75
+COM.25,Massey University,Education,Graduate certificates/ diplomas 7,205
+COM.25,Massey University,Education,Honours & postgrad. cert/dips. 8,385
+COM.25,Massey University,Education,Masters 9,75
+COM.25,Massey University,Education,Doctorates 10,10
+COM.25,Massey University,Education,Total,755
+COM.25,Massey University,Management and Commerce,Certificates 1,0
+COM.25,Massey University,Management and Commerce,Certificates 2,0
+COM.25,Massey University,Management and Commerce,Certificates 3,0
+COM.25,Massey University,Management and Commerce,Certificates 4,5
+COM.25,Massey University,Management and Commerce,Certificates & diplomas 5-7,430
+COM.25,Massey University,Management and Commerce,Bachelors degrees 7,780
+COM.25,Massey University,Management and Commerce,Graduate certificates/ diplomas 7,60
+COM.25,Massey University,Management and Commerce,Honours & postgrad. cert/dips. 8,115
+COM.25,Massey University,Management and Commerce,Masters 9,570
+COM.25,Massey University,Management and Commerce,Doctorates 10,20
+COM.25,Massey University,Management and Commerce,Total,1965
+COM.25,Massey University,Society and Culture,Certificates 1,0
+COM.25,Massey University,Society and Culture,Certificates 2,0
+COM.25,Massey University,Society and Culture,Certificates 3,0
+COM.25,Massey University,Society and Culture,Certificates 4,155
+COM.25,Massey University,Society and Culture,Certificates & diplomas 5-7,140
+COM.25,Massey University,Society and Culture,Bachelors degrees 7,670
+COM.25,Massey University,Society and Culture,Graduate certificates/ diplomas 7,130
+COM.25,Massey University,Society and Culture,Honours & postgrad. cert/dips. 8,310
+COM.25,Massey University,Society and Culture,Masters 9,320
+COM.25,Massey University,Society and Culture,Doctorates 10,40
+COM.25,Massey University,Society and Culture,Total,1765
+COM.25,Massey University,Creative Arts,Certificates 1,0
+COM.25,Massey University,Creative Arts,Certificates 2,0
+COM.25,Massey University,Creative Arts,Certificates 3,0
+COM.25,Massey University,Creative Arts,Certificates 4,0
+COM.25,Massey University,Creative Arts,Certificates & diplomas 5-7,60
+COM.25,Massey University,Creative Arts,Bachelors degrees 7,390
+COM.25,Massey University,Creative Arts,Graduate certificates/ diplomas 7,10
+COM.25,Massey University,Creative Arts,Honours & postgrad. cert/dips. 8,195
+COM.25,Massey University,Creative Arts,Masters 9,70
+COM.25,Massey University,Creative Arts,Doctorates 10,10
+COM.25,Massey University,Creative Arts,Total,735
+COM.25,Massey University,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Certificates 3,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Bachelors degrees 7,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,Massey University,"Food, Hospitality and Personal Services",Total,0
+COM.25,Massey University,Mixed Field Programmes,Certificates 1,0
+COM.25,Massey University,Mixed Field Programmes,Certificates 2,0
+COM.25,Massey University,Mixed Field Programmes,Certificates 3,0
+COM.25,Massey University,Mixed Field Programmes,Certificates 4,40
+COM.25,Massey University,Mixed Field Programmes,Certificates & diplomas 5-7,0
+COM.25,Massey University,Mixed Field Programmes,Bachelors degrees 7,0
+COM.25,Massey University,Mixed Field Programmes,Graduate certificates/ diplomas 7,0
+COM.25,Massey University,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,0
+COM.25,Massey University,Mixed Field Programmes,Masters 9,0
+COM.25,Massey University,Mixed Field Programmes,Doctorates 10,0
+COM.25,Massey University,Mixed Field Programmes,Total,40
+COM.25,Massey University,Total,Certificates 1,0
+COM.25,Massey University,Total,Certificates 2,0
+COM.25,Massey University,Total,Certificates 3,0
+COM.25,Massey University,Total,Certificates 4,200
+COM.25,Massey University,Total,Certificates & diplomas 5-7,720
+COM.25,Massey University,Total,Bachelors degrees 7,2615
+COM.25,Massey University,Total,Graduate certificates/ diplomas 7,500
+COM.25,Massey University,Total,Honours & postgrad. cert/dips. 8,1515
+COM.25,Massey University,Total,Masters 9,1590
+COM.25,Massey University,Total,Doctorates 10,160
+COM.25,Massey University,Total,Total,7265
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Certificates 1,0
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Certificates 2,0
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Certificates 3,0
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Certificates 4,0
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Bachelors degrees 7,400
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Graduate certificates/ diplomas 7,10
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,135
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Masters 9,100
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Doctorates 10,60
+COM.25,Victoria University of Wellington,Natural and Physical Sciences,Total,705
+COM.25,Victoria University of Wellington,Information Technology,Certificates 1,0
+COM.25,Victoria University of Wellington,Information Technology,Certificates 2,0
+COM.25,Victoria University of Wellington,Information Technology,Certificates 3,0
+COM.25,Victoria University of Wellington,Information Technology,Certificates 4,0
+COM.25,Victoria University of Wellington,Information Technology,Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,Information Technology,Bachelors degrees 7,175
+COM.25,Victoria University of Wellington,Information Technology,Graduate certificates/ diplomas 7,5
+COM.25,Victoria University of Wellington,Information Technology,Honours & postgrad. cert/dips. 8,25
+COM.25,Victoria University of Wellington,Information Technology,Masters 9,135
+COM.25,Victoria University of Wellington,Information Technology,Doctorates 10,15
+COM.25,Victoria University of Wellington,Information Technology,Total,355
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Certificates 1,0
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Certificates 2,0
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Certificates 3,0
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Certificates 4,0
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Bachelors degrees 7,45
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Graduate certificates/ diplomas 7,0
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,45
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Masters 9,20
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Doctorates 10,10
+COM.25,Victoria University of Wellington,Engineering and Related Technologies,Total,125
+COM.25,Victoria University of Wellington,Architecture and Building,Certificates 1,0
+COM.25,Victoria University of Wellington,Architecture and Building,Certificates 2,0
+COM.25,Victoria University of Wellington,Architecture and Building,Certificates 3,0
+COM.25,Victoria University of Wellington,Architecture and Building,Certificates 4,0
+COM.25,Victoria University of Wellington,Architecture and Building,Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,Architecture and Building,Bachelors degrees 7,220
+COM.25,Victoria University of Wellington,Architecture and Building,Graduate certificates/ diplomas 7,5
+COM.25,Victoria University of Wellington,Architecture and Building,Honours & postgrad. cert/dips. 8,5
+COM.25,Victoria University of Wellington,Architecture and Building,Masters 9,95
+COM.25,Victoria University of Wellington,Architecture and Building,Doctorates 10,5
+COM.25,Victoria University of Wellington,Architecture and Building,Total,330
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Certificates 4,0
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,5
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,0
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,5
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Masters 9,65
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Doctorates 10,5
+COM.25,Victoria University of Wellington,"Agriculture, Environmental and Related Studies",Total,70
+COM.25,Victoria University of Wellington,Health,Certificates 1,0
+COM.25,Victoria University of Wellington,Health,Certificates 2,0
+COM.25,Victoria University of Wellington,Health,Certificates 3,0
+COM.25,Victoria University of Wellington,Health,Certificates 4,0
+COM.25,Victoria University of Wellington,Health,Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,Health,Bachelors degrees 7,35
+COM.25,Victoria University of Wellington,Health,Graduate certificates/ diplomas 7,5
+COM.25,Victoria University of Wellington,Health,Honours & postgrad. cert/dips. 8,130
+COM.25,Victoria University of Wellington,Health,Masters 9,85
+COM.25,Victoria University of Wellington,Health,Doctorates 10,15
+COM.25,Victoria University of Wellington,Health,Total,265
+COM.25,Victoria University of Wellington,Education,Certificates 1,0
+COM.25,Victoria University of Wellington,Education,Certificates 2,0
+COM.25,Victoria University of Wellington,Education,Certificates 3,0
+COM.25,Victoria University of Wellington,Education,Certificates 4,0
+COM.25,Victoria University of Wellington,Education,Certificates & diplomas 5-7,5
+COM.25,Victoria University of Wellington,Education,Bachelors degrees 7,115
+COM.25,Victoria University of Wellington,Education,Graduate certificates/ diplomas 7,175
+COM.25,Victoria University of Wellington,Education,Honours & postgrad. cert/dips. 8,30
+COM.25,Victoria University of Wellington,Education,Masters 9,160
+COM.25,Victoria University of Wellington,Education,Doctorates 10,10
+COM.25,Victoria University of Wellington,Education,Total,480
+COM.25,Victoria University of Wellington,Management and Commerce,Certificates 1,0
+COM.25,Victoria University of Wellington,Management and Commerce,Certificates 2,0
+COM.25,Victoria University of Wellington,Management and Commerce,Certificates 3,0
+COM.25,Victoria University of Wellington,Management and Commerce,Certificates 4,0
+COM.25,Victoria University of Wellington,Management and Commerce,Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,Management and Commerce,Bachelors degrees 7,635
+COM.25,Victoria University of Wellington,Management and Commerce,Graduate certificates/ diplomas 7,10
+COM.25,Victoria University of Wellington,Management and Commerce,Honours & postgrad. cert/dips. 8,30
+COM.25,Victoria University of Wellington,Management and Commerce,Masters 9,145
+COM.25,Victoria University of Wellington,Management and Commerce,Doctorates 10,10
+COM.25,Victoria University of Wellington,Management and Commerce,Total,820
+COM.25,Victoria University of Wellington,Society and Culture,Certificates 1,0
+COM.25,Victoria University of Wellington,Society and Culture,Certificates 2,0
+COM.25,Victoria University of Wellington,Society and Culture,Certificates 3,0
+COM.25,Victoria University of Wellington,Society and Culture,Certificates 4,70
+COM.25,Victoria University of Wellington,Society and Culture,Certificates & diplomas 5-7,5
+COM.25,Victoria University of Wellington,Society and Culture,Bachelors degrees 7,1415
+COM.25,Victoria University of Wellington,Society and Culture,Graduate certificates/ diplomas 7,40
+COM.25,Victoria University of Wellington,Society and Culture,Honours & postgrad. cert/dips. 8,300
+COM.25,Victoria University of Wellington,Society and Culture,Masters 9,295
+COM.25,Victoria University of Wellington,Society and Culture,Doctorates 10,65
+COM.25,Victoria University of Wellington,Society and Culture,Total,2145
+COM.25,Victoria University of Wellington,Creative Arts,Certificates 1,0
+COM.25,Victoria University of Wellington,Creative Arts,Certificates 2,0
+COM.25,Victoria University of Wellington,Creative Arts,Certificates 3,0
+COM.25,Victoria University of Wellington,Creative Arts,Certificates 4,0
+COM.25,Victoria University of Wellington,Creative Arts,Certificates & diplomas 5-7,5
+COM.25,Victoria University of Wellington,Creative Arts,Bachelors degrees 7,460
+COM.25,Victoria University of Wellington,Creative Arts,Graduate certificates/ diplomas 7,5
+COM.25,Victoria University of Wellington,Creative Arts,Honours & postgrad. cert/dips. 8,25
+COM.25,Victoria University of Wellington,Creative Arts,Masters 9,175
+COM.25,Victoria University of Wellington,Creative Arts,Doctorates 10,15
+COM.25,Victoria University of Wellington,Creative Arts,Total,680
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Certificates 3,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Bachelors degrees 7,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,Victoria University of Wellington,"Food, Hospitality and Personal Services",Total,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Certificates 1,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Certificates 2,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Certificates 3,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Certificates 4,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Certificates & diplomas 5-7,10
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Bachelors degrees 7,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Graduate certificates/ diplomas 7,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Masters 9,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Doctorates 10,0
+COM.25,Victoria University of Wellington,Mixed Field Programmes,Total,10
+COM.25,Victoria University of Wellington,Total,Certificates 1,0
+COM.25,Victoria University of Wellington,Total,Certificates 2,0
+COM.25,Victoria University of Wellington,Total,Certificates 3,0
+COM.25,Victoria University of Wellington,Total,Certificates 4,70
+COM.25,Victoria University of Wellington,Total,Certificates & diplomas 5-7,15
+COM.25,Victoria University of Wellington,Total,Bachelors degrees 7,2855
+COM.25,Victoria University of Wellington,Total,Graduate certificates/ diplomas 7,245
+COM.25,Victoria University of Wellington,Total,Honours & postgrad. cert/dips. 8,630
+COM.25,Victoria University of Wellington,Total,Masters 9,1225
+COM.25,Victoria University of Wellington,Total,Doctorates 10,200
+COM.25,Victoria University of Wellington,Total,Total,5170
+COM.25,University of Canterbury,Natural and Physical Sciences,Certificates 1,0
+COM.25,University of Canterbury,Natural and Physical Sciences,Certificates 2,0
+COM.25,University of Canterbury,Natural and Physical Sciences,Certificates 3,0
+COM.25,University of Canterbury,Natural and Physical Sciences,Certificates 4,0
+COM.25,University of Canterbury,Natural and Physical Sciences,Certificates & diplomas 5-7,5
+COM.25,University of Canterbury,Natural and Physical Sciences,Bachelors degrees 7,400
+COM.25,University of Canterbury,Natural and Physical Sciences,Graduate certificates/ diplomas 7,5
+COM.25,University of Canterbury,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,110
+COM.25,University of Canterbury,Natural and Physical Sciences,Masters 9,190
+COM.25,University of Canterbury,Natural and Physical Sciences,Doctorates 10,40
+COM.25,University of Canterbury,Natural and Physical Sciences,Total,745
+COM.25,University of Canterbury,Information Technology,Certificates 1,0
+COM.25,University of Canterbury,Information Technology,Certificates 2,0
+COM.25,University of Canterbury,Information Technology,Certificates 3,0
+COM.25,University of Canterbury,Information Technology,Certificates 4,0
+COM.25,University of Canterbury,Information Technology,Certificates & diplomas 5-7,5
+COM.25,University of Canterbury,Information Technology,Bachelors degrees 7,170
+COM.25,University of Canterbury,Information Technology,Graduate certificates/ diplomas 7,5
+COM.25,University of Canterbury,Information Technology,Honours & postgrad. cert/dips. 8,65
+COM.25,University of Canterbury,Information Technology,Masters 9,135
+COM.25,University of Canterbury,Information Technology,Doctorates 10,10
+COM.25,University of Canterbury,Information Technology,Total,385
+COM.25,University of Canterbury,Engineering and Related Technologies,Certificates 1,0
+COM.25,University of Canterbury,Engineering and Related Technologies,Certificates 2,0
+COM.25,University of Canterbury,Engineering and Related Technologies,Certificates 3,0
+COM.25,University of Canterbury,Engineering and Related Technologies,Certificates 4,0
+COM.25,University of Canterbury,Engineering and Related Technologies,Certificates & diplomas 5-7,5
+COM.25,University of Canterbury,Engineering and Related Technologies,Bachelors degrees 7,70
+COM.25,University of Canterbury,Engineering and Related Technologies,Graduate certificates/ diplomas 7,5
+COM.25,University of Canterbury,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,495
+COM.25,University of Canterbury,Engineering and Related Technologies,Masters 9,165
+COM.25,University of Canterbury,Engineering and Related Technologies,Doctorates 10,55
+COM.25,University of Canterbury,Engineering and Related Technologies,Total,790
+COM.25,University of Canterbury,Architecture and Building,Certificates 1,0
+COM.25,University of Canterbury,Architecture and Building,Certificates 2,0
+COM.25,University of Canterbury,Architecture and Building,Certificates 3,0
+COM.25,University of Canterbury,Architecture and Building,Certificates 4,0
+COM.25,University of Canterbury,Architecture and Building,Certificates & diplomas 5-7,0
+COM.25,University of Canterbury,Architecture and Building,Bachelors degrees 7,0
+COM.25,University of Canterbury,Architecture and Building,Graduate certificates/ diplomas 7,0
+COM.25,University of Canterbury,Architecture and Building,Honours & postgrad. cert/dips. 8,0
+COM.25,University of Canterbury,Architecture and Building,Masters 9,25
+COM.25,University of Canterbury,Architecture and Building,Doctorates 10,0
+COM.25,University of Canterbury,Architecture and Building,Total,25
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Certificates 4,0
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,0
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,50
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,0
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,30
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Masters 9,10
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Doctorates 10,5
+COM.25,University of Canterbury,"Agriculture, Environmental and Related Studies",Total,90
+COM.25,University of Canterbury,Health,Certificates 1,0
+COM.25,University of Canterbury,Health,Certificates 2,0
+COM.25,University of Canterbury,Health,Certificates 3,0
+COM.25,University of Canterbury,Health,Certificates 4,0
+COM.25,University of Canterbury,Health,Certificates & diplomas 5-7,5
+COM.25,University of Canterbury,Health,Bachelors degrees 7,40
+COM.25,University of Canterbury,Health,Graduate certificates/ diplomas 7,0
+COM.25,University of Canterbury,Health,Honours & postgrad. cert/dips. 8,50
+COM.25,University of Canterbury,Health,Masters 9,150
+COM.25,University of Canterbury,Health,Doctorates 10,10
+COM.25,University of Canterbury,Health,Total,250
+COM.25,University of Canterbury,Education,Certificates 1,0
+COM.25,University of Canterbury,Education,Certificates 2,0
+COM.25,University of Canterbury,Education,Certificates 3,0
+COM.25,University of Canterbury,Education,Certificates 4,0
+COM.25,University of Canterbury,Education,Certificates & diplomas 5-7,10
+COM.25,University of Canterbury,Education,Bachelors degrees 7,345
+COM.25,University of Canterbury,Education,Graduate certificates/ diplomas 7,165
+COM.25,University of Canterbury,Education,Honours & postgrad. cert/dips. 8,130
+COM.25,University of Canterbury,Education,Masters 9,155
+COM.25,University of Canterbury,Education,Doctorates 10,10
+COM.25,University of Canterbury,Education,Total,810
+COM.25,University of Canterbury,Management and Commerce,Certificates 1,0
+COM.25,University of Canterbury,Management and Commerce,Certificates 2,0
+COM.25,University of Canterbury,Management and Commerce,Certificates 3,0
+COM.25,University of Canterbury,Management and Commerce,Certificates 4,0
+COM.25,University of Canterbury,Management and Commerce,Certificates & diplomas 5-7,5
+COM.25,University of Canterbury,Management and Commerce,Bachelors degrees 7,575
+COM.25,University of Canterbury,Management and Commerce,Graduate certificates/ diplomas 7,5
+COM.25,University of Canterbury,Management and Commerce,Honours & postgrad. cert/dips. 8,30
+COM.25,University of Canterbury,Management and Commerce,Masters 9,90
+COM.25,University of Canterbury,Management and Commerce,Doctorates 10,10
+COM.25,University of Canterbury,Management and Commerce,Total,710
+COM.25,University of Canterbury,Society and Culture,Certificates 1,0
+COM.25,University of Canterbury,Society and Culture,Certificates 2,0
+COM.25,University of Canterbury,Society and Culture,Certificates 3,0
+COM.25,University of Canterbury,Society and Culture,Certificates 4,0
+COM.25,University of Canterbury,Society and Culture,Certificates & diplomas 5-7,55
+COM.25,University of Canterbury,Society and Culture,Bachelors degrees 7,1135
+COM.25,University of Canterbury,Society and Culture,Graduate certificates/ diplomas 7,40
+COM.25,University of Canterbury,Society and Culture,Honours & postgrad. cert/dips. 8,195
+COM.25,University of Canterbury,Society and Culture,Masters 9,245
+COM.25,University of Canterbury,Society and Culture,Doctorates 10,30
+COM.25,University of Canterbury,Society and Culture,Total,1680
+COM.25,University of Canterbury,Creative Arts,Certificates 1,0
+COM.25,University of Canterbury,Creative Arts,Certificates 2,0
+COM.25,University of Canterbury,Creative Arts,Certificates 3,0
+COM.25,University of Canterbury,Creative Arts,Certificates 4,0
+COM.25,University of Canterbury,Creative Arts,Certificates & diplomas 5-7,5
+COM.25,University of Canterbury,Creative Arts,Bachelors degrees 7,215
+COM.25,University of Canterbury,Creative Arts,Graduate certificates/ diplomas 7,5
+COM.25,University of Canterbury,Creative Arts,Honours & postgrad. cert/dips. 8,35
+COM.25,University of Canterbury,Creative Arts,Masters 9,35
+COM.25,University of Canterbury,Creative Arts,Doctorates 10,5
+COM.25,University of Canterbury,Creative Arts,Total,295
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Certificates 3,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Bachelors degrees 7,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,University of Canterbury,"Food, Hospitality and Personal Services",Total,0
+COM.25,University of Canterbury,Mixed Field Programmes,Certificates 1,0
+COM.25,University of Canterbury,Mixed Field Programmes,Certificates 2,0
+COM.25,University of Canterbury,Mixed Field Programmes,Certificates 3,0
+COM.25,University of Canterbury,Mixed Field Programmes,Certificates 4,205
+COM.25,University of Canterbury,Mixed Field Programmes,Certificates & diplomas 5-7,0
+COM.25,University of Canterbury,Mixed Field Programmes,Bachelors degrees 7,0
+COM.25,University of Canterbury,Mixed Field Programmes,Graduate certificates/ diplomas 7,0
+COM.25,University of Canterbury,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,0
+COM.25,University of Canterbury,Mixed Field Programmes,Masters 9,0
+COM.25,University of Canterbury,Mixed Field Programmes,Doctorates 10,0
+COM.25,University of Canterbury,Mixed Field Programmes,Total,205
+COM.25,University of Canterbury,Total,Certificates 1,0
+COM.25,University of Canterbury,Total,Certificates 2,0
+COM.25,University of Canterbury,Total,Certificates 3,0
+COM.25,University of Canterbury,Total,Certificates 4,205
+COM.25,University of Canterbury,Total,Certificates & diplomas 5-7,80
+COM.25,University of Canterbury,Total,Bachelors degrees 7,2470
+COM.25,University of Canterbury,Total,Graduate certificates/ diplomas 7,210
+COM.25,University of Canterbury,Total,Honours & postgrad. cert/dips. 8,1035
+COM.25,University of Canterbury,Total,Masters 9,1110
+COM.25,University of Canterbury,Total,Doctorates 10,170
+COM.25,University of Canterbury,Total,Total,5245
+COM.25,Lincoln University,Natural and Physical Sciences,Certificates 1,0
+COM.25,Lincoln University,Natural and Physical Sciences,Certificates 2,0
+COM.25,Lincoln University,Natural and Physical Sciences,Certificates 3,0
+COM.25,Lincoln University,Natural and Physical Sciences,Certificates 4,0
+COM.25,Lincoln University,Natural and Physical Sciences,Certificates & diplomas 5-7,20
+COM.25,Lincoln University,Natural and Physical Sciences,Bachelors degrees 7,45
+COM.25,Lincoln University,Natural and Physical Sciences,Graduate certificates/ diplomas 7,10
+COM.25,Lincoln University,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,35
+COM.25,Lincoln University,Natural and Physical Sciences,Masters 9,120
+COM.25,Lincoln University,Natural and Physical Sciences,Doctorates 10,10
+COM.25,Lincoln University,Natural and Physical Sciences,Total,235
+COM.25,Lincoln University,Information Technology,Certificates 1,0
+COM.25,Lincoln University,Information Technology,Certificates 2,0
+COM.25,Lincoln University,Information Technology,Certificates 3,0
+COM.25,Lincoln University,Information Technology,Certificates 4,0
+COM.25,Lincoln University,Information Technology,Certificates & diplomas 5-7,0
+COM.25,Lincoln University,Information Technology,Bachelors degrees 7,5
+COM.25,Lincoln University,Information Technology,Graduate certificates/ diplomas 7,5
+COM.25,Lincoln University,Information Technology,Honours & postgrad. cert/dips. 8,50
+COM.25,Lincoln University,Information Technology,Masters 9,310
+COM.25,Lincoln University,Information Technology,Doctorates 10,5
+COM.25,Lincoln University,Information Technology,Total,350
+COM.25,Lincoln University,Engineering and Related Technologies,Certificates 1,0
+COM.25,Lincoln University,Engineering and Related Technologies,Certificates 2,0
+COM.25,Lincoln University,Engineering and Related Technologies,Certificates 3,0
+COM.25,Lincoln University,Engineering and Related Technologies,Certificates 4,0
+COM.25,Lincoln University,Engineering and Related Technologies,Certificates & diplomas 5-7,0
+COM.25,Lincoln University,Engineering and Related Technologies,Bachelors degrees 7,5
+COM.25,Lincoln University,Engineering and Related Technologies,Graduate certificates/ diplomas 7,0
+COM.25,Lincoln University,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,0
+COM.25,Lincoln University,Engineering and Related Technologies,Masters 9,110
+COM.25,Lincoln University,Engineering and Related Technologies,Doctorates 10,5
+COM.25,Lincoln University,Engineering and Related Technologies,Total,120
+COM.25,Lincoln University,Architecture and Building,Certificates 1,0
+COM.25,Lincoln University,Architecture and Building,Certificates 2,0
+COM.25,Lincoln University,Architecture and Building,Certificates 3,0
+COM.25,Lincoln University,Architecture and Building,Certificates 4,0
+COM.25,Lincoln University,Architecture and Building,Certificates & diplomas 5-7,0
+COM.25,Lincoln University,Architecture and Building,Bachelors degrees 7,15
+COM.25,Lincoln University,Architecture and Building,Graduate certificates/ diplomas 7,0
+COM.25,Lincoln University,Architecture and Building,Honours & postgrad. cert/dips. 8,5
+COM.25,Lincoln University,Architecture and Building,Masters 9,5
+COM.25,Lincoln University,Architecture and Building,Doctorates 10,5
+COM.25,Lincoln University,Architecture and Building,Total,20
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Certificates 4,0
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,45
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,165
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,5
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,70
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Masters 9,75
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Doctorates 10,5
+COM.25,Lincoln University,"Agriculture, Environmental and Related Studies",Total,365
+COM.25,Lincoln University,Health,Certificates 1,0
+COM.25,Lincoln University,Health,Certificates 2,0
+COM.25,Lincoln University,Health,Certificates 3,0
+COM.25,Lincoln University,Health,Certificates 4,0
+COM.25,Lincoln University,Health,Certificates & diplomas 5-7,0
+COM.25,Lincoln University,Health,Bachelors degrees 7,0
+COM.25,Lincoln University,Health,Graduate certificates/ diplomas 7,0
+COM.25,Lincoln University,Health,Honours & postgrad. cert/dips. 8,0
+COM.25,Lincoln University,Health,Masters 9,0
+COM.25,Lincoln University,Health,Doctorates 10,0
+COM.25,Lincoln University,Health,Total,0
+COM.25,Lincoln University,Education,Certificates 1,0
+COM.25,Lincoln University,Education,Certificates 2,0
+COM.25,Lincoln University,Education,Certificates 3,0
+COM.25,Lincoln University,Education,Certificates 4,0
+COM.25,Lincoln University,Education,Certificates & diplomas 5-7,0
+COM.25,Lincoln University,Education,Bachelors degrees 7,0
+COM.25,Lincoln University,Education,Graduate certificates/ diplomas 7,0
+COM.25,Lincoln University,Education,Honours & postgrad. cert/dips. 8,0
+COM.25,Lincoln University,Education,Masters 9,0
+COM.25,Lincoln University,Education,Doctorates 10,0
+COM.25,Lincoln University,Education,Total,0
+COM.25,Lincoln University,Management and Commerce,Certificates 1,0
+COM.25,Lincoln University,Management and Commerce,Certificates 2,0
+COM.25,Lincoln University,Management and Commerce,Certificates 3,0
+COM.25,Lincoln University,Management and Commerce,Certificates 4,0
+COM.25,Lincoln University,Management and Commerce,Certificates & diplomas 5-7,95
+COM.25,Lincoln University,Management and Commerce,Bachelors degrees 7,145
+COM.25,Lincoln University,Management and Commerce,Graduate certificates/ diplomas 7,30
+COM.25,Lincoln University,Management and Commerce,Honours & postgrad. cert/dips. 8,120
+COM.25,Lincoln University,Management and Commerce,Masters 9,420
+COM.25,Lincoln University,Management and Commerce,Doctorates 10,15
+COM.25,Lincoln University,Management and Commerce,Total,810
+COM.25,Lincoln University,Society and Culture,Certificates 1,0
+COM.25,Lincoln University,Society and Culture,Certificates 2,0
+COM.25,Lincoln University,Society and Culture,Certificates 3,0
+COM.25,Lincoln University,Society and Culture,Certificates 4,0
+COM.25,Lincoln University,Society and Culture,Certificates & diplomas 5-7,20
+COM.25,Lincoln University,Society and Culture,Bachelors degrees 7,55
+COM.25,Lincoln University,Society and Culture,Graduate certificates/ diplomas 7,5
+COM.25,Lincoln University,Society and Culture,Honours & postgrad. cert/dips. 8,5
+COM.25,Lincoln University,Society and Culture,Masters 9,10
+COM.25,Lincoln University,Society and Culture,Doctorates 10,5
+COM.25,Lincoln University,Society and Culture,Total,100
+COM.25,Lincoln University,Creative Arts,Certificates 1,0
+COM.25,Lincoln University,Creative Arts,Certificates 2,0
+COM.25,Lincoln University,Creative Arts,Certificates 3,0
+COM.25,Lincoln University,Creative Arts,Certificates 4,0
+COM.25,Lincoln University,Creative Arts,Certificates & diplomas 5-7,0
+COM.25,Lincoln University,Creative Arts,Bachelors degrees 7,0
+COM.25,Lincoln University,Creative Arts,Graduate certificates/ diplomas 7,0
+COM.25,Lincoln University,Creative Arts,Honours & postgrad. cert/dips. 8,5
+COM.25,Lincoln University,Creative Arts,Masters 9,0
+COM.25,Lincoln University,Creative Arts,Doctorates 10,0
+COM.25,Lincoln University,Creative Arts,Total,5
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Certificates 3,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Bachelors degrees 7,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,Lincoln University,"Food, Hospitality and Personal Services",Total,0
+COM.25,Lincoln University,Mixed Field Programmes,Certificates 1,0
+COM.25,Lincoln University,Mixed Field Programmes,Certificates 2,0
+COM.25,Lincoln University,Mixed Field Programmes,Certificates 3,0
+COM.25,Lincoln University,Mixed Field Programmes,Certificates 4,15
+COM.25,Lincoln University,Mixed Field Programmes,Certificates & diplomas 5-7,0
+COM.25,Lincoln University,Mixed Field Programmes,Bachelors degrees 7,0
+COM.25,Lincoln University,Mixed Field Programmes,Graduate certificates/ diplomas 7,0
+COM.25,Lincoln University,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,5
+COM.25,Lincoln University,Mixed Field Programmes,Masters 9,0
+COM.25,Lincoln University,Mixed Field Programmes,Doctorates 10,0
+COM.25,Lincoln University,Mixed Field Programmes,Total,15
+COM.25,Lincoln University,Total,Certificates 1,0
+COM.25,Lincoln University,Total,Certificates 2,0
+COM.25,Lincoln University,Total,Certificates 3,0
+COM.25,Lincoln University,Total,Certificates 4,15
+COM.25,Lincoln University,Total,Certificates & diplomas 5-7,140
+COM.25,Lincoln University,Total,Bachelors degrees 7,370
+COM.25,Lincoln University,Total,Graduate certificates/ diplomas 7,40
+COM.25,Lincoln University,Total,Honours & postgrad. cert/dips. 8,270
+COM.25,Lincoln University,Total,Masters 9,845
+COM.25,Lincoln University,Total,Doctorates 10,35
+COM.25,Lincoln University,Total,Total,1690
+COM.25,University of Otago,Natural and Physical Sciences,Certificates 1,0
+COM.25,University of Otago,Natural and Physical Sciences,Certificates 2,0
+COM.25,University of Otago,Natural and Physical Sciences,Certificates 3,0
+COM.25,University of Otago,Natural and Physical Sciences,Certificates 4,140
+COM.25,University of Otago,Natural and Physical Sciences,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Natural and Physical Sciences,Bachelors degrees 7,885
+COM.25,University of Otago,Natural and Physical Sciences,Graduate certificates/ diplomas 7,10
+COM.25,University of Otago,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,245
+COM.25,University of Otago,Natural and Physical Sciences,Masters 9,120
+COM.25,University of Otago,Natural and Physical Sciences,Doctorates 10,90
+COM.25,University of Otago,Natural and Physical Sciences,Total,1475
+COM.25,University of Otago,Information Technology,Certificates 1,0
+COM.25,University of Otago,Information Technology,Certificates 2,0
+COM.25,University of Otago,Information Technology,Certificates 3,0
+COM.25,University of Otago,Information Technology,Certificates 4,5
+COM.25,University of Otago,Information Technology,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Information Technology,Bachelors degrees 7,75
+COM.25,University of Otago,Information Technology,Graduate certificates/ diplomas 7,5
+COM.25,University of Otago,Information Technology,Honours & postgrad. cert/dips. 8,10
+COM.25,University of Otago,Information Technology,Masters 9,35
+COM.25,University of Otago,Information Technology,Doctorates 10,10
+COM.25,University of Otago,Information Technology,Total,140
+COM.25,University of Otago,Engineering and Related Technologies,Certificates 1,0
+COM.25,University of Otago,Engineering and Related Technologies,Certificates 2,0
+COM.25,University of Otago,Engineering and Related Technologies,Certificates 3,0
+COM.25,University of Otago,Engineering and Related Technologies,Certificates 4,0
+COM.25,University of Otago,Engineering and Related Technologies,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Engineering and Related Technologies,Bachelors degrees 7,60
+COM.25,University of Otago,Engineering and Related Technologies,Graduate certificates/ diplomas 7,0
+COM.25,University of Otago,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,10
+COM.25,University of Otago,Engineering and Related Technologies,Masters 9,25
+COM.25,University of Otago,Engineering and Related Technologies,Doctorates 10,0
+COM.25,University of Otago,Engineering and Related Technologies,Total,95
+COM.25,University of Otago,Architecture and Building,Certificates 1,0
+COM.25,University of Otago,Architecture and Building,Certificates 2,0
+COM.25,University of Otago,Architecture and Building,Certificates 3,0
+COM.25,University of Otago,Architecture and Building,Certificates 4,0
+COM.25,University of Otago,Architecture and Building,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Architecture and Building,Bachelors degrees 7,0
+COM.25,University of Otago,Architecture and Building,Graduate certificates/ diplomas 7,0
+COM.25,University of Otago,Architecture and Building,Honours & postgrad. cert/dips. 8,0
+COM.25,University of Otago,Architecture and Building,Masters 9,0
+COM.25,University of Otago,Architecture and Building,Doctorates 10,0
+COM.25,University of Otago,Architecture and Building,Total,0
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Certificates 4,0
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,0
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,45
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,5
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,5
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Masters 9,20
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Doctorates 10,0
+COM.25,University of Otago,"Agriculture, Environmental and Related Studies",Total,70
+COM.25,University of Otago,Health,Certificates 1,0
+COM.25,University of Otago,Health,Certificates 2,0
+COM.25,University of Otago,Health,Certificates 3,0
+COM.25,University of Otago,Health,Certificates 4,0
+COM.25,University of Otago,Health,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Health,Bachelors degrees 7,945
+COM.25,University of Otago,Health,Graduate certificates/ diplomas 7,5
+COM.25,University of Otago,Health,Honours & postgrad. cert/dips. 8,825
+COM.25,University of Otago,Health,Masters 9,130
+COM.25,University of Otago,Health,Doctorates 10,65
+COM.25,University of Otago,Health,Total,1960
+COM.25,University of Otago,Education,Certificates 1,0
+COM.25,University of Otago,Education,Certificates 2,0
+COM.25,University of Otago,Education,Certificates 3,0
+COM.25,University of Otago,Education,Certificates 4,0
+COM.25,University of Otago,Education,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Education,Bachelors degrees 7,115
+COM.25,University of Otago,Education,Graduate certificates/ diplomas 7,0
+COM.25,University of Otago,Education,Honours & postgrad. cert/dips. 8,5
+COM.25,University of Otago,Education,Masters 9,115
+COM.25,University of Otago,Education,Doctorates 10,10
+COM.25,University of Otago,Education,Total,240
+COM.25,University of Otago,Management and Commerce,Certificates 1,0
+COM.25,University of Otago,Management and Commerce,Certificates 2,0
+COM.25,University of Otago,Management and Commerce,Certificates 3,0
+COM.25,University of Otago,Management and Commerce,Certificates 4,5
+COM.25,University of Otago,Management and Commerce,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Management and Commerce,Bachelors degrees 7,585
+COM.25,University of Otago,Management and Commerce,Graduate certificates/ diplomas 7,10
+COM.25,University of Otago,Management and Commerce,Honours & postgrad. cert/dips. 8,35
+COM.25,University of Otago,Management and Commerce,Masters 9,120
+COM.25,University of Otago,Management and Commerce,Doctorates 10,30
+COM.25,University of Otago,Management and Commerce,Total,790
+COM.25,University of Otago,Society and Culture,Certificates 1,0
+COM.25,University of Otago,Society and Culture,Certificates 2,0
+COM.25,University of Otago,Society and Culture,Certificates 3,0
+COM.25,University of Otago,Society and Culture,Certificates 4,20
+COM.25,University of Otago,Society and Culture,Certificates & diplomas 5-7,5
+COM.25,University of Otago,Society and Culture,Bachelors degrees 7,1235
+COM.25,University of Otago,Society and Culture,Graduate certificates/ diplomas 7,35
+COM.25,University of Otago,Society and Culture,Honours & postgrad. cert/dips. 8,200
+COM.25,University of Otago,Society and Culture,Masters 9,115
+COM.25,University of Otago,Society and Culture,Doctorates 10,55
+COM.25,University of Otago,Society and Culture,Total,1630
+COM.25,University of Otago,Creative Arts,Certificates 1,0
+COM.25,University of Otago,Creative Arts,Certificates 2,0
+COM.25,University of Otago,Creative Arts,Certificates 3,0
+COM.25,University of Otago,Creative Arts,Certificates 4,0
+COM.25,University of Otago,Creative Arts,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Creative Arts,Bachelors degrees 7,70
+COM.25,University of Otago,Creative Arts,Graduate certificates/ diplomas 7,5
+COM.25,University of Otago,Creative Arts,Honours & postgrad. cert/dips. 8,25
+COM.25,University of Otago,Creative Arts,Masters 9,15
+COM.25,University of Otago,Creative Arts,Doctorates 10,5
+COM.25,University of Otago,Creative Arts,Total,115
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Certificates 3,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Bachelors degrees 7,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,University of Otago,"Food, Hospitality and Personal Services",Total,0
+COM.25,University of Otago,Mixed Field Programmes,Certificates 1,0
+COM.25,University of Otago,Mixed Field Programmes,Certificates 2,0
+COM.25,University of Otago,Mixed Field Programmes,Certificates 3,0
+COM.25,University of Otago,Mixed Field Programmes,Certificates 4,0
+COM.25,University of Otago,Mixed Field Programmes,Certificates & diplomas 5-7,0
+COM.25,University of Otago,Mixed Field Programmes,Bachelors degrees 7,5
+COM.25,University of Otago,Mixed Field Programmes,Graduate certificates/ diplomas 7,10
+COM.25,University of Otago,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,0
+COM.25,University of Otago,Mixed Field Programmes,Masters 9,0
+COM.25,University of Otago,Mixed Field Programmes,Doctorates 10,5
+COM.25,University of Otago,Mixed Field Programmes,Total,15
+COM.25,University of Otago,Total,Certificates 1,0
+COM.25,University of Otago,Total,Certificates 2,0
+COM.25,University of Otago,Total,Certificates 3,0
+COM.25,University of Otago,Total,Certificates 4,155
+COM.25,University of Otago,Total,Certificates & diplomas 5-7,5
+COM.25,University of Otago,Total,Bachelors degrees 7,3420
+COM.25,University of Otago,Total,Graduate certificates/ diplomas 7,70
+COM.25,University of Otago,Total,Honours & postgrad. cert/dips. 8,1355
+COM.25,University of Otago,Total,Masters 9,675
+COM.25,University of Otago,Total,Doctorates 10,265
+COM.25,University of Otago,Total,Total,5870
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Certificates 1,0
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Certificates 2,0
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Certificates 3,0
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Certificates 4,130
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Certificates & diplomas 5-7,30
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Bachelors degrees 7,220
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Graduate certificates/ diplomas 7,20
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Honours & postgrad. cert/dips. 8,40
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Masters 9,155
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Doctorates 10,10
+COM.25,Auckland University of Technology,Natural and Physical Sciences,Total,605
+COM.25,Auckland University of Technology,Information Technology,Certificates 1,0
+COM.25,Auckland University of Technology,Information Technology,Certificates 2,0
+COM.25,Auckland University of Technology,Information Technology,Certificates 3,0
+COM.25,Auckland University of Technology,Information Technology,Certificates 4,35
+COM.25,Auckland University of Technology,Information Technology,Certificates & diplomas 5-7,35
+COM.25,Auckland University of Technology,Information Technology,Bachelors degrees 7,455
+COM.25,Auckland University of Technology,Information Technology,Graduate certificates/ diplomas 7,20
+COM.25,Auckland University of Technology,Information Technology,Honours & postgrad. cert/dips. 8,50
+COM.25,Auckland University of Technology,Information Technology,Masters 9,110
+COM.25,Auckland University of Technology,Information Technology,Doctorates 10,5
+COM.25,Auckland University of Technology,Information Technology,Total,710
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Certificates 1,0
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Certificates 2,0
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Certificates 3,0
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Certificates 4,0
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Certificates & diplomas 5-7,55
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Bachelors degrees 7,145
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Graduate certificates/ diplomas 7,0
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Honours & postgrad. cert/dips. 8,85
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Masters 9,565
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Doctorates 10,20
+COM.25,Auckland University of Technology,Engineering and Related Technologies,Total,875
+COM.25,Auckland University of Technology,Architecture and Building,Certificates 1,0
+COM.25,Auckland University of Technology,Architecture and Building,Certificates 2,0
+COM.25,Auckland University of Technology,Architecture and Building,Certificates 3,0
+COM.25,Auckland University of Technology,Architecture and Building,Certificates 4,0
+COM.25,Auckland University of Technology,Architecture and Building,Certificates & diplomas 5-7,0
+COM.25,Auckland University of Technology,Architecture and Building,Bachelors degrees 7,110
+COM.25,Auckland University of Technology,Architecture and Building,Graduate certificates/ diplomas 7,5
+COM.25,Auckland University of Technology,Architecture and Building,Honours & postgrad. cert/dips. 8,5
+COM.25,Auckland University of Technology,Architecture and Building,Masters 9,30
+COM.25,Auckland University of Technology,Architecture and Building,Doctorates 10,5
+COM.25,Auckland University of Technology,Architecture and Building,Total,140
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Certificates 1,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Certificates 2,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Certificates 3,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Certificates 4,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Certificates & diplomas 5-7,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Bachelors degrees 7,5
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Graduate certificates/ diplomas 7,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Honours & postgrad. cert/dips. 8,10
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Masters 9,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Doctorates 10,0
+COM.25,Auckland University of Technology,"Agriculture, Environmental and Related Studies",Total,15
+COM.25,Auckland University of Technology,Health,Certificates 1,0
+COM.25,Auckland University of Technology,Health,Certificates 2,0
+COM.25,Auckland University of Technology,Health,Certificates 3,0
+COM.25,Auckland University of Technology,Health,Certificates 4,25
+COM.25,Auckland University of Technology,Health,Certificates & diplomas 5-7,90
+COM.25,Auckland University of Technology,Health,Bachelors degrees 7,945
+COM.25,Auckland University of Technology,Health,Graduate certificates/ diplomas 7,100
+COM.25,Auckland University of Technology,Health,Honours & postgrad. cert/dips. 8,585
+COM.25,Auckland University of Technology,Health,Masters 9,130
+COM.25,Auckland University of Technology,Health,Doctorates 10,40
+COM.25,Auckland University of Technology,Health,Total,1915
+COM.25,Auckland University of Technology,Education,Certificates 1,0
+COM.25,Auckland University of Technology,Education,Certificates 2,0
+COM.25,Auckland University of Technology,Education,Certificates 3,0
+COM.25,Auckland University of Technology,Education,Certificates 4,0
+COM.25,Auckland University of Technology,Education,Certificates & diplomas 5-7,10
+COM.25,Auckland University of Technology,Education,Bachelors degrees 7,155
+COM.25,Auckland University of Technology,Education,Graduate certificates/ diplomas 7,85
+COM.25,Auckland University of Technology,Education,Honours & postgrad. cert/dips. 8,70
+COM.25,Auckland University of Technology,Education,Masters 9,185
+COM.25,Auckland University of Technology,Education,Doctorates 10,5
+COM.25,Auckland University of Technology,Education,Total,505
+COM.25,Auckland University of Technology,Management and Commerce,Certificates 1,0
+COM.25,Auckland University of Technology,Management and Commerce,Certificates 2,0
+COM.25,Auckland University of Technology,Management and Commerce,Certificates 3,0
+COM.25,Auckland University of Technology,Management and Commerce,Certificates 4,0
+COM.25,Auckland University of Technology,Management and Commerce,Certificates & diplomas 5-7,150
+COM.25,Auckland University of Technology,Management and Commerce,Bachelors degrees 7,795
+COM.25,Auckland University of Technology,Management and Commerce,Graduate certificates/ diplomas 7,20
+COM.25,Auckland University of Technology,Management and Commerce,Honours & postgrad. cert/dips. 8,65
+COM.25,Auckland University of Technology,Management and Commerce,Masters 9,450
+COM.25,Auckland University of Technology,Management and Commerce,Doctorates 10,30
+COM.25,Auckland University of Technology,Management and Commerce,Total,1510
+COM.25,Auckland University of Technology,Society and Culture,Certificates 1,0
+COM.25,Auckland University of Technology,Society and Culture,Certificates 2,0
+COM.25,Auckland University of Technology,Society and Culture,Certificates 3,0
+COM.25,Auckland University of Technology,Society and Culture,Certificates 4,55
+COM.25,Auckland University of Technology,Society and Culture,Certificates & diplomas 5-7,75
+COM.25,Auckland University of Technology,Society and Culture,Bachelors degrees 7,530
+COM.25,Auckland University of Technology,Society and Culture,Graduate certificates/ diplomas 7,70
+COM.25,Auckland University of Technology,Society and Culture,Honours & postgrad. cert/dips. 8,85
+COM.25,Auckland University of Technology,Society and Culture,Masters 9,40
+COM.25,Auckland University of Technology,Society and Culture,Doctorates 10,10
+COM.25,Auckland University of Technology,Society and Culture,Total,860
+COM.25,Auckland University of Technology,Creative Arts,Certificates 1,0
+COM.25,Auckland University of Technology,Creative Arts,Certificates 2,0
+COM.25,Auckland University of Technology,Creative Arts,Certificates 3,0
+COM.25,Auckland University of Technology,Creative Arts,Certificates 4,0
+COM.25,Auckland University of Technology,Creative Arts,Certificates & diplomas 5-7,65
+COM.25,Auckland University of Technology,Creative Arts,Bachelors degrees 7,545
+COM.25,Auckland University of Technology,Creative Arts,Graduate certificates/ diplomas 7,5
+COM.25,Auckland University of Technology,Creative Arts,Honours & postgrad. cert/dips. 8,20
+COM.25,Auckland University of Technology,Creative Arts,Masters 9,55
+COM.25,Auckland University of Technology,Creative Arts,Doctorates 10,15
+COM.25,Auckland University of Technology,Creative Arts,Total,705
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Certificates 1,0
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Certificates 2,0
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Certificates 3,5
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Certificates 4,0
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Certificates & diplomas 5-7,50
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Bachelors degrees 7,20
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Graduate certificates/ diplomas 7,0
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Honours & postgrad. cert/dips. 8,0
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Masters 9,0
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Doctorates 10,0
+COM.25,Auckland University of Technology,"Food, Hospitality and Personal Services",Total,75
+COM.25,Auckland University of Technology,Mixed Field Programmes,Certificates 1,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Certificates 2,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Certificates 3,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Certificates 4,5
+COM.25,Auckland University of Technology,Mixed Field Programmes,Certificates & diplomas 5-7,15
+COM.25,Auckland University of Technology,Mixed Field Programmes,Bachelors degrees 7,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Graduate certificates/ diplomas 7,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Honours & postgrad. cert/dips. 8,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Masters 9,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Doctorates 10,0
+COM.25,Auckland University of Technology,Mixed Field Programmes,Total,15
+COM.25,Auckland University of Technology,Total,Certificates 1,0
+COM.25,Auckland University of Technology,Total,Certificates 2,0
+COM.25,Auckland University of Technology,Total,Certificates 3,5
+COM.25,Auckland University of Technology,Total,Certificates 4,210
+COM.25,Auckland University of Technology,Total,Certificates & diplomas 5-7,540
+COM.25,Auckland University of Technology,Total,Bachelors degrees 7,3625
+COM.25,Auckland University of Technology,Total,Graduate certificates/ diplomas 7,320
+COM.25,Auckland University of Technology,Total,Honours & postgrad. cert/dips. 8,965
+COM.25,Auckland University of Technology,Total,Masters 9,1715
+COM.25,Auckland University of Technology,Total,Doctorates 10,135
+COM.25,Auckland University of Technology,Total,Total,7495

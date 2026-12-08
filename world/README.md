@@ -1,6 +1,6 @@
 # Design the world's #1 university
 
-Set your own weights on ten measures shared by 1,967 universities in the UK, the EU, the US, Canada and East Asia (Taiwan, South Korea, Hong Kong), see which comes top, and download a card of your #1 as a PNG.
+Set your own weights on ten measures shared by 2,017 universities in the UK, the EU, the US, Canada, Australia, New Zealand and East Asia (Taiwan, South Korea, Hong Kong), see which comes top, and download a card of your #1 as a PNG.
 
 **Live: [sthsci.github.io/cooked-whatif/world](https://sthsci.github.io/cooked-whatif/world/)** · part of [cooked-whatif](../README.md)
 
@@ -8,7 +8,7 @@ Set your own weights on ten measures shared by 1,967 universities in the UK, the
 
 ## How it works
 
-- **The pool.** Every university in the [UK](../universities/README.md) (149), [EU](../eu/README.md) (766), [US](../us/README.md) (698), [Canada](../canada/README.md) (71) and [East Asia](../east-asia/README.md) (283) editions. Each edition chose its universities in its own way. The page reads the editions from the data, so a new edition only needs a `data/universities.csv` and `data/sources/openalex.csv` in the shared layout (see `NEW_EDITIONS` in `scripts/build_world.py`).
+- **The pool.** Every university in the [UK](../universities/README.md) (149), [EU](../eu/README.md) (766), [US](../us/README.md) (698), [Canada](../canada/README.md) (71), [Australia & New Zealand](../anz/README.md) (50) and [East Asia](../east-asia/README.md) (283) editions. Each edition chose its universities in its own way. The page reads the editions from the data, so a new edition only needs a `data/universities.csv` and `data/sources/openalex.csv` in the shared layout (see `NEW_EDITIONS` in `scripts/build_world.py`).
 - **The measures.** Research volume (papers), highly cited papers, global profile (Wikipedia language editions), low AI exposure, hands-on work, age, gender balance, and the STEM, health and arts & humanities shares of graduates. Each is z-scored across the whole pool and capped at ±3.
 - **The score** is the weighted average of a university's standardised measures, with the user's weights (0 to 10 each). A missing value counts as average, and the card says so for any weighted measure.
 - **How solid is the #1?** Each weight is shaken at random by up to ±25%, 300 times; the page reports how often the same university stays top.
@@ -18,10 +18,10 @@ Set your own weights on ten measures shared by 1,967 universities in the UK, the
 
 `scripts/build_world.py`:
 
-- **Research.** Leiden Ranking Open Edition 2026 papers (full counting) and highly cited share wherever Leiden covers a university (1,040 of the 1,967). For the rest, OpenAlex works 2021–2024 are scaled to Leiden by the median ratio over universities both cover, and OpenAlex two-year mean citedness is calibrated to Leiden's highly cited share with a log-linear fit. The EU edition's own research figures (from ETER) are not used here, so all three editions are on the same footing.
+- **Research.** Leiden Ranking Open Edition 2026 papers (full counting) and highly cited share wherever Leiden covers a university (1,087 of the 2,017). For the rest, OpenAlex works 2021–2024 are scaled to Leiden by the median ratio over universities both cover, and OpenAlex two-year mean citedness is calibrated to Leiden's highly cited share with a log-linear fit. The EU edition's own research figures (from ETER) are not used here, so every edition is on the same footing.
 - **UK links.** The UK edition has no Wikidata, ROR or founding years, so `scripts/fetch_uk_wikidata.py` links its universities to Wikidata by UK Provider Reference Number (147 of 149).
 - **STEM** leaves out medicine and health in every edition (the UK edition's own STEM share counts them).
-- **Left out:** size and international students. The UK data used here (LEO) counts only UK-domiciled graduates, so neither would compare with the EU and US figures.
+- **Left out:** size and international students. The UK data used here (LEO) counts only UK-domiciled graduates, so neither would compare with the other editions' figures.
 
 ## Rebuilding
 

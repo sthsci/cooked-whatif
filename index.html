@@ -119,6 +119,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <div class="links"><a class="go" href="canada/">Open the map</a><a href="canada/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
+        <span class="kick" id="kANZ">Australia &amp; New Zealand · universities</span>
+        <h2>How exposed to AI are Australian and New Zealand universities?</h2>
+        <svg id="pvANZ" viewBox="0 0 420 220" role="img" aria-label="Preview: Australian and New Zealand universities by AI exposure and fame"></svg>
+        <p>The same map for Australia's and New Zealand's universities, from the Australian Department of Education's award completions and New Zealand's Ministry of Education and TEC: AI exposure from each university's graduates by field of study, fame, research and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+        <div class="links"><a class="go" href="anz/">Open the map</a><a href="anz/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+      <article class="ed">
         <span class="kick" id="kEA">East Asia · Taiwan, South Korea, Hong Kong</span>
         <h2>How exposed to AI are East Asian universities?</h2>
         <svg id="pvEA" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in Taiwan, South Korea and Hong Kong by AI exposure and fame"></svg>
@@ -144,14 +151,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <div class="links"><a class="go" href="universities/number-one.html">Make it #1</a></div>
       </article>
       <article class="ed">
-        <span class="kick">League-table workshop · 1,967 universities</span>
+        <span class="kick">League-table workshop · 2,017 universities</span>
         <h2>Design the world's #1 university</h2>
         <div class="mock" aria-hidden="true">
           <span class="mk">My world university ranking · for example</span>
           <b>#1 Harvard University</b>
-          <span>The Research Power &amp; Citation Impact Ranking: research volume 50%, highly cited papers 50%, of 1,967 universities in the UK, the EU, the US, Canada and East Asia.</span>
+          <span>The Research Power &amp; Citation Impact Ranking: research volume 50%, highly cited papers 50%, of 2,017 universities in the UK, the EU, the US, Canada, Australia, New Zealand and East Asia.</span>
         </div>
-        <p>Set your own weights on ten measures shared by every university in the UK, EU, US, Canada and East Asia editions (research, citations, global profile, AI exposure, hands-on work, age, gender balance and field mix), see which comes top, and download its card.</p>
+        <p>Set your own weights on ten measures shared by every university in the UK, EU, US, Canada, Australia &amp; New Zealand and East Asia editions (research, citations, global profile, AI exposure, hands-on work, age, gender balance and field mix), see which comes top, and download its card.</p>
         <div class="links"><a class="go" href="world/">Design your ranking</a></div>
       </article>
     </div>
@@ -197,10 +204,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <div class="cols">
       <p><b>Credits.</b> The university maps recreate the chart “你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb. The programme maps recreate “How cooked is your job?” by @Ananth7e. Everything here was rebuilt with Claude (Opus 5.5) as a test, and is not affiliated with or endorsed by either author or any university.</p>
       <p><b>AI exposure</b> uses Microsoft Research's AI applicability score: how much of a job's work people already do successfully with an AI chatbot. Its authors stress that it does not measure whether a job will be replaced, so these pages say “AI exposure”, not “cooked”. Programmes and subjects are linked to typical jobs by assumption; each page sets out how.</p>
-      <p><b>Data.</b> DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; ONS ASHE 2026; ETER, the European Tertiary Education Register (CC BY 4.0); Eurostat; IPEDS and the College Scorecard (US Department of Education); Statistics Canada (Statistics Canada Open Licence); Taiwan's Ministry of Education; South Korea's Ministry of Education and KEDI (data.go.kr); Hong Kong's University Grants Committee; CWTS Leiden Ranking (CC0); OpenAlex (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); university course listings; Wikipedia and Wikidata. Code and data: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p>
+      <p><b>Data.</b> DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; ONS ASHE 2026; ETER, the European Tertiary Education Register (CC BY 4.0); Eurostat; IPEDS and the College Scorecard (US Department of Education); Statistics Canada (Statistics Canada Open Licence); Australia's Department of Education and TEQSA; New Zealand's Ministry of Education (Education Counts) and Tertiary Education Commission; Taiwan's Ministry of Education; South Korea's Ministry of Education and KEDI (data.go.kr); Hong Kong's University Grants Committee; CWTS Leiden Ranking (CC0); OpenAlex (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); university course listings; Wikipedia and Wikidata. Code and data: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p>
     </div>
   </section>
-  <footer>Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's UGC, @lesliedqbb or @Ananth7e.</footer>
+  <footer>Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the TEC, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's UGC, @lesliedqbb or @Ananth7e.</footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="universities/data.js"></script>
@@ -216,6 +223,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <script src="eu/preview.js"></script>
 <script src="us/preview.js"></script>
 <script src="canada/preview.js"></script>
+<script src="anz/preview.js"></script>
 <script src="east-asia/preview.js"></script>
 <script>
 (function () {
@@ -262,6 +270,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const pts = ED_CA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       preview("#pvCA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
       document.querySelector("#kCA").textContent = `Canadian universities · ${ED_CA.n} · ten provinces`;
+    }
+    if (window.ED_ANZ) {
+      const rc = { NSW: "--ug", ACT: "--ug", VIC: "--pgt", TAS: "--pgt", QLD: "--pgr", NT: "--pgr", WA: "--mres", SA: "--mres", NZ: "--f-com" };
+      const pts = ED_ANZ.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
+      preview("#pvANZ", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
+      const nz = ED_ANZ.pts.filter(p => p[2] === "NZ").length;
+      document.querySelector("#kANZ").textContent = `Australia & New Zealand · ${ED_ANZ.n - nz} + ${nz} universities`;
     }
     if (window.ED_EA) {
       const rc = { TW: "--ug", KR: "--pgt", HK: "--pgr" };

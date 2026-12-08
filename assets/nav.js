@@ -39,7 +39,7 @@
     "number-one", "world",
   ];
   // pages that exist on the live site (a menu lists only these); a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "east-asia", "world", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
+  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "world", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
   const BY = Object.fromEntries(PAGES.map(([key, href, label]) => [key, { href, label }]));
 
   const CSS = `

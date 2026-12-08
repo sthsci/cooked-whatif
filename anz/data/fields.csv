@@ -1,0 +1,462 @@
+id,asced2,field,share,ai,physical
+PRV12002,09,Society and culture,0.385,0.2363,20.9
+PRV12002,08,Management and commerce,0.3338,0.2629,12.9
+PRV12002,01,Natural and physical sciences,0.1173,0.2306,27.5
+PRV12002,02,Information technology,0.0743,0.2838,5.5
+PRV12002,03,Engineering and related technologies,0.0345,0.2078,19.5
+PRV12002,06,Health,0.0246,0.1458,34.5
+PRV12002,05,"Agriculture, environmental and related studies",0.0165,0.1952,28.4
+PRV12002,10,Creative arts,0.014,0.2619,26.3
+PRV12003,09,Society and culture,0.2653,0.2363,20.9
+PRV12003,06,Health,0.1932,0.1458,34.5
+PRV12003,02,Information technology,0.1409,0.2838,5.5
+PRV12003,08,Management and commerce,0.1325,0.2629,12.9
+PRV12003,07,Education,0.1196,0.1825,34.9
+PRV12003,10,Creative arts,0.0677,0.2619,26.3
+PRV12003,04,Architecture and building,0.0443,0.2069,7.3
+PRV12003,03,Engineering and related technologies,0.0156,0.2078,19.5
+PRV12003,01,Natural and physical sciences,0.0137,0.2306,27.5
+PRV12003,05,"Agriculture, environmental and related studies",0.0072,0.1952,28.4
+PRV12008,06,Health,0.5045,0.1458,34.5
+PRV12008,07,Education,0.2729,0.1825,34.9
+PRV12008,09,Society and culture,0.1574,0.2363,20.9
+PRV12008,08,Management and commerce,0.0413,0.2629,12.9
+PRV12008,02,Information technology,0.0098,0.2838,5.5
+PRV12008,01,Natural and physical sciences,0.0082,0.2306,27.5
+PRV12008,10,Creative arts,0.0057,0.2619,26.3
+PRV12008,05,"Agriculture, environmental and related studies",0.0001,0.1952,28.4
+PRV12015,06,Health,0.4457,0.1458,34.5
+PRV12015,09,Society and culture,0.26,0.2363,20.9
+PRV12015,07,Education,0.1971,0.1825,34.9
+PRV12015,08,Management and commerce,0.0686,0.2629,12.9
+PRV12015,10,Creative arts,0.0286,0.2619,26.3
+PRV12018,06,Health,0.2812,0.1458,34.5
+PRV12018,09,Society and culture,0.2218,0.2363,20.9
+PRV12018,07,Education,0.1952,0.1825,34.9
+PRV12018,08,Management and commerce,0.1385,0.2629,12.9
+PRV12018,02,Information technology,0.0892,0.2838,5.5
+PRV12018,05,"Agriculture, environmental and related studies",0.0395,0.1952,28.4
+PRV12018,01,Natural and physical sciences,0.0256,0.2306,27.5
+PRV12018,03,Engineering and related technologies,0.0058,0.2078,19.5
+PRV12018,10,Creative arts,0.0031,0.2619,26.3
+PRV12032,09,Society and culture,0.2926,0.2363,20.9
+PRV12032,08,Management and commerce,0.2715,0.2629,12.9
+PRV12032,02,Information technology,0.1395,0.2838,5.5
+PRV12032,06,Health,0.0732,0.1458,34.5
+PRV12032,01,Natural and physical sciences,0.0622,0.2306,27.5
+PRV12032,07,Education,0.0557,0.1825,34.9
+PRV12032,10,Creative arts,0.0464,0.2619,26.3
+PRV12032,03,Engineering and related technologies,0.0373,0.2078,19.5
+PRV12032,05,"Agriculture, environmental and related studies",0.0169,0.1952,28.4
+PRV12032,04,Architecture and building,0.0049,0.2069,7.3
+PRV12043,07,Education,0.505,0.1825,34.9
+PRV12043,06,Health,0.1944,0.1458,34.5
+PRV12043,08,Management and commerce,0.1104,0.2629,12.9
+PRV12043,09,Society and culture,0.0978,0.2363,20.9
+PRV12043,02,Information technology,0.0404,0.2838,5.5
+PRV12043,01,Natural and physical sciences,0.0172,0.2306,27.5
+PRV12043,10,Creative arts,0.0145,0.2619,26.3
+PRV12043,03,Engineering and related technologies,0.013,0.2078,19.5
+PRV12043,05,"Agriculture, environmental and related studies",0.0072,0.1952,28.4
+PRV12054,09,Society and culture,0.3245,0.2363,20.9
+PRV12054,07,Education,0.2289,0.1825,34.9
+PRV12054,06,Health,0.1183,0.1458,34.5
+PRV12054,08,Management and commerce,0.1075,0.2629,12.9
+PRV12054,01,Natural and physical sciences,0.0789,0.2306,27.5
+PRV12054,05,"Agriculture, environmental and related studies",0.0748,0.1952,28.4
+PRV12054,02,Information technology,0.0373,0.2838,5.5
+PRV12054,04,Architecture and building,0.0214,0.2069,7.3
+PRV12054,10,Creative arts,0.0084,0.2619,26.3
+PRV12055,08,Management and commerce,0.3529,0.2629,12.9
+PRV12055,09,Society and culture,0.1435,0.2363,20.9
+PRV12055,02,Information technology,0.1338,0.2838,5.5
+PRV12055,03,Engineering and related technologies,0.1249,0.2078,19.5
+PRV12055,10,Creative arts,0.0678,0.2619,26.3
+PRV12055,01,Natural and physical sciences,0.06,0.2306,27.5
+PRV12055,06,Health,0.0485,0.1458,34.5
+PRV12055,04,Architecture and building,0.0365,0.2069,7.3
+PRV12055,07,Education,0.029,0.1825,34.9
+PRV12055,05,"Agriculture, environmental and related studies",0.003,0.1952,28.4
+PRV12056,06,Health,0.3591,0.1458,34.5
+PRV12056,08,Management and commerce,0.1828,0.2629,12.9
+PRV12056,07,Education,0.1181,0.1825,34.9
+PRV12056,09,Society and culture,0.1178,0.2363,20.9
+PRV12056,03,Engineering and related technologies,0.0474,0.2078,19.5
+PRV12056,10,Creative arts,0.0449,0.2619,26.3
+PRV12056,01,Natural and physical sciences,0.0434,0.2306,27.5
+PRV12056,02,Information technology,0.0375,0.2838,5.5
+PRV12056,04,Architecture and building,0.0321,0.2069,7.3
+PRV12056,05,"Agriculture, environmental and related studies",0.0168,0.1952,28.4
+PRV12057,08,Management and commerce,0.2513,0.2629,12.9
+PRV12057,09,Society and culture,0.2281,0.2363,20.9
+PRV12057,06,Health,0.1356,0.1458,34.5
+PRV12057,01,Natural and physical sciences,0.1023,0.2306,27.5
+PRV12057,02,Information technology,0.0757,0.2838,5.5
+PRV12057,03,Engineering and related technologies,0.0648,0.2078,19.5
+PRV12057,04,Architecture and building,0.0467,0.2069,7.3
+PRV12057,10,Creative arts,0.0455,0.2619,26.3
+PRV12057,07,Education,0.0411,0.1825,34.9
+PRV12057,05,"Agriculture, environmental and related studies",0.0088,0.1952,28.4
+PRV12060,08,Management and commerce,0.2817,0.2629,12.9
+PRV12060,06,Health,0.1523,0.1458,34.5
+PRV12060,02,Information technology,0.1116,0.2838,5.5
+PRV12060,09,Society and culture,0.1008,0.2363,20.9
+PRV12060,10,Creative arts,0.0949,0.2619,26.3
+PRV12060,01,Natural and physical sciences,0.0939,0.2306,27.5
+PRV12060,03,Engineering and related technologies,0.0882,0.2078,19.5
+PRV12060,04,Architecture and building,0.0579,0.2069,7.3
+PRV12060,07,Education,0.0188,0.1825,34.9
+PRV12061,06,Health,0.2676,0.1458,34.5
+PRV12061,09,Society and culture,0.2172,0.2363,20.9
+PRV12061,08,Management and commerce,0.2146,0.2629,12.9
+PRV12061,07,Education,0.0777,0.1825,34.9
+PRV12061,01,Natural and physical sciences,0.0627,0.2306,27.5
+PRV12061,04,Architecture and building,0.0524,0.2069,7.3
+PRV12061,10,Creative arts,0.0404,0.2619,26.3
+PRV12061,03,Engineering and related technologies,0.036,0.2078,19.5
+PRV12061,02,Information technology,0.0307,0.2838,5.5
+PRV12061,05,"Agriculture, environmental and related studies",0.0008,0.1952,28.4
+PRV12062,08,Management and commerce,0.2239,0.2629,12.9
+PRV12062,02,Information technology,0.2195,0.2838,5.5
+PRV12062,06,Health,0.1628,0.1458,34.5
+PRV12062,09,Society and culture,0.1163,0.2363,20.9
+PRV12062,07,Education,0.1044,0.1825,34.9
+PRV12062,03,Engineering and related technologies,0.0828,0.2078,19.5
+PRV12062,01,Natural and physical sciences,0.043,0.2306,27.5
+PRV12062,10,Creative arts,0.0427,0.2619,26.3
+PRV12062,05,"Agriculture, environmental and related studies",0.0047,0.1952,28.4
+PRV12069,06,Health,0.3494,0.1458,34.5
+PRV12069,02,Information technology,0.1766,0.2838,5.5
+PRV12069,09,Society and culture,0.1485,0.2363,20.9
+PRV12069,08,Management and commerce,0.112,0.2629,12.9
+PRV12069,07,Education,0.1099,0.1825,34.9
+PRV12069,03,Engineering and related technologies,0.0557,0.2078,19.5
+PRV12069,05,"Agriculture, environmental and related studies",0.0256,0.1952,28.4
+PRV12069,01,Natural and physical sciences,0.0215,0.2306,27.5
+PRV12069,10,Creative arts,0.0008,0.2619,26.3
+PRV12072,06,Health,0.3184,0.1458,34.5
+PRV12072,09,Society and culture,0.2952,0.2363,20.9
+PRV12072,08,Management and commerce,0.2086,0.2629,12.9
+PRV12072,04,Architecture and building,0.1028,0.2069,7.3
+PRV12072,01,Natural and physical sciences,0.0405,0.2306,27.5
+PRV12072,10,Creative arts,0.0314,0.2619,26.3
+PRV12072,07,Education,0.0029,0.1825,34.9
+PRV12073,06,Health,0.3892,0.1458,34.5
+PRV12073,08,Management and commerce,0.1728,0.2629,12.9
+PRV12073,07,Education,0.137,0.1825,34.9
+PRV12073,02,Information technology,0.0946,0.2838,5.5
+PRV12073,09,Society and culture,0.0866,0.2363,20.9
+PRV12073,03,Engineering and related technologies,0.0542,0.2078,19.5
+PRV12073,04,Architecture and building,0.0342,0.2069,7.3
+PRV12073,01,Natural and physical sciences,0.0169,0.2306,27.5
+PRV12073,10,Creative arts,0.0097,0.2619,26.3
+PRV12073,05,"Agriculture, environmental and related studies",0.0047,0.1952,28.4
+PRV12076,06,Health,0.2492,0.1458,34.5
+PRV12076,09,Society and culture,0.197,0.2363,20.9
+PRV12076,08,Management and commerce,0.1938,0.2629,12.9
+PRV12076,07,Education,0.1082,0.1825,34.9
+PRV12076,10,Creative arts,0.0833,0.2619,26.3
+PRV12076,01,Natural and physical sciences,0.0539,0.2306,27.5
+PRV12076,02,Information technology,0.0511,0.2838,5.5
+PRV12076,03,Engineering and related technologies,0.0374,0.2078,19.5
+PRV12076,05,"Agriculture, environmental and related studies",0.0142,0.1952,28.4
+PRV12076,04,Architecture and building,0.0119,0.2069,7.3
+PRV12077,06,Health,0.3108,0.1458,34.5
+PRV12077,08,Management and commerce,0.2679,0.2629,12.9
+PRV12077,09,Society and culture,0.165,0.2363,20.9
+PRV12077,01,Natural and physical sciences,0.0957,0.2306,27.5
+PRV12077,07,Education,0.0793,0.1825,34.9
+PRV12077,02,Information technology,0.0534,0.2838,5.5
+PRV12077,03,Engineering and related technologies,0.0177,0.2078,19.5
+PRV12077,05,"Agriculture, environmental and related studies",0.0089,0.1952,28.4
+PRV12077,04,Architecture and building,0.0012,0.2069,7.3
+PRV12079,08,Management and commerce,0.2032,0.2629,12.9
+PRV12079,06,Health,0.1706,0.1458,34.5
+PRV12079,09,Society and culture,0.1337,0.2363,20.9
+PRV12079,02,Information technology,0.1332,0.2838,5.5
+PRV12079,07,Education,0.1252,0.1825,34.9
+PRV12079,10,Creative arts,0.1048,0.2619,26.3
+PRV12079,03,Engineering and related technologies,0.0601,0.2078,19.5
+PRV12079,01,Natural and physical sciences,0.0442,0.2306,27.5
+PRV12079,04,Architecture and building,0.025,0.2069,7.3
+PRV12080,08,Management and commerce,0.2877,0.2629,12.9
+PRV12080,09,Society and culture,0.1668,0.2363,20.9
+PRV12080,06,Health,0.1654,0.1458,34.5
+PRV12080,01,Natural and physical sciences,0.1226,0.2306,27.5
+PRV12080,03,Engineering and related technologies,0.0807,0.2078,19.5
+PRV12080,02,Information technology,0.0616,0.2838,5.5
+PRV12080,10,Creative arts,0.0402,0.2619,26.3
+PRV12080,07,Education,0.0307,0.1825,34.9
+PRV12080,05,"Agriculture, environmental and related studies",0.0285,0.1952,28.4
+PRV12080,04,Architecture and building,0.0158,0.2069,7.3
+PRV12081,06,Health,0.2266,0.1458,34.5
+PRV12081,07,Education,0.1986,0.1825,34.9
+PRV12081,09,Society and culture,0.1734,0.2363,20.9
+PRV12081,03,Engineering and related technologies,0.1276,0.2078,19.5
+PRV12081,02,Information technology,0.087,0.2838,5.5
+PRV12081,08,Management and commerce,0.0849,0.2629,12.9
+PRV12081,01,Natural and physical sciences,0.078,0.2306,27.5
+PRV12081,10,Creative arts,0.019,0.2619,26.3
+PRV12081,05,"Agriculture, environmental and related studies",0.0038,0.1952,28.4
+PRV12081,04,Architecture and building,0.001,0.2069,7.3
+PRV12082,06,Health,0.4088,0.1458,34.5
+PRV12082,09,Society and culture,0.1753,0.2363,20.9
+PRV12082,08,Management and commerce,0.1054,0.2629,12.9
+PRV12082,07,Education,0.0913,0.1825,34.9
+PRV12082,01,Natural and physical sciences,0.0782,0.2306,27.5
+PRV12082,10,Creative arts,0.0443,0.2619,26.3
+PRV12082,02,Information technology,0.0431,0.2838,5.5
+PRV12082,05,"Agriculture, environmental and related studies",0.0304,0.1952,28.4
+PRV12082,03,Engineering and related technologies,0.0224,0.2078,19.5
+PRV12082,04,Architecture and building,0.0007,0.2069,7.3
+PRV12097,06,Health,0.3375,0.1458,34.5
+PRV12097,09,Society and culture,0.284,0.2363,20.9
+PRV12097,07,Education,0.1063,0.1825,34.9
+PRV12097,08,Management and commerce,0.0931,0.2629,12.9
+PRV12097,01,Natural and physical sciences,0.0585,0.2306,27.5
+PRV12097,02,Information technology,0.043,0.2838,5.5
+PRV12097,10,Creative arts,0.0412,0.2619,26.3
+PRV12097,03,Engineering and related technologies,0.0301,0.2078,19.5
+PRV12097,05,"Agriculture, environmental and related studies",0.0063,0.1952,28.4
+PRV12105,06,Health,0.2073,0.1458,34.5
+PRV12105,09,Society and culture,0.2031,0.2363,20.9
+PRV12105,08,Management and commerce,0.1766,0.2629,12.9
+PRV12105,02,Information technology,0.1177,0.2838,5.5
+PRV12105,03,Engineering and related technologies,0.1035,0.2078,19.5
+PRV12105,01,Natural and physical sciences,0.0871,0.2306,27.5
+PRV12105,10,Creative arts,0.0386,0.2619,26.3
+PRV12105,05,"Agriculture, environmental and related studies",0.0235,0.1952,28.4
+PRV12105,07,Education,0.0229,0.1825,34.9
+PRV12105,04,Architecture and building,0.0197,0.2069,7.3
+PRV12107,06,Health,0.2982,0.1458,34.5
+PRV12107,08,Management and commerce,0.2022,0.2629,12.9
+PRV12107,07,Education,0.116,0.1825,34.9
+PRV12107,09,Society and culture,0.1144,0.2363,20.9
+PRV12107,02,Information technology,0.0785,0.2838,5.5
+PRV12107,04,Architecture and building,0.0668,0.2069,7.3
+PRV12107,10,Creative arts,0.0545,0.2619,26.3
+PRV12107,03,Engineering and related technologies,0.0458,0.2078,19.5
+PRV12107,01,Natural and physical sciences,0.0199,0.2306,27.5
+PRV12107,05,"Agriculture, environmental and related studies",0.0037,0.1952,28.4
+PRV12110,06,Health,0.5899,0.1458,34.5
+PRV12110,09,Society and culture,0.0932,0.2363,20.9
+PRV12110,08,Management and commerce,0.082,0.2629,12.9
+PRV12110,07,Education,0.0709,0.1825,34.9
+PRV12110,01,Natural and physical sciences,0.0486,0.2306,27.5
+PRV12110,02,Information technology,0.0467,0.2838,5.5
+PRV12110,03,Engineering and related technologies,0.0312,0.2078,19.5
+PRV12110,05,"Agriculture, environmental and related studies",0.0145,0.1952,28.4
+PRV12110,10,Creative arts,0.0135,0.2619,26.3
+PRV12110,04,Architecture and building,0.0094,0.2069,7.3
+PRV12124,06,Health,0.2174,0.1458,34.5
+PRV12124,09,Society and culture,0.21,0.2363,20.9
+PRV12124,08,Management and commerce,0.1619,0.2629,12.9
+PRV12124,02,Information technology,0.1614,0.2838,5.5
+PRV12124,07,Education,0.1078,0.1825,34.9
+PRV12124,01,Natural and physical sciences,0.0373,0.2306,27.5
+PRV12124,04,Architecture and building,0.0316,0.2069,7.3
+PRV12124,10,Creative arts,0.0311,0.2619,26.3
+PRV12124,03,Engineering and related technologies,0.0247,0.2078,19.5
+PRV12124,05,"Agriculture, environmental and related studies",0.0168,0.1952,28.4
+PRV12132,06,Health,0.3939,0.1458,34.5
+PRV12132,09,Society and culture,0.1389,0.2363,20.9
+PRV12132,08,Management and commerce,0.1301,0.2629,12.9
+PRV12132,01,Natural and physical sciences,0.1019,0.2306,27.5
+PRV12132,07,Education,0.1012,0.1825,34.9
+PRV12132,02,Information technology,0.1003,0.2838,5.5
+PRV12132,03,Engineering and related technologies,0.0233,0.2078,19.5
+PRV12132,10,Creative arts,0.0056,0.2619,26.3
+PRV12132,05,"Agriculture, environmental and related studies",0.0035,0.1952,28.4
+PRV12132,04,Architecture and building,0.0013,0.2069,7.3
+PRV12135,09,Society and culture,1.0,0.2675,16.4
+PRV12140,08,Management and commerce,0.274,0.2629,12.9
+PRV12140,06,Health,0.1771,0.1458,34.5
+PRV12140,09,Society and culture,0.1646,0.2363,20.9
+PRV12140,02,Information technology,0.1134,0.2838,5.5
+PRV12140,01,Natural and physical sciences,0.0978,0.2306,27.5
+PRV12140,03,Engineering and related technologies,0.059,0.2078,19.5
+PRV12140,10,Creative arts,0.0528,0.2619,26.3
+PRV12140,07,Education,0.0498,0.1825,34.9
+PRV12140,04,Architecture and building,0.008,0.2069,7.3
+PRV12140,05,"Agriculture, environmental and related studies",0.0035,0.1952,28.4
+PRV12145,08,Management and commerce,0.385,0.2629,12.9
+PRV12145,10,Creative arts,0.1463,0.2619,26.3
+PRV12145,03,Engineering and related technologies,0.107,0.2078,19.5
+PRV12145,02,Information technology,0.1013,0.2838,5.5
+PRV12145,09,Society and culture,0.0722,0.2363,20.9
+PRV12145,01,Natural and physical sciences,0.0542,0.2306,27.5
+PRV12145,04,Architecture and building,0.0523,0.2069,7.3
+PRV12145,06,Health,0.0424,0.1458,34.5
+PRV12145,07,Education,0.0363,0.1825,34.9
+PRV12145,05,"Agriculture, environmental and related studies",0.0029,0.1952,28.4
+PRV12148,08,Management and commerce,0.2036,0.2629,12.9
+PRV12148,07,Education,0.2025,0.1825,34.9
+PRV12148,02,Information technology,0.1739,0.2838,5.5
+PRV12148,09,Society and culture,0.1234,0.2363,20.9
+PRV12148,10,Creative arts,0.1112,0.2619,26.3
+PRV12148,03,Engineering and related technologies,0.0875,0.2078,19.5
+PRV12148,06,Health,0.0543,0.1458,34.5
+PRV12148,01,Natural and physical sciences,0.0228,0.2306,27.5
+PRV12148,04,Architecture and building,0.0205,0.2069,7.3
+PRV12148,05,"Agriculture, environmental and related studies",0.0003,0.1952,28.4
+PRV12150,08,Management and commerce,0.2315,0.2629,12.9
+PRV12150,09,Society and culture,0.1956,0.2363,20.9
+PRV12150,01,Natural and physical sciences,0.1855,0.2306,27.5
+PRV12150,06,Health,0.1075,0.1458,34.5
+PRV12150,07,Education,0.0805,0.1825,34.9
+PRV12150,10,Creative arts,0.0606,0.2619,26.3
+PRV12150,04,Architecture and building,0.0476,0.2069,7.3
+PRV12150,02,Information technology,0.0416,0.2838,5.5
+PRV12150,03,Engineering and related technologies,0.0313,0.2078,19.5
+PRV12150,05,"Agriculture, environmental and related studies",0.0182,0.1952,28.4
+PRV12151,06,Health,0.3895,0.1458,34.5
+PRV12151,09,Society and culture,0.172,0.2363,20.9
+PRV12151,02,Information technology,0.1526,0.2838,5.5
+PRV12151,07,Education,0.1088,0.1825,34.9
+PRV12151,03,Engineering and related technologies,0.0674,0.2078,19.5
+PRV12151,01,Natural and physical sciences,0.0645,0.2306,27.5
+PRV12151,08,Management and commerce,0.0354,0.2629,12.9
+PRV12151,10,Creative arts,0.0099,0.2619,26.3
+PRV12152,07,Education,0.4517,0.1825,34.9
+PRV12152,08,Management and commerce,0.1763,0.2629,12.9
+PRV12152,06,Health,0.1583,0.1458,34.5
+PRV12152,09,Society and culture,0.0913,0.2363,20.9
+PRV12152,02,Information technology,0.0786,0.2838,5.5
+PRV12152,04,Architecture and building,0.0202,0.2069,7.3
+PRV12152,01,Natural and physical sciences,0.0086,0.2306,27.5
+PRV12152,03,Engineering and related technologies,0.0054,0.2078,19.5
+PRV12152,10,Creative arts,0.0048,0.2619,26.3
+PRV12152,05,"Agriculture, environmental and related studies",0.0047,0.1952,28.4
+PRV12158,08,Management and commerce,0.3292,0.2629,12.9
+PRV12158,06,Health,0.2004,0.1458,34.5
+PRV12158,09,Society and culture,0.1085,0.2363,20.9
+PRV12158,03,Engineering and related technologies,0.0948,0.2078,19.5
+PRV12158,07,Education,0.077,0.1825,34.9
+PRV12158,01,Natural and physical sciences,0.0677,0.2306,27.5
+PRV12158,02,Information technology,0.0487,0.2838,5.5
+PRV12158,10,Creative arts,0.0383,0.2619,26.3
+PRV12158,04,Architecture and building,0.0304,0.2069,7.3
+PRV12158,05,"Agriculture, environmental and related studies",0.0049,0.1952,28.4
+PRV12160,06,Health,0.2474,0.1458,34.5
+PRV12160,08,Management and commerce,0.1958,0.2629,12.9
+PRV12160,07,Education,0.1852,0.1825,34.9
+PRV12160,09,Society and culture,0.1385,0.2363,20.9
+PRV12160,02,Information technology,0.0983,0.2838,5.5
+PRV12160,03,Engineering and related technologies,0.0559,0.2078,19.5
+PRV12160,10,Creative arts,0.0359,0.2619,26.3
+PRV12160,01,Natural and physical sciences,0.0305,0.2306,27.5
+PRV12160,05,"Agriculture, environmental and related studies",0.0125,0.1952,28.4
+PRV12163,08,Management and commerce,0.3373,0.2629,12.9
+PRV12163,09,Society and culture,0.2798,0.2363,20.9
+PRV12163,02,Information technology,0.1172,0.2838,5.5
+PRV12163,06,Health,0.0897,0.1458,34.5
+PRV12163,07,Education,0.0452,0.1825,34.9
+PRV12163,01,Natural and physical sciences,0.0368,0.2306,27.5
+PRV12163,10,Creative arts,0.0333,0.2619,26.3
+PRV12163,05,"Agriculture, environmental and related studies",0.031,0.1952,28.4
+PRV12163,03,Engineering and related technologies,0.0298,0.2078,19.5
+PRV12169,08,Management and commerce,0.2785,0.2629,12.9
+PRV12169,01,Natural and physical sciences,0.2334,0.2306,27.5
+PRV12169,09,Society and culture,0.1976,0.2363,20.9
+PRV12169,06,Health,0.0861,0.1458,34.5
+PRV12169,03,Engineering and related technologies,0.078,0.2078,19.5
+PRV12169,02,Information technology,0.05,0.2838,5.5
+PRV12169,04,Architecture and building,0.03,0.2069,7.3
+PRV12169,05,"Agriculture, environmental and related studies",0.0222,0.1952,28.4
+PRV12169,10,Creative arts,0.0137,0.2619,26.3
+PRV12169,07,Education,0.0105,0.1825,34.9
+PRV12170,06,Health,0.4951,0.1458,34.5
+PRV12170,07,Education,0.2552,0.1825,34.9
+PRV12170,09,Society and culture,0.178,0.2363,20.9
+PRV12170,08,Management and commerce,0.0521,0.2629,12.9
+PRV12170,01,Natural and physical sciences,0.0153,0.2306,27.5
+PRV12170,04,Architecture and building,0.0036,0.2069,7.3
+PRV12170,10,Creative arts,0.0007,0.2619,26.3
+PRV12209,08,Management and commerce,0.3516,0.2629,12.9
+PRV12209,02,Information technology,0.242,0.2838,5.5
+PRV12209,06,Health,0.1757,0.1458,34.5
+PRV12209,09,Society and culture,0.1234,0.2363,20.9
+PRV12209,10,Creative arts,0.0549,0.2619,26.3
+PRV12209,07,Education,0.0291,0.1825,34.9
+PRV12209,04,Architecture and building,0.0214,0.2069,7.3
+PRV12209,03,Engineering and related technologies,0.002,0.2078,19.5
+NZ-Q492467,09,Society and culture,0.2095,0.241,20.2
+NZ-Q492467,08,Management and commerce,0.1848,0.2635,12.7
+NZ-Q492467,06,Health,0.1744,0.1407,33.5
+NZ-Q492467,01,Natural and physical sciences,0.1219,0.2341,25.5
+NZ-Q492467,03,Engineering and related technologies,0.088,0.2122,19.9
+NZ-Q492467,07,Education,0.0777,0.1825,34.9
+NZ-Q492467,02,Information technology,0.0673,0.2812,4.9
+NZ-Q492467,10,Creative arts,0.0478,0.2454,29.8
+NZ-Q492467,04,Architecture and building,0.0183,0.2105,6.6
+NZ-Q492467,05,"Agriculture, environmental and related studies",0.0104,0.1985,23.2
+NZ-Q758659,06,Health,0.252,0.1276,40.3
+NZ-Q758659,08,Management and commerce,0.1904,0.2609,13.2
+NZ-Q758659,03,Engineering and related technologies,0.1138,0.2157,18.1
+NZ-Q758659,09,Society and culture,0.1038,0.2222,25.2
+NZ-Q758659,02,Information technology,0.0909,0.2815,4.9
+NZ-Q758659,10,Creative arts,0.0895,0.2692,24.4
+NZ-Q758659,07,Education,0.0709,0.1825,34.9
+NZ-Q758659,01,Natural and physical sciences,0.0623,0.2226,30.7
+NZ-Q758659,04,Architecture and building,0.0215,0.2105,6.6
+NZ-Q758659,11,"Food, hospitality and personal services",0.0029,0.2082,28.9
+NZ-Q758659,05,"Agriculture, environmental and related studies",0.0021,0.1985,23.2
+NZ-Q606140,08,Management and commerce,0.2503,0.2643,12.6
+NZ-Q606140,09,Society and culture,0.247,0.2305,22.5
+NZ-Q606140,07,Education,0.1727,0.1825,34.9
+NZ-Q606140,06,Health,0.0885,0.1222,40.1
+NZ-Q606140,02,Information technology,0.0787,0.2812,4.9
+NZ-Q606140,10,Creative arts,0.0525,0.2197,35.0
+NZ-Q606140,01,Natural and physical sciences,0.047,0.2257,27.3
+NZ-Q606140,03,Engineering and related technologies,0.047,0.2176,19.7
+NZ-Q606140,04,Architecture and building,0.012,0.2105,6.6
+NZ-Q606140,05,"Agriculture, environmental and related studies",0.0044,0.1662,46.2
+NZ-Q1134606,08,Management and commerce,0.2234,0.263,12.4
+NZ-Q1134606,09,Society and culture,0.2095,0.2455,21.7
+NZ-Q1134606,07,Education,0.1084,0.1825,34.9
+NZ-Q1134606,06,Health,0.1077,0.1413,40.0
+NZ-Q1134606,10,Creative arts,0.0974,0.2731,23.9
+NZ-Q1134606,03,Engineering and related technologies,0.0733,0.2072,23.0
+NZ-Q1134606,01,Natural and physical sciences,0.0681,0.2228,30.2
+NZ-Q1134606,02,Information technology,0.0432,0.2854,6.0
+NZ-Q1134606,04,Architecture and building,0.0366,0.2064,7.4
+NZ-Q1134606,05,"Agriculture, environmental and related studies",0.0322,0.1929,32.1
+NZ-Q1150437,09,Society and culture,0.3556,0.2565,20.2
+NZ-Q1150437,08,Management and commerce,0.1422,0.2666,13.1
+NZ-Q1150437,10,Creative arts,0.1154,0.2544,27.8
+NZ-Q1150437,01,Natural and physical sciences,0.1119,0.2312,25.5
+NZ-Q1150437,07,Education,0.0833,0.1825,34.9
+NZ-Q1150437,02,Information technology,0.059,0.2849,5.8
+NZ-Q1150437,04,Architecture and building,0.0564,0.2096,6.8
+NZ-Q1150437,06,Health,0.0442,0.1323,29.8
+NZ-Q1150437,03,Engineering and related technologies,0.0191,0.1791,24.2
+NZ-Q1150437,05,"Agriculture, environmental and related studies",0.013,0.1985,23.2
+NZ-Q432475,09,Society and culture,0.2899,0.2429,19.6
+NZ-Q432475,07,Education,0.1427,0.1825,34.9
+NZ-Q432475,03,Engineering and related technologies,0.132,0.2107,17.7
+NZ-Q432475,01,Natural and physical sciences,0.1266,0.2373,20.6
+NZ-Q432475,08,Management and commerce,0.1257,0.2708,12.5
+NZ-Q432475,02,Information technology,0.0673,0.2858,6.1
+NZ-Q432475,10,Creative arts,0.0521,0.2661,25.2
+NZ-Q432475,06,Health,0.0431,0.1721,31.4
+NZ-Q432475,05,"Agriculture, environmental and related studies",0.0162,0.1453,31.9
+NZ-Q432475,04,Architecture and building,0.0045,0.2069,7.3
+NZ-Q1048626,08,Management and commerce,0.3896,0.2691,12.4
+NZ-Q1048626,02,Information technology,0.2016,0.2812,4.9
+NZ-Q1048626,05,"Agriculture, environmental and related studies",0.1717,0.1939,30.5
+NZ-Q1048626,01,Natural and physical sciences,0.1144,0.2148,34.9
+NZ-Q1048626,03,Engineering and related technologies,0.0627,0.2078,19.5
+NZ-Q1048626,09,Society and culture,0.0409,0.2123,24.9
+NZ-Q1048626,04,Architecture and building,0.0136,0.2105,6.6
+NZ-Q1048626,10,Creative arts,0.0027,0.2619,26.3
+NZ-Q1048626,12,Mixed field programmes,0.0027,0.2572,25.6
+NZ-Q1201513,06,Health,0.3093,0.147,38.4
+NZ-Q1201513,09,Society and culture,0.2573,0.2463,20.7
+NZ-Q1201513,01,Natural and physical sciences,0.2045,0.2271,29.1
+NZ-Q1201513,08,Management and commerce,0.1218,0.2702,13.0
+NZ-Q1201513,07,Education,0.0381,0.1825,34.9
+NZ-Q1201513,02,Information technology,0.0203,0.285,5.9
+NZ-Q1201513,10,Creative arts,0.0187,0.2471,30.1
+NZ-Q1201513,03,Engineering and related technologies,0.0154,0.2001,8.5
+NZ-Q1201513,05,"Agriculture, environmental and related studies",0.0122,0.1985,23.2
+NZ-Q1201513,12,Mixed field programmes,0.0024,0.2572,25.6
