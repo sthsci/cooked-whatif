@@ -13,7 +13,7 @@
   --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
   --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
   --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --ug: #2a78d6; --pgt: #eb6834; --mres: #b8327a; --pgr: #1baf7a; --f-com: #6b6a64;
+  --accent: #2a78d6; --ug: #2a78d6; --pgt: #eb6834; --mres: #b8327a; --pgr: #1baf7a; --f-com: #6b6a64; --r-ca: #c8364b; --r-anz: #7c5cc4; --r-ea: #c99212;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -21,14 +21,14 @@
     color-scheme: dark;
     --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
     --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531;
   }
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
   --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -82,7 +82,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <nav class="top" id="nav" data-base="" data-current="home"></nav>
   <header>
     <h1>How exposed to AI is your degree?</h1>
-    <p class="lede">Interactive maps of higher education in the UK, the EU, the US, Canada, Taiwan, South Korea and Hong Kong, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Start with a region, bend a league table, or dive into one university's programmes.</p>
+    <p class="lede">Interactive maps of higher education in the UK, the EU, the US, Canada, Australia, New Zealand, Taiwan, South Korea and Hong Kong, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Start with a region, bend a league table, or dive into one university's programmes.</p>
   </header>
 
   <div class="jump" aria-label="On this page"><a href="#regions">Universities by region</a><a href="#workshop">League-table workshop</a><a href="#programmes">UK programmes by university</a></div>
@@ -90,6 +90,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <section class="group" id="regions">
     <div class="ghead"><h2>Universities by region</h2><p>Every university as the sum of its graduates' fields of study, placed by AI exposure, fame and about 20 more measures, with PCA, UMAP, a Bonsai tree and the world rankings alongside.</p></div>
     <div class="editions">
+      <article class="ed">
+        <span class="kick" id="kAtlas">All regions · 2,017 universities</span>
+        <h2>Every university on one map</h2>
+        <svg id="pvAtlas" viewBox="0 0 420 220" role="img" aria-label="Preview: every university placed by similarity with UMAP, coloured by region"></svg>
+        <p>All the universities from the regional editions side by side, placed by the ten measures they share with PCA, UMAP and t-SNE. Switch methods and watch them move; colour them by region, profile group or any measure, and see which universities abroad are most like yours.</p>
+        <div class="links"><a class="go" href="world/atlas.html">Open the map</a><a href="world/atlas.html#m=tsne&amp;c=group">t-SNE by profile</a></div>
+      </article>
       <article class="ed">
         <span class="kick">All UK universities · 149</span>
         <h2>How exposed to AI is your university?</h2>
@@ -224,6 +231,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <script src="us/preview.js"></script>
 <script src="canada/preview.js"></script>
 <script src="anz/preview.js"></script>
+<script src="world/atlas-preview.js"></script>
 <script src="east-asia/preview.js"></script>
 <script>
 (function () {
@@ -270,6 +278,16 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const pts = ED_CA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       preview("#pvCA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
       document.querySelector("#kCA").textContent = `Canadian universities · ${ED_CA.n} · ten provinces`;
+    }
+    if (window.ED_ATLAS) {
+      const svg = d3.select("#pvAtlas"); svg.selectAll("*").remove();
+      const Wd = 420, Ht = 220, pad = 10, P = ED_ATLAS.pts;
+      const [x0, x1] = d3.extent(P, p => p[0]), [y0, y1] = d3.extent(P, p => p[1]);
+      const k = Math.min((Wd - 2 * pad) / (x1 - x0), (Ht - 2 * pad) / (y1 - y0)), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+      const col = { uk: "--ug", eu: "--pgt", us: "--pgr", ca: "--r-ca", anz: "--r-anz", ea: "--r-ea" };
+      const c = Object.fromEntries(Object.entries(col).map(([e, v]) => [e, css(v)]));
+      P.forEach(([x, y, e]) => svg.append("circle").attr("cx", Wd / 2 + (x - cx) * k).attr("cy", Ht / 2 - (y - cy) * k).attr("r", 1.7).attr("fill", c[e]).attr("fill-opacity", 0.8));
+      document.querySelector("#kAtlas").textContent = `All regions · ${d3.format(",")(ED_ATLAS.n)} universities`;
     }
     if (window.ED_ANZ) {
       const rc = { NSW: "--ug", ACT: "--ug", VIC: "--pgt", TAS: "--pgt", QLD: "--pgr", NT: "--pgr", WA: "--mres", SA: "--mres", NZ: "--f-com" };

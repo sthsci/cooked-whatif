@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every university on one map: PCA, UMAP and t-SNE</title>
+<meta name="description" content="All 2,017 universities from this site's regional editions (the UK, the EU, the US, Canada, Australia and New Zealand, Taiwan, South Korea and Hong Kong) on one map, placed by ten shared measures with PCA, UMAP and t-SNE. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<script src="../assets/nav.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
+  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .10), 0 1px 3px rgba(0, 0, 0, .06);
+  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
+  --g0: #2a78d6; --g1: #eb6834; --g2: #1baf7a; --g3: #d55181; --g4: #c99212; --g5: #7c5cc4; --g6: #5e8f2a;
+  --pos: #2a78d6; --neg: #d95926;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .45); --accent: #3987e5;
+    --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
+    --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
+    --pos: #5a9bea; --neg: #e2743f;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 14px; } }
+nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+header { padding: 34px 0 4px; max-width: 900px; }
+.kicker { font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--ink-3); }
+h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 6px 0 0; font-weight: 780; }
+.lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
+.credit { font-size: 13px; color: var(--ink-2); margin: 12px 0 0; border-left: 3px solid var(--line); padding: 2px 0 2px 12px; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 6px; }
+section { padding: 34px 0 4px; }
+.sub { color: var(--ink-2); margin: 0 0 14px; max-width: 860px; }
+
+/* controls */
+.bar { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 22px 0 10px; }
+.ctl { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); }
+.ctl .lab { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.ctl.grow { flex: 1 1 220px; justify-content: flex-end; }
+.seg { display: inline-flex; background: var(--chip); border-radius: 999px; padding: 3px; gap: 2px; }
+.seg button { border: 0; background: transparent; color: var(--ink-2); border-radius: 999px; padding: 6px 14px; font: 600 13.5px var(--font); cursor: pointer; transition: background .2s, color .2s; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+select, input[type="search"] { font: 13.5px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+input[type="search"] { width: min(300px, 100%); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; min-height: 30px; margin-bottom: 8px; font-size: 13px; }
+.legend .lt { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); margin-right: 4px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 3px 10px 3px 8px; font: 13px var(--font); cursor: pointer; }
+.chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.chip small { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.chip[aria-pressed="false"] { opacity: .42; }
+.chip[aria-pressed="false"] i { background: transparent !important; box-shadow: inset 0 0 0 1.5px var(--ink-3); }
+.grad { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.grad b { display: inline-block; width: 180px; height: 10px; border-radius: 5px; }
+.legend .gap { width: 14px; }
+
+/* plot */
+.plotwrap { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; touch-action: none; }
+#plot { display: block; width: 100%; cursor: crosshair; user-select: none; -webkit-user-select: none; }
+#plot text { font-family: var(--font); }
+.tools { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
+.tools button { border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 88%, transparent); color: var(--ink-2); border-radius: 999px; padding: 4px 11px; font: 12.5px var(--font); cursor: pointer; backdrop-filter: blur(4px); }
+.tools button[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-3); font-weight: 600; }
+.axcap { position: absolute; left: 14px; bottom: 10px; right: 120px; font-size: 12px; color: var(--ink-3); pointer-events: none; }
+.axcap div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hint { font-size: 12.5px; color: var(--ink-3); margin: 8px 2px 0; }
+.mnote { color: var(--ink-2); font-size: 14px; margin: 10px 2px 0; max-width: 900px; }
+
+/* hover card */
+.card { position: absolute; z-index: 5; width: 300px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 12px 14px 11px; font-size: 12.5px; pointer-events: none; }
+.card.pinned { pointer-events: auto; }
+.card.below { position: relative; width: auto; left: auto !important; top: auto !important; margin: 0 8px 8px; box-shadow: none; }
+.plotwrap.below .axcap { display: none; }
+.card .x { position: absolute; top: 6px; right: 8px; border: 0; background: transparent; color: var(--ink-3); font-size: 18px; cursor: pointer; display: none; line-height: 1; }
+.card.pinned .x { display: block; }
+.card .cn { font-weight: 700; font-size: 15px; line-height: 1.2; padding-right: 16px; }
+.card .cw { color: var(--ink-2); margin: 3px 0 8px; }
+.card .pr { display: grid; grid-template-columns: 118px 1fr 62px; align-items: center; gap: 6px; line-height: 1.55; }
+.card .pr > span:first-child { color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .pr .v { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+.card .pr .na { color: var(--ink-3); font-size: 11.5px; }
+.zb { position: relative; height: 8px; background: var(--chip); border-radius: 4px; }
+.zb::after { content: ""; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--line); }
+.zb i { position: absolute; top: 0; bottom: 0; border-radius: 4px; }
+.card .nb { margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--grid); color: var(--ink-2); }
+.card .nb b { color: var(--ink); font-weight: 600; }
+.card .nb a { color: var(--accent); }
+.card .fn { color: var(--ink-3); font-size: 11.5px; margin-top: 5px; }
+.ed { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: 1px; }
+.ed.uk { background: var(--uk); } .ed.eu { background: var(--eu); } .ed.us { background: var(--us); }
+.ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); }
+
+/* panels */
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.box h3 { margin: 0 0 2px; font-size: 15px; }
+.box .big { font-size: 34px; font-weight: 760; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.box .big small { font-size: 14px; font-weight: 500; color: var(--ink-2); letter-spacing: 0; }
+.box p { margin: 6px 0 0; color: var(--ink-2); font-size: 13.5px; }
+.meter { height: 8px; background: var(--chip); border-radius: 4px; margin-top: 8px; overflow: hidden; }
+.meter i { display: block; height: 100%; background: var(--ink); border-radius: 4px; }
+.box.on { outline: 2px solid var(--ink); outline-offset: -1px; }
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
+.grp { cursor: pointer; transition: transform .15s; }
+.grp:hover { transform: translateY(-1px); }
+.grp h3 { display: flex; align-items: center; gap: 8px; }
+.grp h3 i { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.grp h3 small { margin-left: auto; font-weight: 500; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.grp .d { color: var(--ink-3); font-size: 12.5px; margin: 0 0 8px; }
+.grp .mixbar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin: 8px 0 4px; }
+.grp .pr { display: grid; grid-template-columns: 124px 1fr; gap: 8px; align-items: center; font-size: 12px; color: var(--ink-2); line-height: 1.6; }
+.grp .eg { font-size: 12.5px; color: var(--ink-2); margin-top: 6px; }
+table.load { border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; min-width: 520px; }
+table.load th, table.load td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--grid); }
+table.load th:first-child, table.load td:first-child { text-align: left; }
+table.load th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-3); font-weight: 600; }
+table.load td.c { border-radius: 4px; }
+.scroll { overflow-x: auto; }
+.mixrows { display: grid; gap: 6px; max-width: 640px; }
+.mixrows .r { display: grid; grid-template-columns: 170px 1fr 48px; gap: 10px; align-items: center; font-size: 13.5px; }
+.mixrows .t { position: relative; height: 12px; background: var(--chip); border-radius: 6px; }
+.mixrows .t i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; }
+.mixrows .t u { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+.mixrows .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.method { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4px 36px; }
+.method p { color: var(--ink-2); margin: 0 0 10px; font-size: 14px; }
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+[hidden] { display: none !important; }
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="atlas"></nav>
+  <header>
+    <span class="kicker">All regions together</span>
+    <h1>Every university on one map</h1>
+    <p class="lede"><b id="nAll">2,017</b> universities from the six regional editions of this site, placed by the ten measures they all share: research, citations, global profile, AI exposure, hands-on work, age, women graduates and the STEM, health and arts shares. PCA, UMAP and t-SNE each fold those ten dimensions into two in their own way. Switch between them and watch the universities move.</p>
+    <p class="credit">After the chart <b>“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb</b>, which mapped Chinese universities by fame and AI exposure, and <b>“How cooked is your job?” by @Ananth7e</b>, which inspired the AI exposure scores. Built with Claude (Opus 5.5) as a test. It is a picture of similarity, not a ranking, and is not affiliated with or endorsed by either author, any university or any data provider.</p>
+  </header>
+
+  <div class="bar">
+    <div class="ctl"><span class="lab">Method</span><span class="seg" id="mSeg" role="group" aria-label="Method"></span></div>
+    <div class="ctl" id="pcCtl"><span class="lab">Axes</span><select id="pcx" aria-label="Horizontal axis"></select><span>×</span><select id="pcy" aria-label="Vertical axis"></select></div>
+    <div class="ctl"><span class="lab">Colour</span><select id="colour" aria-label="Colour by"></select></div>
+    <div class="ctl grow"><span class="lab">Find</span><input type="search" id="search" list="uniList" placeholder="Any university" autocomplete="off" aria-label="Find a university"><datalist id="uniList"></datalist></div>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div class="plotwrap" id="plotwrap">
+    <svg id="plot" role="img" aria-label="Scatter plot of every university, placed by similarity across ten measures"></svg>
+    <div class="tools">
+      <button type="button" id="arrBtn" aria-pressed="true" title="Show how each measure points (PCA)">Arrows</button>
+      <button type="button" id="lblBtn" aria-pressed="true">Labels</button>
+      <button type="button" id="resetBtn">Reset zoom</button>
+    </div>
+    <div class="axcap" id="axcap"></div>
+    <div class="card" id="card" hidden></div>
+  </div>
+  <p class="hint">Scroll or pinch to zoom, drag to pan. Hover a dot for its profile; click it to pin it and draw lines to the universities most like it in all ten measures.</p>
+  <p class="mnote" id="mNote"></p>
+
+  <section>
+    <h2>How faithful is each picture?</h2>
+    <p class="sub">Ten dimensions cannot fit in two without loss. One test: take each university's <span id="kNN">10</span> most similar universities in the ten measures, and count how many are still among its nearest dots on the map. Trustworthiness (0 to 1) asks the reverse: are the dots that look close really alike?</p>
+    <div class="grid3" id="fid"></div>
+  </section>
+
+  <section>
+    <h2>Seven profile groups</h2>
+    <p class="sub">k-means sorts the universities into seven groups by their ten measures. The groups are a convenient way to colour the map, not natural species: the boundaries between them are soft. Click a group to show it alone.</p>
+    <div class="groups" id="groups"></div>
+  </section>
+
+  <section>
+    <h2>What the PCA axes mean</h2>
+    <p class="sub">Each principal component is a weighted mix of the ten measures. Blue cells push a university towards the positive end of that axis, orange cells towards the negative end. The first two axes carry <b id="pc12">55%</b> of the spread.</p>
+    <div class="scroll"><table class="load" id="load"></table></div>
+  </section>
+
+  <section>
+    <h2>Do the regions mix?</h2>
+    <p class="sub" id="mixSub"></p>
+    <div class="mixrows" id="mix"></div>
+    <p class="sub" style="margin-top:14px">Part of the separation is real (US liberal arts colleges, Korean and Taiwanese technical universities and Europe's specialist schools have few counterparts elsewhere), and part comes from each edition counting its fields slightly differently: UK subjects, ISCED fields in the EU and East Asia, CIP codes in the US and Canada, ASCED and NZSCED fields in Australia and New Zealand.</p>
+  </section>
+
+  <section>
+    <h2>How it was made</h2>
+    <div class="method">
+      <div>
+        <p><b>The universities.</b> <span id="poolDesc">Every university in the regional editions of this site.</span> Each edition chose its universities in its own way, so this is broad but not a census of the world.</p>
+        <p><b>The ten measures.</b> Research volume (Leiden Ranking papers 2021–2024, or OpenAlex works scaled to Leiden), highly cited share (Leiden's top 10%, or OpenAlex citedness calibrated to it), global profile (Wikipedia language editions), AI exposure and hands-on work (the Microsoft Research scores of each university's graduate fields), age, the share of women graduates, and the STEM (without health), health and arts &amp; humanities shares. Research volume, profile and age are logged. Each measure is z-scored across all universities and capped at ±3; a missing value counts as average. These are the measures of the <a href="./">World #1 page</a>, except that women's share is used as it is rather than as distance from 50%.</p>
+      </div>
+      <div>
+        <p><b>The maps.</b> PCA: the first four principal components of the standardised measures. UMAP: 30 neighbours, minimum distance 0.35. t-SNE: perplexity 40, started from PCA. All are seeded, so the picture is the same on every visit. UMAP and t-SNE axes have no units; only who sits near whom carries meaning, and the size of and gaps between clusters are not to scale.</p>
+        <p><b>Neighbours.</b> The lines drawn from a pinned university, and the “most alike” names in its card, are computed in all ten measures, not on the map. Comparing them with the map shows what each method keeps and what it loses.</p>
+        <p><b>Not included.</b> Size and international students (the UK's open graduate data counts only UK-domiciled graduates), pay and entry grades (not shared by every edition). Mainland China, Japan and much of the world have no open data by university and field.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Comments</h2>
+    <script src="https://giscus.app/client.js"
+            data-repo="sthsci/cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+            data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
+            data-mapping="specific" data-term="Comments: Every university on one map" data-strict="0"
+            data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+            data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+            crossorigin="anonymous" async></script>
+  </section>
+
+  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr; Hong Kong: University Grants Committee via DATA.GOV.HK. Methods: scikit-learn (PCA, t-SNE, k-means), umap-learn. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="data.js"></script>
+<script src="atlas.js"></script>
+<script>
+(function () {
+  const W = window.WORLD, A = window.ATLAS;
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const nf = d3.format(","), pf = d3.format(".0%");
+  const ED = {
+    uk: { name: "UK", long: "the UK", page: "../universities/" },
+    eu: { name: "EU", long: "the EU", page: "../eu/" },
+    us: { name: "US", long: "the US", page: "../us/" },
+    ca: { name: "Canada", long: "Canada", page: "../canada/" },
+    anz: { name: "Aus & NZ", long: "Australia & New Zealand", page: "../anz/" },
+    ea: { name: "East Asia", long: "East Asia", page: "../east-asia/" },
+  };
+  const EDS = Object.keys(ED).filter(k => W.counts[k]);
+  const METHODS = [["pca", "PCA"], ["umap", "UMAP"], ["tsne", "t-SNE"]];
+  const F = A.features, NF = F.length;
+  const MKEY = W.measures.map(m => m.key);  // World #1 keys, same order as the features
+  const andList = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
+  const lc = t => t.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase());  // "Hands-on work" -> "hands-on work", "AI exposure" stays
+
+  // ---- universities ------------------------------------------------------------------------
+  const byId = new Map(W.unis.map(u => [u.id, u]));
+  const U = A.ids.map((id, i) => {
+    const w = byId.get(id);
+    return { i, id, ed: w.ed, name: w.name, short: w.short || w.name, where: w.where, raw: w.raw, miss: new Set(w.miss || []),
+      est: w.est || [0, 0], group: A.group[i], f: A.feat.map(col => col[i]), fame: w.raw[2] || 0 };
+  });
+  const N = U.length;
+  const byName = new Map(U.map(u => [u.name.toLowerCase(), u]));
+  const fameRank = U.slice().sort((a, b) => b.fame - a.fame);
+
+  // ---- state -------------------------------------------------------------------------------
+  const state = { m: "umap", px: 0, py: 1, c: "region", pin: null, hideEd: new Set(), hideGrp: new Set(), arrows: true, labels: true };
+  function readHash() {
+    const q = new URLSearchParams(location.hash.slice(1));
+    if (METHODS.some(m => m[0] === q.get("m"))) state.m = q.get("m");
+    const pc = (q.get("pc") || "").split("-").map(Number);
+    if (pc.length === 2 && pc.every(v => v >= 1 && v <= A.pca.dims) && pc[0] !== pc[1]) { state.px = pc[0] - 1; state.py = pc[1] - 1; }
+    const c = q.get("c");
+    if (c === "region" || c === "group" || F.some(f => f.key === c)) state.c = c;
+    const u = q.get("u"); state.pin = u ? U.find(d => d.id === u) || null : null;
+    const g = q.get("g"); state.hideGrp = new Set();
+    if (g !== null && A.groups[+g]) A.groups.forEach((_, k) => { if (k !== +g) state.hideGrp.add(k); });
+  }
+  function writeHash() {
+    const q = new URLSearchParams();
+    q.set("m", state.m);
+    if (state.m === "pca" && (state.px !== 0 || state.py !== 1)) q.set("pc", `${state.px + 1}-${state.py + 1}`);
+    q.set("c", state.c);
+    if (state.hideGrp.size === A.groups.length - 1) q.set("g", A.groups.findIndex((_, k) => !state.hideGrp.has(k)));
+    if (state.pin) q.set("u", state.pin.id);
+    history.replaceState(null, "", "#" + q.toString());
+  }
+
+  // ---- positions ---------------------------------------------------------------------------
+  function raw(m, i) {
+    if (m === "pca") return [A.pca.xy[i * A.pca.dims + state.px], A.pca.xy[i * A.pca.dims + state.py]];
+    return [A[m].xy[2 * i], A[m].xy[2 * i + 1]];
+  }
+  const svg = d3.select("#plot"), wrap = document.getElementById("plotwrap");
+  let Wd = 900, Ht = 640, sx, sy, T = d3.zoomIdentity, busy = false;
+  const M = { l: 18, r: 18, t: 46, b: 46 };
+  const gGrid = svg.append("g"), gArr = svg.append("g"), gLinks = svg.append("g"), gDots = svg.append("g"), gRing = svg.append("g"), gLbl = svg.append("g");
+
+  function size() {
+    Wd = wrap.clientWidth;
+    Ht = Math.round(Math.max(440, Math.min(780, Wd * (Wd < 640 ? 1.05 : 0.64))));
+    svg.attr("viewBox", `0 0 ${Wd} ${Ht}`).attr("height", Ht);
+  }
+  function fit() {
+    const P = U.map(u => raw(state.m, u.i));
+    let [x0, x1] = d3.extent(P, p => p[0]), [y0, y1] = d3.extent(P, p => p[1]);
+    const iw = Wd - M.l - M.r, ih = Ht - M.t - M.b;
+    const k = Math.min(iw / (x1 - x0), ih / (y1 - y0)) * 0.96;
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    sx = d3.scaleLinear().domain([cx - iw / 2 / k, cx + iw / 2 / k]).range([M.l, M.l + iw]);
+    sy = d3.scaleLinear().domain([cy - ih / 2 / k, cy + ih / 2 / k]).range([M.t + ih, M.t]);
+    U.forEach((u, i) => { u.bx = sx(P[i][0]); u.by = sy(P[i][1]); });
+  }
+  const X = u => T.applyX(u.bx), Y = u => T.applyY(u.by);
+
+  // ---- colour ------------------------------------------------------------------------------
+  let rankOf = null;
+  function colourScale() {
+    if (state.c === "region" || state.c === "group") { rankOf = null; return; }
+    const j = F.findIndex(f => f.key === state.c);
+    const have = U.filter(u => !u.miss.has(MKEY[j]) && u.raw[j] != null).sort((a, b) => a.raw[j] - b.raw[j]);
+    rankOf = new Map(have.map((u, k) => [u.i, k / (have.length - 1)]));
+    rankOf.j = j; rankOf.sorted = have;
+  }
+  function colour(u) {
+    if (state.c === "region") return css("--" + u.ed);
+    if (state.c === "group") return css("--g" + u.group);
+    const t = rankOf.get(u.i);
+    return t == null ? css("--line") : d3.interpolateViridis(0.06 + 0.9 * t);
+  }
+  const shown = u => !state.hideEd.has(u.ed) && !state.hideGrp.has(u.group);
+
+  // ---- drawing -----------------------------------------------------------------------------
+  let dots;
+  function drawDots(animate) {
+    const r = T.k > 2.5 ? 4.6 : T.k > 1.4 ? 3.9 : 3.3;
+    dots = gDots.selectAll("circle").data(U, d => d.id).join("circle")
+      .attr("stroke", css("--card")).attr("stroke-width", 0.6);
+    dots.sort((a, b) => (shown(a) - shown(b)) || (a.fame - b.fame));
+    const t = animate ? dots.transition().duration(1100).ease(d3.easeCubicInOut).delay(d => (d.i % 9) * 18) : dots;
+    t.attr("cx", X).attr("cy", Y).attr("r", d => shown(d) ? r : 2.4)
+      .attr("fill", colour).attr("fill-opacity", d => shown(d) ? 0.84 : 0.07).attr("stroke-opacity", d => shown(d) ? 0.9 : 0);
+    return t;
+  }
+  function drawGrid() {
+    gGrid.selectAll("*").remove();
+    if (state.m !== "pca") return;
+    const x0 = T.applyX(sx(0)), y0 = T.applyY(sy(0));
+    gGrid.append("line").attr("x1", x0).attr("x2", x0).attr("y1", 0).attr("y2", Ht).attr("stroke", css("--line")).attr("stroke-dasharray", "2 4");
+    gGrid.append("line").attr("x1", 0).attr("x2", Wd).attr("y1", y0).attr("y2", y0).attr("stroke", css("--line")).attr("stroke-dasharray", "2 4");
+  }
+  let arrowBoxes = [];
+  function drawArrows() {
+    gArr.selectAll("*").remove(); arrowBoxes = [];
+    if (state.m !== "pca" || !state.arrows) return;
+    const L = A.pca.loadings, ox = sx(0), oy = sy(0);
+    const vec = F.map((f, j) => [L[state.px][j], L[state.py][j]]);
+    const maxLen = d3.max(vec, v => Math.hypot(v[0], v[1]));
+    const room = Math.min(sx.range()[1] - ox, ox - sx.range()[0], oy - M.t, M.t + (Ht - M.t - M.b) - oy) * 0.82;
+    const s = room / maxLen;
+    const ink = css("--ink"), bg = css("--card");
+    const defs = gArr.append("defs");
+    defs.append("marker").attr("id", "ah").attr("viewBox", "0 0 10 10").attr("refX", 8).attr("refY", 5).attr("markerWidth", 7).attr("markerHeight", 7).attr("orient", "auto")
+      .append("path").attr("d", "M0,0 L10,5 L0,10 z").attr("fill", ink);
+    vec.forEach((v, j) => {
+      const len = Math.hypot(v[0], v[1]);
+      if (len / maxLen < 0.3) return;
+      const tx = ox + v[0] * s, ty = oy - v[1] * s;
+      const X1 = T.applyX(ox), Y1 = T.applyY(oy), X2 = T.applyX(tx), Y2 = T.applyY(ty);
+      gArr.append("line").attr("x1", X1).attr("y1", Y1).attr("x2", X2).attr("y2", Y2).attr("stroke", ink).attr("stroke-width", 1.4).attr("stroke-opacity", 0.75).attr("marker-end", "url(#ah)");
+      const ang = Math.atan2(Y2 - Y1, X2 - X1), lx = X2 + Math.cos(ang) * 8, ly = Y2 + Math.sin(ang) * 8 + 4;
+      const anchor = Math.cos(ang) > 0.3 ? "start" : Math.cos(ang) < -0.3 ? "end" : "middle", tw = F[j].label.length * 12 * 0.56;
+      arrowBoxes.push({ x: anchor === "start" ? lx : anchor === "end" ? lx - tw : lx - tw / 2, y: ly - 12, w: tw, h: 15 });
+      gArr.append("text").attr("x", lx).attr("y", ly)
+        .attr("text-anchor", anchor)
+        .attr("font-size", 12).attr("font-weight", 650).attr("fill", ink).attr("paint-order", "stroke").attr("stroke", bg).attr("stroke-width", 3.5).text(F[j].label);
+    });
+  }
+  function drawLinks() {
+    gLinks.selectAll("*").remove(); gRing.selectAll("*").remove();
+    const p = state.pin; if (!p) return;
+    const ink = css("--ink");
+    const nb = A.near[p.i].map(k => U[k]), ab = A.abroad[p.i] >= 0 ? U[A.abroad[p.i]] : null;
+    nb.forEach(q => gLinks.append("line").attr("x1", X(p)).attr("y1", Y(p)).attr("x2", X(q)).attr("y2", Y(q)).attr("stroke", ink).attr("stroke-width", 1.3).attr("stroke-opacity", 0.7));
+    if (ab && !nb.includes(ab)) gLinks.append("line").attr("x1", X(p)).attr("y1", Y(p)).attr("x2", X(ab)).attr("y2", Y(ab)).attr("stroke", ink).attr("stroke-width", 1.3).attr("stroke-dasharray", "4 3").attr("stroke-opacity", 0.7);
+    [...nb, ab].filter(Boolean).forEach(q => gRing.append("circle").attr("cx", X(q)).attr("cy", Y(q)).attr("r", 6).attr("fill", "none").attr("stroke", ink).attr("stroke-width", 1.2));
+    gRing.append("circle").attr("cx", X(p)).attr("cy", Y(p)).attr("r", 9).attr("fill", "none").attr("stroke", ink).attr("stroke-width", 2.2);
+  }
+  // greedy, collision-free labels: the best known universities in view, plus the pinned one and its neighbours
+  function drawLabels() {
+    gLbl.selectAll("*").remove();
+    if (!state.labels && !state.pin) return;
+    const must = [];
+    if (state.pin) { must.push(state.pin); A.near[state.pin.i].forEach(k => must.push(U[k])); if (A.abroad[state.pin.i] >= 0) must.push(U[A.abroad[state.pin.i]]); }
+    const inView = u => { const x = X(u), y = Y(u); return x > 4 && x < Wd - 4 && y > 30 && y < Ht - 30; };
+    const want = Math.round(Math.min(70, 14 * Math.sqrt(T.k) * Math.max(0.6, Wd / 1100)));
+    let pool = [];
+    if (state.labels) {
+      const vis = fameRank.filter(u => shown(u) && inView(u));
+      // the best known few, then the best known in each cell of a grid, so labels spread over the whole map
+      const cols = Math.max(3, Math.round(Wd / 190)), rows = Math.max(2, Math.round(Ht / 150)), cell = new Map();
+      vis.forEach(u => { const k = Math.floor(X(u) / Wd * cols) + "," + Math.floor(Y(u) / Ht * rows); if (!cell.has(k)) cell.set(k, u); });
+      const top = vis.slice(0, Math.ceil(want / 2)), spread = [...cell.values()].filter(u => !top.includes(u));
+      pool = [...top, ...spread, ...vis.slice(Math.ceil(want / 2), want * 3).filter(u => !spread.includes(u))];
+    }
+    const cands = [...must, ...pool.filter(u => !must.includes(u))];
+    const placed = state.m === "pca" && state.arrows ? arrowBoxes.slice() : [], fs = 11.5, ink = css("--ink"), ink2 = css("--ink-2"), bg = css("--card");
+    const dotsXY = U.filter(shown).map(u => [X(u), Y(u)]);
+    const hit = (b) => placed.some(q => b.x < q.x + q.w && b.x + b.w > q.x && b.y < q.y + q.h && b.y + b.h > q.y);
+    let n = 0;
+    for (const u of cands) {
+      const isMust = must.includes(u);
+      if (!isMust && n >= want) break;
+      const label = u.short.length > 28 ? u.short.slice(0, 26) + "…" : u.short;
+      const w = label.length * fs * 0.55 + 4, h = fs + 3, x = X(u), y = Y(u);
+      const opts = [[x + 6, y - h / 2, "start"], [x - 6 - w, y - h / 2, "end"], [x - w / 2, y - h - 5, "middle"], [x - w / 2, y + 5, "middle"]];
+      let ok = null;
+      for (const [bx, by, anchor] of opts) {
+        const b = { x: bx, y: by, w, h };
+        if (b.x < 2 || b.x + w > Wd - 2 || b.y < 2 || b.y + h > Ht - 2) continue;
+        if (!isMust && hit(b)) continue;
+        ok = { b, anchor }; break;
+      }
+      if (!ok) continue;
+      placed.push(ok.b); if (!isMust) n++;
+      const tx = ok.anchor === "start" ? ok.b.x : ok.anchor === "end" ? ok.b.x + w : ok.b.x + w / 2;
+      gLbl.append("text").attr("x", tx).attr("y", ok.b.y + h - 3.5).attr("text-anchor", ok.anchor)
+        .attr("font-size", isMust ? 12.5 : fs).attr("font-weight", u === state.pin ? 750 : isMust ? 600 : 500)
+        .attr("fill", isMust ? ink : ink2).attr("paint-order", "stroke").attr("stroke", bg).attr("stroke-width", 3).attr("stroke-linejoin", "round")
+        .style("pointer-events", "none").text(label);
+    }
+    gLbl.attr("opacity", 0).transition().duration(250).attr("opacity", 1);
+  }
+  function drawCaption() {
+    const cap = document.getElementById("axcap");
+    if (state.m !== "pca") { cap.innerHTML = `<div>${state.m === "umap" ? "UMAP" : "t-SNE"} axes have no units: only who sits near whom carries meaning.</div>`; return; }
+    const L = A.pca.loadings, v = A.pca.var;
+    const ends = (k, lo, hi) => {
+      const o = F.map((f, j) => [L[k][j], lc(f.label)]).sort((a, b) => b[0] - a[0]);
+      const pos = o.filter(d => d[0] > 0.25).slice(0, 3).map(d => d[1]), neg = o.slice().reverse().filter(d => d[0] < -0.25).slice(0, 3).map(d => d[1]);
+      return [neg.length ? `${lo} more ${andList(neg)}` : "", pos.length ? `more ${andList(pos)} ${hi}` : ""].filter(Boolean).join(" · ");
+    };
+    cap.innerHTML = `<div><b>PC${state.px + 1}</b> (${pf(v[state.px])} of the spread, across): ${ends(state.px, "←", "→")}</div>` +
+      `<div><b>PC${state.py + 1}</b> (${pf(v[state.py])}, up and down): ${ends(state.py, "↓", "↑")}</div>`;
+  }
+  const NOTES = {
+    pca: () => `<b>PCA</b> turns the ten measures into new axes that each capture as much of the spread as possible. It is linear and honest about large distances, so the main contrasts read straight off the arrows, but it keeps only ${pf(A.fidelity.pca.knn)} of each university's ten nearest neighbours: two axes hold ${pf(A.pca.var[state.px] + A.pca.var[state.py])} of the spread. Try other axes in the menu.`,
+    umap: () => `<b>UMAP</b> links each university to its 30 most similar universities and lays that web out flat. Universities that sit together are alike; islands that sit apart are different, but how far apart is not to scale. It keeps ${pf(A.fidelity.umap.knn)} of nearest neighbours.`,
+    tsne: () => `<b>t-SNE</b> works hardest at keeping close neighbours close, and keeps the most of the three (${pf(A.fidelity.tsne.knn)}). The price: the size of each cluster and the gaps between clusters mean little, and the overall layout can mislead.`,
+  };
+  function render(animate) {
+    fit(); colourScale();
+    gArr.selectAll("*").remove(); gLinks.selectAll("*").remove(); gRing.selectAll("*").remove(); gLbl.selectAll("*").remove();
+    drawGrid(); drawCaption(); legend(); controls();
+    document.getElementById("mNote").innerHTML = NOTES[state.m]();
+    document.querySelectorAll("#fid .box").forEach(b => b.classList.toggle("on", b.dataset.m === state.m));
+    const t = drawDots(animate);
+    delaunay = null;
+    const after = () => { busy = false; drawArrows(); drawLinks(); drawLabels(); if (state.pin && card.classList.contains("pinned")) placeCard(state.pin); };
+    if (animate) { busy = true; t.end().then(after, after); } else after();
+    writeHash();
+  }
+  function redrawZoom() {
+    dots.attr("cx", X).attr("cy", Y).attr("r", d => shown(d) ? (T.k > 2.5 ? 4.6 : T.k > 1.4 ? 3.9 : 3.3) : 2.4);
+    drawGrid(); drawArrows(); drawLinks(); delaunay = null;
+    if (state.pin && card.classList.contains("pinned")) placeCard(state.pin);
+  }
+
+  // ---- zoom --------------------------------------------------------------------------------
+  let lblTimer = 0;
+  const zoom = d3.zoom().scaleExtent([1, 14]).on("zoom", e => {
+    T = e.transform; redrawZoom(); gLbl.attr("opacity", 0.25);
+    clearTimeout(lblTimer); lblTimer = setTimeout(drawLabels, 140);
+    hideCard();
+  });
+  svg.call(zoom).on("dblclick.zoom", null);
+  document.getElementById("resetBtn").onclick = () => svg.transition().duration(600).call(zoom.transform, d3.zoomIdentity);
+
+  // ---- hover and pin -----------------------------------------------------------------------
+  const card = document.getElementById("card");
+  let delaunay = null, dpts = [], hoverU = null;
+  function nearest(mx, my) {
+    if (!delaunay) { dpts = U.filter(shown); delaunay = d3.Delaunay.from(dpts, X, Y); }
+    if (!dpts.length) return null;
+    const k = delaunay.find(mx, my), u = dpts[k];
+    return Math.hypot(X(u) - mx, Y(u) - my) < 16 ? u : null;
+  }
+  const fmt = (j, v) => v == null ? "–" : [
+    () => nf(Math.round(v)), () => v.toFixed(1) + "%", () => nf(v), () => v.toFixed(3), () => v.toFixed(0) + "%",
+    () => nf(Math.round(v)) + " y", () => v.toFixed(0) + "%", () => v.toFixed(0) + "%", () => v.toFixed(0) + "%", () => v.toFixed(0) + "%"][j]();
+  const UNIT = ["papers", "top 10% papers", "Wikipedia languages", "AI exposure score", "hands-on", "", "women", "of graduates", "of graduates", "of graduates"];
+  const badge = ed => `<span class="ed ${ed}">${ED[ed].name}</span>`;
+  function cardHTML(u) {
+    const col = state.c === "region" ? css("--" + u.ed) : css("--g" + u.group);
+    const rows = F.map((f, j) => {
+      const miss = u.miss.has(MKEY[j]) || u.raw[j] == null, z = u.f[j], w = Math.min(Math.abs(z), 3) / 3 * 50;
+      const bar = miss ? `<span class="na">no data (counted as average)</span>` :
+        `<span class="zb" title="${z.toFixed(2)} standard deviations from the average"><i style="left:${z >= 0 ? 50 : 50 - w}%;width:${Math.max(w, 1)}%;background:${col}"></i></span>`;
+      const est = (j === 0 && u.est[0]) || (j === 1 && u.est[1]);
+      return `<div class="pr"><span title="${f.label}${UNIT[j] ? " (" + UNIT[j] + ")" : ""}">${f.label}</span>${bar}<span class="v">${miss ? "" : fmt(j, u.raw[j]) + (est ? "*" : "")}</span></div>`;
+    }).join("");
+    const near = A.near[u.i].map(k => U[k]), ab = A.abroad[u.i] >= 0 ? U[A.abroad[u.i]] : null;
+    const anyEst = u.est[0] || u.est[1];
+    return `<button class="x" type="button" aria-label="Close">×</button>
+      <div class="cn">${u.name}</div>
+      <div class="cw">${badge(u.ed)} ${u.where} · <span style="color:${css("--g" + u.group)}">●</span> ${A.groups[u.group].name}</div>
+      ${rows}
+      <div class="nb">Most alike in all ten measures: ${near.map(q => `<b>${q.short}</b> ${badge(q.ed)}`).join(", ")}${ab && !near.includes(ab) ? `<br>Most alike in another region: <b>${ab.short}</b> ${badge(ab.ed)}` : ""}
+      ${card.classList.contains("pinned") ? `<br><a href="${ED[u.ed].page}">Open the ${ED[u.ed].name === "EU" || ED[u.ed].name === "US" || ED[u.ed].name === "UK" ? ED[u.ed].name : ED[u.ed].long} map →</a>` : ""}</div>
+      ${anyEst ? `<div class="fn">* estimated from OpenAlex (not in the Leiden Ranking)</div>` : ""}`;
+  }
+  function placeCard(u) {
+    const narrow = Wd < 560 && card.classList.contains("pinned");  // on phones, the pinned card sits under the map
+    card.classList.toggle("below", narrow); wrap.classList.toggle("below", narrow);
+    if (narrow) return;
+    const x = X(u), y = Y(u), cw = card.offsetWidth || 300, ch = card.offsetHeight || 320;
+    // on the side with more room, so the neighbours the pinned dot links to stay visible
+    let left = x > Wd / 2 ? x - 18 - cw : x + 18, top = y - ch / 2;
+    if (left + cw > Wd - 8) left = x - 18 - cw;
+    if (left < 8) left = Math.max(8, Math.min(Wd - cw - 8, x - cw / 2));
+    top = Math.max(8, Math.min(Ht - ch - 8, top));
+    card.style.left = left + "px"; card.style.top = top + "px";
+  }
+  function showCard(u, pinned) {
+    card.classList.toggle("pinned", !!pinned);
+    card.innerHTML = cardHTML(u); card.hidden = false; placeCard(u);
+    const x = card.querySelector(".x"); if (x) x.onclick = () => pin(null);
+  }
+  function hideCard() { if (!card.classList.contains("pinned")) card.hidden = true; hoverU = null; }
+  function pin(u) {
+    state.pin = u;
+    if (u) { showCard(u, true); } else { card.classList.remove("pinned", "below"); wrap.classList.remove("below"); card.hidden = true; }
+    drawLinks(); drawLabels(); writeHash();
+  }
+  svg.on("pointermove", e => {
+    if (busy || e.buttons) return;
+    const [mx, my] = d3.pointer(e), u = nearest(mx, my);
+    if (state.pin && card.classList.contains("pinned")) { svg.style("cursor", u ? "pointer" : "crosshair"); return; }
+    if (u === hoverU) { if (u) placeCard(u); return; }
+    hoverU = u;
+    if (u) showCard(u, false); else hideCard();
+    svg.style("cursor", u ? "pointer" : "crosshair");
+  }).on("pointerleave", () => hideCard())
+    .on("click", e => { if (busy) return; const [mx, my] = d3.pointer(e); const u = nearest(mx, my); pin(u && u !== state.pin ? u : null); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && state.pin) pin(null); });
+
+  // ---- controls ----------------------------------------------------------------------------
+  const mSeg = document.getElementById("mSeg");
+  METHODS.forEach(([k, l]) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = l; b.dataset.m = k;
+    b.onclick = () => { if (state.m === k) return; state.m = k; svg.call(zoom.transform, d3.zoomIdentity); T = d3.zoomIdentity; render(true); };
+    mSeg.appendChild(b);
+  });
+  const pcx = document.getElementById("pcx"), pcy = document.getElementById("pcy");
+  for (let k = 0; k < A.pca.dims; k++) { pcx.add(new Option(`PC${k + 1} (${pf(A.pca.var[k])})`, k)); pcy.add(new Option(`PC${k + 1} (${pf(A.pca.var[k])})`, k)); }
+  const pcChange = (which) => () => {
+    const a = +pcx.value, b = +pcy.value;
+    if (a === b) { if (which === "x") pcy.value = state.px; else pcx.value = state.py; }
+    state.px = +pcx.value; state.py = +pcy.value;
+    svg.call(zoom.transform, d3.zoomIdentity); T = d3.zoomIdentity; render(true);
+  };
+  pcx.onchange = pcChange("x"); pcy.onchange = pcChange("y");
+  const sel = document.getElementById("colour");
+  sel.add(new Option("Region", "region")); sel.add(new Option("Profile group", "group"));
+  const og = document.createElement("optgroup"); og.label = "A measure"; sel.appendChild(og);
+  F.forEach(f => og.appendChild(new Option(f.label, f.key)));
+  sel.onchange = () => { state.c = sel.value; colourScale(); legend(); drawDots(false); if (hoverU) showCard(hoverU, false); if (state.pin) showCard(state.pin, true); writeHash(); };
+  const arrBtn = document.getElementById("arrBtn"), lblBtn = document.getElementById("lblBtn");
+  arrBtn.onclick = () => { state.arrows = !state.arrows; arrBtn.setAttribute("aria-pressed", state.arrows); drawArrows(); };
+  lblBtn.onclick = () => { state.labels = !state.labels; lblBtn.setAttribute("aria-pressed", state.labels); drawLabels(); };
+  function controls() {
+    mSeg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === state.m));
+    document.getElementById("pcCtl").hidden = state.m !== "pca";
+    arrBtn.hidden = state.m !== "pca";
+    pcx.value = state.px; pcy.value = state.py; sel.value = state.c;
+  }
+  const dl = document.getElementById("uniList");
+  U.slice().sort((a, b) => a.name.localeCompare(b.name)).forEach(u => dl.appendChild(new Option(u.name)));
+  const search = document.getElementById("search");
+  search.addEventListener("change", () => {
+    const u = byName.get(search.value.trim().toLowerCase()) || U.find(d => d.short.toLowerCase() === search.value.trim().toLowerCase());
+    if (!u) return;
+    if (!shown(u)) { state.hideEd.delete(u.ed); state.hideGrp.delete(u.group); legend(); drawDots(false); delaunay = null; }
+    const x = X(u), y = Y(u);
+    if (x < 0 || x > Wd || y < 0 || y > Ht) svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
+    pin(u);
+  });
+
+  // ---- legend ------------------------------------------------------------------------------
+  function chip(label, n, colourVar, on, onclick, title) {
+    const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed", on);
+    b.innerHTML = `<i style="background:${colourVar ? css(colourVar) : css("--ink-3")}"></i>${label} <small>${nf(n)}</small>`;
+    if (title) b.title = title;
+    b.onclick = onclick; return b;
+  }
+  function toggle(set, k, all) {
+    // click: show only this one; click again (when it is the only one): show all; with shift or alt, toggle just this one
+    return e => {
+      const only = all.every(x => x === k ? !set.has(x) : set.has(x));
+      if (e.shiftKey || e.altKey || e.metaKey) { set.has(k) ? set.delete(k) : set.add(k); }
+      else if (only) set.clear();
+      else { set.clear(); all.forEach(x => { if (x !== k) set.add(x); }); }
+      legend(); drawDots(false); delaunay = null; drawLabels(); writeHash();
+      if (state.pin && !shown(state.pin)) pin(null);
+    };
+  }
+  function legend() {
+    const box = document.getElementById("legend"); box.innerHTML = "";
+    const lt = t => { const s = document.createElement("span"); s.className = "lt"; s.textContent = t; return s; };
+    if (state.c === "group") {
+      box.appendChild(lt("Groups"));
+      const all = A.groups.map((_, k) => k);
+      A.groups.forEach((g, k) => box.appendChild(chip(g.name, g.n, "--g" + k, !state.hideGrp.has(k), toggle(state.hideGrp, k, all), g.desc)));
+      const gap = document.createElement("span"); gap.className = "gap"; box.appendChild(gap);
+    }
+    box.appendChild(lt("Regions"));
+    EDS.forEach(k => box.appendChild(chip(ED[k].long.replace(/^the /, "").replace(/^UK$/, "UK"), W.counts[k], state.c === "region" ? "--" + k : null, !state.hideEd.has(k), toggle(state.hideEd, k, EDS))));
+    if (state.c !== "region" && state.c !== "group") {
+      const j = rankOf.j, s = rankOf.sorted, q = p => s[Math.min(s.length - 1, Math.round(p * (s.length - 1)))].raw[j];
+      const stops = d3.range(0, 1.01, 0.1).map(t => d3.interpolateViridis(0.06 + 0.9 * t)).join(",");
+      const g = document.createElement("span"); g.className = "grad";
+      g.innerHTML = `<span class="gap"></span>${fmt(j, q(0.05))}<b style="background:linear-gradient(90deg,${stops})"></b>${fmt(j, q(0.95))} <span style="color:var(--ink-3)">· ${lc(F[j].label)}, by rank; median ${fmt(j, q(0.5))}${s.length < N ? `; grey: no data` : ""}</span>`;
+      box.appendChild(g);
+    }
+    const hint = document.createElement("span"); hint.className = "lt"; hint.style.marginLeft = "auto"; hint.style.textTransform = "none"; hint.style.letterSpacing = "0";
+    hint.textContent = "Click to show one alone; shift-click to add or remove";
+    box.appendChild(hint);
+  }
+
+  // ---- panels ------------------------------------------------------------------------------
+  document.getElementById("nAll").textContent = nf(N);
+  document.getElementById("kNN").textContent = A.k_nn;
+  document.getElementById("poolDesc").innerHTML = `Every university in the ${["", "one", "two", "three", "four", "five", "six", "seven"][EDS.length]} regional editions of this site: ` +
+    andList(EDS.map(k => `${nf(W.counts[k])} in <a href="${ED[k].page}">${ED[k].long}</a>`)) + ".";
+  (function fidelity() {
+    const box = document.getElementById("fid"), best = d3.max(METHODS, ([k]) => A.fidelity[k].knn);
+    const say = { pca: "Straight lines through the data: honest about the big picture, blurry up close.", umap: "A web of nearest neighbours, laid flat: keeps local groups and some of the big picture.", tsne: "Keeps close neighbours closest; gaps and cluster sizes are not to scale." };
+    METHODS.forEach(([k, l]) => {
+      const f = A.fidelity[k], d = document.createElement("div"); d.className = "box"; d.dataset.m = k; d.style.cursor = "pointer";
+      d.innerHTML = `<h3>${l}</h3><div class="big">${pf(f.knn)} <small>of nearest neighbours kept</small></div>
+        <div class="meter"><i style="width:${100 * f.knn / best}%"></i></div>
+        <p>Trustworthiness ${f.trust.toFixed(2)}. ${say[k]}</p>`;
+      d.onclick = () => { if (state.m !== k) { state.m = k; svg.call(zoom.transform, d3.zoomIdentity); T = d3.zoomIdentity; render(true); } wrap.scrollIntoView({ behavior: "smooth", block: "center" }); };
+      box.appendChild(d);
+    });
+  })();
+  (function groups() {
+    const box = document.getElementById("groups");
+    A.groups.forEach((g, k) => {
+      const d = document.createElement("div"); d.className = "box grp";
+      const mix = EDS.map(e => `<i title="${ED[e].long}: ${g.eds[e] || 0}" style="width:${100 * (g.eds[e] || 0) / g.n}%;background:var(--${e})"></i>`).join("");
+      const prof = F.map((f, j) => {
+        const z = g.centroid[j], w = Math.min(Math.abs(z), 3) / 3 * 50;
+        return `<div class="pr"><span>${f.label}</span><span class="zb"><i style="left:${z >= 0 ? 50 : 50 - w}%;width:${Math.max(w, 1)}%;background:var(--g${k})"></i></span></div>`;
+      }).join("");
+      d.innerHTML = `<h3><i style="background:var(--g${k})"></i>${g.name}<small>${nf(g.n)}</small></h3><p class="d">${g.desc}</p>${prof}
+        <div class="mixbar">${mix}</div><div class="eg">${andList(EDS.filter(e => g.eds[e]).map(e => `${ED[e].name} ${g.eds[e]}`))}</div>
+        <div class="eg">Best known: ${g.examples.join(", ")}</div>`;
+      d.onclick = () => {
+        state.c = "group"; state.hideGrp = new Set(A.groups.map((_, x) => x).filter(x => x !== k)); state.hideEd.clear();
+        colourScale(); legend(); controls(); drawDots(false); delaunay = null; drawLabels(); writeHash();
+        wrap.scrollIntoView({ behavior: "smooth", block: "center" });
+      };
+      box.appendChild(d);
+    });
+  })();
+  (function loadings() {
+    const t = document.getElementById("load"), L = A.pca.loadings, v = A.pca.var;
+    document.getElementById("pc12").textContent = pf(v[0] + v[1]);
+    const cell = x => {
+      const c = x >= 0 ? "--pos" : "--neg", a = Math.min(1, Math.abs(x) / 0.6);
+      return `<td class="c" style="background:color-mix(in srgb, var(${c}) ${Math.round(a * 55)}%, transparent)">${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(2)}</td>`;
+    };
+    t.innerHTML = `<thead><tr><th>Measure</th>${v.map((x, k) => `<th>PC${k + 1} · ${pf(x)}</th>`).join("")}</tr></thead><tbody>` +
+      F.map((f, j) => `<tr><td>${f.label}</td>${L.map(row => cell(row[j])).join("")}</tr>`).join("") + "</tbody>";
+  })();
+  (function mix() {
+    const m = A.mix;
+    document.getElementById("mixSub").innerHTML = `Of each university's ${A.k_nn} most similar universities in the ten measures, <b>${pf(m.observed)}</b> are in another region. If region made no difference, it would be about <b>${pf(m.expected)}</b>. So where a university is still tells you a lot about its profile. By region (the black tick marks what no regional difference would give, for that region's size):`;
+    const tot = d3.sum(EDS, k => W.counts[k]);
+    document.getElementById("mix").innerHTML = EDS.map(k => {
+      const exp = 1 - (W.counts[k] - 1) / (tot - 1);
+      return `<div class="r"><span>${ED[k].long.replace(/^the /, "")}</span><span class="t"><i style="width:${100 * m.by_ed[k]}%;background:var(--${k})"></i><u style="left:${100 * exp}%"></u></span><span class="n">${pf(m.by_ed[k])}</span></div>`;
+    }).join("");
+  })();
+
+  // ---- go ----------------------------------------------------------------------------------
+  readHash();
+  size();
+  render(false);
+  if (state.pin) showCard(state.pin, true);
+  let rz = 0;
+  addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { const w = wrap.clientWidth; if (Math.abs(w - Wd) < 2) return; size(); svg.call(zoom.transform, d3.zoomIdentity); T = d3.zoomIdentity; render(false); }, 150); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => render(false));
+  addEventListener("hashchange", () => { const before = JSON.stringify([state.m, state.px, state.py, state.c, state.pin && state.pin.id]); readHash(); if (JSON.stringify([state.m, state.px, state.py, state.c, state.pin && state.pin.id]) !== before) { render(true); if (state.pin) showCard(state.pin, true); else { card.classList.remove("pinned"); card.hidden = true; } } });
+})();
+</script>
+</body>
+</html>

@@ -13,6 +13,7 @@ Interactive maps of higher education in the UK, the EU, the US, Canada, Australi
 | [UK universities](https://sthsci.github.io/cooked-whatif/universities/) | All 149 UK universities as the sum of their courses: AI exposure, fame and 18 more measures, with PCA, UMAP and a Bonsai tree | [`universities/`](universities/README.md) |
 | [Make your university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | Pick any UK, EU or US university: the smallest change to a real league table's recipe that puts it top (six UK tables; THE, ARWU and Leiden for the EU and the US), with a fudge meter, a weights playground and a Bayesian believability score | [`universities/`](universities/README.md), [`eu/`](eu/README.md), [`us/`](us/README.md) |
 | [Design the world's #1](https://sthsci.github.io/cooked-whatif/world/) | Set your own weights on ten measures shared by 2,017 universities in the UK, the EU, the US, Canada, Australia, New Zealand and East Asia, see which comes top, and download its card as a PNG | [`world/`](world/README.md) |
+| [Every university on one map](https://sthsci.github.io/cooked-whatif/world/atlas.html) | All 2,017 universities from the regional editions on one map with PCA, UMAP and t-SNE, coloured by region, profile group or any of ten shared measures, with each university's closest matches at home and abroad | [`world/`](world/README.md) |
 | [EU universities](https://sthsci.github.io/cooked-whatif/eu/) | 766 universities across the 27 EU countries from ETER: AI exposure from each university's graduates by field of study, fame and 18 more measures, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings | [`eu/`](eu/README.md) |
 | [US universities](https://sthsci.github.io/cooked-whatif/us/) | 698 universities across the 50 states and DC from IPEDS and the College Scorecard: AI exposure from each university's graduates by field of study, fame, pay, selectivity and 16 more measures, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings | [`us/`](us/README.md) |
 | [Canadian universities](https://sthsci.github.io/cooked-whatif/canada/) | 71 degree-granting universities across the ten provinces from Statistics Canada: AI exposure from each university's graduates by field of study, fame and 14 more measures, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings | [`canada/`](canada/README.md) |
@@ -44,7 +45,8 @@ anz/                Australia and New Zealand edition: page, data.js, preview.js
                     TEC and ranking data, build scripts
 east-asia/          Taiwan, South Korea and Hong Kong edition: page, data.js, preview.js, ministry/UGC and ranking data,
                     build scripts
-world/              Design the world's #1: page, data.js (the pool of every regional edition), build scripts
+world/              Design the world's #1 (index.html) and every university on one map (atlas.html): data.js (the pool
+                    of every regional edition), atlas.js (PCA, UMAP and t-SNE), build scripts
 imperial/           Imperial programmes edition: map, explorer, data.js, data and build scripts
 oxford/             Oxford programmes: page, data.js, course list and generated data
 cambridge/          Cambridge programmes: page, data.js, course list and generated data

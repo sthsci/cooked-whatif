@@ -23,10 +23,22 @@ Set your own weights on ten measures shared by 2,017 universities in the UK, the
 - **STEM** leaves out medicine and health in every edition (the UK edition's own STEM share counts them).
 - **Left out:** size and international students. The UK data used here (LEO) counts only UK-domiciled graduates, so neither would compare with the other editions' figures.
 
+## Every university on one map
+
+**[sthsci.github.io/cooked-whatif/world/atlas.html](https://sthsci.github.io/cooked-whatif/world/atlas.html)** puts the same 2,017 universities on one map with PCA, UMAP and t-SNE (`scripts/embed_world.py`, written to `atlas.js`, `atlas-preview.js` and `data/atlas.csv`).
+
+- **Features.** The ten measures above, except that the share of women graduates is used as it is (not its distance from 50%), so mostly-women and mostly-men universities land apart. Research volume, profile and age are logged; each measure is z-scored across the pool and capped at ±3; a missing value counts as average.
+- **Maps.** PCA (first four components; PC1 33%, PC2 22%), UMAP (30 neighbours, minimum distance 0.35) and t-SNE (perplexity 40, PCA start), all seeded. Switching method animates each university from one layout to the other.
+- **How faithful.** Of each university's 10 nearest neighbours in the ten measures, t-SNE keeps 50% among its 10 nearest dots, UMAP 28% and PCA 12% (trustworthiness 0.98, 0.92 and 0.84).
+- **Profile groups.** k-means with k = 7, named from the centroids: famous research universities, younger comprehensive universities, technical universities, medical and health universities, desk-based teaching universities, arts and humanities colleges, and hands-on teaching universities. Silhouette scores are low (about 0.17 for any k from 5 to 10), so these are a convenient partition, not natural clusters.
+- **Neighbours.** Each card lists the three universities most alike in all ten measures and the most alike in another region; pinning a university draws lines to them, which shows what each map keeps and loses.
+- **Regions.** 35% of each university's 10 nearest neighbours are in another region, against about 71% if region made no difference. Part of that is real, and part is each edition classifying fields slightly differently.
+
 ## Rebuilding
 
 ```
 python3 -I scripts/fetch_uk_wikidata.py                                              # data/sources/uk_wikidata.csv
 python3 -I ../us/scripts/fetch_openalex.py RORS.txt data/sources/openalex_uk_eu.csv    # RORs of the UK and EU universities
 python3 -I scripts/build_world.py                                                    # data/world.csv, data.js
+python3 -I scripts/embed_world.py                                                    # atlas.js, atlas-preview.js, data/atlas.csv
 ```
