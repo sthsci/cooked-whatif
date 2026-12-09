@@ -1,108 +1,514 @@
 leiden_id,rank_asia,name,short,country,p,p_top10,pp_top10,ror
+1138,1,Shanghai Jiao Tong University,Shanghai Jiao Tong Univ,CN,40968,5936,14.5,0220qvk04
+1408,2,Sichuan University,Sichuan Univ,CN,38096,5543,14.5,011ashp19
+1127,3,Zhejiang University,Zhejiang Univ,CN,37662,5818,15.4,00a2xv884
+1533,4,Central South University,Cent South Univ,CN,34080,5004,14.7,00f1zfq44
+1412,5,Sun Yat-sen University,Sun Yat-sen Univ,CN,32697,4586,14.0,0064kty71
+1140,6,Huazhong University of Science and Technology,Huazhong Univ Sci & Technol,CN,30123,4667,15.5,00p991c53
+1125,7,Tsinghua University,Tsinghua Univ,CN,28680,5214,18.2,03cve4549
+1124,8,Peking University,Peking Univ,CN,28503,4244,14.9,02v51f717
+1419,9,Xi'an Jiaotong University,Xi'an Jiaotong Univ,CN,27646,3759,13.6,017zhmm22
+10435,10,University of the Chinese Academy of Sciences,Univ Chinese Acad Sci,CN,25968,3660,14.1,05qbk4x57
+1409,11,Harbin Institute of Technology,Harbin Inst Technol,CN,25743,3792,14.7,01yqg2h08
+1141,12,Wuhan University,Wuhan Univ,CN,24184,3798,15.7,033vjfk17
+1128,13,University of Science and Technology of China,Univ Sci & Technol China,CN,23998,3578,14.9,04c4dkn09
+1137,14,Fudan University,Fudan Univ,CN,22819,3194,14.0,013q1eq08
+1126,15,Jilin University,Jilin Univ,CN,22424,2999,13.4,00js3aw79
+1134,16,Shandong University,Shandong Univ,CN,21999,2917,13.3,0207yh398
+1534,17,Southeast University,Southeast Univ,CN,21022,2896,13.8,04ct4d772
+1411,18,Tianjin University,Tianjin Univ,CN,20987,2940,14.0,012tb2g32
+1416,19,Tongji University,Tongji Univ,CN,20685,3061,14.8,03rc6as71
+3340,20,Zhengzhou University,Zhengzhou Univ,CN,19937,2664,13.4,04ypx8c21
+55225,21,Chinese Academy of Medical Sciences & Peking Union Medical College,Chinese Acad Med Sci & Peking Union Med Coll,CN,19666,2417,12.3,02drdmm93
 2340,22,Seoul National University,Seoul Natl Univ,KR,19282,1843,9.6,04h9pn542
+1407,23,Northwestern Polytechnical University,Northwestern Polytech Univ,CN,17907,2853,15.9,01y0j0j86
+3331,24,Chongqing University,Chongqing Univ,CN,17836,2699,15.1,023rhb549
+1536,26,South China University of Technology,South China Univ Technol,CN,17330,2494,14.4,0530pts50
+3334,28,Beijing Institute of Technology,Beijing Inst Technol,CN,16557,2463,14.9,01skt4w74
+3327,29,Soochow University,Soochow Univ,CN,16383,1926,11.8,05t8y2r12
+3329,30,Capital Medical University,Capital Med Univ,CN,15971,1586,9.9,013xs5b60
+3336,31,Beihang University,Beihang Univ,CN,15851,2247,14.2,00wk2mp56
+1410,33,Dalian University of Technology,Dalian Univ Technol,CN,15558,2034,13.1,023hj5876
+3351,34,"Northeastern University, China",Northeastern Univ - China,CN,15378,1973,12.8,03awzbc87
+3328,35,University of Electronic Science and Technology of China,Univ Electron Sci & Technol China,CN,14703,2113,14.4,04qr3zq92
+3352,36,Jiangsu University,Jiangsu Univ,CN,14675,2282,15.6,03jc41j30
+3410,37,China University of Mining and Technology,China Univ Min & Technol,CN,14275,1612,11.3,01xt2dr21
 2347,38,Yonsei University,Yonsei Univ,KR,14038,1498,10.7,01wjejq96
+1136,39,Nanjing University,Nanjing Univ,CN,13993,1986,14.2,01rxvg760
+1538,40,University of Science and Technology Beijing,Univ Sci & Technol Beijing,CN,13528,1922,14.2,02egmk993
+1413,41,Xiamen University,Xiamen Univ,CN,13507,1723,12.8,00mcjh785
+9594,42,Shenzhen University,Shenzhen Univ,CN,13207,2137,16.2,01vy4gh70
+3343,43,Nanjing University of Aeronautics and Astronautics,Nanjing Univ Aeronaut & Astronaut,CN,12945,1385,10.7,01scyh794
 1133,45,University of Hong Kong,Univ Hong Kong,HK,12581,2086,16.6,02zhqgq86
+1537,46,Hunan University,Hunan Univ,CN,12381,2206,17.8,05htk5m33
+9592,48,Jiangnan University,Jiangnan Univ,CN,12210,1677,13.7,04mkzax54
 1131,49,Hong Kong Polytechnic University,Hong Kong Polytech Univ,HK,12060,2370,19.7,0030zas98
+3367,50,Nanchang University,Nanchang Univ,CN,11888,1545,13.0,042v6xz23
+1414,51,Beijing Normal University,Beijing Normal Univ,CN,11804,1666,14.1,022k4wk35
+3335,52,Nanjing Medical University,Nanjing Med Univ,CN,11800,1370,11.6,059gcgy73
+3395,53,Qingdao University,Qingdao Univ,CN,11690,1688,14.4,021cj6z65
+3375,54,Southwest Jiaotong University,Southwest Jiaotong Univ,CN,11687,1670,14.3,00hn7w693
+1135,55,Lanzhou University,Lanzhou Univ,CN,11606,1505,13.0,01mkqqe32
+1139,56,Nankai University,Nankai Univ,CN,11429,1835,16.1,01y1kjr75
+3359,57,Wuhan University of Technology,Wuhan Univ Technol,CN,11428,1434,12.6,03fe7t173
+3346,59,Nanjing University of Science and Technology,Nanjing Univ Sci & Technol,CN,11261,1290,11.5,00xp9wg62
+1417,61,Shanghai University,Shanghai Univ,CN,11095,1311,11.8,006teas31
+1415,62,China Agricultural University,China Agr Univ,CN,10957,1926,17.6,04v3ywz14
+3358,63,Beijing University of Technology,Beijing Univ Technol,CN,10950,1378,12.6,037b1pp87
 2361,65,Sungkyunkwan University,Sungkyunkwan Univ,KR,10690,1053,9.9,04q78tk20
 2420,66,National Taiwan University,Natl Taiwan Univ,TW,10597,834,7.9,05bqach95
 1129,67,The Chinese University of Hong Kong,Chinese Univ Hong Kong,HK,10511,1813,17.2,00t33hh48
+3374,70,Yangzhou University,Yangzhou Univ,CN,10136,1144,11.3,03tqb8s11
+3341,71,Xidian University,Xidian Univ,CN,9987,1366,13.7,05s92vm98
+3401,72,Guangxi University,Guangxi Univ,CN,9892,1124,11.4,02c9qn167
 2335,73,Korea University,Korea Univ,KR,9830,999,10.2,047dqcg40
+3353,77,Southwest University,Southwest Univ,CN,9372,1168,12.5,01kj4z117
+3413,78,Hohai University,Hohai Univ,CN,9332,1171,12.6,01wd4xt90
+1418,79,East China University of Science and Technology,East China Univ Sci & Technol,CN,9282,1052,11.3,01vyrm377
+3419,80,Kunming University of Science and Technology,Kunming Univ Sci & Technol,CN,9139,966,10.6,00xyeez13
+3357,81,Zhejiang University of Technology,Zhejiang Univ Technol,CN,9129,1111,12.2,02djqfd08
+3350,82,Ocean University of China,Ocean Univ China,CN,9100,1088,12.0,04rdtx186
+3356,84,Northwest Agriculture & Forestry University,Northwest Agr & Forestry Univ,CN,9007,1500,16.7,0051rme32
+3391,85,Ningbo University,Ningbo Univ,CN,8973,953,10.6,03et85d35
+3348,86,National University of Defense Technology,Natl Univ Defense Technol,CN,8953,978,10.9,05d2yfz11
+3370,87,Southern Medical University,Southern Med Univ,CN,8836,1267,14.3,01vjw4z39
+3362,88,Jinan University,Jinan Univ,CN,8748,1220,13.9,02xe5ns62
+3363,89,Chongqing Medical University,Chongqing Med Univ,CN,8717,929,10.7,017z00e58
+9604,90,Guangdong University of Technology,Guangdong Univ Technol,CN,8700,1182,13.6,04azbjn80
+3397,91,Wenzhou Medical University,Wenzhou Med Univ,CN,8668,1047,12.1,00rd5t069
+3347,92,Nanjing Tech University,Nanjing Tech Univ,CN,8622,942,10.9,03sd35x91
+3394,93,Hefei University of Technology,Hefei Univ Technol,CN,8604,960,11.2,02czkny70
+3364,94,Beijing Jiaotong University,Beijing Jiaotong Univ,CN,8562,1067,12.5,01yj56c84
+3380,95,China University of Geosciences,China Univ Geosci,CN,8485,1366,16.1,04gcegc37
+3361,97,Fuzhou University,Fuzhou Univ,CN,8452,1097,13.0,011xvna82
+9654,98,Guizhou University,Guizhou Univ,CN,8412,980,11.7,02wmsc916
 1130,99,City University of Hong Kong,City Univ Hong Kong,HK,8390,1584,18.9,03q8dnn23
+18700,100,Southern University of Science and Technology,Southern Univ Sci & Technol,CN,8282,1451,17.5,049tv2d57
+9678,102,China University of Petroleum East China,China Univ Petrol East China,CN,8265,1135,13.7,05gbn2817
+1535,104,East China Normal University,East China Normal Univ,CN,8150,1076,13.2,02n96ep67
+9662,106,Nanjing Forestry University,Nanjing Forestry Univ,CN,8123,1224,15.1,03m96p165
+3421,107,North China Electric Power University,North China Elect Power Univ,CN,8080,977,12.1,04qr5t414
+3339,108,Nanjing Agricultural University,Nanjing Agr Univ,CN,7985,1074,13.5,05td3s095
+3332,109,Beijing University of Chemical Technology,Beijing Univ Chem Technol,CN,7984,1082,13.6,00df5yc52
+3338,113,China Medical University,China Med Univ,CN,7740,1170,15.1,032d4f246
+3388,115,Harbin Engineering University,Harbin Engn Univ,CN,7512,867,11.5,03x80pn82
+10338,116,Shandong University of Science and Technology,Shandong Univ Sci & Technol,CN,7505,773,10.3,04gtjhw98
+9600,120,Fujian Medical University,Fujian Med Univ,CN,7310,689,9.4,050s6ns64
 34030,121,National Yang Ming Chiao Tung University,Natl Yang Ming Chiao Tung Univ,TW,7260,590,8.1,00se2k293
+3337,122,Huazhong Agricultural University,Huazhong Agr Univ,CN,7213,1149,15.9,023b72294
 2373,123,Kyung Hee University,Kyung Hee Univ,KR,7070,652,9.2,01zqcg218
+3386,125,Anhui Medical University,Anhui Med Univ,CN,6977,817,11.7,03xb04968
 2383,126,Hanyang University,Hanyang Univ,KR,6965,746,10.7,046865y68
+3420,127,Taiyuan University of Technology,Taiyuan Univ Technol,CN,6926,621,9.0,03kv08d37
 2406,128,Korea Advanced Institute of Science and Technology,Korea Adv Inst Sci & Technol,KR,6904,871,12.6,05apxxy63
+3373,129,South China Agricultural University,South China Agr Univ,CN,6882,951,13.8,05v9jqt67
+18001,130,University of Shanghai for Science and Technology,Univ Shanghai Sci & Technol,CN,6849,818,11.9,00ay9v204
+3409,133,Nantong University,Nantong Univ,CN,6696,654,9.8,02afcvw97
+3371,139,Beijing University of Posts and Telecommunications,Beijing Univ Posts & Telecom,CN,6507,735,11.3,04w9fbh59
+9624,140,Hebei University of Technology,Hebei Univ Technol,CN,6461,678,10.5,018hded08
 2408,141,Pusan National University,Pusan Natl Univ,KR,6404,470,7.3,01an57a31
+3349,142,Donghua University,Donghua Univ,CN,6391,838,13.1,035psfh38
+9610,145,Nanjing University of Information Science and Technology,Nanjing Univ Informat Sci & Technol,CN,6340,748,11.8,02y0rxk19
 2418,146,National Cheng Kung University,Natl Cheng Kung Univ,TW,6324,450,7.1,01b8kcc49
 2354,147,Kyungpook National University,Kyungpook Natl Univ,KR,6261,504,8.1,040c17130
+18037,148,Hainan University,Hainan Univ,CN,6225,741,11.9,03q648j11
+3379,150,Qingdao University of Science and Technology,Qingdao Univ Sci & Technol,CN,6085,633,10.4,041j8js14
+18004,151,Chang’an University,Chang’an Univ,CN,5976,859,14.4,05mxya461
+3344,152,South China Normal University,South China Normal Univ,CN,5955,730,12.3,01kq0pv72
+3366,153,Nanjing Normal University,Nanjing Normal Univ,CN,5945,695,11.7,036trcv74
+3416,154,China University of Petroleum Beijing,China Univ Petrol Beijing,CN,5902,735,12.5,041qf4r12
+3406,155,Anhui University,Anhui Univ,CN,5890,684,11.6,05th6yx34
+10326,156,GuangZhou University,GuangZhou Univ,CN,5808,814,14.0,05ar8rn06
+3396,159,Yanshan University,Yanshan Univ,CN,5784,638,11.0,02txfnf15
+9636,161,Nanjing University of Posts and Telecommunications,Nanjing Univ Posts & Telecom,CN,5744,593,10.3,043bpky34
+9620,162,Xinjiang University,Xinjiang Univ,CN,5665,536,9.5,059gw8r13
+9642,163,Guangzhou Medical University,Guangzhou Med Univ,CN,5662,609,10.8,00zat6v61
+18000,165,Southwest Petroleum University,Southwest Petrol Univ,CN,5623,569,10.1,03h17x602
+9589,166,Sichuan Agricultural University,Sichuan Agr Univ,CN,5617,645,11.5,0388c3403
+3383,169,Henan University,Henan Univ,CN,5569,761,13.7,003xyzq10
+3382,170,Yunnan University,Yunnan Univ,CN,5531,569,10.3,0040axw97
+3360,171,Harbin Medical University,Harbin Med Univ,CN,5528,588,10.6,05jscf583
+52672,174,Shandong First Medical University,Shandong First Med Univ,CN,5372,552,10.3,05jb9pq57
+10332,175,Dalian Maritime University,Dalian Maritime Univ,CN,5358,587,11.0,002b7nr53
+18012,177,Xi'an University of Architecture and Technology,Xi'an Univ Arch & Technol,CN,5343,658,12.3,04v2j2k71
+3417,180,Zhejiang Sci-Tech University,Zhejiang Sci-Tech Univ,CN,5296,505,9.5,03893we55
+54644,181,China University of Geosciences Beijing,China Univ Geosci Beijing,CN,5263,626,11.9,04q6c7p66
+3418,182,Beijing Forestry University,Beijing Forestry Univ,CN,5226,698,13.4,04xv2pc41
+3399,183,Northeast Forestry University,Northeast Forestry Univ,CN,5216,550,10.5,02yxnh564
 2856,186,Chung-Ang University,Chung-Ang Univ,KR,5127,468,9.1,01r024a98
+3368,187,Shaanxi Normal University,Shaanxi Normal Univ,CN,5095,578,11.3,0170z8493
+3392,189,Northwest University,Northwest Univ,CN,5086,536,10.5,00z3td547
+9541,190,Northeast Agricultural University,Northeast Agr Univ,CN,5069,950,18.7,0515nd386
+9676,191,Hangzhou Dianzi University,Hangzhou Dianzi Univ,CN,5044,511,10.1,0576gt767
+3408,192,Hebei Medical University,Hebei Med Univ,CN,4989,356,7.1,04eymdx19
 2397,193,Catholic University of Korea,Cath Univ Korea,KR,4986,372,7.5,01fpnj063
 1132,194,Hong Kong University of Science and Technology,Hong Kong Univ Sci & Technol,HK,4955,910,18.4,00q4vv597
 2357,196,Chonnam National University,Chonnam Natl Univ,KR,4862,372,7.6,05kzjxq56
+10330,199,Xi'An University of Technology,Xi'An Univ Technol,CN,4829,526,10.9,038avdt50
+10325,201,Wuhan University of Science and Technology,Wuhan Univ Sci & Technol,CN,4795,532,11.1,00e4hrk88
+9674,202,Lanzhou University of Technology,Lanzhou Univ Technol,CN,4790,360,7.5,03panb555
+9682,205,Henan Polytechnic University,Henan Polytech Univ,CN,4644,466,10.0,05vr1c885
 2389,209,University of Ulsan,Univ Ulsan,KR,4579,368,8.0,02c2f8975
+9658,211,Changzhou University,Changzhou Univ,CN,4555,467,10.2,04ymgwq66
+3376,214,Tianjin Medical University,Tianjin Med Univ,CN,4446,467,10.5,02mh8wx89
 2371,216,Chungnam National University,Chungnam Natl Univ,KR,4422,300,6.8,0227as991
+9652,219,Shandong University of Technology,Shandong Univ Technol,CN,4337,383,8.8,02mr3ar13
+54733,220,Jiangsu University of Science and Technology,Jiangsu Univ Sci & Technol,CN,4333,471,10.9,00tyjp878
+9668,222,Shaanxi University of Science and Technology,Shaanxi Univ Sci & Technol,CN,4321,487,11.3,034t3zs45
+9632,223,Shanghai University of Traditional Chinese Medicine,Shanghai Univ Tradit Chinese Med,CN,4319,561,13.0,00z27jk27
+3389,224,Hunan Normal University,Hunan Normal Univ,CN,4295,500,11.6,053w1zy07
 2425,225,Chang Gung University,Chang Gung Univ,TW,4262,346,8.1,00d80zx46
+18021,226,Chengdu University of Technology,Chengdu Univ Technol,CN,4258,469,11.0,05pejbw21
+156,227,University of Macau,Univ Macau,MO,4251,723,17.0,01r4q9n85
+18002,229,Fujian Agriculture and Forestry University,Fujian Agr & Forestry Univ,CN,4245,484,11.4,04kx2sy84
+3372,230,Zhejiang Normal University,Zhejiang Normal Univ,CN,4231,686,16.2,01vevwk45
+3330,231,Air Force Medical University,Air Force Med Univ,CN,4221,620,14.7,00ms48f15
+18043,233,University of South China,Univ South China,CN,4213,492,11.7,03mqfn238
+9596,234,Renmin University of China,Renmin Univ China,CN,4191,536,12.8,041pakw92
 2395,235,Jeonbuk National University,Jeonbuk Natl Univ,KR,4189,324,7.7,05q92br09
+9680,237,North University of China,North Univ China,CN,4178,399,9.6,047bp1713
+3354,238,China Pharmaceutical University,China Pharmaceut Univ,CN,4169,551,13.2,01sfm2718
+9597,239,Guangxi Medical University,Guangxi Med Univ,CN,4159,361,8.7,03dveyr97
+3407,242,Shandong Normal University,Shandong Normal Univ,CN,4125,481,11.7,01wy3h363
+3342,245,Army Medical University,Army Med Univ,CN,4067,507,12.5,05w21nn13
+3369,246,Xiangtan University,Xiangtan Univ,CN,4064,443,10.9,00xsfaz62
+3345,249,Northeast Normal University,Northeast Normal Univ,CN,3986,491,12.3,02rkvz144
+3402,253,University of Jinan,Univ Jinan,CN,3958,418,10.5,02mjz6f26
 9700,254,Yeungnam University,Yeungnam Univ,KR,3945,481,12.2,05yc6p159
+3384,255,Shanxi University,Shanxi Univ,CN,3940,374,9.5,03y3e3s17
+3423,256,Tianjin Polytechnic University,Tianjin Polytech Univ,CN,3914,367,9.4,00xsr9m91
+18535,258,Zhejiang Chinese Medical University,Zhejiang Chinese Med Univ,CN,3881,444,11.4,04epb4p87
+10333,260,Nanjing University of Chinese Medicine,Nanjing Univ Chinese Med,CN,3837,473,12.3,04523zj19
+18546,263,Guangzhou University of Chinese Medicine,Guangzhou Univ Chinese Med,CN,3826,460,12.0,03qb7bg95
+18701,265,Anhui University of Science and Technology,Anhui Univ Sci & Technol,CN,3793,258,6.8,00q9atg80
+9650,266,Henan University of Science and Technology,Henan Univ Sci & Technol,CN,3782,338,8.9,05d80kz58
+10327,267,Xuzhou Medical College,Xuzhou Med Coll,CN,3778,422,11.2,04fe7hy80
 18069,268,Gachon University,Gachon Univ,KR,3760,435,11.6,03ryywt80
+3403,271,Northwest Normal University,Northwest Normal Univ,CN,3717,340,9.2,00gx3j908
+3381,272,Central China Normal University,Cent China Normal Univ,CN,3711,576,15.5,03x1jna21
+18042,274,Shanghai University of Engineering Science,Shanghai Univ Engn Sci,CN,3690,361,9.8,0557b9y08
 2407,276,Pohang University of Science and Technology,Pohang Univ Sci & Technol,KR,3645,449,12.3,04xysgw12
+18711,277,Yangtze University,Yangtze Univ,CN,3638,331,9.1,05bhmhz54
+19158,283,Xi'an University of Science and Technology,Xi'an Univ Sci & Technol,CN,3568,358,10.0,046fkpt18
+18023,284,Shanxi Medical University,Shanxi Med Univ,CN,3552,323,9.1,0265d1010
+3400,286,Hebei University,Hebei Univ,CN,3540,349,9.9,01p884a79
+9670,288,Shanghai Ocean University,Shanghai Ocean Univ,CN,3532,365,10.3,04n40zv07
+19210,289,Chengdu University of Traditional Chinese Medicine,Chengdu Univ Tradit Chinese Med,CN,3522,710,20.2,00pcrz470
 2404,291,Konkuk University,Konkuk Univ,KR,3510,268,7.6,025h1m602
 2417,292,National Tsing Hua University,Natl Tsing Hua Univ,TW,3502,276,7.9,00zdnkx70
+3411,293,Shantou University,Shantou Univ,CN,3490,399,11.4,01a099706
+10329,295,Changsha University of Science and Technology,Changsha Univ Sci & Technol,CN,3487,431,12.4,03yph8055
+9612,296,Dalian Medical University,Dalian Med Univ,CN,3482,410,11.8,04c8eg608
+18017,300,Guilin University of Technology,Guilin Univ Technol,CN,3459,303,8.8,03z391397
+3390,302,Shandong Agricultural University,Shandong Agr Univ,CN,3437,466,13.5,02ke8fw32
+33823,303,Minzu University of China,Minzu Univ China,CN,3420,316,9.2,0044e2g62
+18542,304,Chongqing University of Posts and Telecommunications,Chongqing Univ Posts & Telecom,CN,3403,388,11.4,03dgaqz26
+18010,307,Southwest University of Science and Technology,Southwest Univ Sci & Technol,CN,3384,285,8.4,04d996474
+9626,310,Fujian Normal University,Fujian Normal Univ,CN,3322,403,12.1,020azk594
 3756,311,Taipei Medical University,Taipei Med Univ,TW,3315,382,11.5,05031qk94
+18707,313,Beijing Technology and Business University,Beijing Technol & Business Univ,CN,3279,540,16.5,013e0zm98
+18027,316,Guilin University of Electronic Technology,Guilin Univ Electron Technol,CN,3248,262,8.1,05arjae42
 3737,317,Gyeongsang National University,Gyeongsang Natl Univ,KR,3238,250,7.7,00saywf64
 9723,318,Dongguk University,Dongguk Univ,KR,3228,288,8.9,057q6n778
+10337,320,Tianjin University of Technology,Tianjin Univ Technol,CN,3224,330,10.2,00zbe0w13
 2369,321,Inha University,Inha Univ,KR,3217,291,9.0,01easw929
 3740,322,Kangwon National University,Kangwon Natl Univ,KR,3208,237,7.4,01mh5ph17
+10339,325,Beijing University of Chinese Medicine,Beijing Univ Chinese Med,CN,3187,394,12.4,05damtm70
+18702,326,Hubei University of Technology,Hubei Univ Technol,CN,3187,274,8.6,02d3fj342
+3414,327,Hangzhou Normal University,Hangzhou Normal Univ,CN,3185,451,14.2,014v1mr15
+3333,328,Second Military Medical University,Second Mil Med Univ,CN,3175,369,11.6,04tavpn47
+18008,332,Harbin University of Science and Technology,Harbin Univ Sci & Technol,CN,3139,247,7.9,04e6y1282
 2380,333,Ewha Womans University,Ewha Womans Univ,KR,3136,276,8.8,053fp5c05
+18030,334,China Three Gorges University,China Three Gorges Univ,CN,3124,310,9.9,0419nfc77
+3393,336,Henan Normal University,Henan Normal Univ,CN,3102,312,10.1,00s13br28
+18005,337,Anhui Agricultural University,Anhui Agr Univ,CN,3100,395,12.8,0327f3359
+3422,339,Wenzhou University,Wenzhou Univ,CN,3094,402,13.0,020hxh324
 3753,341,"China Medical University, Taiwan",China Med Univ - Taiwan,TW,3080,321,10.4,00v408z34
+18006,342,Huaqiao University,Huaqiao Univ,CN,3076,372,12.1,03frdh605
+18028,343,Kunming Medical University,Kunming Med Univ,CN,3074,227,7.4,038c3w259
+9656,344,Yantai University,Yantai Univ,CN,3056,314,10.3,01rp41m56
+18016,348,Henan University of Technology,Henan Univ Technol,CN,3031,287,9.5,05sbgwt55
+18540,349,Shanghai Maritime University,Shanghai Maritime Univ,CN,3030,382,12.6,04z7qrj66
+9606,351,China Jiliang University,China Jiliang Univ,CN,3027,250,8.3,05v1y0t93
 3748,352,Sejong University,Sejong Univ,KR,3025,437,14.4,00aft1q37
+9614,353,Tianjin University of Science and Technology,Tianjin Univ Sci & Technol,CN,3001,375,12.5,018rbtf37
 2393,356,Ajou University,Ajou Univ,KR,2956,274,9.3,03tzb2h73
 2434,357,National Taiwan University of Science and Technology,Natl Taiwan Univ Sci & Technol,TW,2950,277,9.4,00q09pe49
+9666,358,Anhui University of Technology,Anhui Univ Technol,CN,2941,329,11.2,02qdtrq21
 3744,359,Chungbuk National University,Chungbuk Natl Univ,KR,2930,195,6.7,02wnxgj78
+10335,360,Henan Agricultural University,Henan Agr Univ,CN,2921,355,12.2,04eq83d71
+10331,362,Qufu Normal University,Qufu Normal Univ,CN,2895,205,7.1,03ceheh96
+9618,363,Hubei University,Hubei Univ,CN,2886,336,11.7,03a60m280
+18020,365,Shihezi University,Shihezi Univ,CN,2867,289,10.1,04x0kvm78
+54734,367,Changchun University of Science and Technology,Changchun Univ Sci & Technol,CN,2867,181,6.3,007mntk44
+18024,375,Lanzhou Jiaotong University,Lanzhou Jiaotong Univ,CN,2804,251,8.9,03144pv92
+19157,376,Jiangxi University of Science and Technology,Jiangxi Univ Sci & Technol,CN,2788,287,10.3,03q0t9252
+3405,380,Liaocheng University,Liaocheng Univ,CN,2760,297,10.7,03yh0n709
+18026,381,Hunan Agricultural University,Hunan Agr Univ,CN,2756,408,14.8,01dzed356
+9640,382,Guangxi Normal University,Guangxi Normal Univ,CN,2729,272,10.0,02frt9q65
+19188,384,Ningxia University,Ningxia Univ,CN,2709,246,9.1,04j7b2v61
+19169,387,Shenyang University of Technology,Shenyang Univ Technol,CN,2700,260,9.6,00d7f8730
+18705,388,Dalian Polytechnic University,Dalian Polytech Univ,CN,2692,304,11.3,00c7x4a95
 16188,390,Ulsan National Institute of Science and Technology,Ulsan Natl Inst Sci & Technol,KR,2675,365,13.6,017cjz748
+18036,391,Wuhan Institute of Technology,Wuhan Inst Technol,CN,2673,287,10.7,04jcykh16
+10324,392,Inner Mongolia University,Inner Mongolia Univ,CN,2659,233,8.7,0106qb496
+19176,393,Guizhou Medical University,Guizhou Med Univ,CN,2648,197,7.4,035y7a716
+18692,398,Qilu University of Technology,Qilu Univ Technol,CN,2632,275,10.4,04hyzq608
+19159,399,Suzhou University of Science and Technology,Suzhou Univ Sci & Technol,CN,2624,281,10.7,04en8wb91
+52652,401,Zhejiang A & F University,Zhejiang A & F Univ,CN,2621,361,13.8,02vj4rn06
 2431,403,Kaohsiung Medical University,Kaohsiung Med Univ,TW,2578,184,7.1,03gk81f96
+52645,404,Chengdu University,Chengdu Univ,CN,2577,366,14.2,034z67559
+19197,405,Chongqing Jiaotong University,Chongqing Jiaotong Univ,CN,2564,259,10.1,01t001k65
+19184,406,Gansu Agricultural University,Gansu Agr Univ,CN,2563,258,10.1,05ym42410
 2430,408,National Chung Hsing University,Natl Chung Hsing Univ,TW,2543,153,6.0,05vn3ca78
+18015,410,Qingdao Agricultural University,Qingdao Agr Univ,CN,2522,317,12.6,051qwcj72
 3415,411,Hong Kong Baptist University,Hong Kong Baptist Univ,HK,2513,345,13.7,0145fw131
+52633,412,Zunyi Medical University,Zunyi Med Univ,CN,2508,263,10.5,00g5b0g93
+3387,413,Shenyang Pharmaceutical University,Shenyang Pharmaceut Univ,CN,2496,271,10.9,03dnytd23
+19152,415,Southwest Medical University,Southwest Med Univ,CN,2461,369,15.0,00g2rqs52
+33790,418,Qingdao University of Technology,Qingdao Univ Technol,CN,2452,290,11.8,01qzc0f54
+155,419,Macau University of Science and Technology,Macau Univ Sci & Technol,MO,2449,338,13.8,03jqs2n27
 3742,420,Pukyong National University,Pukyong Natl Univ,KR,2446,192,7.8,0433kqc49
+19198,421,Guangdong Ocean University,Guangdong Ocean Univ,CN,2444,238,9.8,0462wa640
+18040,423,JiLin Agriculture University,JiLin Agr Univ,CN,2441,248,10.1,05dmhhd41
+9630,424,Zhejiang Gongshang University,Zhejiang Gongshang Univ,CN,2424,411,17.0,0569mkk41
+19156,426,ShanghaiTech University,ShanghaiTech Univ,CN,2422,339,14.0,030bhh786
+18537,428,Shenyang Agricultural University,Shenyang Agr Univ,CN,2414,294,12.2,01n7x9n08
+18035,430,Zhengzhou University of Light Industry,Zhengzhou Univ Light Industry,CN,2403,227,9.4,05fwr8z16
 3755,435,National Taipei University of Technology,Natl Taipei Univ Technol,TW,2382,172,7.2,00cn92c09
+18032,440,Hunan University of Science and Technology,Hunan Univ Sci & Technol,CN,2349,258,11.0,02m9vrb24
+3385,441,Shanghai Normal University,Shanghai Normal Univ,CN,2349,272,11.6,01cxqmw89
+18041,442,North China University of Science and Technology,North China Univ Sci & Technol,CN,2330,169,7.3,04z4wmb81
+9616,443,Jiangxi Normal University,Jiangxi Normal Univ,CN,2329,240,10.3,05nkgk822
+18003,444,Xinjiang Medical University,Xinjiang Med Univ,CN,2328,180,7.7,01p455v08
+18773,445,Chongqing University of Technology,Chongqing Univ Technol,CN,2326,254,10.9,04vgbd477
+9628,446,Heilongjiang University,Heilongjiang Univ,CN,2324,220,9.4,04zyhq975
 9713,450,Hallym University,Hallym Univ,KR,2297,192,8.4,03sbhge02
 2415,451,National Central University,Natl Cent Univ,TW,2273,133,5.9,00944ve71
+19166,453,North China University of Water Resources and Electric Power,North China Univ Water Resources & Elect Power,CN,2236,211,9.4,03acrzv41
+55395,458,Zhejiang University of Science and Technology,Zhejiang Univ Sci & Technol,CN,2183,252,11.5,05mx0wr29
+3404,460,Anhui Normal University,Anhui Normal Univ,CN,2173,169,7.8,05fsfvw79
+55394,462,Liaoning Technical University,Liaoning Tech Univ,CN,2152,164,7.6,01n2bd587
 9711,463,Dankook University,Dankook Univ,KR,2152,160,7.5,058pdbn81
+18708,466,Southwestern University of Finance and Economics,Southwestern Univ Finance & Econ,CN,2146,331,15.4,04ewct822
+18709,468,Zhejiang Ocean University,Zhejiang Ocean Univ,CN,2145,272,12.7,03mys6533
+18548,470,Hebei Agricultural University,Hebei Agr Univ,CN,2143,269,12.6,009fw8j44
 2428,471,National Sun Yat-sen University,Natl Sun Yat-sen Univ,TW,2141,139,6.5,00mjawt10
+18029,475,Shanghai Institute of Technology,Shanghai Inst Technol,CN,2129,198,9.3,00fjzqj15
+18545,478,Wuhan Textile University,Wuhan Textile Univ,CN,2115,219,10.4,02jgsf398
+18704,480,Jiangxi Agricultural University,Jiangxi Agr Univ,CN,2089,226,10.8,00dc7s858
+3398,481,Capital Normal University,Capital Normal Univ,CN,2089,192,9.2,005edt527
+18778,484,Inner Mongolia Agricultural University,Inner Mongolia Agr Univ,CN,2080,162,7.8,015d0jq83
+19181,486,Xihua University,Xihua Univ,CN,2073,225,10.9,04gwtvf26
+18712,489,Shanghai University of Electric Power,Shanghai Univ Elect Power,CN,2055,217,10.5,02w4tny03
+19196,491,Shanxi Agricultural University,Shanxi Agr Univ,CN,2046,168,8.2,05e9f5362
+18775,497,East China Jiaotong University,East China Jiaotong Univ,CN,2015,221,10.9,05x2f1m38
+18716,500,Northeast Petroleum University,Northeast Petrol Univ,CN,2010,208,10.3,03net5943
+19175,507,Jimei University,Jimei Univ,CN,1973,183,9.3,03hknyb50
 101154,509,Soonchunhyang University,Soonchunhyang Univ,KR,1971,155,7.9,03qjsrb10
+10523,510,Hangzhou Medical College,Hangzhou Med Coll,CN,1970,221,11.2,05gpas306
+19189,511,Qinghai University,Qinghai Univ,CN,1966,134,6.8,05h33bt13
 9732,518,Seoul National University of Science and Technology,Seoul Natl Univ Sci & Technol,KR,1942,140,7.2,00chfja07
 52635,520,Education University of Hong Kong,Educ Univ Hong Kong,HK,1930,348,18.0,000t0f062
 53041,521,National Kaohsiung University of Science and Technology,Natl Kaohsiung Univ Sci & Technol,TW,1924,179,9.3,00hfj7g70
+10336,523,Jiangsu Normal University,Jiangsu Normal Univ,CN,1919,186,9.7,051hvcm98
+19228,525,Beijing University of Civil Engineering and Architecture,Beijing Univ Civil Engn & Arch,CN,1911,206,10.8,02yj0p855
 9726,532,Inje University,Inje Univ,KR,1881,116,6.1,04xqwq985
+18544,537,Sichuan Normal University,Sichuan Normal Univ,CN,1873,167,8.9,043dxc061
+54735,540,Xi'an Technological University,Xi'an Technol Univ,CN,1870,122,6.5,01t8prc81
+52643,541,Shandong University of Traditional Chinese Medicine,Shandong Univ Tradit Chinese Med,CN,1868,278,14.9,0523y5c19
+18691,542,Air Force Engineering University,Air Force Engn Univ,CN,1866,155,8.3,00seraz22
+18013,544,Nanchang Hangkong University,Nanchang Hangkong Univ,CN,1865,269,14.4,0369pvp92
+52641,545,Shandong Jianzhu University,Shandong Jianzhu Univ,CN,1862,149,8.0,01gbfax37
+18541,546,Tianjin University of Traditional Chinese Medicine,Tianjin Univ Tradit Chinese Med,CN,1858,268,14.4,05dfcz246
+52639,549,Foshan University,Foshan Univ,CN,1835,196,10.7,02xvvvp28
+52634,550,Northeast Electric Power University,Northeast Elect Power Univ,CN,1833,244,13.3,00zqaxa34
+52650,553,Huzhou University,Huzhou Univ,CN,1802,199,11.0,04mvpxy20
+19192,557,Dongguan University of Technology,Dongguan Univ Technol,CN,1787,179,10.0,01m8p7q42
+19199,558,Naval University of Engineering,Naval Univ Engn,CN,1783,139,7.8,056vyez31
 16435,559,Jeju National University,Jeju Natl Univ,KR,1778,134,7.5,05hnb4n85
+19200,563,Ningxia Medical University,Ningxia Med Univ,CN,1764,167,9.5,02h8a1848
+18895,564,Changchun University of Technology,Changchun Univ Technol,CN,1763,156,8.9,052pakb34
+52642,569,Xi'an University of Posts and Telecommunications,Xi'an Univ Posts & Telecom,CN,1751,148,8.5,04jn0td46
+18045,574,Liaoning University,Liaoning Univ,CN,1734,149,8.6,03xpwj629
 3746,578,Chosun University,Chosun Univ,KR,1726,122,7.1,01zt9a375
+52670,580,Anhui Polytechnic University,Anhui Polytech Univ,CN,1715,168,9.8,041sj0284
+18715,581,Taiyuan University of Science and Technology,Taiyuan Univ Sci & Technol,CN,1714,130,7.6,01wcbdc92
+9672,584,Ludong University,Ludong Univ,CN,1708,149,8.7,028h95t32
+18539,585,Yunnan Normal University,Yunnan Normal Univ,CN,1697,143,8.4,00sc9n023
+33795,586,Beijing Information Science & Technology University,Beijing Informat Sci & Technol Univ,CN,1689,145,8.6,04xnqep60
+52651,587,Guangdong Medical University,Guangdong Med Univ,CN,1687,208,12.3,04k5rxe29
 18584,593,Incheon National University,Incheon Natl Univ,KR,1662,119,7.2,02xf7p935
+19172,598,Wuhan Polytechnic University,Wuhan Polytech Univ,CN,1655,139,8.4,05w0e5j23
+52664,600,Yunnan Agricultural University,Yunnan Agr Univ,CN,1646,171,10.4,04dpa3g90
 3743,602,Gwangju Institute of Science and Technology,Gwangju Inst Sci & Technol,KR,1644,165,10.0,024kbgz78
+18034,605,Guangdong Pharmaceutical University,Guangdong Pharmaceut Univ,CN,1628,167,10.3,02vg7mz57
+52638,606,Army Engineering University of PLA,Army Engn Univ PLA,CN,1619,138,8.5,05mgp8x93
+52665,610,Guizhou Normal University,Guizhou Normal Univ,CN,1609,132,8.2,02x1pa065
+18722,612,Sichuan University of Science and Engineering,Sichuan Univ Sci & Engn,CN,1601,104,6.5,053fzma23
 3761,613,National Taiwan Normal University,Natl Taiwan Normal Univ,TW,1599,129,8.1,059dkdx38
+9622,615,Hebei Normal University,Hebei Normal Univ,CN,1595,142,8.9,004rbbw49
+52640,616,University of Science and Technology Liaoning,Univ Sci & Technol Liaoning,CN,1594,97,6.1,03grx7119
+18038,618,Chongqing Normal University,Chongqing Normal Univ,CN,1591,167,10.5,01dcw5w74
+52649,620,Southwest Forestry University,Southwest Forestry Univ,CN,1585,133,8.4,03dfa9f06
+52673,623,Hainan Medical University,Hainan Med Univ,CN,1578,151,9.5,004eeze55
+18720,629,Civil Aviation University of China,Civil Aviat Univ China,CN,1561,115,7.4,03je71k37
+53894,630,Westlake University,Westlake Univ,CN,1560,321,20.6,05hfa4n20
 9794,631,National Defense Medical Center,Natl Defense Med Ctr,TW,1555,85,5.5,02bn97g32
+52667,634,Taizhou University,Taizhou Univ,CN,1553,206,13.2,04fzhyx73
+19214,635,Xi'an Shiyou University,Xi'an Shiyou Univ,CN,1553,97,6.2,040c7js64
+52637,636,East China University of Technology,East China Univ Technol,CN,1550,131,8.4,027385r44
+19215,637,Hunan University of Technology,Hunan Univ Technol,CN,1546,258,16.7,04j3vr751
+52658,641,Xi'an Polytechnic University,Xi'an Polytech Univ,CN,1539,134,8.7,03442p831
+18710,651,Inner Mongolia University of Technology,Inner Mongolia Univ Technol,CN,1518,122,8.0,05564e019
+19174,657,Central University of Finance and Economics,Cent Univ Finance & Econ,CN,1508,188,12.5,008e3hf02
+52647,661,Zhongnan University of Economics and Law,Zhongnan Univ Econ & Law,CN,1495,197,13.2,04yqxxq63
+18547,662,Hebei University of Science and Technology,Hebei Univ Sci & Technol,CN,1492,133,8.9,05h3pkk68
+9664,666,Tianjin Normal University,Tianjin Normal Univ,CN,1475,103,7.0,05x2td559
+19186,668,Shenyang Aerospace University,Shenyang Aerosp Univ,CN,1472,147,10.0,02423gm04
 9708,669,Soongsil University,Soongsil Univ,KR,1468,104,7.1,017xnm587
+18703,670,Yancheng Institute of Technology,Yancheng Inst Technol,CN,1459,127,8.7,04y8njc86
+18779,674,China West Normal University,China West Normal Univ,CN,1438,95,6.6,04s99y476
+52683,681,Chongqing University of Science and Technology,Chongqing Univ Sci & Technol,CN,1428,131,9.2,03n3v6d52
+52660,686,Nanjing University of Finance & Economics,Nanjing Univ Finance & Econ,CN,1413,224,15.9,031y8am81
+52662,687,Shijiazhuang Tiedao University,Shijiazhuang Tiedao Univ,CN,1409,116,8.2,022e9e065
+18550,688,Shanghai University of Finance and Economics,Shanghai Univ Finance & Econ,CN,1408,179,12.7,00wtvfq62
+19187,691,Inner Mongolia University of Science and Technology,Inner Mongolia Univ Sci & Technol,CN,1402,101,7.2,044rgx723
+18717,695,Chengdu University of Information Technology,Chengdu Univ Informat Technol,CN,1391,120,8.7,01yxwrh59
+19204,700,Chongqing Technology and Business University,Chongqing Technol & Business Univ,CN,1373,140,10.2,05hqf1284
 9709,702,Keimyung University,Keimyung Univ,KR,1366,90,6.6,00tjv0s33
+52689,703,Anhui University of Chinese Medicine,Anhui Univ Chinese Med,CN,1362,141,10.3,0139j4p80
 3762,705,Chung Shan Medical University,Chung Shan Med Univ,TW,1357,78,5.8,059ryjv25
+9638,707,Liaoning Normal University,Liaoning Normal Univ,CN,1354,95,7.0,04c3cgg32
+52668,709,North China University of Technology,North China Univ Technol,CN,1340,101,7.5,01nky7652
+52644,710,Wannan Medical College,Wannan Med Coll,CN,1340,133,9.9,037ejjy86
+19178,711,Shandong Second Medical University,Shandong Second Med Univ,CN,1339,156,11.7,03tmp6662
+52686,712,Fujian University of Technology,Fujian Univ Technol,CN,1338,138,10.3,03c8fdb16
 18892,720,National Yunlin University of Science and Technology,Natl Yunlin Univ Sci & Technol,TW,1326,132,10.0,04qkq2m54
 9790,729,National Taiwan Ocean University,Natl Taiwan Ocean Univ,TW,1312,74,5.6,03bvvnt49
 9706,732,Kookmin University,Kookmin Univ,KR,1307,88,6.7,0049erg63
+52656,746,University of International Business and Economics,Univ Intl Business & Econ,CN,1283,187,14.5,05khqpb71
+18031,747,Xinxiang Medical University,Xinxiang Med Univ,CN,1281,135,10.5,038hzq450
+10340,749,Harbin Normal University,Harbin Normal Univ,CN,1278,88,6.9,0270y6950
+54737,754,Information Engineering University,Informat Engn Univ,CN,1265,81,6.4,00mm1qk40
+18551,759,Linyi University,Linyi Univ,CN,1243,135,10.8,01knv0402
+33824,762,North Minzu University,North Minzu Univ,CN,1230,78,6.4,05xjevr11
+19168,766,Central South University of Forestry and Technology,Cent South Univ Forestry & Technol,CN,1223,154,12.6,02czw2k81
 3739,769,Sogang University,Sogang Univ,KR,1216,101,8.3,056tn4839
+19170,773,Hebei University of Engineering,Hebei Univ Engn,CN,1211,83,6.9,036h65h05
+52966,775,Anhui Jianzhu University,Anhui Jianzhu Univ,CN,1207,92,7.6,0108wjw08
+52677,789,Shandong University of Finance and Economics,Shandong Univ Finance & Econ,CN,1180,168,14.3,02e2nnq08
 3749,794,Dong-a University,Dong-a Univ,KR,1176,80,6.8,03qvtpc38
 9704,797,University of Seoul,Univ Seoul,KR,1169,106,9.1,05en5nh73
+18718,798,Xinyang Normal University,Xinyang Normal Univ,CN,1165,86,7.4,0190x2a66
 53266,803,Kongju National University,Kongju Natl Univ,KR,1160,70,6.0,0373nm262
+33759,804,City University of Macau,City Univ Macau,MO,1158,149,12.9,04gpd4q15
 18585,808,Cha University,Cha Univ,KR,1153,111,9.7,04yka3j04
+53076,810,Guangdong University of Foreign Studies,Guangdong Univ Foreign Stud,CN,1151,120,10.4,00fhc9y79
+52685,812,Shenyang Jianzhu University,Shenyang Jianzhu Univ,CN,1150,81,7.0,01zr73v18
 3751,813,Kwangwoon University,Kwangwoon Univ,KR,1147,118,10.2,02e9zc863
+33773,819,North Sichuan Medical University,North Sichuan Med Univ,CN,1137,102,9.0,05k3sdc46
+18719,821,Bengbu Medical University,Bengbu Med Univ,CN,1127,103,9.1,01f8qvj05
 18980,824,Daegu Gyeongbuk Institute of Science and Technology,Daegu Gyeongbuk Inst Sci & Technol,KR,1123,106,9.4,03frjya69
+19191,832,Qiqihar University,Qiqihar Univ,CN,1108,90,8.1,01khf5d59
+53932,833,Shenzhen Technology University,Shenzhen Technol Univ,CN,1108,118,10.6,04qzpec27
+18553,840,Jinzhou Medical University,Jinzhou Med Univ,CN,1096,111,10.1,02yd1yr68
 9734,847,"University of Science and Technology, South Korea",Univ Sci & Technol - South Korea,KR,1087,90,8.3,000qzf213
+18039,855,Yanbian University,Yanbian Univ,CN,1074,90,8.3,039xnh269
+52676,858,Heilongjiang University of Chinese Medicine,Heilongjiang Univ Chinese Med,CN,1071,118,11.1,05x1ptx12
 3758,863,Feng Chia University,Feng Chia Univ,TW,1066,68,6.4,05vhczg54
+53108,865,Southwest Minzu University,Southwest Minzu Univ,CN,1062,66,6.2,04gaexw88
 3759,866,Chung Yuan Christian University,Chung Yuan Christian Univ,TW,1060,62,5.8,02w8ws377
+19202,869,Zhejiang University of Finance and Economics,Zhejiang Univ Finance & Econ,CN,1057,164,15.5,055vj5234
+19229,877,Huaiyin Institute of Technology,Huaiyin Inst Technol,CN,1045,93,8.9,0555ezg60
+52972,881,Changchun University of Chinese Medicine,Changchun Univ Chinese Med,CN,1035,92,8.9,035cyhw15
+19217,891,Henan Institute of Science and Technology,Henan Inst Sci & Technol,CN,1024,91,8.9,0578f1k82
+52964,893,Dalian Jiaotong University,Dalian Jiaotong Univ,CN,1020,60,5.9,05gp45n31
+19185,900,Jiangxi University of Finance and Economics,Jiangxi Univ Finance & Econ,CN,1012,127,12.6,03efmyj29
 9725,903,Hongik University,Hongik Univ,KR,1008,71,7.1,00egdv862
+52646,905,Jiangxi University of Traditional Chinese Medicine,Jiangxi Univ Tradit Chinese Med,CN,1003,97,9.7,03jy32q83
+52666,912,Yanan University,Yanan Univ,CN,975,107,11.0,01dyr7034
+19167,915,Liaoning Shihua University,Liaoning Shihua Univ,CN,969,84,8.6,00k6c4h29
 3760,919,National Chung Cheng University,Natl Chung Cheng Univ,TW,963,71,7.4,0028v3876
-9719,931,Wonkwang University,Wonkwang Univ,KR,945,63,6.7,6776986
+52973,926,Beijing Institute of Petrochemical Technology,Beijing Inst Petrochemical Technol,CN,951,81,8.5,025s55q11
+53843,928,Communication University of China,Communication Univ China,CN,946,73,7.7,04facbs33
+52983,930,Capital University of Economics and Business,Capital Univ Econ & Bus,CN,945,138,14.6,01r5sf951
+9719,931,Wonkwang University,Wonkwang Univ,KR,945,63,6.7,006776986
+18693,937,Shanxi Normal University,Shanxi Normal Univ,CN,936,67,7.1,03zd3ta61
+52982,938,Shenzhen Polytechnic,Shenzhen Polytech,CN,935,88,9.4,00d2w9g53
+53098,939,Xinjiang Agricultural University,Xinjiang Agr Univ,CN,935,66,7.0,04qjh2h11
 18586,940,Fu Jen Catholic University,Fu Jen Cath Univ,TW,934,69,7.4,04je98850
+52661,942,Guilin Medical University,Guilin Med Univ,CN,930,80,8.6,000prga03
+52659,945,Hainan Normal University,Hainan Normal Univ,CN,928,54,5.8,031dhcv14
+52669,946,Heilongjiang Bayi Agricultural University,Heilongjiang Bayi Agr Univ,CN,928,95,10.2,030jxf285
+19195,964,Jilin Normal University,Jilin Normal Univ,CN,894,56,6.2,00xtsag93
+33792,997,Shanghai University of Sport,Shanghai Univ Sport,CN,843,149,17.7,0056pyw12
+54771,1001,Shanghai International Studies University,Shanghai Intl Stud Univ,CN,832,77,9.3,01bn89z48
 18070,1002,Kyonggi University,Kyonggi Univ,KR,832,61,7.3,032xf8h46
 9808,1006,Tzu Chi University,Tzu Chi Univ,TW,828,62,7.4,04ss1bw11
 16443,1010,Asia University,Asia Univ,TW,826,89,10.8,038a1tp19
 9792,1015,I-Shou University,I-Shou Univ,TW,820,59,7.1,04d7e4m76
 53038,1016,Kumoh National Institute of Technology,Kumoh Natl Inst Technol,KR,813,82,10.1,05dkjfz60
+52970,1022,Dongbei University of Finance and Economics,Dongbei Univ Finance & Econ,CN,803,119,14.9,05db1pj03
+19218,1026,Jining Medical University,Jining Med Univ,CN,798,89,11.2,03zn9gq54
 18074,1032,Tamkang University,Tamkang Univ,TW,792,54,6.8,04tft4718
 53275,1033,Eulji University,Eulji Univ,KR,791,46,5.8,005bty106
+19183,1041,Huaibei Normal University,Huaibei Normal Univ,CN,778,82,10.5,03ek23472
+53890,1042,Guangdong Polytechnic Normal University,Guangdong Polytech Normal Univ,CN,777,72,9.3,02pcb5m77
+52674,1045,"Wuyi University, Fujian",Wuyi Univ - Fujian,CN,772,76,9.9,059djzq42
 18581,1048,Changwon National University,Changwon Natl Univ,KR,769,51,6.6,04ts4qa58
+53090,1050,Guangdong University of Petrochemical Technology,Guangdong Univ Petrochem Technol,CN,768,67,8.8,030ffke25
+53095,1052,Hubei University of Chinese Medicine,Hubei Univ Chinese Med,CN,766,92,12.0,02my3bx32
+53920,1059,Guizhou Minzu University,Guizhou Minzu Univ,CN,760,60,7.9,00qm4t918
 53039,1075,Korea Maritime and Ocean University,Korea Maritime & Ocean Univ,KR,730,41,5.6,01v7y5b55
 53282,1080,Chaoyang University of Technology,Chaoyang Univ Technol,TW,721,48,6.7,04xwksx09
 18589,1082,National Pingtung University of Science and Technology,Natl Pingtung Univ Sci & Technol,TW,718,36,5.0,01y6ccj36
+53099,1085,Minnan Normal University,Minnan Normal Univ,CN,716,48,6.7,02vj1vm13
+53906,1086,Chongqing Three Gorges University,Chongqing Three Gorges Univ,CN,716,46,6.4,05rs3pv16
 9804,1087,Yuan Ze University,Yuan Ze Univ,TW,715,80,11.3,01fv1ds98
 9798,1088,National Chengchi University,Natl Chengchi Univ,TW,715,50,7.0,03rqk8h36
+52681,1095,Shenyang Ligong University,Shenyang Ligong Univ,CN,709,38,5.4,03m20nr07
+55682,1097,Sanya University,Sanya Univ,CN,709,74,10.5,04fa2qd52
+52977,1098,Nanchang Institute of Technology,Nanchang Inst Technol,CN,708,45,6.3,00avfj807
 53042,1099,National Chin-Yi University of Technology,Natl Chin-Yi Univ Technol,TW,707,47,6.6,040bs6h16
+19221,1107,Fujian University of Traditional Chinese Medicine,Fujian Univ Tradit Chinese Med,CN,694,73,10.6,05n0qbd70
 34591,1110,Daegu Catholic University,Daegu Cath Univ,KR,690,33,4.8,04fxknd68
+55681,1112,Shenzhen University of Information Technology,Shenzhen Univ Informat Technol,CN,688,82,11.9,03wrf9427
+52691,1119,Shaanxi University of Technology,Shaanxi Univ Technol,CN,684,47,6.9,056m91h77
+53078,1127,Weifang University,Weifang Univ,CN,678,50,7.3,01frp7483
 18583,1139,Sunchon National University,Sunchon Natl Univ,KR,666,41,6.2,043jqrs76
+55814,1146,Macao Polytechnic University,Macao Polytech Univ,MO,662,63,9.6,02sf5td35
+52974,1147,Shenyang Normal University,Shenyang Normal Univ,CN,660,42,6.4,05cdfgm80
 9800,1149,Tunghai University,Tunghai Univ,TW,657,54,8.2,00zhvdn11
+52963,1155,Lingnan Normal University,Lingnan Normal Univ,CN,646,32,5.0,01h6ecw13
+53086,1157,Jishou University,Jishou Univ,CN,644,79,12.3,056szk247
+53893,1158,Guizhou University of Finance and Economics,Guizhou Univ Finance & Econ,CN,643,79,12.3,02sw6yz40
+53089,1161,Hubei University of Science and Technology,Hubei Univ Sci & Technol,CN,635,69,10.8,018wg9441
+53097,1163,Hubei University of Arts and Science,Hubei Univ Arts & Sci,CN,632,51,8.1,0212jcf64
+53096,1164,Guangxi Traditional Chinese Medical University,Guangxi Tradit Chinese Med Univ,CN,630,53,8.4,024v0gx67
 34651,1169,Kunsan National University,Kunsan Natl Univ,KR,623,53,8.4,02yj55q56
+55473,1176,Tibet University,Tibet Univ,CN,617,43,6.9,05petvd47
 53037,1177,Hanbat National University,Hanbat Natl Univ,KR,617,26,4.3,00x514t95
 53053,1180,Ming Chi University of Technology,Ming Chi Univ Technol,TW,612,51,8.4,04xgh4d03
 18073,1182,Sookmyung Women’s University,Sookmyung Womens Univ,KR,612,44,7.1,00vvvt117
 53264,1183,Hankuk University of Foreign Studies,Hankuk Univ Foreign Stud,KR,610,41,6.7,051q2m369
+53954,1188,PLA Aerospace Engineering University,PLA Aerosp Engn Univ,CN,606,49,8.2,04rj1td02
+53889,1190,Qinghai Normal University,Qinghai Normal Univ,CN,606,34,5.6,03az1t892
+53102,1198,Changsha University,Changsha Univ,CN,601,51,8.5,011d8sm39
 9806,1215,National Dong Hwa University,Natl Dong Hwa Univ,TW,581,39,6.8,00mng9617
+53898,1218,Nanjing Xiaozhuang University,Nanjing Xiaozhuang Univ,CN,578,46,8.0,03fnv7n42
 53263,1231,Gangneung–Wonju National University,Gangneung–Wonju Natl Univ,KR,569,28,5.0,0461cvh40
+54769,1235,Kunming University,Kunming Univ,CN,566,32,5.6,035rhx828
+55808,1245,Hubei University of Automotive Technology,Hubei Univ Automotive Technol,CN,558,89,15.9,039m95m06
+70049,1249,Guangdong University of Finance,Guangdong Univ Finance,CN,554,63,11.4,04grzdh47
+52962,1276,Xi'an Medical University,Xi'an Med Univ,CN,526,46,8.8,01fmc2233
+55668,1281,University Town of Shenzhen,Univ Town Shenzhen,CN,517,66,12.7,05f5j6225
+53107,1309,Changzhou Institute of Technology,Changzhou Inst Technol,CN,489,36,7.4,020mrfq61
 53287,1314,National Taipei University,Natl Taipei Univ,TW,480,27,5.7,03e29r284
+33782,1318,Tianjin University of Technology and Education,Tianjin Univ Technol & Educ,CN,472,29,6.1,035gwtk09
+70070,1336,Jilin Medical University,Jilin Med Univ,CN,435,38,8.8,03mzw7781
+70185,1356,Chengdu Institute of Biology,Chengdu Inst Biology,CN,408,44,10.9,04w5etv87
+9590,1361,China Academy of Chinese Medical Sciences,China Acad Chinese Med Sci,CN,400,52,12.9,042pgcv68
+55801,1370,Hangzhou City University,Hangzhou City Univ,CN,380,39,10.1,01wck0s05
+53940,1372,Guangdong University Of Finance and Economics,Guangdong Univ Finance & Econ,CN,374,31,8.2,0459pv085
 53875,1380,National Taipei University of Nursing and Health Sciences,Natl Taipei Univ Nursing & Hlth Sci,TW,361,26,7.1,019z71f50

@@ -1,0 +1,122 @@
+# Run started at:
+start_time:
+
+# Bonsai run-configurations
+
+###################################### Input-output configurations ###################################################
+
+# dataset [str, required]: Identifier of dataset.
+dataset: south_southeast_asia_universities
+
+# data_folder [str, default='']:
+# Path (absolute or relative to "bonsai-development") to folder where input data can be found. This folder
+# should contain a file with means and standard-deviations in files "delta.txt" and "d_delta.txt" unless filenames_data
+# changes this behaviour.
+data_folder: 
+  /Users/marsian/PhD_LifeSciRes/whatif/cooked/south-asia/data/bonsai_input
+
+# filenames_data [str, default=features.txt,standard_deviations.txt]:
+# Filenames of input-files for means and standard deviations separated by a comma. These files
+# should have different cells as columns, and features (such as log transcription quotients) as rows.
+filenames_data: features.txt,standard_deviations.txt
+
+# results_folder [str, default='']:
+# Path (absolute or relative to "bonsai-development") to folder where results will be stored.'
+results_folder: 
+  /Users/marsian/PhD_LifeSciRes/whatif/cooked/south-asia/data/bonsai_output
+
+# verbose [bool, default=true]: False only shows essential print messages
+verbose: true
+
+# input_is_sanity_output [bool, default=true]:
+# In Bonsai we need the likelihood of the data given the feature value: P(D | x), while Sanity's
+# posterior for the feature is P(x | D). These are related through P(x | D) ~ P(D | x) P(x). So, the
+# prior needs to be divided out. From version 3.0 onwards, Sanity does this itself and writes the
+# result as its measurement estimates, which Bonsai reads as they are. Older Sanity-versions report
+# the means and stds of the posterior, and Bonsai divides out the prior, which it can do because the
+# reported posterior is Gaussian and the prior was Gaussian around zero (see the SI of the
+# Bonsai-publication).
+# If your input data is not Sanity-output, set this flag to False, but make sure to provide
+# Bonsai with the required means and variances of the likelihood (P(D | x)).
+# When this flag is True, filenames_data is ignored: Bonsai works out which files to read from the
+# Sanity-output-folder itself. Sanity 3.0 and newer should be run with '--bonsai-output-mode'.
+# Sanity 2 should be run with '-e 1 -v_m MAP' (or '-v_m MLE' or '-v_m EAP'), and Sanity-versions older
+# than 2.0 with '-e 1 -max_v true'. Output made with '-v_m MARG' cannot be used, since it marginalises
+# over the gene-variance so that the reported estimates are no longer a likelihood that Bonsai can
+# reconstruct.
+input_is_sanity_output: false
+
+
+######################################## Running parameters ######################################################
+
+# zscore_cutoff [float, default=1]:
+# Genes with a signal-to-noise ratio under this cutoff will be dropped. Negative means: keep all.
+# Due to the large number of genes dominated by noise, tree-reconstruction is usually better when we discard the most
+# noisy genes, even though we account for error-bars rigorously.
+# zscore is defined as: z_g = sqrt( frac{1}{C} sum_c frac{delta_{gc}^2}{epsilon_{gc}^2} ), where delta_{gc} is the posterior mean of the deviation of gene g in cell c from the mean of gene g, and epsilon_{gc} is the standard-deviation of this posterior.
+zscore_cutoff: -1.0
+
+# rescale_by_var [bool, default=True]:
+# This determines whether coordinates are rescaled by the inferred variance per gene (feature).
+# This is equivalent to putting the prior assumption that it is more likely to see change in a certain gene's expression
+# when the gene shows much variation over the whole dataset. We infer feature variances as described in the Bonsai-paper. 
+#
+# If you want to use your own inferred variances instead, you can rescale the data by the variances yourself. This means you just divide the input files (features and standard_deviations) by the square-root of the variances before giving it to Bonsai. In that case, set this flag to False.
+rescale_by_var: false
+
+# nnn_n_randommoves [int, default=1000]:
+# Decides how many random nearest-neighbor-interchange-moves we do before doing them greedily.
+nnn_n_randommoves: 300
+
+# nnn_n_randomtrees [int, default=10]:
+# Decides how many random trees we create before taking the tree with the highest loglikelihood and doing nnn greedily.
+# Since we parallelized this procedure over the number of random trees, it never hurts to set nnn_n_randomtrees equal to the
+# number of cores that are anyhow reserved, since then the different random trees will be created in parallel.
+nnn_n_randomtrees: 4
+
+
+######################################## Speed-up configurations ######################################################
+
+# use_knn [int, default=10]:
+# Decides whether nearest-neighbours are used to get candidate pairs to merge. Set to -1 for consideringall pairs of
+# leafs. Values between 5 and 20 give good results. Computation time will scale approximately linear with use_knn, but
+# tree likelihood may also increase slightly with this parameter.
+use_knn: 15
+
+# UB_ellipsoid_size [float, default=1.0]:
+# This is a heuristic that drastically speeds up the tree reconstruction.
+# It only affects the reconstructed tree in rare cases, and works especially well in high-dimensional spaces, which is the typical use case for Bonsai.
+# Decides whether we calculate an upper bound (UB) for the increase in loglikelihood that
+# merging a certain pair can yield, given that a the root stays in a certain ellipsoid. Using these upper bounds, the
+# calculation can be sped up enormously. If the UB_ellipsoid_size < 0, this estimation will not be used. Otherwise,
+# it decides how large the ellipsoid is in root-position/precision space for which we estimate the UB. Larger values
+# will result in looser UB, so that more candidate pairs per merge have to be considered. However, it will also
+# result in longer validity of the UB-estimation, so that more merges can be done without re-calculating the upper
+# bounds.
+# Ellipsoid sizes below 5 are reasonable to try, we recommend to start at 1. Ellipsoid size will be updated dynamically
+# by Bonsai based on the results.
+UB_ellipsoid_size: 1.0
+
+# SPR-strategy [string, default='large_tree']
+# Move to general config-file later. This will determine what strategy we follow for the
+# spr-moves. Current options are 'large_tree', 'long_branch_sorted', 'super_sure'.
+# NOTE: Only large_tree allows for parallelization, the rest will only use 1 CPU.
+spr_strategy: large_tree
+
+
+########################### Information on starting from previous runs configurations ###############################
+
+# pickup_intermediate [bool, default=false]:
+# Decides whether we look for intermediate results from previous runs or not. These
+# intermediate results are periodically stored during any normal run, and can thus be used when a run did not finalize.
+pickup_intermediate: false
+
+
+############################################## Advanced features ######################################################
+
+# (ADVANCED) tmp_folder [str, default='']:
+# Path (absolute path or relative to "bonsai-development") pointing to a tree-folder from which
+# Bonsai reconstruction will start.
+# Relevant if one wants to start from a tree other than the usual star-tree, for example if one already created a
+# tree-object where cellstates were connected to a common ancestor.
+tmp_folder: ''

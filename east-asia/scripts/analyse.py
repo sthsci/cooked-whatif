@@ -1,5 +1,6 @@
 """
-High-dimensional analysis of universities in Taiwan, South Korea and Hong Kong: features, uncertainties, PCA, UMAP,
+High-dimensional analysis of universities in mainland China, Taiwan, South Korea, Hong Kong and Macau: features,
+uncertainties, PCA, UMAP,
 and Bonsai input/output.
 
     python3 -I scripts/analyse.py prepare      # writes data/bonsai_input/ (features + error bars)
@@ -11,6 +12,11 @@ institutions after trimming the most extreme 1% at each end. Each value gets a s
 graduates or papers behind it, an allowance for assumptions (the field-to-job mixes behind AI exposure,
 estimated values), and a very wide error bar where a value is missing and had to be imputed. Bonsai uses
 these error bars; PCA and UMAP use the (imputed) values.
+
+Mainland China and Macau have no open data on graduates: their field mix (and so AI exposure, hands-on work, breadth and
+the field shares) is a proxy estimated from research output, with an extra error bar (PROXY_SD), and their women's share
+and size are missing. For PCA and UMAP those two are imputed from the 10 most similar universities that have them (on
+the other measures); Bonsai treats them as unknown.
 """
 import json
 import math
@@ -52,9 +58,14 @@ PHRASE = {"ai": ("less AI exposure", "more AI exposure"), "physical": ("more des
 MODEL_SD = {"ai": 0.3, "physical": 0.3, "breadth": 0.1, "fame": 0.1, "size": 0.02, "age": 0.02, "pubs": 0.05}  # in z units
 ESTIMATE_SD = 0.5   # extra, for values estimated a second way (OpenAlex citations calibrated to Leiden)
 IMPUTED_SD = 5.0    # effectively "unknown" for Bonsai
+# extra error bar for field-mix measures estimated from research output (research proxy), in z units: sqrt(1 - r^2),
+# with r the proxy's leave-one-edition-out correlation with graduate data (941 universities in the EU, US, Canada and
+# East Asia editions; AI exposure: East Asia's own r 0.83). Breadth was not validated: 0.7, as for hands-on work.
+PROXY_SD = {"ai": 0.56, "physical": 0.70, "stem": 0.64, "health": 0.57, "business": 0.82, "arts_hums": 0.98, "breadth": 0.70}
+KNN_COLS = ("women", "size")  # imputed from similar universities (PCA and UMAP only)
 FLOOR_SD = 0.05
 TRIM = (1, 99)      # percentiles
-REGION_NAME = {"TW": "Taiwan", "KR": "South Korea", "HK": "Hong Kong"}
+REGION_NAME = {"CN": "Mainland China", "TW": "Taiwan", "KR": "South Korea", "HK": "Hong Kong", "MO": "Macau"}
 
 # rankings, compared with the analysis but never fed into it: key, label, short label, scope
 RANKINGS = [
@@ -83,6 +94,7 @@ def rank_value(r):
 def load():
     u = pd.read_csv(DATA / "universities.csv", dtype={"id": str, "rank_the": str, "rank_arwu": str})
     u["region"] = u.place
+    u["proxy"] = u.field_source.eq("research proxy")
     u["fame_source"] = "sitelinks"
     u["sitelinks"] = u.fame
     u["size"] = u.grads
@@ -99,6 +111,7 @@ def load():
 def matrices(u):
     X, S, imputed = [], [], []
     g = u.grads.clip(lower=1).to_numpy(float)
+    px = u.proxy.to_numpy(bool)
     for col, tr, _ in FEATURES:
         raw = u[col].astype(float).to_numpy()
         v = raw.copy()
@@ -109,23 +122,39 @@ def matrices(u):
         lo, hi = np.nanpercentile(v, TRIM)
         v = np.clip(v, lo, hi)
         med = np.nanmedian(v)
-        v = np.where(np.isnan(v), med, v)
-        mu, sd = v.mean(), v.std()
+        if col not in KNN_COLS:
+            v = np.where(np.isnan(v), med, v)
+        mu, sd = np.nanmean(v), np.nanstd(v)
         z = (v - mu) / sd
         p = raw / 100
         binom = lambda n: np.sqrt(np.clip(p * (1 - p), 1e-4, None) / np.clip(n, 1, None)) * 100 / sd
         se = np.zeros_like(z)
         if col in ("women", "stem", "health", "arts_hums", "business"):
-            se = binom(g)
+            se = np.where(px, 0, np.nan_to_num(binom(g)))
         elif col == "top10":
             se = binom(u.n_pubs.fillna(100).to_numpy(float))
             se = np.where(u.top10_est.to_numpy(bool), np.sqrt(se ** 2 + ESTIMATE_SD ** 2), se)
         elif col == "pubs":
             se = np.where(u.pubs_est.to_numpy(bool), 0.2, 0)
-        se = np.sqrt(np.asarray(se, dtype=float) ** 2 + MODEL_SD.get(col, 0) ** 2)
+        se = np.sqrt(np.asarray(se, dtype=float) ** 2 + MODEL_SD.get(col, 0) ** 2 + (PROXY_SD.get(col, 0) ** 2) * px)
         se = np.where(miss, IMPUTED_SD, np.maximum(se, FLOOR_SD))
         X.append(z); S.append(se); imputed.append(miss)
-    return np.array(X), np.array(S), np.array(imputed)
+    X = np.array(X)
+    # women and size: missing for whole places (no open data), so the median would line them all up; use instead the
+    # mean of the 10 most similar universities that have the value, on the other (complete) measures
+    names = [c for c, _, _ in FEATURES]
+    full = [i for i, c in enumerate(names) if c not in KNN_COLS and not np.isnan(X[i]).any()]
+    for c in KNN_COLS:
+        i = names.index(c)
+        miss = np.isnan(X[i])
+        if not miss.any():
+            continue
+        F = X[full].T
+        have = np.where(~miss)[0]
+        for j in np.where(miss)[0]:
+            d = ((F[have] - F[j]) ** 2).sum(axis=1)
+            X[i, j] = X[i, have[np.argsort(d)[:10]]].mean()
+    return X, np.array(S), np.array(imputed)
 
 
 def prepare():
@@ -271,8 +300,10 @@ def finish():
     outlier_family = len(real) + 1 if (fam_raw == 0).any() else None
     fam_label = lambda f: "Small branches" if f == outlier_family else f"Family {f}"
     families = {}
+    Zobs = np.where(imp.T, np.nan, Z)   # family profiles from observed values only, not imputed ones
     for f in sorted(set(fam)):
-        zf = Z[fam == f].mean(axis=0)
+        zf = np.nan_to_num(np.nanmean(Zobs[fam == f], axis=0))
+        zf[(~np.isnan(Zobs[fam == f])).sum(axis=0) < max(5, 0.25 * (fam == f).sum())] = 0   # too few observed: no claim
         top = np.argsort(-np.abs(zf))[:3]
         desc = ", ".join(PHRASE[FEATURES[i][0]][1 if zf[i] > 0 else 0] for i in top)
         idx = np.where(fam == f)[0]
@@ -312,7 +343,7 @@ def finish():
         same_place_expected=round(float(sum(shares ** 2)), 3),
         same_place={m: same_place(D) for m, D in [("All measures", D_feat), ("UMAP 2D", squareform(pdist(emb))), ("Bonsai tree", D_tree)]},
         family_places={fam_label(f): {p: int(((fam == f) & (place == p)).sum()) for p in REGION_NAME} for f in sorted(set(fam))},
-        by_place={p: {c: round(float(u[c][place == p].median()), 3) for c, _, _ in FEATURES} for p in REGION_NAME},
+        by_place={p: {c: (None if pd.isna(u[c][place == p].median()) else round(float(u[c][place == p].median()), 3)) for c, _, _ in FEATURES} for p in REGION_NAME},
     )
     near = {}
     for i, x in enumerate(leaves):
@@ -380,15 +411,17 @@ def write_data_js(u, emb, analysis):
         d["control"] = r.control
         d["kind"] = r.kind
         d["pubs_est"], d["top10_est"] = bool(r.pubs_est), bool(r.top10_est)
+        d["source"] = "proxy" if r.proxy else "grads"
         g = by_u.get(r.id)
         flds = [] if g is None else [[x.narrow, round(float(x.share), 4), round(float(x.ai), 4), round(float(x.physical), 1)] for x in g.itertuples() if x.share >= 0.005]
-        unis.append(dict(id=r.id, name=r["name"], short=r["short"], local=r.local, place=r.place, place_name=REGION_NAME[r.place],
+        unis.append(dict(id=r.id, name=r["name"], short=r["short"], local=r.local if isinstance(r.local, str) else "", place=r.place, place_name=REGION_NAME[r.place],
+                         field_source=r.field_source,
                          city=r["where"] if isinstance(r["where"], str) else "", kind=r.kind, control=r.control,
                          campuses=int(r.campuses) if pd.notna(r.campuses) else 1,
                          rank_the=r.rank_the_printed, rank_arwu=r.rank_arwu_printed,
                          wiki=[r.enwiki, "en"] if isinstance(r.enwiki, str) and r.enwiki else None,
                          wikidata=r.wikidata if isinstance(r.wikidata, str) else "", dims=d, fields=flds))
-    meta = dict(built="2026-12-08", n=len(unis), regions=REGION_NAME, fields={n: I.narrow_name(n) for n in sorted(fl.narrow.unique())},
+    meta = dict(built="2026-12-09", proxy_sd=PROXY_SD, n=len(unis), regions=REGION_NAME, fields={n: I.narrow_name(n) for n in sorted(fl.narrow.unique())},
                 fame_source=analysis["fame_source"],
                 field_ai={c: round(float(v), 4) for c, v in fl.groupby("narrow").apply(lambda x: (x.share * x.ai).sum() / x.share.sum(), include_groups=False).items()})
     blob = dict(meta=meta, analysis=analysis, universities=unis)

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Every university on one map: PCA, UMAP and t-SNE</title>
-<meta name="description" content="All 2,017 universities from this site's regional editions (the UK, the EU, the US, Canada, Australia and New Zealand, Taiwan, South Korea and Hong Kong) on one map, placed by ten shared measures with PCA, UMAP and t-SNE. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<meta name="description" content="All 3,304 universities from this site's regional editions (the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East) on one map, placed by ten shared measures with PCA, UMAP and t-SNE. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
 <script src="../assets/nav.js"></script>
 <style>
 :root {
@@ -12,7 +12,7 @@
   --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
   --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
   --shadow: 0 10px 30px rgba(0, 0, 0, .10), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
+  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212; --sa: #1295a5; --me: #b8327a;
   --g0: #2a78d6; --g1: #eb6834; --g2: #1baf7a; --g3: #d55181; --g4: #c99212; --g5: #7c5cc4; --g6: #5e8f2a;
   --pos: #2a78d6; --neg: #d95926;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -23,7 +23,7 @@
     --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
     --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
     --shadow: 0 10px 30px rgba(0, 0, 0, .45); --accent: #3987e5;
-    --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
+    --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531; --sa: #2bb0bf; --me: #cf5296;
     --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
     --pos: #5a9bea; --neg: #e2743f;
   }
@@ -100,7 +100,7 @@ input[type="search"] { width: min(300px, 100%); }
 .card .fn { color: var(--ink-3); font-size: 11.5px; margin-top: 5px; }
 .ed { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: 1px; }
 .ed.uk { background: var(--uk); } .ed.eu { background: var(--eu); } .ed.us { background: var(--us); }
-.ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); }
+.ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); } .ed.sa { background: var(--sa); } .ed.me { background: var(--me); }
 
 /* panels */
 .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
@@ -147,7 +147,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <span class="kicker">All regions together</span>
     <h1>Every university on one map</h1>
-    <p class="lede"><b id="nAll">2,017</b> universities from the six regional editions of this site, placed by the ten measures they all share: research, citations, global profile, AI exposure, hands-on work, age, women graduates and the STEM, health and arts shares. PCA, UMAP and t-SNE each fold those ten dimensions into two in their own way. Switch between them and watch the universities move.</p>
+    <p class="lede"><b id="nAll">3,304</b> universities from the eight regional editions of this site, placed by the ten measures they all share: research, citations, global profile, AI exposure, hands-on work, age, women graduates and the STEM, health and arts shares. PCA, UMAP and t-SNE each fold those ten dimensions into two in their own way. Switch between them and watch the universities move.</p>
     <p class="credit">After the chart <b>“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb</b>, which mapped Chinese universities by fame and AI exposure, and <b>“How cooked is your job?” by @Ananth7e</b>, which inspired the AI exposure scores. Built with Claude (Opus 5.5) as a test. It is a picture of similarity, not a ranking, and is not affiliated with or endorsed by either author, any university or any data provider.</p>
   </header>
 
@@ -193,7 +193,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <h2>Do the regions mix?</h2>
     <p class="sub" id="mixSub"></p>
     <div class="mixrows" id="mix"></div>
-    <p class="sub" style="margin-top:14px">Part of the separation is real (US liberal arts colleges, Korean and Taiwanese technical universities and Europe's specialist schools have few counterparts elsewhere), and part comes from each edition counting its fields slightly differently: UK subjects, ISCED fields in the EU and East Asia, CIP codes in the US and Canada, ASCED and NZSCED fields in Australia and New Zealand.</p>
+    <p class="sub" style="margin-top:14px">Part of the separation is real (US liberal arts colleges, Korean and Taiwanese technical universities and Europe's specialist schools have few counterparts elsewhere), and part comes from each edition counting its fields slightly differently: UK subjects, ISCED fields in the EU, East Asia and Turkey, CIP codes in the US and Canada, ASCED and NZSCED fields in Australia and New Zealand, and for universities with no graduate data a field mix estimated from research output (marked †).</p>
   </section>
 
   <section>
@@ -222,7 +222,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             crossorigin="anonymous" async></script>
   </section>
 
-  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr; Hong Kong: University Grants Committee via DATA.GOV.HK. Methods: scikit-learn (PCA, t-SNE, k-means), umap-learn. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr; Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Methods: scikit-learn (PCA, t-SNE, k-means), umap-learn. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
@@ -240,11 +240,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ca: { name: "Canada", long: "Canada", page: "../canada/" },
     anz: { name: "Aus & NZ", long: "Australia & New Zealand", page: "../anz/" },
     ea: { name: "East Asia", long: "East Asia", page: "../east-asia/" },
+    sa: { name: "S & SE Asia", long: "South & Southeast Asia", page: "../south-asia/" },
+    me: { name: "Middle East", long: "the Middle East", page: "../middle-east/" },
   };
   const EDS = Object.keys(ED).filter(k => W.counts[k]);
   const METHODS = [["pca", "PCA"], ["umap", "UMAP"], ["tsne", "t-SNE"]];
   const F = A.features, NF = F.length;
-  const MKEY = W.measures.map(m => m.key);  // World #1 keys, same order as the features
+  const MKEY = W.measures.map(m => m.key);
+  const PX = new Set([3, 4, 7, 8, 9]);  // measures that come from the field mix, so from the research proxy where px  // World #1 keys, same order as the features
   const andList = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
   const lc = t => t.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase());  // "Hands-on work" -> "hands-on work", "AI exposure" stays
 
@@ -253,7 +256,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const U = A.ids.map((id, i) => {
     const w = byId.get(id);
     return { i, id, ed: w.ed, name: w.name, short: w.short || w.name, where: w.where, raw: w.raw, miss: new Set(w.miss || []),
-      est: w.est || [0, 0], group: A.group[i], f: A.feat.map(col => col[i]), fame: w.raw[2] || 0 };
+      est: w.est || [0, 0], px: !!w.px, group: A.group[i], f: A.feat.map(col => col[i]), fame: w.raw[2] || 0 };
   });
   const N = U.length;
   const byName = new Map(U.map(u => [u.name.toLowerCase(), u]));
@@ -314,7 +317,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   function colourScale() {
     if (state.c === "region" || state.c === "group") { rankOf = null; return; }
     const j = F.findIndex(f => f.key === state.c);
-    const have = U.filter(u => !u.miss.has(MKEY[j]) && u.raw[j] != null).sort((a, b) => a.raw[j] - b.raw[j]);
+    const have = U.filter(u => !u.miss.has(j) && u.raw[j] != null).sort((a, b) => a.raw[j] - b.raw[j]);
     rankOf = new Map(have.map((u, k) => [u.i, k / (have.length - 1)]));
     rankOf.j = j; rankOf.sorted = have;
   }
@@ -489,11 +492,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   function cardHTML(u) {
     const col = state.c === "region" ? css("--" + u.ed) : css("--g" + u.group);
     const rows = F.map((f, j) => {
-      const miss = u.miss.has(MKEY[j]) || u.raw[j] == null, z = u.f[j], w = Math.min(Math.abs(z), 3) / 3 * 50;
+      const miss = u.miss.has(j) || u.raw[j] == null, z = u.f[j], w = Math.min(Math.abs(z), 3) / 3 * 50;
       const bar = miss ? `<span class="na">no data (counted as average)</span>` :
         `<span class="zb" title="${z.toFixed(2)} standard deviations from the average"><i style="left:${z >= 0 ? 50 : 50 - w}%;width:${Math.max(w, 1)}%;background:${col}"></i></span>`;
-      const est = (j === 0 && u.est[0]) || (j === 1 && u.est[1]);
-      return `<div class="pr"><span title="${f.label}${UNIT[j] ? " (" + UNIT[j] + ")" : ""}">${f.label}</span>${bar}<span class="v">${miss ? "" : fmt(j, u.raw[j]) + (est ? "*" : "")}</span></div>`;
+      const est = (j === 0 && u.est[0]) || (j === 1 && u.est[1]), px = u.px && PX.has(j);
+      return `<div class="pr"><span title="${f.label}${UNIT[j] ? " (" + UNIT[j] + ")" : ""}">${f.label}</span>${bar}<span class="v">${miss ? "" : fmt(j, u.raw[j]) + (est ? "*" : "") + (px ? "†" : "")}</span></div>`;
     }).join("");
     const near = A.near[u.i].map(k => U[k]), ab = A.abroad[u.i] >= 0 ? U[A.abroad[u.i]] : null;
     const anyEst = u.est[0] || u.est[1];
@@ -503,7 +506,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       ${rows}
       <div class="nb">Most alike in all ten measures: ${near.map(q => `<b>${q.short}</b> ${badge(q.ed)}`).join(", ")}${ab && !near.includes(ab) ? `<br>Most alike in another region: <b>${ab.short}</b> ${badge(ab.ed)}` : ""}
       ${card.classList.contains("pinned") ? `<br><a href="${ED[u.ed].page}">Open the ${ED[u.ed].name === "EU" || ED[u.ed].name === "US" || ED[u.ed].name === "UK" ? ED[u.ed].name : ED[u.ed].long} map →</a>` : ""}</div>
-      ${anyEst ? `<div class="fn">* estimated from OpenAlex (not in the Leiden Ranking)</div>` : ""}`;
+      ${anyEst ? `<div class="fn">* estimated from OpenAlex (not in the Leiden Ranking)</div>` : ""}
+      ${u.px ? `<div class="fn">† estimated from its research output: no open data on its graduates by field</div>` : ""}`;
   }
   function placeCard(u) {
     const narrow = Wd < 560 && card.classList.contains("pinned");  // on phones, the pinned card sits under the map
@@ -626,7 +630,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ---- panels ------------------------------------------------------------------------------
   document.getElementById("nAll").textContent = nf(N);
   document.getElementById("kNN").textContent = A.k_nn;
-  document.getElementById("poolDesc").innerHTML = `Every university in the ${["", "one", "two", "three", "four", "five", "six", "seven"][EDS.length]} regional editions of this site: ` +
+  document.getElementById("poolDesc").innerHTML = `Every university in the ${["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][EDS.length]} regional editions of this site: ` +
     andList(EDS.map(k => `${nf(W.counts[k])} in <a href="${ED[k].page}">${ED[k].long}</a>`)) + ".";
   (function fidelity() {
     const box = document.getElementById("fid"), best = d3.max(METHODS, ([k]) => A.fidelity[k].knn);

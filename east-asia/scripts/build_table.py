@@ -1,6 +1,6 @@
 """
-Build the East Asia universities table (Taiwan, South Korea, Hong Kong) from the education ministries' and Hong Kong
-UGC's open data, Wikidata, OpenAlex and the world rankings.
+Build the East Asia universities table (mainland China, Taiwan, South Korea, Hong Kong, Macau) from the education
+ministries' and Hong Kong UGC's open data, the CWTS Leiden Ranking, ROR, Wikidata, OpenAlex and the world rankings.
 
     python3 -I scripts/build_table.py      # writes data/universities.csv, data/fields.csv
 
@@ -12,6 +12,11 @@ Universities:
                Hanyang ERICA) and second campuses are merged into their university, as the rankings, Wikidata and
                research counts treat them as one.
   Hong Kong    the eight UGC-funded universities.
+  Mainland China and Macau
+               every university in the CWTS Leiden Ranking Open Edition 2026 (at least about 800 papers in 2021-2024).
+               Neither publishes open data on graduates by university and field, so their field mix is a proxy
+               estimated from research output by field (world/scripts/research_proxy.py, see data/sources/proxy_cn.csv)
+               and marked field_source = "research proxy". Women's share and size are not available: left missing.
 
 Field mix: bachelor's graduates only, in all three places, because Korea's open data has no graduate-school
 graduates. Taiwan's department codes are ISCED-F detailed fields; Korea's 121 KEDI fields and Hong Kong's 17 UGC
@@ -39,7 +44,10 @@ eu = I.eu
 YEAR = 2026
 BUSINESS = {"04"}
 EDUCATION = {"01"}
-PLACE_NAME = {"TW": "Taiwan", "KR": "South Korea", "HK": "Hong Kong"}
+PLACE_NAME = {"TW": "Taiwan", "KR": "South Korea", "HK": "Hong Kong", "CN": "China", "MO": "Macau"}
+MO_ROR = {"01r4q9n85", "03jqs2n27", "04gpd4q15", "02sf5td35"}
+ARWU_BY_ROR = {"02drdmm93": "peking-union-medical-college"}  # ARWU ranks PUMC; Leiden joins it with CAMS
+CN_PRIVATE = {"Westlake University", "Macau University of Science and Technology", "City University of Macau"}
 TW_CITY = {"臺北市": "Taipei", "新北市": "New Taipei", "桃園市": "Taoyuan", "臺中市": "Taichung", "臺南市": "Tainan",
            "高雄市": "Kaohsiung", "基隆市": "Keelung", "新竹市": "Hsinchu", "新竹縣": "Hsinchu County", "苗栗縣": "Miaoli",
            "彰化縣": "Changhua", "南投縣": "Nantou", "雲林縣": "Yunlin", "嘉義市": "Chiayi", "嘉義縣": "Chiayi County",
@@ -82,7 +90,16 @@ SHORT = {"National Taiwan University": "NTU", "National Tsing Hua University": "
          "The Chinese University of Hong Kong": "CUHK", "Hong Kong University of Science and Technology": "HKUST",
          "Hong Kong Polytechnic University": "PolyU", "City University of Hong Kong": "CityU",
          "Hong Kong Baptist University": "HKBU", "Lingnan University": "Lingnan", "The Education University of Hong Kong": "EdUHK",
-         "Education University of Hong Kong": "EdUHK"}
+         "Education University of Hong Kong": "EdUHK",
+         "Peking University": "PKU", "Tsinghua University": "Tsinghua", "Fudan University": "Fudan",
+         "Shanghai Jiao Tong University": "SJTU", "Zhejiang University": "ZJU", "University of Science and Technology of China": "USTC",
+         "Nanjing University": "Nanjing U", "Harbin Institute of Technology": "HIT", "Huazhong University of Science and Technology": "HUST",
+         "Sun Yat-sen University": "SYSU", "Beijing Normal University": "BNU", "East China Normal University": "ECNU",
+         "Southern University of Science and Technology": "SUSTech", "Beijing Institute of Technology": "BIT",
+         "Beihang University": "Beihang", "Xi'an Jiaotong University": "XJTU", "Renmin University of China": "Renmin",
+         "University of Chinese Academy of Sciences": "UCAS", "University of Macau": "UM (Macau)",
+         "Macau University of Science and Technology": "MUST", "Macao Polytechnic University": "MPU", "City University of Macau": "CityU Macau",
+         "University of Electronic Science and Technology of China": "UESTC", "China University of Mining and Technology": "CUMT"}
 # Wikidata matches made by hand where the ministry's name differs from every Wikidata label (filled in after a first run)
 WD_FIX = {}
 
@@ -213,6 +230,61 @@ def hong_kong():
     return out
 
 
+def cn_kind(name):
+    """Type of a mainland Chinese or Macau university, read from its English name (China's own classification is not open)."""
+    n = name.lower()
+    if re.search(r"normal|teachers|education", n):
+        return "University of education"
+    if re.search(r"medic|pharma|traditional chinese|health|stomatolog", n):
+        return "Medical university"
+    if re.search(r"agricultur|forestry|ocean university|fisheries", n):
+        return "Agriculture and forestry university"
+    if re.search(r"technology|polytechnic|engineering|petroleum|mining|geoscience|aeronaut|astronaut|electronic|telecom|"
+                 r"chemical|jiaotong|maritime|architecture|metallurg|energy|power|textile|science and technology", n):
+        return "Science and engineering university"
+    return "University"
+
+
+def load_proxy():
+    """Field-mix proxy for universities without graduate data, written by world/scripts/research_proxy.py --apply."""
+    path = SRC / "proxy_cn.csv"
+    if not path.exists():
+        raise SystemExit(f"{path} is missing: run world/scripts/research_proxy.py --apply on the Chinese universities first")
+    px = pd.read_csv(path, dtype=str)
+    key = next(c for c in ("ror", "key", "leiden_id") if c in px)
+    px = px.rename(columns={key: "key"}).set_index("key")
+    for c in px.columns:
+        if c not in ("note", "calibration", "source", "name"):
+            px[c] = pd.to_numeric(px[c], errors="coerce")
+    fcols = [f"f{k}" for k in eu.BROAD if f"f{k}" in px]
+    tot = px[fcols].sum(axis=1)
+    if (tot > 1.5).all():     # shares given in %, as the edition stores them
+        px[fcols] = px[fcols].div(tot, axis=0)
+    return px
+
+
+def china(lei, ror_cn, proxy):
+    out = []
+    for ror, r in lei[lei.country.isin(["CN", "MO"])].iterrows():
+        meta = ror_cn.loc[ror] if ror in ror_cn.index else None
+        key = ror if ror in proxy.index else (str(r.leiden_id) if str(r.leiden_id) in proxy.index else None)
+        if key is None:
+            raise SystemExit(f"no field-mix proxy for {r['name']} ({ror})")
+        x = proxy.loc[key]
+        place = "MO" if ror in MO_ROR else "CN"
+        name = meta.name_en if meta is not None and meta.name_en else r["name"]
+        out.append(dict(id=f"{place}-{ror}", place=place, local=meta.name_zh if meta is not None and meta.name_zh else "",
+                        kind=cn_kind(name), control="Private" if name in CN_PRIVATE else "Public",
+                        where="Macau" if place == "MO" else (meta.province if meta is not None else ""),
+                        city=meta.city if meta is not None else "",
+                        grads=np.nan, masters=np.nan, doctors=np.nan, sel=np.nan, mix=None,
+                        proxy=dict(ai=float(x.ai), physical=float(x.physical),
+                                   broad={k: float(x[f"f{k}"]) for k in eu.BROAD if f"f{k}" in x and pd.notna(x[f"f{k}"])}),
+                        women=np.nan, foreign=np.nan, phd_rate=np.nan, student_faculty=np.nan, ror_fixed=ror, en_fixed=name))
+    print(f"Mainland China and Macau: {len(out)} universities in the Leiden Ranking, field mix from the research proxy")
+    return out
+
+
 def main():
     ai = {r["SOC Code"]: float(r["ai_applicability_score"]) for r in csv.DictReader(open(UKSRC / "microsoft_ai_applicability_scores_v1.1.csv"))}
     ph = {r["soc2018"]: float(r["physical_share"]) for r in csv.DictReader(open(UKSRC / "microsoft_physical_share.csv"))}
@@ -244,14 +316,16 @@ def main():
     lei = lei.drop_duplicates("ror").set_index("ror")
     # names without "(SKKU)", "(Seoul campus)", "(Taichung)" or a trailing "Hong Kong"
     ename = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"\bthe\b|\(.*?\)|(?<=university) hong kong$", "", str(s).lower().replace("&", "and")))
-    the_by = {**{ename(n): r for n, r in zip(the.name, the["rank"])}, **dict(zip(the.slug, the["rank"]))}
-    arwu_by = {**{ename(n): r for n, r in zip(arwu.name, arwu["rank"])}, **{s.lower(): r for s, r in zip(arwu.slug, arwu["rank"])}}
+    # names are matched within a place (Soochow University is both in Suzhou and in Taipei); ranking IDs anywhere
+    the_by = {**{(pl, ename(n)): r for n, pl, r in zip(the.name, the.place, the["rank"])}, **dict(zip(the.slug, the["rank"]))}
+    arwu_by = {**{(pl, ename(n)): r for n, pl, r in zip(arwu.name, arwu.place, arwu["rank"])}, **{s.lower(): r for s, r in zip(arwu.slug, arwu["rank"])}}
 
+    ror_cn = pd.read_csv(SRC / "ror_cn.csv", dtype=str).fillna("").set_index("ror")
     rows, fields_out, unmatched, shares = [], [], [], {}
-    for u in taiwan() + korea() + hong_kong():
-        # Wikidata: by ROR for Hong Kong, by local name (with and without 國立/국립) elsewhere
-        if u["place"] == "HK":
-            w = by_ror.loc[u["ror_fixed"]]
+    for u in taiwan() + korea() + hong_kong() + china(lei, ror_cn, load_proxy()):
+        # Wikidata: by ROR for Hong Kong, mainland China and Macau, by local name (with and without 國立/국립) elsewhere
+        if u["place"] in ("HK", "CN", "MO"):
+            w = by_ror.loc[u["ror_fixed"]] if u["ror_fixed"] in by_ror.index else None
         elif u["local"] in WD_FIX:
             w = by_qid.loc[WD_FIX[u["local"]]]
         else:
@@ -259,43 +333,55 @@ def main():
             if w is None:
                 w = index.get((u["place"], norm(strip_public(u["local"]))))
         if w is None:
-            unmatched.append((u["place"], u["local"], int(u["grads"])))
+            unmatched.append((u["place"], u["local"] or u.get("en_fixed"), u["grads"]))
         name = u.get("en_fixed") or (w.name_en if w is not None and w.name_en else (w.enwiki if w is not None and w.enwiki else u["local"]))
         name = re.sub(r"^The (University of Hong Kong|Chinese University|Hong Kong|Education University)", r"\1", name) if u["place"] == "HK" else name
         ror = u.get("ror_fixed") or (w.ror if w is not None else "")
-        keys = [k for k in ([w.the_id] if w is not None and w.the_id else []) + [ename(name)] if k]
+        keys = [k for k in ([w.the_id] if w is not None and w.the_id else []) + [(u["place"], ename(name))] if k]
         rk_the = next((the_by[k] for k in keys if k in the_by), "")
-        keys = [k for k in ([w.arwu_id.lower()] if w is not None and w.arwu_id else []) + [ename(name)] if k]
+        keys = [k for k in ([ARWU_BY_ROR[ror]] if ror in ARWU_BY_ROR else []) + ([w.arwu_id.lower()] if w is not None and w.arwu_id else []) + [(u["place"], ename(name))] if k]
         rk_arwu = next((arwu_by[k] for k in keys if k in arwu_by), "")
         in_leiden = bool(ror) and ror in lei.index
         ranked = bool(rk_the or rk_arwu or in_leiden)
-        if not (u["sel"] >= 300 or ranked or u["place"] == "HK"):
+        if not (u["sel"] >= 300 or ranked or u["place"] in ("HK", "CN", "MO")):
             continue
-        tot = sum(u["mix"].values())
-        share = {c: n / tot for c, n in u["mix"].items() if n > 0}
-        shares[u["id"]] = share
-        a = sum(s * score[c][0] for c, s in share.items())
-        p = sum(s * score[c][1] for c, s in share.items())
-        bshare = {}
-        for c, s in share.items():
-            bshare[eu.broad_of(c)] = bshare.get(eu.broad_of(c), 0) + s
+        if u.get("proxy"):
+            # research proxy: AI exposure and hands-on work as estimated, broad fields for the shares; the card lists
+            # the broad fields, each with its generic job mix
+            a, p = u["proxy"]["ai"], u["proxy"]["physical"]
+            bshare = {k: v for k, v in u["proxy"]["broad"].items() if v > 0}
+            for b, s in sorted(bshare.items(), key=lambda kv: -kv[1]):
+                c = I.GENERIC[b]
+                fields_out.append(dict(id=u["id"], narrow=b + "x", field=eu.BROAD[b], share=round(s, 4), ai=round(score[c][0], 4), physical=round(score[c][1], 1)))
+        else:
+            tot = sum(u["mix"].values())
+            share = {c: n / tot for c, n in u["mix"].items() if n > 0}
+            shares[u["id"]] = share
+            a = sum(s * score[c][0] for c, s in share.items())
+            p = sum(s * score[c][1] for c, s in share.items())
+            bshare = {}
+            for c, s in share.items():
+                bshare[eu.broad_of(c)] = bshare.get(eu.broad_of(c), 0) + s
+            fam = {}
+            for c, s in share.items():
+                f = fam.setdefault(I.narrow_of(c), [0, 0, 0])
+                f[0] += s; f[1] += s * score[c][0]; f[2] += s * score[c][1]
+            for n3, (s, sa, sp) in sorted(fam.items(), key=lambda kv: -kv[1][0]):
+                fields_out.append(dict(id=u["id"], narrow=n3, field=I.narrow_name(n3), share=round(s, 4), ai=round(sa / s, 4), physical=round(sp / s, 1)))
         ent = -sum(s * math.log(s) for s in bshare.values() if s > 0)
-        fam = {}
-        for c, s in share.items():
-            f = fam.setdefault(I.narrow_of(c), [0, 0, 0])
-            f[0] += s; f[1] += s * score[c][0]; f[2] += s * score[c][1]
-        for n3, (s, sa, sp) in sorted(fam.items(), key=lambda kv: -kv[1][0]):
-            fields_out.append(dict(id=u["id"], narrow=n3, field=I.narrow_name(n3), share=round(s, 4), ai=round(sa / s, 4), physical=round(sp / s, 1)))
         # founding year: the earliest in Wikidata; for universities formed (by merger or a change of status) since 1990,
         # their oldest predecessor's, so that National Yang Ming Chiao Tung (2021) does not count as five years old
         founded = int(w.founded) if w is not None and w.founded else None
+        if founded is None and u["place"] in ("CN", "MO") and ror_cn.established.get(ror):
+            founded = int(float(ror_cn.established[ror]))  # ROR's founding year where Wikidata has none
         if w is not None and w.founded_pred and (founded is None or founded >= 1990):
             founded = min(int(w.founded_pred), founded or 9999)
         rows.append(dict(
             id=u["id"], name=name, local=u["local"], place=u["place"], country=PLACE_NAME[u["place"]], where=u["where"],
+            field_source="research proxy" if u.get("proxy") else "graduates",
             lat=w.lat if w is not None else "", lon=w.lon if w is not None else "", kind=u["kind"], control=u["control"],
             founded=founded, ror=ror, wikidata=w.wikidata if w is not None else "", enwiki=w.enwiki if w is not None else "",
-            grads=int(u["grads"]), masters=u["masters"], doctors=u["doctors"],
+            grads=int(u["grads"]) if pd.notna(u["grads"]) else np.nan, masters=u["masters"], doctors=u["doctors"],
             ai=round(a, 4), physical=round(p, 1), women=round(u["women"], 1) if pd.notna(u["women"]) else np.nan,
             foreign=round(u["foreign"], 1) if pd.notna(u["foreign"]) else np.nan,
             phd_rate=round(u["phd_rate"], 1) if pd.notna(u["phd_rate"]) else np.nan,
@@ -359,10 +445,10 @@ def main():
             return next((k for k in ("F" + c[1:4], "F" + c[1:4] + "0") if k in eu.FIELD), I.GENERIC[c[1:3]])
         return I.GENERIC[c[1:3]]
     for level in ("narrow", "broad"):
-        u[f"ai_{level}"] = u.id.map(lambda i: sum(s * score[at(level, c)][0] for c, s in shares[i].items()))
-        rho = {p: round(float(d.ai.rank().corr(d[f"ai_{level}"].rank())), 3) for p, d in u.groupby("place")}
+        u[f"ai_{level}"] = u.id.map(lambda i: sum(s * score[at(level, c)][0] for c, s in shares[i].items()) if i in shares else np.nan)
+        rho = {p: round(float(d.ai.rank().corr(d[f"ai_{level}"].rank())), 3) for p, d in u[u.id.isin(shares)].groupby("place")}
         print(f"AI exposure recomputed at the {level} field level: Spearman rho with the detailed score {rho}; "
-              f"overall {u.ai.rank().corr(u[f'ai_{level}'].rank()):.3f}")
+              f"overall {u[u.id.isin(shares)].ai.rank().corr(u[u.id.isin(shares)][f'ai_{level}'].rank()):.3f}")
     u.to_csv(ROOT / "data" / "universities.csv", index=False)
     pd.DataFrame(fields_out).to_csv(ROOT / "data" / "fields.csv", index=False)
     (ROOT / "data" / "ror_list.txt").write_text("\n".join(sorted(set(u.ror[u.ror != ""]))) + "\n")

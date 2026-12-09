@@ -1,0 +1,565 @@
+leiden_id,rank_asia,name,short,country,p,p_top10,pp_top10,ror
+1145,27,National University of Singapore,Natl Univ Singapore,SG,16582,2929,17.7,01tgyzw49
+2440,44,Vellore Institute of Technology,Vellore Inst Technol,IN,12607,1256,10.0,00qzypv28
+1144,60,Nanyang Technological University,Nanyang Technol Univ,SG,11106,2129,19.2,02e7b5302
+19138,64,SRM Institute of Science and Technology,SRM Inst Sci & Technol,IN,10692,705,6.6,050113w36
+2448,76,Banaras Hindu University,Banaras Hindu Univ,IN,9400,609,6.5,04cdn2797
+2443,96,"All India Institute of Medical Science, New Dehli",All India Inst Med Sci - New Dehli,IN,8459,394,4.7,02dwcqs71
+2452,105,University of Delhi,Univ Delhi,IN,8134,541,6.6,04gzb2213
+1363,110,Universiti Sains Malaysia,Univ Sains Malaysia,MY,7967,834,10.5,02rgb2k63
+2438,117,Manipal Academy of Higher Education,Manipal Acad High Educ,IN,7495,621,8.3,02xzytt36
+2446,118,Indian Institute of Technology Delhi,Indian Inst Technol Delhi,IN,7445,595,8.0,049tgcd06
+2441,119,Indian Institute of Technology Kharagpur,Indian Inst Technol Kharagpur,IN,7396,594,8.0,03w5sq511
+167,131,Universiti Kebangsaan Malaysia,Univ Kebangsaan Malaysia,MY,6809,796,11.7,00bw8d226
+1452,132,University of Malaya,Univ Malaya,MY,6771,656,9.7,00rzspn62
+3728,134,Universiti Putra Malaysia,Univ Putra Malaysia,MY,6632,703,10.6,02e91jd64
+2525,135,Mahidol University,Mahidol Univ,TH,6603,504,7.6,01znkr924
+54815,136,Saveetha University,Saveetha Univ,IN,6589,559,8.5,0034me914
+2445,137,Indian Institute of Technology Madras,Indian Inst Technol Madras,IN,6558,408,6.2,03v0r5n49
+2531,138,Chulalongkorn University,Chulalongkorn Univ,TH,6543,527,8.1,028wp3y58
+2466,143,Indian Institute of Technology Roorkee,Indian Inst Technol Roorkee,IN,6391,548,8.6,00582g326
+2436,144,Indian Institute of Technology Bombay,Indian Inst Technol Bombay,IN,6367,439,6.9,02qyf5152
+2435,168,Indian Institute of Science,Indian Inst Sci,IN,5585,392,7.0,04dese585
+9550,173,Universiti Teknologi Malaysia,Univ Teknol Malaysia,MY,5386,541,10.0,026w31v75
+2455,176,Postgraduate Institute of Medical Education & Research,Postgrad Inst Med Educ & Res,IN,5355,243,4.5,009nfym65
+2499,178,Indian Institute of Technology Guwahati,Indian Inst Technol Guwahati,IN,5330,370,6.9,0022nd079
+18558,185,Birla Institute of Technology and Science,Birla Inst Technol & Sci,IN,5156,453,8.8,001p3jz28
+9000,188,University of Indonesia,Univ Indonesia,ID,5090,215,4.2,0116zj450
+2529,198,Chiang Mai University,Chiang Mai Univ,TH,4855,393,8.1,05m2fqn25
+9928,203,Amrita University,Amrita Univ,IN,4716,276,5.9,03am10p12
+55355,208,Universiti Teknologi MARA System,Univ Teknol MARA System,MY,4584,212,4.6,030847t23
+2451,210,Indian Institute of Technology Kanpur,Indian Inst Technol Kanpur,IN,4565,312,6.8,05pjsgx75
+19132,212,Academy of Scientific and Innovative Research,Acad Sci & Innovat Res,IN,4490,369,8.2,053rcsq61
+1377,215,Vietnam National University - Ho Chi Minh City,Vietnam Natl Univ - Ho Chi Minh City,VN,4427,241,5.5,00waaqh38
+52998,221,Lovely Professional University,Lovely Professional Univ,IN,4329,412,9.5,00et6q107
+19136,228,Amity University Noida,Amity Univ Noida,IN,4247,265,6.3,02n9z0v62
+10261,241,COMSATS Institute of Information Technology,COMSATS Inst Informat Technol,PK,4144,540,13.0,00nqqvk19
+19131,244,Homi Bhabha National Institute,Homi Bhabha Natl Inst,IN,4092,205,5.0,02bv3zr67
+9020,247,Universitas Gadjah Mada,Univ Gadjah Mada,ID,4017,181,4.5,03ke6d638
+2460,250,Aligarh Muslim University,Aligarh Muslim Univ,IN,3974,425,10.7,03kw9gc02
+2454,252,Jadavpur University,Jadavpur Univ,IN,3962,268,6.8,02af4h012
+2462,264,Anna University,Anna Univ,IN,3807,202,5.3,01qhf1r47
+9024,275,Universitas Airlangga,Univ Airlangga,ID,3672,162,4.4,04ctejd88
+9440,282,National Institute of Technology Rourkela,Natl Inst Technol Rourkela,IN,3571,328,9.2,011gmn932
+19135,285,Delhi Technological University,Delhi Technol Univ,IN,3544,313,8.8,01ztcvt22
+16445,290,Indian Institute of Technology (Indian School of Mines),Indian Inst Technol (Indian Sch Mines),IN,3516,345,9.8,013v3cc28
+54796,299,Chandigarh University,Chandigarh Univ,IN,3471,276,8.0,05t4pvx35
+2533,301,Khon Kaen University,Khon Kaen Univ,TH,3458,199,5.7,03cq4gr50
+2535,309,Prince of Songkla University,Prince Songkla Univ,TH,3345,195,5.8,0575ycz84
+9036,312,Universitas Padjadjaran,Univ Padjadjaran,ID,3291,264,8.0,00xqf8t64
+9580,319,University of the Punjab,Univ Punjab,PK,3227,298,9.2,011maz450
+53238,324,Tribhuvan University,Tribhuvan Univ,NP,3196,174,5.4,02rg1r889
+55364,335,CHRIST (Deemed to be University),CHRIST,IN,3108,157,5.0,022tv9y30
+19148,345,Siksha ‘O’ Anusandhan,Siksha ‘O’ Anusandhan,IN,3056,200,6.6,056ep7w45
+18066,347,"National University of Sciences and Technology, Islamabad",Natl Univ Sci & Technol - Islamabad,PK,3044,398,13.1,03w2j5y17
+55381,354,Datta Meghe Institute of Higher Education & Research,Datta Meghe Inst High Educ & Res,IN,2997,163,5.5,02w7k5y22
+2537,361,Kasetsart University,Kasetsart Univ,TH,2900,154,5.3,05gzceg21
+2505,364,"National Institute of Technology, Trichy",Natl Inst Technol - Trichy,IN,2875,186,6.5,047x65e68
+2442,366,Kalinga Institute of Industrial Technology,Kalinga Inst Indust Technol,IN,2867,183,6.4,00k8zt527
+9012,368,Bandung Institute of Technology,Bandung Inst Technol,ID,2858,142,5.0,00apj8t60
+52995,373,Indian Institute of Technology Hyderabad,Indian Inst Technol Hyderabad,IN,2837,169,6.0,01j4v3x97
+55366,374,Symbiosis International (Deemed University),Symbiosis Intl,IN,2830,220,7.8,005r2ww51
+2491,378,Savitribai Phule Pune University,Savitribai Phule Pune Univ,IN,2768,124,4.5,044g6d731
+2458,379,Panjab University,Panjab Univ,IN,2763,227,8.2,04p2sbk06
+54802,385,Koneru Lakshmaiah Education Foundation,Koneru Lakshmaiah Educ Fnd,IN,2706,148,5.5,02k949197
+19134,386,National Institute of Technology Warangal,Natl Inst Technol Warangal,IN,2700,206,7.6,017ebfz38
+2490,389,Jamia Millia Islamia,Jamia Millia Islamia,IN,2683,339,12.7,00pnhhv55
+53002,394,National Institute of Technology Silchar,Natl Inst Technol Silchar,IN,2644,256,9.7,001ws2a36
+2461,402,University of Calcutta,Univ Calcutta,IN,2580,133,5.2,01e7v7w47
+53003,407,"Sardar Vallabhbhai National Institute of Technology, Surat",Sardar Vallabhbhai Natl Inst Technol - Surat,IN,2553,131,5.1,02y394t43
+53221,414,Universiti Malaysia Pahang Al-Sultan Abdullah,Univ Malaysia Pahang Al-Sultan Abdullah,MY,2468,188,7.6,01704wp68
+53001,416,"National Institute of Technology Karnataka, Surathkal",Natl Inst Technol Karnataka - Surathkal,IN,2461,177,7.2,01hz4v948
+9438,425,Thapar Institute of Engineering and Technology,Thapar Inst Engn & Technol,IN,2423,202,8.3,00wdq3744
+19130,427,Indian Institute of Technology Indore,Indian Inst Technol Indore,IN,2415,230,9.5,01hhf7w52
+3735,429,Quaid-i-Azam University,Quaid-i-Azam Univ,PK,2406,259,10.7,04s9hft57
+2521,433,Tamil Nadu Agricultural University,Tamil Nadu Agr Univ,IN,2394,74,3.1,04fs90r60
+18065,436,Universiti Teknologi Petronas,Univ Teknol Petronas,MY,2378,328,13.8,048g2sh07
+18785,437,University of Kashmir,Univ Kashmir,IN,2362,207,8.8,032xfst36
+2472,438,Jawaharlal Nehru University,Jawaharlal Nehru Univ,IN,2351,165,7.0,0567v8t28
+55368,447,Gandhi Institute of Technology and Management,Gandhi Inst Technol & Mgmt,IN,2324,95,4.1,0440p1d37
+19143,452,Malaviya National Institute of Technology Jaipur,Malaviya Natl Inst Technol Jaipur,IN,2265,222,9.8,0077k1j32
+9040,455,Universitas Brawijaya (UB),Univ Brawijaya,ID,2200,79,3.6,01wk3d929
+18690,456,University of Dhaka,Univ Dhaka,BD,2198,224,10.2,05wv2vq37
+34002,457,National Institute of Technology Patna,Natl Inst Technol Patna,IN,2186,194,8.9,056wyhh33
+2541,459,Thammasat University,Thammasat Univ,TH,2174,143,6.6,002yp7f20
+53121,467,GLA University,GLA Univ,IN,2146,163,7.6,05fnxgv12
+54795,472,Chitkara University,Chitkara Univ,IN,2139,215,10.1,057d6z539
+54803,477,Jawaharlal Institute of Postgraduate Medical Education and Research,Jawaharlal Inst Postgrad Med Educ & Res,IN,2126,52,2.5,02fq2px14
+2474,479,Indian Agricultural Research Institute,Indian Agr Res Inst,IN,2095,149,7.1,01bzgdw81
+2481,482,Punjab Agricultural University,Punjab Agr Univ,IN,2087,149,7.1,02qbzdk74
+1383,488,Hanoi University of Science and Technology,Hanoi Univ Sci & Technol,VN,2056,97,4.7,04nyv3z04
+53887,490,University of Petroleum and Energy Studies,Univ Petrol & Energy Stud,IN,2049,219,10.7,04q2jes40
+2470,492,Annamalai University,Annamalai Univ,IN,2046,79,3.9,01x24z140
+53860,495,Hasanuddin University,Hasanuddin Univ,ID,2021,85,4.2,00da1gf19
+18991,496,Government College University Faisalabad,Govt Coll Univ Faisalabad,PK,2020,283,14.0,051zgra59
+9582,502,University of Agriculture Faisalabad,Univ Agr Faisalabad,PK,2007,241,12.0,054d77k59
+52993,506,Dr B R Ambedkar National Institute of Technology Jalandhar,Dr B R Ambedkar Natl Inst Technol Jalandhar,IN,1989,152,7.6,03xt0bg88
+2463,508,University of Hyderabad,Univ Hyderabad,IN,1972,115,5.8,04a7rxb17
+2484,512,Bharathidasan University,Bharathidasan Univ,IN,1965,89,4.5,02w7vnb60
+52997,513,Indian Institute of Technology Patna,Indian Inst Technol Patna,IN,1962,171,8.7,01ft5vz71
+70035,517,Jawaharlal Nehru Medical College,Jawaharlal Nehru Med Coll,IN,1946,184,9.4,00hdf8e67
+55371,526,West Bengal University of Health Sciences,West Bengal Univ Hlth Sci,IN,1896,39,2.1,03fag5224
+2485,527,National Institute of Mental Health and Neurosciences,Natl Inst Mental Hlth & Neurosci,IN,1894,65,3.4,0405n5e57
+55384,528,Graphic Era (Deemed to be University),Graphic Era,IN,1888,188,9.9,03wqgqd89
+34003,534,National Institute of Technology Raipur,Natl Inst Technol Raipur,IN,1880,135,7.2,02y553197
+34001,535,National Institute of Technology Calicut,Natl Inst Technol Calicut,IN,1879,97,5.2,03yyd7552
+18822,539,Bharati Vidyapeeth (Deemed to be University),Bharati Vidyapeeth,IN,1870,81,4.4,0052mmx10
+19142,543,"Birla Institute of Technology, Mesra",Birla Inst Technol Mesra,IN,1865,143,7.6,028vtqb15
+18091,551,"Shanmugha Arts, Science, Technology & Research Academy",Shanmugha Arts Sci Technol & Res Acad,IN,1823,128,7.0,032jk8892
+34007,552,Sathyabama Institute of Science and Technology,Sathyabama Inst Sci & Technol,IN,1806,108,6.0,01defpn95
+9030,554,Universitas Diponegoro (UNDIP),Univ Diponegoro,ID,1801,77,4.3,056bjta22
+2478,556,Guru Nanak Dev University,Guru Nanak Dev Univ,IN,1793,146,8.2,05ghzpa93
+2457,562,Tata Institute of Fundamental Research,Tata Inst Fund Res,IN,1766,111,6.3,03ht1xw27
+53133,565,Motilal Nehru National Institute of Technology,Motilal Nehru Natl Inst Technol,IN,1762,119,6.7,04dp7tp96
+53131,568,King George's Medical University,King George's Med Univ,IN,1751,50,2.9,00gvw6327
+54856,570,"All India Institute of Medical Science, Rishikesh",All India Inst Med Sci Rishikesh,IN,1744,58,3.3,05qjwb041
+53928,571,Jain University,Jain Univ,IN,1741,114,6.5,01cnqpt53
+19144,573,Indian Institute of Technology Ropar,Indian Inst Technol Ropar,IN,1734,147,8.5,02qkhhn56
+18990,575,The Islamia University of Bahawalpur,Islamia Univ Bahawalpur,PK,1729,222,12.9,002rc4w13
+55382,582,"All India Institute of Medical Sciences, Bhubaneswar",All India Inst Med Sci Bhubaneswar,IN,1713,56,3.3,029mnbn96
+54825,583,Tun Hussein Onn University of Malaysia,Tun Hussein Onn Univ Malaysia,MY,1710,97,5.7,01c5wha71
+53132,588,Maulana Azad National Institute of Technology,Maulana Azad Natl Inst Technol,IN,1687,132,7.8,026vtd268
+2486,590,Cochin University of Science and Technology,Cochin Univ Sci & Technol,IN,1681,90,5.4,00a4kqq17
+55379,591,Sri Ramachandra Institute of Higher Education and Research,Sri Ramachandra Inst High Educ & Res,IN,1679,58,3.4,0108gdg43
+55390,592,Sebelas Maret University,Sebelas Maret Univ,ID,1673,63,3.8,021hq5q33
+9583,595,Aga Khan University,Aga Khan Univ,PK,1660,120,7.2,03gd0dm95
+9044,599,Institut Teknologi Sepuluh Nopember (ITS),Inst Teknol Sepuluh Nopember,ID,1647,66,4.0,05kbmmt89
+19133,601,"Indian Institute of Engineering Science and Technology, Shibpur",Indian Inst Engn Sci & Technol - Shibpur,IN,1645,112,6.8,02ytfzr55
+9971,603,University of Malaysia Sabah,Univ Malaysia Sabah,MY,1644,134,8.1,040v70252
+18786,604,"Visvesvaraya National Institute of Technology, Nagpur",Visvesvaraya Natl Inst Technol - Nagpur,IN,1632,104,6.4,02zrtpp84
+9026,607,Institut Pertanian Bogor,Inst Pertanian Bogor,ID,1619,60,3.7,05smgpd89
+52616,611,National Institute of Technology Durgapur,Natl Inst Technol Durgapur,IN,1602,90,5.6,04ds0jm32
+53218,621,International Islamic University Malaysia,Intl Islamic Univ Malaysia,MY,1578,90,5.7,03s9hs139
+55369,624,Manipal University Jaipur,Manipal Univ Jaipur,IN,1574,116,7.4,040h76494
+53910,625,University Malaysia Terengganu,Univ Malaysia Terengganu,MY,1570,137,8.7,02474f074
+2515,626,Pondicherry University,Pondicherry Univ,IN,1567,88,5.6,01a3mef16
+54809,627,Vel Tech Rangarajan Dr Sagunthala R&D Institute of Science and Technology,Vel Tech,IN,1564,80,5.1,05bc5bx80
+54798,628,National Institute of Technology Srinagar,Natl Inst Technol Srinagar,IN,1563,120,7.7,03sfwvw54
+2465,632,Christian Medical College Vellore,Christian Med Coll Vellore,IN,1554,63,4.1,00c7kvd80
+9439,633,Institute of Chemical Technology,Inst Chem Technol,IN,1554,157,10.1,00ykac431
+55493,638,JSS Academy of Higher Education and Research,JSS Acad High Educ & Res,IN,1543,91,5.9,013x70191
+2489,639,Bharathiar University,Bharathiar Univ,IN,1540,93,6.1,04fht8c22
+55391,640,Universitas Sumatera Utara,Univ Sumatera Utara,ID,1540,40,2.6,01kknrc90
+53000,642,National Institute of Technology Kurukshetra,Natl Inst Technol Kurukshetra,IN,1537,131,8.5,04909p852
+55380,648,"All India Institute of Medical Sciences, Jodhpur",All India Inst Med Sci Jodhpur,IN,1525,51,3.3,05e15a779
+55515,650,Galgotias University,Galgotias Univ,IN,1524,80,5.2,02w8ba206
+52627,653,Bangladesh University of Engineering and Technology,Bangladesh Univ Engn & Technol,BD,1515,181,11.9,05a1qpv97
+54804,660,Sharda University,Sharda Univ,IN,1498,92,6.1,03b6ffh07
+18804,665,Bahauddin Zakariya University,Bahauddin Zakariya Univ,PK,1479,144,9.7,05x817c41
+2480,667,Osmania University,Osmania Univ,IN,1474,53,3.6,030sjb889
+19137,671,Maharshi Dayanand University,Maharshi Dayanand Univ,IN,1450,147,10.1,03kaab451
+53004,673,University of Kerala,Univ Kerala,IN,1438,90,6.3,05tqa9940
+55383,676,Indian Institute of Technology (BHU) Varanasi,Indian Inst Technol (BHU) Varanasi,IN,1435,131,9.1,01kh5gc44
+55528,678,"KLE Academy of Higher Education and Research, Belagavi",KLE Acad High Educ & Res - Belagavi,IN,1434,45,3.1,03aam9155
+55388,679,Visvesvaraya Technological University,Visvesvaraya Technol Univ,IN,1429,57,4.0,00ha14p11
+16437,680,Tezpur University,Tezpur Univ,IN,1429,97,6.8,005x56091
+53024,683,"University of Engineering and Technology, Lahore",Univ Engn & Technol - Lahore,PK,1422,130,9.1,0051w2v06
+53026,684,University of Lahore,Univ Lahore,PK,1417,165,11.6,051jrjw38
+9060,685,King Mongkut's University of Technology North Bangkok (KMUTNB),King Mongkut's Univ Technol North Bangkok,TH,1414,117,8.3,04fy6jb97
+2539,690,"King Mongkut's Institute of Technology, Ladkrabang",King Mongkut's Inst Technol - Ladkrabang,TH,1403,84,6.0,055mf0v62
+2538,693,"King Mongkut's University of Technology, Thonburi",King Mongkut's Univ Technol - Thonburi,TH,1401,119,8.5,0057ax056
+53126,694,Indian Institute of Technology Jodhpur,Indian Inst Technol Jodhpur,IN,1399,146,10.5,03yacj906
+53217,696,University of Malaysia Perlis,Univ Malaysia Perlis,MY,1386,67,4.8,00xmkb790
+52996,697,Indian Institute of Technology Mandi,Indian Inst Technol Mandi,IN,1385,115,8.3,05r9r2f34
+53125,698,Indian Institute of Technology Bhubaneswar,Indian Inst Technol Bhubaneswar,IN,1382,114,8.2,04gx72j20
+9581,708,University of Karachi,Univ Karachi,PK,1351,68,5.0,05bbbc791
+55433,714,Multimedia University,Multimedia Univ,MY,1335,123,9.2,04zrbnc33
+55487,715,"All India Institute of Medical Sciences, Bhopal",All India Inst Med Sci - Bhopal,IN,1329,47,3.6,01rs0zz87
+2464,716,University of Madras,Univ Madras,IN,1329,52,3.9,04jmt9361
+2471,718,Sanjay Gandhi Postgraduate Institute of Medical Sciences,Sanjay Gandhi Postgrad Inst Med Sci,IN,1327,51,3.9,01rsgrz10
+34005,725,Pandit Deendayal Energy University,Pandit Deendayal Energy Univ,IN,1320,137,10.4,02nsv5p42
+18093,726,Jamia Hamdard,Jamia Hamdard,IN,1317,158,12.0,03dwxvb85
+54799,728,Narsee Monjee Institute of Management Studies,Narsee Monjee Inst Mgmt Stud,IN,1313,103,7.8,04qksbm30
+55511,737,"All India Institute of Medical Sciences, Raipur",All India Inst Med Sci - Raipur,IN,1304,30,2.3,02ys8pq62
+53130,738,Karunya Institute of Technology and Sciences,Karunya Inst Technol & Sci,IN,1303,91,7.0,03k23nv15
+53128,739,Jaypee Institute of Information Technology,Jaypee Inst Informat Technol,IN,1300,76,5.9,05sttyy11
+2475,743,Indian Statistical Institute,Indian Stat Inst,IN,1286,85,6.6,00q2w1j53
+52994,744,Indian Institute of Science Education and Research Kolkata,Indian Inst Sci Educ & Res Kolkata,IN,1284,89,6.9,00djv2c17
+9062,745,Can Tho University (CTU),Can Tho Univ,VN,1283,41,3.2,0071qz696
+2502,750,University of Burdwan,Univ Burdwan,IN,1278,100,7.8,05cyd8v32
+53948,751,Guru Gobind Singh Indraprastha University,Guru Gobind Singh Indraprastha Univ,IN,1272,67,5.3,034q1za58
+53859,752,Dow University of Health Sciences,Dow Univ Hlth Sci,PK,1271,90,7.1,01h85hm56
+53950,755,Kalasalingam Academy of Research and Education,Kalasalingam Acad Res & Educ,IN,1251,62,4.9,04fm2fn75
+34006,756,"Presidency University, Kolkata",Presidency Univ - Kolkata,IN,1249,88,7.1,04xgbph11
+2504,763,University of Kalyani,Univ Kalyani,IN,1230,65,5.2,03v783k16
+55878,764,Nitte University,Nitte Univ,IN,1226,49,4.0,029nydt37
+53224,765,Universiti Tunku Abdul Rahman,Univ Tunku Abdul Rahman,MY,1224,112,9.1,050pq4m56
+2482,770,University of Allahabad,Univ Allahabad,IN,1214,86,7.1,03vrx7m55
+34000,771,National Institute of Technology Hamirpur,Natl Inst Technol Hamirpur,IN,1212,116,9.6,01nc8zs04
+18891,772,Singapore University of Technology and Design,Singapore Univ Technol & Design,SG,1212,196,16.2,05j6fvn87
+2803,774,Indian Institute of Technology Gandhinagar,Indian Inst Technol Gandhinagar,IN,1208,96,7.9,0036p5w23
+53245,778,"University of Management and Technology, Lahore",Univ Mgmt & Technol - Lahore,PK,1194,169,14.2,0095xcq10
+33305,781,Mahasarakham University,Mahasarakham Univ,TH,1189,55,4.7,0453j3c58
+19145,782,Indian Institute of Science Education and Research Bhopal,IISER Bhopal,IN,1188,94,7.9,02rb21j89
+2492,783,Andhra University,Andhra Univ,IN,1188,37,3.1,049skhf47
+53067,784,University of Rajshahi,Univ Rajshahi,BD,1188,128,10.7,05nnyr510
+34004,785,Nirma University,Nirma Univ,IN,1186,118,10.0,05qkq7x38
+55509,787,Dr. Hari Singh Gour University,Dr Hari Singh Gour Univ,IN,1183,66,5.6,01xapxe37
+55452,791,National Institute of Technology Jamshedpur,Natl Inst Technol Jamshedpur,IN,1177,74,6.3,01sebzx27
+55496,793,MS Ramaiah University of Applied Sciences,MS Ramaiah Univ Appl Sci,IN,1176,58,4.9,02anh8x74
+34009,795,Sri Sivasubramaniya Nadar College of Engineering,SSN Coll Engn,IN,1173,75,6.4,054psm803
+2501,796,University of Mumbai,Univ Mumbai,IN,1172,55,4.7,032hdk172
+53246,801,Riphah International University,Riphah Intl Univ,PK,1162,145,12.5,02kdm5630
+2506,802,Govind Ballabh Pant University of Agriculture and Technology,Govind Ballabh Pant Univ Agr & Technol,IN,1162,94,8.1,02msjvh03
+55527,807,Binus University,Binus Univ,ID,1154,61,5.3,03zmf4s77
+53243,811,Abdul Wali Khan University Mardan,Abdul Wali Khan Univ Mardan,PK,1151,169,14.7,03b9y4e65
+53068,815,University of Brunei Darussalam,Univ Brunei Darussalam,BN,1145,136,11.8,02qnf3n86
+55414,820,Netaji Subhas University of Technology,Netaji Subhas Univ Technol,IN,1132,84,7.4,01fczmh85
+19151,822,Gauhati University,Gauhati Univ,IN,1126,58,5.1,01ppj9r51
+55562,826,Rajiv Gandhi University of Health Sciences,Rajiv Gandhi Univ Hlth Sci,IN,1122,25,2.2,0157vkf66
+55523,827,"Maharishi Markandeshwar University, Mullana",Maharishi Markandeshwar Univ - Mullana,IN,1120,85,7.6,013qfkw58
+55508,828,Hindustan Institute of Technology and Science,Hindustan Inst Technol & Sci,IN,1119,50,4.5,037tgdn13
+53023,829,Government College University Lahore,Govt Coll Univ Lahore,PK,1117,129,11.6,040gec961
+55519,830,Technical University of Malaysia Malacca,Tech Univ Malaysia Malacca,MY,1116,64,5.7,01xb6rs26
+9110,835,De La Salle University (DLSU ),De La Salle University,PH,1105,48,4.3,04xftk194
+1355,838,Syiah Kuala University,Syiah Kuala Univ,ID,1097,47,4.2,05v4dza81
+2459,841,Indian Association of Cultivation Science,Indian Assoc Cultivation Sci,IN,1092,50,4.6,050p6gz73
+18159,844,Walailak University,Walailak Univ,TH,1089,84,7.7,04b69g067
+53222,845,University of Malaysia Sarawak,Univ Malaysia Sarawak,MY,1089,65,6.0,05b307002
+55516,849,Northern University of Malaysia,Northern Univ Malaysia,MY,1083,78,7.2,01ss10648
+18094,851,Punjabi University,Punjabi Univ,IN,1083,76,7.0,00xdn8y92
+2522,854,Alagappa University,Alagappa Univ,IN,1077,75,6.9,04ec9cc06
+2514,857,Visva Bharati University,Visva Bharati Univ,IN,1071,77,7.2,02y28sc20
+2511,860,Maharaja Sayajirao University Baroda,Maharaja Sayajirao Univ Baroda,IN,1070,52,4.9,01bx8ja67
+2540,861,Suranaree University of Technology,Suranaree Univ Technol,TH,1069,63,5.9,05sgb8g78
+55538,864,Udayana University,Udayana Univ,ID,1065,24,2.3,035qsg823
+9094,867,University of the Philippines Diliman (UP Diliman),Univ Philippines Diliman,PH,1058,46,4.4,03tbh6y23
+53225,868,Sunway University,Sunway Univ,MY,1058,170,16.1,04mjt7f73
+53219,873,Universiti Tenaga Nasional,Univ Tenaga Nasional,MY,1055,163,15.4,03kxdn807
+55392,874,State University of Malang,State Univ Malang,ID,1046,48,4.6,00ypgyy34
+70162,875,MIT World Peace University,MIT World Peace Univ,IN,1046,41,4.0,004ymxd45
+53066,876,Jahangirnagar University,Jahangirnagar Univ,BD,1045,108,10.3,04ywb0864
+18961,879,University of Peradeniya,Univ Peradeniya,LK,1043,78,7.5,025h79t26
+18992,883,University of Sargodha,Univ Sargodha,PK,1033,122,11.8,0086rpr26
+53854,884,Bangladesh Agricultural University,Bangladesh Agr Univ,BD,1031,105,10.2,03k5zb271
+55695,886,Banasthali University,Banasthali Univ,IN,1029,91,8.8,05ycegt40
+2488,887,Shivaji University,Shivaji Univ,IN,1028,69,6.7,01bsn4x02
+54814,888,Veer Surendra Sai University of Technology,Veer Surendra Sai Univ Technol,IN,1027,73,7.1,02yghbg68
+55436,889,National Institute of Technology Agartala,Natl Inst Technol Agartala,IN,1024,78,7.7,03swyrn62
+53119,896,Central University of Punjab,Cent Univ Punjab,IN,1017,144,14.2,02kknsa06
+18559,897,"Indian Institute of Science Education and Research, Pune",Indian Inst Sci Educ & Res - Pune,IN,1017,67,6.6,028qa3n13
+55475,901,Chaudhary Charan Singh Haryana Agricultural University,Haryana Agr Univ,IN,1012,75,7.4,0261g6j35
+53899,906,UCSI University,UCSI Univ,MY,995,119,12.0,019787q29
+2437,909,Indian Institute of Information Technology Allahabad,Indian Inst Informat Technol Allahabad,IN,988,87,8.8,03rgjt374
+2495,911,University of Lucknow,Univ Lucknow,IN,983,54,5.5,03bdeag60
+18803,914,University of Peshawar,Univ Peshawar,PK,969,85,8.8,02t2qwf81
+52615,916,International Islamic University Islamabad,Intl Islamic Univ Islamabad,PK,968,101,10.5,047w75g40
+53123,918,Guru Jambheshwar University of Science and Technology,Guru Jambheshwar Univ Sci & Technol,IN,966,89,9.2,02zpxgh81
+16379,922,University of Economics Ho Chi Minh City,Univ Econ Ho Chi Minh City,VN,954,131,13.8,010yce376
+70123,923,Shiv Nadar University,Shiv Nadar Univ,IN,953,59,6.2,05aqahr97
+70057,924,Indian Institute of Science Education and Research Mohali,Indian Inst Sci Educ & Res Mohali,IN,952,47,4.9,01vztzd79
+2516,925,University of Jammu,Univ Jammu,IN,951,85,8.9,02retg991
+55714,927,Vels University,Vels Univ,IN,946,20,2.1,00tscx035
+2518,929,Mahatma Gandhi University,Mahatma Gandhi Univ,IN,945,68,7.2,00h4spn88
+34011,932,Vidyasagar University,Vidyasagar Univ,IN,943,96,10.2,027jsza11
+2483,941,Sri Venkateswara University,Sri Venkateswara Univ,IN,932,40,4.3,05weahn72
+2498,943,Kurukshetra University,Kurukshetra Univ,IN,929,64,6.9,019bzvf55
+53223,949,Taylors University,Taylors Univ,MY,920,108,11.8,0498pcx51
+55697,950,REVA University,REVA Univ,IN,920,36,3.9,03gtcxd54
+54853,951,Industrial University of Ho Chi Minh City,Indust Univ Ho Chi Minh City,VN,919,39,4.3,03mj71j26
+55518,952,Sriwijaya University,Sriwijaya Univ,ID,919,22,2.3,030bmb197
+53062,953,Duy Tan University,Duy Tan Univ,VN,915,104,11.3,05ezss144
+18894,954,Ton Duc Thang University,Ton Duc Thang Univ,VN,909,85,9.4,01drq0835
+18579,955,Singapore Management University,Singapore Mgmt Univ,SG,907,133,14.7,050qmg959
+53122,956,Gujarat University,Gujarat Univ,IN,904,42,4.6,017f2w007
+9936,957,PES University,PES Univ,IN,904,21,2.3,05m169e78
+54800,959,Mizoram University,Mizoram Univ,IN,899,65,7.3,04b1m3e94
+2507,960,National Dairy Research Institute,Natl Dairy Res Inst,IN,898,49,5.5,03ap5bg83
+53118,961,Babasaheb Bhimrao Ambedkar University,Babasaheb Bhimrao Ambedkar Univ,IN,897,82,9.1,04x7ccp17
+55540,962,"Jawaharlal Nehru Technological University, Hyderabad",Jawaharlal Nehru Technol Univ - Hyderabad,IN,895,35,3.9,002tchr49
+55520,963,University of Kuala Lumpur,Univ Kuala Lumpur,MY,894,52,5.8,026wwrx19
+53040,970,University of Colombo,Univ Colombo,LK,888,58,6.6,02phn5242
+55517,971,"Vignan's Foundation for Science, Technology & Research",Vignan's Fnd Sci - Technol & Res,IN,888,50,5.6,03bzf1g85
+55647,974,Siddhartha Medical College,Siddhartha Med Coll,IN,879,36,4.1,058pt1w78
+9940,975,University of Calicut,Univ Calicut,IN,878,36,4.1,05yeh3g67
+2477,976,University of Mysore,Univ Mysore,IN,876,54,6.2,012bxv356
+55707,980,Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir,Sher-e-Kashmir Univ Agr Sci & Technol Kashmir,IN,871,72,8.3,00jgwn197
+70198,985,Charotar University of Science and Technology,Charotar Univ Sci & Technol,IN,869,57,6.6,0442pkv24
+2543,987,Naresuan University,Naresuan Univ,TH,868,49,5.6,03e2qe334
+10262,989,University of Veterinary and Animal Sciences,Univ Vet & Animal Sci,PK,860,54,6.3,00g325k81
+70143,993,Manav Rachna University,Manav Rachna Univ,IN,857,31,3.6,0117a2k50
+54806,994,Manonmaniam Sundaranar University,Manonmaniam Sundaranar Univ,IN,856,43,5.1,02qgw5c67
+55554,998,Bharath University,Bharath Univ,IN,840,29,3.5,04yazpn06
+55393,1000,Indonesia University of Education,Indonesia Univ Educ,ID,834,37,4.5,044b0xj37
+70192,1004,"Dr. D.Y. Patil Vidyapeeth, Pune",Dr DY Patil Vidyapeeth - Pune,IN,830,26,3.1,00s2qq515
+53900,1005,Shoolini University,Shoolini Univ,IN,829,160,19.3,02xe2fg84
+53025,1007,University of Gujrat,Univ Gujrat,PK,827,107,13.0,01xe5fb92
+55440,1009,Khulna University of Engineering and Technology,Khulna Univ Engn & Technol,BD,826,107,13.0,04y58d606
+55541,1011,Andalas University,Andalas Univ,ID,825,21,2.6,04ded0672
+56066,1013,Indian Institute of Information Technology Design and Manufacturing Jabalpur,Indian Inst Informat Technol Design & Manufact Jabalpur,IN,824,82,9.9,00gmd7q80
+70098,1018,D.Y. Patil University,DY Patil Univ,IN,812,25,3.1,045qb5273
+55712,1021,"G.S. Science, Arts And Commerce College",GS Sci Arts & Commerce Coll,IN,806,24,3.0,04ayk8723
+55430,1025,North Bengal University,North Bengal Univ,IN,800,69,8.6,039w8qr24
+70105,1027,KLE Technological University,KLE Technol Univ,IN,797,61,7.6,04yh52k23
+55705,1031,Devi Ahilya Vishwavidyalaya,Devi Ahilya Vishwavidyalaya,IN,794,28,3.5,05c2p1f98
+55461,1035,"Integral University, Lucknow",Integral Univ - Lucknow,IN,787,70,8.9,039zd5s34
+19146,1037,Assam University,Assam Univ,IN,785,55,7.1,0535c1v66
+10295,1038,University of Sri Jayewardenepura,Univ Sri Jayewardenepura,LK,784,61,7.7,02rm76t37
+53951,1046,Central University of Rajasthan,Cent Univ Rajasthan,IN,770,73,9.5,056y7zx62
+70130,1049,Yenepoya University,Yenepoya Univ,IN,768,32,4.2,029zfa075
+70178,1057,O. P. Jindal Global University,O P Jindal Global Univ,IN,762,66,8.6,03j2ta742
+54726,1058,University of Chittagong,Univ Chittagong,BD,761,73,9.6,01173vs27
+2479,1061,Indian Veterinary Research Institute,Indian Vet Res Inst,IN,760,45,6.0,02jcfzc36
+54801,1068,B.S. Abdur Rahman Crescent Institute of Science and Technology,BS Abdur Rahman Crescent Inst Sci & Technol,IN,740,32,4.3,01fqhas03
+53917,1070,Khulna University,Khulna Univ,BD,734,92,12.6,05pny7s12
+2509,1071,North Eastern Hill University,North Eastern Hill Univ,IN,733,34,4.6,055m2tx54
+55991,1073,St. John's National Academy of Health Sciences,St Johns Natl Acad Hlth Sci,IN,731,19,2.7,03qvjzj64
+19150,1076,Periyar University,Periyar Univ,IN,725,37,5.1,05crs8s98
+18157,1077,University of Moratuwa,Univ Moratuwa,LK,725,61,8.4,0491f5305
+70169,1081,Jawaharlal Nehru Technological University Anantapur,Jawaharlal Nehru Technol Univ Anantapur,IN,721,18,2.5,02rw39616
+53897,1084,Dibrugarh University,Dibrugarh Univ,IN,717,55,7.7,045kfbt16
+56043,1089,King Edward Memorial Hospital and Seth Gordhandas Sunderdas Medical College,King Edward Mem Hosp & Seth GS Med Coll,IN,714,18,2.5,03vcw1x21
+54835,1090,University of Malakand,Univ Malakand,PK,714,105,14.7,012xdha97
+55843,1092,Indian Institute of Technology Jammu,Indian Inst Technol Jammu,IN,712,88,12.3,02f0vsw63
+55916,1094,Assam Agricultural University,Assam Agr Univ,IN,710,18,2.6,05836pk12
+2500,1096,Mangalore University,Mangalore Univ,IN,709,42,5.9,05fep3933
+55575,1100,Muhammadiyah University of Yogyakarta,Muhammadiyah Univ Yogyakarta,ID,705,26,3.7,03anrkt33
+55537,1105,University of Malaysia Kelantan,Univ Malaysia Kelantan,MY,695,48,6.9,0463y2v87
+2496,1109,Bangalore University,Bangalore Univ,IN,694,21,3.1,050j2vm64
+55982,1115,Narsee Monjee College of Commerce & Economics,Narsee Monjee Coll Commerce & Econ,IN,686,56,8.2,037aak578
+2487,1116,Madurai Kamaraj University,Madurai Kamaraj Univ,IN,686,25,3.7,04c8e9019
+9587,1117,Bahria University,Bahria Univ,PK,685,61,8.8,02v8d7770
+55580,1118,Telkom University,Telkom Univ,ID,684,43,6.3,0004wsx81
+9064,1120,Hue University,Hue Univ,VN,683,34,5.0,00qaa6j11
+18858,1122,Srinakharinwirot University,Srinakharinwirot Univ,TH,682,39,5.7,04718hx42
+70043,1125,Parul University,Parul Univ,IN,678,42,6.2,024v3fg07
+55698,1128,University of Da Nang,Univ Da Nang,VN,677,44,6.6,03ecpp171
+55470,1129,University of Okara,Univ Okara,PK,676,86,12.8,02fmg6q11
+70187,1133,Centurion University of Technology and Management,Centurion Univ Technol & Mgmt,IN,672,45,6.7,03js1g511
+55880,1135,Barkatullah University,Barkatullah Univ,IN,667,54,8.0,02ax13658
+10277,1140,University Pendidikan Sultan Idris,Univ Pendidikan Sultan Idris,MY,666,47,7.1,005bjd415
+70069,1144,Central Agricultural University,Cent Agr Univ,IN,664,42,6.3,03rs2w544
+56065,1150,Atal Bihari Vajpayee Indian Institute of Information Technology and Management,Atal Bihari Vajpayee Indian Inst Informat Technol & Mgmt,IN,654,64,9.7,008b3ap06
+70145,1153,Odisha University of Agriculture and Technology,Odisha Univ Agr & Technol,IN,650,28,4.4,03tg0z446
+55412,1162,Khwaja Fareed University of Engineering and Information Technology,Khwaja Fareed Univ Engn & Informat Technol,PK,633,119,18.8,0161dyt30
+2476,1165,University of Rajasthan,Univ Rajasthan,IN,630,27,4.4,05arfhc56
+53244,1167,Hazara University,Hazara Univ,PK,627,73,11.6,018y22094
+55457,1168,Bennett University,Bennett Univ,IN,625,65,10.5,00an5hx75
+18857,1170,Rajamangala University of Technology Thanyaburi,Rajamangala Univ Technol Thanyaburi,TH,622,32,5.1,051qqcg15
+55701,1171,Thai Nguyen University,Thai Nguyen Univ,VN,619,30,4.9,02128gy91
+70146,1172,National University of Computer and Emerging Sciences,Natl Univ Computer & Emerging Sci,PK,619,79,12.7,003eyb898
+55834,1173,Ho Chi Minh City University of Technology and Engineering,Ho Chi Minh City Univ Technol & Engn,VN,619,34,5.5,05hzn5427
+33944,1175,University of Phayao,Univ Phayao,TH,618,54,8.8,00a5mh069
+2513,1179,Sardar Patel University,Sardar Patel Univ,IN,614,41,6.7,05kfstc28
+53907,1184,NED University Of Engineering & Technology,NED Univ Engn & Tech,PK,610,39,6.4,05db8zr24
+21119,1187,University of Engineering and Technology Taxila,Univ Engn & Technol Taxila,PK,607,93,15.4,03v00ka07
+55828,1189,DIT University,DIT Univ,IN,606,49,8.2,01v5k4d73
+55614,1191,Sultan Zainal Abidin University,Sultan Zainal Abidin Univ,MY,606,41,6.8,00bnk2e50
+55990,1192,"University of Agricultural Sciences, Bangalore",Univ Agr Sci - Bangalore,IN,605,17,2.7,03js6zg56
+54813,1196,National Institute of Technology Meghalaya,Natl Inst Technol Meghalaya,IN,602,36,6.0,020vd6n84
+53921,1197,Air University Pakistan,Air Univ Pakistan,PK,601,92,15.2,03yfe9v83
+55975,1201,Sant Gadge Baba Amravati University,Sant Gadge Baba Amravati Univ,IN,597,16,2.7,05s8p6g93
+53247,1202,"University of Engineering & Technology, Peshawar",Univ Engn & Technol - Peshawar,PK,597,72,12.1,00p034093
+70126,1203,Government Medical College and Hospital,Govt Med Coll & Hospital,IN,596,14,2.3,00hhrbd92
+10096,1205,Asian Institute of Technology,Asian Inst Technol,TH,590,56,9.5,0403qcr87
+56061,1206,Chittagong University of Engineering & Technology,Chittagong Univ Engn & Technol,BD,588,53,9.0,052qsay17
+55459,1209,Pir Mehr Ali Shah Arid Agriculture University,Pir Mehr Ali Shah Arid Agr Univ,PK,587,60,10.3,035zn2q74
+70074,1211,CMR University,CMR Univ,IN,584,18,3.1,015waqy33
+56063,1213,APJ Abdul Kalam Technological University,APJ Abdul Kalam Technol Univ,IN,582,24,4.1,04yn30r61
+70168,1219,Noakhali Science and Technology University,Noakhali Sci & Technol Univ,BD,576,72,12.4,05q9we431
+55827,1220,Central University of Haryana,Cent Univ Haryana,IN,576,73,12.7,03mtwkv54
+53290,1221,Mae Fah Luang University,Mae Fah Luang Univ,TH,575,67,11.6,00mwhaw71
+55893,1223,Vinayaka Missions University,Vinayaka Missions Univ,IN,574,14,2.5,03wt62c10
+56081,1224,National Institute of Technology Andhra Pradesh,Natl Inst Technol Andhra Pradesh,IN,573,41,7.2,0456pcg54
+53220,1226,International Medical University Malaysia,Intl Med Univ Malaysia,MY,571,60,10.4,04d4wjw61
+55961,1227,Chettinad Academy of Research and Education,Chettinad Acad Res & Educ,IN,570,44,7.7,0394w2w14
+55882,1228,"University of Engineering & Management, Kolkata",Univ Engn & Mgmt - Kolkata,IN,570,26,4.6,02decng19
+70157,1230,Ho Chi Minh City Medicine and Pharmacy University,Ho Chi Minh City Med & Pharma Univ,VN,569,25,4.4,025kb2624
+70129,1233,BRAC University,BRAC Univ,BD,568,69,12.1,00sge8677
+55821,1236,St. Joseph's College of Engineering,St Joseph's Coll Engn,IN,565,37,6.5,01g3pby21
+70177,1237,Pakistan Institute of Engineering and Applied Sciences,Pakistan Inst Engn & Applied Sci,PK,565,68,12.0,04d4mbk19
+55686,1239,Kathmandu University,Kathmandu Univ,NP,565,36,6.5,036xnae80
+55741,1240,"Christian Medical College, Ludhiana",Christian Med Coll - Ludhiana,IN,565,20,3.5,01vj9qy35
+54727,1241,Rajshahi University of Engineering and Technology,Rajshahi Univ Engn & Technol,BD,563,105,18.7,049ysg747
+55947,1243,Guru Ghasidas Vishwavidyalaya,Guru Ghasidas Vishwavidyalaya,IN,559,44,7.9,05bvxq496
+56091,1244,Indian Institute of Technology Bhilai,Indian Inst Technol Bhilai,IN,558,25,4.4,02sscsx71
+56077,1246,"Jawaharlal Nehru Technological University, Kakinada",Jawaharlal Nehru Technol Univ - Kakinada,IN,556,15,2.6,05s9t8c95
+55546,1247,State University of Padang,State Univ Padang,ID,555,25,4.5,04jrfgq66
+55949,1248,Rashtrasant Tukadoji Maharaj Nagpur University,Rashtrasant Tukadoji Maharaj Nagpur Univ,IN,554,33,6.0,04esgv207
+53874,1251,Nguyen Tat Thanh University,Nguyen Tat Thanh Univ,VN,551,58,10.6,04r9s1v23
+55865,1252,Hemwati Nandan Bahuguna Garhwal University,Hemwati Nandan Bahuguna Garhwal Univ,IN,550,46,8.4,00mvp1q86
+9096,1253,"University of the Philippines Los Baños (UPLB, UP Los Baños)",Univ Philippines Los Banos,PH,549,20,3.6,030s54078
+55805,1254,Silpakorn University,Silpakorn Univ,TH,548,23,4.2,02d0tyt78
+55917,1258,Madurai Medical College,Madurai Med Coll,IN,545,20,3.6,05ghahk68
+53931,1260,University of Azad Jammu and Kashmir,Univ Azad Jammu & Kashmir,PK,543,56,10.4,015566d55
+55497,1261,Yogyakarta State University,Yogyakarta State Univ,ID,541,19,3.6,05fryw881
+55911,1263,Dr. M.G.R. Educational and Research Institute,Dr MGR Educ & Res Inst,IN,535,26,4.8,053hsst90
+55703,1267,Uttaranchal University,Uttaranchal Univ,IN,532,59,11.2,00ba6pg24
+56005,1268,"Maulana Abul Kalam Azad University of Technology, West Bengal",Maulana Abul Kalam Azad Univ Technol - West Bengal,IN,531,29,5.4,030tcae29
+55421,1270,Van Lang University,Van Lang Univ,VN,528,50,9.4,02ryrf141
+9098,1271,University of the Philippines Manila (UP Manila),Univ Philippines Manila,PH,528,34,6.4,01rrczv41
+55559,1273,Islamic University of Indonesia,Islamic Univ Indonesia,ID,527,24,4.6,000pmrk50
+56079,1277,Politecnica Salesiana University,Politec Salesiana Univ,IN,523,12,2.3,00f11af73
+18135,1278,Acharya Nagarjuna University,Acharya Nagarjuna Univ,IN,523,30,5.7,02mfapa96
+55568,1279,Lampung University,Lampung Univ,ID,522,14,2.6,05wtz9f44
+53922,1282,Mehran University of Engineering and Technology,Mehran Univ Engn & Technol,PK,516,53,10.3,0575ttm03
+54833,1284,University of Central Punjab,Univ Cent Punjab,PK,512,67,13.1,04g0mqe67
+55839,1285,Ghulam Ishaq Khan Institute of Engineering Sciences and Technology,Ghulam Ishaq Khan Inst Engn Sci & Technol,PK,512,58,11.3,01sb6ek09
+56041,1287,Swami Vivekanand College of Pharmacy,Swami Vivekanand Coll Pharma,IN,508,19,3.8,029n4n358
+176,1289,Lahore University of Management Sciences,Lahore Univ Mgmt Sci,PK,506,57,11.2,05b5x4a35
+9082,1292,Pontifical and Royal University of Santo Tomas (UST),Univ Santo Tomas,PH,503,31,6.2,00d25af97
+55565,1295,Jember University,Jember Univ,ID,500,11,2.1,049f0ha78
+56089,1296,Gujarat Technological University,Gujarat Technol Univ,IN,498,22,4.5,059x8vm09
+56092,1298,Deen Dayal Upadhyaya Gorakhpur University,Deen Dayal Upadhyaya Gorakhpur Univ,IN,497,19,3.8,004wf8x96
+54832,1302,"University of Education, Pakistan",Univ Educ - Pakistan,PK,494,48,9.7,052z7nw84
+70161,1303,National Defence University of Malaysia,Natl Defence Univ Malaysia,MY,493,41,8.3,00t53pv34
+54837,1304,"University of Agriculture, Peshawar",Univ Agr Peshawar,PK,492,45,9.2,02sp3q482
+55630,1305,"Islamic University, Bangladesh",Islamic Univ - Bangladesh,BD,492,46,9.4,04j1w0q97
+55556,1306,Riau University,Riau Univ,ID,492,14,2.9,00nk7p507
+54852,1308,Le Quy Don Technical University,Le Quy Don Tech Univ,VN,489,40,8.1,04wgyjv21
+70156,1315,Punjab Technical University,Punjab Tech Univ,IN,475,43,9.1,025kz2973
+55513,1316,State University of Semarang,State Univ Semarang,ID,474,15,3.1,02fsk7e17
+55644,1319,University of Faisalabad,Univ Faisalabad,PK,470,49,10.5,04eps4h65
+70116,1321,Hanoi Medical University,Hanoi Med Univ,VN,467,16,3.3,01n2t3x97
+55890,1322,Vivekananda Global University,Vivekananda Global Univ,IN,462,26,5.7,038mz4r36
+55966,1325,Chaudhary Charan Singh University,Chaudhary Charan Singh Univ,IN,457,34,7.4,01hzdv945
+55905,1326,Gazipur Agricultural University,Gazipur Agr Univ,BD,454,68,15.1,04tgrx733
+56062,1327,International Institute of Information Technology Bangalore,Intl Inst Informat Technol Bangalore,IN,454,16,3.6,05h9eqy10
+54834,1328,Lahore College for Women University,Lahore Coll Women Univ,PK,452,44,9.7,02bf6br77
+55648,1330,Bangladesh Medical University,Bangladesh Med Univ,BD,445,9,2.0,042mrsz23
+10294,1331,University of Kelaniya,Univ Kelaniya,LK,445,22,5.0,02r91my29
+55574,1337,Muhammadiyah University of Surakarta,Muhammadiyah Univ Surakarta,ID,433,12,2.8,03cnmz153
+55892,1339,INTI International University,INTI Intl Univ,MY,433,41,9.4,03fj82m46
+55724,1341,Abbottabad University of Science and Technology,Abbottabad Univ Sci & Technol,PK,430,51,11.9,0549hdw45
+55981,1344,Ramakrishna Mission Vivekananda Educational and Research Institute,Ramakrishna Mission Vivekananda Educ & Res Inst,IN,423,17,4.0,03kp2qt98
+56064,1345,Indraprastha Institute of Information Technology Delhi,Indraprastha Inst Informat Technol Delhi,IN,421,25,6.0,03vfp4g33
+70077,1351,Khyber Medical University,Khyber Med Univ,PK,414,21,5.1,00nv6q035
+53883,1354,Kohat University of Science and Technology,Kohat Univ Sci & Technol,PK,411,45,11.0,057d2v504
+9042,1357,Universitas Pelita Harapan (UPH),Univ Pelita Harapan,ID,408,29,7.2,02qhjtc16
+55706,1359,"University of Health Science, Cambodia",Univ Hlth Sci - Cambodia,KH,402,15,3.6,04jpmg381
+55906,1362,Teerthanker Mahaveer University,Teerthanker Mahaveer Univ,IN,396,12,2.9,04vkd2013
+9063,1364,Hanoi University of Sciences - Vietnam National University,"Hanoi Univ Sci, VNU",VN,393,20,5.1,05w54hk79
+55573,1365,Universitas Ahmad Dahlan,Univ Ahmad Dahlan,ID,391,20,5.1,03hn13397
+10276,1366,Lincoln University College,Lincoln Univ Coll,MY,391,13,3.2,02yd50j87
+55426,1369,University of Haripur,Univ Haripur,PK,384,39,10.1,05vtb1235
+55658,1374,Atma Jaya Catholic University of Indonesia,Atma Jaya Cath Univ Indonesia,ID,372,16,4.2,02hd2zk59
+2517,1376,Chennai Mathematical Institute,Chennai Math Inst,IN,368,32,8.6,04zp24820
+55563,1377,State University of Surabaya,State Univ Surabaya,ID,366,19,5.2,01jf74q70
+56087,1378,Singapore Institute of Technology,Singapore Inst Technol,SG,363,34,9.4,01v2c2791
+53242,1379,University of Sindh,Univ Sindh,PK,363,22,6.1,01d692d57
+9970,1381,Universiti Sains Islam Malaysia,Univ Sains Islam Malaysia,MY,359,28,7.8,020ast312
+55886,1383,King Edward Medical University,King Edward Med Univ,PK,353,32,8.9,02rrbpf42
+55525,1386,State University of Jakarta,State Univ Jakarta,ID,348,23,6.5,01hgg7b81
+55662,1392,University of Surabaya,Univ Surabaya,ID,342,11,3.3,013314927
+70104,1394,Islamia College University,Islamia Coll Univ,PK,333,34,10.4,02p2c1595
+54836,1395,Gomal University,Gomal Univ,PK,328,30,9.2,0241b8f19
+55586,1405,Jenderal Soedirman University,Jenderal Soedirman Univ,ID,314,9,2.8,02fckb719
+55572,1406,Lambung Mangkurat University,Lambung Mangkurat Univ,ID,313,8,2.5,01khn0w07
+55873,1412,"Agriculture and Forestry University, Nepal",Agr & Forestry Univ - Nepal,NP,298,19,6.2,01f60xs15
+55552,1413,State University of Medan,State Univ Medan,ID,298,8,2.7,022gvg072
+55564,1418,University of Mataram,Univ Mataram,ID,284,8,2.8,00fq07k50
+70204,1419,Pokhara University,Pokhara Univ,NP,283,17,5.9,02dayf324
+55605,1420,Tadulako University,Tadulako Univ,ID,282,7,2.6,01z0mc198
+55579,1422,Mercu Buana University,Mercu Buana Univ,ID,279,14,5.0,00qjgk605
+55634,1423,Dhaka Medical College and Hospital,Dhaka Med Coll & Hosp,BD,278,11,4.1,0150ewf57
+55974,1424,Ziauddin University,Ziauddin Univ,PK,278,20,7.3,03vz8ns51
+55571,1425,State University of Makassar,State Univ Makassar,ID,275,9,3.1,05fzw1z08
+53197,1426,University of Balochistan,Univ Balochistan,PK,274,14,5.0,04bf33n91
+55868,1427,Superior University,Superior Univ,PK,271,33,12.0,00yh88643
+55581,1428,Universitas Halu Oleo,Univ Halu Oleo,ID,267,7,2.7,02j4mf075
+55867,1429,Muhammad Nawaz Shareef University of Agriculture,Muhammad Nawaz Shareef Univ Agr,PK,265,25,9.4,00vmr6593
+55585,1431,Trisakti University,Trisakti Univ,ID,262,6,2.1,019fnr381
+55567,1434,Jambi University,Jambi Univ,ID,254,6,2.4,00g1w3j30
+55628,1439,Sultan Agung Islamic University,Sultan Agung Islamic Univ,ID,240,5,2.3,015hejj83
+55606,1440,Sam Ratulangi University,Sam Ratulangi Univ,ID,238,7,2.8,01cn6ph21
+55583,1441,Mulawarman University,Mulawarman Univ,ID,235,9,3.9,02kwq2y85
+55999,1442,National University of Modern Languages,Natl Univ Modern Languages,PK,233,29,12.2,008dh2426
+55963,1444,University of Health Sciences Lahore,Univ Hlth Sci Lahore,PK,220,10,4.6,00gt6pp04
+55584,1447,Sultan Ageng Tirtayasa University,Sultan Ageng Tirtayasa Univ,ID,215,7,3.1,05dmr4w13
+55570,1448,Tarumanagara University,Tarumanagara Univ,ID,205,6,2.8,04r0rbk24
+55577,1449,Tanjungpura University,Tanjungpura Univ,ID,202,7,3.4,04exz5k48
+55582,1450,Universitas Pendidikan Ganesha,Univ Pendidikan Ganesha,ID,201,9,4.3,00bmjd793
+56090,1451,Shri Venkateshwara University,Shri Venkateshwara Univ,IN,198,4,2.2,00xh8va68
+55604,1452,Jakarta State Polytechnic,Jakarta State Polytech,ID,193,4,1.9,04v8qfb10
+55661,1453,Christian University of Indonesia,Christian Univ Indonesia,ID,192,4,1.9,03xqzzq44
+55576,1456,University of Bengkulu,Univ Bengkulu,ID,187,5,2.8,04w077t62
+55693,1457,"National University of Medical Sciences, Pakistan",Natl Univ Med Sci - Pakistan,PK,186,12,6.4,04tj88f69
+56098,1460,Parahyangan Catholic University,Parahyangan Cath Univ,ID,172,6,3.3,01texbd31
+55653,1461,Al-Azhar University Indonesia,Al-Azhar Univ Indonesia,ID,170,5,2.9,03ewepe58
+55588,1464,Syarif Hidayatullah State Islamic University Jakarta,Syarif Hidayatullah State Islamic Univ Jakarta,ID,164,9,5.4,00c7fav87
+55589,1465,Universitas Islam Negeri Maulana Malik Ibrahim,Univ Islam Negeri Maulana Malik Ibrahim,ID,162,6,3.7,03a8hhw69
+70112,1466,Universitas Dian Nuswantoro,Univ Dian Nuswantoro,ID,160,12,7.3,02csxcg02
+55619,1467,University of Nusa Cendana,Univ Nusa Cendana,ID,156,8,5.0,04yf4aj88
+55862,1468,Universitas Katolik Widya Mandala Surabaya,Univ Katolik Widya Mandala Surabaya,ID,153,7,4.7,00efxp054
+55601,1469,Satya Wacana Christian University,Satya Wacana Christian Univ,ID,151,9,5.7,009nnre75
+55591,1471,Universitas Muhammadiyah Malang,Univ Muhammadiyah Malang,ID,150,11,7.5,01j1wt659
+70196,1472,Maranatha Christian University,Maranatha Christian Univ,ID,144,6,4.3,05pd2ed85
+55904,1473,Universitas Dr. Soetomo,Univ Dr Soetomo,ID,142,8,5.4,04s03g948
+55629,1475,Universitas Pembangunan Nasional Veteran Yogyakarta,Univ Pembangunan Nasional Veteran Yogyakarta,ID,140,14,10.0,0420bzz85
+56078,1476,Mahaveer University,Mahaveer Univ,IN,139,6,4.6,04cv7dg98
+55600,1477,State University of Gorontalo,State Univ Gorontalo,ID,135,4,3.1,05417j740
+55566,1478,Sunan Kalijaga State Islamic University Yogyakarta,Sunan Kalijaga State Islamic Univ Yogyakarta,ID,135,5,4.0,00nmvbd84
+56095,1479,Petra Christian University,Petra Christian Univ,ID,135,6,4.4,045e97x26
+55639,1482,Manado State University,Manado State Univ,ID,126,2,1.2,04appkh56
+70065,1483,Sanata Dharma University,Sanata Dharma Univ,ID,121,5,4.1,02105t278
+55616,1484,Universitas Prima Indonesia,Univ Prima Indonesia,ID,120,3,2.2,00nzccc08
+55613,1487,Universitas Pembangunan Nasional Veteran Jakarta,Univ Pembangunan Nasional Veteran Jakarta,ID,112,3,2.7,05b4za178
+70133,1489,Indonesia Defense University,Indonesia Defense Univ,ID,105,3,2.6,02v4mmk55
+55636,1490,Gunadarma University,Gunadarma Univ,ID,102,1,1.2,0028q1g19
+55597,1491,Universitas Muslim Indonesia,Univ Muslim Indonesia,ID,101,6,6.2,02c0s8023
+55578,1492,University of Pembangunan Nasional Veteran Jawa Timur,Univ Pembangunan Nasional Veteran Jawa Timur,ID,100,5,4.5,05sbm1c04
+55593,1493,Bandung Islamic University,Bandung Islamic Univ,ID,98,4,4.3,04tp6pr14
+55607,1494,Malikussaleh University,Malikussaleh Univ,ID,93,3,3.0,03c21xx79
+55680,1495,Universitas Teknologi Yogyakarta,Univ Teknol Yogyakarta,ID,93,2,2.6,04jbp8w50
+70046,1496,Universitas Hang Tuah,Univ Hang Tuah,ID,91,1,0.8,05h0pqw77
+70053,1498,Medan Area University,Medan Area Univ,ID,88,3,3.2,046581250
+55660,1499,University of Palangka Raya,Univ Palangka Raya,ID,85,2,2.3,045n0ms44
+55609,1500,Universitas Islam Negeri Sultan Syarif Kasim Riau,Univ Islam Negeri Sultan Syarif Kasim Riau,ID,85,4,4.5,01dtbtf55
+55598,1501,University of Pattimura,Univ Pattimura,ID,84,3,3.8,0091hm651
+55937,1502,Universitas Islam Negeri Alauddin Makassar,Univ Islam Negeri Alauddin Makassar,ID,83,4,5.0,02vhd9c58
+55643,1503,Muhammadiyah University Purwokerto,Muhammadiyah Univ Purwokerto,ID,83,3,3.1,03j32c418
+55642,1504,Warmadewa University,Warmadewa Univ,ID,82,3,4.0,02eehp307
+55637,1506,Universitas Muhammadiyah Sumatera Utara,Univ Muhammadiyah Sumatera Utara,ID,80,4,5.0,03ve0eh58
+55611,1507,Indonesia Open University,Indonesia Open Univ,ID,79,4,4.5,03zwesg40
+55876,1508,Universitas Ciputra,Univ Ciputra,ID,78,2,3.0,01zj4g759
+55888,1509,Cenderawasih University,Cenderawasih Univ,ID,76,1,1.9,031bayg24
+55635,1510,Universitas Muhammadiyah Jakarta,Univ Muhammadiyah Jakarta,ID,75,2,3.3,031px5f40
+55649,1512,Universitas Esa Unggul,Univ Esa Unggul,ID,74,4,5.6,00cwwxh37
+55623,1513,Trunojoyo University,Trunojoyo Univ,ID,72,3,4.4,03x2m4d16
+55618,1514,Universitas Muhammadiyah Prof Dr Hamka,Univ Muhammadiyah Prof Dr Hamka,ID,72,2,2.2,01wqn3353
+55620,1515,Muhammadiyah University of Makassar,Muhammadiyah Univ Makassar,ID,71,6,8.1,03kc2e209
+55627,1516,Nasional University,Nasional Univ,ID,71,2,3.4,00fn3pa80
+55659,1517,Islamic University of Riau,Islamic Univ Riau,ID,70,5,7.1,01gk55t56
+70066,1518,Universitas Pasundan,Univ Pasundan,ID,67,9,13.0,059cs8z68
+55625,1519,Siliwangi University,Siliwangi Univ,ID,67,3,4.4,05efq3455
+55673,1520,Universitas Bhayangkara Jakarta Raya,Univ Bhayangkara Jakarta Raya,ID,67,1,1.5,00kjhnt51
+55718,1521,Khairun University,Khairun Univ,ID,65,1,1.9,02azr0g93
+56083,1522,Universitas Komputer Indonesia,Univ Komputer Indonesia,ID,59,1,2.4,02j652854
+55587,1523,Universitas Nahdlatul Ulama Indonesia,Univ Nahdlatul Ulama Indonesia,ID,58,2,4.3,00ezd5874
+70121,1524,Universitas Mahasaraswati Denpasar,Univ Mahasaraswati Denpasar,ID,57,5,8.7,02wpry525
+55864,1526,Universitas Pendidikan Nasional,Univ Pendidikan Nasional,ID,56,3,4.7,00m160r09
+55590,1527,Sunan Gunung Djati State Islamic University Bandung,Sunan Gunung Djati State Islamic Univ Bandung,ID,55,2,3.0,01j33fx63
+55713,1529,Universitas Ibn Khaldun Bogor,Univ Ibn Khaldun Bogor,ID,52,1,2.2,00x014194
+55594,1530,Universitas Islam Negeri Raden Intan Lampung,Univ Islam Negeri Raden Intan Lampung,ID,51,2,4.6,027de2r94
+55569,1531,Universitas Islam Negeri Sumatera Utara,Univ Islam Negeri Sumatera Utara,ID,49,1,1.5,03z1wm043
+70108,1532,Pakuan University,Pakuan Univ,ID,49,2,3.6,03r7ras86
+55910,1533,Universitas Pembangunan Panca Budi Medan,Univ Pembangunan Panca Budi Medan,ID,49,0,0.0,051t2jr69
+70081,1534,Universitas Putra Indonesia YPTK,Univ Putra Indonesia YPTK,ID,47,2,4.2,04pqmjc38
+55694,1535,Walisongo State Islamic University,Walisongo State Islamic Univ,ID,46,3,5.8,00gq7p328
+55685,1536,Universitas Islam Malang,Univ Islam Malang,ID,46,2,5.2,05ghynn27
+55909,1537,Universitas Semarang,Univ Semarang,ID,46,4,8.7,050adtn77
+55650,1538,Universitas Islam Negeri Ar-Raniry,Univ Islam Negeri Ar-Raniry,ID,43,2,5.0,01aa12z17
+56082,1539,Universitas Amikom Yogyakarta,Univ Amikom Yogyakarta,IN,43,3,7.3,00j65mz88
+55709,1540,Universitas Garut,Univ Garut,ID,43,1,2.8,02pa24904
+55738,1541,Universitas 17 Agustus 1945 Surabaya,Univ 17 Agustus 1945 Surabaya,ID,43,2,4.2,02xrm8562
+55871,1542,Universitas Bosowa,Univ Bosowa,ID,42,4,9.9,01e6mcq80
+55602,1543,Universitas Islam Negeri Sunan Ampel Surabaya,Univ Islam Negeri Sunan Ampel Surabaya,ID,41,3,7.3,009cc1d57
+70100,1544,Universitas Teuku Umar,Univ Teuku Umar,ID,38,1,3.3,01nm4t960
+55861,1545,Universitas Batam,Univ Batam,ID,33,0,0.0,00dn75839
+55666,1546,University of Sarjanawiyata Tamansiswa,Univ Sarjanawiyata Tamansiswa,ID,27,1,4.7,049gff252
+55708,1547,Muria Kudus University,Muria Kudus Univ,ID,25,3,12.3,05pg3mb97
+55633,1548,North Sumatra Islamic University,North Sumatra Islamic Univ,ID,24,1,3.7,00tas1680
+55711,1549,Universitas Muhammadiyah Sumatera Barat,Univ Muhammadiyah Sumatera Barat,ID,24,1,6.0,030vbff53
+55603,1550,Indraprasta PGRI University,Indraprasta PGRI Univ,ID,20,2,11.2,043zbev87
+70128,1551,UIN Raden Mas Said Surakarta,UIN Raden Mas Said Surakarta,ID,20,0,1.0,0037hx413
+70158,1552,Universitas Budi Luhur,Univ Budi Luhur,ID,20,1,2.9,04jhb1n36
+55665,1553,Universitas Tulungagung,Univ Tulungagung,ID,19,1,2.8,05dybcw48
+70099,1554,International University of Batam,Intl Univ Batam,ID,19,1,5.3,031dk8f13
+70195,1555,Universitas Hindu Indonesia,Univ Hindu Indonesia,ID,19,0,0.7,05djmm265
+55899,1557,Universitas Wahid Hasyim,Univ Wahid Hasyim,ID,18,0,1.6,04gtsq315
+55689,1558,Universitas Islam Negeri Raden Fatah Palembang,Univ Islam Negeri Raden Fatah Palembang,ID,15,1,5.1,03cavsb35
+55687,1559,Institut Agama Islam Negeri Kudos,Inst Agama Islam Negeri Kudos,ID,14,0,2.0,05vhdrp61
+70142,1560,Institut Agama Islam Negeri Bukittinggi,Inst Agama Islam Negeri Bukittinggi,ID,10,0,2.6,02zfnv673
+55612,1561,Universitas Islam Negeri Palangka Raya,Univ Islam Negeri Palangka Raya,ID,9,0,3.3,04gp0de23
+55654,1562,PGRI University of Palembang,PGRI Univ Palembang,ID,4,0,7.6,02ytfpp52
+70124,1563,UIN SATU Tulungagung,UIN SATU Tulungagung,ID,3,0,7.8,04xeap310

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Exposure of Universities in Taiwan, South Korea and Hong Kong</title>
-<meta name="description" content="How exposed to AI is your university? 283 universities in Taiwan, South Korea and Hong Kong, placed by the AI exposure of their graduates' fields of study, fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<title>AI Exposure of Universities in Mainland China, Taiwan, South Korea, Hong Kong and Macau</title>
+<meta name="description" content="How exposed to AI is your university? 689 universities in mainland China, Taiwan, South Korea and Hong Kong (and Macau), placed by the AI exposure of their fields of study (graduate data where it is open, estimated from research output for mainland China and Macau), fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude (Opus 5.5) as a test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
@@ -239,6 +239,7 @@ html[data-look="gazette"] .mh-orn { height: 70px; align-items: center; }
 .famcard details summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 12.5px; }
 .famcard .members { line-height: 1.5; margin: 4px 0 0; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+.est { font-size: 11px; color: var(--ink-3); border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; white-space: nowrap; }
 </style>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -248,9 +249,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <div>
       <h1>How exposed to AI is <br>your university?</h1>
-      <p class="lede">283 universities in Taiwan (118), South Korea (157) and Hong Kong (8), each the sum of its bachelor's graduates' fields of study. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 11 more measures of students, research and field mix. Then PCA, UMAP and a Bonsai tree sort out which universities really resemble each other, across borders.</p>
+      <p class="lede">689 universities in mainland China (402), Taiwan (118), South Korea (157), Hong Kong (8) and Macau (4). In Taiwan, South Korea and Hong Kong each university is the sum of its bachelor's graduates' fields of study; mainland China and Macau publish no such data, so their field mix is estimated from their research papers by field (hollow marks). Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 11 more measures of students, research and field mix. Then PCA, UMAP and a Bonsai tree sort out which universities really resemble each other, across borders.</p>
     </div>
-    <p class="credit">Original idea and chart: <b>“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb</b>, which mapped Chinese universities by fame and how “cooked” they are. That chart was about universities in mainland China. This is a recreation of the idea for their neighbours in Taiwan, South Korea and Hong Kong, built with Claude (Opus 5.5) as a test, after the <a href="../universities/">UK</a>, <a href="../eu/">EU</a> and <a href="../us/">US</a> editions. Mainland China is left out because there is no open data on graduates by university and field of study. It is not affiliated with or endorsed by @lesliedqbb, any university, Taiwan's Ministry of Education, Korea's Ministry of Education or KEDI, Hong Kong's University Grants Committee or the ranking organisations.</p>
+    <p class="credit">Original idea and chart: <b>“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb</b>, which mapped Chinese universities by fame and how “cooked” they are. This is a recreation of the idea for mainland China and its neighbours in Taiwan, South Korea, Hong Kong and Macau, built with Claude (Opus 5.5) as a test, after the <a href="../universities/">UK</a>, <a href="../eu/">EU</a> and <a href="../us/">US</a> editions. It is not affiliated with or endorsed by @lesliedqbb, any university, China's Ministry of Education, Taiwan's Ministry of Education, Korea's Ministry of Education or KEDI, Hong Kong's University Grants Committee or the ranking organisations.</p>
+    <p class="credit proxynote"><b>Mainland China and Macau are estimated.</b> Neither publishes open data on graduates by university and field of study, so for their 406 universities (every one in the CWTS Leiden Ranking 2026) the field mix is a <b>research proxy</b>: each university's papers in 2021–2024 in Leiden's five main fields are spread over the 11 broad fields of study by a matrix fitted on universities that have both, adjusted by words in the name (medical, technology, normal, finance, foreign studies, agriculture, law, arts, sport). AI exposure and hands-on work then follow as for every other university. Tested by leaving each edition out in turn (946 universities in the EU, US, Canada and East Asia editions), the estimate agrees with real graduate data with Pearson r 0.71 for AI exposure (0.83 within East Asia), 0.72 for hands-on work, 0.77 for the STEM share, 0.82 for health and 0.57 for business, but only 0.21 for arts and humanities. Its rank correlation for AI exposure is 0.34 overall and 0.68 within East Asia. So the estimate tells medical, technical, teacher-training and comprehensive universities apart, but ranks similar comprehensive universities only roughly. These universities have <b>hollow marks</b>, are marked “estimated” in the table, and can be shown or hidden with the field-data menu. Women's share and size are not available for them.</p>
   </header>
 
   <div class="viewtabs" role="tablist" aria-label="View">
@@ -270,12 +272,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <div class="filters" role="group" aria-label="Filters">
     <div class="chips" id="levelChips"></div>
     <select id="field" aria-label="Group"></select>
-    <input id="search" type="search" placeholder="Search in English, Chinese or Korean, e.g. Tainan, 서울, 香港" aria-label="Search universities" autocomplete="off">
+    <select id="srcSel" aria-label="Field data"></select>
+    <input id="search" type="search" placeholder="Search in English, Chinese or Korean, e.g. Tainan, 서울, 香港, 浙江" aria-label="Search universities" autocomplete="off">
     <label class="toggle" id="treeOpts" hidden><input type="checkbox" id="treeLengths"> Branch lengths (Bonsai distances)</label>
   </div>
 
   <div class="stage" id="stage">
-    <svg id="svg" role="img" aria-labelledby="svgDesc"><desc id="svgDesc">Chart of universities in Taiwan, South Korea and Hong Kong on the chosen dimensions. The same data is in the table further down the page.</desc></svg>
+    <svg id="svg" role="img" aria-labelledby="svgDesc"><desc id="svgDesc">Chart of universities in mainland China, Taiwan, South Korea, Hong Kong and Macau on the chosen dimensions. The same data is in the table further down the page.</desc></svg>
     <canvas id="cv" hidden aria-label="3D scatter of East Asian universities on the chosen dimensions. Drag to rotate. The same data is in the table further down the page." role="img"></canvas>
     <svg id="tree" hidden role="img" aria-label="Bonsai tree of East Asian universities: universities that sit close together on the tree have similar profiles across all 13 measures."></svg>
     <div class="card" id="card" aria-live="polite"></div>
@@ -373,13 +376,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <section class="method">
     <h2>Notes</h2>
     <ul>
-      <li><b>Universities.</b> <i>Taiwan</i> (118): universities, universities of technology and universities of education in the Ministry of Education's data with at least 300 bachelor's and master's graduates in 2024/25, plus any placed by THE, ARWU or the Leiden Ranking. Junior colleges are left out, as are the military and police academies, which are not in the ministry's open data. <i>South Korea</i> (157): four-year universities, universities of education and industrial universities with at least 300 bachelor's graduates in KEDI's 2026 survey, plus any placed by a ranking (POSTECH, GIST and DGIST are smaller). Branch campuses (such as Korea University's Sejong campus, Yonsei's Mirae campus and Hanyang's ERICA campus) and second campuses are merged into their university, because Wikidata, the rankings and the research counts all treat them as one; the card says how many campuses were merged. Junior colleges (전문대학), cyber universities and graduate-only institutions are left out. <i>Hong Kong</i> (8): the eight universities funded by the University Grants Committee (UGC). English names are from Wikidata; the card also gives the local name.</li>
-      <li><b>Field mix.</b> Each university's mix is its <b>bachelor's graduates</b> by field of study, in all three places, because Korea's open data has no graduate-school graduates. <i>Taiwan</i>: graduates of the 2024/25 academic year by department; the ministry's department codes begin with the ISCED-F 2013 detailed field (four digits), so Taiwan's mix is the finest. <i>Korea</i>: graduates in KEDI's 2026 survey (the 2025 school year) in 121 standard fields (소계열), each put onto one ISCED-F field or a weighted mix of a few (for example, aviation splits between aircraft engineering, pilots and cabin crew). <i>Hong Kong</i>: UGC-funded undergraduate graduates in 2024/25 in 17 broad programme categories, each spread over several ISCED-F fields, so Hong Kong's scores are the coarsest and its universities sit closer together than they would with finer data.</li>
+      <li><b>Universities.</b> <i>Taiwan</i> (118): universities, universities of technology and universities of education in the Ministry of Education's data with at least 300 bachelor's and master's graduates in 2024/25, plus any placed by THE, ARWU or the Leiden Ranking. Junior colleges are left out, as are the military and police academies, which are not in the ministry's open data. <i>South Korea</i> (157): four-year universities, universities of education and industrial universities with at least 300 bachelor's graduates in KEDI's 2026 survey, plus any placed by a ranking (POSTECH, GIST and DGIST are smaller). Branch campuses (such as Korea University's Sejong campus, Yonsei's Mirae campus and Hanyang's ERICA campus) and second campuses are merged into their university, because Wikidata, the rankings and the research counts all treat them as one; the card says how many campuses were merged. Junior colleges (전문대학), cyber universities and graduate-only institutions are left out. <i>Hong Kong</i> (8): the eight universities funded by the University Grants Committee (UGC). <i>Mainland China</i> (402) and <i>Macau</i> (4): every university in the CWTS Leiden Ranking Open Edition 2026, which lists research universities by their papers; Hong Kong's are already counted above. That leaves out smaller teaching universities and all of China's vocational colleges. Their type (comprehensive, science and engineering, medical, normal, agriculture and forestry) is read from the English name, since China's own classification is not open data, and their province and Chinese name come from ROR. English names are from Wikidata (ROR for mainland China); the card also gives the local name.</li>
+      <li><b>Field mix.</b> Each university's mix is its <b>bachelor's graduates</b> by field of study, in all three places, because Korea's open data has no graduate-school graduates. <i>Taiwan</i>: graduates of the 2024/25 academic year by department; the ministry's department codes begin with the ISCED-F 2013 detailed field (four digits), so Taiwan's mix is the finest. <i>Korea</i>: graduates in KEDI's 2026 survey (the 2025 school year) in 121 standard fields (소계열), each put onto one ISCED-F field or a weighted mix of a few (for example, aviation splits between aircraft engineering, pilots and cabin crew). <i>Hong Kong</i>: UGC-funded undergraduate graduates in 2024/25 in 17 broad programme categories, each spread over several ISCED-F fields, so Hong Kong's scores are the coarsest and its universities sit closer together than they would with finer data. <i>Mainland China and Macau</i>: estimated from research output (the research proxy described at the top of the page), on the 11 broad fields only. Tested by leaving each edition out in turn (946 universities in the EU, US, Canada and East Asia editions), the estimate agrees with real graduate data with Pearson r 0.71 for AI exposure (0.83 within East Asia), 0.72 for hands-on work, 0.77 for the STEM share, 0.82 for health and 0.57 for business, but only 0.21 for arts and humanities. Its rank correlation for AI exposure is 0.34 overall and 0.68 within East Asia.</li>
       <li><b>AI exposure</b> is built in two steps. First, each ISCED-F field gets the EU edition's assumed mix of typical jobs for its graduates, scored with Microsoft Research's AI applicability score. Second, a university's score is the graduate-weighted average over its fields. As a check on how much field detail matters, the score was rebuilt with every field replaced by its broad field (11 groups): it still agrees with the full score with Spearman ρ 0.84 overall (0.78 in Taiwan, 0.87 in Korea, 0.91 in Hong Kong), and ρ 0.92 at the narrow-field level. The broad-field version is shown as a check but not used. The score measures how much of a job's work AI chatbots already do, not whether the job will be replaced.</li>
-      <li><b>Students and research.</b> Women: share of bachelor's graduates in Taiwan, of enrolled students in Korea (2026) and of undergraduates in Hong Kong (2025/26). International students, doctorates and students per teacher are not in Korea's open data, so they are shown for Taiwan and Hong Kong but left out of the analysis: international means foreign nationals in Taiwan (2024/25) but non-local students in Hong Kong (2025/26, mostly from mainland China), so the two are not comparable; students per teacher is Taiwan's 2019/20 figure, the latest open release. Papers and highly cited papers are from the CWTS Leiden Ranking Open Edition 2026 where it covers the university (105 here); for the rest, OpenAlex's works for 2021–2024 are scaled to Leiden's count by the median ratio of the two, and OpenAlex's two-year mean citedness is calibrated to Leiden's highly cited share (r 0.82), and both are marked as estimated. <b>Fame</b> is <span id="fameNote">the number of Wikipedia language editions with an article on the university</span>. <b>Age</b> is years since the founding year in Wikidata, which for some universities is a predecessor's founding.</li>
+      <li><b>Students and research.</b> Women: share of bachelor's graduates in Taiwan, of enrolled students in Korea (2026) and of undergraduates in Hong Kong (2025/26); not available for mainland China or Macau, so they are left off charts that use it. International students, doctorates and students per teacher are not in Korea's open data, so they are shown for Taiwan and Hong Kong but left out of the analysis: international means foreign nationals in Taiwan (2024/25) but non-local students in Hong Kong (2025/26, mostly from mainland China), so the two are not comparable; students per teacher is Taiwan's 2019/20 figure, the latest open release. Papers and highly cited papers are from the CWTS Leiden Ranking Open Edition 2026 where it covers the university (511 here, including every university in mainland China and Macau); for the rest, OpenAlex's works for 2021–2024 are scaled to Leiden's count by the median ratio of the two, and OpenAlex's two-year mean citedness is calibrated to Leiden's highly cited share (r 0.82), and both are marked as estimated. <b>Fame</b> is <span id="fameNote">the number of Wikipedia language editions with an article on the university</span>. <b>Age</b> is years since the founding year in Wikidata, which for some universities is a predecessor's founding.</li>
       <li><b>Rankings</b> (THE World University Rankings 2027, ARWU 2025 and the CWTS Leiden Ranking Open Edition 2026) are compared with the analysis but never used in PCA, UMAP or Bonsai. The world position orders the universities here by the geometric mean of their THE and ARWU positions (or whichever one places them); Leiden orders them by number of highly cited papers (2021–2024, fractional counting, core publications). “Predicted” positions come from a ridge regression on the 13 standardised measures, scored out of sample (20-fold cross-validation): each prediction comes from a model that never saw that university.</li>
-      <li><b>Does place drive the picture?</b> Not much. Place explains 5% of the variation in PCA 1, 4% in PCA 2 and 2% in PCA 3. The measures that differ most by place are highly cited papers (27% of their variation lies between places: Hong Kong's eight universities are all research universities), research output (13%) and field breadth (12%); AI exposure varies hardly at all by place (2%). Each university's 10 nearest neighbours across all measures are 68% from its own place, against 48% by chance, and every Bonsai family mixes Taiwanese and Korean universities.</li>
-      <li>Every measure is trimmed at its 1st and 99th percentiles before standardising, so a few extreme values do not dominate. Missing values (a few founding years and research counts) are filled with the median for PCA and UMAP, and given very wide error bars for Bonsai. The card for each university lists anything that was filled in.</li>
+      <li><b>Does place drive the picture?</b> Partly, and mostly through who is included. Place explains 1% of the variation in PCA 1 (hands-on, health-heavy universities against desk-based ones) and 5% in PCA 3, but 47% in PCA 2, the research axis: every university here from mainland China and Macau is in the Leiden Ranking, so all are research universities, while Taiwan and Korea include many small teaching universities. The measures that differ most by place are highly cited papers (49% of their variation lies between places), research output (43%) and the arts and humanities share (23%: the research-based estimate gives mainland China far fewer arts and humanities graduates, and it is weakest on that share); AI exposure differs little (7%; means: Hong Kong 0.245, Macau 0.237, Taiwan 0.235, Korea 0.229, mainland China 0.219). Each university's 10 nearest neighbours across all measures are 79% from its own place, against 42% by chance. 3 of the 8 Bonsai groups (Family 4, Family 6, Small branches) are all mainland Chinese research universities: partly because of who is included, partly because the estimated field mixes are smoother than real ones, and partly because women's share and size are unknown for them. The other groups mix places.</li>
+      <li>Every measure is trimmed at its 1st and 99th percentiles before standardising, so a few extreme values do not dominate. Missing values (a few founding years and research counts) are filled with the median for PCA and UMAP, and given very wide error bars for Bonsai. Women's share and size are missing for every university in mainland China and Macau: for PCA and UMAP each is filled with the average of the 10 most similar universities that have it (on the other measures), and for Bonsai it counts as unknown. The research-proxy measures get extra error bars for Bonsai, set from the validation above. The card for each university lists anything that was filled in.</li>
     </ul>
   </section>
 
@@ -390,8 +393,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </section>
 
   <footer>
-    <p><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb, which placed universities in mainland China by fame (名气大 ↔ 谁啊?) and how “cooked” they are (值 ↔ 凉了). This is a recreation of that idea for universities in Taiwan, South Korea and Hong Kong, built with Claude (Opus 5.5) as a test, after the <a href="../universities/">UK</a>, <a href="../eu/">EU</a> and <a href="../us/">US</a> editions. Mainland China is left out because there is no open data on its graduates by university and field of study. @Ananth7e's “How cooked is your job?” inspired the scoring, as in the <a href="../imperial/">Imperial programmes edition</a>. Neither author has any connection to this page.</p>
-    <p><b>Data.</b> Taiwan: Ministry of Education open data (graduates, students and foreign students by department, students per teacher), via data.gov.tw (Open Government Data License). South Korea: KEDI (Korean Educational Development Institute) graduates by university and field, and university enrolment by department, via data.go.kr (free reuse). Hong Kong: University Grants Committee statistics via data.gov.hk. All downloaded December 2026. Microsoft Research, <i>Working with AI</i>, <a href="https://github.com/microsoft/working-with-ai">data v1.1</a> (CC BY 4.0). CWTS Leiden Ranking Open Edition 2026 (CC0). OpenAlex (CC0). THE World University Rankings 2027 and ARWU 2025 positions only. Wikidata (CC0). Tree: <a href="https://github.com/dhdegroot/Bonsai-data-representation">Bonsai</a> (CC BY-NC 4.0). Not affiliated with or endorsed by any university, Taiwan's Ministry of Education, Korea's Ministry of Education, KEDI, Hong Kong's University Grants Committee or the ranking organisations.</p>
+    <p><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb, which placed universities in mainland China by fame (名气大 ↔ 谁啊?) and how “cooked” they are (值 ↔ 凉了). This is a recreation of that idea for universities in mainland China, Taiwan, South Korea, Hong Kong and Macau, built with Claude (Opus 5.5) as a test, after the <a href="../universities/">UK</a>, <a href="../eu/">EU</a> and <a href="../us/">US</a> editions. Mainland China's and Macau's field mix is estimated from research output, because there is no open data on their graduates by university and field of study. @Ananth7e's “How cooked is your job?” inspired the scoring, as in the <a href="../imperial/">Imperial programmes edition</a>. Neither author has any connection to this page.</p>
+    <p><b>Data.</b> Taiwan: Ministry of Education open data (graduates, students and foreign students by department, students per teacher), via data.gov.tw (Open Government Data License). South Korea: KEDI (Korean Educational Development Institute) graduates by university and field, and university enrolment by department, via data.go.kr (free reuse). Hong Kong: University Grants Committee statistics via data.gov.hk. Mainland China and Macau: CWTS Leiden Ranking Open Edition 2026 papers by main field (CC0) for the estimated field mix; ROR (CC0) for provinces and Chinese names. All downloaded December 2026. Microsoft Research, <i>Working with AI</i>, <a href="https://github.com/microsoft/working-with-ai">data v1.1</a> (CC BY 4.0). CWTS Leiden Ranking Open Edition 2026 (CC0). OpenAlex (CC0). THE World University Rankings 2027 and ARWU 2025 positions only. Wikidata (CC0). Tree: <a href="https://github.com/dhdegroot/Bonsai-data-representation">Bonsai</a> (CC BY-NC 4.0). Not affiliated with or endorsed by any university, China's Ministry of Education, Taiwan's Ministry of Education, Korea's Ministry of Education, KEDI, Hong Kong's University Grants Committee or the ranking organisations.</p>
   </footer>
 </div>
 
@@ -416,39 +419,39 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const big = v => v >= 1e6 ? (v / 1e6).toFixed(1) + "m" : v >= 1e3 ? Math.round(v / 1e3) + "k" : String(Math.round(v));
     const DIMS = [
     { key: "ai", label: "AI exposure", long: "AI exposure (how much of graduates' typical work AI can already do)", basis: "Data × job mix", fmt: v => v.toFixed(3), tick: v => v.toFixed(2), lo: "less AI exposure", hi: "more AI exposure",
-      desc: "Each field of study gets an assumed mix of typical graduate jobs, scored with Microsoft Research's AI applicability score (how often people use an AI chatbot for a job's tasks, and how well it does them), then averaged over the university's real mix of bachelor's graduates by field. Taiwan's fields are the finest (ISCED-F detailed fields), Korea's are 121 standard fields, Hong Kong's 17 broad categories. It does not measure job replacement.", src: "Microsoft Research Working with AI v1.1 × MOE Taiwan, KEDI and UGC graduates" },
+      desc: "Each field of study gets an assumed mix of typical graduate jobs, scored with Microsoft Research's AI applicability score (how often people use an AI chatbot for a job's tasks, and how well it does them), then averaged over the university's real mix of bachelor's graduates by field (for mainland China and Macau, a mix estimated from research papers by field: hollow marks). Taiwan's fields are the finest (ISCED-F detailed fields), Korea's are 121 standard fields, Hong Kong's 17 broad categories. It does not measure job replacement.", src: "Microsoft Research Working with AI v1.1 × MOE Taiwan, KEDI and UGC graduates" },
     { key: "fame", label: "Fame", long: "Fame (Wikipedia language editions with an article)", basis: "Data", log: true, fmt: v => Math.round(v) + (Math.round(v) === 1 ? " language" : " languages"), tick: v => Math.round(v), lo: "less famous", hi: "more famous",
       desc: "How many language editions of Wikipedia have an article on the university. A rough stand-in for how well known a university is: the “名气” axis of the original chart.", src: "Wikidata sitelinks, December 2026" },
     { key: "physical", label: "Hands-on work", long: "Hands-on share of graduates' typical work (%)", basis: "Data × job mix", fmt: pct, tick: pct, lo: "more desk-based", hi: "more hands-on",
       desc: "Share of the typical graduate jobs' work activities that are physical, such as clinical care, labs, studios, farms and sites. Physical work is largely out of a chatbot's reach.", src: "Microsoft physical-task weights on O*NET × field mix" },
-    { key: "women", label: "Women", long: "Women students (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer women", hi: "more women",
-      desc: "Share of women: among bachelor's graduates in Taiwan (2024/25), among enrolled students in Korea (2026) and among undergraduates in Hong Kong (2025/26).", src: "MOE Taiwan; data.go.kr university enrolment; UGC" },
-    { key: "foreign", label: "International students", long: "International students (%, not used in the analysis)", basis: "Data", fmt: v => v.toFixed(1) + "%", tick: pct, lo: "fewer international students", hi: "more international students",
-      desc: "Taiwan: students of foreign nationality, 2024/25 (not counting overseas Chinese or students from mainland China). Hong Kong: non-local students at all levels, 2025/26, most of them from mainland China. Not in Korea's open data, so shown but left out of the analysis.", src: "MOE Taiwan; UGC" },
-    { key: "phd_rate", label: "Doctorates", long: "Research degrees per 100 bachelor's and master's graduates (not used in the analysis)", basis: "Data", fmt: v => v.toFixed(1), tick: v => v.toFixed(0), lo: "fewer doctorates", hi: "more doctorates",
-      desc: "Taiwan: doctoral graduates per 100 bachelor's and master's graduates, 2024/25. Hong Kong: research postgraduate graduates (MPhil and PhD) per 100 undergraduate and taught postgraduate graduates, 2024/25. Not in Korea's open data.", src: "MOE Taiwan; UGC" },
+    { key: "women", hideMissing: true, label: "Women", long: "Women students (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer women", hi: "more women",
+      desc: "Share of women: among bachelor's graduates in Taiwan (2024/25), among enrolled students in Korea (2026) and among undergraduates in Hong Kong (2025/26). Not available for mainland China or Macau, which are left off charts that use it.", src: "MOE Taiwan; data.go.kr university enrolment; UGC" },
+    { key: "foreign", hideMissing: true, label: "International students", long: "International students (%, not used in the analysis)", basis: "Data", fmt: v => v.toFixed(1) + "%", tick: pct, lo: "fewer international students", hi: "more international students",
+      desc: "Taiwan: students of foreign nationality, 2024/25 (not counting overseas Chinese or students from mainland China). Hong Kong: non-local students at all levels, 2025/26, most of them from mainland China. Not in Korea's open data, nor available for mainland China and Macau, so shown but left out of the analysis.", src: "MOE Taiwan; UGC" },
+    { key: "phd_rate", hideMissing: true, label: "Doctorates", long: "Research degrees per 100 bachelor's and master's graduates (not used in the analysis)", basis: "Data", fmt: v => v.toFixed(1), tick: v => v.toFixed(0), lo: "fewer doctorates", hi: "more doctorates",
+      desc: "Taiwan: doctoral graduates per 100 bachelor's and master's graduates, 2024/25. Hong Kong: research postgraduate graduates (MPhil and PhD) per 100 undergraduate and taught postgraduate graduates, 2024/25. Not in Korea's open data, nor available for mainland China and Macau.", src: "MOE Taiwan; UGC" },
     { key: "breadth", label: "Field breadth", long: "Field breadth (effective number of fields)", basis: "Data", fmt: v => v.toFixed(1), tick: v => v.toFixed(0), lo: "specialist", hi: "broad",
-      desc: "How many of the 11 broad fields of education (ISCED-F) a university really teaches, as an effective number (exp of entropy). 1 means one field; 9 means many fields in similar measure.", src: "Bachelor's field mix" },
+      desc: "How many of the 11 broad fields of education (ISCED-F) a university really teaches, as an effective number (exp of entropy). 1 means one field; 9 means many fields in similar measure.", src: "Bachelor's field mix (estimated from research for mainland China and Macau)" },
     { key: "stem", label: "STEM share", long: "Graduates in STEM fields (%)", basis: "Data", fmt: pct, tick: pct, lo: "less STEM", hi: "more STEM",
-      desc: "Share of bachelor's graduates in natural sciences and maths, computing, engineering, and agriculture and veterinary science.", src: "Bachelor's field mix" },
+      desc: "Share of bachelor's graduates in natural sciences and maths, computing, engineering, and agriculture and veterinary science.", src: "Bachelor's field mix (estimated from research for mainland China and Macau)" },
     { key: "health", label: "Health share", long: "Graduates in health and welfare (%)", basis: "Data", fmt: pct, tick: pct, lo: "less health", hi: "more health",
-      desc: "Share of bachelor's graduates in medicine, dentistry, nursing, pharmacy, therapy and social work.", src: "Bachelor's field mix" },
+      desc: "Share of bachelor's graduates in medicine, dentistry, nursing, pharmacy, therapy and social work.", src: "Bachelor's field mix (estimated from research for mainland China and Macau)" },
     { key: "arts_hums", label: "Arts & humanities", long: "Graduates in arts and humanities (%)", basis: "Data", fmt: pct, tick: pct, lo: "fewer arts & humanities", hi: "more arts & humanities",
-      desc: "Share of bachelor's graduates in arts, design, languages, history, philosophy and religion.", src: "Bachelor's field mix" },
+      desc: "Share of bachelor's graduates in arts, design, languages, history, philosophy and religion.", src: "Bachelor's field mix (estimated from research for mainland China and Macau)" },
     { key: "business", label: "Business & law", long: "Graduates in business, administration and law (%)", basis: "Data", fmt: pct, tick: pct, lo: "less business & law", hi: "more business & law",
-      desc: "Share of bachelor's graduates in business, management, accounting, finance, public administration and law.", src: "Bachelor's field mix" },
+      desc: "Share of bachelor's graduates in business, management, accounting, finance, public administration and law.", src: "Bachelor's field mix (estimated from research for mainland China and Macau)" },
     { key: "pubs", label: "Research output", long: "Research output (scientific papers, 2021–2024)", basis: "Data", log: true, fmt: v => v >= 1e4 ? (v / 1e3).toFixed(1) + "k" : Math.round(v).toLocaleString("en-US"), tick: big, lo: "less research", hi: "more research",
       desc: "Scientific papers 2021–2024 in the Leiden Ranking (full counting). For universities Leiden does not cover, the works OpenAlex records for 2021–2024, scaled to Leiden's count by the median ratio of the two (OpenAlex counts about 3 works for every Leiden paper here). Those are marked as estimated.", src: "CWTS Leiden Ranking Open Edition 2026; OpenAlex" },
     { key: "top10", label: "Highly cited papers", long: "Highly cited papers (% in the world's top 10%)", basis: "Data", fmt: v => v.toFixed(1) + "%", tick: v => v.toFixed(0) + "%", lo: "fewer highly cited papers", hi: "more highly cited papers",
       desc: "Share of the university's papers that are among the 10% most cited in their field and year worldwide (Leiden: 2021–2024, fractional counting). 10% is the world average. For universities Leiden does not cover, OpenAlex's two-year mean citedness calibrated to it, marked as estimated.", src: "CWTS Leiden Ranking Open Edition 2026; OpenAlex" },
-    { key: "student_faculty", label: "Students per teacher", long: "Students per full-time teacher (Taiwan only, 2019/20; not used in the analysis)", basis: "Data", log: true, fmt: v => v.toFixed(0), tick: v => v.toFixed(0), lo: "fewer students per teacher", hi: "more students per teacher",
-      desc: "Day-time students per full-time teacher (including teaching assistants), 2019/20, the latest year in Taiwan's open data. Not available for Korea or Hong Kong.", src: "MOE Taiwan" },
-    { key: "grads", label: "Size", long: "Size (bachelor's graduates a year)", basis: "Data", log: true, fmt: v => v >= 1e4 ? (v / 1e3).toFixed(1) + "k" : Math.round(v).toLocaleString("en-US"), tick: big, lo: "smaller", hi: "bigger",
-      desc: "Bachelor's graduates in one year: 2024/25 in Taiwan and Hong Kong (UGC-funded), KEDI's 2026 survey in Korea, all campuses together.", src: "MOE Taiwan; KEDI; UGC" },
+    { key: "student_faculty", hideMissing: true, label: "Students per teacher", long: "Students per full-time teacher (Taiwan only, 2019/20; not used in the analysis)", basis: "Data", log: true, fmt: v => v.toFixed(0), tick: v => v.toFixed(0), lo: "fewer students per teacher", hi: "more students per teacher",
+      desc: "Day-time students per full-time teacher (including teaching assistants), 2019/20, the latest year in Taiwan's open data. Not available for the other places.", src: "MOE Taiwan" },
+    { key: "grads", hideMissing: true, label: "Size", long: "Size (bachelor's graduates a year)", basis: "Data", log: true, fmt: v => v >= 1e4 ? (v / 1e3).toFixed(1) + "k" : Math.round(v).toLocaleString("en-US"), tick: big, lo: "smaller", hi: "bigger",
+      desc: "Bachelor's graduates in one year: 2024/25 in Taiwan and Hong Kong (UGC-funded), KEDI's 2026 survey in Korea, all campuses together. Not available for mainland China or Macau.", src: "MOE Taiwan; KEDI; UGC" },
     { key: "age", label: "Age", long: "Age (years since founding)", basis: "Data", log: true, fmt: v => Math.round(v) + " years", tick: v => Math.round(v), lo: "younger", hi: "older",
       desc: "Years since the founding year recorded in Wikidata (sometimes a predecessor college's).", src: "Wikidata" },
-    { key: "ai_broad", label: "AI exposure (broad fields)", long: "AI exposure from broad fields only (a check, not used in the analysis)", basis: "Data × job mix", fmt: v => v.toFixed(3), tick: v => v.toFixed(2), lo: "less AI exposure", hi: "more AI exposure",
-      desc: "A check on how much field detail matters: the same score with every field replaced by its broad field (11 groups, such as “Health and welfare”). Spearman ρ 0.84 with the main score overall: 0.78 in Taiwan, whose detailed fields are finest, 0.87 in Korea and 0.91 in Hong Kong.", src: "Microsoft Research × field mix" },
+    { key: "ai_broad", hideMissing: true, label: "AI exposure (broad fields)", long: "AI exposure from broad fields only (a check, not used in the analysis)", basis: "Data × job mix", fmt: v => v.toFixed(3), tick: v => v.toFixed(2), lo: "less AI exposure", hi: "more AI exposure",
+      desc: "A check on how much field detail matters: the same score with every field replaced by its broad field (11 groups, such as “Health and welfare”). Spearman ρ 0.84 with the main score overall: 0.78 in Taiwan, whose detailed fields are finest, 0.87 in Korea and 0.91 in Hong Kong. Not computed for mainland China and Macau, whose estimate is already on broad fields.", src: "Microsoft Research × field mix" },
     { key: "rank_ea", label: "World rank (here)", short: "World, position here", long: "World rankings: position among the universities here (1 = top)", rank: true, lo: "lower in the world rankings", hi: "higher in the world rankings",
       desc: "The universities here put in order by the geometric mean of their THE 2027 and ARWU 2025 world positions (or whichever one places them). Rankings are compared with the analysis but never used in PCA, UMAP or Bonsai.", src: "THE World University Rankings 2027; ARWU 2025" },
     { key: "rank_the", label: "THE world position", short: "THE", long: "THE World University Rankings 2027 position", rank: true, logRank: true, table: false, lo: "lower in THE", hi: "higher in THE",
@@ -467,12 +470,15 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     { key: "family", label: "Bonsai family", long: "Bonsai family", basis: "Analysis", cat: true,
       cats: [], desc: "Groups of universities that sit close together on the Bonsai tree. The tree is cut top-down into seven clades of at least 15 universities; smaller side branches form one “Small branches” group. Numbered from lowest to highest average AI exposure.", src: "Bonsai tree" },
     { key: "kind", label: "Type", long: "Type of institution", basis: "Data", cat: true,
-      cats: [["University", "--f-eng"], ["University of technology", "--f-bus", "University of technology (Taiwan)"], ["University of education", "--f-sci"], ["Industrial university", "--f-com", "Industrial university (Korea)"]],
-      desc: "Taiwan's ministry sorts its universities into general universities, universities of technology (the technical and vocational system) and universities of education. Korea's KEDI separates universities, universities of education (for primary-school teachers) and industrial universities.", src: "MOE Taiwan; KEDI" },
+      cats: [["University", "--f-eng"], ["University of technology", "--f-bus", "University of technology (Taiwan)"], ["University of education", "--f-sci"], ["Industrial university", "--f-com", "Industrial university (Korea)"], ["Science and engineering university", "--fam7", "Science and engineering university (mainland China)"], ["Medical university", "--f-med", "Medical university (mainland China)"], ["Agriculture and forestry university", "--fam6", "Agriculture and forestry university (mainland China)"]],
+      desc: "Taiwan's ministry sorts its universities into general universities, universities of technology (the technical and vocational system) and universities of education. Korea's KEDI separates universities, universities of education (for primary-school teachers) and industrial universities. For mainland China and Macau the type is read from the English name: normal universities count as universities of education, and science and engineering, medical, and agriculture and forestry universities are told apart from comprehensive ones.", src: "MOE Taiwan; KEDI" },
     { key: "control", label: "Public or private", long: "National/public or private", basis: "Data", cat: true,
-      cats: [["Public", "--f-eng", "National or public"], ["Private", "--f-bus"]], desc: "Whether the university is national or public (including Korea's national university corporations and science and technology institutes, and all eight UGC-funded universities in Hong Kong) or private.", src: "MOE Taiwan; data.go.kr; UGC" },
+      cats: [["Public", "--f-eng", "National or public"], ["Private", "--f-bus"]], desc: "Whether the university is national or public (including Korea's national university corporations and science and technology institutes, and all eight UGC-funded universities in Hong Kong) or private. In mainland China all are public except Westlake University; in Macau, MUST and City University of Macau are private.", src: "MOE Taiwan; data.go.kr; UGC" },
+    { key: "source", label: "Field data", long: "Where the field mix comes from", basis: "Data", cat: true,
+      cats: [["grads", "--f-eng", "Graduates by field (official data)"], ["proxy", "--f-bus", "Estimated from research (research proxy)"]],
+      desc: "Taiwan, South Korea and Hong Kong publish their graduates by university and field of study, so their field mix is measured. Mainland China and Macau do not, so their field mix (and with it AI exposure, hands-on work, field breadth and the field shares) is estimated from each university's research papers by field: a research proxy. Hollow marks on every chart.", src: "Official graduate data; CWTS Leiden Ranking 2026 papers by field" },
     { key: "level", label: "Place", long: "Place", basis: "Data", cat: true,
-      cats: [["TW", "--ug", "Taiwan"], ["KR", "--pgt", "South Korea"], ["HK", "--pgr", "Hong Kong"]],
+      cats: [["CN", "--mres", "Mainland China"], ["TW", "--ug", "Taiwan"], ["KR", "--pgt", "South Korea"], ["HK", "--pgr", "Hong Kong"], ["MO", "--f-bus", "Macau"]],
       desc: "Where the university is.", src: "" },
   ];
   const FAM_VARS = ["--fam1", "--fam2", "--fam3", "--fam4", "--fam5", "--fam6", "--fam7", "--fam8"];
@@ -499,12 +505,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const NUM = DIMS.filter(d => !d.cat);
   const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross, d3.symbolStar, d3.symbolWye, d3.symbolCircle];
   const SHAPE_SIZE = [72, 60, 70, 70, 64, 64, 64, 72];
-  const LEVEL_NAME = { TW: "Taiwan", KR: "South Korea", HK: "Hong Kong" };
+  const HOLLOW = 0.2;  // fill opacity (relative) of universities whose field mix is estimated from research
+  const LEVEL_NAME = { CN: "Mainland China", TW: "Taiwan", KR: "South Korea", HK: "Hong Kong", MO: "Macau" };
   const LEVEL_SHORT = LEVEL_NAME;
-  const LEVEL_VAR = { TW: "ug", KR: "pgt", HK: "pgr" };
+  const LEVEL_VAR = { CN: "mres", TW: "ug", KR: "pgt", HK: "pgr", MO: "f-bus" };
   const LEVELS = Object.keys(LEVEL_NAME).filter(k2 => D.universities.some(u => u.dims.region === k2));
 
-  const P = D.universities.map((u, i) => Object.assign({}, u, { i, ox: 0, oy: 0, title: u.name, level: u.dims.region }));
+  const P = D.universities.map((u, i) => Object.assign({}, u, { i, ox: 0, oy: 0, title: u.name, level: u.dims.region, proxy: u.field_source === "research proxy" }));
   const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   P.forEach(p => {
     p.dims.level = p.level;
@@ -552,7 +559,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   const state = {
     view: "map", x: "ai", y: "fame", z: null, c: "level", pal: "viridis",
-    levels: new Set(LEVELS), field: "all", q: "", hl: null, lengths: false,
+    levels: new Set(LEVELS), field: "all", src: "all", q: "", hl: null, lengths: false,
     pinned: null, hover: null, sort: { k: "ai", dir: -1 },
   };
 
@@ -574,7 +581,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const t = d.log ? (Math.log(v) - Math.log(a)) / (Math.log(b) - Math.log(a)) : (v - a) / (b - a);
     return Math.max(0, Math.min(1, t));
   }
-  const LEVEL_SHAPE = { TW: 0, KR: 1, HK: 3 };  // circle, square, diamond
+  const LEVEL_SHAPE = { CN: 2, TW: 0, KR: 1, HK: 3, MO: 4 };  // triangle, circle, square, diamond, cross
   const catShape = (d, cat, i) => d.key === "level" ? LEVEL_SHAPE[cat] : i;
   function shapeIndex(p) {
     if (state.c && DIM[state.c].cat) { const d = DIM[state.c]; return catShape(d, val(p, state.c), Math.max(0, d.cats.findIndex(c => c[0] === val(p, state.c)))); }
@@ -627,18 +634,21 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     chipsEl.appendChild(b);
   });
   const fieldEl = document.getElementById("field");
-  fieldEl.setAttribute("aria-label", "City or region");
+  fieldEl.setAttribute("aria-label", "City, province or region");
   const WHERE = [...new Set(P.map(p => p.where))].sort((x, y) => LEVELS.indexOf(x.split(":")[0]) - LEVELS.indexOf(y.split(":")[0]) || x.localeCompare(y));
-  fieldEl.innerHTML = opt("all", "All cities and regions") + LEVELS.map(lv => `<optgroup label="${esc(LEVEL_NAME[lv])}">` + WHERE.filter(w => w.startsWith(lv + ":")).map(w => opt(w, `${w.split(":")[1]} (${P.filter(p => p.where === w).length})`)).join("") + "</optgroup>").join("");
+  fieldEl.innerHTML = opt("all", "All cities, provinces and regions") + LEVELS.map(lv => `<optgroup label="${esc(LEVEL_NAME[lv])}">` + WHERE.filter(w => w.startsWith(lv + ":")).map(w => opt(w, `${w.split(":")[1]} (${P.filter(p => p.where === w).length})`)).join("") + "</optgroup>").join("");
   fieldEl.onchange = () => { state.field = fieldEl.value; refresh(true); };
+  const srcEl = document.getElementById("srcSel");
+  srcEl.innerHTML = opt("all", "All field data") + DIM.source.cats.map(c => opt(c[0], `${c[2]} (${P.filter(p => p.dims.source === c[0]).length})`)).join("");
+  srcEl.onchange = () => { state.src = srcEl.value; refresh(true); };
   const searchEl = document.getElementById("search");
   searchEl.oninput = () => { state.q = fold(searchEl.value.trim()); refresh(false); };
   searchEl.onkeydown = e => { if (e.key === "Enter") { const m = visible().filter(matches); if (m.length) pin(m[0], true); } };
   document.querySelectorAll(".viewtabs button").forEach(b => b.onclick = () => { state.view = b.dataset.view; refresh(true); });
   document.getElementById("treeLengths").onchange = e => { state.lengths = e.target.checked; refresh(true); };
 
-  const rankHidden = p => state.view !== "tree" && [state.x, state.y, state.z].some(k2 => k2 && DIM[k2] && DIM[k2].rank && p.missing.has(k2));
-  const inFilter = p => state.levels.has(p.level) && (state.field === "all" || p.where === state.field) && !rankHidden(p);
+  const rankHidden = p => state.view !== "tree" && [state.x, state.y, state.z].some(k2 => k2 && DIM[k2] && (DIM[k2].rank || DIM[k2].hideMissing) && p.missing.has(k2));
+  const inFilter = p => state.levels.has(p.level) && (state.field === "all" || p.where === state.field) && (state.src === "all" || p.dims.source === state.src) && !rankHidden(p);
   const visible = () => P.filter(inFilter);
   const matches = p => !state.q || state.q.split(/\s+/).every(t => p.hay.includes(t));
   const emphasised = p => matches(p) && (!state.hl || val(p, state.c) === state.hl);
@@ -654,6 +664,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ["Research output × highly cited", { view: "map", x: "pubs", y: "top10", z: null, c: "ai", pal: "viridis" }],
     ["Hands-on work × AI exposure", { view: "map", x: "physical", y: "ai", z: null, c: "health", pal: "cividis" }],
     ["AI exposure by place", { view: "map", x: "level", y: "ai", z: null, c: "control" }],
+    ["AI exposure by field data", { view: "map", x: "source", y: "ai", z: null, c: "level" }],
+    ["UMAP by field data", { view: "map", x: "umap1", y: "umap2", z: null, c: "source" }],
     ["AI exposure by type", { view: "map", x: "kind", y: "ai", z: null, c: "level" }],
     ["Women × STEM", { view: "map", x: "stem", y: "women", z: null, c: "level" }],
     ["Detailed × broad-field check", { view: "map", x: "ai", y: "ai_broad", z: null, c: "level" }],
@@ -840,7 +852,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     // marks
     vis.forEach(p => { p.sx = posX(X, p) + p.ox; p.sy = posY(Y, p) + p.oy; });
     gPts.selectAll("path.pt").data(vis, d => d.id).join(enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)").attr("stroke-width", 1.5))
-      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d)).attr("fill-opacity", ST().markOpacity).attr("stroke-width", ST().outline ? 1.5 : 0)
+      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d)).attr("fill-opacity", d => d.proxy ? HOLLOW * ST().markOpacity : ST().markOpacity)
+      .attr("stroke", d => d.proxy ? colourOf(d) : "var(--surface)").attr("stroke-width", d => d.proxy ? 1.3 : (ST().outline ? 1.5 : 0))
       .attr("transform", d => `translate(${d.sx},${d.sy})`)
       .attr("opacity", d => emphasised(d) ? 1 : 0.13);
     visCache = vis;
@@ -1033,7 +1046,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     for (const o of proj) {
       const size = SHAPE_SIZE[shapeIndex(o.p)] * markScale * ST().markScale * ST().markScale * o.s * o.s * (focus.has(o.p) ? 1.8 : 1);
       pen.symbol(o.sx, o.sy, d3.symbol(SHAPES[shapeIndex(o.p)], size)(),
-        { fill: colourOf(o.p), fillOpacity: ST().markOpacity, stroke: surf, sw: ST().outline ? 1.3 : 0, alpha: emphasised(o.p) ? 1 : 0.12 });
+        { fill: colourOf(o.p), fillOpacity: o.p.proxy ? HOLLOW * ST().markOpacity : ST().markOpacity, stroke: o.p.proxy ? colourOf(o.p) : surf, sw: o.p.proxy ? 1.2 : (ST().outline ? 1.3 : 0), alpha: emphasised(o.p) ? 1 : 0.12 });
       if (focus.has(o.p)) pen.ring(o.sx, o.sy, 11 * o.s, ink, 1.5);
     }
     // labels: focus, search matches, and (depending on the label setting) the nearest marks
@@ -1129,7 +1142,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     treeLeaves = HIER.leaves().filter(l => l.p).map(l => { const [x, y] = pt(l.x, rad(l)); return { l, p: l.p, x, y, a: l.x }; });
     tLeaves.selectAll("path").data(treeLeaves, d => d.p.id).join("path")
       .attr("d", d => shapePath(d.p, 0.8)).attr("transform", d => `translate(${d.x},${d.y})`)
-      .attr("fill", d => colourOf(d.p)).attr("fill-opacity", ST().markOpacity).attr("stroke", "var(--surface)").attr("stroke-width", ST().outline ? 1.2 : 0)
+      .attr("fill", d => colourOf(d.p)).attr("fill-opacity", d => d.p.proxy ? HOLLOW * ST().markOpacity : ST().markOpacity)
+      .attr("stroke", d => d.p.proxy ? colourOf(d.p) : "var(--surface)").attr("stroke-width", d => d.p.proxy ? 1.1 : (ST().outline ? 1.2 : 0))
       .attr("opacity", d => inFilter(d.p) && emphasised(d.p) ? 1 : 0.15);
     const fs = fsz(narrow ? 8.5 : 10), lr = R + 10;
     const dens = ST().labels;
@@ -1194,7 +1208,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   document.addEventListener("keydown", e => { if (e.key === "Escape") unpin(); });
 
   function pin(p, scroll) {
-    if (!inFilter(p)) { LEVELS.forEach(x => state.levels.add(x)); state.field = "all"; fieldEl.value = "all"; chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true")); refresh(true); }
+    if (!inFilter(p)) { LEVELS.forEach(x => state.levels.add(x)); state.field = "all"; fieldEl.value = "all"; state.src = "all"; srcEl.value = "all"; chipsEl.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", "true")); refresh(true); }
     state.pinned = p; state.hover = null;
     writeHash();
     if (scroll) stage.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -1217,17 +1231,20 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const order = NUM.filter(d => !/^umap3d/.test(d.key) && (!d.rank || d.key === "rank_ea" || d.key === "rank_leiden" || axes.includes(d.key))).sort((a, b) => (axes.includes(b.key) - axes.includes(a.key)));
     const subj = p.fields.slice(0, 6).map(([code, sh, ai, ph]) => `<li style="--w:${(sh / p.fields[0][1]).toFixed(3)}"><span class="nm" title="${esc(FIELDS[code] || code)}">${esc(FIELDS[code] || code)}</span><span class="sh">${Math.round(sh * 100)}%</span><span class="ai">${ai == null ? "–" : ai.toFixed(2)}</span><span class="py">${ph == null ? "–" : Math.round(ph) + "%"}</span></li>`).join("");
     const wl = p.wiki ? `https://${p.wiki[1]}.wikipedia.org/wiki/${encodeURIComponent(p.wiki[0].replace(/ /g, "_"))}` : "";
-    const miss = [...p.missing].filter(k2 => !DIM[k2].rank).map(k2 => DIM[k2].label);
+    const miss = [...p.missing].filter(k2 => !DIM[k2].rank && !DIM[k2].hideMissing).map(k2 => DIM[k2].label);
+    const missHid = [...p.missing].filter(k2 => DIM[k2].hideMissing).map(k2 => DIM[k2].label);
     return `<div class="head">${symIcon(shapeIndex(p), colourOf(p))}<span>${esc(p.place_name)}</span><span class="aw">${esc(p.kind)} · ${esc(p.dims.family)}</span><button class="close" aria-label="Unpin">×</button></div>
       <h3>${esc(p.name)}</h3>
       <div class="dept">${esc([p.local, p.city, p.control === "Public" ? "National/public" : "Private", p.campuses > 1 ? `${p.campuses} campuses merged` : ""].filter(Boolean).join(" · "))}${wl ? ` · <a href="${wl}" target="_blank" rel="noopener">Wikipedia ↗</a>` : ""}</div>
       <div class="dl">${order.map(d => { const v = val(p, d.key); const on = axes.includes(d.key); const r = pctRank(d.key, v); const m = p.missing.has(d.key);
         return `<span class="k${on ? " on" : ""}" title="${esc(d.long)}">${esc(d.label)}</span><span class="v">${m ? "n/a" : d.fmt(v)}</span><span class="bar${on ? " on" : ""}" title="higher than ${Math.round(r * 100)}% of universities">${m ? "" : `<i style="left:calc(${(r * 100).toFixed(1)}% - 1px)"></i>`}</span>`; }).join("")}</div>
-      <div class="sec"><span>Biggest fields${p.place === "HK" ? ` <span title="Hong Kong's 17 UGC categories, spread over ISCED-F fields">(broad)</span>` : ""}</span><span>share · AI · hands-on</span></div>
+      <div class="sec"><span>Biggest fields${p.place === "HK" ? ` <span title="Hong Kong's 17 UGC categories, spread over ISCED-F fields">(broad)</span>` : ""}${p.proxy ? ` <span title="Broad fields estimated from the university's research papers by field">(estimated)</span>` : ""}</span><span>share · AI · hands-on</span></div>
       <ul class="subj">${subj}</ul>
       <div class="sec"><span>Closest on the Bonsai tree</span><span></span></div>
       <div class="note" style="color:var(--ink-2)">${(AN.near[p.id] || []).map(id => esc((BY_ID.get(id) || {}).short || id)).join(" · ")}</div>
       ${leagueHTML(p)}
+      ${p.proxy ? `<div class="note"><b>Estimated.</b> ${esc(p.place_name)} publishes no open data on graduates by university and field, so this field mix, and with it AI exposure and hands-on work, is estimated from the university's research papers by field (a research proxy). It tells types of university apart well but ranks similar universities only roughly.</div>` : ""}
+      ${missHid.length ? `<div class="note">Not available, left off charts that use them: ${esc(missHid.join(", "))}.</div>` : ""}
       ${miss.length ? `<div class="note">Not available, drawn at the median: ${esc(miss.join(", "))}.</div>` : ""}
       ${p.dims.pubs_est || p.dims.top10_est ? `<div class="note">Research estimated from OpenAlex (not in the Leiden Ranking).</div>` : ""}
       ${state.pinned === p ? "" : `<div class="note">Click to pin</div>`}`;
@@ -1288,6 +1305,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (!state.c || !DIM[state.c].cat) {
       html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + LEVELS.map(lv => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(LEVEL_SHAPE[lv], "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
     }
+    if (visible().some(p => p.proxy)) {
+      const hol = `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(SHAPES[0], 46)()}" fill="var(--ink-3)" fill-opacity="${HOLLOW}" stroke="var(--ink-3)" stroke-width="1.2"/></svg>`;
+      html += `<span class="ttl" style="margin-left:10px">Fill</span><span style="display:inline-flex;gap:5px;align-items:center">${symIcon(0, "var(--ink-3)")}graduates by field (official data)</span>`
+        + `<span style="display:inline-flex;gap:5px;align-items:center">${hol}field mix estimated from research (mainland China, Macau)</span>`;
+    }
     el.innerHTML = html;
     el.querySelectorAll("button[data-cat]").forEach(b => b.onclick = () => { state.hl = state.hl === b.dataset.cat ? null : b.dataset.cat; refresh(false); });
   }
@@ -1298,6 +1320,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const vis = visible();
     const pairs = (mode === "tree" ? [] : [[state.x, state.y], [state.x, state.z], [state.y, state.z]]).filter(([a, b]) => a && b && !DIM[a].cat && !DIM[b].cat);
     const parts = [`<b>${vis.length}</b> universities shown`];
+    const nHid = P.filter(p => state.levels.has(p.level) && rankHidden(p)).length;
+    if (nHid && mode !== "tree") parts.push(`${nHid} without data on an axis left out`);
     pairs.forEach(([a, b]) => {
       const tx = v => DIM[a].log ? Math.log(v) : v, ty = v => DIM[b].log ? Math.log(v) : v;
       const xs = vis.map(p => tx(val(p, a))), ys = vis.map(p => ty(val(p, b)));
@@ -1350,7 +1374,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const rows = visible().filter(matches).sort((a, b) => { const va = get(a), vb = get(b); return (va < vb ? -1 : va > vb ? 1 : 0) * dir || a.title.localeCompare(b.title); });
     document.querySelectorAll("#thead button").forEach(b => b.setAttribute("aria-sort", b.dataset.k === sk ? (dir > 0 ? "ascending" : "descending") : "none"));
     document.getElementById("tableCount").textContent = `${rows.length} of ${P.length}`;
-    document.getElementById("tbody").innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}"><td><b>${esc(p.name)}</b> <span style="color:var(--ink-3)">${esc(p.local)}</span></td><td>${esc(p.place_name)}</td><td>${esc(p.kind)}</td>${TNUM.map(d => `<td>${p.missing.has(d.key) ? "n/a" : d.fmt(val(p, d.key))}</td>`).join("")}</tr>`).join("");
+    document.getElementById("tbody").innerHTML = rows.map(p => `<tr data-id="${esc(p.id)}"><td><b>${esc(p.name)}</b> <span style="color:var(--ink-3)">${esc(p.local)}</span>${p.proxy ? ` <span class="est" title="Field mix, AI exposure and hands-on work estimated from research output">estimated</span>` : ""}</td><td>${esc(p.place_name)}</td><td>${esc(p.kind)}</td>${TNUM.map(d => `<td>${p.missing.has(d.key) ? "n/a" : d.fmt(val(p, d.key))}</td>`).join("")}</tr>`).join("");
   }
   document.getElementById("tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) pin(BY_ID.get(tr.dataset.id), true); });
 
@@ -1641,6 +1665,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (state.view === "tree") q.set("view", "tree");
     q.set("x", state.x); if (state.y) q.set("y", state.y); if (state.z) q.set("z", state.z);
     q.set("c", state.c || "none"); if (state.c && !DIM[state.c].cat) q.set("pal", state.pal);
+    if (state.src !== "all") q.set("src", state.src);
     if (state.pinned) q.set("p", state.pinned.id);
     history.replaceState(null, "", "#" + q.toString());
   }
@@ -1651,6 +1676,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (q.has("x")) { state.y = ok(q.get("y")) ? q.get("y") : null; state.z = ok(q.get("z")) ? q.get("z") : null; }
     if (q.get("c") === "none") state.c = null; else if (ok(q.get("c"))) state.c = q.get("c");
     if (PALETTES[q.get("pal")]) state.pal = q.get("pal");
+    if (["grads", "proxy"].includes(q.get("src"))) { state.src = q.get("src"); srcEl.value = state.src; }
     state.view = q.get("view") === "tree" ? "tree" : "map";
     normalise();
     return q.get("p") ? BY_ID.get(q.get("p")) : null;
@@ -1682,8 +1708,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   let rT = 0;
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
   // ------------------------------------------------------------------ newspaper furniture, style panel, export
-  FK.configure({ brand: "THE QUADRANGLE COURIER", source: "Data: Ministry of Education (Taiwan); KEDI and data.go.kr (South Korea); University Grants Committee (Hong Kong); Microsoft Research, Working with AI (v1.1); CWTS Leiden Ranking 2026; OpenAlex; Wikidata. Tree: Bonsai (de Groot et al., van Nimwegen lab). After the chart “Is your university going cold?” by @lesliedqbb. sthsci.github.io/cooked-whatif/east-asia" });
-  const SHAPE_NAMES = ["circle", "square", "triangle", "diamond", "cross"];
+  FK.configure({ brand: "THE QUADRANGLE COURIER", source: "Data: Ministry of Education (Taiwan); KEDI and data.go.kr (South Korea); University Grants Committee (Hong Kong); field mix for mainland China and Macau estimated from CWTS Leiden Ranking 2026 papers by field; ROR; Microsoft Research, Working with AI (v1.1); CWTS Leiden Ranking 2026; OpenAlex; Wikidata. Tree: Bonsai (de Groot et al., van Nimwegen lab). After the chart “Is your university going cold?” by @lesliedqbb. sthsci.github.io/cooked-whatif/east-asia" });
+  const SHAPE_NAMES = ["circle", "square", "triangle", "diamond", "cross"];  // Macau uses the cross
   function exportLegend() {
     const groups = [];
     if (state.c) {

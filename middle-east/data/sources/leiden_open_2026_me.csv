@@ -1,0 +1,317 @@
+leiden_id,rank_continent,name,short,country,p,p_top10,pp_top10,ror
+1374,32,King Saud University,King Saud Univ,SA,15820,1563,9.9,02f81g417
+921,58,Tel Aviv University,Tel Aviv Univ,IL,11409,1079,9.5,04mhzgx49
+1373,74,King Abdulaziz University,King Abdulaziz Univ,SA,9722,1027,10.6,02ma4wv74
+1515,75,Tehran University of Medical Sciences,Tehran Univ Med Sci,IR,9462,772,8.2,01c4pz451
+1516,83,University of Tehran,Univ Tehran,IR,9029,1021,11.3,05vf56z40
+916,124,The Hebrew University of Jerusalem,Hebrew Univ Jerusalem,IL,7026,684,9.7,03qxff017
+1525,149,Shahid Beheshti University of Medical Sciences,Shahid Beheshti Univ Med Sci,IR,6093,475,7.8,034m2b326
+33166,158,"University of Health Sciences, Turkey",Univ Hlth Sci - Turkey,TR,5796,200,3.5,03k7bde87
+1046,160,Technion - Israel Institute of Technology,Technion - Israel Inst Technol,IL,5782,522,9.0,03qryx823
+922,167,Ben-Gurion University of the Negev,Ben-Gurion Univ Negev,IL,5614,404,7.2,05tkyf982
+711,172,Hacettepe University,Hacettepe Univ,TR,5438,357,6.6,04kwvgz42
+9695,184,King Khalid University,King Khalid Univ,SA,5198,639,12.3,052kwzs30
+1523,195,Iran University of Science and Technology,Iran Univ Sci & Technol,IR,4952,605,12.2,01jw2p796
+1519,197,Tarbiat Modares University,Tarbiat Modares Univ,IR,4859,442,9.1,03mwgfy56
+1521,200,Shiraz University of Medical Science,Shiraz Univ Med Sci,IR,4805,379,7.9,01n3s4692
+1375,204,King Fahd University of Petroleum and Minerals,King Fahd Univ Petrol & Minerals,SA,4683,701,15.0,03yez3163
+3721,206,Tabriz University of Medical Sciences,Tabriz Univ Med Sci,IR,4633,507,10.9,04krpx645
+730,207,İstanbul Technical University,İstanbul Tech Univ,TR,4587,315,6.9,059636586
+9950,213,Iran University of Medical Sciences,Iran Univ Med Sci,IR,4486,364,8.1,03w04rv71
+1520,217,Amirkabir University of Technology,Amirkabir Univ Technol,IR,4397,488,11.1,04gzbav43
+9696,218,King Abdullah University of Science and Technology,King Abdullah Univ Sci & Technol,SA,4391,836,19.0,01q3tbs38
+10000,240,Qatar University,Qatar Univ,QA,4159,697,16.8,00yhnba62
+9444,243,Mashhad University of Medical Sciences,Mashhad Univ Med Sci,IR,4097,364,8.9,04sfka033
+707,248,Ankara University,Ankara Univ,TR,3999,212,5.3,01wntqw50
+9463,251,Isfahan University of Medical Sciences,Isfahan Univ Med Sci,IR,3967,246,6.2,04waqzz56
+18971,257,Taif University,Taif Univ,SA,3907,413,10.6,014g1a453
+710,259,Gazi University,Gazi Univ,TR,3868,299,7.7,054xkpr46
+1524,262,University of Tabriz,Univ Tabriz,IR,3835,386,10.1,01papkj44
+18970,269,Umm Al Qura University,Umm Al Qura Univ,SA,3756,404,10.8,01xjqrm90
+10726,270,Prince Sattam bin Abdulaziz University,Prince Sattam bin Abdulaziz Univ,SA,3733,440,11.8,04jt46d36
+3715,273,Ferdowsi University of Mashhad,Ferdowsi Univ Mashhad,IR,3706,286,7.7,00g6ka752
+920,278,Bar-Ilan University,Bar-Ilan Univ,IL,3628,289,8.0,03kgsv495
+737,279,Ege University,Ege Univ,TR,3627,208,5.7,02eaafc18
+53033,281,Princess Nourah Bint Abdulrahman University,Princess Nourah Bint Abdulrahman Univ,SA,3575,409,11.4,05b0cyh02
+3717,287,Shahid Beheshti University,Shahid Beheshti Univ,IR,3536,308,8.7,0091vmj44
+1517,297,Sharif University of Technology,Sharif Univ Technol,IR,3479,355,10.2,024c2fq17
+53030,298,Qassim University,Qassim Univ,SA,3479,353,10.1,01wsfe280
+731,305,İstanbul University,İstanbul Univ,TR,3394,167,4.9,03a5qrr21
+1518,306,Shiraz University,Shiraz Univ,IR,3390,274,8.1,028qtbk54
+53028,314,Imam Abdulrahman Bin Faisal University,Imam Abdulrahman Bin Faisal Univ,SA,3274,358,10.9,038cy8j79
+9812,315,United Arab Emirates University,United Arab Emirates Univ,AE,3268,488,14.9,01km6p862
+924,323,University of Haifa,Univ Haifa,IL,3204,252,7.9,02f009v59
+53032,329,King Faisal University,King Faisal Univ,SA,3156,386,12.2,00dn43547
+735,330,Yıldız Technical University,Yıldız Tech Univ,TR,3149,262,8.3,0547yzj13
+18985,331,University of Sharjah,Univ Sharjah,AE,3145,445,14.2,00engpz63
+18962,338,University of Baghdad,Univ Baghdad,IQ,3099,154,5.0,007f1da21
+723,340,Atatürk University,Atatürk Univ,TR,3090,229,7.4,03je5c526
+18988,346,Khalifa University of Science and Technology,Khalifa Univ Sci & Technol,AE,3049,535,17.6,05hffr360
+1522,350,Isfahan University of Technology,Isfahan Univ Technol,IR,3028,250,8.3,00af3sa43
+3724,355,University of Jordan,Univ Jordan,JO,2985,259,8.7,05k89ew48
+53031,371,Jazan University,Jazan Univ,SA,2849,318,11.2,02bjnq803
+9491,372,"Islamic Azad University, Science and Research, Tehran",Islamic Azad Univ - Sci & Res - Tehran,IR,2848,226,7.9,03187yj51
+33893,377,İstanbul University Cerrahpaşa,İstanbul Univ Cerrahpaşa,TR,2772,143,5.2,01dzn5f42
+3723,383,Jordan University of Science & Technology,Jordan Univ Sci & Technol,JO,2719,230,8.4,03y8mtb59
+736,395,Dokuz Eylül University,Dokuz Eylül Univ,TR,2638,135,5.1,00dbd8b73
+732,396,Marmara University,Marmara Univ,TR,2635,131,5.0,02kswqa67
+1047,397,Weizmann Institute of Science,Weizmann Inst Sci,IL,2635,478,18.2,0316ej306
+712,409,Middle East Technical University,Middle East Tech Univ,TR,2524,192,7.6,014weej12
+740,422,Erciyes University,Erciyes Univ,TR,2443,203,8.3,047g8vk19
+3727,431,American University of Beirut,American Univ Beirut,LB,2401,230,9.6,04pznsd21
+715,432,Akdeniz University,Akdeniz Univ,TR,2395,191,8.0,01m59r132
+9575,439,Sultan Qaboos University,Sultan Qaboos Univ,OM,2349,189,8.1,04wq8zb47
+739,461,Selçuk University,Selçuk Univ,TR,2167,150,6.9,045hgzm75
+3718,464,University of Isfahan,Univ Isfahan,IR,2151,179,8.3,05h9t7759
+53914,465,Taibah University,Taibah Univ,SA,2147,211,9.8,01xv1nn60
+9486,469,Urmia University,Urmia Univ,IR,2144,186,8.7,032fk0x53
+53880,474,Jouf University,Jouf Univ,SA,2135,293,13.7,02zsyt821
+705,476,Çukurova University,Çukurova Univ,TR,2126,116,5.5,05wxkj555
+53865,483,University of Hail,Univ Hail,SA,2084,226,10.8,013w98a82
+3722,485,University of Guilan,Univ Guilan,IR,2077,200,9.6,01bdr6121
+3716,493,K.N. Toosi University of Technology,KN Toosi Univ Technol,IR,2045,219,10.7,0433abe34
+1015,498,Koç University,Koç Univ,TR,2014,205,10.2,00jzwgz36
+718,499,Bursa Uludağ University,Bursa Uludağ Univ,TR,2014,121,6.0,03tg3eb07
+722,503,Fırat University,Fırat Univ,TR,2003,172,8.6,05teb7b63
+18565,505,Ariel University,Ariel Univ,IL,1989,105,5.3,03nz8qe97
+747,515,Samsun Ondokuz Mayıs University,Samsun Ondokuz Mayıs Univ,TR,1954,144,7.4,028k5qw24
+18792,516,Kerman University of Medical Sciences,Kerman Univ Med Sci,IR,1951,173,8.9,02kxbqc24
+749,519,Karadeniz Technical University,Karadeniz Tech Univ,TR,1933,173,9.0,03z8fyr40
+53015,522,"University of Technology, Iraq",Univ Technol - Iraq,IQ,1923,146,7.6,01w1ehb86
+706,530,Sakarya University,Sakarya Univ,TR,1882,166,8.8,04ttnw109
+54840,533,Imam Mohammad Ibn Saud Islamic University,Imam Mohammad Ibn Saud Islamic Univ,SA,1880,211,11.2,05gxjyb39
+741,536,Kocaeli University,Kocaeli Univ,TR,1876,108,5.8,0411seq30
+53029,538,University of Jeddah,Univ Jeddah,SA,1870,176,9.4,015ya8798
+53035,555,University of Tabuk,Univ Tabuk,SA,1799,199,11.1,04yej8x59
+19120,560,Hamedan University of Medical Sciences,Hamedan Univ Med Sci,IR,1774,146,8.2,02ekfbp48
+18790,567,Ahvaz Jundishapur University of Medical Sciences,Ahvaz Jundishapur Univ Med Sci,IR,1760,124,7.0,01rws6r75
+18793,576,Kermanshah University of Medical Sciences,Kermanshah Univ Med Sci,IR,1727,192,11.1,05vspf741
+1033,589,Eskişehir Osmangazi University,Eskişehir Osmangazi Univ,TR,1683,90,5.4,01dzjez04
+9490,596,Semnan University,Semnan Univ,IR,1660,160,9.7,029gksw03
+3726,609,Kuwait University,Kuwait Univ,KW,1615,110,6.8,021e5j056
+33438,645,Mustansiriyah University,Mustansiriyah Univ,IQ,1529,64,4.2,05s04wy35
+9485,646,Shahid Bahonar University of Kerman,Shahid Bahonar Univ Kerman,IR,1529,126,8.3,04zn42r77
+16448,647,Necmettin Erbakan University,Necmettin Erbakan Univ,TR,1528,106,6.9,013s3zh21
+18053,649,Babol Noshirvani University of Technology,Babol Noshirvani Univ Technol,IR,1525,197,12.9,02zc85170
+743,652,İnönü University,İnönü Univ,TR,1516,83,5.5,04asck240
+750,654,Yüzüncü Yıl University,Yüzüncü Yıl Univ,TR,1515,89,5.9,041jyzp61
+3719,655,Bu-Ali Sina University,Bu-Ali Sina Univ,IR,1511,157,10.4,04ka8rx28
+3720,656,Razi University,Razi Univ,IR,1511,122,8.1,02ynb0474
+1025,664,Cumhuriyet University,Cumhuriyet Univ,TR,1486,105,7.0,04f81fm77
+719,675,Pamukkale University,Pamukkale Univ,TR,1436,75,5.2,01etz1309
+745,677,Mersin University,Mersin Univ,TR,1435,97,6.8,04nqdwb39
+54820,682,University of Mosul,Univ Mosul,IQ,1425,41,2.9,039cf4q47
+19116,689,Mazandaran University of Medical Sciences,Mazandaran Univ Med Sci,IR,1405,96,6.9,02wkcrp04
+55363,692,University of Babylon,Univ Babylon,IQ,1402,89,6.3,0170edc15
+1011,701,Çanakkale Onsekiz Mart University,Çanakkale Onsekiz Mart Univ,TR,1370,78,5.7,05rsv8p09
+53911,704,Majmaah University,Majmaah Univ,SA,1361,152,11.2,01mcrnj60
+18848,713,Hamad Bin Khalifa University,Hamad Bin Khalifa Univ,QA,1336,231,17.3,03eyq4y97
+101177,717,Payame Noor University,Payame Noor Univ,IR,1329,99,7.5,031699d98
+18621,721,İstanbul Medipol University,İstanbul Medipol Univ,TR,1325,110,8.3,037jwzz50
+18560,722,Shahid Chamran University of Ahwaz,Shahid Chamran Univ Ahwaz,IR,1325,101,7.6,01k3mbs15
+725,724,Gaziantep University,Gaziantep Univ,TR,1323,81,6.1,020vvc407
+53185,731,University of Basrah,Univ Basrah,IQ,1310,56,4.3,00840ea57
+10287,734,Lebanese American University,Lebanese American Univ,LB,1306,226,17.3,00hqkan37
+9488,735,University of Shahrood,Univ Shahrood,IR,1306,110,8.4,00yqvtm78
+9487,736,Yazd University,Yazd Univ,IR,1306,98,7.5,02x99ac45
+161,742,The Hashemite University,Hashemite Univ,JO,1287,99,7.7,04a1r5z94
+708,753,Bilkent University,Bilkent Univ,TR,1268,102,8.1,02vh8a032
+18590,758,American University of Sharjah,American Univ Sharjah,AE,1246,190,15.2,001g2fj96
+53216,761,Lebanese University,Lebanese Univ,LB,1240,88,7.1,05x6qnc69
+18787,767,Kharazmi University,Kharazmi Univ,IR,1222,114,9.3,05hsgex59
+18998,776,İzmir Kâtip Çelebi University,İzmir Kâtip Çelebi Univ,TR,1202,59,4.9,024nx4843
+18167,779,Gebze Technical University,Gebze Tech Univ,TR,1190,79,6.6,01sdnnq10
+9462,780,University of Kashan,Univ Kashan,IR,1190,156,13.1,015zmr509
+726,786,Süleyman Demirel University,Süleyman Demirel Univ,TR,1183,85,7.2,04fjtte88
+53188,792,Al-Balqa Applied University,Al-Balqa Appl Univ,JO,1177,99,8.4,00qedmt22
+55446,800,Damascus University,Damascus Univ,SY,1163,64,5.5,03m098d13
+1016,805,Başkent University,Başkent Univ,TR,1158,42,3.6,02v9bqx10
+18564,809,University of Mohaghegh Ardabili,Univ Mohaghegh Ardabili,IR,1153,95,8.2,045zrcm98
+18893,814,Recep Tayyip Erdoğan University,Recep Tayyip Erdoğan Univ,TR,1146,81,7.1,0468j1635
+18561,818,University of Kurdistan,Univ Kurdistan,IR,1139,141,12.4,04k89yk85
+727,823,Boğaziçi University,Boğaziçi Univ,TR,1124,107,9.5,03z9tma90
+19100,831,Düzce University,Düzce Univ,TR,1112,117,10.5,04175wc52
+53007,834,Yazd Shahid Sadoughi University of Medical Sciences,Yazd Shahid Sadoughi Univ Med Sci,IR,1106,64,5.8,01zby9g91
+177,836,An-Najah National University,An-Najah Natl Univ,PS,1105,111,10.1,0046mja08
+18055,839,Sahand University of Technology,Sahand Univ Technol,IR,1096,82,7.4,03wdrmh81
+1023,843,Muğla Sıtkı Koçman University,Muğla Sıtkı Koçman Univ,TR,1089,55,5.1,05n2cz176
+18058,850,University of Zanjan,Univ Zanjan,IR,1083,88,8.1,05e34ej29
+53213,852,Yarmouk University,Yarmouk Univ,JO,1079,107,10.0,004mbaj56
+9489,853,University of Mazandaran,Univ Mazandaran,IR,1079,102,9.4,05fp9g671
+19102,859,Karabük University,Karabük Univ,TR,1070,109,10.2,04wy7gp54
+1010,862,Celal Bayar University,Celal Bayar Univ,TR,1069,65,6.1,053f2w588
+720,880,Dicle University,Dicle Univ,TR,1037,64,6.2,0257dtg16
+1024,882,Harran University,Harran Univ,TR,1035,97,9.4,057qfs197
+33090,892,Ankara Yıldırım Beyazıt Üniversitesi,Ankara Yıldırım Beyazıt Univ,TR,1021,66,6.5,05ryemn72
+1032,898,Adnan Menderes University,Adnan Menderes Univ,TR,1016,50,4.9,03n7yzv56
+55510,917,University of Kufa,Univ Kufa,IQ,968,30,3.1,02dwrdh81
+1008,920,Abant İzzet Baysal University,Abant İzzet Baysal Univ,TR,960,76,7.9,01x1kqx83
+33805,921,Guilan University of Medical Sciences,Guilan Univ Med Sci,IR,955,61,6.4,04ptbrd12
+18791,933,Imam Khomeini International University,Imam Khomeini Intl Univ,IR,940,81,8.6,02jeykk09
+734,934,Sabancı University,Sabancı Univ,TR,938,121,12.9,049asqa32
+748,935,Tokat Gaziosmanpaşa University,Tokat Gaziosmanpaşa Univ,TR,938,78,8.3,01rpe9k96
+721,947,Trakya University,Trakya Univ,TR,923,36,3.9,00xa0xn82
+1022,948,Kahramanmaraş Sütçü İmam University,Kahramanmaraş Sütçü İmam Univ,TR,922,57,6.2,03gn5cg19
+1007,958,Bülent Ecevit University,Bülent Ecevit Univ,TR,899,69,7.7,01dvabv26
+18789,965,Shahrekord University,Shahrekord Univ,IR,893,106,11.9,051rngw70
+53293,968,Eskisehir Technical University,Eskisehir Tech Univ,TR,892,53,5.9,00gcgqv39
+1027,969,Afyon Kocatepe University,Afyon Kocatepe Univ,TR,888,56,6.4,03a1crh56
+54848,972,Ajman University,Ajman Univ,AE,882,125,14.2,01j1rma10
+33074,977,İstanbul Medeniyet University,İstanbul Medeniyet Univ,TR,876,52,6.0,05j1qpr59
+18056,978,Arak University,Arak Univ,IR,874,53,6.0,00ngrq502
+746,981,Niğde Ömer Halisdemir University,Niğde Ömer Halisdemir Univ,TR,871,52,5.9,03ejnre35
+16370,982,Alzahra University,Alzahra Univ,IR,870,63,7.3,013cdqc34
+18165,984,Namık Kemal University,Namık Kemal Univ,TR,869,34,4.0,01a0mk874
+738,986,İzmir Institute of Technology,İzmir Inst Technol,TR,869,54,6.2,03stptj97
+19113,988,Baqiyatallah University of Medical Sciences,Baqiyatallah Univ Med Sci,IR,865,66,7.6,01ysgtb61
+9951,990,Islamic Azad University Central Tehran Branch,Islamic Azad Univ Cent Tehran Branch,IR,860,63,7.3,03a11m818
+33056,991,Aksaray University,Aksaray Univ,TR,860,52,6.1,026db3d50
+9460,992,Islamic Azad University South Tehran Branch,Islamic Azad Univ South Tehran Branch,IR,859,81,9.4,02xc21a77
+716,995,Bahçeşehir University,Bahçeşehir Univ,TR,854,61,7.2,00yze4d93
+33068,1012,Erzincan Binali Yıldırım University,Erzincan Binali Yıldırım Univ,TR,825,55,6.7,02h1e8605
+33163,1017,Burdur Mehmet Akif Ersoy University,Burdur Mehmet Akif Ersoy Univ,TR,812,45,5.5,04xk0dc21
+34012,1019,Babol University of Medical Sciences,Babol Univ Med Sci,IR,806,65,8.1,02r5cmz65
+33077,1020,Kastamonu University,Kastamonu Univ,TR,806,69,8.6,015scty35
+52611,1023,"Academic Center for Education, Culture and Research, Tehran",Acad Ctr Educ Culture & Res - Tehran,IR,802,68,8.5,0126z4b94
+18137,1029,University of Sulaimani,Univ Sulaimani,IQ,796,100,12.6,00saanr69
+55626,1030,"University of Business and Technology, Saudi Arabia",Univ Bus & Technol - Saudi Arabia,SA,795,90,11.3,05tcr1n44
+55664,1039,Al Baha University,Al Baha Univ,SA,781,63,8.1,0403jak37
+33070,1040,Giresun University,Giresun Univ,TR,779,63,8.1,05szaq822
+18057,1043,Shiraz University of Technology,Shiraz Univ Technol,IR,774,96,12.4,04bxa3v83
+18788,1047,Azarbaijan Shahid Madani University,Azarbaijan Shahid Madani Univ,IR,770,80,10.4,05pg2cw06
+19117,1051,Lorestan University,Lorestan Univ,IR,767,70,9.2,051bats05
+1017,1055,Yeditepe University,Yeditepe Univ,TR,765,49,6.4,025mx2575
+1362,1056,St Joseph University,St Joseph Univ,LB,764,56,7.3,044fxjq88
+70062,1060,American University of the Middle East,American Univ Middle East,KW,760,97,12.7,02gqgne03
+55551,1062,Nahrain University,Nahrain Univ,IQ,757,42,5.5,05v2p9075
+1006,1064,Balıkesir University,Balıkesir Univ,TR,753,42,5.5,02tv7db43
+18794,1065,University of Birjand,Univ Birjand,IR,747,48,6.4,03g4hym73
+33088,1067,Uşak University,Uşak Univ,TR,741,33,4.4,05es91y67
+53184,1074,University of Anbar,Univ Anbar,IQ,731,65,8.8,055a6gk50
+9943,1078,Islamic Azad University Medical Branch of Tehran,Islamic Azad Univ Med Branch Tehran,IR,723,76,10.5,00eaebe27
+53769,1079,Konya Technical University,Konya Tech Univ,TR,723,48,6.7,02s82rs08
+33060,1091,Bartın University,Bartın Univ,TR,713,90,12.6,03te4vd35
+55449,1101,Abu Dhabi University,Abu Dhabi Univ,AE,703,115,16.3,01r3kjq03
+1030,1103,Kırıkkale University,Kırıkkale Univ,TR,696,45,6.5,01zhwwf82
+19112,1104,Pasteur Institute of Iran,Pasteur Inst Iran,IR,695,46,6.7,00wqczk30
+9461,1106,Islamic Azad University North Tehran Branch,Islamic Azad Univ North Tehran Branch,IR,695,68,9.7,00sb1nr29
+53006,1108,Kashan University of Medical Sciences,Kashan Univ Med Sci,IR,694,74,10.6,03dc0dy65
+714,1113,Mustafa Kemal University,Mustafa Kemal Univ,TR,687,36,5.2,056hcgc41
+10315,1114,University of Kerbala,Univ Kerbala,IQ,687,41,5.9,0449bkp65
+55595,1121,Iranshahr University,Iranshahr Univ,IR,683,61,9.0,00vp5ry21
+19126,1124,Ilam University,Ilam Univ,IR,680,108,15.9,01r277z15
+18078,1126,Bezmiâlem Foundation University,Bezmiâlem Fnd Univ,TR,678,29,4.3,04z60tq39
+33150,1131,İstinye University,İstinye Univ,TR,673,79,11.7,03081nz23
+33065,1132,Yozgat Bozok University,Yozgat Bozok Univ,TR,673,54,8.0,04qvdf239
+9948,1134,Islamic Azad University of Najafabad,Islamic Azad Univ Najafabad,IR,669,91,13.6,015j7c446
+55544,1137,University of Al-Qadisiyah,Univ Al-Qadisiyah,IQ,667,49,7.4,02ewzwr87
+33080,1138,Adıyaman University,Adıyaman Univ,TR,666,39,5.8,02s4gkg68
+33076,1141,Karamanoğlu Mehmetbey University,Karamanoğlu Mehmetbey Univ,TR,666,59,8.9,037vvf096
+33164,1145,Ordu University,Ordu Univ,TR,664,37,5.6,04r0hn449
+34021,1148,Birjand University of Medical Sciences,Birjand Univ Med Sci,IR,658,65,9.8,01h2hg078
+19122,1152,"Islamic Azad University, Mashhad Branch",Islamic Azad Univ - Mashhad Branch,IR,651,56,8.6,00bvysh61
+34013,1154,Zahedan University of Medical Sciences,Zahedan Univ Med Sci,IR,648,39,6.0,03r42d171
+33095,1156,Bursa Technical University,Bursa Tech Univ,TR,646,39,6.0,03rdpn141
+19119,1159,Shahed University,Shahed Univ,IR,639,39,6.1,01e8ff003
+70160,1166,Mutah University,Mutah Univ,JO,627,55,8.8,008g9ns82
+33081,1186,Kırşehir Ahi Evran University,Kırşehir Ahi Evran Univ,TR,608,36,5.9,05rrfpt58
+54817,1194,Ardabil University of Medical Sciences,Ardabil Univ Med Sci,IR,603,61,10.0,04n4dcv16
+55631,1195,Thi Qar University,Thi Qar Univ,IQ,602,39,6.4,02ypa8k59
+2838,1200,İstanbul Aydın University,İstanbul Aydın Univ,TR,598,39,6.5,00qsyw664
+54824,1207,Al-Zaytoonah University of Jordan,Al-Zaytoonah Univ Jordan,JO,588,61,10.4,04a5b0p13
+55736,1210,"Applied Science Private University, Jordan",Applied Sci Private Univ - Jordan,JO,586,80,13.6,01ah6nb52
+34016,1214,University of Social Welfare and Rehabilitation Sciences,Univ Social Welfare & Rehab Sci,IR,582,32,5.6,05jme6y84
+70051,1216,Al Ain University,Al Ain Univ,AE,581,77,13.3,023abrt21
+33083,1217,Siirt University,Siirt Univ,TR,581,52,9.0,05ptwtz25
+55678,1222,University of Bahrain,Univ Bahrain,BH,575,45,7.8,0317ekv86
+10026,1225,Hittite University,Hittite Univ,TR,573,35,6.1,01x8m3269
+53876,1234,Qazvin University of Medical Sciences,Qazvin Univ Med Sci,IR,567,49,8.7,04sexa105
+18562,1238,"Islamic Azad University, Esfahan Branch",Islamic Azad Univ - Esfahan Branch,IR,565,36,6.4,039zhhm92
+55651,1242,Salahaddin University-Erbil,Salahaddin Univ-Erbil,IQ,560,37,6.6,02124dd11
+53008,1250,Gorgan University of Agricultural Sciences and Natural Resources,Gorgan Univ,IR,552,65,11.8,01w6vdf77
+55702,1255,Golestan University,Golestan Univ,IR,548,68,12.4,046nf9z89
+55932,1256,University of Tikrit,Univ Tikrit,IQ,548,22,4.0,01zfzax10
+54831,1257,University of Nizwa,Univ Nizwa,OM,546,65,11.9,01pxe3r04
+55671,1259,"Middle Technical University, Baghdad",Middle Tech Univ - Baghdad,IQ,545,26,4.8,02fvkg758
+55809,1262,Islamic University of Madinah,Islamic Univ Madinah,SA,537,56,10.5,03rcp1y74
+33057,1266,Amasya University,Amasya Univ,TR,532,49,9.3,00sbx0y13
+33063,1272,Bilecik Şeyh Edebali University,Bilecik Şeyh Edebali Univ,TR,528,39,7.3,00dzfx204
+19125,1275,University of Maragheh,Univ Maragheh,IR,526,63,11.9,0037djy87
+1014,1280,Anadolu University,Anadolu Univ,TR,521,38,7.2,05nz37n09
+19118,1283,"Islamic Azad University, Tabriz Branch",Islamic Azad Univ - Tabriz Branch,IR,516,55,10.7,04hnf9a51
+33064,1286,Bingöl University,Bingöl Univ,TR,510,60,11.7,03hx84x94
+1031,1288,Kafkas University,Kafkas Univ,TR,506,31,6.2,04v302n28
+742,1291,Kütahya Dumlupınar University,Kütahya Dumlupınar Univ,TR,503,39,7.8,03jtrja12
+55674,1294,University of Diyala,Univ Diyala,IQ,500,25,4.9,01eb5yv70
+33061,1297,Batman University,Batman Univ,TR,497,65,13.1,051tsqh55
+34018,1299,Lorestan University of Medical Sciences,Lorestan Univ Med Sci,IR,496,43,8.7,035t7rn63
+10288,1301,Beirut Arab University,Beirut Arab Univ,LB,496,45,9.2,02jya5567
+33105,1307,İstanbul Gelişim University,İstanbul Gelişim Univ,TR,490,31,6.4,0188hvh39
+33896,1310,Samsun University,Samsun Univ,TR,488,29,6.0,02brte405
+33067,1312,Çankırı Karatekin University,Çankırı Karatekin Univ,TR,483,43,9.0,011y7xt38
+2839,1313,Muş Alparslan University,Muş Alparslan Univ,TR,481,36,7.5,009axq942
+33146,1323,Bandırma Onyedi Eylül University,Bandırma Onyedi Eylül Univ,TR,458,57,12.6,02mtr7g38
+55610,1329,University of Duhok,Univ Duhok,IQ,450,41,9.0,02g07ds81
+1029,1332,Atılım University,Atılım Univ,TR,444,38,8.6,04pd3v454
+33069,1333,Erzurum Technical University,Erzurum Tech Univ,TR,444,56,12.5,038pb1155
+33082,1335,Osmaniye Korkut Ata University,Osmaniye Korkut Ata Univ,TR,438,56,12.7,03h8sa373
+70111,1338,Sana'a University,Sana'a Univ,YE,433,60,13.7,04hcvaf32
+33071,1340,Gümüşhane University,Gümüşhane Univ,TR,432,29,6.7,00r9t7n55
+33084,1348,Sinop University,Sinop Univ,TR,419,22,5.4,004ah3r71
+53187,1349,Al Albayt University,Al Albayt Univ,JO,417,43,10.2,028jh2126
+709,1353,Çankaya University,Çankaya Univ,TR,412,31,7.5,056wqre19
+55640,1358,Iraqi University,Iraqi Univ,IQ,403,35,8.7,01wfhkb67
+33089,1363,Yalova University,Yalova Univ,TR,394,24,6.2,01x18ax09
+18164,1375,Nevşehir Hacı Bektaş Veli University,Nevşehir Hacı Bektaş Veli Univ,TR,370,30,8.1,019jds967
+33073,1388,Iğdır University,Iğdır Univ,TR,348,34,9.9,05jstgx72
+717,1389,İzmir University of Economics,İzmir Univ Econ,TR,346,21,6.0,04hjr4202
+33091,1390,Acıbadem University ,Acıbadem Univ,TR,346,23,6.6,01rp2a061
+55901,1391,Al-Furat Al-Awsat Technical University,Al-Furat Al-Awsat Tech Univ,IQ,342,18,5.1,04hsvhf62
+33161,1393,Kırklareli University,Kırklareli Univ,TR,339,16,4.9,00jb0e673
+33062,1396,Bayburt University,Bayburt Univ,TR,327,23,7.1,050ed7z50
+33112,1397,Nişantaşı University,Nişantaşı Univ,TR,327,37,11.3,04tah3159
+34014,1398,Golestan University of Medical Sciences,Golestan Univ Med Sci,IR,325,18,5.7,03mcx2558
+70093,1399,University of Wasit,Univ Wasit,IQ,324,25,7.6,02ee2t316
+18162,1400,Üsküdar University,Üsküdar Univ,TR,323,10,3.0,02dzjmc73
+10028,1401,Ağrı İbrahim Çeçen University,Ağrı İbrahim Çeçen Univ,TR,322,27,8.5,054y2mb78
+53772,1402,Tarsus University,Tarsus Univ,TR,320,30,9.4,0397szj42
+33108,1403,İstanbul Commerce University,İstanbul Commerce Univ,TR,320,24,7.5,02v3kkq53
+33058,1404,Artvin Çoruh University,Artvin Çoruh Univ,TR,318,31,9.7,02wcpmn42
+55722,1408,"University of Science and Technology, Yemen",Univ Sci & Technol - Yemen,YE,311,18,5.8,05bj7sh33
+1019,1409,Maltepe University,Maltepe Univ,TR,308,10,3.2,004dg2369
+33162,1411,Mardin Artuklu University,Mardin Artuklu Univ,TR,301,23,7.5,0396cd675
+70186,1416,Sulaimani Polytechnic University,Sulaimani Polytech Univ,IQ,288,26,8.9,05v9vy052
+70202,1417,University of Kirkuk,Univ Kirkuk,IQ,287,18,6.3,01pk8rb11
+54818,1435,Alborz University of Medical Sciences,Alborz Univ Med Sci,IR,252,23,9.1,03hh69c20
+33148,1454,Alanya Alaaddin Keykubat University,Alanya Alaaddin Keykubat Univ,TR,190,9,4.9,01zxaph45
+1529,1,Cairo University,Cairo Univ,EG,9357,749,8.0,03q21mh05
+1528,3,Ain Shams University,Ain Shams Univ,EG,5815,412,7.1,00cb9w016
+3709,6,Mansoura University,Mansoura Univ,EG,5064,537,10.6,01k8vtd75
+1349,8,Alexandria University,Alexandria Univ,EG,4835,455,9.4,00mzz1w90
+3711,12,Zagazig University,Zagazig Univ,EG,3870,428,11.1,053g6we49
+18555,15,Al-Azhar University,Al-Azhar Univ,EG,3563,359,10.1,05fnp1145
+9430,20,Tanta University,Tanta Univ,EG,3197,308,9.6,016jp5b92
+3712,24,Assiut University,Assiut Univ,EG,2799,196,7.0,01jaj8n65
+52987,31,Menoufia University,Menoufia Univ,EG,2239,181,8.1,05sjrb944
+18783,35,Benha University,Benha Univ,EG,1962,203,10.3,03tn5ee41
+18115,38,Beni-Suef University,Beni-Suef Univ,EG,1856,182,9.8,05pn4yv70
+18556,43,Capital University – Egypt (formerly Helwan University),Capital Univ,EG,1652,150,9.1,00h55v928
+18969,44,Minia University,Minia Univ,EG,1596,216,13.5,02hcv4z63
+9434,49,Suez Canal University,Suez Canal Univ,EG,1468,123,8.4,02m82p074
+10542,51,Kafrelsheikh University,Kafrelsheikh Univ,EG,1413,188,13.3,04a97mm30
+52988,74,South Valley University,South Valley Univ,EG,1047,121,11.6,00jxshx33
+18781,75,Sohag University,Sohag Univ,EG,1045,113,10.8,02wgx3e98
+9768,83,"Arab Academy for Science, Technology & Maritime Transport",Arab Acad Sci Technol & Maritime Transport,EG,897,91,10.1,0004vyj87
+53112,87,Fayoum University,Fayoum Univ,EG,878,82,9.3,023gzwx10
+53886,91,American University in Cairo,American Univ Cairo,EG,853,76,9.0,0176yqn58
+53113,101,Aswan University,Aswan Univ,EG,768,88,11.4,048qnr849
+55422,102,Future University in Egypt,Future Univ Egypt,EG,764,109,14.3,03s8c2x09
+70050,107,British University in Egypt,British Univ Egypt,EG,736,67,9.1,0066fxv63
+53114,120,Port Said University,Port Said Univ,EG,684,84,12.2,01vx5yq44
+19239,129,Suez University,Suez Univ,EG,618,85,13.7,00ndhrx30
+54788,131,Damietta University,Damietta Univ,EG,616,68,11.1,035h3r191
+53888,132,Damanhour University,Damanhour Univ,EG,614,74,12.0,03svthf85
+9770,148,"Higher Institute for Engineering, 6 October City",Higher Inst Engn - 6 October City,EG,502,64,12.7,02pyw9g57
+55986,153,Egypt-Japan University of Science and Technology,Egypt-Japan Univ Sci & Technol,EG,465,49,10.5,02x66tk73
+16386,160,University of Sadat City,Univ Sadat City,EG,391,48,12.2,05p2q6194
+55948,171,October 6 University,October 6 Univ,EG,322,25,7.7,05y06tg49

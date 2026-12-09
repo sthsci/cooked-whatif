@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reconstruct the Bonsai tree of universities in Taiwan, South Korea and Hong Kong with the official Bonsai code.
+# Reconstruct the Bonsai tree of universities in mainland China, Taiwan, South Korea, Hong Kong and Macau with the official Bonsai code.
 #
 #   BONSAI_DIR=/path/to/Bonsai-data-representation PYTHON=/path/to/venv/bin/python scripts/run_bonsai.sh
 #
@@ -9,7 +9,7 @@
 #   git clone https://github.com/dhdegroot/Bonsai-data-representation && pip install -r requirements.txt
 #
 # Input (written by `python3 scripts/analyse.py prepare`): data/bonsai_input/
-#   features.txt             13 features x 283 institutions, z-scored
+#   features.txt             13 features x 689 institutions, z-scored
 #   standard_deviations.txt  matching error bars (sampling error, assumption allowance, 5.0 where imputed)
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"

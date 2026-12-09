@@ -1,0 +1,50 @@
+rank,name,country,slug
+71,Weizmann Institute of Science,IL,weizmann-institute-of-science
+88,The Hebrew University of Jerusalem,IL,the-hebrew-university-of-jerusalem
+97,Technion-Israel Institute of Technology,IL,technion-israel-institute-of-technology
+101-150,King Saud University,SA,king-saud-university
+201-300,King Abdullah University of Science and Technology,SA,king-abdullah-university-of-science-and-technology
+201-300,Tel Aviv University,IL,tel-aviv-university
+301-400,Ben-Gurion University of the Negev,IL,ben-gurion-university-of-the-negev
+301-400,Princess Nourah bint Abdulrahman University,SA,princess-nourah-bint-abdulrahman-university
+401-500,Cairo University,EG,cairo-university
+401-500,King Khalid University,SA,king-khalid-university
+401-500,Tehran University of Medical Sciences,IR,tehran-university-of-medical-sciences
+401-500,University of Tehran,IR,university-of-tehran
+501-600,Alexandria University,EG,alexandria-university
+501-600,Bar-Ilan University,IL,bar-ilan-university
+501-600,Istanbul University,TR,istanbul-university
+501-600,King Abdulaziz University,SA,king-abdulaziz-university
+501-600,Qatar University,QA,qatar-university
+601-700,Ain Shams University,EG,ain-shams-university
+601-700,Khalifa University,AE,khalifa-university
+601-700,Lebanese American University,LB,lebanese-american-university
+601-700,Mansoura University,EG,mansoura-university
+601-700,Taif University,SA,taif-university
+601-700,University of Haifa,IL,university-of-haifa
+601-700,University of Health Sciences Turkey,TR,university-of-health-sciences-turkey
+701-800,Al-Azhar University,EG,al-azhar-university
+701-800,Ankara University,TR,ankara-university
+701-800,Hacettepe University,TR,hacettepe-university
+701-800,Istanbul University Cerrahpasa,TR,istanbul-university-cerrahpasa
+701-800,King Fahd University of Petroleum and Minerals,SA,king-fahd-university-of-petroleum-minerals
+701-800,Koc University,TR,koc-university
+701-800,Prince Sattam Bin Abdulaziz University,SA,prince-sattam-bin-abdulaziz-university
+701-800,Tarbiat Modares University,IR,tarbiat-modares-university
+701-800,United Arab Emirates University,AE,united-arab-emirates-university
+801-900,Ege University,TR,ege-university
+801-900,Istanbul Technical University,TR,istanbul-technical-university
+801-900,King Faisal University,SA,king-faisal-university
+801-900,New York University Abu Dhabi,AE,new-york-university-abu-dhabi
+801-900,Qassim University,SA,qassim-university
+801-900,Shahid Beheshti University of Medical Sciences,IR,shahid-beheshti-university-of-medical-sciences
+801-900,Sharif University of Technology,IR,sharif-university-of-technology
+901-1000,Al-Imam Mohammad Ibn Saud Islamic University,SA,al-imam-mohammad-ibn-saud-islamic-university
+901-1000,Ataturk University,TR,ataturk-university-1
+901-1000,Gazi University,TR,gazi-university
+901-1000,Iran University of Medical Sciences,IR,iran-university-of-medical-sciences
+901-1000,Jazan University,SA,jazan-university
+901-1000,Marmara University,TR,marmara-university
+901-1000,Umm Al-Qura University,SA,umm-al-qura-university
+901-1000,University of Sharjah,AE,university-of-sharjah
+901-1000,Zagazig University,EG,zagazig-university

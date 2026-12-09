@@ -1,7 +1,7 @@
 """
 World rankings for the East Asia edition: THE World University Rankings 2027, ARWU 2025 and the CWTS Leiden Ranking
-Open Edition 2026 (Asia), with the EU edition's parser (eu/scripts/fetch_rankings.py) filtered to Taiwan, South Korea
-and Hong Kong.
+Open Edition 2026 (Asia), with the EU edition's parser (eu/scripts/fetch_rankings.py) filtered to mainland China,
+Taiwan, South Korea, Hong Kong and Macau.
 
     python3 -I scripts/fetch_rankings.py            # downloads into data/sources/raw/rank_*/, writes three CSVs
     python3 -I scripts/fetch_rankings.py --cached   # the same from the saved downloads
@@ -24,12 +24,14 @@ RAW = SRC / "raw"
 _spec = importlib.util.spec_from_file_location("eu_rankings", ROOT.parent / "eu" / "scripts" / "fetch_rankings.py")
 eu = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(eu)
-UA = "east-asia-university-ai-explorer/0.1 (open data visualisation project)"
-THE_PLACE = {"Taiwan": "TW", "South Korea": "KR", "Hong Kong": "HK"}
-ARWU_PLACE = {"China-Taiwan": "TW", "South Korea": "KR", "China-Hong Kong": "HK"}
-LEIDEN_PLACE = {"TW", "KR", "HK"}
+UA = "cooked-whatif-site/1.0"
+THE_PLACE = {"Taiwan": "TW", "South Korea": "KR", "Hong Kong": "HK", "China": "CN", "Macao": "MO"}
+ARWU_PLACE = {"China-Taiwan": "TW", "South Korea": "KR", "China-Hong Kong": "HK", "China": "CN", "China-Macau": "MO"}
+LEIDEN_PLACE = {"TW", "KR", "HK", "CN", "MO"}
 # Leiden flags Hong Kong universities as China (CN): they are picked out by their ROR IDs (Lingnan has under 100 papers)
 HK_ROR = {"02zhqgq86", "00t33hh48", "00q4vv597", "0030zas98", "03q8dnn23", "0145fw131", "000t0f062", "0563pg902"}
+# and Macau's by theirs
+MO_ROR = {"01r4q9n85", "03jqs2n27", "04gpd4q15", "02sf5td35"}
 
 
 def fetch(url, out, form=None):
@@ -57,7 +59,9 @@ def main():
                          for r in rows if r.get("region") in ARWU_PLACE])
     registry = pd.read_excel(ROOT.parent / "eu" / "data" / "sources" / "leiden_open_2026_universities.xlsx")
     leiden = eu.leiden(files["leiden"].read_text(), registry)
+    leiden["ror"] = leiden.ror.astype(str).str.zfill(9)
     leiden.loc[leiden.ror.isin(HK_ROR), "country"] = "HK"
+    leiden.loc[leiden.ror.isin(MO_ROR), "country"] = "MO"
     leiden = leiden[leiden.country.isin(LEIDEN_PLACE)].rename(columns={"rank_europe": "rank_asia"})
     for name, df in [("the_wur_2027_ea.csv", the), ("arwu_2025_ea.csv", arwu), ("leiden_open_2026_ea.csv", leiden)]:
         df.to_csv(SRC / name, index=False)

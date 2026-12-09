@@ -1,51 +1,275 @@
 rank,name,place,slug
+18,Tsinghua University,CN,tsinghua-university
+23,Peking University,CN,peking-university
+24,Zhejiang University,CN,zhejiang-university
+30,Shanghai Jiao Tong University,CN,shanghai-jiao-tong-university
+40,University of Science and Technology of China,CN,university-of-science-and-technology-of-china
+41,Fudan University,CN,fudan-university
+65,Sun Yat-sen University,CN,sun-yat-sen-university
 67,The University of Hong Kong,HK,the-university-of-hong-kong
+73,Huazhong University of Science and Technology,CN,huazhong-university-of-science-and-technology
+75,Nanjing University,CN,nanjing-university
 81,Seoul National University,KR,seoul-national-university
+81,Wuhan University,CN,wuhan-university
+87,Sichuan University,CN,sichuan-university
+92,Xi'an Jiaotong University,CN,xian-jiaotong-university
+96,Central South University,CN,central-south-university
 99,City University of Hong Kong,HK,city-university-of-hong-kong
+101-150,Beihang University,CN,beihang-university
+101-150,Beijing Institute of Technology,CN,beijing-institute-of-technology
+101-150,Beijing Normal University,CN,beijing-normal-university
+101-150,Harbin Institute of Technology,CN,harbin-institute-of-technology
+101-150,Jilin University,CN,jilin-university
+101-150,Northwestern Polytechnical University,CN,northwestern-polytechnical-university
+101-150,Shandong University,CN,shandong-university
+101-150,Soochow University (China),CN,soochow-university-china
+101-150,South China University of Technology,CN,south-china-university-of-technology
+101-150,Southeast University,CN,southeast-university
+101-150,Southern University of Science and Technology,CN,southern-university-of-science-and-technology
 101-150,The Chinese University of Hong Kong,HK,the-chinese-university-of-hong-kong
+101-150,Tianjin University,CN,tianjin-university
+101-150,Tongji University,CN,tongji-university
+101-150,Xiamen University,CN,xiamen-university
+151-200,China Agricultural University,CN,china-agricultural-university
+151-200,Chongqing University,CN,chongqing-university
+151-200,Dalian University of Technology,CN,dalian-university-of-technology
+151-200,Hunan University,CN,hunan-university
+151-200,Nankai University,CN,nankai-university
+151-200,Peking Union Medical College,CN,peking-union-medical-college
 151-200,Sungkyunkwan University,KR,sungkyunkwan-university
 151-200,The Hong Kong Polytechnic University,HK,the-hong-kong-polytechnic-university
+151-200,University of Electronic Science and Technology of China,CN,university-of-electronic-science-and-technology-of-china
 151-200,Yonsei University,KR,yonsei-university
+151-200,Zhengzhou University,CN,zhengzhou-university
+201-300,Beijing University of Chemical Technology,CN,beijing-university-of-chemical-technology
+201-300,Beijing University of Technology,CN,beijing-university-of-technology
+201-300,Capital Medical University,CN,capital-medical-university
+201-300,China University of Geosciences,CN,china-university-of-geosciences-wuhan
+201-300,East China Normal University,CN,east-china-normal-university
+201-300,East China University of Science and Technology,CN,east-china-university-of-science-and-technology
 201-300,Hanyang University,KR,hanyang-university
+201-300,Huazhong Agricultural University,CN,huazhong-agricultural-university
 201-300,Korea Advanced Institute of Science and Technology,KR,korea-advanced-institute-of-science-and-technology
 201-300,Korea University,KR,korea-university
+201-300,Lanzhou University,CN,lanzhou-university
+201-300,Nanjing Agricultural University,CN,nanjing-agricultural-university
+201-300,Nanjing Medical University,CN,nanjing-medical-university
+201-300,Nanjing University of Aeronautics and Astronautics,CN,nanjing-university-of-aeronautics-and-astronautics
+201-300,Nanjing University of Science & Technology,CN,nanjing-university-of-science-and-technology
 201-300,National Taiwan University,TW,national-taiwan-university
+201-300,Northeastern University (Shenyang),CN,northeastern-university-shenyang
+201-300,Northwest A&F University,CN,northwest-a-f-university
+201-300,Shanghai University,CN,shanghai-university
+201-300,Shenzhen University,CN,shenzhen-university
+201-300,Southern Medical University,CN,southern-medical-university
 201-300,The Hong Kong University of Science and Technology,HK,the-hong-kong-university-of-science-and-technology
+201-300,University of Science and Technology Beijing,CN,university-of-science-and-technology-beijing
+201-300,Wuhan University of Technology,CN,wuhan-university-of-technology
+301-400,Anhui University,CN,anhui-university
+301-400,China University of Petroleum (East China),CN,china-university-of-petroleum-huadong
+301-400,Fujian Medical University,CN,fujian-medical-university
+301-400,Fuzhou University,CN,fuzhou-university
+301-400,Guangdong University of Technology,CN,guangdong-university-of-technology
+301-400,Guangxi University,CN,guangxi-university
+301-400,Guangzhou Medical University,CN,guangzhou-medical-university
+301-400,Henan University,CN,henan-university
+301-400,Jiangnan University,CN,jiangnan-university
+301-400,Jiangsu University,CN,jiangsu-university
+301-400,Jinan University,CN,jinan-university
+301-400,Kunming University of Science and Technology,CN,kunming-university-of-science-and-technology
 301-400,Kyung Hee University,KR,kyung-hee-university
+301-400,Nanchang University,CN,nanchang-university
+301-400,Nanjing Tech University,CN,nanjing-tech-university
+301-400,Nanjing University of Information Science & Technology,CN,nanjing-university-of-information-science-technology
+301-400,Nanjing University of Posts and Telecommunications,CN,nanjing-university-of-posts-and-telecommunications
+301-400,Ocean University of China,CN,ocean-university-of-china
 301-400,Pohang University of Science and Technology,KR,pohang-university-of-science-and-technology
+301-400,Qingdao University,CN,qingdao-university
+301-400,Renmin University of China,CN,renmin-university-of-china
+301-400,ShanghaiTech University,CN,shanghaitech-university
+301-400,South China Agricultural University,CN,south-china-agricultural-university
+301-400,Southwest Jiaotong University,CN,southwest-jiaotong-university
 301-400,Ulsan National Institute of Science and Technology,KR,ulsan-national-institute-of-science-and-technology
+301-400,University of Macau,MO,university-of-macau
+301-400,University of Shanghai for Science and Technology,CN,university-of-shanghai-for-science-and-technology
+301-400,Westlake University,CN,westlake-university
+301-400,Xidian University,CN,xidian-university
+301-400,Yangzhou University,CN,yangzhou-university
+301-400,Yunnan University,CN,yunnan-university
+301-400,Zhejiang University of Technology,CN,zhejiang-university-of-technology
+401-500,Anhui Medical University,CN,anhui-medical-university
 401-500,China Medical University (Taichung),TW,china-medical-university-taichung
+401-500,China University of Geosciences Beijing,CN,china-university-of-geosciences-beijing
+401-500,China University of Mining and Technology,CN,china-university-of-mining-and-technology-xuzhou
+401-500,Donghua University,CN,donghua-university
+401-500,Fujian Agriculture and Forestry University,CN,fujian-agriculture-and-forestry-university
+401-500,Guangzhou University,CN,guangzhou-university
+401-500,Guizhou University,CN,guizhou-university
+401-500,Hainan University,CN,hainan-university
+401-500,Hefei University of Technology,CN,hefei-university-of-technology
+401-500,Hohai University,CN,hohai-university
 401-500,Kyungpook National University,KR,kyungpook-national-university
+401-500,Macau University of Science and Technology,MO,macau-university-of-science-and-technology
+401-500,Nanjing Normal University,CN,nanjing-normal-university
+401-500,Nanjing University of Chinese Medicine,CN,nanjing-university-of-chinese-medicine
 401-500,National Cheng Kung University,TW,national-cheng-kung-university-ncku
 401-500,National Tsing Hua University,TW,national-tsing-hua-university
+401-500,National University of Defense Technology,CN,national-university-of-defense-technology
 401-500,National Yang Ming Chiao Tung University,TW,national-yang-ming-chiao-tung-university
+401-500,Ningbo University,CN,ningbo-university
+401-500,Northwest University,CN,northwest-university
 401-500,Pusan National University,KR,pusan-national-university
 401-500,Sejong University,KR,sejong-university
+401-500,South China Normal University,CN,south-china-normal-university
+401-500,Southwest University,CN,southwest-university
+401-500,"The Chinese University of Hong Kong, Shenzhen",CN,the-chinese-university-of-hong-kong-shenzhen
+401-500,Wenzhou Medical University,CN,wenzhou-medical-university
+501-600,Beijing Jiaotong University,CN,beijing-jiaotong-university
+501-600,Central China Normal University,CN,central-china-normal-university
+501-600,Changzhou University,CN,changzhou-university
+501-600,"China University of Petroleum, Beijing",CN,china-university-of-petroleum-beijing
+501-600,Chongqing Medical University,CN,chongqing-medical-university
+501-600,Fujian Normal University,CN,fujian-normal-university
+501-600,Hangzhou Dianzi University,CN,hangzhou-dianzi-university
+501-600,Hangzhou Normal University,CN,hangzhou-normal-university
+501-600,Harbin Engineering University,CN,harbin-engineering-university
+501-600,Hebei University,CN,hebei-university
+501-600,Hebei University of Technology,CN,hebei-university-of-technology
+501-600,Jiangsu University of Science and Technology,CN,jiangsu-university-of-science-and-technology
+501-600,Nanjing Forestry University,CN,nanjing-forestry-university
 501-600,National Sun Yat-Sen University,TW,national-sun-yat-sen-university
+501-600,North China Electric Power University,CN,north-china-electric-power-university
+501-600,Northeast Agricultural University,CN,northeast-agricultural-university-china
+501-600,Northeast Normal University,CN,northeast-normal-university
+501-600,Shaanxi Normal University,CN,shaanxi-normal-university
+501-600,Shandong Agricultural University,CN,shandong-agricultural-university
+501-600,Shandong University of Science and Technology,CN,shandong-university-of-science-and-technology
+501-600,Shanxi University,CN,shanxi-university
+501-600,Tianjin Medical University,CN,tianjin-medical-university
 501-600,University of Ulsan,KR,university-of-ulsan
+501-600,Wenzhou University,CN,wenzhou-university
+501-600,Xi'an University of Technology,CN,xian-university-of-technology
+501-600,Yanshan University,CN,yanshan-university
 501-600,Yeungnam University,KR,yeungnam-university
+501-600,Zhejiang Sci-Tech University,CN,zhejiang-sci-tech-university
+601-700,Air Force Medical University,CN,air-force-medical-university
+601-700,Beijing Forestry University,CN,beijing-forestry-university
+601-700,Beijing Technology and Business University,CN,beijing-technology-and-business-university
 601-700,Chang Gung University,TW,chang-gung-university
+601-700,Chang'an University,CN,changan-university
+601-700,Chengdu University of Technology,CN,chengdu-university-of-technology
+601-700,China Medical University (Shenyang),CN,china-medical-university-shenyang
+601-700,China University of Mining and Technology-Beijing,CN,china-university-of-mining-and-technology-beijing
 601-700,Chonnam National University,KR,chonnam-national-university
+601-700,Dalian Maritime University,CN,dalian-maritime-university
 601-700,Ewha Womans University,KR,ewha-womans-university
+601-700,Henan University of Science and Technology,CN,henan-university-of-science-and-technology
 601-700,Hong Kong Baptist University,HK,hong-kong-baptist-university
+601-700,Hunan Normal University,CN,hunan-normal-university
 601-700,INHA University,KR,inha-university
+601-700,Lanzhou University of Technology,CN,lanzhou-university-of-technology
+601-700,Nantong University,CN,nantong-university
+601-700,Naval Medical University,CN,the-second-military-medical-university
+601-700,Northeast Forestry University,CN,northeast-forestry-university-china
+601-700,Qilu University of Technology,CN,qilu-university-of-technology
+601-700,Qingdao University of Science & Technology,CN,qingdao-university-of-science-and-technology
+601-700,Shandong First Medical University,CN,shandong-first-medical-university
+601-700,Shanghai Normal University,CN,shanghai-normal-university
+601-700,Shanghai Ocean University,CN,shanghai-ocean-university
+601-700,Southwest Petroleum University,CN,southwest-petroleum-university
+601-700,Taiyuan University of Technology,CN,taiyuan-university-of-technology
+601-700,Xinjiang University,CN,xinjiang-university
+601-700,Zhejiang Chinese Medical University,CN,zhejiang-chinese-medical-university
+601-700,Zhejiang Normal University,CN,zhejiang-normal-university
+701-800,Anhui Agricultural University,CN,anhui-agricultural-university
+701-800,Army Medical University,CN,army-medical-university
+701-800,Beijing University of Posts and Telecommunications,CN,beijing-university-of-posts-and-telecommunications
+701-800,China Pharmaceutical University,CN,china-pharmaceutical-university
+701-800,Chongqing University of Posts and Telecommunications,CN,chongqing-university-of-posts-and-telecommunications
 701-800,Chung-Ang University,KR,chung-ang-university
 701-800,Chungbuk National University,KR,chungbuk-national-university
 701-800,Chungnam National University,KR,chungnam-national-university
 701-800,Gachon University,KR,gachon-university
+701-800,Guangxi Normal University,CN,guangxi-normal-university
 701-800,Hallym University,KR,hallym-university
+701-800,Harbin Medical University,CN,harbin-medical-university
+701-800,Hebei Medical University,CN,hebei-medical-university
+701-800,Henan Normal University,CN,henan-normal-university
+701-800,Hubei University,CN,hubei-university
 701-800,Jeonbuk National University,KR,chonbuk-national-university
+701-800,Jiangxi Normal University,CN,jiangxi-normal-university
 701-800,Kangwon National University,KR,kangwon-national-university
 701-800,National Taiwan University of Science and Technology,TW,national-taiwan-university-of-science-and-technology
+701-800,Shantou University,CN,shantou-university
+701-800,Shanxi Medical University,CN,shanxi-medical-university
+701-800,Southwestern University of Finance and Economics,CN,southwestern-university-of-finance-and-economics
+701-800,Suzhou University of Science and Technology,CN,suzhou-university-of-science-and-technology
+701-800,Tiangong University,CN,tiangong-university
+701-800,Tianjin University of Technology,CN,tianjin-university-of-technology
+701-800,University of Jinan,CN,university-of-jinan
+701-800,University of South China,CN,university-of-south-china
+701-800,Wuhan Institute of Technology,CN,wuhan-institute-of-technology
+701-800,Wuhan University of Science and Technology,CN,wuhan-university-of-science-and-technology
+701-800,Xiangtan University,CN,xiangtan-university
+701-800,Xuzhou Medical University,CN,xuzhou-medical-college
+801-900,Anhui Normal University,CN,anhui-normal-university
+801-900,Capital Normal University,CN,capital-normal-university
+801-900,Central University of Finance and Economics,CN,central-university-of-finance-and-economics
+801-900,Changsha University of Science & Technology,CN,changsha-university-of-science-and-technology
+801-900,Chengdu University,CN,chengdu-university
+801-900,Dongguan University of Technology,CN,dongguan-university-of-technology
+801-900,Guangxi Medical University,CN,guangxi-medical-university
+801-900,Guangzhou University of Chinese Medicine,CN,guangzhou-university-of-chinese-medicine
+801-900,Heilongjiang University,CN,heilongjiang-university
 801-900,Konkuk University,KR,konkuk-university
 801-900,National Central University,TW,national-central-university
 801-900,National Chung Hsing University,TW,national-chung-hsing-university
+801-900,North China University of Water Resources and Electric Power,CN,north-china-university-of-water-resources-and-electric-power
+801-900,North University of China,CN,north-university-of-china
+801-900,Qingdao Agricultural University,CN,qingdao-agricultural-university
+801-900,Shandong Normal University,CN,shandong-normal-university
+801-900,Shanghai University of Finance and Economics,CN,shanghai-university-of-finance-and-economics
+801-900,Shanghai University of Traditional Chinese Medicine,CN,shanghai-university-of-traditional-chinese-medicine
+801-900,Shenyang Pharmaceutical University,CN,shenyang-pharmaceutical-university
+801-900,Sichuan Agricultural University,CN,sichuan-agricultural-university
 801-900,Taipei Medical University,TW,taipei-medical-university
 801-900,The Catholic University of Korea,KR,catholic-university-of-korea
 801-900,The Education University of Hong Kong,HK,the-education-university-of-hong-kong
+801-900,Xi'an Jiaotong-Liverpool University,CN,xian-jiaotong-liverpool-university
+801-900,Xi'an University of Architecture and Technology,CN,xian-university-of-architecture-and-technology
+801-900,Yangtze University,CN,yangtze-university
+801-900,Yantai University,CN,yantai-university
+801-900,Zhejiang A&F University,CN,zhejiang-a-f-university
 901-1000,Ajou University,KR,ajou-university
+901-1000,Anhui University of Science & Technology,CN,anhui-university-of-science-and-technology
+901-1000,Chengdu University of Traditional Chinese Medicine,CN,chengdu-university-of-traditional-chinese-medicine
+901-1000,China Jiliang University,CN,china-jiliang-university
+901-1000,Dalian Medical University,CN,dalian-medical-university
 901-1000,Dongguk University,KR,dongguk-university
+901-1000,Gansu Agricultural University,CN,gansu-agricultural-university
 901-1000,Gyeongsang National University,KR,gyeongsang-national-university
+901-1000,Hainan Medical University,CN,hai-nan-yi-ke-da-xue
+901-1000,Hangzhou City University,CN,zhejiang-university-city-college
+901-1000,Hangzhou Medical College,CN,hangzhou-medical-college
+901-1000,Hebei Normal University,CN,hebei-normal-university
+901-1000,Henan Agricultural University,CN,henan-agricultural-university
+901-1000,Henan Polytechnic University,CN,henan-polytechnic-university
+901-1000,Huaqiao University,CN,huaqiao-university
+901-1000,Hunan Agricultural University,CN,hunan-agricultural-university
+901-1000,Jilin Agricultural University,CN,jilin-agricultural-university
 901-1000,Kaohsiung Medical University,TW,kaohsiung-medical-university
+901-1000,Kunming Medical University,CN,kunming-medical-university
+901-1000,Liaocheng University,CN,liaocheng-university
 901-1000,Lingnan University,HK,lingnan-university
+901-1000,Nanjing University of Finance & Economics,CN,nanjing-university-of-finance-economics
+901-1000,Ningxia University,CN,ningxia-university
 901-1000,Pukyong National University,KR,pukyong-national-university
+901-1000,Shaanxi University of Science & Technology,CN,shaanxi-university-of-science-and-technology
+901-1000,Shandong University of Technology,CN,shandong-university-of-technology
+901-1000,Shihezi University,CN,shihezi-university
+901-1000,Southwest Medical University,CN,southwest-medical-university
+901-1000,Southwest University of Science and Technology,CN,southwest-university-of-science-and-technology
+901-1000,Taiyuan University of Science and Technology,CN,taiyuan-university-of-science-and-technology
+901-1000,University of International Business and Economics,CN,university-of-international-business-and-economics
+901-1000,Xi'an University of Science and Technology,CN,xian-university-of-science-and-technology
+901-1000,Zhongnan University of Economics and Law,CN,zhongnan-university-of-economics-and-law

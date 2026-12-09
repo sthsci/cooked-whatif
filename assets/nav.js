@@ -13,6 +13,9 @@
     ["canada", "canada/", "Canada"],
     ["anz", "anz/", "Australia & New Zealand"],
     ["east-asia", "east-asia/", "East Asia"],
+    ["south-asia", "south-asia/", "South & Southeast Asia"],
+    ["middle-east", "middle-east/", "Middle East"],
+    ["research", "research/", "Research powerhouses"],
     ["imperial", "imperial/", "Imperial"],
     ["imperial-explore", "imperial/explore.html", "Imperial explorer"],
     ["oxford", "oxford/", "Oxford"],
@@ -37,11 +40,12 @@
     { key: "regions", label: "Regions", items: [
       ["atlas", "All regions on one map"],
       "One region",
-      ["eu", "EU universities"], ["us", "US universities"], "canada", "anz", "east-asia"] },
+      ["eu", "EU universities"], ["us", "US universities"], "canada", "anz", "east-asia", "south-asia", "middle-east",
+      "Beyond universities", "research"] },
     "number-one", "world",
   ];
   // pages that exist on the live site (a menu lists only these); a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "world", "atlas", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
+  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east", "world", "atlas", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
   const BY = Object.fromEntries(PAGES.map(([key, href, label]) => [key, { href, label }]));
 
   const CSS = `

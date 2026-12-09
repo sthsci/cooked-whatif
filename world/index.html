@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Design the world's #1 university</title>
-<meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 2,017 universities in the UK, the EU, the US, Canada, Australia, New Zealand, Taiwan, South Korea and Hong Kong, see which comes top, and download its card. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 3,304 universities in the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East, see which comes top, and download its card. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
@@ -15,7 +15,7 @@
   --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
   --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
   --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
+  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212; --sa: #1295a5; --me: #b8327a;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -23,7 +23,7 @@
     color-scheme: dark;
     --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
     --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531; --sa: #2bb0bf; --me: #cf5296;
   }
 }
 * { box-sizing: border-box; }
@@ -83,9 +83,10 @@ table.rank td { border-bottom: 1px solid var(--grid); padding: 6px 8px; vertical
 table.rank td.n { text-align: right; color: var(--ink-3); width: 42px; }
 table.rank tr.me td { background: color-mix(in srgb, var(--accent) 12%, transparent); font-weight: 650; }
 table.rank .why { color: var(--ink-3); font-size: 12.5px; }
+.pxm { font-size: 10.5px; color: var(--ink-3); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 4px; white-space: nowrap; }
 .ed { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: 1px; }
 .ed.uk { background: var(--uk); } .ed.eu { background: var(--eu); } .ed.us { background: var(--us); }
-.ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); }
+.ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); } .ed.sa { background: var(--sa); } .ed.me { background: var(--me); }
 .find { margin-top: 14px; font-size: 14px; color: var(--ink-2); }
 .find b { color: var(--ink); }
 .method { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
@@ -101,7 +102,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <span class="kicker">League-table workshop</span>
     <h1>Design the world's #1 university</h1>
-    <p class="lede"><span id="nAll">2,017</span> universities in <span id="poolAll">the UK, the EU, the US, Canada, Australia &amp; New Zealand and East Asia</span>, on ten measures they all share. Set the weights, see which university comes top, and download its card.</p>
+    <p class="lede"><span id="nAll">3,304</span> universities in <span id="poolAll">the UK, the EU, the US, Canada, Australia &amp; New Zealand, East Asia, South &amp; Southeast Asia and the Middle East</span>, on ten measures they all share. Set the weights, see which university comes top, and download its card.</p>
     <p class="credit">After the chart <b>“你的大学要凉了吗？” by @lesliedqbb</b>, which mapped Chinese universities by fame and how “cooked” they are, and <b>“How cooked is your job?” by @Ananth7e</b>, which inspired the AI exposure scoring. An original page for this site, built with Claude (Opus 5.5) as a test. It shows how much a ranking depends on its recipe; it is not a ranking of anyone, and neither author has any connection to it.</p>
   </header>
 
@@ -158,7 +159,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       </div>
       <div>
         <p><b>The measures.</b> <i>Research volume</i>: papers 2021–2024 in the CWTS Leiden Ranking Open Edition 2026 (full counting), or, for the <span id="nEst">702</span> universities Leiden does not cover, works OpenAlex records for the same years, scaled to Leiden's count (OpenAlex counts about <span id="ratio">4.7</span> works per Leiden paper). <i>Highly cited papers</i>: Leiden's share of papers in the world's top 10% most cited, or OpenAlex's two-year mean citedness calibrated to it. <i>Global profile</i>: Wikipedia language editions with an article. <i>Low AI exposure</i> and <i>hands-on work</i>: Microsoft Research's AI applicability score and physical-task share of each field's typical graduate jobs, averaged over the university's graduates by field, as in each edition. <i>Age</i>: years since founding. <i>Gender balance</i>: closeness of the share of women graduates to 50%. <i>STEM, health and arts &amp; humanities</i>: shares of graduates (STEM leaves out medicine and health).</p>
-        <p><b>Left out.</b> Size and international students: the UK figures used here (LEO) count only UK-domiciled graduates, so they would not compare. Each edition measures its own fields slightly differently (UK subjects, ISCED fields in the EU and East Asia, CIP codes in the US and Canada, ASCED and NZSCED fields in Australia and New Zealand), so small differences in field shares are not meaningful. AI exposure measures how much of a job's tasks AI chatbots already help with, not whether a job will be replaced.</p>
+        <p><b>Left out.</b> Size and international students: the UK figures used here (LEO) count only UK-domiciled graduates, so they would not compare. Each edition measures its own fields slightly differently (UK subjects, ISCED fields in the EU, East Asia and Turkey, CIP codes in the US and Canada, ASCED and NZSCED fields in Australia and New Zealand), so small differences in field shares are not meaningful. Mainland China, Macau, South and Southeast Asia and the Middle East outside Turkey publish no graduates by university and field, so their field mix, and with it AI exposure, hands-on work and the field shares, is estimated from each university's research output (marked est.; across 946 universities with real data the estimate correlates r 0.71 with AI exposure, but ranks similar universities only roughly). AI exposure measures how much of a job's tasks AI chatbots already help with, not whether a job will be replaced.</p>
       </div>
     </div>
   </section>
@@ -174,7 +175,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             crossorigin="anonymous" async></script>
   </section>
 
-  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr (free reuse; KOGL Type 1); Hong Kong: University Grants Committee via DATA.GOV.HK. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr (free reuse; KOGL Type 1); Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
 </div>
 
 <script src="data.js"></script>
@@ -189,7 +190,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     us: { name: "US", long: "the US", page: "../us/", suffix: ", US", n1: true, src: "IPEDS", desc: "IPEDS" },
     ca: { name: "Canada", long: "Canada", page: "../canada/", src: "Statistics Canada", desc: "Statistics Canada" },
     anz: { name: "Aus & NZ", long: "Australia & New Zealand", page: "../anz/", src: "Australian Dept of Education, NZ MoE, TEC", desc: "Australia's Department of Education and TEQSA, New Zealand's Ministry of Education and TEC" },
-    ea: { name: "East Asia", long: "East Asia", page: "../east-asia/", src: "Taiwan MOE, Korea MOE, HK UGC", desc: "Taiwan, South Korea and Hong Kong, from their education ministries and Hong Kong's UGC" },
+    ea: { name: "East Asia", long: "East Asia", page: "../east-asia/", src: "Taiwan MOE, Korea MOE, HK UGC", desc: "mainland China, Taiwan, South Korea, Hong Kong and Macau: graduates from Taiwan's and Korea's education ministries and Hong Kong's UGC, and for mainland China and Macau a field mix estimated from research output" },
+    sa: { name: "S & SE Asia", long: "South & Southeast Asia", page: "../south-asia/", src: "Leiden fields (estimated mix)", desc: "every Leiden-ranked university in South and Southeast Asia, with a field mix estimated from research output" },
+    me: { name: "Middle East", long: "the Middle East", page: "../middle-east/", src: "YÖK (Turkey), Leiden fields", desc: "every Leiden-ranked university in the Middle East: Turkey's graduates by faculty from YÖK, and elsewhere a field mix estimated from research output" },
   };
   const ED = Object.fromEntries(Object.entries(ED_ALL).filter(([k]) => D.counts[k]));
   const ORDER = Object.keys(ED);
@@ -281,6 +284,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     }
   };
   // what lifts a university most under these weights
+  // universities with no open graduate data by field: their field mix, and so AI exposure, hands-on work and the
+  // three field shares, is estimated from their research output (world/scripts/research_proxy.py)
+  const PX = new Set(["low_ai", "hands_on", "stem", "health", "arts"].map(k => KEY[k]).filter(j => j != null));
+  const PXM = ` <span class="pxm" title="AI exposure, hands-on work and field shares estimated from research output">est.</span>`;
   const strongest = (i, n) => state.w.map((x, j) => [x * U[i].z[j], j]).filter(d => d[0] > 0 && !U[i].miss.includes(d[1])).sort((a, b) => b[0] - a[0]).slice(0, n).map(d => M[d[1]].label);
 
   // ---------------------------------------------------------------- render
@@ -305,7 +312,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     document.getElementById("winner").innerHTML = `<div class="kicker">${esc(rankName())}</div><div class="big">${esc(u.name)}</div>
       <div class="where"><span class="ed ${u.ed}">${ED[u.ed].name}</span> ${esc(placeOf(u))} · #1 of ${nf(ord.length)}</div>
       <div class="robust">Stays #1 in <b>${Math.round(rob * 100)}%</b> of nearby recipes. Runner-up: ${esc(U[ord[1]].short)}.</div>`;
-    document.getElementById("top").innerHTML = ord.slice(0, 20).map((i, r) => `<tr${i === findIdx ? ' class="me"' : ""}><td class="n">${r + 1}</td><td><b>${esc(U[i].name)}</b></td><td><span class="ed ${U[i].ed}">${ED[U[i].ed].name}</span> ${esc(U[i].where)}</td><td class="why">${esc(strongest(i, 2).join(", "))}</td></tr>`).join("");
+    document.getElementById("top").innerHTML = ord.slice(0, 20).map((i, r) => `<tr${i === findIdx ? ' class="me"' : ""}><td class="n">${r + 1}</td><td><b>${esc(U[i].name)}</b>${U[i].px ? PXM : ""}</td><td><span class="ed ${U[i].ed}">${ED[U[i].ed].name}</span> ${esc(U[i].where)}</td><td class="why">${esc(strongest(i, 2).join(", "))}</td></tr>`).join("");
     const byEd = ORDER.filter(k => state.eds.has(k)).map(k => `${ord.slice(0, 20).filter(i => U[i].ed === k).length} ${ED[k].name}`).join(", ");
     document.getElementById("topSub").textContent = `Under ${rankName()}, of ${nf(ord.length)} universities in ${poolText()}. The top 20: ${byEd}.`;
     renderFind();
@@ -400,7 +407,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       ctx.fillStyle = C.ink; ctx.font = `700 26px ${SANS}`; ctx.fillText(Math.round(100 * w / t) + "%", X + labW + barW + 12, y);
       ctx.textAlign = "right"; ctx.fillStyle = C.ink2; ctx.font = `400 23px ${SANS}`;
       const missing = u.miss.includes(j);
-      ctx.fillText(missing ? "n/a, counted as average" : `top ${topPct(current.win, j)}% · ${fmtRaw(j, u.raw[j])}`, X + IW, y);
+      ctx.fillText(missing ? "n/a, counted as average" : `top ${topPct(current.win, j)}% · ${fmtRaw(j, u.raw[j])}${u.px && PX.has(j) ? " (est.)" : ""}`, X + IW, y);
       ctx.textAlign = "left";
     });
     // robustness

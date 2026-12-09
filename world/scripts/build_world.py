@@ -101,8 +101,14 @@ def us_rows():
 NEW_EDITIONS = [
     ("ca", "canada", lambda r: f"{r.province_name}, Canada"),
     ("anz", "anz", lambda r: r.where if r.country == "New Zealand" else f"{r.where}, Australia"),
-    ("ea", "east-asia", lambda r: r.country if not isinstance(r.where, str) or not r.where or r.where == r.country else f"{r.where}, {r.country}"),
+    ("ea", "east-asia", lambda r: _place(r)),
+    ("sa", "south-asia", lambda r: _place(r)),
+    ("me", "middle-east", lambda r: _place(r)),
 ]
+
+
+def _place(r):
+    return r.country if not isinstance(r.where, str) or not r.where or r.where == r.country else f"{r.where}, {r.country}"
 
 
 def new_rows():
@@ -117,12 +123,14 @@ def new_rows():
                             country=getattr(r, "country", None) or {"ca": "Canada"}.get(ed, ""),
                             ai=r.ai, physical=r.physical, women=r.women, stem=r.stem, health=r.health, arts_hums=r.arts_hums,
                             fame=r.fame, founded=None if pd.isna(r.founded) else int(r.founded),
-                            ror=(r.ror if isinstance(r.ror, str) else "").rsplit("/", 1)[-1], leiden_p=r.leiden_p, leiden_pp10=r.leiden_pp10))
+                            ror=(r.ror if isinstance(r.ror, str) else "").rsplit("/", 1)[-1], leiden_p=r.leiden_p, leiden_pp10=r.leiden_pp10,
+                            field_source=getattr(r, "field_source", None) if isinstance(getattr(r, "field_source", None), str) else "graduates"))
     return out
 
 
 def main():
     w = pd.DataFrame(uk_rows() + eu_rows() + us_rows() + new_rows())
+    w["field_source"] = w.get("field_source", pd.Series(index=w.index, dtype=object)).fillna("graduates")
     # Leiden for the UK (the EU and US tables carry their own)
     lei = pd.read_csv(TOP / "eu" / "data" / "sources" / "leiden_open_2026_europe.csv", dtype={"ror": str})
     lei = lei[lei.country == "GB"].drop_duplicates("ror").set_index("ror")
@@ -171,7 +179,8 @@ def main():
                          z=[round(float(x), 2) for x in Z[i]], miss=[j for j in range(len(MEASURES)) if miss[i, j]],
                          raw=[num(r.pubs), num(r.top10, 1), num(r.fame), num(r.ai, 3), num(r.physical, 1), num(r.age), num(r.women, 1),
                               num(r.stem, 1), num(r.health, 1), num(r.arts_hums, 1)],
-                         est=[int(bool(r.pubs_est)), int(bool(r.top10_est))]))
+                         est=[int(bool(r.pubs_est)), int(bool(r.top10_est))],
+                         **({"px": 1} if r.field_source == "research proxy" else {})))
     counts = w.ed.value_counts().to_dict()
     blob = dict(built="2026-12-08", n=len(unis), counts=counts, z_cap=Z_CAP,
                 measures=[dict(key=m[0], label=m[4], word=m[5], fmt=m[6]) for m in MEASURES],

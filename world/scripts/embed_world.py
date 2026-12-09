@@ -89,14 +89,15 @@ def name_group(c, labels):
     v = dict(zip(labels, c))
     rules = [
         (v["health"] > 1.5, "Medical and health universities"),
-        (v["stem"] > 1.5, "Technical universities"),
+        (v["stem"] > 1.2, "Technical universities"),
         (v["arts"] > 1.2, "Arts and humanities colleges"),
         (v["research"] > 0.8 and v["profile"] > 0.8, "Famous research universities"),
         (v["age"] < -0.4 and v["research"] > -0.2, "Younger comprehensive universities"),
         (v["ai"] > 0.4 and v["research"] < -0.4, "Desk-based teaching universities"),
         (v["hands_on"] > 0.4 and v["research"] < -0.4, "Hands-on teaching universities"),
     ]
-    return next((name for ok, name in rules if ok), describe_group(c, labels).capitalize())
+    d = describe_group(c, labels)
+    return next((name for ok, name in rules if ok), d[:1].upper() + d[1:])  # not capitalize(): it lowercases "STEM"
 
 
 def main():
