@@ -185,9 +185,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const D = window.WORLD, M = D.measures, K = M.length, U = D.unis;
   // every edition the site has; the page shows those the data contains, in this order
   const ED_ALL = {
-    uk: { name: "UK", long: "the UK", page: "../universities/", suffix: ", UK", n1: true, src: "LEO", desc: "providers with graduate outcomes data" },
-    eu: { name: "EU", long: "the EU", page: "../eu/", n1: true, src: "ETER", desc: "ETER" },
-    us: { name: "US", long: "the US", page: "../us/", suffix: ", US", n1: true, src: "IPEDS", desc: "IPEDS" },
+    uk: { name: "UK", long: "the UK", page: "../universities/", suffix: ", UK", src: "LEO", desc: "providers with graduate outcomes data" },
+    eu: { name: "EU", long: "the EU", page: "../eu/", src: "ETER", desc: "ETER" },
+    us: { name: "US", long: "the US", page: "../us/", suffix: ", US", src: "IPEDS", desc: "IPEDS" },
     ca: { name: "Canada", long: "Canada", page: "../canada/", src: "Statistics Canada", desc: "Statistics Canada" },
     anz: { name: "Aus & NZ", long: "Australia & New Zealand", page: "../anz/", src: "Australian Dept of Education, NZ MoE, TEC", desc: "Australia's Department of Education and TEQSA, New Zealand's Ministry of Education and TEC" },
     ea: { name: "East Asia", long: "East Asia", page: "../east-asia/", src: "Taiwan MOE, Korea MOE, HK UGC", desc: "mainland China, Taiwan, South Korea, Hong Kong and Macau: graduates from Taiwan's and Korea's education ministries and Hong Kong's UGC, and for mainland China and Macau a field mix estimated from research output" },
@@ -332,7 +332,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const u = U[findIdx];
     if (!state.eds.has(u.ed)) { el.innerHTML = `${esc(u.name)} is in the ${ED[u.ed].name} edition, which is switched off.`; return; }
     const r = current.ord.indexOf(findIdx) + 1;
-    const n1 = ED[u.ed].n1 ? `<a href="../universities/number-one.html#e=${u.ed}&u=${encodeURIComponent(u.src)}">What would make it #1 in a real league table? →</a> · ` : "";
+    // every university here is in the world edition of Make it #1, under the id "<edition>:<its id there>"
+    const n1 = `<a href="../universities/number-one.html#e=world&u=${encodeURIComponent(u.ed + ":" + u.src)}">What would make it #1 in a real league table? →</a> · `;
     el.innerHTML = `Your recipe puts <b>${esc(u.name)}</b> at <b>#${nf(r)}</b> of ${nf(current.n)}. ${r > 1 ? `Its best measures here: ${esc(strongest(findIdx, 3).join(", ") || "none of the weighted ones")}. ` : ""}${n1}<a href="${ED[u.ed].page}#p=${encodeURIComponent(u.src)}">See it on the ${ED[u.ed].name} map →</a>`;
   }
 

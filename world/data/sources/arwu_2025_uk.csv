@@ -1,0 +1,62 @@
+rank,name,slug
+4,University of Cambridge,university-of-cambridge
+6,University of Oxford,university-of-oxford
+14,University College London,university-college-london
+26,Imperial College London,imperial-college-london
+37,The University of Edinburgh,the-university-of-edinburgh
+46,The University of Manchester,the-university-of-manchester
+61,King's College London,kings-college-london
+98,University of Bristol,university-of-bristol
+101-150,The University of Warwick,university-of-warwick
+101-150,University of Glasgow,the-university-of-glasgow
+101-150,University of Liverpool,university-of-liverpool
+101-150,University of Nottingham,university-of-nottingham
+151-200,The London School of Economics and Political Science,london-school-of-economics-and-political-science
+151-200,The University of Sheffield,the-university-of-sheffield
+151-200,University of Birmingham,university-of-birmingham
+151-200,University of Exeter,university-of-exeter
+151-200,University of Leeds,university-of-leeds
+151-200,University of Southampton,university-of-southampton
+201-300,Cardiff University,cardiff-university
+201-300,Durham University,durham-university
+201-300,London School of Hygiene & Tropical Medicine,london-school-of-hygiene-tropical-medicine
+201-300,Newcastle University,newcastle-university
+201-300,Queen Mary University of London,queen-mary-university-of-london
+201-300,University of Aberdeen,university-of-aberdeen
+201-300,University of Sussex,university-of-sussex
+201-300,University of York,university-of-york
+301-400,Lancaster University,lancaster-university
+301-400,Queen's University Belfast,queens-university-belfast
+301-400,University of Dundee,the-university-of-dundee
+301-400,University of East Anglia,university-of-east-anglia
+301-400,University of Leicester,university-of-leicester
+301-400,University of St Andrews,university-of-st-andrews
+401-500,The University of Reading,the-university-of-reading
+401-500,University of Bath,university-of-bath
+401-500,University of Essex,university-of-essex
+401-500,University of Kent,university-of-kent
+401-500,University of Surrey,university-of-surrey
+501-600,Bangor University,bangor-university
+601-700,Brunel University London,brunel-university
+601-700,Liverpool John Moores University,liverpool-john-moores-university
+601-700,Manchester Metropolitan University,manchester-metropolitan-university
+701-800,"City St George’s, University of London",st-georges-university-of-london
+701-800,Heriot-Watt University,heriot-watt-university
+701-800,Northumbria University,northumbria-university
+701-800,Swansea University,swansea-university
+701-800,University of Greenwich,university-of-greenwich
+701-800,University of Plymouth,university-of-plymouth
+701-800,University of Stirling,university-of-stirling
+701-800,University of Strathclyde,university-of-strathclyde
+801-900,"Birkbeck, University of London",birkbeck-university-of-london
+801-900,Cranfield University,cranfield-university
+801-900,Loughborough University,loughborough-university
+801-900,Nottingham Trent University,nottingham-trent-university
+801-900,"Royal Holloway, University of London",royal-holloway-university-of-london
+801-900,The Royal Veterinary College,the-royal-veterinary-college
+801-900,Ulster University,university-of-ulster
+801-900,University of Hertfordshire,university-of-hertfordshire
+801-900,University of Hull,university-of-hull
+901-1000,The Open University,the-open-university
+901-1000,University of Central Lancashire,university-of-lancashire
+901-1000,University of Portsmouth,university-of-portsmouth

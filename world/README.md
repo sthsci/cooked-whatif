@@ -56,6 +56,16 @@ Mainland China and most countries in the South & Southeast Asia and Middle East 
 - **Neighbours.** Each card lists the three universities most alike in all ten measures and the most alike in another region; pinning a university draws lines to them, which shows what each map keeps and loses.
 - **Regions.** 38% of each university's 10 nearest neighbours are in another region, against about 82% if region made no difference. Part of that is real, and part is each edition classifying fields slightly differently, or estimating them from research output.
 
+## Make your university #1: world edition
+
+The [Make it #1 page](https://sthsci.github.io/cooked-whatif/universities/number-one.html#e=world) has a world edition over the same 3,304 universities, with the method of the [UK edition](../universities/README.md#make-your-university-1): rebuild each table's recipe, then find the smallest change to it (points of weight moved) that puts a chosen university first, escalating only when it has to. `scripts/number_one.py` loads the UK edition's solver and writes `number-one-data.js`; `scripts/believable.py` writes `believable-data.js`.
+
+- **Tables.** THE World University Rankings 2027 and ARWU 2025, at their world positions, the same editions for every region; a banded position counts as the middle of the band. The UK edition's own THE and ARWU figures are earlier editions, so its universities were matched by name to the THE 2027 and ARWU 2025 lists (`data/sources/the_wur_2027_uk.csv`, `arwu_2025_uk.csv`, with aliases for renamed universities such as UCL and the University of Lancashire): 107 in THE, 57 in ARWU. Leiden publishes no single ranking, so its position is by number of highly cited papers among the universities here.
+- **Measures.** Twelve, z-scored across all 3,304 and capped at 4 standard deviations; a missing value counts as average. Only three are shared by every region and close to what the world tables measure: global profile, research volume and highly cited share. THE and ARWU are rebuilt on all three, Leiden on the last two. Rebuilt recipes follow the real tables at Spearman ρ = 0.87 (THE, 1,495 ranked here), 0.83 (ARWU, 901) and 0.92 (Leiden, 2,374). The other nine are low AI exposure, hands-on work, gender balance, the STEM, arts and humanities, health and business shares, age and youth (business share is missing for the UK). Size and international students are left out, as on World #1.
+- **Peer groups.** Regions, continents (Europe, North America, Asia, and everywhere outside Europe and North America), countries, states, provinces and UK nations, STEM-, arts-, health- or business-led universities, the oldest (before 1800) and the youngest (since 1970, since 2000), universities inside or outside the Leiden Ranking, and a place paired with one of the others: 575 groups of 5 or more. A field picked to suit (level 4) is stored as a rule, a measure and a university, and expanded by the page.
+- **Result.** With the least fudge across the three tables, 2 universities reach #1 by a tweak (Harvard is already first in the rebuilt THE recipe), 253 need a reframe, 2,541 a smaller field, and 508 anything goes. About 4 minutes on 12 cores.
+- **Believability.** The same Bayesian model as the EU and US editions, on eleven measures, 4 chains × 1,000 draws after 2,000 tuning steps; 100 posterior draws are kept, so the file stays under 2 MB. No divergences. The spread not explained by the measures is close to zero and mixes slowly (largest R-hat 1.03, smallest bulk ESS about 150). Table noise: Leiden 0.09, ARWU 0.28, THE 0.75. The shared standing rests on research volume (+0.61 SD) and highly cited share (+0.16); the rest are close to zero. The rebuilt real recipes score 54% (THE) to 63% (ARWU). Honest odds of #1 among all 3,304: Harvard 33%, Tsinghua 7%, Zhejiang 5%, Shanghai Jiao Tong and Stanford 3.5% each.
+
 ## Rebuilding
 
 ```
@@ -66,4 +76,6 @@ python3 -I scripts/research_proxy.py --fit                                      
 python3 -I scripts/research_proxy.py --apply RORS.txt OUT.csv                        # field mix for universities with no graduate data
 python3 -I scripts/build_world.py                                                    # data/world.csv, data.js
 python3 -I scripts/embed_world.py                                                    # atlas.js, atlas-preview.js, data/atlas.csv
+python3 -I scripts/number_one.py                                                     # number-one-data.js, world edition of Make it #1
+python3 -I scripts/believable.py                                                     # believable-data.js (PyMC and Numba, about 6 minutes)
 ```
