@@ -163,6 +163,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <p>Every university in the Leiden Ranking from Turkey, Iran, Israel, Egypt, the Gulf states, Iraq and the Levant. For Turkey, AI exposure comes from each university's bachelor's graduates by faculty, from the Council of Higher Education's yearbook; elsewhere it is estimated from research output.</p>
         <div class="links"><a class="go" href="middle-east/">Open the map</a><a href="middle-east/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
+      <article class="ed">
+        <span class="kick" id="kRes">Beyond universities · organisations</span>
+        <h2>Research powerhouses</h2>
+        <svg id="pvRes" viewBox="0 0 420 220" role="img" aria-label="Preview: universities (grey dots) and national research organisations (diamonds) by research volume and highly cited share"></svg>
+        <p>Not all science happens at universities. The Chinese Academy of Sciences, CNRS, the Max Planck Society, NIH, RIKEN, CSIRO and about 100 more state-level research organisations, set against every university here on research volume and citation impact. They have no graduates, so no AI exposure.</p>
+        <div class="links"><a class="go" href="research/">Open the chart</a><a href="world/atlas.html#m=research">On the atlas</a></div>
+      </article>
     </div>
   </section>
 
@@ -259,6 +266,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <script src="east-asia/preview.js"></script>
 <script src="south-asia/preview.js"></script>
 <script src="middle-east/preview.js"></script>
+<script src="research/preview.js"></script>
 <script>
 (function () {
   "use strict";
@@ -352,6 +360,35 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       preview("#pvME", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
       const tr = ED_ME.pts.filter(p => p[2] === "TR").length;
       document.querySelector("#kME").textContent = `Middle East · ${ED_ME.n} universities, ${tr} in Turkey`;
+    }
+    if (window.ED_RES) {
+      // universities as grey dots, research organisations as diamonds coloured by region
+      const svg = d3.select("#pvRes"); svg.selectAll("*").remove();
+      const W = 420, H = 220, m = { l: 14, r: 14, t: 16, b: 22 };
+      const unis = ED_RES.unis.filter(d => d[0] >= 2), orgs = ED_RES.orgs, all = [...unis, ...orgs];
+      const xs = d3.scaleLinear().domain([2, d3.max(all, d => d[0]) + 0.08]).range([m.l, W - m.r]);
+      const ys = d3.scaleLinear().domain([0, d3.max(all, d => d[1]) * 1.04]).range([H - m.b, m.t]);
+      const rcol = { uk: "--ug", eu: "--pgt", us: "--pgr", ca: "--r-ca", anz: "--r-anz", ea: "--r-ea", sa: "--r-sa", me: "--r-me", other: "--f-com" };
+      svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", css("--ink-3")).text("more papers (log scale) →");
+      svg.append("text").attr("x", m.l + 2).attr("y", m.t - 3).attr("font-size", 10.5).attr("fill", css("--ink-3")).text("↑ share in the world's 10% most cited");
+      unis.forEach(d => svg.append("circle").attr("cx", xs(d[0])).attr("cy", ys(d[1])).attr("r", 1.6).attr("fill", css("--ink-3")).attr("fill-opacity", 0.4));
+      const dia = d3.symbol().type(d3.symbolDiamond).size(40)();
+      orgs.forEach(d => svg.append("path").attr("d", dia).attr("transform", `translate(${xs(d[0])},${ys(d[1])})`)
+        .attr("fill", css(rcol[d[2]] || "--f-com")).attr("stroke", css("--ink")).attr("stroke-width", 0.7));
+      const placed = [{ x0: m.l, x1: m.l + 200, y0: 0, y1: m.t + 2 }];
+      const hit = r => placed.some(q => r.x0 < q.x1 && q.x0 < r.x1 && r.y0 < q.y1 && q.y0 < r.y1);
+      let n = 0;
+      orgs.slice().sort((a, b) => b[0] - a[0]).forEach(d => {
+        if (n >= 5) return;
+        const x = xs(d[0]), y = ys(d[1]), w = d[3].length * 6.6, box = { y0: y - 6, y1: y + 6 };
+        const right = { ...box, x0: x + 5, x1: x + 7 + w }, left = { ...box, x0: x - 7 - w, x1: x - 5 };
+        const side = right.x1 <= W && !hit(right) ? "right" : left.x0 >= 0 && !hit(left) ? "left" : null;
+        if (!side) return;
+        placed.push(side === "right" ? right : left); n++;
+        svg.append("text").attr("x", side === "right" ? x + 6 : x - 6).attr("y", y + 3.5).attr("text-anchor", side === "right" ? "start" : "end")
+          .attr("font-size", 10).attr("font-weight", 650).attr("fill", css("--ink")).attr("paint-order", "stroke").attr("stroke", css("--card")).attr("stroke-width", 2.5).text(d[3]);
+      });
+      document.querySelector("#kRes").textContent = `Beyond universities · ${ED_RES.n} organisations`;
     }
     const col = { UG: "--ug", PGT: "--pgt", MRES: "--mres", PGR: "--pgr" };
     [["#pvImp", window.ED_IMP], ["#pvOx", window.ED_OX, "#kOx", "University of Oxford · {n} programmes"], ["#pvCam", window.ED_CAM, "#kCam", "University of Cambridge · {n} programmes"], ["#pvLon", window.ED_LON]].forEach(([sel, ed, kick, tpl]) => {

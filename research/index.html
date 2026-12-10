@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research powerhouses: universities and national research organisations</title>
+<meta name="description" content="Universities and state-level research organisations (the Chinese Academy of Sciences, CNRS, the Max Planck Society, NIH, RIKEN, CSIRO and about 100 more) on research volume and citation impact, on the same scale. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<script src="../assets/nav.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
+  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .10), 0 1px 3px rgba(0, 0, 0, .06);
+  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
+  --sa: #1295a5; --me: #b8327a; --other: #6b6a64;
+  --d-phys: #2a78d6; --d-life: #1baf7a; --d-health: #d55181; --d-soc: #c99212;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .45); --accent: #3987e5;
+    --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
+    --sa: #2bb0bf; --me: #cf5296; --other: #9a9890;
+    --d-phys: #3987e5; --d-life: #199e70; --d-health: #d96b98; --d-soc: #d6a531;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 14px; } }
+nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+header { padding: 34px 0 4px; max-width: 900px; }
+.kicker { font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--ink-3); }
+h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 6px 0 0; font-weight: 780; }
+.lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
+.credit { font-size: 13px; color: var(--ink-2); margin: 12px 0 0; border-left: 3px solid var(--line); padding: 2px 0 2px 12px; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 6px; }
+section { padding: 34px 0 4px; }
+.sub { color: var(--ink-2); margin: 0 0 14px; max-width: 860px; }
+.notice { margin: 18px 0 0; padding: 12px 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--ink-2); font-size: 14px; background: var(--chip); max-width: 900px; }
+
+.bar { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 22px 0 10px; }
+.ctl { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); }
+.ctl .lab { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.ctl.grow { flex: 1 1 220px; justify-content: flex-end; }
+.seg { display: inline-flex; background: var(--chip); border-radius: 999px; padding: 3px; gap: 2px; }
+.seg button { border: 0; background: transparent; color: var(--ink-2); border-radius: 999px; padding: 6px 13px; font: 600 13.5px var(--font); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+input[type="search"] { font: 13.5px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; width: min(300px, 100%); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-bottom: 8px; font-size: 13px; }
+.legend .lt { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); margin-right: 4px; }
+.legend .gap { width: 14px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 3px 10px 3px 8px; font: 13px var(--font); cursor: pointer; }
+.chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.chip i.dia { border-radius: 1px; transform: rotate(45deg) scale(.85); background: var(--ink-2); }
+.chip small { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.chip[aria-pressed="false"] { opacity: .42; }
+
+.plotwrap { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; touch-action: none; }
+#plot { display: block; width: 100%; user-select: none; -webkit-user-select: none; }
+#plot text { font-family: var(--font); }
+.tools { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
+.tools button { border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 88%, transparent); color: var(--ink-2); border-radius: 999px; padding: 4px 11px; font: 12.5px var(--font); cursor: pointer; }
+.tools button[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-3); font-weight: 600; }
+.hint { font-size: 12.5px; color: var(--ink-3); margin: 8px 2px 0; }
+
+.card { position: absolute; z-index: 5; width: 300px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 12px 14px 11px; font-size: 12.5px; pointer-events: none; }
+.card.pinned { pointer-events: auto; }
+.card.below { position: relative; width: auto; left: auto !important; top: auto !important; margin: 0 8px 8px; box-shadow: none; }
+.card .x { position: absolute; top: 6px; right: 8px; border: 0; background: transparent; color: var(--ink-3); font-size: 18px; cursor: pointer; display: none; line-height: 1; }
+.card.pinned .x { display: block; }
+.card .cn { font-weight: 700; font-size: 15px; line-height: 1.2; padding-right: 16px; }
+.card .cw { color: var(--ink-2); margin: 4px 0 8px; }
+.card .kv { display: grid; grid-template-columns: 1fr auto; gap: 1px 10px; font-variant-numeric: tabular-nums; }
+.card .kv span:nth-child(odd) { color: var(--ink-2); }
+.card .kv span:nth-child(even) { text-align: right; }
+.card .ds { margin-top: 8px; color: var(--ink-2); }
+.card .fn { color: var(--ink-3); font-size: 11.5px; margin-top: 6px; }
+.dbar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin: 8px 0 3px; background: var(--chip); }
+.dkey { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 11.5px; color: var(--ink-3); }
+.dkey i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 4px; }
+.badge { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: 1px; white-space: nowrap; }
+.tbadge { display: inline-block; font-size: 10.5px; font-weight: 650; padding: 0 6px; border-radius: 4px; border: 1px solid var(--line); color: var(--ink-2); vertical-align: 1px; white-space: nowrap; }
+.tbadge.is-org { border-color: var(--ink); color: var(--ink); }
+
+table.rank { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+table.rank th { text-align: left; font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); border-bottom: 1px solid var(--line); padding: 6px 8px; }
+table.rank td { border-bottom: 1px solid var(--grid); padding: 6px 8px; vertical-align: top; }
+table.rank td.n, table.rank th.n { text-align: right; }
+table.rank tr.is-org td { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+table.rank tr.is-org td:nth-child(2) { font-weight: 650; }
+.scroll { overflow-x: auto; }
+.orgs { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+.ocard { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 13px; cursor: pointer; }
+.ocard h3 { margin: 0; font-size: 14.5px; line-height: 1.25; }
+.ocard .m { color: var(--ink-2); margin: 3px 0 0; }
+.ocard .nums { margin-top: 6px; font-variant-numeric: tabular-nums; }
+.ocard .d { color: var(--ink-3); font-size: 12.5px; margin-top: 6px; }
+.method { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4px 36px; }
+.method p { color: var(--ink-2); margin: 0 0 10px; font-size: 14px; }
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+[hidden] { display: none !important; }
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="research"></nav>
+  <header>
+    <span class="kicker">Research</span>
+    <h1>Research powerhouses</h1>
+    <p class="lede">Universities are not the only places where science is done. <b id="nOrg">107</b> state-level research organisations — national academies, research societies, government agencies and national laboratories such as the Chinese Academy of Sciences, CNRS, the Max Planck Society and NIH — set against the <b id="nUni">3,304</b> universities of this site's editions, on research volume and citation impact. The organisations are the diamonds.</p>
+    <p class="credit">Part of a site after the chart <b>“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb</b>, which mapped Chinese universities by fame and AI exposure, and <b>“How cooked is your job?” by @Ananth7e</b>. Built with Claude (Opus 5.5) as a test. The organisations have no graduates, so they have no AI exposure score and are not in the World #1 pool. Not affiliated with or endorsed by either author or by any organisation, university or data provider.</p>
+    <p class="notice" id="notice" hidden>The organisations' research figures have not been fetched yet. Until they are, the chart shows the universities only, and the list below shows the organisations without numbers.</p>
+  </header>
+
+  <div class="bar">
+    <div class="ctl"><span class="lab">Show</span><span class="seg" id="showSeg" role="group" aria-label="Show"></span></div>
+    <div class="ctl grow"><span class="lab">Find</span><input type="search" id="search" list="nameList" placeholder="Any organisation or university" autocomplete="off" aria-label="Find an organisation or university"><datalist id="nameList"></datalist></div>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div class="plotwrap" id="plotwrap">
+    <svg id="plot" role="img" aria-label="Research volume against highly cited share, for universities (dots) and research organisations (diamonds)"></svg>
+    <div class="tools">
+      <button type="button" id="lblBtn" aria-pressed="true">Labels</button>
+      <button type="button" id="resetBtn">Reset zoom</button>
+    </div>
+    <div class="card" id="card" hidden></div>
+  </div>
+  <p class="hint">Across: research volume (papers 2021–2024, log scale). Up: share of papers among the world's 10% most cited. Scroll or pinch to zoom, drag to pan; hover for details, click to pin.</p>
+
+  <section>
+    <h2>The top 50 by research volume</h2>
+    <p class="sub">Universities and research organisations in one list, for what is shown above. Organisations are shaded. Their totals include papers written with universities, so the two overlap: a paper from a CNRS unit at a French university counts for both.</p>
+    <div class="scroll"><table class="rank"><thead><tr><th class="n">#</th><th>Name</th><th>Type</th><th>Where</th><th class="n">Papers</th><th class="n">Top 10%</th></tr></thead><tbody id="top"></tbody></table></div>
+  </section>
+
+  <section>
+    <h2>The organisations</h2>
+    <p class="sub">Each with its research by domain: <span id="dkey"></span>. Click one to find it on the chart.</p>
+    <div class="orgs" id="orgs"></div>
+  </section>
+
+  <section>
+    <h2>How it was made</h2>
+    <div class="method">
+      <div>
+        <p><b>Which organisations.</b> National or intergovernmental bodies whose main work is research, funded mainly by governments: academies of sciences that run institutes (CAS, the Russian Academy of Sciences, Academia Sinica), research societies (Max Planck, Helmholtz, Fraunhofer, Leibniz), government research agencies (NIH, CNRS, INSERM, CSIRO, India's CSIR, ICMR and ICAR), national laboratories (the US Department of Energy laboratories, RIKEN, PSI) and intergovernmental laboratories (CERN, EMBL, the JRC). Funders that do no research of their own (NSF, DFG, the ERC) and private foundations are left out. The list was chosen by hand and is not complete.</p>
+        <p><b>Research volume.</b> Journal articles and reviews published 2021–2024 in OpenAlex, over the organisation and all its institutes, put on the scale of the Leiden Ranking's paper counts: <span id="ratio">0.22</span> Leiden papers per OpenAlex article, the median ratio over <span class="calN">about 300</span> universities that Leiden ranks, counted the same way. <span id="srcNote"></span> Universities show Leiden's own counts where it ranks them, as on the <a href="../world/">World #1 page</a>.</p>
+      </div>
+      <div>
+        <p><b>Highly cited share.</b> OpenAlex marks each paper that is among the 10% most cited of its subfield and year. An organisation's share of such papers is put on the scale of Leiden's PP(top 10%) with a straight line fitted over the same <span class="calN">about 300</span> universities<span id="calR"></span>. The Leiden Ranking does not rank research organisations, so all their figures are estimates. Universities show Leiden's own figures where it ranks them, and an estimate from OpenAlex citedness otherwise.</p>
+        <p><b>Overlap.</b> Most organisations work inside or alongside universities: CNRS and INSERM units are mostly shared with French universities, many Max Planck and Helmholtz institutes sit on campuses, and CAS runs its own universities. Their papers count for both, so organisation and university totals cannot be added up. Organisations of very different shapes are compared here: a single laboratory and a national network of hundreds of institutes.</p>
+        <p><b>Fields.</b> Each organisation's research by OpenAlex field and domain, from the subfields of its papers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Comments</h2>
+    <script src="https://giscus.app/client.js"
+            data-repo="sthsci/cooked-whatif" data-repo-id="R_kgDOWAUxdw"
+            data-category="Announcements" data-category-id="DIC_kwDOWAUxd84DMPyK"
+            data-mapping="specific" data-term="Comments: Research powerhouses" data-strict="0"
+            data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top"
+            data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
+            crossorigin="anonymous" async></script>
+  </section>
+
+  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the AI exposure scoring used elsewhere on this site. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> OpenAlex (CC0); CWTS Leiden Ranking Open Edition 2026 (CC0); Wikidata (CC0); ROR (CC0); the universities' own measures come from the regional editions of this site. Not affiliated with or endorsed by any organisation, university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../world/data.js"></script>
+<script src="orgs.js"></script>
+<script>
+(function () {
+  const W = window.WORLD, ORGS = window.ORGS || [], META = window.ORGS_META || {};
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const nf = d3.format(","), pf = d3.format(".0%");
+  const REG = {
+    uk: ["UK", "the UK"], eu: ["EU", "the EU"], us: ["US", "the US"], ca: ["Canada", "Canada"], anz: ["Aus & NZ", "Australia & New Zealand"],
+    ea: ["East Asia", "East Asia"], sa: ["S & SE Asia", "South & Southeast Asia"], me: ["Middle East", "the Middle East"], other: ["Elsewhere", "elsewhere"],
+  };
+  const TYPES = META.types || { society: "Research society", academy: "Academy of sciences", agency: "Government research agency", lab: "National laboratory", intergov: "Intergovernmental" };
+  const DOM = [["Physical Sciences", "--d-phys"], ["Life Sciences", "--d-life"], ["Health Sciences", "--d-health"], ["Social Sciences", "--d-soc"]];
+  const regName = k => (REG[k] || [k.toUpperCase()])[0];
+  const regColour = k => css("--" + (REG[k] ? k : "other"));
+
+  // ---- items: universities (dots) and organisations (diamonds) -------------------------------
+  const U = W.unis.filter(u => u.raw[0] > 0 && u.raw[1] != null).map(u => ({
+    kind: "uni", id: u.id, name: u.name, short: u.short || u.name, region: u.ed, where: u.where, pubs: u.raw[0], top10: u.raw[1],
+    est: u.est || [0, 0], fame: u.raw[2], founded: u.raw[5] ? 2026 - u.raw[5] : null }));
+  const O = ORGS.map(o => ({ kind: "org", ...o, where: o.country }));
+  const OD = O.filter(o => o.pubs > 0 && o.top10 != null);
+  const ALL = [...U, ...OD];
+  document.getElementById("nOrg").textContent = ORGS.length;
+  document.getElementById("nUni").textContent = nf(W.n);
+  document.getElementById("ratio").textContent = (META.ratio || W.research.ratio).toFixed(3);
+  const CAL = META.calibration;
+  if (CAL) {
+    document.querySelectorAll(".calN").forEach(e => e.textContent = nf(CAL.n));
+    document.getElementById("calR").textContent = ` (correlation ${CAL.r.toFixed(2)})`;
+  }
+  document.getElementById("notice").hidden = OD.length > 0;
+  document.getElementById("srcNote").textContent = META.source === "lineage"
+    ? "Each paper counts once per organisation, however many of its institutes took part."
+    : META.source ? "Totals add up the works of every institute, so a paper shared by two institutes of the same organisation counts twice: read them as upper bounds." : "";
+  const regions = [...new Set([...Object.keys(W.counts), ...O.map(o => o.region)])].sort((a, b) => Object.keys(REG).indexOf(a) - Object.keys(REG).indexOf(b));
+
+  // ---- state ---------------------------------------------------------------------------------
+  const state = { show: "both", hideReg: new Set(), hideType: new Set(), pin: null, labels: true };
+  const shown = d => (state.show === "both" || (state.show === "unis") === (d.kind === "uni")) && !state.hideReg.has(d.region) && (d.kind === "uni" || !state.hideType.has(d.type));
+
+  // ---- chart ---------------------------------------------------------------------------------
+  const svg = d3.select("#plot"), wrap = document.getElementById("plotwrap"), card = document.getElementById("card");
+  let Wd = 900, Ht = 600, x0, y0, x, y, T = d3.zoomIdentity;
+  const M = { l: 58, r: 22, t: 46, b: 46 };
+  const gAx = svg.append("g"), gU = svg.append("g"), gO = svg.append("g"), gRing = svg.append("g"), gLbl = svg.append("g");
+  const diamond = d3.symbol().type(d3.symbolDiamond);
+  function size() {
+    Wd = wrap.clientWidth;
+    Ht = Math.round(Math.max(440, Math.min(760, Wd * (Wd < 640 ? 1.1 : 0.6))));
+    svg.attr("viewBox", `0 0 ${Wd} ${Ht}`).attr("height", Ht);
+    const pubs = ALL.map(d => d.pubs), tops = ALL.map(d => d.top10);
+    x0 = d3.scaleLog().domain([Math.max(20, d3.min(pubs) * 0.8), d3.max(pubs) * 1.4]).range([M.l, Wd - M.r]);
+    y0 = d3.scaleLinear().domain([0, Math.max(20, d3.max(tops) * 1.05)]).range([Ht - M.b, M.t]);
+  }
+  const X = d => x(d.pubs), Y = d => y(d.top10);
+  function axes() {
+    gAx.selectAll("*").remove();
+    const ink3 = css("--ink-3"), grid = css("--grid");
+    const xt = x.ticks(8).filter(t => [1, 2, 5].includes(+String(t)[0]) && String(t).replace(/[125]/, "").replace(/0/g, "") === "");
+    xt.forEach(t => {
+      gAx.append("line").attr("x1", x(t)).attr("x2", x(t)).attr("y1", M.t).attr("y2", Ht - M.b).attr("stroke", grid);
+      gAx.append("text").attr("x", x(t)).attr("y", Ht - M.b + 16).attr("text-anchor", "middle").attr("font-size", 11).attr("fill", ink3).text(d3.format("~s")(t));
+    });
+    y.ticks(6).forEach(t => {
+      gAx.append("line").attr("x1", M.l).attr("x2", Wd - M.r).attr("y1", y(t)).attr("y2", y(t)).attr("stroke", grid);
+      gAx.append("text").attr("x", M.l - 8).attr("y", y(t) + 4).attr("text-anchor", "end").attr("font-size", 11).attr("fill", ink3).text(t + "%");
+    });
+    gAx.append("text").attr("x", Wd - M.r).attr("y", Ht - 10).attr("text-anchor", "end").attr("font-size", 12).attr("fill", css("--ink-2")).text("more papers (2021–2024, log scale) →");
+    gAx.append("text").attr("x", M.l).attr("y", M.t - 16).attr("font-size", 12).attr("fill", css("--ink-2")).text("↑ share of papers in the world's 10% most cited");
+  }
+  function draw() {
+    x = T.rescaleX(x0); y = T.rescaleY(y0);
+    axes();
+    const bg = css("--card"), ink = css("--ink");
+    gU.selectAll("circle").data(U, d => d.id).join("circle")
+      .attr("cx", X).attr("cy", Y).attr("r", T.k > 2 ? 3.4 : 2.6)
+      .attr("fill", d => regColour(d.region)).attr("fill-opacity", d => shown(d) ? (state.show === "orgs" ? 0.1 : 0.55) : 0.05)
+      .attr("stroke", "none");
+    gO.selectAll("path").data(OD, d => d.id).join("path")
+      .attr("d", diamond.size(T.k > 2 ? 170 : 120)).attr("transform", d => `translate(${X(d)},${Y(d)})`)
+      .attr("fill", d => regColour(d.region)).attr("stroke", ink).attr("stroke-width", 1.1)
+      .attr("opacity", d => shown(d) ? 1 : 0.08);
+    gO.selectAll("path").filter(d => shown(d)).raise();
+    rings(); labels(); delaunay = null;
+  }
+  function rings() {
+    gRing.selectAll("*").remove();
+    const p = state.pin; if (!p) return;
+    gRing.append("circle").attr("cx", X(p)).attr("cy", Y(p)).attr("r", p.kind === "org" ? 12 : 8).attr("fill", "none").attr("stroke", css("--ink")).attr("stroke-width", 2);
+  }
+  function labels() {
+    gLbl.selectAll("*").remove();
+    const vis = d => shown(d) && X(d) > M.l && X(d) < Wd - M.r && Y(d) > M.t && Y(d) < Ht - M.b;
+    const must = state.pin ? [state.pin] : [];
+    let cands = [];
+    if (state.labels) {
+      const orgs = OD.filter(vis).sort((a, b) => b.pubs - a.pubs);
+      const unis = U.filter(vis).sort((a, b) => b.pubs - a.pubs).slice(0, Math.round(6 * Math.sqrt(T.k)));
+      cands = [...orgs, ...unis];
+    }
+    cands = [...must, ...cands.filter(d => !must.includes(d))];
+    const placed = [], ink = css("--ink"), ink2 = css("--ink-3"), bg = css("--card");
+    const cap = Math.round(Math.min(90, 34 * Math.sqrt(T.k) * Math.max(0.55, Wd / 1100)));
+    let n = 0;
+    for (const d of cands) {
+      const isMust = must.includes(d); if (!isMust && n >= cap) break;
+      const isOrg = d.kind === "org", fs = isOrg ? 11.5 : 10.5, label = d.short.length > 26 ? d.short.slice(0, 24) + "…" : d.short;
+      const w = label.length * fs * 0.56 + 4, h = fs + 3, px = X(d), py = Y(d), off = isOrg ? 8 : 5;
+      const opts = [[px + off, py - h / 2, "start"], [px - off - w, py - h / 2, "end"], [px - w / 2, py - h - off, "middle"], [px - w / 2, py + off, "middle"]];
+      let ok = null;
+      for (const [bx, by, anchor] of opts) {
+        const b = { x: bx, y: by, w, h };
+        if (b.x < 2 || b.x + w > Wd - 2 || b.y < 2 || b.y + h > Ht - 2) continue;
+        if (!isMust && placed.some(q => b.x < q.x + q.w && b.x + b.w > q.x && b.y < q.y + q.h && b.y + b.h > q.y)) continue;
+        ok = { b, anchor }; break;
+      }
+      if (!ok) continue;
+      placed.push(ok.b); if (!isMust) n++;
+      const tx = ok.anchor === "start" ? ok.b.x : ok.anchor === "end" ? ok.b.x + w : ok.b.x + w / 2;
+      gLbl.append("text").attr("x", tx).attr("y", ok.b.y + h - 3.5).attr("text-anchor", ok.anchor).attr("font-size", fs)
+        .attr("font-weight", isOrg ? 700 : 500).attr("fill", isOrg || isMust ? ink : ink2)
+        .attr("paint-order", "stroke").attr("stroke", bg).attr("stroke-width", 3).attr("stroke-linejoin", "round").style("pointer-events", "none").text(label);
+    }
+  }
+
+  // ---- zoom, hover, pin ----------------------------------------------------------------------
+  let lblT = 0;
+  const zoom = d3.zoom().scaleExtent([1, 30]).on("zoom", e => { T = e.transform; draw(); hideCard(); });
+  svg.call(zoom).on("dblclick.zoom", null);
+  document.getElementById("resetBtn").onclick = () => svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
+  const lblBtn = document.getElementById("lblBtn");
+  lblBtn.onclick = () => { state.labels = !state.labels; lblBtn.setAttribute("aria-pressed", state.labels); labels(); };
+  let delaunay = null, dpts = [], hover = null;
+  function nearest(mx, my) {
+    if (!delaunay) { dpts = ALL.filter(shown); delaunay = d3.Delaunay.from(dpts, X, Y); }
+    if (!dpts.length) return null;
+    // an organisation wins over a university at the same spot
+    const d = dpts[delaunay.find(mx, my)];
+    const org = OD.filter(shown).find(o => Math.hypot(X(o) - mx, Y(o) - my) < 11);
+    if (org) return org;
+    return Math.hypot(X(d) - mx, Y(d) - my) < 14 ? d : null;
+  }
+  const badge = r => `<span class="badge" style="background:${regColour(r)}">${regName(r)}</span>`;
+  function cardHTML(d) {
+    const isOrg = d.kind === "org";
+    const typ = isOrg ? `<span class="tbadge is-org">◆ ${TYPES[d.type]}</span>` : `<span class="tbadge">University</span>`;
+    const kv = [["Research volume", nf(d.pubs) + " papers" + (d.kind === "uni" && d.est[0] ? "*" : "")],
+      ["In the top 10% most cited", d.top10.toFixed(1) + "%" + (isOrg || d.est[1] ? "*" : "")]];
+    if (d.fame) kv.push(["Wikipedia languages", nf(d.fame)]);
+    if (d.founded) kv.push(["Founded", d.founded]);
+    if (isOrg && d.institutes) kv.push(["Institutes in OpenAlex", nf(d.institutes)]);
+    let dom = "";
+    if (isOrg && d.domains) {
+      dom = `<div class="dbar">${DOM.map(([k, c]) => `<i style="width:${100 * (d.domains[k] || 0)}%;background:var(${c})" title="${k} ${pf(d.domains[k] || 0)}"></i>`).join("")}</div>
+        <div class="dkey">${(d.fields || []).slice(0, 3).map(([f, s]) => `<span>${f} ${pf(s)}</span>`).join("")}</div>`;
+    }
+    const note = isOrg ? "* from OpenAlex, on the Leiden Ranking's scale: Leiden does not rank research organisations" : (d.est[0] || d.est[1]) ? "* estimated from OpenAlex: not in the Leiden Ranking" : "";
+    return `<button class="x" type="button" aria-label="Close">×</button><div class="cn">${d.name}</div>
+      <div class="cw">${typ} ${badge(d.region)} ${d.where || ""}</div>
+      <div class="kv">${kv.map(([k, v]) => `<span>${k}</span><span>${v}</span>`).join("")}</div>${dom}
+      ${isOrg && d.desc ? `<div class="ds">${d.desc}</div>` : ""}${note ? `<div class="fn">${note}</div>` : ""}`;
+  }
+  function placeCard(d) {
+    const narrow = Wd < 560 && card.classList.contains("pinned");
+    card.classList.toggle("below", narrow); if (narrow) return;
+    const px = X(d), py = Y(d), cw = card.offsetWidth || 300, ch = card.offsetHeight || 220;
+    let left = px > Wd / 2 ? px - 18 - cw : px + 18;
+    if (left < 8) left = 8; if (left + cw > Wd - 8) left = Wd - 8 - cw;
+    card.style.left = left + "px"; card.style.top = Math.max(8, Math.min(Ht - ch - 8, py - ch / 2)) + "px";
+  }
+  function showCard(d, pinned) {
+    card.classList.toggle("pinned", !!pinned); card.innerHTML = cardHTML(d); card.hidden = false; placeCard(d);
+    const xb = card.querySelector(".x"); if (xb) xb.onclick = () => pin(null);
+  }
+  function hideCard() { if (!card.classList.contains("pinned")) card.hidden = true; hover = null; }
+  function pin(d) {
+    state.pin = d;
+    if (d) showCard(d, true); else { card.classList.remove("pinned", "below"); card.hidden = true; }
+    rings(); labels();
+  }
+  svg.on("pointermove", e => {
+    if (e.buttons) return;
+    const [mx, my] = d3.pointer(e), d = nearest(mx, my);
+    svg.style("cursor", d ? "pointer" : "default");
+    if (state.pin && card.classList.contains("pinned")) return;
+    if (d === hover) return;
+    hover = d; if (d) showCard(d, false); else hideCard();
+  }).on("pointerleave", hideCard)
+    .on("click", e => { const [mx, my] = d3.pointer(e), d = nearest(mx, my); pin(d && d !== state.pin ? d : null); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && state.pin) pin(null); });
+
+  // ---- controls ------------------------------------------------------------------------------
+  const showSeg = document.getElementById("showSeg");
+  [["both", "Both"], ["orgs", "Organisations"], ["unis", "Universities"]].forEach(([k, l]) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = l; b.dataset.k = k;
+    b.onclick = () => { state.show = k; update(); };
+    showSeg.appendChild(b);
+  });
+  function chip(label, n, colour, on, onclick, diamond) {
+    const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed", on);
+    b.innerHTML = `<i class="${diamond ? "dia" : ""}" style="${colour ? `background:${colour}` : ""}"></i>${label} <small>${nf(n)}</small>`;
+    b.onclick = onclick; return b;
+  }
+  function toggle(set, k, all) {
+    return e => {
+      const only = all.every(x => x === k ? !set.has(x) : set.has(x));
+      if (e.shiftKey || e.altKey || e.metaKey) { set.has(k) ? set.delete(k) : set.add(k); }
+      else if (only) set.clear();
+      else { set.clear(); all.forEach(x => { if (x !== k) set.add(x); }); }
+      update();
+    };
+  }
+  function legend() {
+    const box = document.getElementById("legend"); box.innerHTML = "";
+    const lt = t => { const s = document.createElement("span"); s.className = "lt"; s.textContent = t; return s; };
+    box.appendChild(lt("Regions"));
+    regions.forEach(k => box.appendChild(chip(REG[k] ? REG[k][1].replace(/^the /, "").replace(/^elsewhere$/, "Elsewhere") : k, (W.counts[k] || 0) + O.filter(o => o.region === k).length, regColour(k), !state.hideReg.has(k), toggle(state.hideReg, k, regions))));
+    if (state.show !== "unis") {
+      const gap = document.createElement("span"); gap.className = "gap"; box.appendChild(gap);
+      box.appendChild(lt("Organisations"));
+      const tk = Object.keys(TYPES);
+      tk.forEach(k => { const n = O.filter(o => o.type === k).length; if (n) box.appendChild(chip(TYPES[k], n, null, !state.hideType.has(k), toggle(state.hideType, k, tk), true)); });
+    }
+  }
+  function table() {
+    const rows = ALL.filter(shown).sort((a, b) => b.pubs - a.pubs).slice(0, 50);
+    document.getElementById("top").innerHTML = rows.map((d, i) => `<tr class="${d.kind === "org" ? "is-org" : ""}"><td class="n">${i + 1}</td><td>${d.name}</td>
+      <td>${d.kind === "org" ? `<span class="tbadge is-org">◆ ${TYPES[d.type]}</span>` : `<span class="tbadge">University</span>`}</td>
+      <td>${badge(d.region)} ${d.where || ""}</td><td class="n">${nf(d.pubs)}${d.kind === "uni" && d.est[0] ? "*" : ""}</td><td class="n">${d.top10.toFixed(1)}%${d.kind === "org" || d.est[1] ? "*" : ""}</td></tr>`).join("") ||
+      `<tr><td colspan="6" style="color:var(--ink-3)">Nothing to show with these filters.</td></tr>`;
+  }
+  function orgCards() {
+    document.getElementById("dkey").innerHTML = DOM.map(([k, c]) => `<span style="white-space:nowrap"><i style="display:inline-block;width:9px;height:9px;border-radius:2px;background:var(${c});margin:0 4px 0 2px"></i>${k.toLowerCase()}</span>`).join(", ");
+    const box = document.getElementById("orgs");
+    const list = O.slice().sort((a, b) => (b.pubs || 0) - (a.pubs || 0) || a.name.localeCompare(b.name));
+    box.innerHTML = list.map(o => `<div class="ocard" data-id="${o.id}"><h3>${o.name}${o.short && o.short !== o.name ? ` <span style="color:var(--ink-3);font-weight:500">· ${o.short}</span>` : ""}</h3>
+      <div class="m"><span class="tbadge is-org">◆ ${TYPES[o.type]}</span> ${badge(o.region)} ${o.country}${o.founded ? ` · ${o.founded}` : ""}</div>
+      ${o.pubs ? `<div class="nums"><b>${nf(o.pubs)}</b> papers · <b>${o.top10.toFixed(1)}%</b> in the top 10%</div>` : ""}
+      ${o.domains ? `<div class="dbar">${DOM.map(([k, c]) => `<i style="width:${100 * (o.domains[k] || 0)}%;background:var(${c})" title="${k} ${pf(o.domains[k] || 0)}"></i>`).join("")}</div>` : ""}
+      <div class="d">${o.desc}</div></div>`).join("");
+    box.querySelectorAll(".ocard").forEach(el => el.onclick = () => {
+      const o = OD.find(d => d.id === el.dataset.id); if (!o) return;
+      state.hideReg.delete(o.region); state.hideType.delete(o.type); if (state.show === "unis") state.show = "both";
+      update(); wrap.scrollIntoView({ behavior: "smooth", block: "center" }); pin(o);
+    });
+  }
+  const dl = document.getElementById("nameList");
+  [...OD, ...U].forEach(d => dl.appendChild(new Option(d.name)));
+  document.getElementById("search").addEventListener("change", e => {
+    const v = e.target.value.trim().toLowerCase(), d = ALL.find(a => a.name.toLowerCase() === v) || ALL.find(a => a.short.toLowerCase() === v);
+    if (!d) return;
+    state.hideReg.delete(d.region); if (d.kind === "org") state.hideType.delete(d.type);
+    if (state.show !== "both" && (state.show === "unis") !== (d.kind === "uni")) state.show = "both";
+    update(); pin(d);
+  });
+  function update() {
+    showSeg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === state.show));
+    legend(); draw(); table();
+    if (state.pin && !shown(state.pin)) pin(null);
+  }
+
+  size(); orgCards(); update();
+  let rz = 0;
+  addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (Math.abs(wrap.clientWidth - Wd) < 2) return; size(); draw(); }, 150); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => update());
+})();
+</script>
+</body>
+</html>

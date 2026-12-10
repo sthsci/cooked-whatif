@@ -55,6 +55,7 @@ Mainland China and most countries in the South & Southeast Asia and Middle East 
 - **Profile groups.** k-means with k = 7, named from the centroids: famous research universities, younger comprehensive universities, technical universities, medical and health universities, desk-based teaching universities, arts and humanities colleges, and hands-on teaching universities. Silhouette scores are low (about 0.17 for any k from 5 to 10), so these are a convenient partition, not natural clusters.
 - **Neighbours.** Each card lists the three universities most alike in all ten measures and the most alike in another region; pinning a university draws lines to them, which shows what each map keeps and loses.
 - **Regions.** 38% of each university's 10 nearest neighbours are in another region, against about 82% if region made no difference. Part of that is real, and part is each edition classifying fields slightly differently, or estimating them from research output.
+- **Research view.** A fourth view with no folding: research volume across (log scale) and highly cited share up, the first two of the ten measures. It adds the state-level research organisations of the [Research powerhouses](../research/README.md) page as diamonds, read from `../research/orgs.js` on the same scale. They have no graduates, so they appear in this view only. The 22 universities with no research figures are left out of it.
 
 ## Make your university #1: world edition
 

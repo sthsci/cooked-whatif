@@ -4,7 +4,7 @@ Every university in the world pool on one map: PCA, UMAP and t-SNE of the ten me
     python3 -I scripts/build_world.py     # data/world.csv (run first)
     python3 -I scripts/embed_world.py     # data/atlas.csv, atlas.js, atlas-preview.js (home page)
 
-Features (one row per university, 2,017 in all): research volume (log papers), highly cited share, global profile
+Features (one row per university, 3,304 in all): research volume (log papers), highly cited share, global profile
 (log Wikipedia language editions), AI exposure, hands-on work, age (log years), share of women graduates, and the
 STEM, health and arts & humanities shares. Each is z-scored across the pool and capped at +-3; a missing value counts
 as average (0), as on the World #1 page. Women's share is used as it is here (not its distance from 50%), so a
