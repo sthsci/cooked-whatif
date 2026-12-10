@@ -179,10 +179,11 @@ def main():
         feat=[r3(X[:, j]) for j in range(X.shape[1])],
     )
     (ROOT / "atlas.js").write_text("window.ATLAS = " + json.dumps(blob, separators=(",", ":"), ensure_ascii=False) + ";\n")
-    # a light copy for the home page preview: UMAP position and region of every university
+    # a light copy for the home page preview: UMAP position, region and profile group of every university
     Us = scale(U)
     prev = dict(n=n, counts={k: int(v) for k, v in w.ed.value_counts().items()},
-                pts=[[round(float(x), 2), round(float(y), 2), e] for (x, y), e in zip(Us, w.ed)])
+                groups=[dict(name=g["name"], desc=g["desc"], n=g["n"]) for g in groups],
+                pts=[[round(float(x), 2), round(float(y), 2), e, int(gi)] for (x, y), e, gi in zip(Us, w.ed, grp)])
     (ROOT / "atlas-preview.js").write_text("window.ED_ATLAS = " + json.dumps(prev, separators=(",", ":")) + ";\n")
     print(f"{n} universities; PCA var {np.round(pca.explained_variance_ratio_, 3)}")
     print("fidelity", fid)

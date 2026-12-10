@@ -24,6 +24,7 @@
   --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
   --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
   --accent: #2a78d6; --ug: #2a78d6; --pgt: #eb6834; --mres: #b8327a; --pgr: #1baf7a; --f-com: #6b6a64; --r-ca: #c8364b; --r-anz: #7c5cc4; --r-ea: #c99212; --r-sa: #1295a5; --r-me: #b8327a; --f-bus: #eda100; --f-med: #e87ba4; --fam6: #008300;
+  --g0: #2a78d6; --g1: #eb6834; --g2: #1baf7a; --g3: #d55181; --g4: #c99212; --g5: #7c5cc4; --g6: #5e8f2a;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -32,6 +33,7 @@
     --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
     --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
     --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531; --r-sa: #2bb0bf; --r-me: #cf5296; --f-bus: #c98500; --f-med: #d55181; --fam6: #0ca30c;
+    --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
   }
 }
 :root[data-theme="dark"] {
@@ -39,6 +41,7 @@
   --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
   --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
   --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531; --r-sa: #2bb0bf; --r-me: #cf5296; --f-bus: #c98500; --f-med: #d55181; --fam6: #0ca30c;
+  --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -49,6 +52,18 @@ nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; paddin
 nav.top a { text-decoration: none; color: var(--ink-2); }
 nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
 header { padding: 36px 0 10px; max-width: 860px; }
+header.hero { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px 44px; align-items: center; padding-top: 26px; }
+@media (max-width: 900px) { header.hero { grid-template-columns: 1fr; } }
+.hmap { margin: 0; position: relative; }
+.hmap canvas { display: block; width: 100%; touch-action: manipulation; }
+.hmap figcaption { font-size: 12.5px; color: var(--ink-3); margin: 6px 0 0; }
+.gkey { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.gkey a { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-2); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px 3px 8px; }
+.gkey a i { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.gkey a span { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.gkey a:hover, .gkey a:focus-visible, .gkey a.on { color: var(--ink); border-color: var(--ink-3); }
+.htip { position: absolute; z-index: 2; pointer-events: none; background: var(--card); color: var(--ink); border: 1px solid var(--line); box-shadow: var(--shadow); border-radius: 10px; padding: 7px 10px; font-size: 12.5px; line-height: 1.4; max-width: 250px; }
+.htip span { color: var(--ink-3); }
 h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 0; font-weight: 780; }
 .lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
 .editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; padding: 14px 0 8px; }
@@ -90,9 +105,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <body>
 <div class="wrap">
   <nav class="top" id="nav" data-base="" data-current="home"></nav>
-  <header>
-    <h1>High-Dimensional Universities</h1>
-    <p class="lede"><b>How exposed to AI is your degree?</b> Interactive maps of higher education in the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Start with a region, bend a league table, or dive into one university's programmes.</p>
+  <header class="hero">
+    <div>
+      <h1>High-Dimensional Universities</h1>
+      <p class="lede"><b>How exposed to AI is your degree?</b> Interactive maps of higher education in the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Start with a region, bend a league table, or dive into one university's programmes.</p>
+    </div>
+    <figure class="hmap" id="heroMap">
+      <canvas role="img" aria-label="Map of every university on the site, placed by similarity on ten shared measures and coloured by seven profile groups"></canvas>
+      <div class="htip" hidden></div>
+      <figcaption>Each dot is one of <span id="heroN">3,304</span> universities, placed near those it resembles on ten shared measures (UMAP). Colours are the atlas's seven profile groups: hover one, or click to open it in the atlas.</figcaption>
+      <div class="gkey" id="heroKey"></div>
+    </figure>
   </header>
 
   <div class="jump" aria-label="On this page"><a href="#regions">Universities by region</a><a href="#workshop">League-table workshop</a><a href="#programmes">UK programmes by university</a></div>
@@ -298,7 +321,74 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         .attr("font-size", 10).attr("fill", css("--ink-2")).attr("paint-order", "stroke").attr("stroke", css("--card")).attr("stroke-width", 2.5).text(d.label);
     });
   }
+  // the hero: every university on one map, coloured by profile group
+  let heroHi = null, heroW = 0;
+  function hero() {
+    const A = window.ED_ATLAS, box = document.getElementById("heroMap");
+    if (!A || !A.groups || !box) return;
+    const cv = box.querySelector("canvas"), tip = box.querySelector(".htip"), keyBox = document.getElementById("heroKey");
+    const W = heroW = cv.clientWidth || 520, H = Math.round(W * 0.86), dpr = window.devicePixelRatio || 1;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.height = H + "px";
+    const g = cv.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const P = A.pts, pad = 6, fmt = d3.format(",");
+    const [x0, x1] = d3.extent(P, p => p[0]), [y0, y1] = d3.extent(P, p => p[1]);
+    const k = Math.min((W - 2 * pad) / (x1 - x0), (H - 2 * pad) / (y1 - y0)), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    const X = P.map(p => W / 2 + (p[0] - cx) * k), Y = P.map(p => H / 2 - (p[1] - cy) * k);
+    const col = A.groups.map((_, i) => css("--g" + i)), halo = css("--bg"), ink = css("--ink");
+    const short = A.groups.map(gr => gr.name.replace(/ (universities|colleges)$/, "").replace(" and ", " & "));
+    const r = W < 480 ? 2 : 2.7, font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
+    const order = d3.range(P.length).sort((a, b) => A.groups[P[b][3]].n - A.groups[P[a][3]].n);  // big groups first
+    // where each group's name goes: the member nearest the group's median position
+    const anchor = A.groups.map((_, gi) => {
+      const ids = order.filter(i => P[i][3] === gi), mx = d3.median(ids, i => X[i]), my = d3.median(ids, i => Y[i]);
+      return ids[d3.minIndex(ids, i => (X[i] - mx) ** 2 + (Y[i] - my) ** 2)];
+    });
+    function paint(hi) {
+      g.clearRect(0, 0, W, H);
+      const dot = i => { g.fillStyle = col[P[i][3]]; g.beginPath(); g.arc(X[i], Y[i], r, 0, 2 * Math.PI); g.fill(); };
+      g.globalAlpha = hi == null ? 0.78 : 0.12;
+      order.forEach(i => { if (hi == null || P[i][3] !== hi) dot(i); });
+      if (hi != null) { g.globalAlpha = 0.95; order.forEach(i => { if (P[i][3] === hi) dot(i); }); }
+      g.globalAlpha = 1; g.font = font; g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
+      const placed = [];
+      A.groups.forEach((_, gi) => {
+        if (hi != null && gi !== hi) return;
+        const t = short[gi], w = g.measureText(t).width + 6, x = Math.max(pad + w / 2, Math.min(W - pad - w / 2, X[anchor[gi]]));
+        const y = [0, 15, -15, 30, -30].map(d => Y[anchor[gi]] + d).find(y => y > 8 && y < H - 8 && !placed.some(b => Math.abs(b.x - x) < (b.w + w) / 2 && Math.abs(b.y - y) < 14));
+        if (y === undefined) return;
+        placed.push({ x, y, w });
+        g.lineWidth = 3.5; g.strokeStyle = halo; g.strokeText(t, x, y); g.fillStyle = ink; g.fillText(t, x, y);
+      });
+    }
+    const keyLinks = () => keyBox.querySelectorAll("a");
+    const focusGroup = hi => { if (hi === heroHi) return; heroHi = hi; paint(hi); keyLinks().forEach(a => a.classList.toggle("on", +a.dataset.g === hi)); };
+    keyBox.innerHTML = A.groups.map((gr, i) => `<a href="world/atlas.html#c=group&amp;g=${i}" data-g="${i}" title="${gr.desc}"><i style="background:${col[i]}"></i>${short[i]} <span>${fmt(gr.n)}</span></a>`).join("");
+    keyLinks().forEach(a => {
+      a.addEventListener("mouseenter", () => focusGroup(+a.dataset.g)); a.addEventListener("focus", () => focusGroup(+a.dataset.g));
+      a.addEventListener("mouseleave", () => focusGroup(null)); a.addEventListener("blur", () => focusGroup(null));
+    });
+    const del = d3.Delaunay.from(order, i => X[i], i => Y[i]);
+    cv.onmousemove = ev => {
+      const b = cv.getBoundingClientRect(), mx = ev.clientX - b.left, my = ev.clientY - b.top, i = order[del.find(mx, my)];
+      const hi = (X[i] - mx) ** 2 + (Y[i] - my) ** 2 < 14 * 14 ? P[i][3] : null;
+      focusGroup(hi); cv.style.cursor = hi == null ? "default" : "pointer";
+      if (hi == null) { tip.hidden = true; return; }
+      const gr = A.groups[hi];
+      tip.innerHTML = `<b>${gr.name}</b><br>${fmt(gr.n)} universities: ${gr.desc}<br><span>Click to see them in the atlas</span>`;
+      tip.hidden = false;
+      const tw = tip.offsetWidth, th = tip.offsetHeight;
+      tip.style.left = Math.max(0, Math.min(W - tw, mx + 14 + tw > W ? mx - tw - 14 : mx + 14)) + "px";
+      tip.style.top = Math.max(0, Math.min(H - th, my - th - 10 < 0 ? my + 16 : my - th - 10)) + "px";
+    };
+    cv.onmouseleave = () => { focusGroup(null); tip.hidden = true; };
+    cv.onclick = () => { location.href = heroHi == null ? "world/atlas.html#c=group" : `world/atlas.html#c=group&g=${heroHi}`; };
+    document.getElementById("heroN").textContent = fmt(A.n);
+    heroHi = undefined; focusGroup(null);
+  }
+  window.addEventListener("resize", () => { const c = document.querySelector("#heroMap canvas"); if (c && c.clientWidth !== heroW) hero(); });
+
   function draw() {
+    hero();
     if (window.UNIS) {
       const pts = UNIS.universities.filter(u => u.dims.fame > 0).map(u => ({ x: u.dims.ai, y: u.dims.fame, label: u.short, colour: u.dims.russell === "Russell Group" ? css("--ug") : css("--f-com") }));
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4).concat(pts.slice().sort((a, b) => a.x - b.x).slice(0, 1));

@@ -9,6 +9,7 @@
 :root {
   --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882; --line: #c9c7c1; --chip: #f0efec; --card: #ffffff;
   --l0: #1baf7a; --l1: #2a78d6; --l2: #eb6834; --l3: #b8327a;
+  --g0: #2a78d6; --g1: #eb6834; --g2: #1baf7a; --g3: #d55181; --g4: #c99212; --g5: #7c5cc4; --g6: #5e8f2a;
   --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212; --sa: #1295a5; --me: #b8327a;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "PingFang SC", sans-serif;
 }
@@ -64,7 +65,7 @@ canvas { display: block; }
   const nf = n => n.toLocaleString("en");
   const url = `<b>sthsci.github.io/cooked-whatif</b>`;
   const regionChips = () => `<div class="chips">${REG.map(([k, l]) => `<span><i style="background:var(--${k})"></i>${l} ${nf(ED_ATLAS.counts[k])}</span>`).join("")}</div>`;
-  function scatter(w, h) {  // the atlas preview: every university, coloured by region
+  function scatter(w, h, byGroup) {  // the atlas preview: every university, coloured by region or by profile group (named on the map)
     const cv = document.createElement("canvas"), dpr = 1;
     cv.width = w * dpr; cv.height = h * dpr; cv.style.width = w + "px"; cv.style.height = h + "px";
     const g = cv.getContext("2d"), P = ED_ATLAS.pts;
@@ -72,13 +73,30 @@ canvas { display: block; }
     const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), pad = 10;
     const sx = (w - 2 * pad) / (x1 - x0), sy = (h - 2 * pad) / (y1 - y0), s = Math.min(sx, sy);
     const ox = (w - s * (x1 - x0)) / 2, oy = (h - s * (y1 - y0)) / 2;
-    // draw the biggest regions first so the small ones stay visible
-    const order = P.map((p, i) => i).sort((a, b) => ED_ATLAS.counts[P[b][2]] - ED_ATLAS.counts[P[a][2]]);
+    // draw the biggest regions (or groups) first so the small ones stay visible
+    const size = p => byGroup ? ED_ATLAS.groups[p[3]].n : ED_ATLAS.counts[p[2]];
+    const order = P.map((p, i) => i).sort((a, b) => size(P[b]) - size(P[a]));
+    const X = p => ox + (p[0] - x0) * s, Y = p => h - (oy + (p[1] - y0) * s);
     order.forEach(i => {
       const p = P[i];
-      g.beginPath(); g.arc(ox + (p[0] - x0) * s, h - (oy + (p[1] - y0) * s), 3.4, 0, 2 * Math.PI);
-      g.fillStyle = css("--" + p[2]); g.globalAlpha = 0.72; g.fill();
+      g.beginPath(); g.arc(X(p), Y(p), 3.4, 0, 2 * Math.PI);
+      g.fillStyle = css(byGroup ? "--g" + p[3] : "--" + p[2]); g.globalAlpha = 0.72; g.fill();
     });
+    g.globalAlpha = 1;
+    if (byGroup) {  // each group's name at the member nearest its median position
+      g.font = `650 15px ${css("--font")}`; g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
+      const med = a => { const b = a.slice().sort((u, v) => u - v); return b[b.length >> 1]; }, placed = [];
+      ED_ATLAS.groups.forEach((gr, gi) => {
+        const m = P.filter(p => p[3] === gi), mx = med(m.map(X)), my = med(m.map(Y));
+        const a = m.reduce((best, p) => (X(p) - mx) ** 2 + (Y(p) - my) ** 2 < (X(best) - mx) ** 2 + (Y(best) - my) ** 2 ? p : best);
+        const t = gr.name.replace(/ (universities|colleges)$/, "").replace(" and ", " & "), tw = g.measureText(t).width + 8;
+        const x = Math.max(tw / 2 + 4, Math.min(w - tw / 2 - 4, X(a)));
+        const y = [0, 18, -18, 36, -36].map(d => Y(a) + d).find(y => !placed.some(b => Math.abs(b.x - x) < (b.w + tw) / 2 && Math.abs(b.y - y) < 17));
+        if (y === undefined) return;
+        placed.push({ x, y, w: tw });
+        g.lineWidth = 4.5; g.strokeStyle = css("--bg"); g.strokeText(t, x, y); g.fillStyle = css("--ink"); g.fillText(t, x, y);
+      });
+    }
     return cv;
   }
 
@@ -131,7 +149,7 @@ canvas { display: block; }
       </div>
       <div class="right" id="sc"></div>
       <div class="foot"><span>${url}</span><span>Built with Claude (Opus 5.5) as a test</span></div>`;
-    document.getElementById("sc").appendChild(scatter(576, 500));
+    document.getElementById("sc").appendChild(scatter(576, 500, true));
   }
   document.body.dataset.ready = "1";
 })();
