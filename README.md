@@ -36,7 +36,8 @@ The UK universities page also sets every university's league-table position (Com
 ```
 index.html          home page, with a live preview of each edition
 assets/             shared by every page: figure style panel and export (figure.js),
-                    navigation (nav.js), shared CSS (site.css), engravings (art.js)
+                    navigation (nav.js), shared CSS (site.css), engravings (art.js),
+                    link-preview images (og/: drawn by cards.html, rendered by scripts/og_cards.py)
 universities/       UK universities edition: page, data.js, data and build scripts
 eu/                 EU universities edition: page, data.js, preview.js, EU data for the Make it #1 page,
                     ETER and ranking data, build scripts

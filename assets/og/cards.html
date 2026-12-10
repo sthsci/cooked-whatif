@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Link-preview cards</title>
+<!-- The 1200×630 link-preview images (Open Graph) in this folder, one per card: cards.html?card=home, number-one, world
+     or atlas. Rendered with headless Chrome by ../../scripts/og_cards.py. Not linked from the site. -->
+<style>
+:root {
+  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882; --line: #c9c7c1; --chip: #f0efec; --card: #ffffff;
+  --l0: #1baf7a; --l1: #2a78d6; --l2: #eb6834; --l3: #b8327a;
+  --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212; --sa: #1295a5; --me: #b8327a;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--bg); color: var(--ink); font-family: var(--font); }
+.card { position: relative; width: 1200px; height: 630px; padding: 54px 60px 0; display: grid; grid-template-columns: 520px 1fr; gap: 44px; }
+.card::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 10px; background: linear-gradient(90deg, var(--uk) 0 12.5%, var(--eu) 0 25%, var(--us) 0 37.5%, var(--ca) 0 50%, var(--anz) 0 62.5%, var(--ea) 0 75%, var(--sa) 0 87.5%, var(--me) 0); }
+.kicker { font-size: 17px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); font-weight: 600; }
+h1 { font-size: 66px; line-height: 1.02; letter-spacing: -.03em; margin: 14px 0 0; font-weight: 800; }
+.lede { font-size: 26px; line-height: 1.32; color: var(--ink-2); margin: 22px 0 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.chips span { font-size: 18px; font-weight: 600; background: var(--chip); border-radius: 999px; padding: 6px 14px; color: var(--ink-2); }
+.chips span i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 7px; vertical-align: 1px; }
+.foot { position: absolute; left: 60px; right: 60px; bottom: 26px; display: flex; justify-content: space-between; gap: 30px; font-size: 16px; color: var(--ink-3); }
+.foot b { color: var(--ink-2); font-weight: 650; }
+.foot span, .nw { white-space: nowrap; }
+.credit { font-size: 18px; line-height: 1.4; color: var(--ink-2); margin: 22px 0 0; }
+.right { position: relative; }
+
+/* Make it #1: one press release per fudge level */
+.rels { display: flex; flex-direction: column; gap: 14px; }
+.rel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 13px 18px 14px; box-shadow: 0 6px 18px rgba(0, 0, 0, .06); border-left: 7px solid var(--c); }
+.rel .top { display: flex; align-items: center; gap: 12px; white-space: nowrap; font-size: 14px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .07em; font-weight: 650; }
+.rel .top b { color: var(--c); }
+.meter { display: flex; gap: 3px; margin-left: auto; }
+.meter i { width: 26px; height: 8px; border-radius: 2px; background: var(--chip); }
+.meter i.on { background: var(--c); }
+.rel .hd { font-size: 23px; line-height: 1.2; font-weight: 750; letter-spacing: -.01em; margin-top: 6px; }
+
+/* World #1: the weights */
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; box-shadow: 0 6px 18px rgba(0, 0, 0, .06); }
+.panel h3 { margin: 0 0 10px; font-size: 16px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+.w { display: grid; grid-template-columns: 250px 1fr 52px; align-items: center; gap: 12px; font-size: 19px; color: var(--ink-2); height: 35px; }
+.w .bar { height: 8px; background: var(--chip); border-radius: 4px; position: relative; }
+.w .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: var(--ink); }
+.w .bar i::after { content: ""; position: absolute; right: -9px; top: -6px; width: 18px; height: 18px; border-radius: 50%; background: var(--card); border: 3px solid var(--ink); box-sizing: border-box; }
+.w .v { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); font-weight: 650; }
+.winner { margin-top: 12px; display: flex; align-items: center; gap: 16px; border-top: 1px solid var(--line); padding-top: 14px; font-size: 22px; font-weight: 700; }
+.winner span { font-size: 40px; font-weight: 800; }
+
+canvas { display: block; }
+</style>
+</head>
+<body>
+<div class="card" id="card"></div>
+<script src="../../world/atlas-preview.js"></script>
+<script>
+(function () {
+  "use strict";
+  const card = new URLSearchParams(location.search).get("card") || "home";
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const REG = [["uk", "UK"], ["eu", "EU"], ["us", "US"], ["ca", "Canada"], ["anz", "Aus & NZ"], ["ea", "East Asia"], ["sa", "S & SE Asia"], ["me", "Middle East"]];
+  const nf = n => n.toLocaleString("en");
+  const url = `<b>sthsci.github.io/cooked-whatif</b>`;
+  const regionChips = () => `<div class="chips">${REG.map(([k, l]) => `<span><i style="background:var(--${k})"></i>${l} ${nf(ED_ATLAS.counts[k])}</span>`).join("")}</div>`;
+  function scatter(w, h) {  // the atlas preview: every university, coloured by region
+    const cv = document.createElement("canvas"), dpr = 1;
+    cv.width = w * dpr; cv.height = h * dpr; cv.style.width = w + "px"; cv.style.height = h + "px";
+    const g = cv.getContext("2d"), P = ED_ATLAS.pts;
+    const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+    const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), pad = 10;
+    const sx = (w - 2 * pad) / (x1 - x0), sy = (h - 2 * pad) / (y1 - y0), s = Math.min(sx, sy);
+    const ox = (w - s * (x1 - x0)) / 2, oy = (h - s * (y1 - y0)) / 2;
+    // draw the biggest regions first so the small ones stay visible
+    const order = P.map((p, i) => i).sort((a, b) => ED_ATLAS.counts[P[b][2]] - ED_ATLAS.counts[P[a][2]]);
+    order.forEach(i => {
+      const p = P[i];
+      g.beginPath(); g.arc(ox + (p[0] - x0) * s, h - (oy + (p[1] - y0) * s), 3.4, 0, 2 * Math.PI);
+      g.fillStyle = css("--" + p[2]); g.globalAlpha = 0.72; g.fill();
+    });
+    return cv;
+  }
+
+  const C = document.getElementById("card");
+  if (card === "number-one") {
+    // real results from the World edition (world/number-one-data.js): least fudge for each
+    const rels = [
+      [0, "Tweak", "0 points moved", "Harvard University is the world's #1 university"],
+      [1, "Reframe", "8 points moved", "University of Oxford is the world's #1 university"],
+      [2, "Redraw the field", "33 points moved", "University of Toronto is #1 in North America"],
+      [3, "Anything goes", "100 points moved", "Arts University Bournemouth is #1 among universities it beats on arts & humanities share"],
+    ];
+    C.innerHTML = `<div class="left">
+        <div class="kicker">League-table workshop</div>
+        <h1>Make your university #1</h1>
+        <p class="lede">The smallest change to a real league table's recipe that puts any of ${nf(ED_ATLAS.n)} universities on top, and how believable the result is.</p>
+        <div class="chips"><span>THE 2027</span><span>ARWU 2025</span><span>Leiden 2026</span><span>Six UK tables</span></div>
+      </div>
+      <div class="right"><div class="rels">${rels.map(([k, l, m, h]) => `<div class="rel" style="--c:var(--l${k})">
+        <div class="top"><b>${k + 1} · ${l}</b><span>${m}</span><span class="meter">${[0, 1, 2, 3].map(j => `<i class="${j === k ? "on" : ""}"></i>`).join("")}</span></div>
+        <div class="hd">${h}</div></div>`).join("")}</div></div>
+      <div class="foot"><span>${url} · press releases, not a ranking</span><span>Built with Claude (Opus 5.5) as a test</span></div>`;
+  } else if (card === "world") {
+    const W = [["Research volume", 30], ["Highly cited papers", 25], ["Global profile", 0], ["Low AI exposure", 15], ["Hands-on work", 0], ["Age", 10], ["Gender balance", 10], ["STEM share", 10], ["Health share", 0], ["Arts & humanities share", 0]];
+    C.innerHTML = `<div class="left">
+        <div class="kicker">Design your own ranking</div>
+        <h1>Design the world's #1 university</h1>
+        <p class="lede">Set your own weights on ten measures shared by ${nf(ED_ATLAS.n)} universities in eight regions, and see who comes top.</p>
+        ${regionChips()}
+      </div>
+      <div class="right"><div class="panel"><h3>Your weights</h3>${W.map(([l, v]) => `<div class="w"><span>${l}</span><span class="bar"><i style="width:${v * 2.5}%"></i></span><span class="v">${v}%</span></div>`).join("")}
+        <div class="winner"><span>#1</span>is whoever your recipe says</div></div></div>
+      <div class="foot"><span>${url}</span><span>After 你的大学要凉了吗？ by @lesliedqbb · built with Claude (Opus 5.5) as a test</span></div>`;
+  } else if (card === "atlas") {
+    C.innerHTML = `<div class="left">
+        <div class="kicker">The atlas</div>
+        <h1>Every university on one map</h1>
+        <p class="lede">${nf(ED_ATLAS.n)} universities from eight regions, placed by ten shared measures: research, profile, AI exposure, subject mix and more.</p>
+        ${regionChips()}
+      </div>
+      <div class="right" id="sc"></div>
+      <div class="foot"><span>${url}</span><span>After 你的大学要凉了吗？ by @lesliedqbb · built with Claude (Opus 5.5) as a test</span></div>`;
+    document.getElementById("sc").appendChild(scatter(576, 500));
+  } else {
+    C.innerHTML = `<div class="left">
+        <div class="kicker">AI exposure of degrees and universities</div>
+        <h1>How exposed to AI is your degree?</h1>
+        <p class="lede">Interactive maps of ${nf(ED_ATLAS.n)} universities in eight regions, and of the programmes at Imperial, Oxford, Cambridge and London.</p>
+        <div class="chips"><span>Make it #1</span><span>World #1</span><span>The atlas</span></div>
+        <p class="credit">Recreations of <span class="nw">“How cooked is your job?”</span> by @Ananth7e and <span class="nw">“你的大学要凉了吗？”</span> by @lesliedqbb.</p>
+      </div>
+      <div class="right" id="sc"></div>
+      <div class="foot"><span>${url}</span><span>Built with Claude (Opus 5.5) as a test</span></div>`;
+    document.getElementById("sc").appendChild(scatter(576, 500));
+  }
+  document.body.dataset.ready = "1";
+})();
+</script>
+</body>
+</html>
