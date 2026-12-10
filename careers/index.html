@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Career paths: where life-science PhDs go (pilot)</title>
+<meta name="description" content="A pilot map of academic careers: researchers whose first life-science paper came out 1999–2008, traced through OpenAlex from PhD to postdoc to running their own lab, by region and for eight universities. Built with Claude as a test.">
+<script src="../assets/nav.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
+  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .10), 0 1px 3px rgba(0, 0, 0, .06);
+  --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
+  --sa: #1295a5; --me: #b8327a; --other: #6b6a64; --outcome: #d9d7d1;
+  --div-neg: #2a78d6; --div-mid: #efefef; --div-pos: #d23f3f;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
+    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
+    --shadow: 0 10px 30px rgba(0, 0, 0, .45);
+    --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
+    --sa: #2bb0bf; --me: #cf5296; --other: #9a9890; --outcome: #44433f;
+    --div-neg: #3987e5; --div-mid: #383838; --div-pos: #e0605a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
+a { color: inherit; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .wrap { padding: 0 14px; } }
+nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; }
+nav.top a { text-decoration: none; color: var(--ink-2); }
+nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
+header { padding: 34px 0 4px; max-width: 900px; }
+.kicker { font-size: 11px; text-transform: uppercase; letter-spacing: .09em; color: var(--ink-3); }
+h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 6px 0 0; font-weight: 780; }
+.lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
+.credit { font-size: 13px; color: var(--ink-2); margin: 12px 0 0; border-left: 3px solid var(--line); padding: 2px 0 2px 12px; }
+.notice { margin: 18px 0 0; padding: 12px 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--ink-2); font-size: 14px; background: var(--chip); max-width: 900px; }
+h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 6px; }
+h3 { font-size: 15px; margin: 18px 0 6px; }
+section { padding: 34px 0 4px; }
+.sub { color: var(--ink-2); margin: 0 0 14px; max-width: 860px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 22px 0 0; }
+@media (max-width: 640px) { .tile .v { font-size: 22px; } }
+.tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px 10px; }
+.tile .v { font-size: 26px; font-weight: 720; letter-spacing: -.01em; line-height: 1.1; }
+.tile .k { font-size: 12.5px; color: var(--ink-2); margin-top: 3px; }
+.tile .f { font-size: 11.5px; color: var(--ink-3); margin-top: 2px; }
+.plotwrap { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 6px 0; }
+.plotwrap svg { display: block; width: 100%; height: auto; }
+svg text { font-family: var(--font); fill: var(--ink-2); font-size: 12px; }
+svg .colh { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; fill: var(--ink-3); }
+svg .nlab { fill: var(--ink); font-size: 12.5px; }
+svg .nlab tspan.c { fill: var(--ink-3); }
+svg .axis line, svg .axis path { stroke: var(--line); }
+svg .axis text { fill: var(--ink-3); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+svg .gridl line { stroke: var(--grid); }
+.tip { position: absolute; z-index: 5; pointer-events: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); padding: 8px 11px; font-size: 12.5px; max-width: 280px; line-height: 1.4; }
+.tip b { font-weight: 650; }
+.tip .m { color: var(--ink-3); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 0 0 10px; font-size: 12.5px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.legend i.ln { height: 2px; width: 16px; border-radius: 1px; vertical-align: 3px; }
+.legend .grad { display: inline-block; width: 160px; height: 10px; border-radius: 3px; vertical-align: -1px; margin: 0 6px; }
+.hint { font-size: 12.5px; color: var(--ink-3); margin: 8px 2px 0; }
+.seg { display: inline-flex; flex-wrap: wrap; background: var(--chip); border-radius: 999px; padding: 3px; gap: 2px; }
+.seg button { border: 0; background: transparent; color: var(--ink-2); border-radius: 999px; padding: 6px 13px; font: 600 13.5px var(--font); cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.fpanel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px 14px; margin-top: 12px; }
+.fpanel .tiles { margin-top: 4px; }
+.fpanel .tile { border-color: var(--grid); background: var(--bg); }
+.sbar { display: flex; gap: 2px; height: 30px; margin: 6px 0 6px; }
+.sbar div { border-radius: 4px; min-width: 2px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 650; color: #fff; white-space: nowrap; overflow: hidden; }
+.sbar div.lt { color: var(--ink); }
+.skey { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.skey i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
+.named { font-size: 13px; color: var(--ink-2); margin: 6px 0 0; }
+table.t { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+table.t th { text-align: left; font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); border-bottom: 1px solid var(--line); padding: 6px 8px; vertical-align: bottom; }
+table.t td { border-bottom: 1px solid var(--grid); padding: 6px 8px; vertical-align: top; }
+table.t td.n, table.t th.n { text-align: right; }
+table.t td .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; }
+.scroll { overflow-x: auto; }
+.method { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4px 36px; }
+.method p, .method li { color: var(--ink-2); margin: 0 0 10px; font-size: 14px; }
+.method ul { padding-left: 18px; margin: 0 0 10px; }
+.callout { font-size: 15px; color: var(--ink-2); max-width: 860px; margin: 14px 0 0; }
+.callout b { color: var(--ink); }
+footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+[hidden] { display: none !important; }
+</style>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="careers"></nav>
+  <header>
+    <span class="kicker">Careers · pilot</span>
+    <h1>Where life-science PhDs go</h1>
+    <p class="lede">Which university do PhD students move to for a postdoc, and where do the ones who get a lab of their own end up? A pilot answer from publications alone: <b class="nGlobal">…</b> researchers whose first life-science paper came out between <span class="y0">1999</span> and <span class="y1">2008</span>, followed through OpenAlex to <span class="now">2026</span>.</p>
+    <p class="credit">Part of a site after the chart <b>“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb</b> and <b>“How cooked is your job?” by @Ananth7e</b>. Built with Claude (Opus 5.5) as a test. Not affiliated with or endorsed by either author or by any university or data provider.</p>
+    <p class="notice"><b>A pilot.</b> Nobody's job title is read here: the PhD, postdoc and PI stages are guessed from where people published and where their name sits in the author list. The guesses are checked against the job titles that some of the same people list in ORCID, under <a href="#check">How good are the guesses</a>. Everything is shown as counts over groups; no individual is identified.</p>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section>
+    <h2>From PhD to postdoc to a lab of their own</h2>
+    <p class="sub">Each band is a group of people, from the region of their PhD institution, to the region of their postdoc, to the region where they first ran a group, if they did. People are counted once, whatever they did in between. Hover a band or a block for numbers.</p>
+    <div class="plotwrap" id="skWrap"><svg id="sankey" role="img" aria-label="Flows of researchers from PhD region to postdoc region to PI region"></svg><div class="tip" id="skTip" hidden></div></div>
+    <p class="hint">Outlined blocks are outcomes, not places. “Stopped publishing” means no journal paper since <span class="activeFrom">2022</span> and no PI stage: industry, teaching, other careers, or out of reach of OpenAlex. “No postdoc seen” means no papers between the end of the PhD and the first papers as a PI, or none in the six years after the PhD. Regions follow the site's editions; Elsewhere includes Switzerland, Norway, Latin America and Africa.</p>
+    <div class="scroll"><table class="t" id="regTable"></table></div>
+  </section>
+
+  <section>
+    <h2>Does the PhD region still matter after a postdoc abroad?</h2>
+    <p class="sub">Rows are where people did their PhD, columns where they became PIs. Each cell shows the number of people. Its colour compares that number with what it would be if the PI region did not depend on the PhD region at all (each row spread like the column totals).</p>
+    <div class="legend" id="oeKey"></div>
+    <div class="plotwrap" id="oeWrap"><svg id="oe" role="img" aria-label="PhD region against PI region, observed counts coloured by ratio to chance"></svg><div class="tip" id="oeTip" hidden></div></div>
+    <p class="callout" id="home"></p>
+  </section>
+
+  <section>
+    <h2>How long to a lab of one's own</h2>
+    <p class="sub">The share of each group with first papers as PIs, by years since their first paper. Leaving science counts against it, so a line flattens where people stop publishing. Regions with fewer than 40 people in the sample are left out.</p>
+    <div class="legend" id="cifKey"></div>
+    <div class="plotwrap" id="cifWrap"><svg id="cif" role="img" aria-label="Cumulative share who became PIs by years since first paper, by PhD region"></svg><div class="tip" id="cifTip" hidden></div></div>
+  </section>
+
+  <section>
+    <h2>Eight universities</h2>
+    <p class="sub">For one university per region, everyone in the sample whose PhD the method places there: where they went for a postdoc, and where they ran a group. These come from extra samples of each university's papers, so they are not part of the regional figures above. Institutions are named only where at least <span class="minNamed">5</span> people went.</p>
+    <div class="seg" id="fSeg" role="group" aria-label="University"></div>
+    <div class="fpanel" id="fPanel"></div>
+  </section>
+
+  <section id="check">
+    <h2>How good are the guesses</h2>
+    <p class="sub">About <span id="vOrcidShare">…</span> of the people in the pilot have an ORCID iD, and <span id="vTitles">…</span> of them list jobs with titles there. Their titles (“PhD student”, “Postdoctoral fellow”, “Group leader”, “Professor”) were sorted into stages by keyword and compared with the stages inferred from their papers. ORCID records are self-reported and often incomplete, so some disagreement is ORCID's.</p>
+    <div class="scroll"><table class="t" id="valTable"></table></div>
+  </section>
+
+  <section>
+    <h2>How it was made</h2>
+    <div class="method">
+      <div>
+        <p><b>Who is in it.</b> <span id="mSeeds">…</span> life-science journal articles from 2002–2007 with 2–15 authors were sampled at random from OpenAlex (Life Sciences is its domain covering molecular biology, genetics, immunology, microbiology, neuroscience, pharmacology and agricultural and biological sciences), plus 400 from each of the eight universities. Their first authors were kept if their first affiliated paper came at most three years before the sampled one, so most were PhD students or new postdocs at the time; their first paper falls between <span class="y0">1999</span> and <span class="y1">2008</span>. The regional figures use the random sample only.</p>
+        <p><b>Papers.</b> For each person, every journal article and review in OpenAlex with at most 30 authors: big consortium papers say little about where someone works or whose lab it is. Each institution is mapped to a university of this site (by ROR, or the closest parent in OpenAlex's hierarchy, so Harvard Medical School counts as Harvard), a research organisation from the <a href="../research/">Research powerhouses</a> page (every Max Planck institute is the Max Planck Society), or else its top parent.</p>
+        <p><b>Stages.</b> <i>PhD</i>: the institution of the first four years of papers, first-author papers counting double. <i>Postdoc</i>: the first institution, within eight years, that takes over from the PhD one and holds for the next publishing year (or the PhD institution itself for people who stay), up to the year they become PIs. <i>PI</i>: the first year, at least five years after the first paper, that opens a three-year window with at least two last-author papers and no more first- than last-author papers; the PI institution is the one on their last-author papers. This dates the first papers from a group, which come some years after it starts: <span id="lagNote">ORCID start dates are earlier</span>. People with two or more last-author papers in their first three years were already senior and are left out. In the life sciences the last author is usually the head of the lab; in fields with alphabetical author lists this would not work.</p>
+      </div>
+      <div>
+        <p><b>Statistics.</b> Shares come with 95% Wilson intervals. The PhD-to-PI table compares observed counts with independence (row total × column total ÷ all). The return test asks, among PIs whose postdoc was outside their PhD region, how many became PIs back in it, against how many the postdoc region alone predicts (each person's chance taken from everyone else with a postdoc in the same region), with a permutation test that shuffles PI regions within postdoc regions 2,000 times. The time-to-PI curves are cumulative incidence (Aalen–Johansen), with stopping publishing as a competing event.</p>
+        <p><b>What can go wrong.</b></p>
+        <ul>
+          <li>Anyone who leaves research vanishes from publications, so “Stopped publishing” lumps industry, teaching, career breaks and people OpenAlex lost track of.</li>
+          <li>Author records sometimes split one person in two (a fake move) or merge two people (a fake career). This is worst for common East Asian names, so the East Asia figures are the least reliable. People with more than 25 papers a year early on were dropped as likely merges.</li>
+          <li>Papers show the old address for a year or more after a move, so moves are dated late.</li>
+          <li>Staff scientists, core-facility heads and clinicians can look like PIs, and PIs who rarely publish as last author can be missed.</li>
+          <li>The samples are small: a few hundred people per region at most. Treat differences of a few percentage points as noise.</li>
+        </ul>
+        <p><b>Next steps.</b> The whole of OpenAlex can be downloaded for free and processed offline, which would allow every life scientist rather than a sample; a model of the stages fitted to ORCID job titles, rather than fixed rules; and institution-level flows with a gravity model (distance, language, field) and a prestige ranking of who trains whom.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer><b>Credit.</b> The original idea for the site is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired its AI exposure scoring. This page is a separate pilot built with Claude (Opus 5.5) as a test; neither author has any connection to it. The method follows work on academic hiring networks by Clauset, Larremore and colleagues. <b>Data.</b> OpenAlex (CC0), ORCID public records (CC0), ROR (CC0), and the universities and research organisations of this site. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>. Built <span id="built"></span>.</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="paths.js"></script>
+<script>
+(function () {
+  "use strict";
+  const C = window.CAREERS;
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const nf = d3.format(",");
+  const pct = (a, b) => b ? Math.round(100 * a / b) + "%" : "–";
+  const REG = Object.fromEntries(C.regions);
+  const ORDER = C.regions.map(r => r[0]);
+  const SPECIAL = { none: "No postdoc seen", nopi: "Still publishing, no PI stage", left: "Stopped publishing" };
+  const SPECIAL_ORDER = ["none", "nopi", "left"];
+  const SPECIAL_SHORT = { none: "No postdoc", nopi: "No PI stage", left: "Stopped" };
+  const label = k => REG[k] || SPECIAL[k] || k;
+  const colour = k => k in REG ? css("--" + k) : css("--outcome");
+  const S = C.summary;
+
+  document.querySelectorAll(".nGlobal").forEach(e => e.textContent = nf(S.n_global));
+  document.querySelectorAll(".y0").forEach(e => e.textContent = S.y0_range ? S.y0_range[0] : C.cohort[0]);
+  document.querySelectorAll(".y1").forEach(e => e.textContent = S.y0_range ? S.y0_range[1] : C.cohort[1]);
+  document.querySelectorAll(".activeFrom").forEach(e => e.textContent = C.active_from);
+  document.querySelectorAll(".minNamed").forEach(e => e.textContent = C.min_named);
+  document.getElementById("built").textContent = C.built;
+  document.getElementById("mSeeds").textContent = nf(S.n_global_sampled || 0);
+
+  function tipper(wrap, tip) {
+    return {
+      show(html, ev) {
+        tip.innerHTML = html; tip.hidden = false;
+        const r = wrap.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+        let x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
+        if (x + w > r.width - 6) x = ev.clientX - r.left - w - 14;
+        if (y + h > r.height - 6) y = Math.max(6, ev.clientY - r.top - h - 14);
+        tip.style.left = x + "px"; tip.style.top = y + "px";
+      },
+      hide() { tip.hidden = true; },
+    };
+  }
+
+  const lag = () => { const d = C.validation.pi_year.median_diff; return d > 0 ? `ORCID start dates run about ${d} years earlier` : ""; };
+  // ---- headline tiles ------------------------------------------------------------------------------------------
+  function tiles() {
+    const t = [
+      [nf(S.n_global), "researchers traced", `first paper ${S.y0_range ? S.y0_range.join("–") : ""}, random sample`],
+      [pct(S.pi, S.n_global), "became PIs", `${nf(S.pi)} people, by ${C.built.slice(0, 4)}`],
+      [pct(S.moved_for_postdoc, S.with_post), "moved institution for a postdoc", `of the ${nf(S.with_post)} with a postdoc stage`],
+      [pct(S.pi_same_region, S.pi), "of PIs run their group in their PhD region", `${pct(S.pi_same_inst, S.pi)} at their PhD institution itself`],
+      [S.years_to_pi != null ? S.years_to_pi + " years" : "–", "from first paper to first papers as a PI, median", S.years_to_pi_iqr ? `middle half ${S.years_to_pi_iqr[0]}–${S.years_to_pi_iqr[1]} years; ${lag()}` : lag()],
+    ];
+    document.getElementById("tiles").innerHTML = t.map(([v, k, f]) => `<div class="tile"><div class="v">${v}</div><div class="k">${k}</div><div class="f">${f}</div></div>`).join("");
+  }
+
+  // ---- three-column flows ----------------------------------------------------------------------------------------
+  function sankey() {
+    const svg = d3.select("#sankey"), wrap = document.getElementById("skWrap");
+    const tip = tipper(wrap, document.getElementById("skTip"));
+    const W = Math.max(560, wrap.clientWidth), H = 470, top = 30, bottom = 10, nw = 12, pad = 7;
+    const narrow = W < 760;
+    const ml = narrow ? 100 : 130, mr = narrow ? 112 : 210;
+    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
+    const L0 = C.links.filter(l => l[0] === 0), L1 = C.links.filter(l => l[0] === 1);
+    const sum = (ls, i) => { const m = new Map(); ls.forEach(l => m.set(l[i], (m.get(l[i]) || 0) + l[3])); return m; };
+    const cols = [sum(L0, 1), sum(L0, 2), sum(L1, 2)];
+    const ord = m => [...ORDER.filter(k => m.has(k)), ...SPECIAL_ORDER.filter(k => m.has(k))];
+    const xs = [ml, ml + (W - ml - mr - nw) / 2, W - mr - nw];
+    const avail = H - top - bottom;
+    const k = d3.min(cols, m => (avail - pad * (m.size - 1)) / d3.sum([...m.values()]));
+    const nodes = cols.map((m, c) => { let y = top; return ord(m).map(key => { const h = m.get(key) * k; const n = { c, key, v: m.get(key), x: xs[c], y, h, out: 0, in: 0 }; y += h + pad; return n; }); });
+    const find = (c, key) => nodes[c].find(n => n.key === key);
+    const heads = ["PhD", "Postdoc", narrow ? "PI" : "Lab of their own (PI)"];
+    svg.append("g").selectAll("text").data(heads).join("text").attr("class", "colh")
+      .attr("x", (d, i) => i === 0 ? xs[0] + nw : xs[i]).attr("text-anchor", (d, i) => i === 0 ? "end" : "start").attr("y", 16).text(d => d);
+    const band = (x0, a0, b0, x1, a1, b1) => { const xm = (x0 + x1) / 2; return `M${x0},${a0}C${xm},${a0} ${xm},${a1} ${x1},${a1}L${x1},${b1}C${xm},${b1} ${xm},${b0} ${x0},${b0}Z`; };
+    const lg = svg.append("g");
+    const total0 = d3.sum([...cols[0].values()]);
+    [[L0, 0], [L1, 1]].forEach(([ls, c]) => {
+      const sorted = ls.slice().sort((a, b) => {
+        const sa = nodes[c].findIndex(n => n.key === a[1]), sb = nodes[c].findIndex(n => n.key === b[1]);
+        const ta = nodes[c + 1].findIndex(n => n.key === a[2]), tb = nodes[c + 1].findIndex(n => n.key === b[2]);
+        return sa - sb || ta - tb;
+      });
+      const links = sorted.map(l => ({ l, s: find(c, l[1]), t: find(c + 1, l[2]) }));
+      links.forEach(o => { o.sy = o.s.y + o.s.out; o.s.out += o.l[3] * k; });
+      links.slice().sort((a, b) => nodes[c].indexOf(a.s) - nodes[c].indexOf(b.s)).forEach(o => { o.ty = o.t.y + o.t.in; o.t.in += o.l[3] * k; });
+      lg.append("g").selectAll("path").data(links).join("path")
+        .attr("d", o => band(o.s.x + nw, o.sy, o.sy + o.l[3] * k, o.t.x, o.ty, o.ty + o.l[3] * k))
+        .attr("fill", o => o.s.key in REG ? colour(o.s.key) : css("--ink-3")).attr("fill-opacity", .32)
+        .on("mouseenter", function () { d3.select(this).attr("fill-opacity", .7); })
+        .on("mousemove", (ev, o) => {
+          const from = c === 0 ? `PhD in ${label(o.s.key)}` : (o.s.key === "none" ? "No postdoc seen" : `Postdoc in ${label(o.s.key)}`);
+          const to = c === 0 ? (o.t.key === "left" ? "stopped publishing after the PhD" : o.t.key === "none" ? "no postdoc stage seen" : `postdoc in ${label(o.t.key)}`)
+            : (o.t.key in REG ? `PI in ${label(o.t.key)}` : label(o.t.key).toLowerCase());
+          tip.show(`<b>${from}</b> → ${to}<br>${nf(o.l[3])} people <span class="m">(${pct(o.l[3], o.s.v)} of ${nf(o.s.v)})</span>`, ev);
+        })
+        .on("mouseleave", function () { d3.select(this).attr("fill-opacity", .32); tip.hide(); });
+    });
+    const ng = svg.append("g");
+    nodes.flat().forEach(n => {
+      const out = !(n.key in REG);
+      ng.append("rect").attr("x", n.x + (out ? .75 : 0)).attr("y", n.y + (out ? .75 : 0)).attr("width", nw - (out ? 1.5 : 0)).attr("height", Math.max(1, n.h - (out ? 1.5 : 0))).attr("rx", 2)
+        .attr("fill", out ? css("--chip") : colour(n.key)).attr("stroke", out ? css("--ink-3") : null).attr("stroke-width", out ? 1.5 : null)
+        .on("mousemove", ev => tip.show(`<b>${["PhD", "Postdoc", "Then"][n.c]}: ${label(n.key)}</b><br>${nf(n.v)} people <span class="m">(${pct(n.v, total0)} of all)</span>`, ev))
+        .on("mouseleave", () => tip.hide());
+      if (n.h < 9) return;
+      const left = n.c === 0;
+      const t = ng.append("text").attr("class", "nlab").attr("x", left ? n.x - 6 : n.x + nw + 6).attr("y", n.y + n.h / 2).attr("dy", "0.35em")
+        .attr("text-anchor", left ? "end" : "start");
+      t.append("tspan").text((narrow && SPECIAL_SHORT[n.key] ? SPECIAL_SHORT[n.key] : label(n.key)) + " ");
+      t.append("tspan").attr("class", "c").text(nf(n.v));
+    });
+  }
+
+  function regTable() {
+    const rows = C.by_region.filter(r => r.n);
+    const head = `<thead><tr><th>PhD region</th><th class="n">People</th><th class="n">Became PIs</th><th class="n">95% interval</th><th class="n">Still publishing, no PI</th><th class="n">Stopped publishing</th><th class="n">Postdoc outside the region</th><th class="n">PIs in the same region</th><th class="n">PIs at the PhD institution</th><th class="n">Years to PI (median)</th></tr></thead>`;
+    const body = rows.map(r => `<tr><td><span class="sw" style="background:${colour(r.key)}"></span>${label(r.key)}</td><td class="n">${nf(r.n)}</td><td class="n">${pct(r.pi, r.n)}</td><td class="n">${r.pi_ci[0]}–${r.pi_ci[1]}%</td><td class="n">${pct(r.nopi, r.n)}</td><td class="n">${pct(r.left, r.n)}</td><td class="n">${pct(r.post_away, r.with_post)}</td><td class="n">${pct(r.pi_same_region, r.pi)}</td><td class="n">${pct(r.pi_same_inst, r.pi)}</td><td class="n">${r.years_to_pi ?? "–"}</td></tr>`).join("");
+    document.getElementById("regTable").innerHTML = head + "<tbody>" + body + "</tbody>";
+  }
+
+  // ---- PhD region x PI region, against independence ------------------------------------------------------------
+  function oe() {
+    const svg = d3.select("#oe"), wrap = document.getElementById("oeWrap");
+    const tip = tipper(wrap, document.getElementById("oeTip"));
+    const rs = ORDER.filter(k => C.oe.some(c => c[0] === k)), cs = ORDER.filter(k => C.oe.some(c => c[1] === k));
+    const W = Math.max(520, wrap.clientWidth), ml = 112, mt = 34;
+    const cw = Math.min(78, (W - ml - 16) / cs.length), ch = 34;
+    const H = mt + rs.length * ch + 12;
+    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
+    const neg = d3.interpolateRgb(css("--div-mid"), css("--div-neg")), pos = d3.interpolateRgb(css("--div-mid"), css("--div-pos"));
+    const fill = r => r >= 1 ? pos(Math.min(1, Math.log2(r) / 2)) : neg(Math.min(1, -Math.log2(Math.max(r, 1e-9)) / 2));
+    const M = new Map(C.oe.map(c => [c[0] + ">" + c[1], c]));
+    svg.append("g").selectAll("text").data(cs).join("text").attr("class", "colh").attr("x", (d, i) => ml + i * cw + cw / 2).attr("y", 14)
+      .attr("text-anchor", "middle").text(d => label(d).replace("S & SE Asia", "S/SE Asia").replace("Middle East", "Mid. East").replace("East Asia", "E Asia"));
+    svg.append("text").attr("class", "colh").attr("x", ml - 8).attr("y", 14).attr("text-anchor", "end").text("PhD ↓  PI →");
+    rs.forEach((r, i) => {
+      svg.append("text").attr("class", "nlab").attr("x", ml - 8).attr("y", mt + i * ch + ch / 2).attr("dy", "0.35em").attr("text-anchor", "end").text(label(r));
+      cs.forEach((c, j) => {
+        const cell = M.get(r + ">" + c) || [r, c, 0, 0];
+        const [, , O, E] = cell, ratio = E ? O / E : 0, thin = E < 2 && O < 3;
+        const f = thin ? css("--chip") : fill(ratio);
+        const g = svg.append("g");
+        g.append("rect").attr("x", ml + j * cw + 1).attr("y", mt + i * ch + 1).attr("width", cw - 2).attr("height", ch - 2).attr("rx", 4).attr("fill", f);
+        const dark = d3.hcl(f).l < 55;
+        g.append("text").attr("x", ml + j * cw + cw / 2).attr("y", mt + i * ch + ch / 2).attr("dy", "0.35em").attr("text-anchor", "middle")
+          .style("fill", thin ? css("--ink-3") : (dark ? "#fff" : "#111")).style("font-size", "12.5px").style("font-variant-numeric", "tabular-nums")
+          .style("font-weight", r === c ? 700 : 400).text(O);
+        g.append("rect").attr("x", ml + j * cw).attr("y", mt + i * ch).attr("width", cw).attr("height", ch).attr("fill", "transparent")
+          .on("mousemove", ev => tip.show(`<b>PhD in ${label(r)} → PI in ${label(c)}</b><br>${nf(O)} people; ${E.toFixed(1)} if the PI region did not depend on the PhD region${thin ? "" : `<br><span class="m">${ratio >= 1 ? (ratio).toFixed(1) + "× chance" : ratio > 0 ? (1 / ratio).toFixed(1) + "× fewer than chance" : "none"}</span>`}`, ev))
+          .on("mouseleave", () => tip.hide());
+      });
+    });
+    const grad = `linear-gradient(90deg, ${css("--div-neg")}, ${css("--div-mid")}, ${css("--div-pos")})`;
+    document.getElementById("oeKey").innerHTML = `<span>¼ of chance</span><span class="grad" style="background:${grad}"></span><span>4× chance</span><span style="margin-left:14px"><i style="background:var(--chip)"></i>too few to say (under 2 expected, under 3 seen)</span>`;
+    const h = C.return_home;
+    document.getElementById("home").innerHTML = h && h.n_away ? `Of the <b>${nf(h.n_away)}</b> PIs in the sample whose postdoc was in another region than their PhD, <b>${nf(h.returned)}</b> ran their first group back in their PhD region. If only the postdoc region mattered, about <b>${h.expected}</b> would have. ${h.p < 0.05 ? `A difference this large would arise by chance less than ${h.p < 0.001 ? "1 time in 1,000" : h.p < 0.01 ? "1 time in 100" : "1 time in 20"} (permutation test)` : `With this sample the difference could be chance (permutation p = ${h.p})`}: the PhD region still pulls people back after a postdoc abroad.` : "";
+    if (h && h.p >= 0.05) document.getElementById("home").innerHTML = document.getElementById("home").innerHTML.replace(": the PhD region still pulls people back after a postdoc abroad.", ".");
+  }
+
+  // ---- time to PI ------------------------------------------------------------------------------------------------
+  function cif() {
+    const svg = d3.select("#cif"), wrap = document.getElementById("cifWrap");
+    const tip = tipper(wrap, document.getElementById("cifTip"));
+    const series = [{ key: "all", name: "Everyone", n: S.n_global, v: C.cif_all, c: css("--ink"), w: 2.5 }]
+      .concat(C.by_region.filter(r => r.cif).map(r => ({ key: r.key, name: label(r.key), n: r.n, v: r.cif, c: colour(r.key), w: 2 })));
+    const W = Math.max(520, wrap.clientWidth), H = 360, m = { l: 44, r: 120, t: 14, b: 36 };
+    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
+    const T = C.cif_all.length - 1;
+    const x = d3.scaleLinear([0, T], [m.l, W - m.r]);
+    const ymax = Math.ceil((d3.max(series, s => d3.max(s.v)) + 5) / 10) * 10;
+    const y = d3.scaleLinear([0, ymax], [H - m.b, m.t]);
+    svg.append("g").attr("class", "gridl").selectAll("line").data(y.ticks(5)).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y);
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.min(11, T)).tickSize(4));
+    svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d => d + "%").tickSize(0)).select(".domain").remove();
+    svg.append("text").attr("x", W - m.r).attr("y", H - 4).attr("text-anchor", "end").style("fill", css("--ink-3")).style("font-size", "11.5px").text("years since first paper");
+    const line = d3.line().x((d, i) => x(i)).y(d => y(d));
+    const lg = svg.append("g");
+    series.slice().reverse().forEach(s => lg.append("path").attr("d", line(s.v)).attr("fill", "none").attr("stroke", s.c).attr("stroke-width", s.w).attr("stroke-linejoin", "round"));
+    // end labels, nudged apart
+    const ends = series.map(s => ({ s, y: y(s.v[T]) })).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+    ends.forEach(e => svg.append("text").attr("class", "nlab").attr("x", x(T) + 8).attr("y", e.y).attr("dy", "0.35em").style("font-weight", e.s.key === "all" ? 650 : 400).text(`${e.s.name} ${Math.round(e.s.v[T])}%`));
+    const cross = svg.append("line").attr("y1", m.t).attr("y2", H - m.b).attr("stroke", css("--line")).attr("visibility", "hidden");
+    const dots = svg.append("g");
+    svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", W - m.l - m.r).attr("height", H - m.t - m.b).attr("fill", "transparent")
+      .on("mousemove", ev => {
+        const [px] = d3.pointer(ev); const t = Math.max(0, Math.min(T, Math.round(x.invert(px))));
+        cross.attr("x1", x(t)).attr("x2", x(t)).attr("visibility", "visible");
+        dots.selectAll("circle").data(series).join("circle").attr("cx", x(t)).attr("cy", s => y(s.v[t])).attr("r", 4).attr("fill", s => s.c).attr("stroke", css("--card")).attr("stroke-width", 2);
+        const rows = series.slice().sort((a, b) => b.v[t] - a.v[t]).map(s => `<span style="color:${s.c}">●</span> ${s.name} <b>${s.v[t]}%</b>`).join("<br>");
+        tip.show(`<b>${t} years after the first paper</b><br>${rows}`, ev);
+      })
+      .on("mouseleave", () => { cross.attr("visibility", "hidden"); dots.selectAll("*").remove(); tip.hide(); });
+    document.getElementById("cifKey").innerHTML = series.map(s => `<span><i class="ln" style="background:${s.c}"></i>${s.name} <span style="color:var(--ink-3)">(${nf(s.n)})</span></span>`).join("");
+  }
+
+  // ---- eight universities ------------------------------------------------------------------------------------------
+  let current = (location.hash.match(/u=([a-z]+)/) || [])[1];
+  if (!C.focus.some(f => f.key === current)) current = C.focus[0] && C.focus[0].key;
+  function focusSeg() {
+    const seg = document.getElementById("fSeg");
+    seg.innerHTML = C.focus.map(f => `<button type="button" data-k="${f.key}" aria-pressed="${f.key === current}">${f.name}</button>`).join("");
+    seg.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+      current = b.dataset.k; history.replaceState(null, "", "#u=" + current);
+      seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); focusPanel();
+    }));
+  }
+  function sbar(parts, n) {
+    const shown = parts.filter(p => p.v > 0);
+    const bar = shown.map(p => {
+      const w = 100 * p.v / n, light = d3.hcl(p.c).l > 70;
+      const txt = w >= 9 ? pct(p.v, n) : "";
+      return `<div class="${light ? "lt" : ""}" style="flex:${p.v} 1 0;background:${p.c}" title="${p.label}: ${p.v} (${pct(p.v, n)})">${txt}</div>`;
+    }).join("");
+    const key = shown.map(p => `<span><i style="background:${p.c}"></i>${p.label} ${nf(p.v)} (${pct(p.v, n)})</span>`).join("");
+    return `<div class="sbar">${bar}</div><div class="skey">${key}</div>`;
+  }
+  function focusPanel() {
+    const f = C.focus.find(x => x.key === current);
+    const el = document.getElementById("fPanel");
+    if (!f) { el.innerHTML = ""; return; }
+    const self = css("--ink"), none = f.n - f.with_post - f.left_after_phd;
+    const regionParts = obj => ORDER.filter(k => obj[k]).map(k => ({ label: k === f.region ? `Elsewhere in ${label(k) === "US" ? "the US" : label(k) === "UK" ? "the UK" : label(k) === "EU" ? "the EU" : label(k)}` : label(k), v: obj[k], c: colour(k) }));
+    const post = [{ label: `${f.name} itself`, v: f.post_stay, c: self }, ...regionParts(f.post_regions),
+      { label: "No postdoc seen", v: none, c: css("--outcome") }, { label: "Stopped publishing after the PhD", v: f.left_after_phd, c: css("--outcome") }];
+    const pi = [{ label: `${f.name} itself`, v: f.pi_stay, c: self }, ...regionParts(f.pi_regions),
+      { label: "Still publishing, no PI stage", v: f.nopi, c: css("--outcome") }, { label: "Stopped publishing", v: f.left, c: css("--outcome") }];
+    const named = (list, what) => {
+      const l = list.filter(x => !x[3]);
+      return l.length ? `<p class="named">${what} with at least ${C.min_named} people: ${l.map(x => `${x[0]} (${x[2]})`).join(", ")}.</p>` : "";
+    };
+    const t = [
+      [nf(f.n), "PhDs traced", `${f.full}`],
+      [pct(f.pi, f.n), "became PIs", `95% interval ${f.pi_ci[0]}–${f.pi_ci[1]}%`],
+      [pct(f.post_stay, f.with_post), "stayed for their postdoc", `of ${nf(f.with_post)} with a postdoc stage`],
+      [pct(f.pi_stay, f.pi), "of its PIs run a group there", `${nf(f.pi_stay)} of ${nf(f.pi)}`],
+      [f.years_to_pi != null ? f.years_to_pi + " years" : "–", "first paper to first papers as a PI, median", ""],
+    ];
+    el.innerHTML = `<div class="tiles">${t.map(([v, k, x]) => `<div class="tile"><div class="v">${v}</div><div class="k">${k}</div><div class="f">${x}</div></div>`).join("")}</div>
+      <h3>Postdoc</h3>${sbar(post, f.n)}${named(f.post_named, "Other postdoc institutions")}
+      <h3>Then</h3>${sbar(pi, f.n)}${named(f.pi_named, "Other PI institutions")}
+      ${f.n < 100 ? `<p class="hint">Only ${f.n} people: each one is ${(100 / f.n).toFixed(1)} percentage points.</p>` : ""}`;
+  }
+
+  // ---- ORCID check ----------------------------------------------------------------------------------------------------
+  function validation() {
+    const v = C.validation;
+    if (v.pi_year.median_diff > 0) document.getElementById("lagNote").textContent = `in the ORCID check below, the job titles start a median of ${v.pi_year.median_diff} years before the first last-author papers`;
+    document.getElementById("vOrcidShare").textContent = pct(v.n_orcid, S.n_people);
+    document.getElementById("vTitles").textContent = nf(v.with_titles);
+    const f = x => x == null ? "–" : x + "%";
+    const rows = [
+      ["Became a PI by 2025 (yes or no)", f(v.pi.agree), `${nf(v.pi.tp + v.pi.fp + v.pi.fn + v.pi.tn)} people. Of those the method calls PIs, ${f(v.pi.precision)} list a PI-type job in ORCID; of those listing one, the method finds ${f(v.pi.recall)}.`],
+      ["Year they became a PI", f(v.pi_year.within2), `within two years, for ${nf(v.pi_year.n)} people PI by both; median difference ${v.pi_year.median_diff ?? "–"} years (positive: the method is later)`],
+      ["PI institution", f(v.pi_inst.same), `same institution, ${nf(v.pi_inst.n)} people; same country ${f(v.pi_inst.same_country)}`],
+      ["PhD institution", f(v.phd.same), `same institution, ${nf(v.phd.n)} people with a PhD in ORCID; same country ${f(v.phd.same_country)}`],
+      ["Postdoc institution", f(v.postdoc.same), `same institution as one of their first two ORCID postdoc jobs, ${nf(v.postdoc.n)} people`],
+    ];
+    document.getElementById("valTable").innerHTML = `<thead><tr><th>Stage</th><th class="n">Agreement</th><th>Detail</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r[0]}</td><td class="n"><b>${r[1]}</b></td><td>${r[2]}</td></tr>`).join("")}</tbody>`;
+  }
+
+  function draw() { sankey(); oe(); cif(); }
+  window.addEventListener("hashchange", () => {
+    const k = (location.hash.match(/u=([a-z]+)/) || [])[1];
+    if (k && k !== current && C.focus.some(f => f.key === k)) { current = k; focusSeg(); focusPanel(); }
+  });
+  tiles(); regTable(); focusSeg(); focusPanel(); validation(); draw();
+  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { draw(); focusPanel(); regTable(); cif(); });
+})();
+</script>
+</body>
+</html>
