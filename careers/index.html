@@ -14,7 +14,7 @@
   --shadow: 0 10px 30px rgba(0, 0, 0, .10), 0 1px 3px rgba(0, 0, 0, .06);
   --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
   --sa: #1295a5; --me: #b8327a; --other: #6b6a64; --outcome: #d9d7d1;
-  --div-neg: #2a78d6; --div-mid: #efefef; --div-pos: #d23f3f;
+  --div-neg: #2a78d6; --div-mid: #efefef; --div-pos: #d23f3f; --land: #e9e7e1;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -25,7 +25,7 @@
     --shadow: 0 10px 30px rgba(0, 0, 0, .45);
     --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
     --sa: #2bb0bf; --me: #cf5296; --other: #9a9890; --outcome: #44433f;
-    --div-neg: #3987e5; --div-mid: #383838; --div-pos: #e0605a;
+    --div-neg: #3987e5; --div-mid: #383838; --div-pos: #e0605a; --land: #34332f;
   }
 }
 * { box-sizing: border-box; }
@@ -93,6 +93,21 @@ table.t td .sw { display: inline-block; width: 9px; height: 9px; border-radius: 
 .method ul { padding-left: 18px; margin: 0 0 10px; }
 .callout { font-size: 15px; color: var(--ink-2); max-width: 860px; margin: 14px 0 0; }
 .callout b { color: var(--ink); }
+.mapwrap { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; touch-action: none; }
+.mapwrap svg { display: block; width: 100%; height: auto; cursor: grab; }
+.mapwrap .tools { position: absolute; top: 10px; right: 10px; }
+.mapwrap .tools button { border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 88%, transparent); color: var(--ink-2); border-radius: 999px; padding: 4px 11px; font: 12.5px var(--font); cursor: pointer; }
+svg .land { fill: var(--land); stroke: var(--card); stroke-width: .6; }
+svg .mlab { font-size: 11.5px; fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.bar2 { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 12px 0 10px; }
+.xpl { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px 36px; margin-top: 12px; max-width: 900px; }
+.xpl h3 { margin: 0 0 6px; }
+.xrow { display: grid; grid-template-columns: minmax(110px, 46%) 1fr 64px; gap: 8px; align-items: center; font-size: 12.5px; padding: 2px 0; }
+.xrow .l { color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.xrow .l.o { color: var(--ink-2); }
+.xrow .b { height: 9px; border-radius: 0 4px 4px 0; min-width: 2px; }
+.xrow .n { text-align: right; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+select { font: 13.5px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; max-width: 100%; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 [hidden] { display: none !important; }
 </style>
@@ -117,6 +132,21 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <div class="plotwrap" id="skWrap"><svg id="sankey" role="img" aria-label="Flows of researchers from PhD region to postdoc region to PI region"></svg><div class="tip" id="skTip" hidden></div></div>
     <p class="hint">Outlined blocks are outcomes, not places. “Stopped publishing” means no journal paper since <span class="activeFrom">2022</span> and no PI stage: industry, teaching, other careers, or out of reach of OpenAlex. “No postdoc seen” means no papers between the end of the PhD and the first papers as a PI, or none in the six years after the PhD. Regions follow the site's editions; Elsewhere includes Switzerland, Norway, Latin America and Africa.</p>
     <div class="scroll"><table class="t" id="regTable"></table></div>
+  </section>
+
+  <section id="flows">
+    <h2>From which university to which</h2>
+    <p class="sub">All <b class="nAll">…</b> people in the pilot, the eight universities' samples included. Grey arcs join countries, coloured arcs join institutions (in the colour of the region they leave), wherever at least <span class="minNamed">3</span> people made the same move; arcs bend clockwise from where people left. In a sample this size most moves between two universities are made by one person, so few institution pairs reach that bar: this map is a sketch of what the full OpenAlex data would fill in. Hover for numbers, scroll or pinch to zoom, click a university to see its breakdown below.</p>
+    <div class="bar2">
+      <div class="seg" id="mapSeg" role="group" aria-label="Step"></div>
+      <span class="legend" id="mapKey" style="margin:0"></span>
+    </div>
+    <div class="mapwrap" id="mapWrap"><svg id="map" role="img" aria-label="Map of moves between countries and institutions"></svg><div class="tools"><button type="button" id="mapReset">Reset zoom</button></div><div class="tip" id="mapTip" hidden></div></div>
+    <p class="hint" id="mapNote"></p>
+    <h3 style="margin-top:22px">One university at a time</h3>
+    <p class="sub">The institutions with at least 10 PhDs in the pilot: where their PhDs went. Other institutions are named where at least <span class="minNamed">3</span> people share the move; the rest are grouped by region. Who each institution hires is not shown: the pilot samples people early in their careers, mostly at the eight universities, so it sees few PIs arriving from elsewhere.</p>
+    <select id="xSel" aria-label="University"></select>
+    <div class="xpl" id="xPanel"></div>
   </section>
 
   <section>
@@ -157,6 +187,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       </div>
       <div>
         <p><b>Statistics.</b> Shares come with 95% Wilson intervals. The PhD-to-PI table compares observed counts with independence (row total × column total ÷ all). The return test asks, among PIs whose postdoc was outside their PhD region, how many became PIs back in it, against how many the postdoc region alone predicts (each person's chance taken from everyone else with a postdoc in the same region), with a permutation test that shuffles PI regions within postdoc regions 2,000 times. The time-to-PI curves are cumulative incidence (Aalen–Johansen), with stopping publishing as a competing event.</p>
+        <p><b>University to university.</b> Every person in the pilot counts once for each step (PhD to postdoc, postdoc to PI, PhD to PI). Hospitals that OpenAlex links to one of the site's universities count as that university. Institutions sit at their OpenAlex location; a country sits at the average location of its institutions in the pilot, weighted by people.</p>
         <p><b>What can go wrong.</b></p>
         <ul>
           <li>Anyone who leaves research vanishes from publications, so “Stopped publishing” lumps industry, teaching, career breaks and people OpenAlex lost track of.</li>
@@ -174,6 +205,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="paths.js"></script>
 <script>
 (function () {
@@ -434,12 +466,135 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     document.getElementById("valTable").innerHTML = `<thead><tr><th>Stage</th><th class="n">Agreement</th><th>Detail</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r[0]}</td><td class="n"><b>${r[1]}</b></td><td>${r[2]}</td></tr>`).join("")}</tbody>`;
   }
 
-  function draw() { sankey(); oe(); cif(); }
+  // ---- university to university ---------------------------------------------------------------------------------
+  const I = C.inst;
+  const STEPS = [["phd_post", "PhD → postdoc"], ["post_pi", "Postdoc → PI"], ["phd_pi", "PhD → PI"]];
+  const STEP_WORDS = { phd_post: ["PhD", "postdoc"], post_pi: ["postdoc", "PI"], phd_pi: ["PhD", "PI"] };
+  let step = "phd_post", land = null, zt = d3.zoomIdentity, xCur = null;
+  document.querySelectorAll(".nAll").forEach(e => e.textContent = nf(I.n));
+  function mapSeg() {
+    const seg = document.getElementById("mapSeg");
+    seg.innerHTML = STEPS.map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${k === step}">${l}</button>`).join("");
+    seg.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+      step = b.dataset.k; seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); flowMap();
+    }));
+  }
+  const mapZoom = d3.zoom().scaleExtent([1, 12]);
+  function flowMap() {
+    if (!land) return;
+    const svg = d3.select("#map"), wrap = document.getElementById("mapWrap");
+    const tip = tipper(wrap, document.getElementById("mapTip"));
+    const W = Math.max(520, wrap.clientWidth), H = Math.round(W * 0.5);
+    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
+    const proj = d3.geoNaturalEarth1().fitExtent([[8, 8], [W - 8, H - 8]], land);
+    const gl = svg.append("g");
+    gl.append("path").attr("class", "land").attr("d", d3.geoPath(proj)(land)).attr("vector-effect", "non-scaling-stroke");
+    const go = svg.append("g");
+    const [w0, w1] = STEP_WORDS[step];
+    const cname = c => (I.countries[c] || [0, 0, c])[2];
+    const cE = I.cedges.filter(e => e[0] === step), iE = I.edges.filter(e => e[0] === step);
+    const roleN = (n, i) => (I.nodes[n].n[i] || 0);
+    function arc(p0, p1) {
+      const dx = p1[0] - p0[0], dy = p1[1] - p0[1], d = Math.hypot(dx, dy) || 1;
+      const c = [(p0[0] + p1[0]) / 2 + dy * 0.22, (p0[1] + p1[1]) / 2 - dx * 0.22];
+      const ang = Math.atan2(p1[1] - c[1], p1[0] - c[0]);
+      return { d: `M${p0[0]},${p0[1]}Q${c[0]},${c[1]} ${p1[0]},${p1[1]}`, ang, len: d };
+    }
+    const head = (p, ang, s) => `M${p[0]},${p[1]}L${p[0] - s * Math.cos(ang - 0.45)},${p[1] - s * Math.sin(ang - 0.45)}L${p[0] - s * Math.cos(ang + 0.45)},${p[1] - s * Math.sin(ang + 0.45)}Z`;
+    function render(t) {
+      zt = t;
+      gl.attr("transform", t);
+      go.selectAll("*").remove();
+      const P = ll => t.apply(proj([ll[1], ll[0]]));
+      // countries
+      cE.forEach(e => {
+        const a = I.countries[e[1]], b = I.countries[e[2]];
+        const p0 = P(a), p1 = P(b), A = arc(p0, p1), w = 0.8 + Math.sqrt(e[3]) * 0.9;
+        const g = go.append("g").attr("class", "carc");
+        g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", css("--ink-3")).attr("stroke-opacity", .45).attr("stroke-width", w);
+        g.append("path").attr("d", head(p1, A.ang, 4 + w)).attr("fill", css("--ink-3")).attr("fill-opacity", .6);
+        g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", "transparent").attr("stroke-width", Math.max(10, w + 6))
+          .on("mousemove", ev => tip.show(`<b>${w0} in ${cname(e[1])} → ${w1} in ${cname(e[2])}</b><br>${nf(e[3])} people`, ev))
+          .on("mouseleave", () => tip.hide());
+      });
+      // institutions
+      iE.forEach(e => {
+        const a = I.nodes[e[1]], b = I.nodes[e[2]];
+        const p0 = P(a.ll), p1 = P(b.ll), A = arc(p0, p1), w = 1.4 + Math.sqrt(e[3]) * 1.3, c = colour(a.region);
+        const g = go.append("g");
+        g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", c).attr("stroke-opacity", .9).attr("stroke-width", w).attr("stroke-linecap", "round");
+        g.append("path").attr("d", head(p1, A.ang, 5 + w)).attr("fill", c);
+        g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", "transparent").attr("stroke-width", Math.max(12, w + 8))
+          .on("mousemove", ev => tip.show(`<b>${w0} at ${a.name} → ${w1} at ${b.name}</b><br>${nf(e[3])} people`, ev))
+          .on("mouseleave", () => tip.hide());
+      });
+      // institutions as dots: those with enough people in the step's first role
+      const role = step === "post_pi" ? 1 : 0, role2 = step === "phd_post" ? 1 : 2;
+      const dots = Object.entries(I.nodes).filter(([k, v]) => v.n[role] >= C.min_named || iE.some(e => e[1] === k || e[2] === k))
+        .sort((a, b) => b[1].n[role] - a[1].n[role]);
+      const stayIx = { phd_post: 0, post_pi: 1, phd_pi: 2 }[step];
+      go.append("g").selectAll("circle").data(dots).join("circle")
+        .attr("cx", d => P(d[1].ll)[0]).attr("cy", d => P(d[1].ll)[1]).attr("r", d => 2.5 + Math.sqrt(d[1].n[role]) * 1.1)
+        .attr("fill", d => colour(d[1].region)).attr("stroke", css("--card")).attr("stroke-width", 1.5)
+        .style("cursor", d => I.explorer[d[0]] ? "pointer" : "default")
+        .on("mousemove", (ev, d) => tip.show(`<b>${d[1].name}</b><br>${nf(d[1].n[0])} PhDs, ${nf(d[1].n[1])} postdocs, ${nf(d[1].n[2])} PIs in the pilot<br><span class="m">${nf(d[1].stay[stayIx])} stayed from ${w0} to ${w1}${I.explorer[d[0]] ? "; click for its breakdown" : ""}</span>`, ev))
+        .on("mouseleave", () => tip.hide())
+        .on("click", (ev, d) => { if (I.explorer[d[0]]) { xCur = d[0]; xSel(); xPanel(); document.getElementById("xSel").scrollIntoView({ behavior: "smooth", block: "center" }); } });
+      // labels: ends of institution arcs, and the larger dots, skipping overlaps
+      const placed = [];
+      const want = [...new Set(iE.flatMap(e => [e[1], e[2]]))].concat(dots.slice(0, 12).map(d => d[0]));
+      [...new Set(want)].forEach(k => {
+        const v = I.nodes[k], p = P(v.ll), w = v.name.length * 6.3, box = [p[0] + 6, p[1] - 8, p[0] + 6 + w, p[1] + 6];
+        if (box[2] > W - 4 || placed.some(b => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3]))) return;
+        placed.push(box);
+        go.append("text").attr("class", "mlab").attr("x", box[0]).attr("y", p[1]).attr("dy", "0.35em").text(v.name);
+      });
+    }
+    mapZoom.translateExtent([[0, 0], [W, H]]).extent([[0, 0], [W, H]]).on("zoom", ev => render(ev.transform));
+    svg.call(mapZoom).call(mapZoom.transform, zt);
+    render(zt);
+    document.getElementById("mapReset").onclick = () => svg.transition().duration(400).call(mapZoom.transform, d3.zoomIdentity);
+    document.getElementById("mapKey").innerHTML = `<span><i class="ln" style="background:${css("--ink-3")}"></i>between countries (${nf(cE.length)})</span><span><i class="ln" style="background:${css("--uk")};height:3px"></i>between institutions (${nf(iE.length)}), coloured by region left</span>`;
+    document.getElementById("mapNote").textContent = `${nf(cE.reduce((s, e) => s + e[3], 0))} people in country pairs and ${nf(iE.reduce((s, e) => s + e[3], 0))} in institution pairs with at least ${C.min_named} people each.`;
+  }
+  function xSel() {
+    const sel = document.getElementById("xSel");
+    const keys = Object.keys(I.explorer).filter(k => I.explorer[k].phd_n >= 10).sort((a, b) => I.nodes[a].name.localeCompare(I.nodes[b].name));
+    if (!xCur || !I.explorer[xCur]) xCur = keys.find(k => I.nodes[k].name === "Imperial") || keys[0];
+    sel.innerHTML = keys.map(k => `<option value="${k}"${k === xCur ? " selected" : ""}>${I.nodes[k].name} (${I.explorer[k].phd_n} PhDs)</option>`).join("");
+    sel.onchange = () => { xCur = sel.value; xPanel(); };
+  }
+  function xPanel() {
+    const x = I.explorer[xCur], me = I.nodes[xCur];
+    if (!x) { document.getElementById("xPanel").innerHTML = ""; return; }
+    const restLabel = k => k === me.region ? `Elsewhere in ${label(k)}` : (k === "other" ? "Rest of the world" : label(k));
+    const items = (b, extra) => [[`${me.name} itself`, b.stay, css("--ink")],
+      ...b.named.map(([nm, key, n]) => [nm, n, colour(I.nodes[key] ? I.nodes[key].region : "other")]),
+      ...Object.entries(b.rest).sort((p, q) => q[1] - p[1]).map(([k, n]) => [restLabel(k), n, colour(k), true]),
+      ...(extra || []).map(([l, n]) => [l, n, css("--outcome"), true])].filter(r => r[1] > 0);
+    const block = (title, list, total) => {
+      const max = d3.max(list, r => r[1]) || 1;
+      return `<div><h3>${title}</h3>${list.map(([l, n, c, o]) => `<div class="xrow"><span class="l${o ? " o" : ""}" title="${l}">${l}</span><span class="b" style="width:${100 * n / max}%;background:${c}"></span><span class="n">${nf(n)} · ${pct(n, total)}</span></div>`).join("")}</div>`;
+    };
+    document.getElementById("xPanel").innerHTML =
+      block(`Its ${nf(x.phd_n)} PhDs did a postdoc at`, items(x.post, [["No postdoc seen", x.no_post], ["Stopped after the PhD", x.left_after_phd]]), x.phd_n) +
+      block(`Its ${nf(x.phd_n)} PhDs became PIs at`, items(x.pi, [["Still publishing, no PI stage", x.nopi], ["Stopped publishing", x.left]]), x.phd_n);
+  }
+  function startMap() {
+    mapSeg(); xSel(); xPanel();
+    d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json").then(w => {
+      const f = topojson.feature(w, w.objects.countries);
+      land = { type: "FeatureCollection", features: f.features.filter(d => d.id !== "010") };
+      flowMap();
+    }).catch(() => { document.getElementById("mapNote").textContent = "The base map could not be loaded."; });
+  }
+
+  function draw() { sankey(); oe(); cif(); flowMap(); }
   window.addEventListener("hashchange", () => {
     const k = (location.hash.match(/u=([a-z]+)/) || [])[1];
     if (k && k !== current && C.focus.some(f => f.key === k)) { current = k; focusSeg(); focusPanel(); }
   });
-  tiles(); regTable(); focusSeg(); focusPanel(); validation(); draw();
+  tiles(); regTable(); focusSeg(); focusPanel(); validation(); startMap(); draw();
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { draw(); focusPanel(); regTable(); cif(); });
 })();

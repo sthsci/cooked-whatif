@@ -9,6 +9,8 @@ publication histories, and only aggregates are published.
   works    for those who look early-career at the seed article (first affiliation at most three years before it),
            every article and review with at most 30 authors, several authors per request
   roots    the parent institutions met in those papers' lineages, 50 per request
+  geo      the locations and associated institutions (teaching hospitals' universities) of the institutions build.py
+           lists in raw/nodes_needed.json, 50 per request; run build.py, geo, then build.py again
 
 Every list request costs one credit of OpenAlex's keyless daily allowance; --budget caps what one run spends, and
 a 429 stops the run. Single-entity requests (the focus universities) are free. Run with python3 -I.
@@ -252,10 +254,45 @@ def roots():
         inst_p.write_text(json.dumps(INST))
 
 
+def geo_rec(i):
+    g = i.get("geo") or {}
+    return {"id": short(i["id"]), "lat": g.get("latitude"), "lon": g.get("longitude"), "city": g.get("city"),
+            "cc": g.get("country_code"), "country": g.get("country"),
+            "assoc": [{"id": short(a.get("id")), "ror": short(a.get("ror")) or None, "rel": a.get("relationship"),
+                       "type": a.get("type")} for a in i.get("associated_institutions") or []]}
+
+
+def geo():
+    """Locations and associated institutions of the institutions build.py lists in raw/nodes_needed.json."""
+    need = json.loads((RAW / "nodes_needed.json").read_text())
+    p = RAW / "geo.json"
+    G = json.loads(p.read_text()) if p.exists() else {}
+    todo = [x for x in need if x not in G]
+    ids = [x for x in todo if not x.startswith("ror:")]
+    rors = [x[4:] for x in todo if x.startswith("ror:")]
+    print(f"geo: {len(ids)} institutions and {len(rors)} universities to look up "
+          f"({-(-len(ids) // 50) + -(-len(rors) // 50)} requests)", flush=True)
+    sel = "id,ror,geo,associated_institutions"
+    for chunk in chunks(ids, 50):
+        d = get("institutions", {"filter": "openalex:" + "|".join(chunk), "per_page": 50, "select": sel})
+        for i in d["results"]:
+            G[short(i["id"])] = geo_rec(i)
+        for x in chunk:
+            G.setdefault(x, {"missing": True})
+        p.write_text(json.dumps(G))
+    for chunk in chunks(rors, 50):
+        d = get("institutions", {"filter": "ror:" + "|".join(chunk), "per_page": 50, "select": sel})
+        for i in d["results"]:
+            G["ror:" + short(i.get("ror"))] = geo_rec(i)
+        for x in chunk:
+            G.setdefault("ror:" + x, {"missing": True})
+        p.write_text(json.dumps(G))
+
+
 def main():
     global BUDGET
     ap = argparse.ArgumentParser()
-    ap.add_argument("stages", nargs="+", choices=["seed", "authors", "works", "roots"])
+    ap.add_argument("stages", nargs="+", choices=["seed", "authors", "works", "roots", "geo"])
     ap.add_argument("--budget", type=int, default=150, help="most list requests this run")
     args = ap.parse_args()
     BUDGET = args.budget
@@ -265,7 +302,7 @@ def main():
         gi.write_text("# individual publication histories: kept local, only aggregates are published\n*\n")
     try:
         for s in args.stages:
-            {"seed": seed, "authors": authors, "works": works, "roots": roots}[s]()
+            {"seed": seed, "authors": authors, "works": works, "roots": roots, "geo": geo}[s]()
     except RuntimeError:
         print(f"budget of {BUDGET} list requests reached", flush=True)
     print(f"{SPENT} list requests this run", flush=True)

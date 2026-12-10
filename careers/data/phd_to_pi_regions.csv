@@ -1,7 +1,7 @@
 phd_region,pi_region,observed,expected_if_independent
 uk,uk,13,1.47
-uk,eu,3,4.65
-uk,us,0,3.73
+uk,eu,3,4.71
+uk,us,0,3.67
 uk,anz,2,0.37
 uk,ca,0,0.49
 uk,sa,0,1.22
@@ -9,8 +9,8 @@ uk,ea,2,5.51
 uk,me,0,0.8
 uk,other,1,2.76
 eu,uk,4,5.67
-eu,eu,66,17.95
-eu,us,5,14.41
+eu,eu,67,18.18
+eu,us,4,14.17
 eu,anz,1,1.42
 eu,ca,0,1.89
 eu,sa,0,4.72
@@ -18,8 +18,8 @@ eu,ea,3,21.25
 eu,me,0,3.07
 eu,other,2,10.63
 us,uk,4,5.25
-us,eu,2,16.62
-us,us,53,13.34
+us,eu,2,16.84
+us,us,53,13.12
 us,anz,0,1.31
 us,ca,1,1.75
 us,sa,1,4.37
@@ -27,8 +27,8 @@ us,ea,11,19.68
 us,me,0,2.84
 us,other,3,9.84
 anz,uk,0,0.42
-anz,eu,1,1.33
-anz,us,0,1.07
+anz,eu,1,1.35
+anz,us,0,1.05
 anz,anz,3,0.1
 anz,ca,0,0.14
 anz,sa,1,0.35
@@ -36,8 +36,8 @@ anz,ea,1,1.57
 anz,me,0,0.23
 anz,other,0,0.79
 ca,uk,1,0.63
-ca,eu,0,1.99
-ca,us,0,1.6
+ca,eu,0,2.02
+ca,us,0,1.57
 ca,anz,0,0.16
 ca,ca,7,0.21
 ca,sa,0,0.52
@@ -45,8 +45,8 @@ ca,ea,0,2.36
 ca,me,0,0.34
 ca,other,1,1.18
 sa,uk,0,1.19
-sa,eu,0,3.77
-sa,us,0,3.02
+sa,eu,0,3.82
+sa,us,0,2.97
 sa,anz,0,0.3
 sa,ca,0,0.4
 sa,sa,17,0.99
@@ -54,8 +54,8 @@ sa,ea,0,4.46
 sa,me,0,0.64
 sa,other,0,2.23
 ea,uk,1,5.46
-ea,eu,0,17.28
-ea,us,2,13.87
+ea,eu,0,17.51
+ea,us,2,13.64
 ea,anz,0,1.36
 ea,ca,0,1.82
 ea,sa,1,4.55
@@ -63,8 +63,8 @@ ea,ea,72,20.47
 ea,me,0,2.96
 ea,other,2,10.23
 me,uk,0,0.98
-me,eu,1,3.1
-me,us,0,2.49
+me,eu,1,3.14
+me,us,0,2.45
 me,anz,0,0.24
 me,ca,0,0.33
 me,sa,0,0.82
@@ -72,8 +72,8 @@ me,ea,0,3.67
 me,me,13,0.53
 me,other,0,1.84
 other,uk,1,2.94
-other,eu,3,9.31
-other,us,1,7.47
+other,eu,3,9.43
+other,us,1,7.35
 other,anz,0,0.73
 other,ca,0,0.98
 other,sa,0,2.45

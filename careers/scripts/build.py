@@ -43,7 +43,7 @@ OUT = CAR / "data"
 NOW = 2026
 ACTIVE_FROM = 2022           # a paper in 2022 or later counts as still publishing
 COHORT = (1999, 2008)        # first paper in these years
-MIN_NAMED = 5                # smallest group of people shown with an institution name
+MIN_NAMED = 3                # smallest group of people shown with an institution or country pair name
 PI_MIN_GAP = 5               # earliest PI stage, in years after the first paper
 PI_MIN_L = 2                 # last-author papers needed in the three-year window
 SENIOR_START = 2             # this many last-author papers in the first three years: senior already, dropped
@@ -87,6 +87,27 @@ def chain(iid):
     return sorted(ids, key=lambda x: -len((INST.get(x) or {}).get("lineage") or [x]))
 
 
+# locations of institutions and their links to others (fetch.py geo): OpenAlex ID, or "ror:<ROR>" for the site's
+# universities -> {lat, lon, city, cc, country, assoc}
+GEO_P = RAW / "geo.json"
+GEO = json.loads(GEO_P.read_text()) if GEO_P.exists() else {}
+
+
+def host_university(iid):
+    """A hospital that OpenAlex links (as parent or related institution) to exactly one of the site's universities
+    counts as that university; linked to several, the one in its own name (Peking University First Hospital)."""
+    g = GEO.get(iid)
+    if not g or (INST.get(iid) or {}).get("type") != "healthcare":
+        return None
+    cands = {WORLD[a["ror"]]["id"] for a in g.get("assoc") or []
+             if a.get("rel") in ("parent", "related") and a.get("ror") in WORLD}
+    if len(cands) == 1:
+        return cands.pop()
+    own = norm(INST[iid].get("name"))
+    named = [c for c in cands if norm(WORLD_BY_ID[c]["name"]) and norm(WORLD_BY_ID[c]["name"]) in own]
+    return named[0] if len(named) == 1 else None
+
+
 @functools.lru_cache(maxsize=None)
 def node(iid):
     ids = chain(iid)
@@ -96,7 +117,26 @@ def node(iid):
             return "u:" + WORLD[rec["ror"]]["id"]
         if x in ORG_BY_OA:
             return "o:" + ORG_BY_OA[x]["id"]
+    for x in (ids[0], ids[-1]):
+        h = host_university(x)
+        if h:
+            return "u:" + h
     return "i:" + ids[-1]
+
+
+def node_ref(n):
+    """The key of a node's location in GEO."""
+    kind, key = n.split(":", 1)
+    if kind == "u":
+        return "ror:" + WORLD_BY_ID[key]["ror"]
+    if kind == "o":
+        return re.split(r"[|;, ]+", ORG_BY_ID[key]["openalex"])[0]
+    return key
+
+
+def node_geo(n):
+    g = GEO.get(node_ref(n)) or {}
+    return [round(g["lat"], 3), round(g["lon"], 3)] if g.get("lat") is not None and g.get("lon") is not None else None
 
 
 NODE_CC = collections.defaultdict(collections.Counter)   # node -> country codes of the institutions mapped to it
@@ -398,6 +438,90 @@ def return_home(people, rng, reps=2000):
             "n_pis": len(pis)}
 
 
+def institutions(people):
+    """University to university: every person in the pilot (global and focus samples), each stage pair counted once
+    per person. Institution pairs are named where at least MIN_NAMED people share them; country pairs likewise.
+    Also writes raw/nodes_needed.json, the institutions whose locations fetch.py geo should look up."""
+    ALL = list(people.values())
+    need = sorted({node_ref(r[k]) for r in ALL for k in ("phd", "post", "pi") if r.get(k)})
+    (RAW / "nodes_needed.json").write_text(json.dumps(need))
+    stages = [("phd_post", "phd", "post"), ("post_pi", "post", "pi"), ("phd_pi", "phd", "pi")]
+
+    def pairs(a, b):
+        return collections.Counter((r[a], r[b]) for r in ALL if r.get(a) and r.get(b) and (b != "pi" or r["pi_year"]))
+
+    edges, cedges, used = [], [], set()
+    for key, a, b in stages:
+        c = pairs(a, b)
+        for (x, y), n in c.items():
+            if x != y and n >= MIN_NAMED and node_geo(x) and node_geo(y):
+                edges.append([key, x, y, n])
+                used |= {x, y}
+        cc = collections.Counter()
+        for (x, y), n in c.items():
+            cx, cy = node_cc(x), node_cc(y)
+            if cx and cy and cx != cy:
+                cc[(cx, cy)] += n
+        cedges += [[key, x, y, n] for (x, y), n in sorted(cc.items()) if n >= MIN_NAMED]
+    count = {k: collections.Counter(r[k] for r in ALL if r.get(k) and (k != "pi" or r["pi_year"])) for k in ("phd", "post", "pi")}
+    stay = {key: collections.Counter(x for (x, y), n in pairs(a, b).items() for _ in range(n) if x == y)
+            for key, a, b in stages}
+    # countries placed at the people-weighted mean of their institutions
+    pos, cname = collections.defaultdict(lambda: [0.0, 0.0, 0]), {}
+    for k in ("phd", "post", "pi"):
+        for n, m in count[k].items():
+            g, c = node_geo(n), node_cc(n)
+            if g and c:
+                p = pos[c]
+                p[0] += g[0] * m
+                p[1] += g[1] * m
+                p[2] += m
+    for g in GEO.values():
+        if g.get("cc") and g.get("country"):
+            cname.setdefault(g["cc"], g["country"])
+    countries = {c: [round(p[0] / p[2], 2), round(p[1] / p[2], 2), cname.get(c, c)] for c, p in pos.items() if p[2]}
+
+    def breakdown(counter, me):
+        named = [[node_name(y), y, k] for y, k in counter.most_common() if y != me and k >= MIN_NAMED]
+        shown = {y for _, y, _ in named}
+        rest = collections.Counter()
+        for y, k in counter.items():
+            if y != me and y not in shown:
+                rest[node_region(y)] += k
+        return {"stay": counter.get(me, 0), "named": named, "rest": dict(rest)}
+
+    explorer = {}
+    for n in set(count["phd"]) | set(count["pi"]):
+        if count["phd"][n] < 10:
+            continue
+        phds = [r for r in ALL if r["phd"] == n]
+        pis = [r for r in ALL if r["pi_year"] and r["pi"] == n]
+        explorer[n] = {
+            "phd_n": len(phds), "pi_n": len(pis),
+            "post": breakdown(collections.Counter(r["post"] for r in phds if r["post"]), n),
+            "no_post": sum(1 for r in phds if not r["post"] and not r["left_after_phd"]),
+            "left_after_phd": sum(1 for r in phds if r["left_after_phd"]),
+            "pi": breakdown(collections.Counter(r["pi"] for r in phds if r["pi_year"]), n),
+            "nopi": sum(1 for r in phds if not r["pi_year"] and r["active"]),
+            "left": sum(1 for r in phds if not r["pi_year"] and not r["active"]),
+        }
+        used.add(n)
+    for k in ("phd", "post", "pi"):
+        used |= {n for n, m in count[k].items() if m >= MIN_NAMED}
+    nodes = {}
+    for n in used:
+        g = node_geo(n)
+        if not g:
+            continue
+        nodes[n] = {"name": node_name(n), "region": node_region(n), "cc": node_cc(n), "ll": g,
+                    "n": [count["phd"][n], count["post"][n], count["pi"][n]],
+                    "stay": [stay["phd_post"][n], stay["post_pi"][n], stay["phd_pi"][n]]}
+    explorer = {k: v for k, v in explorer.items() if k in nodes}
+    return {"n": len(ALL), "nodes": nodes, "edges": [e for e in edges if e[1] in nodes and e[2] in nodes],
+            "countries": countries, "cedges": [e for e in cedges if e[1] in countries and e[2] in countries],
+            "explorer": explorer, "no_geo": sum(1 for n in used if n not in nodes)}
+
+
 def main():
     seeds = list(csv.DictReader(open(RAW / "seeds.csv")))
     group = {}
@@ -483,6 +607,7 @@ def main():
             "pi_stay": pin[n_id], "pi_regions": regc(pin), "pi_named": named(pin),
             "years_to_pi": statistics.median([r["pi_year"] - r["y0"] for r in p]) if p else None,
         })
+    inst = institutions(people)
     val = validate(people, orcid)
     has_orcid = {a["id"] for a in map(json.loads, open(RAW / "authors.jsonl")) if a.get("orcid")}
     val["n_orcid"] = sum(1 for p in people if p in has_orcid)
@@ -510,6 +635,7 @@ def main():
         "cohort": list(COHORT), "active_from": ACTIVE_FROM, "min_named": MIN_NAMED,
         "summary": summary, "links": [[s, a, b, n] for (s, a, b), n in sorted(links.items())],
         "oe": oe, "by_region": by_reg, "cif_all": cif(G), "focus": fx, "validation": val, "return_home": rh,
+        "inst": inst,
     }
     (CAR / "paths.js").write_text("window.CAREERS = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     with open(OUT / "region_flows.csv", "w", newline="") as f:
