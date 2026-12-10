@@ -4,8 +4,6 @@ Interactive maps of higher education in the UK, the EU, the US, Canada, Australi
 
 **Live: [sthsci.github.io/cooked-whatif](https://sthsci.github.io/cooked-whatif/)**
 
-> **Credits.** The university maps recreate the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. The programme maps recreate **“How cooked is your job?” by @Ananth7e**. All credit for those ideas belongs to them. Everything in this repository was rebuilt with Claude (Opus 5.5) as a test of what the model could make from a screenshot. It is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the Tertiary Education Commission, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's University Grants Committee, Turkey's Council of Higher Education (YÖK), Malaysia's Ministry of Higher Education or Singapore's Ministry of Education.
-
 ## Editions
 
 | Page | What it shows | Folder |
@@ -91,3 +89,7 @@ This repository merges two earlier ones: `imperial-cooked-whatif` (renamed to th
 ## Licences
 
 Code: MIT (see `LICENSE`). Data licences and the Bonsai citation are listed in each edition's README.
+
+## Acknowledgement
+
+**Credits.** The university maps recreate the chart **“你的大学要凉了吗？” (“Is your university going cold?”) by @lesliedqbb**. The programme maps recreate **“How cooked is your job?” by @Ananth7e**. All credit for those ideas belongs to them. Everything in this repository was rebuilt with Claude (Opus 5.5) as a test of what the model could make from a screenshot. It is not affiliated with or endorsed by @lesliedqbb, @Ananth7e, any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the Tertiary Education Commission, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's University Grants Committee, Turkey's Council of Higher Education (YÖK), Malaysia's Ministry of Higher Education or Singapore's Ministry of Education.

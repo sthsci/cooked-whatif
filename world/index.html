@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Design the world's #1 university</title>
-<meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 3,304 universities in the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East, see which comes top, and download its card. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 3,304 universities in the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East, see which comes top, and download its card. Built with Claude as a test.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI exposure of degrees and universities">
 <meta property="og:title" content="Design the world's #1 university">
-<meta property="og:description" content="Set your own weights on ten measures shared by 3,304 universities in eight regions and see which comes top. After 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<meta property="og:description" content="Set your own weights on ten measures shared by 3,304 universities in eight regions and see which comes top. Built with Claude as a test.">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/world/">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/world.png">
 <meta property="og:image:width" content="1200">
@@ -113,7 +113,6 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <span class="kicker">League-table workshop</span>
     <h1>Design the world's #1 university</h1>
     <p class="lede"><span id="nAll">3,304</span> universities in <span id="poolAll">the UK, the EU, the US, Canada, Australia &amp; New Zealand, East Asia, South &amp; Southeast Asia and the Middle East</span>, on ten measures they all share. Set the weights, see which university comes top, and download its card.</p>
-    <p class="credit">After the chart <b>“你的大学要凉了吗？” by @lesliedqbb</b>, which mapped Chinese universities by fame and how “cooked” they are, and <b>“How cooked is your job?” by @Ananth7e</b>, which inspired the AI exposure scoring. An original page for this site, built with Claude (Opus 5.5) as a test. It shows how much a ranking depends on its recipe; it is not a ranking of anyone, and neither author has any connection to it.</p>
   </header>
 
   <div class="designer">
@@ -185,7 +184,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             crossorigin="anonymous" async></script>
   </section>
 
-  <footer><b>Credit.</b> The original idea is the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Rebuilt with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr (free reuse; KOGL Type 1); Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+  <footer><b>Acknowledgement.</b> The site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. Built with Claude (Opus 5.5) as a test; neither author has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr (free reuse; KOGL Type 1); Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
 </div>
 
 <script src="data.js"></script>
@@ -444,13 +443,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     y = H - 196; ctx.fillStyle = C.line; ctx.fillRect(X, y, IW, 1);
     ctx.fillStyle = C.ink; ctx.font = `700 24px ${SANS}`; ctx.fillText("Design yours: sthsci.github.io/cooked-whatif/world", X, y + 44);
     ctx.fillStyle = C.ink2; ctx.font = `400 20px ${SANS}`;
-    ctx.fillText("After “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e.", X, y + 78);
-    ctx.fillText("Rebuilt with Claude (Opus 5.5) as a test. Not a ranking of anyone, and not endorsed by any university.", X, y + 106);
+    ctx.fillText("Built with Claude (Opus 5.5) as a test. Not a ranking of anyone, and not endorsed by any university.", X, y + 78);
     // data line: the shared sources plus those of the editions in this pool, shrunk to fit
     const dataLine = "Data: CWTS Leiden Ranking 2026, OpenAlex, Wikidata, Microsoft Research Working with AI, " + ORDER.filter(k => state.eds.has(k)).map(k => ED[k].src).join(", ") + ".";
     let fs = 18; ctx.font = `400 ${fs}px ${SANS}`;
     while (ctx.measureText(dataLine).width > IW && fs > 13) { fs -= 1; ctx.font = `400 ${fs}px ${SANS}`; }
-    ctx.fillStyle = C.ink3; ctx.fillText(dataLine, X, y + 134);
+    ctx.fillStyle = C.ink3; ctx.fillText(dataLine, X, y + 110);
     cv.setAttribute("aria-label", `Card: ${u.name} is #1 of ${current.n} universities in ${poolText()} under ${rankName()}.`);
   }
   function drawEmpty() {

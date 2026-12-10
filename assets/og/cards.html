@@ -111,7 +111,7 @@ canvas { display: block; }
       </div>
       <div class="right"><div class="panel"><h3>Your weights</h3>${W.map(([l, v]) => `<div class="w"><span>${l}</span><span class="bar"><i style="width:${v * 2.5}%"></i></span><span class="v">${v}%</span></div>`).join("")}
         <div class="winner"><span>#1</span>is whoever your recipe says</div></div></div>
-      <div class="foot"><span>${url}</span><span>After 你的大学要凉了吗？ by @lesliedqbb · built with Claude (Opus 5.5) as a test</span></div>`;
+      <div class="foot"><span>${url}</span><span>Built with Claude (Opus 5.5) as a test</span></div>`;
   } else if (card === "atlas") {
     C.innerHTML = `<div class="left">
         <div class="kicker">The atlas</div>
@@ -120,7 +120,7 @@ canvas { display: block; }
         ${regionChips()}
       </div>
       <div class="right" id="sc"></div>
-      <div class="foot"><span>${url}</span><span>After 你的大学要凉了吗？ by @lesliedqbb · built with Claude (Opus 5.5) as a test</span></div>`;
+      <div class="foot"><span>${url}</span><span>Built with Claude (Opus 5.5) as a test</span></div>`;
     document.getElementById("sc").appendChild(scatter(576, 500));
   } else {
     C.innerHTML = `<div class="left">
@@ -128,7 +128,6 @@ canvas { display: block; }
         <h1 style="font-size:60px">High&#8209;Dimensional Universities</h1>
         <p class="lede"><b>How exposed to AI is your degree?</b> Interactive maps of ${nf(ED_ATLAS.n)} universities in eight regions, and of the programmes at Imperial, Oxford, Cambridge and London.</p>
         <div class="chips"><span>Make it #1</span><span>World #1</span><span>The atlas</span></div>
-        <p class="credit">Recreations of <span class="nw">“How cooked is your job?”</span> by @Ananth7e and <span class="nw">“你的大学要凉了吗？”</span> by @lesliedqbb.</p>
       </div>
       <div class="right" id="sc"></div>
       <div class="foot"><span>${url}</span><span>Built with Claude (Opus 5.5) as a test</span></div>`;
