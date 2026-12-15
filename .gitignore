@@ -11,3 +11,7 @@ us/data/sources/raw/
 us/data/bonsai_output/intermediate_*/
 us/data/bonsai_output/preprocessed/
 us/data/bonsai_output/zscorefiltered_*/
+world/data/bonsai_output/intermediate_*/
+world/data/bonsai_output/preprocessed/
+world/data/bonsai_output/zscorefiltered_*/
+world/data/bonsai_output/spr_intermediates/
