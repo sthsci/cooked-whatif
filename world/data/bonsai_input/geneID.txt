@@ -8,3 +8,4 @@ women
 stem
 health
 arts
+tuition
