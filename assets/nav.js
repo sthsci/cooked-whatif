@@ -1,6 +1,6 @@
 /* One navigation bar for every page of the site. Each page has
    <nav class="top" id="nav" data-current="..."></nav> and loads this script; links are relative to the site root.
-   The UK pages sit under one "UK universities" menu. */
+   Every regional edition, the UK's included, sits under one "Regions" menu, with the UK programme pages after them. */
 (function () {
   "use strict";
   const PAGES = [
@@ -33,15 +33,13 @@
   // an object an entry that expands into its own list)
   const BAR = [
     "home",
-    { key: "uk", label: "UK universities", items: [
-      ["universities", "All UK universities"],
-      "Programmes by university",
-      "imperial", "imperial-explore", "oxford", "cambridge",
-      { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }] },
     { key: "regions", label: "Regions", items: [
       ["atlas", "All regions on one map"],
       "One region",
-      ["eu", "EU universities"], ["us", "US universities"], "canada", "anz", "east-asia", "south-asia", "middle-east",
+      "universities", ["eu", "EU universities"], ["us", "US universities"], "canada", "anz", "east-asia", "south-asia", "middle-east",
+      "UK programmes by university",
+      "imperial", "imperial-explore", "oxford", "cambridge",
+      { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON },
       "Beyond universities", "research"] },
     "number-one", "world", "careers",
   ];
