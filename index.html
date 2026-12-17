@@ -66,7 +66,20 @@ header.hero { max-width: none; display: grid; grid-template-columns: minmax(0, 1
 .htip span { color: var(--ink-3); }
 h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.04; letter-spacing: -.025em; margin: 0; font-weight: 780; }
 .lede { font-size: 18px; color: var(--ink-2); margin: 14px 0 0; }
-.editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; padding: 14px 0 8px; }
+.editions { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; padding: 14px 0 8px; }
+.cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.cta a { text-decoration: none; font-weight: 600; font-size: 14px; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; }
+.cta a:hover { border-color: var(--ink-3); }
+.cta a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.views { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 16px 0 0; font-size: 13.5px; }
+.views span { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
+.views a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.views a:hover { color: var(--ink); text-decoration-color: var(--ink-3); }
+.about { max-width: 820px; padding-top: 10px; }
+.about p { color: var(--ink-2); margin: 0 0 12px; }
+details.data { border-top: 1px solid var(--grid); padding-top: 10px; }
+details.data summary { cursor: pointer; font-weight: 600; font-size: 14px; color: var(--ink); }
+details.data p { font-size: 13px; margin-top: 8px; }
 .jump { display: flex; flex-wrap: wrap; gap: 6px 8px; padding: 22px 0 0; }
 .jump a { text-decoration: none; font-size: 13px; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
 .jump a:hover { color: var(--ink); border-color: var(--ink-3); }
@@ -74,31 +87,28 @@ section.group { padding: 30px 0 0; scroll-margin-top: 12px; }
 .ghead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; border-top: 1px solid var(--line); padding-top: 14px; }
 .ghead h2 { margin: 0; font-size: 22px; letter-spacing: -.015em; }
 .ghead p { margin: 0; color: var(--ink-3); font-size: 14px; max-width: 720px; }
-#programmes .editions { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
-.members { display: flex; flex-wrap: wrap; gap: 5px; }
+.members { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 6px; }
+details.lon summary { cursor: pointer; font-size: 12.5px; color: var(--ink-2); }
+details.lon summary:hover { color: var(--ink); }
 .members a { text-decoration: none; font-size: 12px; color: var(--ink-2); background: var(--chip); border-radius: 999px; padding: 2px 9px; }
 .members a:hover { color: var(--ink); background: var(--chip-on); }
-.ed { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow); }
-.ed h2 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
+.ed { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 14px 12px; display: flex; flex-direction: column; gap: 7px; transition: border-color .15s, box-shadow .15s; }
+.ed:hover { border-color: var(--ink-3); box-shadow: var(--shadow); }
+.ed h3 { margin: 0; font-size: 17px; line-height: 1.25; letter-spacing: -.01em; }
 .ed .kick { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
-.ed p { margin: 0; color: var(--ink-2); }
+.ed p { margin: 0; color: var(--ink-2); font-size: 13.5px; line-height: 1.45; }
 .ed svg { width: 100%; height: auto; display: block; background: var(--surface); border-radius: 8px; border: 1px solid var(--grid); }
 .ed svg text { font-family: var(--font); }
 .ed .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
-.ed .links a { text-decoration: none; font-weight: 600; font-size: 13.5px; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; }
+.ed .links a { text-decoration: none; font-weight: 600; font-size: 12.5px; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; }
 .ed .links a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .ed.soon { box-shadow: none; border-style: dashed; }
-.mock { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-height: 190px; justify-content: center; }
+.mock { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 10px 13px; display: flex; flex-direction: column; gap: 4px; aspect-ratio: 420 / 220; justify-content: center; overflow: hidden; }
 .mock .mk { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
-.mock b { font-size: 21px; line-height: 1.15; letter-spacing: -.015em; }
-.mock span { color: var(--ink-2); font-size: 13.5px; }
-.meter4 { display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 6px; }
-.meter4 i { height: 8px; border-radius: 4px; background: var(--chip); }
-.meter4 i.on { background: var(--ug); }
+.mock b { font-size: 15.5px; line-height: 1.15; letter-spacing: -.01em; }
+.mock span { color: var(--ink-2); font-size: 12.5px; line-height: 1.3; }
 section { padding: 30px 0 4px; }
 section h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 8px; }
-.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
-.cols p { color: var(--ink-2); margin: 0 0 10px; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
 </head>
@@ -106,165 +116,170 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <div class="wrap">
   <nav class="top" id="nav" data-base="" data-current="home"></nav>
   <header class="hero">
-    <div>
+    <div class="intro">
       <h1>High-Dimensional Universities</h1>
-      <p class="lede"><b>How exposed to AI is your degree?</b> Interactive maps of higher education in the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East, scored by how much of graduates' typical work AI can already do, alongside pay, entry grades, research and more. Start with a region, bend a league table, or dive into one university's programmes.</p>
+      <p class="lede"><b>How exposed to AI is your degree?</b> Interactive maps of <span id="leadN">3,304</span> universities in eight regions, scored by how much of their graduates' typical work AI can already do, alongside pay, research, fees and more; and of every programme at four UK universities.</p>
+      <div class="cta"><a class="go" href="world/atlas.html">Explore all universities</a><a href="#regions">Pick a region</a><a href="universities/number-one.html">Make your university #1</a></div>
+      <p class="views"><span>Atlas views</span><a href="world/atlas.html#m=pca">PCA</a><a href="world/atlas.html#m=umap">UMAP</a><a href="world/atlas.html#m=tsne&amp;c=group">t-SNE</a><a href="world/atlas.html#m=bonsai">Bonsai tree</a><a href="world/atlas.html#m=research">Research</a><a href="world/atlas.html#m=fees&amp;c=region">Fame &amp; fees</a></p>
     </div>
     <figure class="hmap" id="heroMap">
       <canvas role="img" aria-label="Map of every university on the site, placed by similarity on eleven shared measures and coloured by seven profile groups"></canvas>
       <div class="htip" hidden></div>
-      <figcaption>Each dot is one of <span id="heroN">3,304</span> universities, placed near those it resembles on eleven shared measures (UMAP). Colours are the atlas's seven profile groups: hover one, or click to open it in the atlas.</figcaption>
+      <figcaption>Each dot is one of <span id="heroN">3,304</span> universities, placed near the ones most like it on eleven shared measures (UMAP) and coloured by profile group. Hover a group, or click to open it in the atlas.</figcaption>
       <div class="gkey" id="heroKey"></div>
     </figure>
   </header>
 
-  <div class="jump" aria-label="On this page"><a href="#regions">Universities by region</a><a href="#workshop">League-table workshop</a><a href="#programmes">UK programmes by university</a></div>
+  <div class="jump" aria-label="On this page"><a href="#regions">Regions</a><a href="#tools">Rankings &amp; research</a><a href="#programmes">UK programmes</a><a href="#about">About</a></div>
 
   <section class="group" id="regions">
-    <div class="ghead"><h2>Universities by region</h2><p>Every university as the sum of its graduates' fields of study (estimated from its research where none are published), placed by AI exposure, fame and about 20 more measures, with PCA, UMAP, a Bonsai tree and the world rankings alongside.</p></div>
+    <div class="ghead"><h2>Eight regions</h2><p>Each university as the sum of its graduates' fields of study, with fame, research and about 20 more measures: PCA, UMAP, a Bonsai tree and the world rankings.</p></div>
     <div class="editions">
       <article class="ed">
-        <span class="kick" id="kAtlas">All regions · 3,304 universities</span>
-        <h2>Every university on one map</h2>
-        <svg id="pvAtlas" viewBox="0 0 420 220" role="img" aria-label="Preview: every university placed by similarity with UMAP, coloured by region"></svg>
-        <p>All the universities from the regional editions side by side, placed by the eleven measures they share, tuition included, with PCA, UMAP, t-SNE and a Bonsai tree. Switch methods and watch them move; colour them by region, profile group or any measure, see which universities abroad are most like yours, and which are better known than their look-alikes for what they charge.</p>
-        <div class="links"><a class="go" href="world/atlas.html">Open the map</a><a href="world/atlas.html#m=tsne&amp;c=group">t-SNE by profile</a><a href="world/atlas.html#m=fees&amp;c=region">Fame &amp; fees</a></div>
-      </article>
-      <article class="ed">
-        <span class="kick">All UK universities · 149</span>
-        <h2>How exposed to AI is your university?</h2>
+        <span class="kick">149 universities</span>
+        <h3>United Kingdom</h3>
         <svg id="pvUnis" viewBox="0 0 420 220" role="img" aria-label="Preview: UK universities by AI exposure and fame"></svg>
-        <p>Each university as the sum of its courses: AI exposure and fame, plus 18 more measures from the DfE's LEO graduate data, the NSS and REF 2021. Explore them with PCA, UMAP and a Bonsai tree.</p>
+        <p>Each university as the sum of its courses, from LEO graduate pay, the NSS and REF 2021.</p>
         <div class="links"><a class="go" href="universities/">Open the map</a><a href="universities/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kEU">EU universities · 27 countries</span>
-        <h2>How exposed to AI are EU universities?</h2>
+        <span class="kick" id="kEU">27 countries</span>
+        <h3>European Union</h3>
         <svg id="pvEU" viewBox="0 0 420 220" role="img" aria-label="Preview: EU universities by AI exposure and fame"></svg>
-        <p>The same map for universities across the 27 EU countries, from the European Tertiary Education Register: AI exposure from each university's mix of graduates by field, fame, research, internationalisation and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+        <p>From ETER, the European Tertiary Education Register: graduates by field, research and internationalisation.</p>
         <div class="links"><a class="go" href="eu/">Open the map</a><a href="eu/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kUS">US universities · 50 states and DC</span>
-        <h2>How exposed to AI are US universities?</h2>
+        <span class="kick" id="kUS">50 states</span>
+        <h3>United States</h3>
         <svg id="pvUS" viewBox="0 0 420 220" role="img" aria-label="Preview: US universities by AI exposure and fame"></svg>
-        <p>The same map for US universities, from IPEDS and the College Scorecard: AI exposure from each university's graduates by field of study, fame, research, pay, selectivity, graduation rates and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+        <p>From IPEDS and the College Scorecard: graduates by field, pay, selectivity and graduation rates.</p>
         <div class="links"><a class="go" href="us/">Open the map</a><a href="us/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kCA">Canadian universities · ten provinces</span>
-        <h2>How exposed to AI are Canadian universities?</h2>
+        <span class="kick" id="kCA">Ten provinces</span>
+        <h3>Canada</h3>
         <svg id="pvCA" viewBox="0 0 420 220" role="img" aria-label="Preview: Canadian universities by AI exposure and fame"></svg>
-        <p>The same map for Canada's degree-granting universities, from Statistics Canada: AI exposure from each university's graduates by field of study, fame, research, international students and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+        <p>From Statistics Canada: graduates by field, research and international students.</p>
         <div class="links"><a class="go" href="canada/">Open the map</a><a href="canada/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kANZ">Australia &amp; New Zealand · universities</span>
-        <h2>How exposed to AI are Australian and New Zealand universities?</h2>
+        <span class="kick" id="kANZ">Universities</span>
+        <h3>Australia &amp; New Zealand</h3>
         <svg id="pvANZ" viewBox="0 0 420 220" role="img" aria-label="Preview: Australian and New Zealand universities by AI exposure and fame"></svg>
-        <p>The same map for Australia's and New Zealand's universities, from the Australian Department of Education's award completions and New Zealand's Ministry of Education and TEC: AI exposure from each university's graduates by field of study, fame, research and more, with PCA, UMAP, a Bonsai tree and THE, ARWU and Leiden rankings.</p>
+        <p>From Australia's award completions and New Zealand's Ministry of Education and TEC.</p>
         <div class="links"><a class="go" href="anz/">Open the map</a><a href="anz/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kEA">East Asia · China, Taiwan, Korea, Hong Kong, Macau</span>
-        <h2>How exposed to AI are East Asian universities?</h2>
+        <span class="kick" id="kEA">Universities</span>
+        <h3>East Asia</h3>
         <svg id="pvEA" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in mainland China, Taiwan, South Korea, Hong Kong and Macau by AI exposure and fame"></svg>
-        <p>Universities in mainland China, Taiwan, South Korea, Hong Kong and Macau. For Taiwan, Korea and Hong Kong, AI exposure comes from each university's bachelor's graduates by field (education ministries' and the UGC's open data). Mainland China and Macau publish no such data, so for their 406 research universities it is estimated from research output. Japan is not included.</p>
+        <p>Mainland China, Taiwan, South Korea, Hong Kong and Macau; graduates by field where published, estimated from research elsewhere.</p>
         <div class="links"><a class="go" href="east-asia/">Open the map</a><a href="east-asia/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kSA">South &amp; Southeast Asia · universities</span>
-        <h2>How exposed to AI are South and Southeast Asian universities?</h2>
+        <span class="kick" id="kSA">Universities</span>
+        <h3>South &amp; Southeast Asia</h3>
         <svg id="pvSA" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in South and Southeast Asia by AI exposure and fame"></svg>
-        <p>Every university in the Leiden Ranking from India, Pakistan, Bangladesh, Sri Lanka, Nepal, Singapore, Malaysia, Indonesia, Thailand, Vietnam, the Philippines, Brunei and Cambodia. None of these countries publishes graduates by university and field, so AI exposure is estimated from each university's research output. The share of women and size come from Malaysia's and Singapore's education ministries.</p>
+        <p>Thirteen countries from India to the Philippines; AI exposure estimated from each university's research output.</p>
         <div class="links"><a class="go" href="south-asia/">Open the map</a><a href="south-asia/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kME">Middle East · universities</span>
-        <h2>How exposed to AI are Middle Eastern universities?</h2>
+        <span class="kick" id="kME">Universities</span>
+        <h3>Middle East</h3>
         <svg id="pvME" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in the Middle East by AI exposure and fame"></svg>
-        <p>Every university in the Leiden Ranking from Turkey, Iran, Israel, Egypt, the Gulf states, Iraq and the Levant. For Turkey, AI exposure comes from each university's bachelor's graduates by faculty, from the Council of Higher Education's yearbook; elsewhere it is estimated from research output.</p>
+        <p>Turkey from YÖK's graduates by faculty; Iran, Israel, Egypt, the Gulf and the Levant estimated from research.</p>
         <div class="links"><a class="go" href="middle-east/">Open the map</a><a href="middle-east/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-      </article>
-      <article class="ed">
-        <span class="kick" id="kRes">Beyond universities · organisations</span>
-        <h2>Research powerhouses</h2>
-        <svg id="pvRes" viewBox="0 0 420 220" role="img" aria-label="Preview: universities (grey dots) and national research organisations (diamonds) by research volume and highly cited share"></svg>
-        <p>Not all science happens at universities. The Chinese Academy of Sciences, CNRS, the Max Planck Society, NIH, RIKEN, CSIRO and about 100 more state-level research organisations, set against every university here on research volume and citation impact. They have no graduates, so no AI exposure.</p>
-        <div class="links"><a class="go" href="research/">Open the chart</a><a href="world/atlas.html#m=research">On the atlas</a></div>
       </article>
     </div>
   </section>
 
-  <section class="group" id="workshop">
-    <div class="ghead"><h2>League-table workshop</h2><p>Rankings are recipes. Bend a real one until your university comes top, or write your own and download the winner's card.</p></div>
+  <section class="group" id="tools">
+    <div class="ghead"><h2>Rankings &amp; research</h2><p>Rankings are recipes: bend a real one, write your own, or look beyond universities.</p></div>
     <div class="editions">
       <article class="ed">
-        <span class="kick">League-table workshop · the UK, the EU, the US and 3,304 worldwide</span>
-        <h2>Make your university #1</h2>
+        <span class="kick">League-table workshop</span>
+        <h3>Make your university #1</h3>
         <div class="mock" aria-hidden="true">
           <span class="mk">Press release · for example</span>
           <b>University of Bath is the UK's #1 university</b>
-          <span>The Momentum &amp; Employability Index: the Complete University Guide's recipe with 35 points of weight moved.</span>
-          <span class="meter4"><i class="l0"></i><i class="l1 on"></i><i class="l2"></i><i class="l3"></i></span>
+          <span>The Complete University Guide's recipe, with 35 points of weight moved.</span>
         </div>
-        <p>Pick any university in the UK, the EU or the US, or any of 3,304 in eight regions worldwide. We take a real league table's recipe (six UK tables, or THE, ARWU and Leiden elsewhere) and change it as little as possible until that university comes top, then show how much fudge it took.</p>
+        <p>Take a real league table's recipe and change it as little as possible until your university comes top: in the UK, the EU, the US or worldwide.</p>
         <div class="links"><a class="go" href="universities/number-one.html">Make it #1</a></div>
       </article>
       <article class="ed">
-        <span class="kick">League-table workshop · 3,304 universities</span>
-        <h2>Design the world's #1 university</h2>
+        <span class="kick">3,304 universities</span>
+        <h3>Design the world's #1</h3>
         <div class="mock" aria-hidden="true">
-          <span class="mk">My world university ranking · for example</span>
+          <span class="mk">My ranking · for example</span>
           <b>#1 Harvard University</b>
-          <span>The Research Power &amp; Citation Impact Ranking: research volume 50%, highly cited papers 50%, of 3,304 universities in eight regions.</span>
+          <span>Research volume 50%, highly cited papers 50%.</span>
         </div>
-        <p>Set your own weights on ten measures shared by every university in the UK, EU, US, Canada, Australia &amp; New Zealand, East Asia, South &amp; Southeast Asia and Middle East editions (research, citations, global profile, AI exposure, hands-on work, age, gender balance and field mix), see which comes top, and download its card.</p>
+        <p>Set your own weights on ten measures shared by every region, see who comes top, and download the winner's card.</p>
         <div class="links"><a class="go" href="world/">Design your ranking</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="kRes">Organisations</span>
+        <h3>Research powerhouses</h3>
+        <svg id="pvRes" viewBox="0 0 420 220" role="img" aria-label="Preview: universities (grey dots) and national research organisations (diamonds) by research volume and highly cited share"></svg>
+        <p>CAS, CNRS, the Max Planck Society, NIH and about 100 more national research organisations, set against every university on research volume and citations.</p>
+        <div class="links"><a class="go" href="research/">Open the chart</a><a href="world/atlas.html#m=research">On the atlas</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick">Pilot · life sciences</span>
+        <h3>Career paths</h3>
+        <div class="mock" aria-hidden="true">
+          <span class="mk">From publications alone</span>
+          <b>PhD → postdoc → own lab</b>
+          <span>Where PhD students go for a postdoc, and where those who get their own lab end up.</span>
+        </div>
+        <p>A pilot that follows life-science researchers through their papers, counted in aggregate.</p>
+        <div class="links"><a class="go" href="careers/">Open the pilot</a></div>
       </article>
     </div>
   </section>
 
   <section class="group" id="programmes">
-    <div class="ghead"><h2>UK programmes, university by university</h2><p>Every course at one university, placed by the AI exposure of its graduates' typical jobs and what they earn.</p></div>
+    <div class="ghead"><h2>UK programmes</h2><p>Every course at one university, placed by the AI exposure of its graduates' typical jobs and what they earn.</p></div>
     <div class="editions">
       <article class="ed">
-        <span class="kick">Imperial College London · 265 programmes</span>
-        <h2>How exposed to AI is your Imperial degree?</h2>
+        <span class="kick">265 programmes</span>
+        <h3>Imperial College London</h3>
         <svg id="pvImp" viewBox="0 0 420 220" role="img" aria-label="Preview: Imperial programmes by AI exposure and pay"></svg>
-        <p>Every undergraduate, taught master's, MRes and doctoral programme, from its typical graduate jobs. The map is joined by a 15-dimension explorer with PCA.</p>
+        <p>Every undergraduate, master's, MRes and doctoral programme, plus a 15-dimension explorer.</p>
         <div class="links"><a class="go" href="imperial/">Open the map</a><a href="imperial/explore.html">Explorer</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kOx">University of Oxford · programmes</span>
-        <h2>How exposed to AI is your Oxford degree?</h2>
+        <span class="kick" id="kOx">Programmes</span>
+        <h3>University of Oxford</h3>
         <svg id="pvOx" viewBox="0 0 420 220" role="img" aria-label="Preview: Oxford programmes by AI exposure and pay"></svg>
-        <p>Every undergraduate course and every course in Oxford's graduate finder, from PPE to DPhils and Centres for Doctoral Training, linked to typical graduate jobs through its subject. Filter by division.</p>
+        <p>From PPE to DPhils and Centres for Doctoral Training. Filter by division.</p>
         <div class="links"><a class="go" href="oxford/">Open the map</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kCam">University of Cambridge · programmes</span>
-        <h2>How exposed to AI is your Cambridge degree?</h2>
+        <span class="kick" id="kCam">Programmes</span>
+        <h3>University of Cambridge</h3>
         <svg id="pvCam" viewBox="0 0 420 220" role="img" aria-label="Preview: Cambridge programmes by AI exposure and pay"></svg>
-        <p>Every course in Cambridge's undergraduate and postgraduate course finders, from Triposes to PhDs, linked to typical graduate jobs through its subject. Filter by School.</p>
+        <p>From Triposes to PhDs. Filter by School.</p>
         <div class="links"><a class="go" href="cambridge/">Open the map</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kLon">University of London · 12 member institutions</span>
-        <h2>How exposed to AI is your London degree?</h2>
+        <span class="kick">12 member institutions</span>
+        <h3>University of London</h3>
         <svg id="pvLon" viewBox="0 0 420 220" role="img" aria-label="Preview: University of London member subjects by AI exposure and pay"></svg>
-        <p>The University of London is a federation, not a single university: each member awards its own degrees. Each mark is one subject at one member, with that member's graduate pay. Open all of them, or one member:</p>
-        <div class="members" id="lonMembers"></div>
+        <p>A federation: each mark is one subject at one member.</p>
+        <details class="lon"><summary>Open one member</summary><div class="members" id="lonMembers"></div></details>
         <div class="links"><a class="go" href="london/">Open the map</a></div>
       </article>
     </div>
   </section>
 
-  <section>
-    <h2>About</h2>
-    <div class="cols">
+  <section class="group" id="about">
+    <div class="ghead"><h2>About</h2></div>
+    <div class="about">
       <p><b>AI exposure</b> uses Microsoft Research's AI applicability score: how much of a job's work people already do successfully with an AI chatbot. Its authors stress that it does not measure whether a job will be replaced, so these pages say “AI exposure”, not “cooked”. Programmes and subjects are linked to typical jobs by assumption; each page sets out how.</p>
-      <p><b>Data.</b> DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; ONS ASHE 2026; ETER, the European Tertiary Education Register (CC BY 4.0); Eurostat; IPEDS and the College Scorecard (US Department of Education); Statistics Canada (Statistics Canada Open Licence); Australia's Department of Education and TEQSA; New Zealand's Ministry of Education (Education Counts) and Tertiary Education Commission; Taiwan's Ministry of Education; South Korea's Ministry of Education and KEDI (data.go.kr); Hong Kong's University Grants Committee; Turkey's Council of Higher Education (YÖK); Malaysia's Ministry of Higher Education; Singapore's Ministry of Education (data.gov.sg); CWTS Leiden Ranking (CC0); OpenAlex (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); university course listings; Wikipedia and Wikidata. Code and data: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p>
+      <details class="data"><summary>Data sources and licences</summary><p><b>Data.</b> DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; ONS ASHE 2026; ETER, the European Tertiary Education Register (CC BY 4.0); Eurostat; IPEDS and the College Scorecard (US Department of Education); Statistics Canada (Statistics Canada Open Licence); Australia's Department of Education and TEQSA; New Zealand's Ministry of Education (Education Counts) and Tertiary Education Commission; Taiwan's Ministry of Education; South Korea's Ministry of Education and KEDI (data.go.kr); Hong Kong's University Grants Committee; Turkey's Council of Higher Education (YÖK); Malaysia's Ministry of Higher Education; Singapore's Ministry of Education (data.gov.sg); CWTS Leiden Ranking (CC0); OpenAlex (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); university course listings; Wikipedia and Wikidata. Code and data: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p></details>
     </div>
   </section>
   <footer>This site started from the charts “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e, and was built with Claude (Opus 5.5) as a test. Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the TEC, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's UGC, YÖK, Malaysia's or Singapore's education ministries, @lesliedqbb or @Ananth7e.</footer>
@@ -383,6 +398,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     cv.onmouseleave = () => { focusGroup(null); tip.hidden = true; };
     cv.onclick = () => { location.href = heroHi == null ? "world/atlas.html#c=group" : `world/atlas.html#c=group&g=${heroHi}`; };
     document.getElementById("heroN").textContent = fmt(A.n);
+    const ln = document.getElementById("leadN"); if (ln) ln.textContent = fmt(A.n);
     heroHi = undefined; focusGroup(null);
   }
   window.addEventListener("resize", () => { const c = document.querySelector("#heroMap canvas"); if (c && c.clientWidth !== heroW) hero(); });
@@ -399,56 +415,46 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const pts = ED_EU.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(ED_EU.fame === "pageviews" ? 0 : 1, 5);  // with sitelinks, the very top is an outlier (see the EU notes)
       preview("#pvEU", pts, "x", "y", { logY: true, yLabel: ED_EU.fame === "pageviews" ? "↑ fame (Wikipedia views)" : "↑ fame (Wikipedia languages)", labels: lab });
-      document.querySelector("#kEU").textContent = `EU universities · ${ED_EU.n} · 27 countries`;
+      document.querySelector("#kEU").textContent = `${ED_EU.n} universities · 27 countries`;
     }
     if (window.ED_US) {
       const rc = { NE: "--ug", MW: "--pgt", S: "--mres", W: "--pgr" };
       const pts = ED_US.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4);
       preview("#pvUS", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: lab });
-      document.querySelector("#kUS").textContent = `US universities · ${ED_US.n} · 50 states and DC`;
+      document.querySelector("#kUS").textContent = `${ED_US.n} universities · 50 states`;
     }
     if (window.ED_CA) {
       const rc = { ON: "--ug", QC: "--pgt", BC: "--pgr", PR: "--mres", AT: "--f-com" };
       const pts = ED_CA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       preview("#pvCA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
-      document.querySelector("#kCA").textContent = `Canadian universities · ${ED_CA.n} · ten provinces`;
-    }
-    if (window.ED_ATLAS) {
-      const svg = d3.select("#pvAtlas"); svg.selectAll("*").remove();
-      const Wd = 420, Ht = 220, pad = 10, P = ED_ATLAS.pts;
-      const [x0, x1] = d3.extent(P, p => p[0]), [y0, y1] = d3.extent(P, p => p[1]);
-      const k = Math.min((Wd - 2 * pad) / (x1 - x0), (Ht - 2 * pad) / (y1 - y0)), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-      const col = { uk: "--ug", eu: "--pgt", us: "--pgr", ca: "--r-ca", anz: "--r-anz", ea: "--r-ea", sa: "--r-sa", me: "--r-me" };
-      const c = Object.fromEntries(Object.entries(col).map(([e, v]) => [e, css(v)]));
-      P.forEach(([x, y, e]) => svg.append("circle").attr("cx", Wd / 2 + (x - cx) * k).attr("cy", Ht / 2 - (y - cy) * k).attr("r", 1.7).attr("fill", c[e]).attr("fill-opacity", 0.8));
-      document.querySelector("#kAtlas").textContent = `All regions · ${d3.format(",")(ED_ATLAS.n)} universities`;
+      document.querySelector("#kCA").textContent = `${ED_CA.n} universities · ten provinces`;
     }
     if (window.ED_ANZ) {
       const rc = { NSW: "--ug", ACT: "--ug", VIC: "--pgt", TAS: "--pgt", QLD: "--pgr", NT: "--pgr", WA: "--mres", SA: "--mres", NZ: "--f-com" };
       const pts = ED_ANZ.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       preview("#pvANZ", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
       const nz = ED_ANZ.pts.filter(p => p[2] === "NZ").length;
-      document.querySelector("#kANZ").textContent = `Australia & New Zealand · ${ED_ANZ.n - nz} + ${nz} universities`;
+      document.querySelector("#kANZ").textContent = `${ED_ANZ.n - nz} + ${nz} universities`;
     }
     if (window.ED_EA) {
       const rc = { TW: "--ug", KR: "--pgt", HK: "--pgr", CN: "--mres", MO: "--f-bus" };
       const pts = ED_EA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       preview("#pvEA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
-      document.querySelector("#kEA").textContent = `East Asia · ${ED_EA.n} · China, Taiwan, Korea, Hong Kong, Macau`;
+      document.querySelector("#kEA").textContent = `${ED_EA.n} universities · five systems`;
     }
     if (window.ED_SA) {
       const rc = { IN: "--ug", PK: "--pgt", SAO: "--mres", SGMY: "--pgr", ID: "--f-bus", SEO: "--f-med" };
       const pts = ED_SA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       preview("#pvSA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
-      document.querySelector("#kSA").textContent = `South & Southeast Asia · ${ED_SA.n} universities`;
+      document.querySelector("#kSA").textContent = `${ED_SA.n} universities · 13 countries`;
     }
     if (window.ED_ME) {
       const rc = { TR: "--ug", IR: "--pgt", IL: "--pgr", GULF: "--f-bus", LEV: "--f-med", EG: "--fam6" };
       const pts = ED_ME.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
       preview("#pvME", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
       const tr = ED_ME.pts.filter(p => p[2] === "TR").length;
-      document.querySelector("#kME").textContent = `Middle East · ${ED_ME.n} universities, ${tr} in Turkey`;
+      document.querySelector("#kME").textContent = `${ED_ME.n} universities, ${tr} in Turkey`;
     }
     if (window.ED_RES) {
       // universities as grey dots, research organisations as diamonds coloured by region
@@ -477,10 +483,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         svg.append("text").attr("x", side === "right" ? x + 6 : x - 6).attr("y", y + 3.5).attr("text-anchor", side === "right" ? "start" : "end")
           .attr("font-size", 10).attr("font-weight", 650).attr("fill", css("--ink")).attr("paint-order", "stroke").attr("stroke", css("--card")).attr("stroke-width", 2.5).text(d[3]);
       });
-      document.querySelector("#kRes").textContent = `Beyond universities · ${ED_RES.n} organisations`;
+      document.querySelector("#kRes").textContent = `${ED_RES.n} organisations`;
     }
     const col = { UG: "--ug", PGT: "--pgt", MRES: "--mres", PGR: "--pgr" };
-    [["#pvImp", window.ED_IMP], ["#pvOx", window.ED_OX, "#kOx", "University of Oxford · {n} programmes"], ["#pvCam", window.ED_CAM, "#kCam", "University of Cambridge · {n} programmes"], ["#pvLon", window.ED_LON]].forEach(([sel, ed, kick, tpl]) => {
+    [["#pvImp", window.ED_IMP], ["#pvOx", window.ED_OX, "#kOx", "{n} programmes"], ["#pvCam", window.ED_CAM, "#kCam", "{n} programmes"], ["#pvLon", window.ED_LON]].forEach(([sel, ed, kick, tpl]) => {
       if (!ed) return;
       const pts = ed.programmes.filter(p => p.y > 0).map(p => ({ x: p.x, y: p.y, label: p.title, colour: css(col[p.level]) }));
       preview(sel, pts, "x", "y", { logY: true, yLabel: "↑ typical pay", labels: [] });
