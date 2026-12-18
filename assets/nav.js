@@ -22,7 +22,12 @@
     ["oxford", "oxford/", "Oxford"],
     ["cambridge", "cambridge/", "Cambridge"],
     ["london", "london/", "University of London"],
+    ["visitors", "visitors/", "Visitors"],
   ];
+  // Visits are counted with GoatCounter (goatcounter.com): no cookies, and it stores neither IP addresses nor browser
+  // strings. Only on the live site, under each page's path; the visitors page reads the public counts back.
+  // Empty: no counting, and no Visitors link.
+  const GOATCOUNTER = "";  // the site's GoatCounter code: "abc" for abc.goatcounter.com
   // The University of London is a federation, not one university: its entry opens into its member institutions,
   // each a view of the London page filtered to that member (london/#m=slug)
   const LONDON = [["ucl", "UCL"], ["kcl", "King's College London"], ["lse", "LSE"], ["qmul", "Queen Mary"],
@@ -41,10 +46,11 @@
       "imperial", "imperial-explore", "oxford", "cambridge",
       { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON },
       "Beyond universities", "research"] },
-    "number-one", "world", "careers",
+    "number-one", "world", "careers", "visitors",
   ];
   // pages that exist on the live site (a menu lists only these); a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east", "research", "careers", "world", "atlas", "imperial", "imperial-explore", "oxford", "cambridge", "london"];
+  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east", "research", "careers", "world", "atlas", "imperial", "imperial-explore", "oxford", "cambridge", "london",
+    ...(GOATCOUNTER ? ["visitors"] : [])];
   const BY = Object.fromEntries(PAGES.map(([key, href, label]) => [key, { href, label }]));
 
   const CSS = `
@@ -132,6 +138,16 @@ nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
   document.addEventListener("pointerdown", e => document.querySelectorAll("nav.top .navmenu.open").forEach(b => { if (!b.contains(e.target) && b.close) b.close(); }));
   window.addEventListener("hashchange", render);
 
-  window.SiteNav = { render, PAGES, LONDON };
+  function count() {
+    if (!GOATCOUNTER || location.hostname !== "sthsci.github.io" || document.getElementById("goatcounter-js")) return;
+    const s = document.createElement("script");
+    s.id = "goatcounter-js"; s.async = true; s.src = "https://gc.zgo.at/count.js";
+    s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+    s.dataset.goatcounterSettings = JSON.stringify({ path: location.pathname || "/" });  // the hash is never sent
+    document.head.appendChild(s);
+  }
+  count();
+
+  window.SiteNav = { render, PAGES, LONDON, GOATCOUNTER };
   if (document.readyState !== "loading") render(); else document.addEventListener("DOMContentLoaded", render);
 })();
