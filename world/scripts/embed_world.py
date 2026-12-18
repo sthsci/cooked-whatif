@@ -1,9 +1,10 @@
 """
 Every university in the world pool on one map: PCA, UMAP and t-SNE of the ten measures the regional editions share,
-with tuition shown alongside but kept out of the distances, and profile groups from a mixture model.
+with tuition shown alongside but kept out of the distances, and profile groups two ways (k-means and a mixture model).
 
     python3 -I scripts/build_world.py     # data/world.csv (run first)
     python3 -I scripts/tuition_world.py   # data/tuition.csv (run before this)
+    NP=4 python3 -I scripts/groups_world.py   # data/groups.json (profile groups; heavy, best on a server)
     python3 -I scripts/embed_world.py     # data/atlas.csv, atlas.js, atlas-preview.js (home page)
 
 The space (scripts/space_world.py, shared with the Bonsai tree): research volume (log papers), highly cited share,
@@ -11,21 +12,17 @@ global profile (log Wikipedia language editions), AI exposure, hands-on work, ag
 graduates, and the STEM, health and arts & humanities shares, each z-scored across the pool and capped at +-3, then
 weighted by block (Multiple Factor Analysis) so that the five subject-mix measures, which largely move together,
 count about as much as one measure. Tuition (log of US$ PPP + 1,000, data/tuition.csv) is shown on every card and can
-colour the map, but takes no part in the distances: country explains 77% of it. For the maps, a missing value counts
-as average (0); the profile groups treat it as unknown instead.
+colour the map, but takes no part in the distances: country explains 77% of it. For the maps and k-means, a missing
+value counts as average (0); the mixture model treats it as unknown instead.
 
 Outputs, in the order of data/world.csv (the same order as data.js):
 - PCA (first four components), UMAP (n_neighbors 30, min_dist 0.35) and t-SNE (perplexity 40), all 2D, seed 7.
 - How faithful each is: share of each university's 10 nearest neighbours (in the space) kept in 2D, and
   scikit-learn's trustworthiness at k = 10.
-- Profile groups: a Gaussian mixture fitted by extreme deconvolution (Bovy, Hogg & Roweis 2011). Each university's
-  measures are taken as its true profile plus noise of known size (its error bars: 0.1 measured, 0.5 estimated, a
-  missing value marginalised out), and true profiles as drawn from K groups, each a full-covariance Gaussian.
-  K is chosen by BIC (ICL reported too), from 6 seeded starts for each K. Every university gets a probability of
-  belonging to each group; the top two are kept. Those probabilities are relative, so each university is also tested
-  against its most likely group (Mahalanobis distance against a chi-square, p < 0.01 marks it as unlike most of the group).
-  Stability: refits on bootstrap resamples, compared by adjusted
-  Rand index. Agreement with the k-means groups used before (k = 7 on the eleven unweighted measures) is reported.
+- Profile groups, two ways, from data/groups.json (scripts/groups_world.py, run before this): k-means, and a Student-t
+  mixture fitted by extreme deconvolution with K by BIC. Both come with how often each university stays in its group
+  when the grouping is refitted on bootstrap resamples; the mixture also with its model probability and a test of how
+  typical each university is of its group. Groups are named here by fixed rules on their centres.
 - Each university's three nearest neighbours in the space, and its nearest neighbour in another region.
 - Fame against look-alikes: each university's global profile (log Wikipedia language editions, z-scored) minus the
   average of the 15 universities most like it in research volume, highly cited share and the STEM, health and arts
@@ -38,12 +35,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.special import logsumexp
-from scipy.stats import chi2
-from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
 from sklearn.manifold import TSNE, trustworthiness
-from sklearn.metrics import adjusted_rand_score
 from sklearn.neighbors import NearestNeighbors
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -51,77 +44,8 @@ from space_world import BLOCK_NAMES, FEATURES, KEYS, SPACE, SPACE_KEYS, load, sp
 
 ROOT = Path(__file__).resolve().parent.parent
 SEED, K_NN = 7, 10
-K_RANGE, STARTS, N_BOOT, SURE, ODD = range(2, 13), 6, 10, 0.8, 0.01
-MISSING_VAR = 1e4  # error variance for a missing value: so large that it is marginalised out
+SURE = 0.8  # "clearly in one group": in it in at least 80% of refits
 K_LOOK, LOOK = 15, ["research", "impact", "stem", "health", "arts"]
-
-
-# ---------------------------------------------------------------- the mixture model (extreme deconvolution)
-
-def xd_fit(X, var, K, seed, iters=600, tol=1e-6, reg=1e-3, cov="full"):
-    """EM for a mixture of K full-covariance Gaussians observed with known diagonal noise var (n, d).
-    Universities share their noise pattern with many others (14 patterns in all), so each E-step inverts one
-    matrix per pattern and group rather than one per university."""
-    n, d = X.shape
-    pat, pid = np.unique(var, axis=0, return_inverse=True)
-    rows = [np.flatnonzero(pid.ravel() == p) for p in range(len(pat))]
-    km = KMeans(n_clusters=K, n_init=1, random_state=seed).fit(X)
-    alpha = np.bincount(km.labels_, minlength=K) / n
-    m = km.cluster_centers_.copy()
-    V = np.stack([np.cov(X[km.labels_ == k].T) + 0.05 * np.eye(d) if (km.labels_ == k).sum() > d else np.eye(d)
-                  for k in range(K)])
-    prev = -np.inf
-    for it in range(iters):
-        logp, VTis, Bs = np.empty((n, K)), [], []
-        for p, idx in enumerate(rows):
-            T = V + np.diag(pat[p])[None]
-            Ti = np.linalg.inv(T)
-            _, ld = np.linalg.slogdet(T)
-            diff = X[idx][:, None, :] - m[None]
-            logp[idx] = np.log(alpha)[None] - 0.5 * (np.einsum("nkd,kde,nke->nk", diff, Ti, diff) + ld[None] + d * np.log(2 * np.pi))
-            VTis.append(V @ Ti)
-            Bs.append(V - VTis[-1] @ V)
-        ll = logsumexp(logp, axis=1)
-        q = np.exp(logp - ll[:, None])
-        L = float(ll.sum())
-        if L - prev < tol * n:
-            break
-        prev = L
-        bb, Bsum = np.empty((n, K, d)), np.zeros((K, d, d))
-        for p, idx in enumerate(rows):
-            bb[idx] = m[None] + np.einsum("kdf,nkf->nkd", VTis[p], X[idx][:, None, :] - m[None])
-            Bsum += np.einsum("nk,kde->kde", q[idx], Bs[p])
-        qs = q.sum(0)
-        alpha = qs / n
-        m = np.einsum("nk,nkd->kd", q, bb) / qs[:, None]
-        db = bb - m[None]
-        S_k = np.einsum("nk,nkd,nke->kde", q, db, db) + Bsum
-        if cov == "tied":      # one covariance shared by every group: groups differ only in where they sit
-            V = np.repeat((S_k.sum(0) / n)[None], K, axis=0) + reg * np.eye(d)
-        elif cov == "diag":    # each group its own spread per measure, no correlations within a group
-            V = np.stack([np.diag(np.diag(S_k[k]) / qs[k]) for k in range(K)]) + reg * np.eye(d)
-        else:                  # each group its own full covariance
-            V = S_k / qs[:, None, None] + reg * np.eye(d)
-    npar = {"full": K * (d + d * (d + 1) / 2), "diag": K * 2 * d, "tied": K * d + d * (d + 1) / 2}[cov] + (K - 1)
-    bic = -2 * L + npar * np.log(n)
-    ent = -float(np.sum(q * np.log(np.clip(q, 1e-300, None))))
-    return dict(L=L, bic=bic, icl=bic + 2 * ent, alpha=alpha, m=m, V=V, q=q, iters=it + 1)
-
-
-def xd_predict(f, X, var):
-    """Membership probabilities of new points under a fitted mixture."""
-    n, d = X.shape
-    logp = np.empty((n, len(f["alpha"])))
-    for i in range(n):
-        T = f["V"] + np.diag(var[i])[None]
-        diff = X[i][None] - f["m"]
-        _, ld = np.linalg.slogdet(T)
-        logp[i] = np.log(f["alpha"]) - 0.5 * (np.einsum("kd,kde,ke->k", diff, np.linalg.inv(T), diff) + ld)
-    return np.exp(logp - logsumexp(logp, axis=1)[:, None])
-
-
-def best_fit(X, var, K, starts=STARTS, cov="full"):
-    return max((xd_fit(X, var, K, s, cov=cov) for s in range(starts)), key=lambda f: f["L"])
 
 
 # ---------------------------------------------------------------- describing groups
@@ -154,11 +78,14 @@ def name_group(c, labels, taken=()):
         (v["stem"] > 0.6 and v["research"] > 0.2, "STEM-leaning research universities"),
         (v["profile"] > 0.5 and v["age"] > 0.4, "Older, well-known universities"),
         (v["arts"] > 0.3 and v["profile"] > 0, "Arts-strong comprehensive universities"),
+        (v["profile"] > 0.3 and abs(v["stem"]) < 0.5 and v["research"] > -0.3, "Broad comprehensive universities"),
+        (v["research"] < -0.8 and v["stem"] < -0.4, "Teaching-focused colleges"),
         (v["stem"] > 1.0, "Technical universities"),
         (v["arts"] > 1.0, "Arts and humanities colleges"),
         (v["research"] > 0.8 and v["profile"] > 0.8, "Famous research universities"),
         (v["research"] > 0.5, "Research universities"),
         (v["age"] < -0.4 and v["research"] > -0.2, "Younger comprehensive universities"),
+        (v["age"] < -0.8 and v["research"] < -0.2, "Younger teaching universities"),
         (v["ai"] > 0.4 and v["research"] < -0.3, "Desk-based teaching universities"),
         (v["hands_on"] > 0.4 and v["research"] < -0.3, "Hands-on teaching universities"),
         (v["research"] < -0.3, "Teaching universities"),
@@ -209,68 +136,53 @@ def corr_with(Z, P):
     return out
 
 
-def fit_groups(w, sp):
-    """The mixture model: K by BIC, membership probabilities, stability, and the groups described."""
-    Xs, Ss = sp["Xs"], sp["Ss"]
-    X = np.nan_to_num(Xs, nan=0.0)
-    var = np.where(np.isnan(Xs), MISSING_VAR, Ss ** 2)
-    fits = {}
-    for K in K_RANGE:
-        fits[K] = best_fit(X, var, K)
-        print(f"  K={K:2d} BIC {fits[K]['bic']:9.1f}  ICL {fits[K]['icl']:9.1f}", flush=True)
-    K = min(fits, key=lambda k: fits[k]["bic"])
-    f = fits[K]
-    # how typical each university is of its most likely group: its Mahalanobis distance to the group's centre (group
-    # spread plus its own error bars; missing values drop out) against a chi-square with one degree per known measure.
-    # A university unlike every group still gets a high probability for the one that fits it least badly; this flags it.
-    g0 = f["q"].argmax(1)
-    d2 = np.array([(X[i] - f["m"][g0[i]]) @ np.linalg.solve(f["V"][g0[i]] + np.diag(var[i]), X[i] - f["m"][g0[i]]) for i in range(len(X))])
-    typical = chi2.sf(d2, (~np.isnan(Xs)).sum(1))
-    # groups ordered by research volume, most research first
-    order = np.argsort(-f["m"][:, SPACE_KEYS.index("research")])
-    q = f["q"][:, order]
-    m = f["m"][order] / sp["wt"]                      # back to unweighted z-scores
-    top2 = np.argsort(-q, axis=1)[:, :2]
-    p2 = np.take_along_axis(q, top2, axis=1)
-    lab = top2[:, 0]
-    # stability: refit on bootstrap resamples, label everyone with the refit, compare with the full fit
-    rng = np.random.default_rng(SEED)
-    boot = []
-    for _ in range(N_BOOT):
-        idx = rng.integers(0, len(X), len(X))
-        fb = best_fit(X[idx], var[idx], K, starts=3)
-        boot.append(adjusted_rand_score(lab, xd_predict(fb, X, var).argmax(1)))
-    # agreement with the k-means groups used until this rebuild (k = 7 on the eleven unweighted measures)
-    old = KMeans(n_clusters=7, n_init=50, random_state=SEED).fit_predict(np.nan_to_num(sp["Z"], nan=0.0))
-    ari_old = adjusted_rand_score(old, lab)
-    # describe: deconvolved centres for the ten space measures; for tuition, the membership-weighted average fee
+def grouping(w, sp, G, key):
+    """One of the two groupings in data/groups.json, named and described for the atlas."""
+    g = G[key]
+    lab, same, K = np.array(g["labels"]), np.array(g["refit_same"]), g["k"]
+    cent = np.array(g["centres"])                     # unweighted z-scores of the ten space measures
     Zt = sp["Z"][:, KEYS.index("tuition")]
     proxy = (w.field_source == "research proxy").to_numpy()
-    okt = ~np.isnan(Zt)
     groups, taken = [], []
-    for g in range(K):
-        c11 = np.zeros(len(KEYS))
-        c11[SPACE] = m[g]
-        c11[KEYS.index("tuition")] = np.sum(q[okt, g] * Zt[okt]) / np.sum(q[okt, g])
-        name = name_group(m[g], SPACE_KEYS, taken)
+    for k in range(K):
+        mm, c11 = lab == k, np.zeros(len(KEYS))
+        c11[SPACE] = cent[k]
+        c11[KEYS.index("tuition")] = np.nanmean(Zt[mm])  # members' average fee, for comparison only
+        name = name_group(cent[k], SPACE_KEYS, taken)
         taken.append(name)
-        mm = lab == g
-        groups.append(dict(name=name, desc=describe_group(m[g], SPACE_KEYS), n=int(mm.sum()),
-                           sure=int((mm & (p2[:, 0] >= SURE)).sum()), weight=round(float(f["alpha"][order][g]), 3),
+        sure = mm & (same >= 100 * SURE)
+        groups.append(dict(name=name, desc=describe_group(cent[k], SPACE_KEYS), n=int(mm.sum()), sure=int(sure.sum()),
                            est=round(float(proxy[mm].mean()), 2),  # share whose subject mix is estimated from research
                            centroid=[round(float(v), 2) for v in c11],
-                           eds={k: int(v) for k, v in w.ed[mm].value_counts().items()},
-                           examples=w[mm & (p2[:, 0] >= SURE)].sort_values("fame", ascending=False).short.head(3).tolist()))
-    summary = dict(method="extreme-deconvolution Gaussian mixture", k=K, criterion="BIC", sure=SURE, starts=STARTS,
-                   table=[dict(k=k, bic=round(fits[k]["bic"], 1), icl=round(fits[k]["icl"], 1)) for k in fits],
-                   k_icl=min(fits, key=lambda k: fits[k]["icl"]),
-                   unsure=round(float(np.mean(p2[:, 0] < SURE)), 3),
-                   stability=dict(mean=round(float(np.mean(boot)), 3), min=round(float(np.min(boot)), 3),
-                                  max=round(float(np.max(boot)), 3), n=N_BOOT),
-                   ari_kmeans=round(float(ari_old), 3))
-    summary["odd"] = ODD
-    summary["n_odd"] = int((typical < ODD).sum())
-    return groups, lab, top2, p2, summary, typical
+                           eds={e: int(v) for e, v in w.ed[mm].value_counts().items()},
+                           # best known among those that stay in the group; others if fewer than three do
+                           examples=(w[sure].sort_values("fame", ascending=False).short.head(3).tolist() +
+                                     w[mm & ~sure].sort_values("fame", ascending=False).short.tolist())[:3]))
+        if key == "mix":
+            groups[-1].update(weight=g["weights"][k], nu=g["nu"][k])
+    summary = dict(k=K, starts=g["starts"], n_boot=G["n_boot"], stability=g["stability"], nmi_region=g["nmi_region"],
+                   unsure=round(float(np.mean(same < 100 * SURE)), 3))
+    out = dict(groups=groups, group=lab.tolist(), summary=summary,
+               memb=[[int(a), int(s), int(b), int(t)] for a, s, b, t in zip(lab, same, g["refit_alt"], g["refit_alt_share"])])
+    if key == "mix":
+        prob, fit_p = np.array(g["prob"]), np.array(g["fit_p"])
+        summary.update(criterion=g["criterion"], table=g["table"], k_icl=g["k_icl"], odd=g["odd"],
+                       n_odd=int((fit_p < g["odd"]).sum()), unsure_model=round(float(np.mean(prob < SURE)), 3))
+        out.update(prob=[int(round(100 * p)) for p in prob], odd=[int(i) for i in np.flatnonzero(fit_p < g["odd"])])
+    return out
+
+
+def group_columns(G, GR, key):
+    """atlas.csv columns for one grouping: group, share of refits in it, the other group it went to most often."""
+    g, names = GR[key], [x["name"] for x in GR[key]["groups"]]
+    m = np.array(g["memb"])
+    cols = {f"{key}_group": m[:, 0], f"{key}_group_name": [names[a] for a in m[:, 0]], f"{key}_refits_pct": m[:, 1],
+            f"{key}_alt_name": [names[b] if t > 0 and b < len(names) else "" for b, t in zip(m[:, 2], m[:, 3])],
+            f"{key}_alt_refits_pct": m[:, 3]}
+    if key == "mix":
+        cols["mix_prob_pct"] = g["prob"]
+        cols["mix_fit_p"] = G["mix"]["fit_p"]
+    return cols
 
 
 def main():
@@ -297,8 +209,9 @@ def main():
     for name, Y in [("pca", P[:, :2]), ("umap", U), ("tsne", T)]:
         fid[name] = dict(knn=round(knn_kept(X, Y), 3), trust=round(float(trustworthiness(X, Y, n_neighbors=K_NN)), 3))
 
-    print("profile groups (mixture model):")
-    groups, grp, top2, p2, mix, typical = fit_groups(w, sp)
+    G = json.loads((ROOT / "data" / "groups.json").read_text())
+    assert G["ids"] == w.id.tolist(), "data/groups.json is out of date: rerun scripts/groups_world.py"
+    GR = {key: grouping(w, sp, G, key) for key in ("km", "mix")}
 
     # neighbours in the space
     nn = NearestNeighbors(n_neighbors=60).fit(X)
@@ -321,9 +234,7 @@ def main():
     out = pd.DataFrame({"id": w.id, "ed": w.ed, "name": w.name,
                         "pc1": P[:, 0], "pc2": P[:, 1], "pc3": P[:, 2], "pc4": P[:, 3],
                         "umap1": U[:, 0], "umap2": U[:, 1], "tsne1": T[:, 0], "tsne2": T[:, 1],
-                        "group": grp, "group_name": [groups[g]["name"] for g in grp], "group_p": p2[:, 0],
-                        "group2": top2[:, 1], "group2_name": [groups[g]["name"] for g in top2[:, 1]], "group2_p": p2[:, 1],
-                        "group_fit_p": typical,
+                        **{c: v for key in ("km", "mix") for c, v in group_columns(G, GR, key).items()},
                         "nearest_abroad": [w.id.iat[j] if j >= 0 else "" for j in abroad],
                         "tuition_ppp": w.tuition_ppp, "fame_vs_lookalikes": hype})
     out.round(4).to_csv(ROOT / "data" / "atlas.csv", index=False)
@@ -339,9 +250,8 @@ def main():
         pca=dict(xy=r3(Ps), dims=4, var=r3(pca.explained_variance_ratio_), corr=[r3(R[:, j]) for j in range(4)]),
         umap=dict(xy=r3(scale(U))), tsne=dict(xy=r3(scale(T))),
         fidelity=fid, k_nn=K_NN,
-        groups=groups, group=grp.tolist(), mixture=mix,
-        memb=[[int(a), int(round(100 * pa)), int(b), int(round(100 * pb))] for (a, b), (pa, pb) in zip(top2, p2)],
-        odd=[int(i) for i in np.flatnonzero(typical < ODD)],  # unlike most of their group (fit p < ODD)
+        groupings=dict(default="km", order=["km", "mix"], agree=G["agree"],
+                       km=dict(label="k-means", **GR["km"]), mix=dict(label="Mixture model", **GR["mix"])),
         near=near, abroad=abroad,
         mix=dict(observed=round(float(region_mix.mean()), 3), expected=round(expected, 3),
                  by_ed={e: round(float(region_mix[(w.ed == e).to_numpy()].mean()), 3) for e in share.index}),
@@ -355,20 +265,19 @@ def main():
     # a light copy for the home page preview: UMAP position, region and profile group of every university
     Us = scale(U)
     prev = dict(n=n, counts={k: int(v) for k, v in w.ed.value_counts().items()}, measures=len(SPACE),
-                groups=[dict(name=g["name"], desc=g["desc"], n=g["n"]) for g in groups],
-                pts=[[round(float(x), 2), round(float(y), 2), e, int(gi)] for (x, y), e, gi in zip(Us, w.ed, grp)])
+                groups=[dict(name=g["name"], desc=g["desc"], n=g["n"]) for g in GR["km"]["groups"]],
+                pts=[[round(float(x), 2), round(float(y), 2), e, int(gi)] for (x, y), e, gi in zip(Us, w.ed, GR["km"]["group"])])
     (ROOT / "atlas-preview.js").write_text("window.ED_ATLAS = " + json.dumps(prev, separators=(",", ":")) + ";\n")
     print(f"{n} universities; weights {dict((k, round(float(v), 3)) for k, v in wt.items())}")
     print(f"PCA var {np.round(pca.explained_variance_ratio_, 3)}")
     print("fidelity", fid)
     print(f"neighbours from another region: {region_mix.mean():.3f} (if region did not matter: {expected:.3f})",
           blob["mix"]["by_ed"])
-    print(f"unlike their group (fit p < {ODD}): {mix['n_odd']}:", w.short[typical < ODD].tolist()[:40])
-    print(f"mixture: K={mix['k']} by BIC (ICL picks {mix['k_icl']}); unsure {mix['unsure']:.0%}; "
-          f"bootstrap ARI {mix['stability']}; ARI with the old k-means groups {mix['ari_kmeans']}")
-    for g in groups:
-        print(f"  {g['n']:4d} (sure {g['sure']:4d})  {g['name']:<38} {g['desc']:<55} {g['eds']}  e.g. {', '.join(g['examples'])}")
-        print("        ", {k: v for k, v in zip(KEYS, g["centroid"]) if abs(v) >= 0.3})
+    print(f"the two groupings agree at ARI {G['agree']}")
+    for key in ("km", "mix"):
+        print(key, GR[key]["summary"] if key == "km" else {k: v for k, v in GR[key]["summary"].items() if k != "table"})
+        for g in GR[key]["groups"]:
+            print(f"  {g['n']:4d} (sure {g['sure']:4d}, est {g['est']:.2f})  {g['name']:<40} {g['desc']:<55} e.g. {', '.join(g['examples'])}")
     print("correlations with the axes")
     for j in range(4):
         print(f"  PC{j + 1}", {k: round(float(v), 2) for k, v in zip(KEYS, R[:, j]) if abs(v) > .3})

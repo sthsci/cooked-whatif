@@ -24,6 +24,7 @@
   --shadow: 0 10px 30px rgba(0, 0, 0, .10), 0 1px 3px rgba(0, 0, 0, .06);
   --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212; --sa: #1295a5; --me: #b8327a; --other: #6b6a64;
   --g0: #2a78d6; --g1: #eb6834; --g2: #1baf7a; --g3: #d55181; --g4: #c99212; --g5: #7c5cc4; --g6: #5e8f2a;
+  --g7: #c8364b; --g8: #1295a5; --g9: #8a6d3b; --g10: #b8327a; --g11: #6b6a64;
   --pos: #2a78d6; --neg: #d95926;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -35,6 +36,7 @@
     --shadow: 0 10px 30px rgba(0, 0, 0, .45); --accent: #3987e5;
     --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531; --sa: #2bb0bf; --me: #cf5296; --other: #9a9890;
     --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
+    --g7: #d9536a; --g8: #2bb0bf; --g9: #b08d57; --g10: #cf5296; --g11: #9a9890;
     --pos: #5a9bea; --neg: #e2743f;
   }
 }
@@ -144,6 +146,16 @@ table.load th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .0
 table.load td.c { border-radius: 4px; }
 table.load tr.supp td { color: var(--ink-3); }
 table.load tr.supp small { font-size: 11px; }
+.seg.sm { padding: 2px; }
+.seg.sm button { padding: 3px 10px; font-size: 12.5px; }
+.gm { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 12px; }
+table.cmp { min-width: 600px; margin-bottom: 18px; }
+table.cmp td { text-align: left; vertical-align: top; color: var(--ink-2); }
+table.cmp td:first-child { color: var(--ink); width: 30%; }
+table.cmp th { text-align: left; cursor: pointer; }
+table.cmp th:first-child { cursor: default; }
+table.cmp .on { background: var(--chip); color: var(--ink); }
+table.cmp b { font-variant-numeric: tabular-nums; }
 .scroll { overflow-x: auto; }
 .mixrows { display: grid; gap: 6px; max-width: 640px; }
 .mixrows .r { display: grid; grid-template-columns: 170px 1fr 48px; gap: 10px; align-items: center; font-size: 13.5px; }
@@ -194,8 +206,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </section>
 
   <section>
-    <h2 id="grpH">Profile groups</h2>
-    <p class="sub" id="grpSub">A statistical model sorts the universities into groups by their ten measures, and says how sure it is about each one. Click a group to show it alone.</p>
+    <h2 id="grpH">Profile groups, two ways</h2>
+    <p class="sub" id="grpSub">Two methods sort the universities into groups by their ten measures. Switch between them here or above the map. Click a group to show it alone.</p>
+    <div class="gm"><span class="seg" id="gmSeg" role="group" aria-label="Grouping method"></span><span class="sub" id="gmNote" style="margin:0"></span></div>
+    <div class="scroll"><table class="load cmp" id="gmCmp"></table></div>
     <div class="groups" id="groups"></div>
   </section>
 
@@ -218,7 +232,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div>
         <p><b>The universities.</b> <span id="poolDesc">Every university in the regional editions of this site.</span> Each edition chose its universities in its own way, so this is broad but not a census of the world.</p>
         <p><b>The ten measures.</b> Research volume (Leiden Ranking papers 2021–2024, or OpenAlex works scaled to Leiden), highly cited share (Leiden's top 10%, or OpenAlex citedness calibrated to it), global profile (Wikipedia language editions), AI exposure and hands-on work (the Microsoft Research scores of each university's graduate fields), age, the share of women graduates, and the STEM (without health), health and arts &amp; humanities shares. Research volume, profile and age are logged. Each measure is z-scored across all universities and capped at ±3. They are the measures of the <a href="./">World #1 page</a>, except that women's share is used as it is rather than as distance from 50%.</p>
-        <p><b>Weighting.</b> Some measures move together, and counting each one fully would let their shared pattern decide most distances: the five subject-mix measures (AI exposure, hands-on work and the three field shares) would carry about half of every distance. So the measures are weighted by block, as in multiple factor analysis: each block is scaled so that its strongest shared pattern counts as much as one measure. <span id="wDesc"></span> In the maps a missing value counts as average; the profile groups treat it as unknown instead.</p>
+        <p><b>Weighting.</b> Some measures move together, and counting each one fully would let their shared pattern decide most distances: the five subject-mix measures (AI exposure, hands-on work and the three field shares) would carry about half of every distance. So the measures are weighted by block, as in multiple factor analysis: each block is scaled so that its strongest shared pattern counts as much as one measure. <span id="wDesc"></span> In the maps and k-means a missing value counts as average; the mixture model treats it as unknown instead.</p>
         <p><b>Tuition.</b> What a home student pays a year in tuition and compulsory fees for a full-time first degree, at sticker price, before grants, scholarships or loans, for the latest year available (mostly 2024/25 to 2026/27). <span id="feeCov"></span> Each figure is either the university's own (published, or reported in official statistics), a fee set by law for every university of its kind (England's cap, free public universities in much of Europe and the Middle East), or, where neither exists, a country's typical fee for its sector, marked ‡ in the card. Fees are converted to US dollars at purchasing power for household consumption (World Bank, for the fee's year), so a fee weighs what it costs in its own country, not at the exchange rate. Every figure and its source is listed in <a href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/tuition.csv">tuition.csv</a>. Tuition is shown on every card, can colour the map and drives the Fame &amp; fees view, but takes no part in placing universities, in their neighbours or in the profile groups: country alone explains about three quarters of the differences in fees, so inside the distances tuition mostly marked out each country. A university without a reliable figure is left out of Fame &amp; fees.</p>
       </div>
       <div>
@@ -244,7 +258,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             crossorigin="anonymous" async></script>
   </section>
 
-  <footer><b>Acknowledgement.</b> The site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. The Fame &amp; fees view is after “The most overrated universities :)” by @shokhkarim1212. Built with Claude (Opus 5.5) as a test; none of these authors has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr; Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Tuition: official fee data and university fee pages, each listed in <a href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/tuition.csv">tuition.csv</a> (among them IPEDS, Eurydice, Statistics Canada, Australia's Department of Education, Taiwan's Ministry of Education, KOSAF via data.go.kr, Hong Kong's government, China's provincial fee standards, YÖK Atlas and UNESCO's PEER profiles); price levels: World Bank PPP conversion factors and exchange rates (CC BY 4.0), and the Asian Development Bank's ICP 2021 results for Taiwan. Methods: scikit-learn (PCA, t-SNE), umap-learn, a Gaussian mixture fitted by extreme deconvolution (Bovy, Hogg and Roweis, <i>Annals of Applied Statistics</i>, 2011; implemented here), Bonsai and Bonsai-scout (de Groot, Morillo Leonardo, Pachkov and van Nimwegen, University of Basel; CC BY-NC 4.0). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+  <footer><b>Acknowledgement.</b> The site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. The Fame &amp; fees view is after “The most overrated universities :)” by @shokhkarim1212. Built with Claude (Opus 5.5) as a test; none of these authors has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr; Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Tuition: official fee data and university fee pages, each listed in <a href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/tuition.csv">tuition.csv</a> (among them IPEDS, Eurydice, Statistics Canada, Australia's Department of Education, Taiwan's Ministry of Education, KOSAF via data.go.kr, Hong Kong's government, China's provincial fee standards, YÖK Atlas and UNESCO's PEER profiles); price levels: World Bank PPP conversion factors and exchange rates (CC BY 4.0), and the Asian Development Bank's ICP 2021 results for Taiwan. Methods: scikit-learn (PCA, t-SNE), umap-learn, k-means (scikit-learn), a Student-t mixture (Peel and McLachlan, <i>Statistics and Computing</i>, 2000) fitted by extreme deconvolution (Bovy, Hogg and Roweis, <i>Annals of Applied Statistics</i>, 2011; implemented here), Bonsai and Bonsai-scout (de Groot, Morillo Leonardo, Pachkov and van Nimwegen, University of Basel; CC BY-NC 4.0). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
@@ -277,8 +291,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const NUM = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
   const NS = F.filter(f => f.space !== false).length, NW = NUM[NS] || String(NS);  // the measures that place universities (tuition is shown, not used)
   const PCL = A.pca.corr || A.pca.loadings;  // how each measure goes with each principal component
-  const MB = A.memb || null, SURE = A.mixture ? A.mixture.sure : 0.8;  // each university's top two groups and their probabilities (%)
-  const ODD = new Set(A.odd || []);  // universities unlike most of their own group
+  const GS = A.groupings, SURE = 0.8;  // the two groupings; "clearly in a group": in it in 80% or more of refits
+  GS.order.forEach(k => { GS[k].key = k; GS[k].oddSet = new Set(GS[k].odd || []); });
+  let GM = GS[GS.default];  // the grouping shown
   const MKEY = W.measures.map(m => m.key);
   const PX = new Set([3, 4, 7, 8, 9]);  // measures that come from the field mix, so from the research proxy where px  // World #1 keys, same order as the features
   const andList = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
@@ -291,7 +306,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (JT >= 0) { raw[JT] = TU.usd[i]; if (TU.usd[i] == null) miss.add(JT); }
     if (HY) raw[JH] = HY.z[i];
     return { i, id, ed: w.ed, name: w.name, short: w.short || w.name, where: w.where, raw, miss, tb: TU.basis[i] || "",
-      est: w.est || [0, 0], px: !!w.px, group: A.group[i], f: A.feat.map(col => col[i]), fame: w.raw[2] || 0,
+      est: w.est || [0, 0], px: !!w.px, group: GM.group[i], f: A.feat.map(col => col[i]), fame: w.raw[2] || 0,
       rs: w.raw[0] > 0 && w.raw[1] != null ? [Math.log10(w.raw[0]), w.raw[1]] : null,
       fz: JT >= 0 && HY && TU.usd[i] != null && HY.z[i] != null ? [TU.usd[i], HY.z[i]] : null };
   });
@@ -310,7 +325,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const fameRank = U.slice().sort((a, b) => b.fame - a.fame);
 
   // ---- state -------------------------------------------------------------------------------
-  const state = { m: "umap", px: 0, py: 1, c: "region", pin: null, hideEd: new Set(), hideGrp: new Set(), arrows: true, labels: true, orgs: true };
+  const state = { gm: GS.default, m: "umap", px: 0, py: 1, c: "region", pin: null, hideEd: new Set(), hideGrp: new Set(), arrows: true, labels: true, orgs: true };
   function readHash() {
     const q = new URLSearchParams(location.hash.slice(1));
     if (METHODS.some(m => m[0] === q.get("m"))) state.m = q.get("m");
@@ -323,15 +338,29 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (state.pin && state.m === "research" && !state.pin.rs) state.pin = null;
     if (state.pin && state.m === "fees" && !state.pin.fz) state.pin = null;
     state.orgs = q.get("o") !== "0";
+    useGrouping(GS[q.get("gm")] ? q.get("gm") : GS.default);
     const g = q.get("g"); state.hideGrp = new Set();
-    if (g !== null && A.groups[+g]) A.groups.forEach((_, k) => { if (k !== +g) state.hideGrp.add(k); });
+    if (g !== null && GM.groups[+g]) GM.groups.forEach((_, k) => { if (k !== +g) state.hideGrp.add(k); });
+  }
+  function useGrouping(k) {
+    state.gm = k; GM = GS[k];
+    U.forEach(u => { u.group = GM.group[u.i]; });
+  }
+  function setGrouping(k) {  // switch method: show its groups on the map
+    if (!GS[k]) return;
+    if (k !== state.gm) { useGrouping(k); state.hideGrp.clear(); }
+    state.c = "group";
+    render(false);
+    if (hoverU && !state.pin) showCard(hoverU, false);
+    if (state.pin) showCard(state.pin, true);
   }
   function writeHash() {
     const q = new URLSearchParams();
     q.set("m", state.m);
     if (state.m === "pca" && (state.px !== 0 || state.py !== 1)) q.set("pc", `${state.px + 1}-${state.py + 1}`);
     q.set("c", state.c);
-    if (state.hideGrp.size === A.groups.length - 1) q.set("g", A.groups.findIndex((_, k) => !state.hideGrp.has(k)));
+    if (state.gm !== GS.default) q.set("gm", state.gm);
+    if (state.hideGrp.size === GM.groups.length - 1) q.set("g", GM.groups.findIndex((_, k) => !state.hideGrp.has(k)));
     if (state.pin) q.set("u", state.pin.id);
     if (state.m === "research" && !state.orgs) q.set("o", "0");
     history.replaceState(null, "", "#" + q.toString());
@@ -465,7 +494,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     dots.sort((a, b) => (shown(a) - shown(b)) || (a.fame - b.fame));
     const t = animate ? dots.transition().duration(1100).ease(d3.easeCubicInOut).delay(d => (d.i % 9) * 18) : dots;
     t.attr("cx", X).attr("cy", Y).attr("r", rad)
-      .attr("fill", colour).attr("fill-opacity", d => !shown(d) ? 0.07 : state.m === "research" && state.orgs ? 0.6 : state.c === "group" && MB && d.kind !== "org" && MB[d.i][1] < 100 * SURE ? 0.38 : 0.84).attr("stroke-opacity", d => shown(d) ? 0.9 : 0);
+      .attr("fill", colour).attr("fill-opacity", d => !shown(d) ? 0.07 : state.m === "research" && state.orgs ? 0.6 : state.c === "group" && d.kind !== "org" && GM.memb[d.i][1] < 100 * SURE ? 0.38 : 0.84).attr("stroke-opacity", d => shown(d) ? 0.9 : 0);
     drawOrgs(animate);
     return t;
   }
@@ -679,7 +708,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   function render(animate) {
     fit(); colourScale();
     gArr.selectAll("*").remove(); gLinks.selectAll("*").remove(); gRing.selectAll("*").remove(); gLbl.selectAll("*").remove();
-    drawGrid(); drawCaption(); legend(); controls();
+    drawGrid(); drawCaption(); legend(); controls(); groupPanel();
     document.getElementById("mNote").innerHTML = NOTES[state.m]();
     document.querySelectorAll("#fid .box").forEach(b => b.classList.toggle("on", b.dataset.m === state.m));
     const t = drawDots(animate);
@@ -744,12 +773,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div class="nb">A research organisation, not a university: no graduates, so no AI exposure or field shares, and no place in the other three views.${card.classList.contains("pinned") ? ` <a href="../research/">Open Research powerhouses →</a>` : ""}</div>
       <div class="fn">* OpenAlex, over all its institutes, on the Leiden Ranking's scale: Leiden does not rank research organisations</div>`;
   }
-  function groupLine(u) {  // the profile group, or the two it sits between
-    const dot = g => `<span style="color:${css("--g" + g)}">●</span> ${A.groups[g].name}`;
-    if (!MB) return dot(u.group);
-    const [g1, p1, g2, p2] = MB[u.i];
-    const line = p1 >= 100 * SURE ? `${dot(g1)} <span class="pc">${p1}% sure</span>` : `Between ${dot(g1)} <span class="pc">${p1}%</span> and ${dot(g2)} <span class="pc">${p2}%</span>`;
-    return ODD.has(u.i) ? line + `<br><span class="pc">Unlike most of this group: it fits none of the ${NUM[A.groups.length] || A.groups.length} closely, and this one least badly</span>` : line;
+  function groupLine(u) {  // the profile group, how often refits keep it there, or the two it sits between
+    const G = GM, dot = g => `<span style="color:${css("--g" + g)}">●</span> ${G.groups[g].name}`;
+    const [g1, p1, g2, p2] = G.memb[u.i], tag = `<span class="pc">${G.label}:</span> `;
+    const model = G.prob ? ` <span class="pc">(model ${G.prob[u.i]}%)</span>` : "";
+    const line = p1 >= 100 * SURE || !p2 || !G.groups[g2] ? `${tag}${dot(g1)} <span class="pc">in ${p1}% of refits</span>${model}`
+      : `${tag}${dot(g1)} <span class="pc">in ${p1}% of refits</span>${model}, ${dot(g2)} <span class="pc">in ${p2}%</span>`;
+    return G.oddSet.has(u.i) ? line + `<br><span class="pc">Unlike most of this group: it fits none of the ${NUM[G.groups.length] || G.groups.length} closely, and this one least badly</span>` : line;
   }
   function cardHTML(u) {
     if (u.kind === "org") return orgCardHTML(u);
@@ -888,13 +918,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       if (state.pin && !shown(state.pin)) pin(null);
     };
   }
+  function gmButtons() {  // k-means | mixture model
+    const sg = document.createElement("span"); sg.className = "seg sm"; sg.setAttribute("role", "group"); sg.setAttribute("aria-label", "Grouping method");
+    GS.order.forEach(k => {
+      const b = document.createElement("button"); b.type = "button"; b.textContent = GS[k].label;
+      b.setAttribute("aria-pressed", k === state.gm); b.onclick = () => setGrouping(k); sg.appendChild(b);
+    });
+    return sg;
+  }
   function legend() {
     const box = document.getElementById("legend"); box.innerHTML = "";
     const lt = t => { const s = document.createElement("span"); s.className = "lt"; s.textContent = t; return s; };
     if (state.c === "group") {
       box.appendChild(lt("Groups"));
-      const all = A.groups.map((_, k) => k);
-      A.groups.forEach((g, k) => box.appendChild(chip(g.name, g.n, "--g" + k, !state.hideGrp.has(k), toggle(state.hideGrp, k, all), g.desc)));
+      box.appendChild(gmButtons());
+      const all = GM.groups.map((_, k) => k);
+      GM.groups.forEach((g, k) => box.appendChild(chip(g.name, g.n, "--g" + k, !state.hideGrp.has(k), toggle(state.hideGrp, k, all), g.desc)));
       const gap = document.createElement("span"); gap.className = "gap"; box.appendChild(gap);
     }
     box.appendChild(lt("Regions"));
@@ -953,17 +992,40 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     });
   })();
   (function groupText() {
-    const X = A.mixture; if (!X) return;
-    const K = A.groups.length, cap = t => t[0].toUpperCase() + t.slice(1), st = X.stability;
-    document.getElementById("grpH").textContent = `${cap(NUM[K] || String(K))} profile groups`;
-    document.getElementById("grpSub").innerHTML = `A statistical model sorts the universities into ${NUM[K] || K} groups by their ${NW} measures, and gives each university a probability of belonging to each group. <b>${pf(1 - X.unsure)}</b> sit clearly in one group (${pf(SURE)} or more); the other <b>${pf(X.unsure)}</b> sit between two, which their cards say and the map shows by fading them when it is coloured by group. The groups are a way to read the map, not natural species. Click a group to show it alone.`;
-    document.getElementById("grpMethod").innerHTML = `Each group is a cloud of universities with its own centre, spread and correlations between measures (a Gaussian mixture). The model is fitted by extreme deconvolution (Bovy, Hogg &amp; Roweis, 2011), which treats each university's measures as its true profile plus noise of known size: the same error bars as the Bonsai tree, so an estimate counts for less and a missing value is left out rather than counted as average. The number of groups is the one with the best BIC, a standard score that weighs how well the model fits against how many parameters it uses: ${NUM[K] || K}, of 2 to ${d3.max(X.table, r => r.k)} tried, each from ${X.starts} starting points (ICL, a stricter score that also penalises uncertain assignments, picks ${X.k_icl}). Refitting on ${st.n} resamples of the universities gives groupings that agree with this one at an adjusted Rand index of ${st.mean.toFixed(2)} on average (${st.min.toFixed(2)} to ${st.max.toFixed(2)}; 1 means identical, 0 no better than chance), so the broad groups are stable but their borders shift. Until December 2026 this page used k-means, seven groups on the eleven measures with tuition and without weights; the two agree at ${X.ari_kmeans.toFixed(2)}. Each group may have its own spread and shape, and that is why this model fits far better than ones that give every group the same shape (BIC). The price is that a group's name describes its typical member only: a university unlike any group still goes, often with a high probability, to the group that fits it least badly, so a few sit in groups whose name does not describe them. A second test asks how typical each university is of its own group (its distance from the group's centre, given the group's spread and its own error bars); the ${A.mixture.n_odd != null ? nf(A.mixture.n_odd) + " " : ""}that fall outside 99% of the group are marked in their cards as unlike most of it. Names come from fixed rules on each group's centre. Where a university has no open data on its graduates by field, its subject mix is estimated from its research output, and universities estimated this way resemble each other more than their real subject mix may; the group boxes say where this applies.`;
+    const km = GS.km, mx = GS.mix, sk = km.summary, sx = mx.summary, num = k => NUM[k] || String(k), cap = t => t[0].toUpperCase() + t.slice(1);
+    const f2 = x => x.toFixed(2), maxK = d3.max(sx.table, r => r.k);
+    document.getElementById("grpSub").innerHTML = `The universities do not fall into clear-cut groups: they spread out continuously, so any grouping draws borders through crowds. Two methods draw them differently, and you can switch between them here or above the map. Both were refitted on ${sk.n_boot} resamples of the universities: a card says how often its university stayed in its group, and when the map is coloured by group it fades the universities that moved in more than ${pf(1 - SURE)} of refits. The groups are a way to read the map, not natural species. Click a group to show it alone.`;
+    document.getElementById("gmNote").textContent = `The two agree at an adjusted Rand index of ${f2(GS.agree)}: the same universities, cut differently.`;
+    const rows = [
+      ["How it works", "Places seven centres and puts each university with the nearest. Every group is treated as a round cloud of about the same spread; a missing value counts as average.",
+        "Each group is a cloud with its own shape and heavy tails (Student-t). Each value's error bar is used, and a missing value is left out."],
+      ["Number of groups", `${cap(num(sk.k))}, set by hand: k-means has no fit score to choose with`, `${cap(num(sx.k))}, chosen by BIC from 2 to ${maxK}`],
+      ["Same groups when refitted<br><small>adjusted Rand index; 1 = identical</small>", `<b>${f2(sk.stability.mean)}</b> (${f2(sk.stability.min)} to ${f2(sk.stability.max)})`, `<b>${f2(sx.stability.mean)}</b> (${f2(sx.stability.min)} to ${f2(sx.stability.max)})`],
+      [`Universities in their group in ${pf(SURE)} or more of refits`, `<b>${pf(1 - sk.unsure)}</b>`, `<b>${pf(1 - sx.unsure)}</b>`],
+      ["How much the groups follow region<br><small>normalised mutual information; 0 = not at all</small>", `<b>${sk.nmi_region.toFixed(3)}</b>`, `<b>${sx.nmi_region.toFixed(3)}</b>`],
+      ["Probability of belonging", "None: each university simply joins the nearest centre", `From the model: ${pf(1 - sx.unsure_model)} get ${pf(SURE)} or more, though refits move more of them`],
+      ["Unusual universities", "Join the nearest group", `Marked in their cards when unlike most of their group (${nf(sx.n_odd)})`],
+    ];
+    document.getElementById("gmCmp").innerHTML = `<thead><tr><th></th>${GS.order.map(k => `<th data-gm="${k}" title="Show the ${GS[k].label} groups">${GS[k].label}</th>`).join("")}</tr></thead><tbody>` +
+      rows.map(r => `<tr><td>${r[0]}</td>${r.slice(1).map((c, i) => `<td data-gm="${GS.order[i]}">${c}</td>`).join("")}</tr>`).join("") + "</tbody>";
+    document.querySelectorAll("#gmCmp th[data-gm]").forEach(th => { th.onclick = () => setGrouping(th.dataset.gm); });
+    document.getElementById("grpMethod").innerHTML = `Two methods, both on the ${NW} weighted measures. <b>k-means</b> places ${num(sk.k)} centres and puts each university with the nearest, so it treats every group as a round cloud of about the same spread; a missing value counts as average, as in the maps. ${cap(num(sk.k))} matches the mixture model's choice; k-means itself has no fit score to choose with. <b>The mixture model</b> treats each group as a cloud of universities with its own centre, spread and correlations between measures, with heavy tails (a Student-t distribution, after Peel and McLachlan, 2000), so that an unusual university can join a group without bending it. It is fitted by extreme deconvolution (Bovy, Hogg and Roweis, 2011), which takes each university's measures as its true profile plus noise of known size: the same error bars as the Bonsai tree, so an estimate counts for less and a missing value is left out rather than counted as average. The number of groups is the one with the best BIC, a standard score that weighs how well the model fits against how many parameters it uses: ${num(sx.k)}, of 2 to ${maxK} tried, each from ${sx.starts} starting points (ICL, a stricter score that also penalises uncertain assignments, picks ${num(sx.k_icl)}). Heavy-tailed groups fit the data far better than Gaussian ones, and groups with their own shape far better than groups that share one. A probability is relative to the other groups, so each university is also tested against its own group (its distance from the group's centre, given the group's spread and its own error bars); the ${nf(sx.n_odd)} that fall outside 99% of their group are marked in their cards. <b>Refits.</b> Both methods were refitted on the same ${sk.n_boot} bootstrap resamples of the universities. Each refit labels every university; its groups are matched to the full fit's by overlap, and a card gives the share of refits that kept its university in its group, or the two groups it moved between. The universities spread out without clear gaps, so borders move. k-means, with its rigid rule, moves them less (refits agree with the full fit at an adjusted Rand index of ${f2(sk.stability.mean)} on average, against ${f2(sx.stability.mean)}); the mixture model describes the shape of the data better, but has many more ways to place its groups. Tested and left out: Gaussian groups, and groups limited to one to three main directions of variation, which were no more stable. Names come from fixed rules on each group's centre (for k-means its typical member, for the mixture model its deconvolved centre), so a name describes the typical member only. Where a university has no open data on its graduates by field, its subject mix is estimated from its research output, and universities estimated this way resemble each other more than their real subject mix may; the group boxes say where this applies. Until December 2026 this page used k-means on eleven unweighted measures, tuition included.`;
     const wts = d3.groups(F.filter(f => f.space !== false), f => f.weight).sort((a, b) => a[0] - b[0]);
     document.getElementById("wDesc").textContent = "The weights: " + wts.map(([v, fs]) => `${andList(fs.map(f => lc(f.label)))} ${v === 1 ? "count fully" : "×" + v.toFixed(2)}`).join("; ") + ".";
   })();
-  (function groups() {
-    const box = document.getElementById("groups");
-    A.groups.forEach((g, k) => {
+  let shownGM = null;
+  function groupPanel() {  // the switch, the comparison table and the group boxes, for the grouping shown
+    const seg = document.getElementById("gmSeg");
+    if (!seg.firstChild) GS.order.forEach(k => {
+      const b = document.createElement("button"); b.type = "button"; b.dataset.gm = k; b.textContent = GS[k].label;
+      b.onclick = () => setGrouping(k); seg.appendChild(b);
+    });
+    seg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.gm === state.gm));
+    document.querySelectorAll("#gmCmp [data-gm]").forEach(c => c.classList.toggle("on", c.dataset.gm === state.gm));
+    if (shownGM === state.gm) return;
+    shownGM = state.gm;
+    const box = document.getElementById("groups"); box.innerHTML = "";
+    GM.groups.forEach((g, k) => {
       const d = document.createElement("div"); d.className = "box grp";
       const mix = EDS.map(e => `<i title="${ED[e].long}: ${g.eds[e] || 0}" style="width:${100 * (g.eds[e] || 0) / g.n}%;background:var(--${e})"></i>`).join("");
       const prof = F.map((f, j) => {
@@ -972,17 +1034,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       }).join("");
       d.innerHTML = `<h3><i style="background:var(--g${k})"></i>${g.name}<small>${nf(g.n)}</small></h3><p class="d">${g.desc}</p>${prof}
         <div class="mixbar">${mix}</div><div class="eg">${andList(EDS.filter(e => g.eds[e]).map(e => `${ED[e].name} ${g.eds[e]}`))}</div>
-        <div class="eg">Best known: ${g.examples.join(", ")}</div>
-        ${g.sure != null ? `<div class="eg">${nf(g.sure)} clearly in this group <span class="pc">(${pf(SURE)} sure or more)</span>; ${nf(g.n - g.sure)} between it and another</div>` : ""}
+        ${g.examples.length ? `<div class="eg">Best known: ${g.examples.join(", ")}</div>` : ""}
+        <div class="eg">${nf(g.sure)} stay in this group in ${pf(SURE)} or more of refits; ${nf(g.n - g.sure)} move between it and another</div>
         ${g.est >= 0.3 ? `<div class="eg">Subject mix estimated from research output for ${pf(g.est)} of them (no open data on their graduates by field)</div>` : ""}`;
       d.onclick = () => {
-        state.c = "group"; state.hideGrp = new Set(A.groups.map((_, x) => x).filter(x => x !== k)); state.hideEd.clear();
+        state.c = "group"; state.hideGrp = new Set(GM.groups.map((_, x) => x).filter(x => x !== k)); state.hideEd.clear();
         colourScale(); legend(); controls(); drawDots(false); delaunay = null; drawLabels(); writeHash();
         wrap.scrollIntoView({ behavior: "smooth", block: "center" });
       };
       box.appendChild(d);
     });
-  })();
+  }
   (function loadings() {
     const t = document.getElementById("load"), L = PCL, v = A.pca.var;
     document.getElementById("pc12").textContent = pf(v[0] + v[1]);
@@ -1011,7 +1073,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   let rz = 0;
   addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { const w = wrap.clientWidth; if (Math.abs(w - Wd) < 2) return; size(); svg.call(zoom.transform, d3.zoomIdentity); T = d3.zoomIdentity; render(false); }, 150); });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => render(false));
-  addEventListener("hashchange", () => { const before = JSON.stringify([state.m, state.px, state.py, state.c, state.pin && state.pin.id, state.orgs]); readHash(); if (JSON.stringify([state.m, state.px, state.py, state.c, state.pin && state.pin.id, state.orgs]) !== before) { render(true); if (state.pin) showCard(state.pin, true); else { card.classList.remove("pinned"); card.hidden = true; } } });
+  addEventListener("hashchange", () => { const before = JSON.stringify([state.gm, state.m, state.px, state.py, state.c, state.pin && state.pin.id, state.orgs]); readHash(); if (JSON.stringify([state.gm, state.m, state.px, state.py, state.c, state.pin && state.pin.id, state.orgs]) !== before) { render(true); if (state.pin) showCard(state.pin, true); else { card.classList.remove("pinned"); card.hidden = true; } } });
 })();
 </script>
 </body>
