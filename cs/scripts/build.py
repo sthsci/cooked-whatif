@@ -33,6 +33,11 @@ ASPECTS = [("cracked", "Technical brilliance"), ("insufferable", "Hard to sit ne
            ("big_tech", "Top tech & trading jobs"), ("breadth", "Interests beyond computing"), ("teamwork", "Teamwork"), ("pressure", "Workload & pressure")]
 RECORD = [("volume", "CS papers"), ("top10", "Highly cited CS papers"), ("focus", "CS share of all papers"), ("ai_share", "AI & vision share"), ("theory_share", "Theory share"),
           ("systems_share", "Systems share"), ("company", "Papers with companies"), ("intl", "Papers with other countries"), ("icpc", "ICPC World Finals record"), ("alumni", "Computing alumni on Wikipedia")]
+COMPANIES = [("google", "Google"), ("microsoft", "Microsoft"), ("meta", "Meta"), ("amazon", "Amazon"), ("apple", "Apple"), ("nvidia", "Nvidia"), ("ibm", "IBM"), ("openai", "OpenAI"), ("anthropic", "Anthropic"),
+             ("samsung", "Samsung"), ("huawei", "Huawei"), ("tencent", "Tencent"), ("alibaba", "Alibaba"), ("bytedance", "ByteDance"), ("baidu", "Baidu")]
+# Rank correlation of our Google + Microsoft + Meta + Amazon + Apple + Nvidia counts with the undergraduate head counts College Transitions
+# took from LinkedIn (collegetransitions.com/dataverse/top-feeders-tech, 2025 update), over the 21 US universities on both lists. Worked out by hand, Dec 2026.
+LINKEDIN = dict(rho=0.65, n=21)
 A = [k for k, _ in ASPECTS]; E = [k for k, _ in RECORD]
 z = lambda d: (d - d.mean(0)) / d.std(0, ddof=0)
 
@@ -111,7 +116,12 @@ def main():
     rho = {g: dict(n=len(d), cracked=round(d.x_px.corr(M.cracked[d.index], "spearman"), 2), insufferable=round(d.y_px.corr(M.insufferable[d.index], "spearman"), 2)) for g, d in chart.groupby("chart")}
     dist = lambda Q: np.sqrt(((Q[:, None] - Q[None]) ** 2).sum(-1))[np.triu_indices(len(Q), 1)]
     r1 = lambda v: [round(float(x), 3) for x in v]
-    S = dict(n=len(u), countries=int(u.country.nunique()), raters=RATERS, halo=round(float(pc.explained_variance_ratio_[0]), 3), stability=round(stab, 2), silhouette=round(sil, 2),
+    # people now at the technology companies: shown on the page, not used in the record or the predictions. "<3" is stored as -1
+    co = pd.read_csv(SRC / "company_people.csv", dtype=str).set_index("id").loc[u.index].replace("<3", "-1").astype(int)[[k for k, _ in COMPANIES] + ["total"]]
+    ct = pd.read_csv(SRC / "company_totals.csv").set_index("company"); tot = co.total.replace(-1, 1.5)
+    tech = dict(people={k: int(ct.people[k]) for k, _ in COMPANIES}, past={k: int(ct.with_a_past[k]) for k, _ in COMPANIES}, linkedin=LINKEDIN, jobs=round(float(M.big_tech.corr(tot, "spearman")), 2),
+                jobs_by={k: round(float(M.big_tech[u.region == k].corr(tot[u.region == k], "spearman")), 2) for k in ("us", "uk", "eu", "ea")})
+    S = dict(tech=tech, n=len(u), countries=int(u.country.nunique()), raters=RATERS, halo=round(float(pc.explained_variance_ratio_[0]), 3), stability=round(stab, 2), silhouette=round(sil, 2),
              icc={k: round(float(icc(X[:, :, i])), 2) for i, k in enumerate(A + ["know"])}, within5=round(float((abs(X[:, :, :12] - X.mean(0)[:, :12]) <= 5).mean()), 3),
              charts=rho, r2={k: {a: round(b, 2) for a, b in v.items()} for k, v in r2.items()}, contests_icpc=round(float(M.contests.corr(e.icpc, "spearman")), 2),
              cracked_insufferable=round(float(M.cracked.corr(M.insufferable)), 2), know_bigtech=round(float(M.know.corr(M.big_tech)), 2), know_cracked=round(float(M.know.corr(M.cracked)), 2),
@@ -125,11 +135,11 @@ def main():
                round((o.networks + o.hardware + o.software)[id_] / o.cs[id_], 3), round(o.company[id_] / o.cs[id_], 3), round(o.international[id_] / o.cs[id_], 3), float(ic.score[id_]), int(al.alumni[id_])]
         rows.append(dict(id=id_, n=r["name"], s=r.short, c=r.country, r=r.region, m=[round(float(v), 1) for v in M.iloc[i]], lo=[int(v) for v in lo[i]], hi=[int(v) for v in hi[i]], e=raw,
                          ez=[round(float(v), 2) for v in Ze.iloc[i]], f=[int(ic.finals[id_]), int(ic.medals[id_]), int(ic.best[id_]) if ic.best[id_] == ic.best[id_] else None],
-                         g=int(gi[i]), gk=round(float(keep[i]), 2), p=[round(float(pred[k][i]), 1) for k in A], nc=nc[i], ne=ne[i], xy={k: [r1(P[i]), r1(U[i])] for k, (_, P, U) in spaces.items()},
+                         g=int(gi[i]), gk=round(float(keep[i]), 2), p=[round(float(pred[k][i]), 1) for k in A], co=[int(v) for v in co.iloc[i]], nc=nc[i], ne=ne[i], xy={k: [r1(P[i]), r1(U[i])] for k, (_, P, U) in spaces.items()},
                          by=[k for k, v in (("chart", r.by_chart), ("research", str(r.by_research) == "True"), ("icpc", str(r.by_icpc) == "True")) if v]))
-    out = dict(aspects=ASPECTS, record=RECORD, stats=S, spaces=sp, unis=rows)
+    out = dict(aspects=ASPECTS, record=RECORD, companies=COMPANIES, stats=S, spaces=sp, unis=rows)
     (ROOT / "cs.js").write_text("/* built by scripts/build.py */\nwindow.CS = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    T = u[["name", "short", "country", "region", "ror", "wikidata", "by_chart", "by_research", "by_icpc"]].join(M.round(1)).join(e.round(4).add_prefix("record_"))
+    T = u[["name", "short", "country", "region", "ror", "wikidata", "by_chart", "by_research", "by_icpc"]].join(M.round(1)).join(e.round(4).add_prefix("record_")).join(co.total.replace(-1, "<3").rename("people_at_15_tech_companies"))
     T["group"] = [order[g] for g in gi]; T["group_refit_share"] = keep.round(2); T["cracked_predicted"] = pred["cracked"].round(1); T.to_csv(D / "cs_students.csv")
     print(json.dumps({k: v for k, v in S.items()}, indent=1)); print({k: v["evr"] for k, v in sp.items()})
 

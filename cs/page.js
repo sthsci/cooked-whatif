@@ -1,7 +1,7 @@
 /* The CS students page: draws everything from window.CS (built by scripts/build.py). */
 (function () {
   "use strict";
-  const { aspects, record, stats: S, spaces, unis: U } = window.CS;
+  const { aspects, record, companies: CO, stats: S, spaces, unis: U } = window.CS;
   const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const pct = v => Math.round(100 * v) + "%", BY = Object.fromEntries(U.map((u, i) => [u.id, i]));
   // region: name, colour, marker shape (shape repeats the colour's message)
@@ -9,12 +9,13 @@
   const GSH = ["d", "c", "t", "s"];
   const LOW = 30;                                        // below this "how well do you know them", marks are hollow
   const AIX = Object.fromEntries(aspects.map(([k], i) => [k, i])), RIX = Object.fromEntries(record.map(([k], i) => [k, i]));
-  const LABEL = Object.fromEntries([...aspects, ...record]);
-  const val = (u, k) => k in AIX ? u.m[AIX[k]] : k === "know" ? u.m[12] : u.e[RIX[k]];
-  const SHARE = new Set(["top10", "focus", "ai_share", "theory_share", "systems_share", "company", "intl"]), LOGK = new Set(["volume", "alumni"]);
-  const fmt = (k, v) => SHARE.has(k) ? (100 * v).toFixed(100 * v < 10 ? 1 : 0) + "%" : k in RIX ? Math.round(v).toLocaleString("en-GB") : String(Math.round(v));
+  const TECH = "tech", COI = Object.fromEntries(CO.map(([k], i) => [k, i])), few = v => v < 0 ? "under 3" : v.toLocaleString("en-GB");   // −1 stands for one or two people
+  const LABEL = Object.fromEntries([...aspects, ...record, [TECH, "People at 15 tech companies"]]);
+  const val = (u, k) => k in AIX ? u.m[AIX[k]] : k === "know" ? u.m[12] : k === TECH ? Math.abs(u.co[CO.length]) : u.e[RIX[k]];
+  const SHARE = new Set(["top10", "focus", "ai_share", "theory_share", "systems_share", "company", "intl"]), LOGK = new Set(["volume", "alumni", TECH]);
+  const fmt = (k, v) => SHARE.has(k) ? (100 * v).toFixed(100 * v < 10 ? 1 : 0) + "%" : k === TECH && v === 1 ? "under 3" : k in RIX || k === TECH ? Math.round(v).toLocaleString("en-GB") : String(Math.round(v));
   const med = a => { const b = [...a].sort((x, y) => x - y), n = b.length; return n % 2 ? b[(n - 1) / 2] : (b[n / 2 - 1] + b[n / 2]) / 2; };
-  const st = { x: "cracked", y: "insufferable", reg: "", a: BY.imperial, b: -1, space: "claude", lay: 0, col: "region", sort: "cracked", dir: -1 };
+  const st = { x: "cracked", y: "insufferable", reg: "", a: BY.imperial, b: -1, space: "claude", lay: 0, col: "region", co: "all", sort: "cracked", dir: -1 };
 
   document.querySelectorAll("[data-s]").forEach(e => { const v = S[e.dataset.s]; e.textContent = e.dataset.f === "pct" ? pct(v) : e.dataset.f === "int" ? v.toLocaleString("en-GB") : v; });
   $("#tiles").innerHTML = [[S.n, `universities in ${S.countries} countries and territories`], [S.raters, "separate runs of Claude Opus 5.6, averaged"],
@@ -108,6 +109,23 @@
       <h3>Most alike on the record</h3><div class="near" style="margin-bottom:8px">${a.ne.map(link).join("")}</div><p class="hint" style="margin:0">Included for: ${a.by.map(k => why[k]).join(", ")}.</p>`;
   }
 
+  /* ---- companies */
+  function drawCo() {
+    const T = S.tech, j = st.co === "all" ? CO.length : COI[st.co], name = st.co === "all" ? "one of the fifteen companies" : CO[j][1], sum = o => Object.values(o).reduce((a, b) => a + b, 0);
+    $("#cos").innerHTML = [["all", "All fifteen"], ...CO].map(([k, l]) => `<button type="button" style="padding-left:10px" data-k="${k}" aria-pressed="${k === st.co}">${l}</button>`).join("");
+    const bar = (lab, v, mx) => `<div class="row"><span>${lab}</span><span class="t">${v > 0 ? `<i style="width:${100 * v / mx}%"></i>` : ""}</span><span class="n">${v < 0 ? "&lt;3" : v}</span></div>`;
+    const L = U.map((u, i) => [u.co[j], i]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]), top = L.slice(0, 15), low = U.filter(u => u.co[j] < 0).length;
+    $("#coh").textContent = st.co === "all" ? "Now at one of the fifteen, by earlier university" : `Now at ${name}, by earlier university`;
+    $("#cobars").innerHTML = top.map(([v, i]) => bar(`<button type="button" data-u="${i}">${esc(U[i].s)}</button> <span>${esc(U[i].c)}</span>`, v, top[0][0])).join("");
+    const n = st.co === "all" ? sum(T.people) : T.people[st.co], p = st.co === "all" ? sum(T.past) : T.past[st.co];
+    $("#cohint").textContent = `${n.toLocaleString("en-GB")} people on ORCID say they are at ${name} now; ${p.toLocaleString("en-GB")} of them also list a past institution, anywhere in the world.` + (st.co === "all" ? " Anyone who lists two companies counts twice." : "") + (p < 100 ? ` That is too few to rank universities, so read this as examples.` : "") + (L.length > 15 ? ` ${L.length - 15} more of our ${S.n} universities ${L.length === 16 ? "has" : "have"} three or more.` : low ? ` ${low} more of our ${S.n} universities ${low === 1 ? "has" : "have"} one or two.` : "");
+    const a = U[st.a], b = st.b >= 0 ? U[st.b] : null, C = CO.map(([, l], i) => [l, a.co[i], b ? b.co[i] : 0]).filter(x => x[1] || x[2]).sort((x, y) => y[1] - x[1] || y[2] - x[2]), mx = Math.max(3, ...C.map(x => x[1]));
+    $("#cuh").textContent = `Where people from ${a.s} are now`;
+    $("#cubars").innerHTML = C.filter(x => x[1]).map(([l, v]) => bar(l, v, mx)).join("") || `<p>No one on ORCID links ${esc(a.s)} to these companies.</p>`;
+    const r = 1 + U.filter(u => u.co[CO.length] > a.co[CO.length]).length, t = a.co[CO.length];
+    $("#cuhint").textContent = (t ? `${t < 0 ? "Under 3" : t.toLocaleString("en-GB")} in all${t > 0 ? `, rank ${r} of ${S.n}` : ""}. ` : "") + (b ? `${b.s}: ${few(b.co[CO.length])}. ` : "") + "Bigger universities have more people to count. Choose another university in the section above, or click a name in the company list.";
+  }
+
   /* ---- 3. map */
   const SPACE = { claude: "Claude's twelve ratings", character: "Character only", record: "Measured record" };
   const MAPSAY = {
@@ -175,8 +193,10 @@
   { const g = S.groups.find(x => x.name.startsWith("Intense")), as = (g.regions.ea || 0) + (g.regions.sa || 0), t = S.regions;
     $("#say2").innerHTML = `<b>Take the last group with care.</b> ${as} of its ${g.n} universities are in East, South and Southeast Asia. Claude gives East Asian students ${Math.round(t.ea.teamwork)} for teamwork and continental European ones ${Math.round(t.eu.teamwork)}, and we have no data that supports the gap. It was told not to use national stereotypes and may have done so anyway.`; }
 
+  { const T = S.tech; $("#say3").innerHTML = `<b>Does Claude's “top jobs” score agree?</b> Roughly: across all ${S.n} universities the two rank places alike at ${T.jobs}, where 1 is a perfect match. It is closer within East Asia (${T.jobs_by.ea}) than within the US (${T.jobs_by.us}) or continental Europe (${T.jobs_by.eu}). As a check on ORCID itself, its US ranking matches <a href="https://www.collegetransitions.com/dataverse/top-feeders-tech">College Transitions' LinkedIn count</a> of graduates in tech at ${T.linkedin.rho} over the ${T.linkedin.n} universities on both lists. That is moderate agreement, so read this as a rough picture of who goes where, not a ranking.`; }
+
   /* ---- controls */
-  const opt = (v, t, s) => `<option value="${v}"${s ? " selected" : ""}>${esc(t)}</option>`, axes = s => `<optgroup label="Claude's ratings">${aspects.map(([k, l]) => opt(k, l, k === s)).join("")}</optgroup><optgroup label="Measured facts">${record.map(([k, l]) => opt(k, l, k === s)).join("")}</optgroup>`;
+  const opt = (v, t, s) => `<option value="${v}"${s ? " selected" : ""}>${esc(t)}</option>`, axes = s => `<optgroup label="Claude's ratings">${aspects.map(([k, l]) => opt(k, l, k === s)).join("")}</optgroup><optgroup label="Measured facts">${record.map(([k, l]) => opt(k, l, k === s)).join("")}</optgroup><optgroup label="Tech companies (ORCID)">${opt(TECH, LABEL[TECH], TECH === s)}</optgroup>`;
   const names = U.map((u, i) => [u.n, i]).sort((a, b) => a[0].localeCompare(b[0]));
   $("#names").innerHTML = names.map(([n]) => `<option value="${esc(n)}">`).join("");
   $("#col").innerHTML = opt("region", "World region") + opt("group", "Kind of reputation") + axes("") + opt("know", "How well Claude knows them");
@@ -185,7 +205,7 @@
   const segs = () => { seg("#sSpace", SPACE, st.space); seg("#sLay", { 0: "PCA", 1: "UMAP" }, st.lay); };
   const pick = () => { $("#ua").innerHTML = names.map(([n, i]) => opt(i, n, i === st.a)).join(""); $("#ub").innerHTML = opt(-1, "No one", st.b < 0) + names.map(([n, i]) => opt(i, n, i === st.b)).join(""); };
   const axsel = () => { $("#ax").innerHTML = axes(st.x); $("#ay").innerHTML = axes(st.y); };
-  function select(i, b) { st.a = i; if (b !== undefined) st.b = b; if (st.b === st.a) st.b = -1; history.replaceState(null, "", "#u=" + U[st.a].id + (st.b >= 0 ? "&v=" + U[st.b].id : "")); pick(); drawProfile(); draw1(); draw2(); }
+  function select(i, b) { st.a = i; if (b !== undefined) st.b = b; if (st.b === st.a) st.b = -1; history.replaceState(null, "", "#u=" + U[st.a].id + (st.b >= 0 ? "&v=" + U[st.b].id : "")); pick(); drawProfile(); drawCo(); draw1(); draw2(); }
   function fromHash() { const h = new URLSearchParams(location.hash.slice(1)); if (h.get("u") in BY) st.a = BY[h.get("u")]; st.b = h.get("v") in BY && h.get("v") !== h.get("u") ? BY[h.get("v")] : -1; }
 
   $("#ax").onchange = e => { st.x = e.target.value; draw1(); }; $("#ay").onchange = e => { st.y = e.target.value; draw1(); };
@@ -194,12 +214,14 @@
   $("#regs").onclick = e => { const b = e.target.closest("button"); if (b) { st.reg = st.reg === b.dataset.r ? "" : b.dataset.r; chips(); draw1(); } };
   $("#ua").onchange = e => select(+e.target.value); $("#ub").onchange = e => select(st.a, +e.target.value);
   $("#facts").onclick = e => { const b = e.target.closest("[data-u]"); if (b) select(+b.dataset.u); };
+  $("#cos").onclick = e => { const b = e.target.closest("button"); if (b) { st.co = b.dataset.k; drawCo(); } };
+  $("#cobars").onclick = e => { const b = e.target.closest("[data-u]"); if (b) select(+b.dataset.u); };
   $("#sSpace").onclick = e => { const b = e.target.closest("button"); if (b) { st.space = b.dataset.k; segs(); draw2(); } };
   $("#sLay").onclick = e => { const b = e.target.closest("button"); if (b) { st.lay = +b.dataset.k; segs(); draw2(); } };
   $("#col").onchange = e => { st.col = e.target.value; draw2(); };
   $("#full").onclick = e => { const k = e.target.closest("[data-k]"), u = e.target.closest("[data-u]"); if (k) { st.dir = st.sort === k.dataset.k ? -st.dir : k.dataset.k === "name" ? 1 : -1; st.sort = k.dataset.k; drawTable(); } else if (u) { select(+u.dataset.u); $("#profile").scrollIntoView(); } };
-  window.addEventListener("hashchange", () => { fromHash(); pick(); drawProfile(); draw1(); draw2(); });
+  window.addEventListener("hashchange", () => { fromHash(); pick(); drawProfile(); drawCo(); draw1(); draw2(); });
   let t = 0, w0 = innerWidth; window.addEventListener("resize", () => { if (innerWidth === w0) return; w0 = innerWidth; clearTimeout(t); t = setTimeout(() => { draw1(); draw2(); }, 120); });
 
-  fromHash(); axsel(); chips(); segs(); pick(); draw1(); drawProfile(); draw2(); drawGroups(); drawR2(); drawTable();
+  fromHash(); axsel(); chips(); segs(); pick(); draw1(); drawProfile(); drawCo(); draw2(); drawGroups(); drawR2(); drawTable();
 })();

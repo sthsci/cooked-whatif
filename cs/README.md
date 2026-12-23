@@ -28,6 +28,18 @@ Rank correlation with the original charts, whose positions were read off the ima
 
 Shares are pulled towards the overall share when a university has few papers. Codeforces was tried and dropped: only 30% of active users name an organisation, most of them in India, so counts would measure who fills in the field.
 
+## Tech companies
+
+`data/sources/company_people.csv` counts people who say on ORCID that they are now at one of fifteen companies (Google, Microsoft, Meta, Amazon, Apple, Nvidia, IBM, OpenAI, Anthropic, Samsung, Huawei, Tencent, Alibaba, ByteDance, Baidu), by the universities among their past institutions. December 2026; `company_totals.csv` has the totals.
+
+- **No personal data was downloaded.** The search asks ORCID for institution names only, and counts of one or two are stored as `<3`.
+- **A university counts whether the person studied or worked there.** ORCID's search does not separate the two.
+- **The sample is skewed.** ORCID is used mostly by researchers and more in some countries than others; two in three of these people list no past institution; entries are self-declared. Compare within a country.
+- **OpenAI (52 people with a past) and Anthropic (47) are too small to rank.**
+- **Outside check:** rank correlation 0.65 with [College Transitions' LinkedIn counts](https://www.collegetransitions.com/dataverse/top-feeders-tech) of US graduates in tech, over the 21 universities on both lists. With Claude's top-jobs score: 0.84 over all 147, but 0.65 within the US and 0.39 within continental Europe.
+
+These counts are shown on the page and can be used as a chart axis. They are not part of the ten measured facts or the predictions.
+
 ## Findings
 
 - One overall level holds 72% of the spread in the twelve ratings.
@@ -42,6 +54,7 @@ Shares are pulled towards the overall share when a university has few papers. Co
 python3 -I scripts/fetch_openalex_cs.py             # five keyless requests per university; stops on 429, resumable
 python3 -I scripts/fetch_wikidata_alumni.py         # one query per university, resumable
 python3 -I scripts/icpc.py --fetch RAW_DIR
+python3 -I scripts/fetch_companies.py RAW_DIR       # ORCID institution names only
 python3 scripts/build.py                            # -> data/cs_students.csv and cs.js, about 15 seconds
 ```
 
