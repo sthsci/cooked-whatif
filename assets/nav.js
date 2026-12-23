@@ -16,7 +16,7 @@
     ["south-asia", "south-asia/", "South & Southeast Asia"],
     ["middle-east", "middle-east/", "Middle East"],
     ["research", "research/", "Research powerhouses"],
-    ["cs", "cs/", "CS students"],
+    ["students", "students/", "Students by subject"], ["cs", "students/cs/", "Computer science"], ["eee", "students/eee/", "Electrical & electronic engineering"],
     ["careers", "careers/", "Career paths"],
     ["imperial", "imperial/", "Imperial"],
     ["imperial-explore", "imperial/explore.html", "Imperial explorer"],
@@ -47,10 +47,12 @@
       "imperial", "imperial-explore", "oxford", "cambridge",
       { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON },
       "Beyond universities", "research"] },
-    "number-one", "world", "cs", "careers", "visitors",
+    "number-one", "world",
+    { key: "by-subject", label: "Students", items: [["students", "All subjects"], "One subject", "cs", "eee"] },
+    "careers", "visitors",
   ];
   // pages that exist on the live site (a menu lists only these); a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east", "research", "cs", "careers", "world", "atlas", "imperial", "imperial-explore", "oxford", "cambridge", "london",
+  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east", "research", "students", "cs", "eee", "careers", "world", "atlas", "imperial", "imperial-explore", "oxford", "cambridge", "london",
     ...(GOATCOUNTER ? ["visitors"] : [])];
   const BY = Object.fromEntries(PAGES.map(([key, href, label]) => [key, { href, label }]));
 

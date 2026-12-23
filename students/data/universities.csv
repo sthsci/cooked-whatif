@@ -1,0 +1,286 @@
+id,name,short,ror,wikidata,cc,country,region,lat,lng,by_chart,by_research,by_icpc,leiden_mcs_rank,icpc_names,by_cs,by_eee,by_tech,by_country
+aalborg,Aalborg University,Aalborg,04m5j1k67,Q601956,DK,Denmark,eu,57.048,9.9187,,True,False,92,,True,True,False,True
+buet,Bangladesh University of Engineering and Technology,BUET,05a1qpv97,Q506330,BD,Bangladesh,sa,23.7104,90.40744,,False,True,850,Bangladesh University of Engineering and Technology,False,False,False,False
+beihang,Beihang University,Beihang,00wk2mp56,Q2299797,CN,China,ea,39.9075,116.39723,,False,True,8,Beihang University,True,False,False,False
+beijing-jiaotong,Beijing Jiaotong University,Beijing Jiaotong,01yj56c84,Q4587760,CN,China,ea,39.9075,116.39723,,False,True,31,Beijing Jiaotong University,False,False,False,False
+belarusian-state,Belarusian State University,Belarusian State,021036w13,Q2418908,BY,Belarus,ru,53.90019,27.56653,,False,True,2315,Belarusian State University,False,False,False,False
+brunel,Brunel University of London,Brunel,00dn4t376,Q932411,GB,UK,uk,51.50853,-0.12574,uk,False,False,418,,False,False,False,False
+comsats,COMSATS University Islamabad,COMSATS,00nqqvk19,Q5013372,PK,Pakistan,sa,33.72148,73.04329,,True,False,111,,True,False,False,True
+caltech,California Institute of Technology,Caltech,05dxps055,Q161562,US,US,us,34.14778,-118.14452,na,False,False,178,,False,False,False,False
+cardiff,Cardiff University,Cardiff,03kk7td41,Q1035745,GB,UK,uk,51.48,-3.18,uk,False,False,299,,False,False,False,False
+carnegie-mellon,Carnegie Mellon University,Carnegie Mellon,05x2bcf33,Q190080,US,US,us,40.44062,-79.99589,na,False,True,85,Carnegie Mellon University,True,True,False,False
+cityu-hong-kong,City University of Hong Kong,CityU Hong Kong,03q8dnn23,Q787360,HK,Hong Kong,ea,22.27832,114.17469,,True,False,41,,True,True,False,True
+columbia,Columbia University,Columbia,00hj8s172,Q49088,US,US,us,40.71427,-74.00597,na,False,False,119,,False,False,False,False
+cornell,Cornell University,Cornell,05bnh6r87,Q49115,US,US,us,42.44063,-76.49661,na,False,False,131,,False,False,False,False
+damascus,Damascus University,Damascus,03m098d13,Q1351317,SY,Syria,me,33.5102,36.29128,,False,True,2276,Damascus University,False,False,False,False
+tu-delft,Delft University of Technology,TU Delft,02e2c7k09,Q752663,NL,Netherlands,eu,52.00667,4.35556,,True,False,57,,True,True,False,True
+durham,Durham University,Durham,01v29qb04,Q458393,GB,UK,uk,54.77676,-1.57566,uk,False,False,450,,False,False,False,False
+eth-zurich,ETH Zurich,ETH Zurich,05a28rw58,Q11942,CH,Switzerland,eu,47.36667,8.55,,True,True,42,ETH Zürich,True,True,False,True
+epfl,École Polytechnique Fédérale de Lausanne,EPFL,02s376052,Q262760,CH,Switzerland,eu,46.516,6.63282,,True,False,102,,True,True,False,True
+ufpe,Federal University of Pernambuco,UFPE,047908t24,Q2322256,BR,Brazil,la,-8.05389,-34.88111,,False,True,815,Universidade Federal de Pernambuco,False,False,False,False
+fudan,Fudan University,Fudan,013q1eq08,Q495015,CN,China,ea,31.22222,121.45806,,False,True,44,Fudan University,False,False,False,False
+georgia-tech,Georgia Institute of Technology,Georgia Tech,01zkghx44,Q864855,US,US,us,33.749,-84.38798,na,False,False,81,,True,True,False,False
+harbin-it,Harbin Institute of Technology,Harbin IT,01yqg2h08,Q632558,CN,China,ea,45.75,126.65,,True,False,2,,True,True,False,True
+harvard,Harvard University,Harvard,03vek6s52,Q13371,US,US,us,42.3751,-71.10561,na,True,True,46,Harvard University,True,False,False,True
+polyu-hong-kong,Hong Kong Polytechnic University,PolyU Hong Kong,0030zas98,Q1187271,HK,Hong Kong,ea,22.27832,114.17469,,True,False,23,,True,True,False,True
+hkust,Hong Kong University of Science and Technology,HKUST,00q4vv597,Q1333303,HK,Hong Kong,ea,22.27832,114.17469,,True,False,78,,True,True,False,False
+itmo,ITMO University,ITMO,04txgxn49,Q1342013,RU,Russia,ru,59.93863,30.31413,,False,True,1522,St. Petersburg ITMO University,False,False,False,False
+imperial,Imperial College London,Imperial,041kmwe10,Q189022,GB,UK,uk,51.50853,-0.12574,uk,True,False,43,,True,True,False,True
+iit-bombay,Indian Institute of Technology Bombay,IIT Bombay,02qyf5152,Q1661242,IN,India,sa,19.07283,72.88261,,False,True,482,Indian Institute of Technology - Bombay,False,False,False,False
+iit-kanpur,Indian Institute of Technology Kanpur,IIT Kanpur,05pjsgx75,Q782682,IN,India,sa,26.46523,80.34975,,False,True,398,Indian Institute of Technology - Kanpur,False,False,False,False
+iit-roorkee,Indian Institute of Technology Roorkee,IIT Roorkee,00582g326,Q3366382,IN,India,sa,29.86632,77.89118,,False,True,204,Indian Institute of Technology - Roorkee,True,False,False,False
+science-tokyo,Institute of Science Tokyo,Science Tokyo,05dqf9946,Q116264906,JP,Japan,ea,35.6895,139.69171,,False,True,405,Tokyo Institute of Technology,False,False,False,False
+jagiellonian,Jagiellonian University,Jagiellonian,03bqmcz70,Q189441,PL,Poland,eu,50.06143,19.93658,,False,True,758,Jagiellonian University in Krakow,False,False,False,False
+johns-hopkins,Johns Hopkins University,Johns Hopkins,00za53h95,Q193727,US,US,us,39.29038,-76.61219,na,False,False,140,,False,False,False,False
+kth,KTH Royal Institute of Technology,KTH,026vcq606,Q854280,SE,Sweden,eu,59.32938,18.06871,,True,False,138,,True,True,False,True
+ku-leuven,KU Leuven,KU Leuven,05f950310,Q833670,BE,Belgium,eu,50.87959,4.70093,,True,False,101,,True,True,False,True
+king-abdulaziz,King Abdulaziz University,King Abdulaziz,02ma4wv74,Q1795928,SA,Saudi Arabia,me,21.49012,39.18624,,True,False,59,,True,True,False,True
+king-saud,King Saud University,King Saud,02f81g417,Q1752043,SA,Saudi Arabia,me,24.68773,46.72185,,True,False,64,,True,True,False,True
+kings-college-london,King's College London,King's College London,0220mzb33,Q245247,GB,UK,uk,51.50853,-0.12574,uk,False,False,208,,False,False,False,False
+kaist,KAIST,KAIST,05apxxy63,Q39949,KR,South Korea,ea,36.34913,127.38493,,True,True,89,KAIST,True,True,False,True
+lancaster,Lancaster University,Lancaster,04f2nsd36,Q262854,GB,UK,uk,54.04649,-2.79988,uk,False,False,475,,False,False,False,False
+moscow-state,Lomonosov Moscow State University,Moscow State,010pmpe69,Q13164,RU,Russia,ru,55.75204,37.61781,,False,True,1100,Moscow State University,False,False,False,False
+loughborough,Loughborough University,Loughborough,04vg4w365,Q1434547,GB,UK,uk,52.76667,-1.2,uk,False,False,404,,False,False,False,False
+mit,Massachusetts Institute of Technology,MIT,042nb2s44,Q49108,US,US,us,42.3751,-71.10561,na,True,True,39,Massachusetts Institute of Technology,True,True,False,True
+mcgill,McGill University,McGill,01pxwe438,Q201492,CA,Canada,ca,45.50884,-73.58781,na,False,False,168,,True,False,False,False
+monash,Monash University,Monash,02bfwt286,Q598841,AU,Australia,anz,-37.814,144.96332,,True,False,74,,True,False,False,True
+mipt,Moscow Institute of Physics and Technology,MIPT,00v0z9322,Q1367256,RU,Russia,ru,55.94958,37.50183,,False,True,1645,Moscow Institute of Physics and Technology,False,False,False,False
+ntu-singapore,Nanyang Technological University,NTU Singapore,02e7b5302,Q721064,SG,Singapore,sa,1.28967,103.85007,,True,False,14,,True,True,False,True
+national-taiwan,National Taiwan University,National Taiwan,05bqach95,Q32746,TW,Taiwan,ea,25.05306,121.52639,,False,True,341,National Taiwan University,False,False,False,True
+nus,National University of Singapore,NUS,01tgyzw49,Q738236,SG,Singapore,sa,1.28967,103.85007,,True,True,35,National University of Singapore,True,True,False,True
+nyu,New York University,NYU,0190ak572,Q49210,US,US,us,40.71427,-74.00597,na,False,False,91,,True,False,False,False
+newcastle,Newcastle University,Newcastle,01kj2bm70,Q837164,GB,UK,uk,54.97328,-1.61396,uk,False,False,434,,False,False,False,False
+ntnu,Norwegian University of Science and Technology,NTNU,05xg72x27,Q314536,NO,Norway,eu,63.43049,10.39506,,True,False,110,,True,True,False,True
+peking,Peking University,Peking,02v51f717,Q16952,CN,China,ea,39.9075,116.39723,,False,True,30,Peking University,False,True,False,False
+polimi,Politecnico di Milano,PoliMi,01nffqt88,Q392904,IT,Italy,eu,45.46427,9.18951,,True,False,72,,True,True,False,True
+polito,Politecnico di Torino,PoliTo,00bgk9508,Q392897,IT,Italy,eu,45.07049,7.68682,,True,False,129,,True,True,False,True
+princeton,Princeton University,Princeton,00hx57361,Q21578,US,US,us,40.34872,-74.65905,na,False,False,116,,False,False,False,False
+purdue,Purdue University,Purdue,02dqehb95,Q217741,US,US,us,40.42587,-86.90807,na,False,False,107,,False,False,False,False
+queen-mary,Queen Mary University of London,Queen Mary,026zzn846,Q195668,GB,UK,uk,51.50853,-0.12574,uk,False,False,170,,True,True,False,False
+queens-belfast,Queen's University Belfast,Queen's Belfast,00hswnk62,Q877925,GB,UK,uk,54.59682,-5.92541,uk,False,False,439,,False,False,False,False
+homs,Homs University (formerly Al-Baath),Homs,01pwpsf61,Q797514,SY,Syria,me,34.72682,36.72339,,False,True,,Al-Baath University,False,False,False,False
+bsuir,Belarusian State University of Informatics,BSUIR,02sehzp52,Q816145,BY,Belarus,ru,53.90019,27.56653,,False,True,,Belarusian State University of Informatics and Radioelectronics,False,False,False,False
+guc,German University in Cairo,GUC,03rjt0z37,Q691097,EG,Egypt,me,30.06263,31.24967,,False,True,,German University in Cairo,False,False,False,False
+hiast,"Higher Institute for Applied Sciences and Technology, Damascus",HIAST,009qm7w92,Q5758173,SY,Syria,me,33.5102,36.29128,,False,True,,Higher Institute for Applied Sciences and Technology,False,False,False,False
+iitu,"International IT University, Almaty",IITU,042dtza69,Q4288591,KZ,Kazakhstan,ru,43.25,76.91667,,False,True,,International IT University,False,False,False,False
+nizhny-novgorod,"Lobachevsky University, Nizhny Novgorod",Nizhny Novgorod,01bb1zm18,Q492766,RU,Russia,ru,56.32867,44.00205,,False,True,,Nizhny Novgorod State University,False,False,False,False
+hse,HSE University,HSE,055f7t516,Q1959511,RU,Russia,ru,55.75204,37.61781,,False,True,,National Research University Higher School of Economics,False,False,False,False
+latakia,Latakia University (formerly Tishreen),Latakia,04nqts970,Q7809596,SY,Syria,me,35.53125,35.79088,,False,True,,Tishreen University,False,False,False,False
+havana,University of Havana,Havana,04204gr61,Q837320,CU,Cuba,la,23.13302,-82.38304,,False,True,,Universidad de La Habana,False,False,False,False
+vnu-hanoi,"Vietnam National University, Hanoi",VNU Hanoi,02jmfj006,Q1076729,VN,Vietnam,sa,21.0245,105.84117,,False,True,,University of Engineering and Technology - VNU,False,False,False,False
+ens-paris,"École Normale Supérieure, Paris",ENS Paris,05a0dhs15,Q83259,FR,France,eu,48.85341,2.3488,,False,True,,École Normale Supérieure de Paris,False,False,False,False
+rwth-aachen,RWTH Aachen University,RWTH Aachen,04xfq0f34,Q273263,DE,Germany,eu,50.77664,6.08342,,True,False,139,,True,True,False,True
+srm,SRM Institute of Science and Technology,SRM,050113w36,Q7392844,IN,India,sa,13.08784,80.27847,,True,False,100,,True,True,False,True
+st-petersburg,St Petersburg State University,St Petersburg,023znxa73,Q27621,RU,Russia,ru,59.93863,30.31413,,False,True,1429,St. Petersburg State University,False,False,False,False
+saratov,Saratov State University,Saratov,05jcsqx24,Q400422,RU,Russia,ru,51.54048,45.9901,,False,True,2148,Saratov State University,False,False,False,False
+sejong,Sejong University,Sejong,00aft1q37,Q491711,KR,South Korea,ea,37.566,126.9784,,True,False,149,,True,False,False,False
+seoul-national,Seoul National University,Seoul National,04h9pn542,Q39913,KR,South Korea,ea,37.566,126.9784,,True,True,104,Seoul National University,True,True,False,True
+shanghai-jiao-tong,Shanghai Jiao Tong University,Shanghai Jiao Tong,0220qvk04,Q525169,CN,China,ea,31.22222,121.45806,,True,True,5,Shanghai Jiao Tong University,True,True,False,False
+sharif,Sharif University of Technology,Sharif,024c2fq17,Q2096604,IR,Iran,me,35.69439,51.42151,,False,True,308,Sharif University of Technology,False,False,False,False
+stanford,Stanford University,Stanford,00f54p054,Q41506,US,US,us,37.42411,-122.16608,na,True,True,40,Stanford University,True,True,False,True
+sungkyunkwan,Sungkyunkwan University,Sungkyunkwan,04q78tk20,Q41085,KR,South Korea,ea,37.566,126.9784,,True,False,124,,True,True,False,False
+tu-munich,Technical University of Munich,TU Munich,02kkvpp62,Q157808,DE,Germany,eu,48.13743,11.57549,,True,False,69,,True,True,False,True
+cuhk,Chinese University of Hong Kong,CUHK,00t33hh48,Q15570,HK,Hong Kong,ea,22.27832,114.17469,,True,False,54,,True,True,False,True
+edinburgh,University of Edinburgh,Edinburgh,01nrxwf90,Q160302,GB,UK,uk,55.95206,-3.19648,uk,False,False,151,,True,False,False,False
+manchester,University of Manchester,Manchester,027m9bs27,Q230899,GB,UK,uk,53.48095,-2.23743,uk,True,False,134,,True,True,False,False
+sheffield,University of Sheffield,Sheffield,05krs5044,Q823917,GB,UK,uk,53.38297,-1.4659,uk,False,False,280,,False,False,False,False
+tokyo,University of Tokyo,Tokyo,057zh3y96,Q7842,JP,Japan,ea,35.6895,139.69171,,False,True,157,The University of Tokyo,True,False,False,True
+warwick,University of Warwick,Warwick,01a77tt86,Q865528,GB,UK,uk,52.40656,-1.51217,uk,False,False,165,,True,False,False,False
+tsinghua,Tsinghua University,Tsinghua,03cve4549,Q16955,CN,China,ea,39.9075,116.39723,,True,True,1,Tsinghua University,True,True,False,True
+un-colombia,Universidad Nacional de Colombia,UN Colombia,059yx9a68,Q1150419,CO,Colombia,la,4.60971,-74.08175,,False,True,1489,Universidad Nacional de Colombia - Bogotá,False,False,False,False
+un-rosario,National University of Rosario,UN Rosario,02tphfq59,Q5255905,AR,Argentina,la,-32.94682,-60.63932,,False,True,2779,Universidad Nacional de Rosario,False,False,False,False
+ufcg,Federal University of Campina Grande,UFCG,00eftnx64,Q3848464,BR,Brazil,la,-7.23056,-35.88111,,False,True,1414,Universidade Federal de Campina Grande,False,False,False,False
+usm-malaysia,Universiti Sains Malaysia,USM Malaysia,02rgb2k63,Q1973130,MY,Malaysia,sa,5.41123,100.33543,,True,False,133,,True,False,False,True
+ucl,UCL,UCL,02jx3x895,Q193196,GB,UK,uk,51.50853,-0.12574,uk,True,False,58,,True,True,False,True
+alberta,University of Alberta,Alberta,0160cpw27,Q640694,CA,Canada,ca,53.55014,-113.46871,,True,False,108,,True,True,False,True
+bath,University of Bath,Bath,002h8g185,Q1422458,GB,UK,uk,51.3751,-2.36172,uk,False,False,556,,False,False,False,False
+birmingham,University of Birmingham,Birmingham,03angcq70,Q223429,GB,UK,uk,52.48142,-1.89983,uk,False,False,318,,False,False,False,False
+bristol,University of Bristol,Bristol,0524sp257,Q459506,GB,UK,uk,51.45523,-2.59665,uk,False,False,199,,False,False,False,False
+ubc,University of British Columbia,UBC,03rmrcq20,Q391028,CA,Canada,ca,49.24966,-123.11934,na,True,False,121,,True,False,False,False
+buenos-aires,University of Buenos Aires,Buenos Aires,0081fs513,Q194223,AR,Argentina,la,-34.61315,-58.37723,,False,True,1540,Universidad de Buenos Aires - FCEN,False,False,False,False
+uc-berkeley,"University of California, Berkeley",UC Berkeley,01an7q238,Q168756,US,US,us,37.87159,-122.27275,na,True,False,77,,True,True,False,False
+ucla,"University of California, Los Angeles",UCLA,046rm7j60,Q174710,US,US,us,34.05223,-118.24368,na,False,False,109,,False,False,False,False
+uc-san-diego,University of California San Diego,UC San Diego,0168r3w48,Q622664,US,US,us,32.71571,-117.16472,na,False,False,97,,False,True,False,False
+cambridge,University of Cambridge,Cambridge,013meh722,Q35794,GB,UK,uk,52.2,0.11667,uk,True,True,68,University of Cambridge,True,True,False,False
+unicamp,University of Campinas (Unicamp),Unicamp,04wffgt70,Q2060678,BR,Brazil,la,-22.90556,-47.06083,,False,True,357,Universidade Estadual de Campinas,False,False,False,True
+ucf,University of Central Florida,UCF,036nfer12,Q143451,US,US,us,28.53834,-81.37924,,False,True,261,University of Central Florida,False,False,False,False
+chicago,University of Chicago,Chicago,024mw5h28,Q131252,US,US,us,41.85003,-87.65005,na,False,False,144,,False,False,False,False
+uestc,University of Electronic Science and Technology of China,UESTC,04qr3zq92,Q5971900,CN,China,ea,30.66667,104.06667,,True,False,3,,True,True,False,True
+essex,University of Essex,Essex,02nkf1q06,Q1075104,GB,UK,uk,51.88921,0.90421,uk,False,False,694,,False,False,False,False
+exeter,University of Exeter,Exeter,03yghzc09,Q1414861,GB,UK,uk,50.7236,-3.52751,uk,False,False,312,,False,False,False,False
+glasgow,University of Glasgow,Glasgow,00vtgdb53,Q192775,GB,UK,uk,55.86515,-4.25763,uk,False,False,188,,False,False,False,False
+hku,University of Hong Kong,HKU,02zhqgq86,Q15568,HK,Hong Kong,ea,22.26861,114.12924,,True,False,63,,True,True,False,False
+illinois,University of Illinois Urbana-Champaign,Illinois,047426m28,Q457281,US,US,us,40.11059,-88.20727,na,False,True,95,University of Illinois at Urbana-Champaign,False,False,False,False
+indonesia,University of Indonesia,Indonesia,0116zj450,Q534515,ID,Indonesia,sa,-6.4,106.81861,,False,True,1156,Universitas Indonesia,False,False,False,False
+leeds,University of Leeds,Leeds,024mrxd33,Q503424,GB,UK,uk,53.79648,-1.54785,uk,False,False,334,,False,False,False,False
+liverpool,University of Liverpool,Liverpool,04xs57h96,Q499510,GB,UK,uk,53.41058,-2.97794,uk,False,False,221,,False,False,False,False
+macau,University of Macau,Macau,01r4q9n85,Q1563050,MO,Macau,ea,22.20056,113.54611,,True,False,132,,True,True,False,True
+umass-amherst,University of Massachusetts Amherst,UMass Amherst,0072zz521,Q15142,US,US,us,42.37537,-72.51925,na,False,False,581,,False,False,False,False
+melbourne,University of Melbourne,Melbourne,01ej9dk98,Q319078,AU,Australia,anz,-37.814,144.96332,,True,False,117,,True,False,False,False
+michigan,University of Michigan,Michigan,00jmfr291,Q230492,US,US,us,42.27756,-83.74088,na,True,False,75,,True,False,False,False
+naples,University of Naples Federico II,Naples,05290cv24,Q691851,IT,Italy,eu,40.85216,14.26811,,True,False,147,,True,False,False,True
+unsw,UNSW Sydney,UNSW,03r8z3t63,Q734764,AU,Australia,anz,-33.86785,151.20732,,True,False,55,,True,True,False,True
+nottingham,University of Nottingham,Nottingham,01ee9ar58,Q472316,GB,UK,uk,52.9536,-1.15047,uk,False,False,174,,False,False,False,False
+oxford,University of Oxford,Oxford,052gg0110,Q34433,GB,UK,uk,51.75222,-1.25596,uk,True,True,52,University of Oxford,True,True,False,True
+penn,University of Pennsylvania,Penn,00b30xv10,Q49117,US,US,us,39.95238,-75.16362,na,False,False,122,,False,False,False,False
+southampton,University of Southampton,Southampton,01ryk1543,Q76473,GB,UK,uk,50.90395,-1.40428,uk,False,False,234,,False,True,False,False
+usc,University of Southern California,USC,03taz7m60,Q4614,US,US,us,34.05223,-118.24368,na,False,False,146,,False,False,False,False
+st-andrews,University of St Andrews,St Andrews,02wn5qz54,Q216273,GB,UK,uk,56.33871,-2.79902,uk,False,False,962,,False,False,False,False
+surrey,University of Surrey,Surrey,00ks66431,Q546976,GB,UK,uk,51.23536,-0.57427,uk,False,False,239,,False,False,False,False
+sydney,University of Sydney,Sydney,0384j8v12,Q487556,AU,Australia,anz,-33.86785,151.20732,,True,False,79,,True,True,False,False
+sao-paulo,University of São Paulo,São Paulo,036rp1748,Q835960,BR,Brazil,la,-23.5475,-46.63611,,False,True,289,Universidade de São Paulo|Universidade de São Paulo - Campus de São Carlos,False,False,False,True
+uts-sydney,University of Technology Sydney,UTS Sydney,03f0f6041,Q1145731,AU,Australia,anz,-33.86785,151.20732,,True,False,62,,True,True,False,True
+tehran,University of Tehran,Tehran,05vf56z40,Q737835,IR,Iran,me,35.69439,51.42151,,True,False,137,,True,False,False,True
+ut-austin,University of Texas at Austin,UT Austin,00hj54h04,Q49213,US,US,us,30.26715,-97.74306,na,False,False,118,,False,True,False,False
+toronto,University of Toronto,Toronto,03dbr7087,Q180865,CA,Canada,ca,43.70643,-79.39864,na,True,False,71,,True,True,False,True
+warsaw,University of Warsaw,Warsaw,039bjqg32,Q144488,PL,Poland,eu,52.22977,21.01178,,False,True,514,University of Warsaw,False,False,False,False
+washington,University of Washington,Washington,00cvxb145,Q219563,US,US,us,47.60621,-122.33207,na,False,False,136,,False,False,False,False
+waterloo,University of Waterloo,Waterloo,01aff2v68,Q1049470,CA,Canada,ca,43.4668,-80.51639,na,True,True,86,University of Waterloo,True,False,False,True
+wisconsin,University of Wisconsin–Madison,Wisconsin,01y2jtd41,Q838330,US,US,us,43.07305,-89.40123,na,False,False,150,,False,False,False,False
+wroclaw,University of Wrocław,Wrocław,00yae6e25,Q315658,PL,Poland,eu,51.1,17.03333,,False,True,1895,University of Wroclaw,False,False,False,False
+york,University of York,York,04m01e293,Q967165,GB,UK,uk,53.95763,-1.08271,uk,False,False,484,,False,False,False,False
+paris-saclay,Université Paris-Saclay,Paris-Saclay,03xjwb503,Q109409389,FR,France,eu,48.68333,2.13333,,True,False,135,,True,True,False,True
+ural-federal,Ural Federal University,Ural Federal,00hs7dr46,Q1506552,RU,Russia,ru,56.85733,60.61529,,False,True,1435,Ural Federal University,False,False,False,False
+vit,Vellore Institute of Technology,VIT,00qzypv28,Q3298919,IN,India,sa,12.9184,79.13255,,True,False,27,,True,True,False,True
+xidian,Xidian University,Xidian,05s92vm98,Q649906,CN,China,ea,34.25833,108.92861,,True,False,4,,True,False,False,False
+yale,Yale University,Yale,03v76x132,Q49112,US,US,us,41.30815,-72.92816,na,False,False,153,,False,False,False,False
+yonsei,Yonsei University,Yonsei,01wjejq96,Q39988,KR,South Korea,ea,37.566,126.9784,,True,False,123,,True,True,False,True
+zhejiang,Zhejiang University,Zhejiang,00a2xv884,Q197543,CN,China,ea,30.29365,120.16142,,False,True,7,Zhejiang University,True,True,False,False
+nwpu-xian,Northwestern Polytechnical University,NWPU Xi'an,01y0j0j86,Q832550,CN,China,ea,34.25833,108.92861,,False,False,6,,True,False,False,False
+deakin,Deakin University,Deakin,02czsnj07,Q1180978,AU,Australia,anz,-37.84978,145.11901,,False,False,128,,True,False,False,False
+sapienza-rome,Sapienza University of Rome,Sapienza Rome,02be6w209,Q209344,IT,Italy,eu,41.89193,12.51133,,False,False,152,,True,False,False,False
+korea-university,Korea University,Korea University,047dqcg40,Q39997,KR,South Korea,ea,37.566,126.9784,,False,False,154,,True,True,True,False
+rmit,RMIT University,RMIT,04ttjf776,Q1057890,AU,Australia,anz,-37.814,144.96332,,False,False,155,,True,False,False,False
+montreal,Université de Montréal,Montréal,0161xgx34,Q392189,CA,Canada,ca,45.50884,-73.58781,,False,False,158,,True,False,False,False
+bologna,University of Bologna,Bologna,01111rn36,Q131262,IT,Italy,eu,44.49381,11.33875,,False,False,160,,True,True,False,False
+ghent,Ghent University,Ghent,00cv9y106,Q1137665,BE,Belgium,eu,51.05,3.71667,,False,False,162,,True,False,False,True
+qut,Queensland University of Technology,QUT,03pnv4752,Q1144750,AU,Australia,anz,-27.46794,153.02809,,False,False,164,,True,False,False,False
+tu-eindhoven,Eindhoven University of Technology,TU Eindhoven,02c2kyt77,Q280824,NL,Netherlands,eu,51.44083,5.47778,,False,False,169,,True,True,False,True
+qatar-university,Qatar University,Qatar University,00yhnba62,Q1574578,QA,Qatar,me,25.28545,51.53096,,False,False,171,,True,True,False,True
+padua,University of Padua,Padua,00240q980,Q193510,IT,Italy,eu,45.40797,11.88586,,False,False,172,,True,False,False,False
+kfupm,King Fahd University of Petroleum and Minerals,KFUPM,03yez3163,Q4116241,SA,Saudi Arabia,me,26.28864,50.11396,,False,False,173,,True,True,False,True
+prince-sattam,Prince Sattam Bin Abdulaziz University,Prince Sattam,04jt46d36,Q12204394,SA,Saudi Arabia,me,24.15541,47.33457,,False,False,175,,True,False,False,False
+iust-tehran,Iran University of Science and Technology,IUST Tehran,01jw2p796,Q4115110,IR,Iran,me,35.69439,51.42151,,False,False,179,,True,False,False,True
+amirkabir,Amirkabir University of Technology,Amirkabir,04gzbav43,Q4746780,IR,Iran,me,35.69439,51.42151,,False,False,180,,True,False,False,True
+hanyang,Hanyang University,Hanyang,046865y68,Q40006,KR,South Korea,ea,37.566,126.9784,,False,False,182,,True,False,True,False
+ukm-malaysia,National University of Malaysia,UKM Malaysia,00bw8d226,Q1444125,MY,Malaysia,sa,2.9,101.78333,,False,False,183,,True,False,False,True
+concordia,Concordia University,Concordia,0420zvk78,Q326342,CA,Canada,ca,45.50884,-73.58781,,False,False,189,,True,True,False,False
+bits-pilani,"Birla Institute of Technology and Science, Pilani",BITS Pilani,001p3jz28,Q2648311,IN,India,sa,28.36725,75.60352,,False,False,191,,True,False,True,True
+aalto,Aalto University,Aalto,020hwjq30,Q300980,FI,Finland,eu,60.2052,24.6522,,False,False,192,,True,True,False,True
+malaya,University of Malaya,Malaya,00rzspn62,Q1142924,MY,Malaysia,sa,3.1412,101.68653,,False,False,193,,True,False,False,True
+khalifa,Khalifa University of Science and Technology,Khalifa,05hffr360,Q6399651,AE,UAE,me,24.45118,54.39696,,False,False,195,,True,True,False,True
+upc-barcelona,Universitat Politècnica de Catalunya,UPC Barcelona,03mb6wj31,Q1640731,ES,Spain,eu,41.38879,2.15899,,False,False,196,,True,True,False,True
+uc-dublin,University College Dublin,UC Dublin,05m7pjf47,Q1068258,IE,Ireland,eu,53.33306,-6.24889,,False,False,197,,True,False,False,True
+kit-karlsruhe,Karlsruhe Institute of Technology,KIT Karlsruhe,04t3en479,Q309988,DE,Germany,eu,49.00937,8.40444,,False,False,200,,True,True,False,True
+iit-delhi,Indian Institute of Technology Delhi,IIT Delhi,049tgcd06,Q1194650,IN,India,sa,28.62137,77.2148,,False,False,201,,True,False,True,False
+dtu-delhi,Delhi Technological University,DTU Delhi,01ztcvt22,Q3630445,IN,India,sa,28.62137,77.2148,,False,False,206,,True,False,False,False
+pisa,University of Pisa,Pisa,03ad39j10,Q645663,IT,Italy,eu,43.70853,10.4036,,False,False,207,,True,False,False,False
+oulu,University of Oulu,Oulu,03yj89h83,Q1357517,FI,Finland,eu,65.01236,25.46816,,False,False,209,,True,True,False,True
+aarhus,Aarhus University,Aarhus,01aj84f44,Q924265,DK,Denmark,eu,56.15674,10.21076,,False,False,213,,True,False,False,True
+tu-berlin,Technische Universität Berlin,TU Berlin,03v4gjf40,Q51985,DE,Germany,eu,52.52437,13.41053,,False,False,214,,True,True,False,False
+taif,Taif University,Taif,014g1a453,Q7675938,SA,Saudi Arabia,me,21.27028,40.41583,,False,False,217,,True,True,False,False
+utm-malaysia,University of Technology Malaysia,UTM Malaysia,026w31v75,Q24401,MY,Malaysia,sa,1.4655,103.7578,,False,False,218,,True,False,False,False
+tu-dresden,Technische Universität Dresden,TU Dresden,042aqky30,Q158158,DE,Germany,eu,51.05089,13.73832,,False,False,223,,True,True,False,False
+dtu-denmark,Technical University of Denmark,DTU Denmark,04qtj9h94,Q1269766,DK,Denmark,eu,55.77044,12.50378,,False,False,225,,True,True,False,True
+tel-aviv,Tel Aviv University,Tel Aviv,04mhzgx49,Q319239,IL,Israel,me,32.08088,34.78057,,False,False,226,,True,False,False,True
+kaust,King Abdullah University of Science and Technology,KAUST,01q3tbs38,Q1463036,SA,Saudi Arabia,me,21.49012,39.18624,,False,False,228,,True,True,False,False
+lisbon,University of Lisbon,Lisbon,01c27hj86,Q1122926,PT,Portugal,eu,38.72509,-9.1498,,False,False,231,,True,False,False,True
+mcmaster,McMaster University,McMaster,02fa3aq29,Q632891,CA,Canada,ca,43.25011,-79.84963,,False,False,232,,True,False,False,False
+mansoura,Mansoura University,Mansoura,01k8vtd75,Q4116236,EG,Egypt,me,31.03637,31.38069,,False,False,233,,True,False,False,True
+princess-nourah,Princess Nourah bint Abdulrahman University,Princess Nourah,05b0cyh02,Q4118886,SA,Saudi Arabia,me,24.68773,46.72185,,False,False,235,,True,False,False,False
+seville,Universidad de Sevilla,Seville,03yxnpp24,Q1229996,ES,Spain,eu,37.38283,-5.97317,,False,False,236,,True,False,False,True
+upv-valencia,Universitat Politècnica de València,UPV Valencia,01460j859,Q2003976,ES,Spain,eu,39.47391,-0.37966,,False,False,238,,True,False,False,True
+king-khalid,King Khalid University,King Khalid,052kwzs30,Q6411791,SA,Saudi Arabia,me,18.21639,42.50528,,False,False,241,,True,False,False,False
+nycu-taiwan,National Yang Ming Chiao Tung University,NYCU Taiwan,00se2k293,Q43401,TW,Taiwan,ea,24.80361,120.96861,,False,False,243,,True,True,False,True
+nust-pakistan,National University of Sciences and Technology,NUST Pakistan,03w2j5y17,Q3696003,PK,Pakistan,sa,33.72148,73.04329,,False,False,244,,True,False,False,True
+zurich,University of Zurich,Zurich,02crff812,Q206702,CH,Switzerland,eu,47.36667,8.55,,False,False,245,,True,False,False,True
+granada,Universidad de Granada,Granada,04njjy449,Q1232180,ES,Spain,eu,37.18817,-3.60667,,False,False,246,,True,False,False,False
+amsterdam,University of Amsterdam,Amsterdam,04dkp9463,Q214341,NL,Netherlands,eu,52.37403,4.88969,,False,False,248,,True,False,False,True
+southeast-cn,Southeast University,Southeast (CN),04ct4d772,Q3551770,CN,China,ea,32.06167,118.77778,,False,False,9,,False,True,False,False
+xian-jiaotong,Xi'an Jiaotong University,Xi'an Jiaotong,017zhmm22,Q981237,CN,China,ea,34.25833,108.92861,,False,False,12,,False,True,True,False
+virginia-tech,Virginia Tech,Virginia Tech,02smfhw86,Q65379,US,US,us,37.22957,-80.41394,,False,False,130,,False,True,False,False
+saveetha,Saveetha University,Saveetha,0034me914,Q14957044,IN,India,sa,13.08784,80.27847,,False,False,553,,False,True,False,False
+chalmers,Chalmers University of Technology,Chalmers,040wg7k59,Q836805,SE,Sweden,eu,57.70716,11.96679,,False,False,271,,False,True,False,True
+grenoble-alpes,Université Grenoble Alpes,Grenoble Alpes,02rx3b187,Q945876,FR,France,eu,45.1787,5.76281,,False,False,421,,False,True,False,False
+stuttgart,University of Stuttgart,Stuttgart,04vnq7t77,Q122453,DE,Germany,eu,48.78232,9.17702,,False,False,346,,False,True,False,False
+swinburne,Swinburne University of Technology,Swinburne,031rekg67,Q787234,AU,Australia,anz,-37.814,144.96332,,False,False,187,,False,True,False,False
+aswan,Aswan University,Aswan,048qnr849,Q4811978,EG,Egypt,me,24.09082,32.89942,,False,False,687,,False,True,False,False
+amrita,Amrita Vishwa Vidyapeetham,Amrita,03am10p12,Q4748684,IN,India,sa,11.00555,76.96612,,False,False,438,,False,True,False,False
+kyung-hee,Kyung Hee University,Kyung Hee,01zqcg218,Q496536,KR,South Korea,ea,37.566,126.9784,,False,False,319,,False,True,False,False
+graphic-era,Graphic Era University,Graphic Era,03wqgqd89,Q5597140,IN,India,sa,30.32443,78.03392,,False,False,667,,False,True,False,False
+tabriz,University of Tabriz,Tabriz,01papkj44,Q2002703,IR,Iran,me,38.08,46.2919,,False,False,291,,False,True,False,False
+fau-erlangen,Friedrich-Alexander-Universität Erlangen-Nürnberg,FAU Erlangen,00f7hpc57,Q40025,DE,Germany,eu,49.59099,11.00783,,False,False,288,,False,True,False,False
+luxembourg,University of Luxembourg,Luxembourg,036x5ad56,Q59668,LU,Luxembourg,eu,49.60982,6.13268,,False,False,252,,False,True,False,True
+sutd-singapore,Singapore University of Technology and Design,SUTD Singapore,05j6fvn87,Q11081251,SG,Singapore,sa,1.28967,103.85007,,False,False,359,,False,True,False,True
+ustc,University of Science and Technology of China,USTC,04c4dkn09,Q1074103,CN,China,ea,31.86389,117.28083,,False,False,21,,False,False,True,False
+northeastern-us,Northeastern University,Northeastern (US),04t5xt781,Q37548,US,US,us,42.35843,-71.05977,,False,False,220,,False,False,True,False
+texas-a-m,Texas A&M University,Texas A&M,01f5ytq51,Q49212,US,US,us,30.62798,-96.33441,,False,False,99,,False,False,True,False
+florida,University of Florida,Florida,02y3ad647,Q501758,US,US,us,29.65163,-82.32483,,False,False,166,,False,False,True,False
+postech,Pohang University of Science and Technology,POSTECH,04xysgw12,Q40018,KR,South Korea,ea,36.02917,129.36481,,False,False,457,,False,False,True,False
+duke,Duke University,Duke,00py81415,Q168751,US,US,us,35.99403,-78.89862,,False,False,181,,False,False,True,False
+arizona-state,Arizona State University,Arizona State,03efmqc40,Q670897,US,US,us,33.41477,-111.90931,,False,False,167,,False,False,True,False
+uc-santa-barbara,"University of California, Santa Barbara",UC Santa Barbara,02t274463,Q263064,US,US,us,34.42083,-119.69819,,False,False,409,,False,False,True,False
+nc-state,North Carolina State University,NC State,04tj63d06,Q1132346,US,US,us,35.7721,-78.63861,,False,False,212,,False,False,True,False
+hust-wuhan,Huazhong University of Science and Technology,HUST Wuhan,00p991c53,Q1711196,CN,China,ea,30.58333,114.26667,,False,False,10,,False,False,True,False
+nanjing,Nanjing University,Nanjing,01rxvg760,Q683580,CN,China,ea,32.06167,118.77778,,False,False,83,,False,False,True,False
+anna-university,Anna University,Anna University,01qhf1r47,Q165053,IN,India,sa,13.08784,80.27847,,False,False,478,,False,False,True,False
+rice,Rice University,Rice,008zs3103,Q842909,US,US,us,29.76328,-95.36327,,False,False,429,,False,False,True,False
+penn-state,Pennsylvania State University,Penn State,04p491231,Q739627,US,US,us,40.79339,-77.86,,False,False,141,,False,False,True,False
+ut-dallas,University of Texas at Dallas,UT Dallas,049emcs32,Q1781394,US,US,us,32.94818,-96.72972,,False,False,426,,False,False,True,False
+iit-kharagpur,Indian Institute of Technology Kharagpur,IIT Kharagpur,03w5sq511,Q1661243,IN,India,sa,22.33971,87.32501,,False,False,259,,False,False,True,False
+maryland,"University of Maryland, College Park",Maryland,047s2c258,Q503415,US,US,us,38.98067,-76.93692,,False,False,216,,False,False,True,False
+ohio-state,Ohio State University,Ohio State,00rs6vg23,Q309331,US,US,us,39.96118,-82.99879,,False,False,177,,False,False,True,False
+minnesota,University of Minnesota,Minnesota,017zqws13,Q238101,US,US,us,44.97997,-93.26384,,False,False,210,,False,False,True,False
+iit-madras,Indian Institute of Technology Madras,IIT Madras,03v0r5n49,Q858662,IN,India,sa,13.08784,80.27847,,False,False,345,,False,False,True,False
+bupt,Beijing University of Posts and Telecommunications,BUPT,04w9fbh59,Q4881210,CN,China,ea,39.9075,116.39723,,False,False,24,,False,False,True,False
+stony-brook,Stony Brook University,Stony Brook,05qghxh33,Q969850,US,US,us,40.92565,-73.14094,,False,False,407,,False,False,True,False
+colorado-boulder,University of Colorado Boulder,Colorado Boulder,02ttsq026,Q736674,US,US,us,40.01499,-105.27055,,False,False,370,,False,False,True,False
+wuhan,Wuhan University,Wuhan,033vjfk17,Q1108197,CN,China,ea,30.58333,114.26667,,False,False,13,,False,False,True,False
+utah,University of Utah,Utah,03r0ha626,Q168515,US,US,us,40.76078,-111.89105,,False,False,376,,False,False,True,False
+sun-yat-sen,Sun Yat-sen University,Sun Yat-sen,0064kty71,Q178972,CN,China,ea,23.11667,113.25,,False,False,26,,False,False,True,False
+brown,Brown University,Brown,05gq02987,Q49114,US,US,us,41.82399,-71.41283,,False,False,290,,False,False,True,False
+uc-irvine,"University of California, Irvine",UC Irvine,04gyf1771,Q868421,US,US,us,33.66946,-117.82311,,False,False,265,,False,False,True,False
+technion,Technion,Technion,03qryx823,Q333705,IL,Israel,me,32.81303,34.99928,,False,False,311,,False,False,True,True
+boston-university,Boston University,Boston University,05qwgg493,Q49110,US,US,us,42.35843,-71.05977,,False,False,466,,False,False,True,False
+iisc-bangalore,Indian Institute of Science Bangalore,IISc Bangalore,04dese585,Q948720,IN,India,sa,12.97194,77.59369,,False,False,519,,False,False,True,False
+northwestern,Northwestern University,Northwestern,000e0be47,Q309350,US,US,us,42.04114,-87.69006,,False,False,198,,False,False,True,False
+ntu-athens,National Technical University of Athens,NTU Athens,03cx6bg69,Q1640726,GR,Greece,eu,37.98376,23.72784,,False,False,253,,False,False,False,True
+must-macau,Macau University of Science and Technology,MUST Macau,03jqs2n27,Q847993,MO,Macau,ea,22.20056,113.54611,,False,False,255,,False,False,False,True
+vienna,University of Vienna,Vienna,03prydq77,Q165980,AT,Austria,eu,48.20849,16.37208,,False,False,263,,False,False,False,True
+johannesburg,University of Johannesburg,Johannesburg,04z6c2n17,Q1972050,ZA,South Africa,af,-26.20227,28.04363,,False,False,264,,False,False,False,True
+auckland,University of Auckland,Auckland,03b94tp07,Q492467,NZ,New Zealand,anz,-36.84853,174.76349,,False,False,267,,False,False,False,True
+sidi-mohamed-fez,Sidi Mohamed Ben Abdellah University,Sidi Mohamed Fez,04efg9a07,Q3551490,MA,Morocco,me,34.03313,-5.00028,,False,False,272,,False,False,False,True
+ip-paris,Institut Polytechnique de Paris,IP Paris,042tfbd02,Q48759778,FR,France,eu,48.71828,2.2498,,False,False,279,,False,False,False,True
+agh-krakow,AGH University of Krakow,AGH Kraków,00bas1c41,Q414245,PL,Poland,eu,50.06143,19.93658,,False,False,282,,False,False,False,True
+cairo,Cairo University,Cairo,03q21mh05,Q194445,EG,Egypt,me,30.00944,31.20861,,False,False,283,,False,False,False,True
+istanbul-tech,Istanbul Technical University,Istanbul Tech,059636586,Q344334,TR,Turkey,me,41.01384,28.94966,,False,False,285,,False,False,False,True
+sorbonne,Sorbonne Université,Sorbonne,02en5vm52,Q41497113,FR,France,eu,48.85341,2.3488,,False,False,287,,False,False,False,True
+sharjah,University of Sharjah,Sharjah,00engpz63,Q7896294,AE,UAE,me,25.33737,55.41206,,False,False,296,,False,False,False,True
+kyoto,Kyoto University,Kyoto,02kpeqv85,Q336264,JP,Japan,ea,35.02107,135.75385,,False,False,306,,False,False,False,True
+uae-university,United Arab Emirates University,UAE University,01km6p862,Q1544739,AE,UAE,me,24.19167,55.76056,,False,False,310,,False,False,False,True
+zagazig,Zagazig University,Zagazig,053g6we49,Q1078474,EG,Egypt,me,30.58768,31.502,,False,False,316,,False,False,False,True
+taiwan-tech,National Taiwan University of Science and Technology,Taiwan Tech,00q09pe49,Q699543,TW,Taiwan,ea,25.05306,121.52639,,False,False,321,,False,False,False,True
+patras,University of Patras,Patras,017wvtq80,Q1462246,GR,Greece,eu,38.24444,21.73444,,False,False,326,,False,False,False,True
+tu-wien,TU Wien,TU Wien,04d836q62,Q689400,AT,Austria,eu,48.20849,16.37208,,False,False,331,,False,False,False,True
+tampere,Tampere University,Tampere,033003e23,Q56403399,FI,Finland,eu,61.49911,23.78712,,False,False,353,,False,False,False,True
+thessaloniki,Aristotle University of Thessaloniki,Thessaloniki,02j61yw88,Q667568,GR,Greece,eu,40.64072,22.93493,,False,False,360,,False,False,False,True
+yildiz-tech,Yıldız Technical University,Yıldız Tech,0547yzj13,Q1093258,TR,Turkey,me,41.01384,28.94966,,False,False,363,,False,False,False,True
+tohoku,Tohoku University,Tohoku,01dq60k83,Q1062129,JP,Japan,ea,38.26667,140.86667,,False,False,364,,False,False,False,True
+punjab-lahore,University of the Punjab,Punjab Lahore,011maz450,Q1549932,PK,Pakistan,sa,31.558,74.35071,,False,False,375,,False,False,False,True
+belgrade,University of Belgrade,Belgrade,02qsmb048,Q240631,RS,Serbia,eu,44.80401,20.46513,,False,False,386,,False,False,False,True
+vnu-hcmc,Vietnam National University Ho Chi Minh City,VNU HCMC,00waaqh38,Q943759,VN,Vietnam,sa,10.82302,106.62965,,False,False,387,,False,False,False,True
+oslo,University of Oslo,Oslo,01xtthb56,Q486156,NO,Norway,eu,59.91273,10.74609,,False,False,396,,False,False,False,True
+porto,Universidade do Porto,Porto,043pwc612,Q1422903,PT,Portugal,eu,41.1485,-8.61097,,False,False,402,,False,False,False,True
+uppsala,Uppsala University,Uppsala,048a87296,Q185246,SE,Sweden,eu,59.85882,17.63889,,False,False,406,,False,False,False,True
+lau-beirut,Lebanese American University,LAU Beirut,00hqkan37,Q464361,LB,Lebanon,me,33.89332,35.50157,,False,False,412,,False,False,False,True
+sfax,University of Sfax,Sfax,04d4sd432,Q540341,TN,Tunisia,me,34.74056,10.76028,,False,False,417,,False,False,False,True
+monterrey-tec,Tecnológico de Monterrey,Monterrey Tec,03ayjn504,Q1343885,MX,Mexico,la,25.68435,-100.31721,,False,False,431,,False,False,False,True
+hbku-qatar,Hamad bin Khalifa University,HBKU Qatar,03eyq4y97,Q24911975,QA,Qatar,me,25.28545,51.53096,,False,False,436,,False,False,False,True
+wellington,Victoria University of Wellington,Wellington,0040r6f76,Q1150437,NZ,New Zealand,anz,-41.28664,174.77557,,False,False,440,,False,False,False,True
+ctu-prague,Czech Technical University in Prague,CTU Prague,03kqpb082,Q1329478,CZ,Czechia,eu,50.08804,14.42076,,False,False,441,,False,False,False,True
+coimbra,University of Coimbra,Coimbra,04z8k9a98,Q368643,PT,Portugal,eu,40.20686,-8.41996,,False,False,446,,False,False,False,True
+ben-gurion,Ben-Gurion University of the Negev,Ben-Gurion,05tkyf982,Q737332,IL,Israel,me,31.25181,34.7913,,False,False,460,,False,False,False,True
+ljubljana,University of Ljubljana,Ljubljana,05njb9z20,Q1377,SI,Slovenia,eu,46.05108,14.50513,,False,False,476,,False,False,False,True
+silesian-tech,Silesian University of Technology,Silesian Tech,02dyjk442,Q1424978,PL,Poland,eu,50.29761,18.67658,,False,False,485,,False,False,False,True
+vu-brussel,Vrije Universiteit Brussel,VU Brussel,006e5kg04,Q612665,BE,Belgium,eu,50.85045,4.34878,,False,False,488,,False,False,False,True
+kwazulu-natal,University of KwaZulu-Natal,KwaZulu-Natal,04qzfn040,Q727516,ZA,South Africa,af,-29.8579,31.0292,,False,False,489,,False,False,False,True

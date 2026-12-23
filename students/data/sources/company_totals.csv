@@ -1,0 +1,132 @@
+key,label,group,people,with_a_past,left_out
+openai,OpenAI,ai,149,50,8
+anthropic,Anthropic,ai,93,47,4
+deepmind,Google DeepMind,ai,272,111,2
+xai,xAI,ai,16,5,1
+mistral,Mistral AI,ai,21,4,0
+cohere,Cohere,ai,37,16,0
+huggingface,Hugging Face,ai,30,10,1
+scale,Scale AI,ai,28,20,0
+databricks,Databricks,ai,139,37,2
+waymo,Waymo,ai,35,22,0
+sakana,Sakana AI,ai,13,7,0
+perplexity,Perplexity,ai,8,5,0
+ai2,Allen Institute for AI,ai,80,25,0
+deepseek,DeepSeek,ai,49,10,0
+moonshot,Moonshot AI,ai,6,0,0
+zhipu,Zhipu AI,ai,26,5,0
+sensetime,SenseTime,ai,83,27,0
+megvii,Megvii,ai,45,17,0
+iflytek,iFlytek,ai,148,16,0
+shlab,Shanghai AI Laboratory,ai,286,85,0
+baai,Beijing Academy of AI,ai,16,1,0
+google,Google,big,5020,1875,50
+microsoft,Microsoft,big,3916,1607,57
+meta,Meta,big,2873,809,17
+amazon,Amazon,big,3335,1260,22
+apple,Apple,big,1238,563,13
+ibm,IBM,big,2725,1214,41
+oracle,Oracle,big,861,375,20
+salesforce,Salesforce,big,342,140,5
+adobe,Adobe,big,512,178,4
+sap,SAP,big,479,201,1
+uber,Uber,big,171,58,2
+netflix,Netflix,big,168,47,0
+linkedin,LinkedIn,big,558,209,13
+bloomberg,Bloomberg,big,187,76,1
+spotify,Spotify,big,170,38,0
+servicenow,ServiceNow,big,145,53,2
+airbnb,Airbnb,big,66,19,0
+cisco,Cisco,big,667,359,19
+nvidia,Nvidia,chips,1379,577,19
+intel,Intel,chips,1817,918,19
+amd,AMD,chips,752,218,3
+qualcomm,Qualcomm,chips,517,281,3
+broadcom,Broadcom,chips,139,60,0
+arm,Arm,chips,143,69,1
+tsmc,TSMC,chips,277,118,0
+asml,ASML,chips,274,167,0
+micron,Micron,chips,253,154,0
+hynix,SK hynix,chips,168,68,0
+mediatek,MediaTek,chips,158,70,0
+ti,Texas Instruments,chips,251,138,2
+infineon,Infineon,chips,501,218,2
+st,STMicroelectronics,chips,407,151,0
+nxp,NXP,chips,243,92,1
+adi,Analog Devices,chips,172,90,1
+marvell,Marvell,chips,92,44,0
+synopsys,Synopsys,chips,277,121,3
+cadence,Cadence,chips,168,71,0
+amat,Applied Materials,chips,277,179,0
+renesas,Renesas,chips,82,33,0
+cerebras,Cerebras,chips,35,14,1
+samsung,Samsung,asia,2919,1075,7
+huawei,Huawei,asia,2312,770,8
+tencent,Tencent,asia,1554,279,2
+alibaba,Alibaba,asia,2600,315,2
+bytedance,ByteDance,asia,1260,227,2
+baidu,Baidu,asia,533,80,0
+xiaomi,Xiaomi,asia,335,48,0
+meituan,Meituan,asia,296,45,0
+jd,JD.com,asia,433,52,1
+naver,Naver,asia,217,73,1
+lg,LG,asia,290,112,0
+sony,Sony,asia,495,192,1
+fujitsu,Fujitsu,asia,456,183,0
+nec,NEC,asia,325,120,1
+tcs,Tata Consultancy Services,asia,1159,435,3
+infosys,Infosys,asia,441,165,1
+wipro,Wipro,asia,305,112,4
+yandex,Yandex,asia,226,63,0
+rakuten,Rakuten,asia,78,21,1
+ericsson,Ericsson,telecom,676,330,3
+nokia,Nokia,telecom,726,353,4
+ntt,NTT,telecom,920,346,2
+att,AT&T,telecom,150,57,1
+vodafone,Vodafone,telecom,157,75,2
+bt,BT,telecom,82,28,0
+orange,Orange,telecom,238,50,1
+zte,ZTE,telecom,238,34,0
+chinamobile,China Mobile,telecom,1124,108,0
+telefonica,Telefónica,telecom,60,39,0
+siemens,Siemens,power,1517,695,4
+abb,ABB,power,387,216,2
+schneider,Schneider Electric,power,245,115,0
+ge,General Electric,power,552,321,2
+hitachi,Hitachi,power,712,299,3
+mitsubishi,Mitsubishi Electric,power,329,125,0
+toshiba,Toshiba,power,274,100,0
+panasonic,Panasonic,power,244,89,1
+bosch,Bosch,power,1081,521,2
+philips,Philips,power,377,190,3
+tesla,Tesla,power,223,115,0
+byd,BYD,power,142,46,0
+stategrid,State Grid (China),power,3118,203,0
+nationalgrid,National Grid,power,51,24,0
+edf,EDF,power,234,129,0
+airbus,Airbus,aero,450,217,1
+thales,Thales,aero,451,182,0
+bae,BAE Systems,aero,116,62,0
+lockheed,Lockheed Martin,aero,219,110,2
+northrop,Northrop Grumman,aero,220,111,0
+raytheon,RTX (Raytheon),aero,203,95,2
+boeing,Boeing,aero,322,150,1
+spacex,SpaceX,aero,61,17,0
+citadel,Citadel,quant,153,69,0
+janestreet,Jane Street,quant,25,10,1
+twosigma,Two Sigma,quant,12,5,0
+deshaw,D. E. Shaw,quant,25,17,0
+jump,Jump Trading,quant,3,2,0
+optiver,Optiver,quant,4,3,0
+sig,Susquehanna,quant,6,5,0
+rentec,Renaissance Technologies,quant,3,3,0
+group_ai,AI labs and AI companies,,1577,518,0
+group_big,Big tech and software,,23126,8866,0
+group_chips,Chips and computing hardware,,8357,3839,0
+group_asia,Asia's tech giants,,16203,4354,0
+group_quant,Trading firms,,231,114,0
+group_telecom,Telecoms,,4369,1419,0
+group_power,Electrical and energy,,9476,3180,0
+group_aero,Aerospace and defence,,2033,939,0
+subject_cs,subject_cs,,49318,17584,0
+subject_eee,subject_eee,,64896,22959,0

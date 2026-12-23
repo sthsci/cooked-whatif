@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- built by scripts/build.py from scripts/page.html and scripts/texts.py: edit those, not this file -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Claude rates the world's EEE students</title>
+<meta name="description" content="Claude's impressions of the electrical and electronic engineering students at 285 universities worldwide, on sixteen aspects from technical brilliance to table manners, mapped in high dimensions and checked against research, chip journals and alumni. Built with Claude as a test.">
+<script src="../../assets/nav.js"></script>
+<link rel="stylesheet" href="../students.css">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../../" data-current="eee"></nav>
+  <header>
+    <span class="kicker">Students by subject · Electrical and electronic engineering</span>
+    <h1>How Claude rates the world's EEE students</h1>
+    <p class="lede">We asked Claude Opus 5.6 for its impressions of the electrical and electronic engineering students at <b>285</b> universities, from technical brilliance to how much you'd dread sitting next to them at a meal. Then we checked those impressions against research, chip journals and alumni.</p>
+    <div class="subs" role="group" aria-label="Subject"><a href="../" data-k="hub">All subjects</a><a href="../cs/" data-k="cs">Computer science</a><a href="../eee/" aria-current=page data-k="eee">Electrical and electronic engineering</a></div>
+    <p class="notice"><b>These are a language model's opinions, not measurements.</b> Claude has never met these students. It repeats the reputations it has read about, stereotypes included, and says nothing about any one person. Read it as a map of reputations.</p>
+  </header>
+  <div class="tiles" id="tiles"></div>
+
+  <section id="chart">
+    <h2>Brilliant, and pleasant company?</h2>
+    <p class="sub">Each mark is one university's EEE students, at the average of four separate runs. Pick any two of Claude's aspects or measured facts for the axes.</p>
+    <div class="bar">
+      <label>Across<select id="ax"></select></label>
+      <label>Up<select id="ay"></select></label>
+      <label>Find a university<input type="search" id="find" list="names" placeholder="e.g. Warsaw" autocomplete="off"></label>
+      <button class="btn" id="reset" type="button">Reset chart</button>
+    </div>
+    <datalist id="names"></datalist>
+    <div class="chips" id="regs" role="group" aria-label="Show one region"></div>
+    <div class="plot" id="p1"><svg class="c" role="img" aria-label="Scatter chart of universities by two of Claude's ratings"></svg><div class="tip" hidden></div></div>
+    <p class="hint">Hollow marks: Claude said it knows little about these students (below 30 out of 100), so it is mostly guessing. That covers <span data-s="low"></span> of the 285 here. Click a mark to open its profile. Lines on the selected mark span the lowest and highest of the four runs.</p>
+    <p class="callout" id="say1"></p>
+  </section>
+
+  <section id="profile">
+    <h2>One university up close</h2>
+    <div class="bar">
+      <label>University<select id="ua"></select></label>
+      <label>Compare with<select id="ub"></select></label>
+    </div>
+    <div class="two">
+      <div class="panel"><h3>Claude's sixteen ratings</h3><div class="key" id="pkey"></div><div id="prof"></div></div>
+      <div class="panel" id="facts"></div>
+    </div>
+  </section>
+
+  <section id="focus">
+    <h2>Chips, power, signals: who is known for what?</h2>
+    <p class="sub">EEE is several subjects under one name. Pick one to see who Claude rates highest for it, next to who publishes most in it.</p>
+    <div class="bar"><div class="seg" id="sFocus" role="group" aria-label="Choose an aspect"></div></div>
+    <div class="two" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+      <div class="panel co"><h3 id="fah"></h3><div id="fa"></div></div>
+      <div class="panel co"><h3 id="fbh"></h3><div id="fb"></div></div>
+    </div>
+    <p class="hint" id="fhint"></p>
+    <p class="callout" id="sayf"></p>
+  </section>
+
+  <section id="tech">
+    <h2>Who ends up at the chip, power and telecoms companies?</h2>
+    <p class="sub">Companies don't publish where their people studied, and LinkedIn's data is closed. The best open substitute we found is ORCID, a public register used mostly by researchers. These are people who say they are at one of <span data-s="companies"></span> companies now, counted by the universities in their past.</p>
+    <div class="bar" style="margin-bottom:8px"><div class="seg" id="cgs" role="group" aria-label="Choose a kind of company"></div></div>
+    <div class="chips" id="cos" role="group" aria-label="Choose a company"></div>
+    <div class="two">
+      <div class="panel co"><h3 id="coh"></h3><div id="cobars"></div><p class="hint" id="cohint" style="margin:10px 0 0"></p></div>
+      <div class="panel co"><h3 id="cuh"></h3><div id="cubars"></div><p class="hint" id="cuhint" style="margin:10px 0 0"></p></div>
+    </div>
+    <p class="callout" id="say3"></p>
+  </section>
+
+  <section id="map">
+    <h2>Sixteen dimensions on one map</h2>
+    <p class="sub">Universities sit close together when their EEE students look alike across every aspect at once. <span id="mapsay"></span></p>
+    <div class="bar">
+      <div class="seg" id="sSpace" role="group" aria-label="What places the universities"></div>
+      <div class="seg" id="sLay" role="group" aria-label="Layout"></div>
+      <label>Colour<select id="col"></select></label>
+    </div>
+    <div class="key" id="mkey"></div>
+    <div class="plot" id="p2"><svg class="c" role="img" aria-label="Map of universities by similarity"></svg><div class="tip" hidden></div></div>
+    <p class="hint" id="maphint"></p>
+    <h3 style="margin-top:26px">Four kinds of reputation</h3>
+    <p class="sub">Once the overall level is taken out, a clustering method (k-means) sorts what is left, the character of each student body, into four groups. We named them afterwards, from what each scores highest on. The borders are soft: “refit” is how often a university lands in the same group when the grouping is redone on resampled data.</p>
+    <div class="cards" id="gcards"></div>
+    <p class="callout" id="say2"></p>
+  </section>
+
+  <section id="check">
+    <h2>What are the ratings really based on?</h2>
+    <p class="sub">We tried to predict each of Claude's scores from eleven measured facts about a university's electrical and electronic engineering, always testing on universities left out of the fit. 100% would mean the facts explain the score fully.</p>
+    <div class="two">
+      <div class="panel"><h3>How much of each score can be predicted</h3><div class="key" id="r2key"></div><div id="r2"></div></div>
+      <div class="panel" id="r2say"></div>
+    </div>
+    <div class="panel" style="margin-top:16px">
+      <h3>Rated above and below the record</h3>
+      <p>Claude's “technical brilliance” score minus what the eleven facts predict. A gap can mean Claude knows something the facts miss, such as very selective admissions, or that a reputation has outrun the evidence. Only universities Claude says it knows are listed.</p>
+      <div class="two" id="gap" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"></div>
+    </div>
+  </section>
+
+  <section id="table">
+    <h2>All the ratings</h2>
+    <p class="sub">Averages of four runs, 0 to 100. Click a heading to sort and a name to open its profile.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table of all ratings"><table id="full"></table></div>
+    <p class="hint">Every run separately, and the measured facts, are in <a href="https://github.com/sthsci/cooked-whatif/tree/main/students/eee/data">the data folder</a>.</p>
+  </section>
+
+  <section id="how">
+    <h2>How this was made</h2>
+    <div class="method">
+      <p><b>Which universities.</b> The same 285 for every subject, so that subjects can be compared. A university is in if it meets any of these rules: it was in the first edition of this page (the two charts that inspired it, the Leiden Ranking's top 150 for maths and computer science, strong ICPC records); it is in the current top 250 for highly cited maths and computer science papers, or the top 150 for highly cited electrical engineering papers, with at most eight per country; it has 30 or more people at the fifteen companies we counted first; or it leads its country. Many good departments fall outside these rules.</p>
+      <p><b>The ratings.</b> Four separate runs of Claude Opus 5.6 each rated all 285 universities on sixteen aspects, in a different shuffled order, with no web access and without seeing each other's answers. “Hard to sit next to” uses the definition from the computer science chart that started this, and “brilliant” adapts it to people who build hardware. The brief told Claude not to judge by nationality. <a href="https://github.com/sthsci/cooked-whatif/blob/main/students/eee/data/rater_prompt.md">Read the brief</a>.</p>
+      <p><b>Agreement is not accuracy.</b> <span data-s="within5" data-f="pct"></span> of single scores fall within five points of the average. That shows Claude is consistent. Runs of one model share the same blind spots.</p>
+      <p><b>The measured record.</b> <span data-s="papers" data-f="int"></span> papers from 2021–2025 in five parts of the subject, counted once per university in each (OpenAlex): chips and circuits, devices and photonics, power and energy, communications, and control and robotics. Battery and solar-cell chemistry is left out. We also count papers in six core journals for circuits and devices, and alumni with a Wikipedia page who are electrical or electronic engineers or IEEE Fellows (Wikidata), which favours older and English-speaking universities. Merged universities are counted with the ones they came from.</p>
+      <p><b>The companies.</b> Public ORCID records, counted in December 2026. We downloaded only the names of current and past institutions, never people's names, and counts of one or two are shown as “under 3”. A university counts whether the person studied or worked there. ORCID leans heavily towards people with a PhD, most of these people list no past, entries are not checked or always up to date, and use varies by country, so compare universities within a country. These counts play no part in the predictions above. <a href="https://github.com/sthsci/cooked-whatif/blob/main/students/scripts/fetch_companies.py">See the script</a>.</p>
+      <p><b>What is missing.</b> No open source compares EEE students' grades, skills or jobs across countries. There is no worldwide student contest in EEE to check against, as ICPC is for computer science, so the record here describes departments and past graduates only. Claude also knows this subject less well: more of its scores are guesses.</p>
+      <p><b>The maps.</b> Every aspect is put on the same scale first. PCA shows the directions of greatest spread; UMAP keeps close neighbours together, and distances between far-apart clusters mean little. Predictions use ridge regression with ten-fold cross-validation, repeated 20 times.</p>
+    </div>
+  </section>
+  <footer>
+    After Bryan Owens' chart <a href="https://x.com/BryanOwens/status/2135161078950584365">“How Claude Opus 5.6 rates CS majors”</a> (@BryanOwens) and Sian Gooding's <a href="https://x.com/SianGooding/status/2135734637859098862">UK version</a> (@SianGooding). This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Data: OpenAlex, ORCID, Wikidata and the CWTS Leiden Ranking Open Edition (CC0).
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="../common.js"></script>
+<script src="../page.js"></script>
+</body>
+</html>

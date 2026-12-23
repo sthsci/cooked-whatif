@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Claude rates the world's students, subject by subject</title>
+<meta name="description" content="Claude's impressions of the students at 285 universities worldwide, one subject at a time, each checked against public data. Compare the same university across subjects. Built with Claude as a test.">
+<script src="../assets/nav.js"></script>
+<link rel="stylesheet" href="students.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="students"></nav>
+  <header>
+    <span class="kicker">Students by subject · worldwide</span>
+    <h1>How Claude rates the world's students</h1>
+    <p class="lede">One subject at a time, Claude Opus 5.6 gives its impressions of the students at the same <b class="n"></b> universities. Each subject has its own aspects, its own companies and its own measured facts to check the impressions against.</p>
+    <div class="subs" id="subs" role="group" aria-label="Subject"></div>
+    <p class="notice"><b>These are a language model's opinions, not measurements.</b> Claude has never met these students. It repeats the reputations it has read about, stereotypes included, and says nothing about any one person.</p>
+  </header>
+
+  <section id="subjects">
+    <h2>Subjects</h2>
+    <div class="cards big" id="cards"></div>
+  </section>
+
+  <section id="compare">
+    <h2>Same university, two subjects</h2>
+    <p class="sub">A university on the diagonal gets the same score in both. Above it, Claude rates the subject on the upright axis higher.</p>
+    <div class="bar">
+      <label>Aspect<select id="asp"></select></label>
+      <label class="pair">Across<select id="sx"></select></label>
+      <label class="pair">Up<select id="sy"></select></label>
+      <label>Find a university<input type="search" id="find" list="names" placeholder="e.g. Eindhoven" autocomplete="off"></label>
+    </div>
+    <datalist id="names"></datalist>
+    <div class="chips" id="regs" role="group" aria-label="Show one region"></div>
+    <div class="plot" id="p"><svg class="c" role="img" aria-label="Scatter chart of universities by the same score in two subjects"></svg><div class="tip" hidden></div></div>
+    <p class="hint">Hollow marks: Claude said it knows little about the students in at least one of the two subjects (below 30 out of 100). Click a mark for its scores.</p>
+    <div class="panel" id="one" style="margin-top:14px"></div>
+    <div class="two" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:16px">
+      <div class="panel co"><h3 id="lh"></h3><div id="ll"></div></div>
+      <div class="panel co"><h3 id="rh"></h3><div id="rl"></div></div>
+    </div>
+    <p class="hint" id="lhint"></p>
+    <p class="callout" id="say"></p>
+  </section>
+  <footer>
+    After Bryan Owens' chart <a href="https://x.com/BryanOwens/status/2135161078950584365">“How Claude Opus 5.6 rates CS majors”</a> (@BryanOwens) and Sian Gooding's <a href="https://x.com/SianGooding/status/2135734637859098862">UK version</a> (@SianGooding). This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. How each subject was made is at the foot of its page.
+  </footer>
+</div>
+<script src="hub.js"></script>
+<script src="common.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { subjects: SB, unis } = window.HUB, { esc, REG, regCol, shape, swatch, ticks, labels, hover } = window.Kit, $ = s => document.querySelector(s);
+  const K = Object.keys(SB), U = unis.map(([id, s, n, c, r]) => ({ id, s, n, c, r })), LOW = 30;
+  const asp = (k, a) => a === "jobs" ? SB[k].jobs : a, get = (k, a, i) => SB[k].m[asp(k, a)][i];     // "jobs" has its own name in each subject
+  const NAME = { theory: "Theory & maths", ai: "AI", breadth: "Interests beyond the subject", jobs: "Top jobs", know: "How well Claude knows them" };
+  const SHARED = Object.keys(SB[K[0]].aspects).map(a => a === SB[K[0]].jobs ? "jobs" : a).filter(a => K.every(k => asp(k, a) in SB[k].m)).concat("know"), LAB = a => NAME[a] || SB[K[0]].aspects[a];
+  const st = { a: "cracked", x: K[0], y: K[1], reg: "", u: U.findIndex(u => u.id === "imperial") };
+  const ls = a => a.slice(0, -1).join(", ") + " and " + a[a.length - 1], known = i => get(st.x, "know", i) >= LOW && get(st.y, "know", i) >= LOW;
+  const mean = a => a.reduce((x, y) => x + y, 0) / a.length, corr = (a, b) => { const p = mean(a), q = mean(b); let s = 0, t = 0, r = 0; a.forEach((x, i) => { s += (x - p) * (b[i] - q); t += (x - p) ** 2; r += (b[i] - q) ** 2; }); return s / Math.sqrt(t * r); };
+
+  document.querySelectorAll(".n").forEach(e => { e.textContent = U.length; });
+  $("#subs").innerHTML = `<a href="./" aria-current="page">All subjects</a>` + K.map(k => `<a href="${k}/">${SB[k].name}</a>`).join("");
+  $("#cards").innerHTML = K.map(k => { const top = U.map((u, i) => i).filter(i => SB[k].m.know[i] >= LOW).sort((a, b) => SB[k].m.cracked[b] - SB[k].m.cracked[a]).slice(0, 5).map(i => U[i].s), sp = SB[k].special.map(s => s.replace(/^(?!AI\b)./, c => c.toLowerCase()));
+    return `<a class="panel" href="${k}/"><h3>${SB[k].name}</h3><p>Claude's top five for technical brilliance: ${ls(top)}.</p><p>${Object.keys(SB[k].aspects).length} aspects, including ${ls(sp)}. Checked against ${SB[k].checked}. ${SB[k].companies} companies.</p><p class="go">Open ${SB[k].short} →</p></a>`; }).join("");
+
+  function draw() {
+    const plot = $("#p"), svg = plot.querySelector("svg"), W = plot.clientWidth, H = Math.round(Math.min(680, Math.max(400, W * .62))), nar = W < 600, m = { l: nar ? 40 : 56, r: 14, t: 16, b: 52 };
+    const vx = U.map((u, i) => get(st.x, st.a, i)), vy = U.map((u, i) => get(st.y, st.a, i)), lo = Math.min(...vx, ...vy) - 2, hi = Math.max(...vx, ...vy) + 2;
+    const X = v => m.l + (v - lo) / (hi - lo) * (W - m.l - m.r), Y = v => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b), T = ticks(lo, hi, nar ? 4 : 7);
+    let g = T.map(v => `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--grid)"/><text class="ax" x="${X(v)}" y="${H - m.b + 17}" text-anchor="middle">${v}</text><line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text class="ax" x="${m.l - 7}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`).join("");
+    g += `<line x1="${X(lo)}" y1="${Y(lo)}" x2="${X(hi)}" y2="${Y(hi)}" stroke="var(--line)" stroke-dasharray="3 4"/>`;
+    g += `<text class="axt" x="${(m.l + W - m.r) / 2}" y="${H - 10}" text-anchor="middle">${LAB(st.a)} in ${SB[st.x].short} →</text><text class="axt" transform="translate(13 ${(m.t + H - m.b) / 2}) rotate(-90)" text-anchor="middle">${LAB(st.a)} in ${SB[st.y].short} →</text>`;
+    const pts = U.map((u, i) => ({ i, x: X(vx[i]), y: Y(vy[i]) })), vis = pts.filter(p => !st.reg || U[p.i].r === st.reg || p.i === st.u);
+    const mark = (p, dim) => { const u = U[p.i], on = p.i === st.u, c = regCol(u.r); return shape(REG[u.r][1], p.x, p.y, on ? 7 : 4.3, dim ? `fill="var(--ink-3)" opacity=".16"` : !known(p.i) ? `fill="var(--card)" stroke="${c}" stroke-width="1.8"` : `fill="${c}" stroke="${on ? "var(--ink)" : "var(--card)"}" stroke-width="${on ? 2 : 1}"`); };
+    g += pts.filter(p => !vis.includes(p)).map(p => mark(p, true)).join("") + vis.filter(p => p.i !== st.u).map(p => mark(p)).join("") + mark(pts[st.u]);
+    g += labels(vis, [m.l + 2, m.t, W - m.r, H - m.b], p => (p.i === st.u ? 1e6 : 0) + Math.abs(vx[p.i] - vy[p.i]) * 5 + (vx[p.i] + vy[p.i]) * .3 + (known(p.i) ? 20 : 0), nar ? 20 : 80, i => U[i].s, i => i === st.u);
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.height = H + "px"; svg.innerHTML = g;
+    hover(plot, vis, i => `<b>${esc(U[i].n)}</b><br><span style="color:var(--ink-3)">${esc(U[i].c)}</span><br>${LAB(st.a)}<br>${SB[st.x].short}: <b>${Math.round(vx[i])}</b> · ${SB[st.y].short}: <b>${Math.round(vy[i])}</b>`, i => { st.u = i; draw(); one(); });
+  }
+  function one() {
+    const u = U[st.u];
+    $("#one").innerHTML = `<h3>${esc(u.n)}</h3><div class="scroll" style="border:0;max-height:none"><table><thead><tr><th>Subject</th>${SHARED.map(a => `<th class="n">${LAB(a)}</th>`).join("")}</tr></thead><tbody>${K.map(k => `<tr><td><a href="${k}/#u=${u.id}">${SB[k].short}</a></td>${SHARED.map(a => `<td class="n">${Math.round(get(k, a, st.u))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  }
+  function lists() {
+    const d = U.map((u, i) => [get(st.y, st.a, i) - get(st.x, st.a, i), i]).filter(([, i]) => known(i)).sort((a, b) => a[0] - b[0]), mx = Math.max(...d.map(v => Math.abs(v[0])), 1);
+    const row = ([v, i]) => `<div class="row"><span><button type="button" data-u="${i}">${esc(U[i].s)}</button> <span>${esc(U[i].c)}</span></span><span class="t"><i style="width:${100 * Math.abs(v) / mx}%"></i></span><span class="n">+${Math.abs(v).toFixed(0)}</span></div>`, sx = SB[st.x].short, sy = SB[st.y].short;
+    $("#lh").textContent = `Higher in ${sy} than in ${sx}`; $("#ll").innerHTML = d.slice(-12).reverse().filter(v => v[0] >= .5).map(row).join("");
+    $("#rh").textContent = `Higher in ${sx} than in ${sy}`; $("#rl").innerHTML = d.slice(0, 12).filter(v => v[0] <= -.5).map(row).join("");
+    $("#lhint").textContent = `${LAB(st.a)}, difference in points, among the ${d.length} universities Claude says it knows in both subjects.`;
+    const gap = a => mean(U.map((u, i) => Math.abs(get(st.x, a, i) - get(st.y, a, i)))), cr = a => corr(U.map((u, i) => get(st.x, a, i)), U.map((u, i) => get(st.y, a, i)));
+    $("#say").innerHTML = `<b>Claude changes its mind about talent, hardly about people.</b> Between ${sx} and ${sy}, a university's brilliance score moves by ${gap("cracked").toFixed(1)} points on average, but “hard to sit next to” by only ${gap("insufferable").toFixed(1)} and teamwork by ${gap("teamwork").toFixed(1)}. It seems to give one personality to a whole university, whatever the subject. It also knows ${sx} students better: ${mean(SB[st.x].m.know).toFixed(0)} out of 100 on average, against ${mean(SB[st.y].m.know).toFixed(0)} for ${sy}.`;
+  }
+  const opt = (v, t, s) => `<option value="${v}"${s ? " selected" : ""}>${esc(t)}</option>`, all = () => { draw(); one(); lists(); };
+  const chips = () => { $("#regs").innerHTML = `<button type="button" data-r="" aria-pressed="${!st.reg}">${swatch("c", "var(--ink-3)")}All</button>` + Object.entries(REG).map(([k, [n, s]]) => `<button type="button" data-r="${k}" aria-pressed="${st.reg === k}">${swatch(s, `var(--${k})`)}${n}</button>`).join(""); };
+  $("#asp").innerHTML = SHARED.map(a => opt(a, LAB(a), a === st.a)).join(""); $("#names").innerHTML = U.map(u => `<option value="${esc(u.n)}">`).join("");
+  $("#sx").innerHTML = K.map(k => opt(k, SB[k].name, k === st.x)).join(""); $("#sy").innerHTML = K.map(k => opt(k, SB[k].name, k === st.y)).join("");
+  if (K.length < 3) document.querySelectorAll(".pair").forEach(e => { e.hidden = true; });          // with two subjects there is nothing to choose
+  $("#asp").onchange = e => { st.a = e.target.value; draw(); lists(); };
+  $("#sx").onchange = e => { if (e.target.value === st.y) { st.y = st.x; $("#sy").value = st.y; } st.x = e.target.value; all(); };
+  $("#sy").onchange = e => { if (e.target.value === st.x) { st.x = st.y; $("#sx").value = st.x; } st.y = e.target.value; all(); };
+  $("#regs").onclick = e => { const b = e.target.closest("button"); if (b) { st.reg = st.reg === b.dataset.r ? "" : b.dataset.r; chips(); draw(); } };
+  $("#find").addEventListener("input", e => { const q = e.target.value.trim().toLowerCase(); if (q.length < 2) return; let i = U.findIndex(u => u.n.toLowerCase() === q || u.s.toLowerCase() === q); if (i < 0) { const L = U.map((u, j) => j).filter(j => (U[j].n + " " + U[j].s).toLowerCase().includes(q)); if (L.length === 1) i = L[0]; } if (i >= 0) { st.u = i; draw(); one(); } });
+  for (const s of ["#ll", "#rl"]) $(s).onclick = e => { const b = e.target.closest("[data-u]"); if (b) { st.u = +b.dataset.u; draw(); one(); $("#p").scrollIntoView({ block: "nearest" }); } };
+  let t = 0, w0 = innerWidth; window.addEventListener("resize", () => { if (innerWidth === w0) return; w0 = innerWidth; clearTimeout(t); t = setTimeout(draw, 120); });
+  chips(); all();
+})();
+</script>
+</body>
+</html>

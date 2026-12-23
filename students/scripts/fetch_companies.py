@@ -1,0 +1,185 @@
+"""
+Who works at the technology companies now, by the universities in their past: ORCID (public data, CC0; keyless).
+
+    python3 -I scripts/fetch_companies.py RAW_DIR            # downloads what RAW_DIR lacks, then counts
+    -> data/sources/company_people.csv, company_totals.csv
+
+For each company in CO, every public ORCID record that lists it as a current institution. The search is asked for two fields only,
+the names of current and past institutions: no names, addresses or ORCID iDs are downloaded, and only counts are kept.
+A person counts for a university when it is among their past institutions, whether they studied or worked there (ORCID's
+search does not separate the two), once per university and company. Records that list three or more of the companies as
+current are left out as unreliable. Counts of 1 or 2 are written "<3".
+University names are matched on ROR's names for it, alone or followed by a school or department, plus the EXTRA list below.
+"""
+import csv, json, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "data" / "sources"
+UA = {"User-Agent": "cooked-whatif-site/1.0"}
+# key: (label, group, search phrases, pattern an institution's name must match: lower case, punctuation as spaces)
+_ = lambda w: rf"^{w}\b"
+CO = dict(
+    openai=("OpenAI", "ai", ["OpenAI", "Open AI"], r"^open ?ai\b"), anthropic=("Anthropic", "ai", ["Anthropic"], r"^anthropic( pbc| united states| inc| ireland| uk)?$"),
+    deepmind=("Google DeepMind", "ai", ["DeepMind"], r"\bdeepmind\b"), xai=("xAI", "ai", ["xAI"], r"^xai( corp| corporation| inc| llc)?$"), mistral=("Mistral AI", "ai", ["Mistral AI"], r"^mistral ai\b"),
+    cohere=("Cohere", "ai", ["Cohere"], r"^cohere( inc| ai| canada| labs| for ai| technologies)?$"), huggingface=("Hugging Face", "ai", ["Hugging Face"], r"^hugging ?face\b"), scale=("Scale AI", "ai", ["Scale AI"], r"^scale ai\b"),
+    databricks=("Databricks", "ai", ["Databricks"], _("databricks")), waymo=("Waymo", "ai", ["Waymo"], _("waymo")), sakana=("Sakana AI", "ai", ["Sakana AI"], _("sakana ai")), perplexity=("Perplexity", "ai", ["Perplexity AI", "Perplexity"], r"^perplexity( ai)?( inc)?$"),
+    ai2=("Allen Institute for AI", "ai", ["Allen Institute for Artificial Intelligence", "Allen Institute for AI"], r"^allen institute for (ai|artificial intelligence)\b"),
+    deepseek=("DeepSeek", "ai", ["DeepSeek"], _("deepseek")), moonshot=("Moonshot AI", "ai", ["Moonshot AI"], _("moonshot ai")), zhipu=("Zhipu AI", "ai", ["Zhipu"], r"\bzhipu\b"),
+    sensetime=("SenseTime", "ai", ["SenseTime"], r"\bsensetime\b"), megvii=("Megvii", "ai", ["Megvii"], r"\bmegvii\b"), iflytek=("iFlytek", "ai", ["iFlytek"], r"\biflytek\b"),
+    shlab=("Shanghai AI Laboratory", "ai", ["Shanghai Artificial Intelligence Laboratory", "Shanghai AI Laboratory", "Shanghai AI Lab"], r"^shanghai (artificial intelligence|ai) lab"), baai=("Beijing Academy of AI", "ai", ["Beijing Academy of Artificial Intelligence", "BAAI"], r"^beijing academy of artificial intelligence|^baai\b"),
+    google=("Google", "big", ["Google", "DeepMind"], r"^google\b(?!.*(scholar|certificate|digital garage|coursera|deepmind))|\bgoogle (research|brain)\b"), microsoft=("Microsoft", "big", ["Microsoft"], r"\bmicrosoft\b(?!.*(certif|academy|learn))"),
+    meta=("Meta", "big", ["Meta Platforms", "Meta", "Facebook"], r"^(meta|fair meta)$|^meta (platforms|united|israel|uk|canada|france|switzerland|ireland|research|ai|reality|fair|inc|facebook|superintelligence)\b|\bfacebook\b"),
+    amazon=("Amazon", "big", ["Amazon"], r"^amazon$|^amazon (united states|germany|united kingdom|canada|india|web|com|lab ?126|services|robotics|alexa|science|research|prime|inc|corporate|development|aws|uk|agi|music|ads|search|spain|luxembourg)\b|\baws\b"),
+    apple=("Apple", "big", ["Apple"], r"^apple( inc| united| germany| israel| uk| computers?| canada| china| switzerland| france)?( .*)?$(?<!hotel)(?<!academy)"), ibm=("IBM", "big", ["IBM"], r"\bibm\b"),
+    oracle=("Oracle", "big", ["Oracle"], r"^oracle( (corporation|corp|united|america|labs|health|india|cloud|germany|uk|financial|cerner|inc|switzerland|canada|brazil|mexico|spain|romania|netherlands|australia|israel|japan|china)\b.*)?$"), salesforce=("Salesforce", "big", ["Salesforce"], r"^salesforce\b(?!.*(trailhead|certif))"),
+    adobe=("Adobe", "big", ["Adobe"], r"^adobe( (systems|research|inc|united|india|germany|france|romania)\b.*)?$"), sap=("SAP", "big", ["SAP"], r"^sap( (se|ag|labs|germany|united|france|america|canada|india|research|innovation|signavio|switzerland|brazil|israel|ireland|hungary)\b.*)?$"),
+    uber=("Uber", "big", ["Uber"], r"^uber( (technologies|ai|inc|united|advanced|atg|freight|netherlands)\b.*)?$"), netflix=("Netflix", "big", ["Netflix"], _("netflix")), linkedin=("LinkedIn", "big", ["LinkedIn"], r"^linkedin( (corporation|corp|inc|united|ireland|india|singapore)\b.*)?$"),
+    bloomberg=("Bloomberg", "big", ["Bloomberg"], r"^bloomberg( (lp|l p|united|inc|ai|news|finance|industry|uk|bna|intelligence|law|nef|engineering)\b.*)?$"), spotify=("Spotify", "big", ["Spotify"], _("spotify")), servicenow=("ServiceNow", "big", ["ServiceNow"], _("servicenow")), airbnb=("Airbnb", "big", ["Airbnb"], _("airbnb")),
+    cisco=("Cisco", "big", ["Cisco"], r"^cisco( (systems|united|inc|canada|india|meraki|research|switzerland|germany|belgium|norway|talos|china|france|israel|poland|netherlands)\b.*)?$"),
+    nvidia=("Nvidia", "chips", ["NVIDIA"], r"\bnvidia\b(?!.*(certif|institute))"), intel=("Intel", "chips", ["Intel"], r"^intel( (corporation|corp|united|labs|mobile|germany|israel|ireland|india|poland|mexico|costa|malaysia|china|foundry|deutschland|technology|technologies|inc|uk|canada|spain|france|finland|russia|programmable|product)\b.*)?$"),
+    amd=("AMD", "chips", ["Advanced Micro Devices", "AMD", "Xilinx"], r"^advanced micro devices\b|^amd( (inc|research|united|canada|germany|india|xilinx)\b.*)?$|^xilinx\b"), qualcomm=("Qualcomm", "chips", ["Qualcomm"], _("qualcomm")), broadcom=("Broadcom", "chips", ["Broadcom"], _("broadcom")),
+    arm=("Arm", "chips", ["Arm", "ARM Holdings", "ARM Ltd"], r"^arm( (ltd|limited|holdings|inc|research|united|germany|norway|france|sweden)\b.*)?$"), tsmc=("TSMC", "chips", ["TSMC", "Taiwan Semiconductor"], r"^tsmc\b|^taiwan semiconductor"), asml=("ASML", "chips", ["ASML"], _("asml")), micron=("Micron", "chips", ["Micron"], r"^micron( (technology|united|semiconductor|memory|japan|singapore|taiwan|inc|germany|italy)\b.*)?$"),
+    hynix=("SK hynix", "chips", ["SK hynix"], r"\bhynix\b"), mediatek=("MediaTek", "chips", ["MediaTek"], _("mediatek")), ti=("Texas Instruments", "chips", ["Texas Instruments"], _("texas instruments")), infineon=("Infineon", "chips", ["Infineon"], _("infineon")), st=("STMicroelectronics", "chips", ["STMicroelectronics"], r"^st ?microelectronics\b"),
+    nxp=("NXP", "chips", ["NXP"], _("nxp")), adi=("Analog Devices", "chips", ["Analog Devices"], _("analog devices")), marvell=("Marvell", "chips", ["Marvell"], r"^marvell( (technology|semiconductor|united|inc|india|israel)\b.*)?$"), synopsys=("Synopsys", "chips", ["Synopsys"], _("synopsys")), cadence=("Cadence", "chips", ["Cadence Design"], r"^cadence design\b"),
+    amat=("Applied Materials", "chips", ["Applied Materials"], r"^applied materials( (inc|united|israel|italy|germany|singapore|india|taiwan|france)\b.*)?$"), renesas=("Renesas", "chips", ["Renesas"], _("renesas")), cerebras=("Cerebras", "chips", ["Cerebras"], _("cerebras")),
+    samsung=("Samsung", "asia", ["Samsung"], r"^samsung$|^samsung (electronics|research|sds|semiconductor|advanced institute|r d|austin|south korea|india|brazil|poland|china|united|israel|russia|display|ai)\b"), huawei=("Huawei", "asia", ["Huawei"], r"\bhuawei\b"), tencent=("Tencent", "asia", ["Tencent"], r"\btencent\b"), alibaba=("Alibaba", "asia", ["Alibaba"], r"\balibaba\b"),
+    bytedance=("ByteDance", "asia", ["ByteDance", "TikTok"], r"\b(bytedance|tiktok)\b"), baidu=("Baidu", "asia", ["Baidu"], r"\bbaidu\b"), xiaomi=("Xiaomi", "asia", ["Xiaomi"], r"\bxiaomi\b"), meituan=("Meituan", "asia", ["Meituan"], r"\bmeituan\b"), jd=("JD.com", "asia", ["JD.com", "Jingdong"], r"^jd (com|group|logistics|explore|ai|health|china)\b|^jingdong\b"),
+    naver=("Naver", "asia", ["Naver"], r"^naver\b"), lg=("LG", "asia", ["LG Electronics", "LG AI Research", "LG Display"], r"^lg (electronics|ai|display|cns|innotek|uplus)\b"), sony=("Sony", "asia", ["Sony"], r"^sony\b(?!.*(music|pictures))"), fujitsu=("Fujitsu", "asia", ["Fujitsu"], _("fujitsu")), nec=("NEC", "asia", ["NEC"], r"^nec( (corporation|corp|laborator\w+|labs|japan|germany|united|solution|platforms|europe)\b.*)?$"),
+    tcs=("Tata Consultancy Services", "asia", ["Tata Consultancy"], r"^tata consultancy|^tcs( research.*)?$"), infosys=("Infosys", "asia", ["Infosys"], r"^infosys\b"), wipro=("Wipro", "asia", ["Wipro"], r"^wipro\b"), yandex=("Yandex", "asia", ["Yandex"], r"^yandex\b(?!.*(practic|school|lyceum))"), rakuten=("Rakuten", "asia", ["Rakuten"], r"^rakuten\b"),
+    ericsson=("Ericsson", "telecom", ["Ericsson"], r"^ericsson\b|^telefonaktiebolaget l ?m ericsson"), nokia=("Nokia", "telecom", ["Nokia"], r"^nokia\b|^bell labs\b"), ntt=("NTT", "telecom", ["NTT", "Nippon Telegraph"], r"^ntt( (japan|corporation|docomo|data|communication|communications|basic|research|device|network|social|access|software|computer|human|space|media|east|west|inc|laborator\w+)\b.*)?$|^nippon telegraph"), att=("AT&T", "telecom", ["AT&T"], r"^at t( (labs|united|inc|corporation|bell)\b.*)?$"),
+    vodafone=("Vodafone", "telecom", ["Vodafone"], r"^vodafone\b"), bt=("BT", "telecom", ["BT Group", "British Telecom", "BT Research"], r"^bt (group|research|plc|united)\b|^british telecom"), orange=("Orange", "telecom", ["Orange Labs", "Orange (France)", "Orange S.A."], r"^orange (labs|france|s a|sa|innovation|business)\b"), zte=("ZTE", "telecom", ["ZTE"], r"^zte\b"), chinamobile=("China Mobile", "telecom", ["China Mobile"], r"^china mobile\b"), telefonica=("Telefónica", "telecom", ["Telefonica"], r"^telefonica\b"),
+    siemens=("Siemens", "power", ["Siemens"], r"^siemens\b(?!.*(stiftung|gymnasium|healthineers))"), abb=("ABB", "power", ["ABB"], r"^abb( (switzerland|sweden|germany|group|ltd|ag|ab|corporate|india|norway|finland|united|poland|power|robotics|china|italy|spain|inc|oy|e mobility)\b.*)?$"), schneider=("Schneider Electric", "power", ["Schneider Electric"], _("schneider electric")), ge=("General Electric", "power", ["General Electric", "GE Vernova", "GE Global Research", "GE Research", "GE Aerospace"], r"^general electric\b|^ge (vernova|global|research|aerospace|power|renewable|grid|aviation|digital)\b"),
+    hitachi=("Hitachi", "power", ["Hitachi"], r"^hitachi\b"), mitsubishi=("Mitsubishi Electric", "power", ["Mitsubishi Electric"], _("mitsubishi electric")), toshiba=("Toshiba", "power", ["Toshiba"], _("toshiba")), panasonic=("Panasonic", "power", ["Panasonic"], _("panasonic")), bosch=("Bosch", "power", ["Bosch"], r"^(robert )?bosch\b(?!.*(hospital|krankenhaus|stiftung|gesellschaft fur medi|kolleg|gymnasium))"),
+    philips=("Philips", "power", ["Philips"], r"^(royal )?philips( (netherlands|research|healthcare|united|germany|lighting|india|france|medical|electronics|innovation|design|respironics)\b.*)?$"), tesla=("Tesla", "power", ["Tesla"], r"^tesla( (inc|motors|united|germany|energy|netherlands|autopilot|ai)\b.*)?$"), byd=("BYD", "power", ["BYD"], r"^byd\b"), stategrid=("State Grid (China)", "power", ["State Grid"], r"^state grid\b"),
+    nationalgrid=("National Grid", "power", ["National Grid"], r"^national grid\b"), edf=("EDF", "power", ["EDF", "Electricite de France"], r"^edf( (france|r d|energy|lab|group|renewables|recherche|united)\b.*)?$|^electricite de france"),
+    airbus=("Airbus", "aero", ["Airbus"], r"^airbus\b"), thales=("Thales", "aero", ["Thales"], r"^thales\b"), bae=("BAE Systems", "aero", ["BAE Systems"], r"^bae systems\b"), lockheed=("Lockheed Martin", "aero", ["Lockheed Martin"], r"^lockheed martin\b"), northrop=("Northrop Grumman", "aero", ["Northrop Grumman"], r"^northrop grumman\b"), raytheon=("RTX (Raytheon)", "aero", ["Raytheon", "RTX"], r"^raytheon\b|^rtx( .*)?$"),
+    boeing=("Boeing", "aero", ["Boeing"], r"^boeing\b"), spacex=("SpaceX", "aero", ["SpaceX"], r"^space ?x\b|^space exploration tech"),
+    citadel=("Citadel", "quant", ["Citadel"], r"^citadel( (securities|llc|enterprise|investment|group|united|americas)\b.*)?$"), janestreet=("Jane Street", "quant", ["Jane Street"], r"^jane street\b"), twosigma=("Two Sigma", "quant", ["Two Sigma"], r"^two sigma\b"), deshaw=("D. E. Shaw", "quant", ["D. E. Shaw", "D.E. Shaw", "DE Shaw"], r"^d ?e shaw\b"),
+    jump=("Jump Trading", "quant", ["Jump Trading"], r"^jump trading\b"), optiver=("Optiver", "quant", ["Optiver"], r"^optiver\b"), sig=("Susquehanna", "quant", ["Susquehanna International Group"], r"^susquehanna international"), rentec=("Renaissance Technologies", "quant", ["Renaissance Technologies"], r"^renaissance technologies"))
+GROUPS = dict(ai="AI labs and AI companies", big="Big tech and software", chips="Chips and computing hardware", asia="Asia's tech giants", quant="Trading firms", telecom="Telecoms", power="Electrical and energy", aero="Aerospace and defence")
+SUBJECTS = dict(cs=["ai", "big", "chips", "asia", "quant"], eee=["chips", "power", "telecom", "asia", "aero", "big", "ai"])
+UNIT = r"(faculdade|instituto|institut|dipartimento|departement|departamento|scuola|facultad|faculte|technische|institute for|information sciences|guanghua|shenzhen|health|school|college|department|dept|faculty|institute of|graduate|medical|medicine|center|centre|division|laborator|business|law|engineering|computer|computing|main|hospital|library|press|cs|eecs|department of)"
+EXTRA = {"mit": r"^mit\b(?!.*(world peace|art design|pune|manipal|muzaffarpur))|^massachusetts institute of technology\b", "harvard": r"^harvard\b", "stanford": r"^(leland )?stanford\b", "cambridge": r"\buniversity of cambridge\b|^cambridge university$|\bcollege cambridge\b",
+         "oxford": r"\buniversity of oxford\b|^oxford university$|\bcollege oxford\b", "carnegie-mellon": r"^carnegie mellon\b(?!.*(qatar|africa|rwanda))", "georgia-tech": r"^georgia (institute of technology|tech)\b", "uc-berkeley": r"^(university of california|uc)( at)? berkeley\b|^berkeley university",
+         "ucla": r"^ucla\b|^university of california( at)? los angeles\b", "uc-san-diego": r"^ucsd\b|^(university of california|uc)( at)? san diego\b", "illinois": r"^university of illinois( at)? urbana|^uiuc\b", "columbia": r"^columbia university\b|^columbia business school|^columbia engineering",
+         "cornell": r"^cornell\b", "yale": r"^yale\b", "princeton": r"^princeton university\b", "nyu": r"^nyu\b(?!.*(shanghai|abu dhabi))|^new york university\b(?!.*(shanghai|abu dhabi))", "penn": r"^university of pennsylvania\b|^the wharton school|^wharton\b", "michigan": r"^university of michigan\b(?!.*(dearborn|flint))",
+         "ut-austin": r"^university of texas( at)? austin\b", "washington": r"^university of washington\b(?!.*(bothell|tacoma))", "wisconsin": r"^university of wisconsin( at)? madison\b", "umass-amherst": r"^university of massachusetts( at)? amherst\b", "purdue": r"^purdue university\b(?!.*(fort wayne|northwest|calumet|global))",
+         "tu-munich": r"^(technical university (of )?munich|technische universitat munchen|technische universitaet muenchen|tu munich|tum)\b", "eth-zurich": r"^eth\b|^eidgenossische technische hochschule zurich|^swiss federal institute of technology( in| eth)? zurich", "epfl": r"^epfl\b|^ecole polytechnique federale de lausanne|^swiss federal institute of technology( in)? lausanne",
+         "imperial": r"^imperial college\b", "ucl": r"^university college london\b|^ucl\b(?!.*louvain)", "kings-college-london": r"^king s college london\b", "paris-saclay": r"\bparis saclay\b|^universite paris sud\b|^universite paris xi\b", "ens-paris": r"^ecole normale superieure( paris| de paris| psl| ulm)?( departement .*)?$",
+         "science-tokyo": r"^tokyo institute of technology\b|^institute of science tokyo\b|^tokyo medical and dental university\b", "latakia": r"^(tishreen|latakia) university\b", "homs": r"^(al ?baath|homs|albaath) university\b", "hse": r"\bhigher school of economics\b|^hse\b", "mipt": r"^moscow institute of physics and technology\b|^mipt\b",
+         "bsuir": r"^belarus(ian)? state university of informatics\b", "belarusian-state": r"^belarus(ian)? state university( department.*| faculty.*)?$", "moscow-state": r"^(lomonosov )?moscow state university( department.*| faculty.*| named after .*)?$|^mv lomonosov moscow state university|^m v lomonosov moscow state university",
+         "iit-bombay": r"^(indian institute of technology|iit)( at)? bombay\b", "iit-kanpur": r"^(indian institute of technology|iit)( at)? kanpur\b", "iit-roorkee": r"^(indian institute of technology|iit)( at)? roorkee\b", "vit": r"^vellore institute of technology\b|^vit (university|vellore)\b", "srm": r"^srm (institute|university)\b",
+         "maryland": r"^university of maryland( college park)?$|^university of maryland( at)? college park\b", "minnesota": r"^university of minnesota\b(?!.*(duluth|morris|crookston|rochester))", "penn-state": r"^pennsylvania state university\b|^penn state\b", "ohio-state": r"^ohio state university\b",
+         "texas-a-m": r"^texas a m university\b(?!.*(qatar|kingsville|corpus|commerce|international|central|san antonio|texarkana))", "northeastern-us": r"^northeastern university\b(?!.*(china|shenyang|qinhuangdao|illinois))", "northwestern": r"^northwestern university\b(?!.*(qatar|philippines))|^kellogg school", "virginia-tech": r"^virginia tech\b|^virginia polytechnic institute",
+         "iisc-bangalore": r"^indian institute of science( bangalore| bengaluru| iisc.*| department.*)?$|^iisc\b", "bits-pilani": r"^birla institute of technology (and )?science\b|^bits pilani\b", **{f"iit-{c}": rf"^(indian institute of technology|iit)( at)? {c}\b" for c in ("delhi", "madras", "kharagpur")}, "technion": r"^technion\b", "kaust": r"^king abdullah university\b|^kaust\b",
+         "ut-dallas": r"^university of texas( at)? dallas\b", "uc-irvine": r"^(university of california|uc)( at)? irvine\b|^uci\b", "uc-santa-barbara": r"^(university of california|uc)( at)? santa barbara\b|^ucsb\b", "colorado-boulder": r"^university of colorado( at)? boulder\b|^cu boulder\b", "kit-karlsruhe": r"^karlsruhe institute of technology|^karlsruher institut fur technologie|^universitat karlsruhe|^kit\b",
+         "tu-berlin": r"^technische universitat berlin|^tu berlin\b|^technical university (of )?berlin", "nycu-taiwan": r"^national (yang ming )?chiao tung university\b|^national yang ming\b", "ip-paris": r"^institut polytechnique de paris|^telecom paris(tech)?\b|^ecole polytechnique( paris| palaiseau)?$|^ensta paris", "sorbonne": r"^sorbonne universi|^universite pierre et marie curie|^pierre and marie curie university",
+         "grenoble-alpes": r"^universite grenoble alpes|^grenoble inp\b|^institut polytechnique de grenoble|^universite joseph fourier|^grenoble institute of technology", "tu-wien": r"^tu wien\b|^technische universitat wien|^vienna university of technology|^technical university of vienna", "vnu-hcmc": r"^vietnam national university ho chi minh|^ho chi minh city university of (technology|science)\b|^vnu ?hcm", "ustc": r"^university of science and technology of china\b",
+         "sun-yat-sen": r"^sun yat sen university\b", "anna-university": r"^anna university\b|^college of engineering guindy", "bologna": r"^university of bologna|^universita di bologna|^universita degli studi di bologna|^alma mater studiorum", "upc-barcelona": r"^universitat politecnica de catalunya|^universidad politecnica de cataluna|^polytechnic university of catalonia|^technical university of catalonia",
+         "upv-valencia": r"^universitat politecnica de valencia|^universidad politecnica de valencia|^polytechnic university of valencia|^technical university of valencia", "istanbul-tech": r"^istanbul tech|^istanbul teknik", "duke": r"^duke university\b|^fuqua school", "rice": r"^(william marsh )?rice university\b", "amirkabir": r"^amirkabir\b|^tehran polytechnic", "nc-state": r"^north carolina state university\b|^nc state\b",
+         "hbku-qatar": r"^hamad bin khalifa", "stony-brook": r"^stony brook university\b|^suny( at)? stony brook|^state university of new york( at)? stony brook",
+         "unsw": r"^(university of new south wales|unsw)\b", "vnu-hanoi": r"^vietnam national university hanoi\b|^vnu university of engineering", "nus": r"^national university of singapore\b", "ntu-singapore": r"^nanyang technological university\b", "ntnu": r"^norwegian university of science and technology|^ntnu\b"}
+
+
+# not jobs: courses, certificates, user groups, student programmes; and unrelated places with the same name
+NOTJOB = re.compile(r"\b(developers? (group|student|academy|institute|program|community|expert)|student (club|ambassador|partner)|academy|certif\w*|coursera|udacity|scholar|scholarship|digital garage|skillshop|hostel|hotel|international school|apple tree|apple violet|partners in learning|learn|office|innovative educator|medical cent\w+|hospital|health sciences)\b")
+
+
+ALSO = {"tampere": ["tampere university of technology"], "aalto": ["helsinki university of technology"], "unicamp": ["state university of campinas"], "tsinghua": ["tsinghua shenzhen international graduate school", "tsinghua berkeley shenzhen institute"]}   # added to ROR's names
+
+
+def norm(s):
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower().replace("ł", "l").replace("ß", "ss").replace("ø", "o")
+    return re.sub(r"^the ", "", " ".join(re.sub(r"[^\w]+", " ", s).split()))
+
+
+def get(url, accept):
+    for k in range(5):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA | {"Accept": accept}), timeout=90 if "orcid" in url else 12).read().decode()
+        except (urllib.error.URLError, TimeoutError) as e:
+            if getattr(e, "code", 0) in (400, 404):
+                raise
+        time.sleep(1 + 3 * k)
+    raise RuntimeError(url)
+
+
+def download(key, words, raw):
+    out = raw / f"{key}.csv"
+    if out.exists():
+        return
+    q = " OR ".join(f'current-institution-affiliation-name:"{w}"' for w in words); text = ""
+    for start in range(0, 10000, 1000):
+        t = get("https://pub.orcid.org/v3.0/csv-search/?" + urllib.parse.urlencode({"q": q, "fl": "current-institution-affiliation-name,past-institution-affiliation-name", "rows": 1000, "start": start}), "text/csv")
+        body = t.split("\n", 1)[1] if "\n" in t else ""; text += body if body.endswith("\n") or not body else body + "\n"
+        if len(list(csv.reader(body.splitlines()))) < 1000:
+            break
+    out.write_text(text)
+
+
+def matchers(unis, raw):
+    def ror(u):
+        f = raw / "ror" / f"{u['ror']}.json"
+        if not f.exists():
+            f.write_text(json.dumps(json.loads(get("https://api.ror.org/v2/organizations/" + u["ror"], "application/json"))["names"]))
+        return json.loads(f.read_text())
+    (raw / "ror").mkdir(exist_ok=True)
+    with ThreadPoolExecutor(4) as p:
+        names = list(p.map(ror, unis))
+    M = []
+    for u, ns in zip(unis, names):
+        if u["id"] in EXTRA:
+            M.append((u["id"], re.compile(EXTRA[u["id"]]))); continue
+        full = {norm(n["value"]) for n in ns if "acronym" not in n["types"]} | {norm(u["name"])}
+        full |= set(ALSO.get(u["id"], []))
+        full = {f for f in full if " " in f}       # one-word names (cities) say too little
+        M.append((u["id"], re.compile("^(" + "|".join(sorted(map(re.escape, full), key=len, reverse=True)) + rf")( {UNIT}.*)?$")))
+    return M
+
+
+def main():
+    raw = Path(sys.argv[1]); raw.mkdir(parents=True, exist_ok=True)
+    with ThreadPoolExecutor(4) as p:
+        list(p.map(lambda k: download(k, CO[k][2], raw), CO))
+    unis = list(csv.DictReader(open(ROOT / "data" / "universities.csv"))); M = matchers(unis, raw)
+    split = lambda s: [norm(x.replace("\\,", ",")) for x in re.split(r"(?<!\\),", s) if x.strip()]
+    pat = {k: re.compile(c[3]) for k, c in CO.items()}; table = {u["id"]: Counter() for u in unis}; tot = {}; memo = {}
+    cols = [*CO, *["group_" + g for g in GROUPS], *["subject_" + s for s in SUBJECTS]]; people = Counter(); past = Counter(); mixed = Counter()
+    # someone at two companies of a group is counted once for the group: at the first of the two in the list
+    sets = {"group_" + g: [k for k, c in CO.items() if c[1] == g] for g in GROUPS} | {"subject_" + s: [k for k, c in CO.items() if c[1] in gs] for s, gs in SUBJECTS.items()}
+    for key in CO:
+        for row in csv.reader((raw / f"{key}.csv").read_text().splitlines()):
+            cur, old = [x for x in split(row[0] if row else "") if not NOTJOB.search(x)], split(row[1] if len(row) > 1 else "")
+            if not any(pat[key].search(x) for x in cur):
+                continue
+            at = [k for k in CO if any(pat[k].search(x) for x in cur)]
+            if len(at) >= 3:
+                mixed[key] += 1; continue
+            to = [key] + [s for s, ks in sets.items() if key in ks and key == next(k for k in at if k in ks)]; hit = set()
+            for x in set(old):
+                if x not in memo:
+                    memo[x] = [i for i, m in M if m.search(x)]
+                hit.update(memo[x])
+            for t in to:
+                people[t] += 1; past[t] += bool(old)
+                for i in hit:
+                    table[i][t] += 1
+    two = {x: h for x, h in memo.items() if len(h) > 1}
+    assert not two, two
+    few = lambda c: c if c == 0 or c >= 3 else "<3"
+    with open(SRC / "company_people.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["id", *cols]); w.writerows([u["id"], *[few(table[u["id"]][k]) for k in cols]] for u in unis)
+    with open(SRC / "company_totals.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["key", "label", "group", "people", "with_a_past", "left_out"])
+        w.writerows([k, CO[k][0] if k in CO else GROUPS.get(k[6:], k), CO[k][1] if k in CO else "", people[k], past[k], mixed[k]] for k in cols)
+    for k in cols:
+        print(k, people[k], past[k], mixed[k], sorted(((c[k], i) for i, c in table.items() if c[k]), reverse=True)[:4])
+    un = Counter(x for x, h in memo.items() if not h and re.search(r"univ|instit|college|school", x)); print(len(memo), "names;", len(un), "unmatched")
+    (raw / "unmatched.txt").write_text("\n".join(sorted(un)))
+
+
+if __name__ == "__main__":
+    main()
