@@ -29,6 +29,12 @@
   // strings. Only on the live site, under each page's path; the visitors page reads the public counts back.
   // Empty: no counting, and no Visitors link.
   const GOATCOUNTER = "";  // the site's GoatCounter code: "abc" for abc.goatcounter.com
+  // The strip under the bar on every page: when the site was last updated, and a button that asks for an update.
+  // CHANGE THIS DATE WITH EVERY UPDATE: it is what the pages show, and the count of requests starts again from it.
+  const UPDATED = "2026-12-23";
+  // Presses are counted by Abacus (abacus.jasoncameron.dev), a free counter: one number per date, no sign-in, no names, no cookies.
+  // Anywhere but on the live site the button uses a separate test number.
+  const ASKS = `https://abacus.jasoncameron.dev/%/cooked-whatif${location.hostname === "sthsci.github.io" ? "" : "-test"}/update-${UPDATED}`;
   // The University of London is a federation, not one university: its entry opens into its member institutions,
   // each a view of the London page filtered to that member (london/#m=slug)
   const LONDON = [["ucl", "UCL"], ["kcl", "King's College London"], ["lse", "LSE"], ["qmul", "Queen Mary"],
@@ -81,6 +87,20 @@ nav.top .navmenu .menu .subtoggle .hint { margin-left: auto; padding-left: 10px;
 nav.top .navmenu .menu .subitems { margin: 0 0 4px 22px; padding-left: 6px; border-left: 1px solid var(--line); }
 nav.top .navmenu .menu .subitems[hidden] { display: none; }
 nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
+.updated { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 14px 0 4px; padding: 14px 18px; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-left: 6px solid #1f66bd; border-radius: 12px; font-size: 14px; line-height: 1.35; }
+.updated .when { flex: 1 1 230px; min-width: 0; }
+.updated .when span { display: block; font-size: 12.5px; color: var(--ink-2); }
+.updated .when b { display: block; font-size: 23px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; }
+.updated .ask { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.updated .ask button { font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.2; color: #fff; background: #1f66bd; border: 0; border-radius: 10px; padding: 14px 22px; min-height: 50px; cursor: pointer; }
+.updated .ask button:hover:not(:disabled) { background: #17529b; }
+.updated .ask button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.updated .ask button:disabled { background: var(--chip); color: var(--ink); cursor: default; }
+.updated .asked { max-width: 250px; font-size: 13px; color: var(--ink-2); }
+.updated .asked b { color: var(--ink); font-size: 20px; font-variant-numeric: tabular-nums; }
+.updated .asked a { color: var(--ink); }
+@media (max-width: 560px) { .updated .ask, .updated .ask button { width: 100%; } .updated .asked { max-width: none; } }
+@media print { .updated { display: none; } }
 `;
 
   function render() {
@@ -141,6 +161,36 @@ nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
   document.addEventListener("pointerdown", e => document.querySelectorAll("nav.top .navmenu.open").forEach(b => { if (!b.contains(e.target) && b.close) b.close(); }));
   window.addEventListener("hashchange", render);
 
+  function updated() {
+    const nav = document.getElementById("nav");
+    if (!nav || document.getElementById("updated")) return;
+    const day = new Date(UPDATED + "T12:00:00"), days = Math.max(0, Math.round((new Date().setHours(12, 0, 0, 0) - day) / 864e5));
+    const ago = days === 0 ? "today" : days === 1 ? "yesterday" : days < 60 ? `${days} days ago` : `about ${Math.round(days / 30.4)} months ago`;
+    const box = document.createElement("section");
+    box.id = "updated"; box.className = "updated"; box.setAttribute("aria-label", "Last update of this site");
+    box.innerHTML = `<div class="when"><span>This site was last updated</span><b><time datetime="${UPDATED}">${day.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time></b><span>${ago}</span></div>` +
+      `<div class="ask"><button type="button">Ask for an update</button><div class="asked" role="status"></div></div>`;
+    nav.insertAdjacentElement("afterend", box);
+    const btn = box.querySelector("button"), out = box.querySelector(".asked"), KEY = "update-asked";
+    let mine = false, n = null;
+    try { mine = localStorage.getItem(KEY) === UPDATED; } catch (e) { /* storage is off: the button simply works again next time */ }
+    const issue = "https://github.com/sthsci/cooked-whatif/issues/new?" + new URLSearchParams({ title: "Please update the site",
+      body: `@sthsci, please update this page: ${location.origin}${location.pathname}\n\nWhat is out of date or missing:\n` });
+    const show = failed => {
+      btn.disabled = mine; btn.textContent = mine ? "\u2713 You asked for an update" : "Ask for an update";
+      const tally = n === null ? "" : n === 0 ? "Nobody has asked since this update." : `<b>${n.toLocaleString("en-GB")}</b> ${n === 1 ? "request" : "requests"} since this update.`;
+      out.innerHTML = (failed ? "The counter did not answer, so this was not counted. " : tally + " ") +
+        (mine || failed ? `<a href="${issue}" target="_blank" rel="noopener">Say what needs updating</a> (GitHub)` : "");
+    };
+    const call = what => fetch(ASKS.replace("%", what), { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store" })
+      .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : Promise.reject(r.status)).then(d => { n = Math.max(0, Number(d.value) || 0); });
+    btn.addEventListener("click", () => {
+      btn.disabled = true; btn.textContent = "Sending\u2026";
+      call("hit").then(() => { mine = true; try { localStorage.setItem(KEY, UPDATED); } catch (e) { /* as above */ } show(); }, () => show(true));
+    });
+    show(); call("get").then(() => show(), () => {});
+  }
+
   function count() {
     if (!GOATCOUNTER || location.hostname !== "sthsci.github.io" || document.getElementById("goatcounter-js")) return;
     const s = document.createElement("script");
@@ -151,6 +201,7 @@ nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
   }
   count();
 
-  window.SiteNav = { render, PAGES, LONDON, GOATCOUNTER };
-  if (document.readyState !== "loading") render(); else document.addEventListener("DOMContentLoaded", render);
+  window.SiteNav = { render, PAGES, LONDON, GOATCOUNTER, UPDATED };
+  const start = () => { render(); updated(); };
+  if (document.readyState !== "loading") start(); else document.addEventListener("DOMContentLoaded", start);
 })();

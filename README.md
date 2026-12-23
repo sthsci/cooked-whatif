@@ -81,6 +81,8 @@ python3 scripts/programmes.py all
 python3 scripts/make_programme_pages.py
 ```
 
+**Update sign and button.** Under the menu, every page shows when the site was last updated and has a button that asks for an update. Both are in `assets/nav.js`. **Change `UPDATED` there with every update**: it sets the date shown and starts the count of requests again from zero. Presses are counted by [Abacus](https://abacus.jasoncameron.dev), a free counter that keeps one number per update date; one press per browser, but nothing stops someone pressing from several. After pressing, a visitor can open a prefilled GitHub issue that says what is out of date, which notifies the owner. The current count: `https://abacus.jasoncameron.dev/get/cooked-whatif/update-YYYY-MM-DD` (404 until the first press).
+
 To run it locally, serve the repository root with any static server, for example `python3 -m http.server`, and open `http://localhost:8000/`. Pages load D3 7.9.0 from cdnjs.
 
 ## Wording
