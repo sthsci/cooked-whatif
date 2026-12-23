@@ -60,9 +60,9 @@ These counts are shown on the pages and can be used as a chart axis. They are no
 | | CS | EEE |
 |---|---|---|
 | Spread held by one overall level | 74% | 64% |
-| "Cracked" predicted by the facts, on held-out universities | 77% | 72% |
+| "Cracked" predicted by the facts, on held-out universities | 77% | 73% |
 | … by fame alone (Wikipedia language editions) | 24% | 21% |
-| Teamwork predicted by the facts / by world region alone | 38% / 29% | 18% / 37% |
+| Teamwork predicted by the facts / by world region alone | 38% / 29% | 19% / 37% |
 | "Top jobs" score against people counted at the companies (rank correlation) | 0.84 | 0.89 |
 | Correlation of the AI score with "cracked" | 0.94 | 0.92 |
 | Agreement of the four character groups on resampled data (adjusted Rand) | 0.56 | 0.74 |
