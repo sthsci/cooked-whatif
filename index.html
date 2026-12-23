@@ -104,6 +104,10 @@ details.lon summary:hover { color: var(--ink); }
 .ed .links a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .ed.soon { box-shadow: none; border-style: dashed; }
 .mock { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 10px 13px; display: flex; flex-direction: column; gap: 4px; aspect-ratio: 420 / 220; justify-content: center; overflow: hidden; }
+@media (min-width: 1000px) { /* five cards: three, then two */
+  #tools .editions { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  #tools .ed { grid-column: span 2; } #tools .ed:nth-child(n+4) { grid-column: span 3; } #tools .ed:nth-child(n+4) .mock { aspect-ratio: auto; min-height: 112px; }
+}
 .mock .mk { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
 .mock b { font-size: 15.5px; line-height: 1.15; letter-spacing: -.01em; }
 .mock span { color: var(--ink-2); font-size: 12.5px; line-height: 1.3; }
@@ -225,6 +229,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <svg id="pvRes" viewBox="0 0 420 220" role="img" aria-label="Preview: universities (grey dots) and national research organisations (diamonds) by research volume and highly cited share"></svg>
         <p>CAS, CNRS, the Max Planck Society, NIH and about 100 more national research organisations, set against every university on research volume and citations.</p>
         <div class="links"><a class="go" href="research/">Open the chart</a><a href="world/atlas.html#m=research">On the atlas</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick">147 universities · CS</span>
+        <h3>How Claude rates CS students</h3>
+        <div class="mock" aria-hidden="true">
+          <span class="mk">One opinion · for example</span>
+          <b>Harvard: 88 for brilliance, 78 for “hard to sit next to”</b>
+          <span>Twelve ratings each, averaged over six runs.</span>
+        </div>
+        <p>Claude's impressions of computer science students worldwide, mapped in twelve dimensions and checked against research, contests and alumni.</p>
+        <div class="links"><a class="go" href="cs/">See the ratings</a></div>
       </article>
       <article class="ed">
         <span class="kick">Pilot · life sciences</span>

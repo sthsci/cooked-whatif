@@ -1,0 +1,147 @@
+0|Aalborg|
+1|BUET|
+2|Beihang|
+3|Beijing Jiaotong|
+4|Belarusian State|
+5|Brunel|
+6|COMSATS|
+7|Caltech|
+8|Cardiff|
+9|Carnegie Mellon|
+10|CityU Hong Kong|
+11|Columbia|
+12|Cornell|
+13|Damascus|
+14|TU Delft|
+15|Durham|
+16|ETH Zurich|
+17|EPFL|
+18|UFPE|Federal University of Pernambuco
+19|Fudan|
+20|Georgia Tech|
+21|Harbin IT|
+22|Harvard|
+23|PolyU Hong Kong|
+24|HKUST|
+25|ITMO|
+26|Imperial|
+27|IIT Bombay|
+28|IIT Kanpur|
+29|IIT Roorkee|
+30|Science Tokyo|
+31|Jagiellonian|
+32|Johns Hopkins|
+33|KTH|
+34|KU Leuven|
+35|King Abdulaziz|
+36|King Saud|
+37|King's College London|
+38|KAIST|KAIST
+39|Lancaster|
+40|Moscow State|Lomonosov Moscow State University
+41|Loughborough|
+42|MIT|
+43|McGill|
+44|Monash|
+45|MIPT|
+46|NTU Singapore|
+47|National Taiwan|
+48|NUS|
+49|NYU|
+50|Newcastle|
+51|NTNU|
+52|Peking|
+53|PoliMi|
+54|PoliTo|
+55|Princeton|
+56|Purdue|Purdue University
+57|Queen Mary|
+58|Queen's Belfast|
+59|Homs|Homs University (formerly Al-Baath)
+60|BSUIR|Belarusian State University of Informatics
+61|GUC|
+62|HIAST|Higher Institute for Applied Sciences and Technology, Damascus
+63|IITU|International IT University, Almaty
+64|Nizhny Novgorod|Lobachevsky University, Nizhny Novgorod
+65|HSE|HSE University
+66|Latakia|Latakia University (formerly Tishreen)
+67|Havana|University of Havana
+68|VNU Hanoi|
+69|ENS Paris|École Normale Supérieure, Paris
+70|RWTH Aachen|
+71|SRM|
+72|St Petersburg|St Petersburg State University
+73|Saratov|
+74|Sejong|
+75|Seoul National|
+76|Shanghai Jiao Tong|
+77|Sharif|
+78|Stanford|
+79|Sungkyunkwan|
+80|TU Munich|
+81|CUHK|
+82|Edinburgh|
+83|Manchester|
+84|Sheffield|
+85|Tokyo|University of Tokyo
+86|Warwick|
+87|Tsinghua|
+88|UN Colombia|
+89|UN Rosario|
+90|UFCG|Federal University of Campina Grande
+91|USM Malaysia|
+92|UCL|UCL
+93|Alberta|
+94|Bath|
+95|Birmingham|
+96|Bristol|
+97|UBC|
+98|Buenos Aires|University of Buenos Aires
+99|UC Berkeley|
+100|UCLA|
+101|UC San Diego|
+102|Cambridge|
+103|Unicamp|University of Campinas (Unicamp)
+104|UCF|
+105|Chicago|
+106|UESTC|
+107|Essex|
+108|Exeter|
+109|Glasgow|
+110|HKU|
+111|Illinois|
+112|Indonesia|
+113|Leeds|
+114|Liverpool|
+115|Macau|
+116|UMass Amherst|
+117|Melbourne|
+118|Michigan|
+119|Naples|
+120|UNSW|
+121|Nottingham|
+122|Oxford|
+123|Penn|
+124|Southampton|
+125|USC|
+126|St Andrews|
+127|Surrey|
+128|Sydney|
+129|São Paulo|University of São Paulo
+130|UTS Sydney|
+131|Tehran|
+132|UT Austin|University of Texas at Austin
+133|Toronto|
+134|Warsaw|
+135|Washington|
+136|Waterloo|
+137|Wisconsin|
+138|Wrocław|
+139|York|
+140|Paris-Saclay|
+141|Ural Federal|
+142|VIT|Vellore Institute of Technology
+143|Xidian|
+144|Yale|
+145|Yonsei|
+146|Zhejiang|
