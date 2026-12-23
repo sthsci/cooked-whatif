@@ -1,149 +1,190 @@
-/* One navigation bar for every page of the site. Each page has
-   <nav class="top" id="nav" data-current="..."></nav> and loads this script; links are relative to the site root.
-   Every regional edition, the UK's included, sits under one "Regions" menu, with the UK programme pages after them. */
+/* The shell of every page: the header bar with logo, menus and search; the update band; the tags under the title; the
+   footer; the Find and Cite boxes; comments. A page has <nav class="top" id="nav" data-base="../" data-current="key"></nav>
+   as the first thing in its .wrap and loads this script; links are relative to the site root (data-base).
+   The look is in brand.css, the movement in motion.js, the list of sources in sources.js, the search list in find.js. */
 (function () {
   "use strict";
+  // ================================================================ settings
+  // CHANGE THIS DATE WITH EVERY UPDATE: every page shows it, and the count of update requests starts again from it.
+  const UPDATED = "2026-12-24";
+  const EDITION = "2026.12";
+  // The DOI of the archived edition, once there is one (README, "Getting a DOI"): "10.5281/zenodo.…". Empty: no DOI is shown.
+  const DOI = "";
+  // Visits: Abacus counts them without an account (see visits() below); a GoatCounter code here adds GoatCounter's own count.
+  const GOATCOUNTER = "";  // "abc" for abc.goatcounter.com
+  const NAME = "High-Dimensional Universities: an open analysis of 3,304 universities";
+  const REPO = "https://github.com/sthsci/cooked-whatif", SITE = "https://sthsci.github.io/cooked-whatif/";
+  const ONLINE = location.hostname === "sthsci.github.io";
+  // Presses of the update button and visits are counted by Abacus (abacus.jasoncameron.dev), a free counter: numbers only, no
+  // sign-in, no names, no cookies. Anywhere but on the live site a separate test space is used.
+  const ABACUS = "https://abacus.jasoncameron.dev/", SPACE = `cooked-whatif${ONLINE ? "" : "-test"}`;
+  const ASKS = `${ABACUS}%/${SPACE}/update-${UPDATED}`;
+
+  // ================================================================ the pages: key, address, name, a line for the menu
   const PAGES = [
     ["home", "", "Home"],
-    ["universities", "universities/", "UK universities"],
-    ["number-one", "universities/number-one.html", "Make it #1"],
-    ["eu", "eu/", "EU universities"],
-    ["us", "us/", "US universities"],
-    ["world", "world/", "World #1"], ["atlas", "world/atlas.html", "All universities on one map"],
+    ["atlas", "world/atlas.html", "All universities on one map", "3,304 universities in eleven dimensions"],
+    ["world", "world/", "Design your own ranking", "Set the weights, see who comes first"],
+    ["number-one", "universities/number-one.html", "Make any university #1", "The smallest change that puts it on top"],
+    ["research", "research/", "Research powerhouses", "CAS, CNRS, Max Planck, NIH and 103 more"],
+    ["university", "university/", "University profiles", "One page for each of the 3,304"],
+    ["universities", "universities/", "United Kingdom"],
+    ["eu", "eu/", "European Union"],
+    ["us", "us/", "United States"],
     ["canada", "canada/", "Canada"],
     ["anz", "anz/", "Australia & New Zealand"],
     ["east-asia", "east-asia/", "East Asia"],
     ["south-asia", "south-asia/", "South & Southeast Asia"],
     ["middle-east", "middle-east/", "Middle East"],
-    ["research", "research/", "Research powerhouses"],
-    ["students", "students/", "Students by subject"], ["cs", "students/cs/", "Computer science"], ["eee", "students/eee/", "Electrical & electronic engineering"],
+    ["students", "students/", "All subjects", "How Claude rates the people in each field"],
+    ["cs", "students/cs/", "Computer science"],
+    ["eee", "students/eee/", "Electrical & electronic engineering"],
     ["retractions", "retractions/", "Retractions"],
-    ["careers", "careers/", "Career paths"],
+    ["careers", "careers/", "Careers"],
     ["imperial", "imperial/", "Imperial"],
     ["imperial-explore", "imperial/explore.html", "Imperial explorer"],
     ["oxford", "oxford/", "Oxford"],
     ["cambridge", "cambridge/", "Cambridge"],
     ["london", "london/", "University of London"],
-    ["visitors", "visitors/", "Visitors"],
+    ["methods", "methods/", "How it works", "Measures, models, ratings and their limits"],
+    ["visitors", "visitors/", "Visitors", "How many people open these pages"],
   ];
-  // Visits are counted with GoatCounter (goatcounter.com): no cookies, and it stores neither IP addresses nor browser
-  // strings. Only on the live site, under each page's path; the visitors page reads the public counts back.
-  // Empty: no counting, and no Visitors link.
-  const GOATCOUNTER = "";  // the site's GoatCounter code: "abc" for abc.goatcounter.com
-  // The strip under the bar on every page: when the site was last updated, and a button that asks for an update.
-  // CHANGE THIS DATE WITH EVERY UPDATE: it is what the pages show, and the count of requests starts again from it.
-  const UPDATED = "2026-12-23";
-  // Presses are counted by Abacus (abacus.jasoncameron.dev), a free counter: one number per date, no sign-in, no names, no cookies.
-  // Anywhere but on the live site the button uses a separate test number.
-  const ASKS = `https://abacus.jasoncameron.dev/%/cooked-whatif${location.hostname === "sthsci.github.io" ? "" : "-test"}/update-${UPDATED}`;
   // The University of London is a federation, not one university: its entry opens into its member institutions,
   // each a view of the London page filtered to that member (london/#m=slug)
   const LONDON = [["ucl", "UCL"], ["kcl", "King's College London"], ["lse", "LSE"], ["qmul", "Queen Mary"],
     ["city-st-georges", "City St George's"], ["st-georges", "St George's"], ["royal-holloway", "Royal Holloway"],
     ["goldsmiths", "Goldsmiths"], ["birkbeck", "Birkbeck"], ["soas", "SOAS"], ["rvc", "Royal Veterinary College"],
     ["central", "Royal Central School of Speech and Drama"]];
-  // the bar, in order: a page key, or a menu of page keys (a string entry inside a menu is a small heading,
-  // an object an entry that expands into its own list)
+  // The bar, in order: a page key, or a menu of page keys. In a menu, a string that is not a page is a small heading, an
+  // object opens into its own list, and [address, name, line] is any other link.
   const BAR = [
-    "home",
-    { key: "regions", label: "Regions", items: [
-      ["atlas", "All regions on one map"],
-      "One region",
-      "universities", ["eu", "EU universities"], ["us", "US universities"], "canada", "anz", "east-asia", "south-asia", "middle-east",
-      "UK programmes by university",
-      "imperial", "imperial-explore", "oxford", "cambridge",
-      { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON },
-      "Beyond universities", "research"] },
-    "number-one", "world",
-    { key: "by-subject", label: "Students", items: [["students", "All subjects"], "One subject", "cs", "eee"] },
-    "retractions", "careers", "visitors",
+    { key: "rankings", label: "Rankings", items: ["atlas", "world", "number-one", "research"] },
+    { key: "regions", label: "Regions", two: true, items: [
+      ["One region", "universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"],
+      ["UK programmes, course by course", "imperial", "imperial-explore", "oxford", "cambridge",
+        { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }]] },
+    { key: "by-subject", label: "Subjects", items: ["students", "One subject", "cs", "eee"] },
+    "retractions", "careers",
+    { key: "about", label: "Methods", right: true, items: ["methods", ["methods/#sources", "Sources and DOIs", "Every dataset and method, with its reference"],
+      ["methods/#cite", "How to cite"], ["methods/#corrections", "Corrections"], "visitors", [REPO, "Code and data", "Everything on GitHub"]] },
   ];
-  // pages that exist on the live site (a menu lists only these); a page can override with window.SITE_PAGES
-  const LIVE = ["home", "universities", "number-one", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east", "research", "students", "cs", "eee", "retractions", "careers", "world", "atlas", "imperial", "imperial-explore", "oxford", "cambridge", "london",
-    ...(GOATCOUNTER ? ["visitors"] : [])];
-  const BY = Object.fromEntries(PAGES.map(([key, href, label]) => [key, { href, label }]));
+  // What a page's figures are, for the tags under its title and its Cite box: kinds of evidence, coverage, folder, sources
+  const RANK = "leiden openalex wikidata ai", MAPS = "umap bonsai";
+  const INFO = {
+    home: ["measured modelled rated", "3,304 universities", "", `${RANK} retractionwatch ror claude ${MAPS} mfa`],
+    atlas: ["measured modelled", "3,304 universities, eight regions", "world", `${RANK} retractionwatch ror ${MAPS} tsne xd mfa`],
+    world: ["measured", "3,304 universities, ten measures", "world", RANK],
+    "number-one": ["measured modelled", "3,304 universities", "universities", `${RANK} leo nss ref`],
+    research: ["measured", "107 organisations, 3,304 universities", "research", "openalex leiden wikidata"],
+    university: ["measured modelled rated", "3,304 universities", "world", `${RANK} retractionwatch ror claude umap mfa`],
+    universities: ["measured modelled", "149 universities", "universities", `ai onet leo nss ref wikidata ${MAPS}`],
+    eu: ["measured modelled", "766 universities, 27 countries", "eu", `ai onet eter leiden wikidata ${MAPS}`],
+    us: ["measured modelled", "698 universities, 50 states and DC", "us", `ai onet ipeds leiden openalex wikidata ${MAPS}`],
+    canada: ["measured modelled", "71 universities, ten provinces", "canada", `ai onet statcan statcan2 leiden openalex wikidata ${MAPS}`],
+    anz: ["measured modelled", "50 universities, two countries", "anz", `ai onet aunz leiden openalex wikidata ${MAPS}`],
+    "east-asia": ["measured modelled", "689 universities", "east-asia", `ai onet eastasia leiden openalex ror wikidata ${MAPS}`],
+    "south-asia": ["measured modelled", "564 universities, 13 countries", "south-asia", `ai onet mysg leiden wikidata ${MAPS}`],
+    "middle-east": ["measured modelled", "317 universities", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
+    students: ["rated measured", "285 universities, two subjects", "students", "claude openalex ror wikidata icpc orcid umap"],
+    cs: ["rated measured", "285 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
+    eee: ["rated measured", "285 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
+    retractions: ["measured modelled", "3,046 universities, 54,372 retracted papers", "retractions", "openalex retractionwatch ror leiden"],
+    careers: ["pilot modelled", "833 researchers", "careers", "openalex orcid ror"],
+    imperial: ["measured modelled", "265 programmes", "imperial", "ai onet ashe"],
+    "imperial-explore": ["measured modelled", "265 programmes, 15 dimensions", "imperial", "ai onet ashe leo"],
+    oxford: ["measured modelled", "460 courses", "oxford", "ai onet ashe"],
+    cambridge: ["measured modelled", "394 courses", "cambridge", "ai onet ashe"],
+    london: ["measured modelled", "12 member institutions", "london", "ai onet ashe leo"],
+    methods: ["", "", "", "*"],   // *: every source in sources.js
+    visitors: ["measured", "Counted without cookies", "", ""],
+  };
+  // The four kinds of evidence. Every figure on the site is one of these.
+  const I = (d, more = "") => `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${more}>${d}</svg>`;
+  const ICON = {
+    measured: I('<path d="M1.5 10.5 10.5 1.5l4 4-9 9z"/><path d="m4.5 7.5 1.6 1.6M6.8 5.2l2.4 2.4M9 3l1.6 1.6"/>'),
+    modelled: I('<path d="M1.5 13.5C5 13.5 5.4 3 8 3s3 10.5 6.5 10.5"/><path d="M1.5 15h13" opacity=".5"/>'),
+    rated: '<i class="orb" aria-hidden="true"></i>',
+    pilot: I('<path d="M6 1.5h4M7 1.5v5L2.6 13a1.2 1.2 0 0 0 1 1.5h8.8a1.2 1.2 0 0 0 1-1.5L9 6.5v-5"/><path d="M4.6 10.5h6.8"/>'),
+    place: I('<circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c2.4 2 2.4 11 0 13M8 1.5c-2.4 2-2.4 11 0 13"/>'),
+    edition: I('<rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/>'),
+    data: I('<ellipse cx="8" cy="3.7" rx="5.5" ry="2.2"/><path d="M2.5 3.7v8.5c0 1.2 2.5 2.2 5.5 2.2s5.5-1 5.5-2.2V3.7M2.5 8c0 1.2 2.5 2.2 5.5 2.2s5.5-1 5.5-2.2"/>'),
+    cite: I('<path d="M6.5 4.5C4 5 2.5 6.7 2.5 9.2v2.3h4V8h-2M13.5 4.5C11 5 9.5 6.7 9.5 9.2v2.3h4V8h-2"/>'),
+    link: I('<path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.4-2.4a3 3 0 0 0-4.2-4.2l-1 1"/><path d="M9.5 6.5a3 3 0 0 0-4.2 0L2.9 8.9a3 3 0 0 0 4.2 4.2l1-1"/>'),
+    find: I('<circle cx="7" cy="7" r="4.7"/><path d="m10.7 10.7 3.8 3.8"/>'),
+  };
+  const KINDS = {
+    measured: ["Measured", "Counted or published by someone else: statistics offices, paper databases, registers."],
+    modelled: ["Modelled", "Worked out from measured data by a model this site describes; it comes with a range or an accuracy check where one is possible."],
+    rated: ["AI-rated", "Claude's impressions, averaged over four separate runs: opinions, not measurements."],
+    pilot: ["Pilot", "A first try on a small sample, to see whether the method works."],
+  };
+  const REGIONS = { uk: "United Kingdom", eu: "European Union", us: "United States", ca: "Canada", anz: "Australia & New Zealand", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East" };
+  /* dodo, from scripts/logo.py */ const MARK = '<svg viewBox="-13 -3 119 104" aria-hidden="true"><path d="M7.7 34.1C2.6 31.4 -2.1 24.4 -0.3 18.6C1.3 14.7 6.5 15.5 6.7 19.8C4.5 17.9 2.1 19.3 2.3 22.0C3.0 25.9 6.9 28.8 10.4 30.9ZM6.0 39.9C0.2 40.3 -7.4 36.8 -9.0 30.9C-9.7 26.8 -4.9 24.7 -2.5 28.3C-5.3 27.9 -6.6 30.3 -5.0 32.5C-2.3 35.4 2.5 35.8 6.6 35.7ZM8.7 44.8C4.8 47.7 -2.1 48.5 -5.8 45.1C-8.2 42.5 -5.7 38.9 -2.4 40.3C-4.6 41.3 -4.4 43.6 -2.3 44.4C0.9 45.3 4.4 43.4 7.3 41.6Z" fill="var(--dodo-tail)"/><path d="M46.9 95.9C49.0 96.2 52.2 93.6 53.6 91.4C55.0 89.2 55.5 85.3 55.1 82.5C54.7 79.6 51.5 76.8 51.1 74.3C50.7 71.9 50.9 69.0 52.6 67.7C54.4 66.5 59.1 67.9 61.7 66.7C64.3 65.5 67.4 63.2 68.4 60.8C69.3 58.3 67.6 54.9 67.5 52.0C67.4 49.2 66.4 45.7 67.8 43.8C69.3 41.9 74.2 42.3 76.3 40.5C78.5 38.7 80.0 35.7 80.8 33.0C81.6 30.2 81.8 26.7 81.2 23.8C80.6 21.0 79.1 18.0 77.1 15.9C75.1 13.8 72.2 12.3 69.4 11.2C66.6 10.1 63.5 9.6 60.5 9.2C57.5 8.7 53.9 7.5 51.5 8.5C49.1 9.6 48.2 13.9 45.9 15.5C43.7 17.2 40.8 17.7 38.0 18.4C35.2 19.2 32.1 19.7 29.1 20.2C26.1 20.8 22.9 20.9 20.1 21.8C17.2 22.7 14.3 23.9 11.9 25.6C9.5 27.4 6.5 29.6 5.5 32.1C4.5 34.6 4.7 38.1 5.9 40.5C7.1 42.9 11.3 44.0 12.8 46.4C14.3 48.9 14.1 52.2 14.9 55.1C15.7 57.9 16.2 61.1 17.9 63.6C19.5 66.0 22.2 67.9 24.7 69.6C27.2 71.3 30.5 71.9 32.8 73.8C35.1 75.7 37.1 78.1 38.3 80.7C39.6 83.4 39.1 87.1 40.5 89.6C41.9 92.1 44.7 95.6 46.9 95.9Z" fill="var(--dodo-body)"/><path d="M71.4 18.5C67.0 16.5 58.0 17.4 55.8 23.7C53.6 30.8 58.9 37.1 65.6 39.3C68.3 40.2 70.5 41.5 71.4 42.4C75.9 35.3 76.3 26.3 71.4 18.5Z" fill="var(--dodo-face)"/><path d="M48.2 91.5L60.7 95.5M48.2 91.5L49.1 97.3M48.2 91.5L37.5 95.5" stroke="var(--dodo-toes)" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M70.5 20.1C78.6 19.2 83.9 25.0 89.3 24.6C95.5 24.1 98.7 29.0 97.8 36.2C96.9 42.0 94.2 46.4 91.1 49.1C91.1 44.2 89.3 40.6 85.7 39.7C81.2 38.4 76.8 42.4 69.6 42.4C75.4 35.3 75.9 26.3 70.5 20.1Z" fill="var(--dodo-bill)"/><path d="M86.2 24.8C87.5 24.6 88.4 24.6 89.3 24.6C95.5 24.1 98.7 29.0 97.8 36.2C96.9 42.0 94.2 46.4 91.1 49.1C91.1 44.2 89.3 40.6 85.7 39.7C87.9 35.3 88.4 29.9 86.2 24.8Z" fill="var(--dodo-hook)"/><path d="M76.3 31.7C81.7 33.0 87.1 31.7 92.0 35.7" stroke="var(--dodo-line)" stroke-width="1.5" fill="none" stroke-linecap="round"/><circle cx="63.8" cy="27.2" r="4.4" fill="var(--dodo-white)"/><circle cx="64.5" cy="27.2" r="2.4" fill="var(--dodo-line)"/><path d="M26.8 36.2C24.1 48.7 33.9 58.5 49.1 54.0C43.7 52.2 42.0 50.4 41.1 47.8C38.4 47.8 35.7 46.9 34.8 44.2C32.1 43.3 28.6 40.6 26.8 36.2Z" fill="var(--dodo-wing)"/></svg>'; /* end dodo */
 
-  const CSS = `
-nav.top { flex-wrap: wrap; row-gap: 6px; }
-nav.top .navmenu { position: relative; display: inline-flex; }
-nav.top .navmenu > button { font: inherit; color: var(--ink-2); background: none; border: 0; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
-nav.top .navmenu > button::after { content: ""; width: 0; height: 0; border: 4px solid transparent; border-top: 5px solid currentColor; border-bottom: 0; margin-top: 1px; opacity: .7; transition: transform .15s; }
-nav.top .navmenu.open > button::after { transform: rotate(180deg); }
-nav.top .navmenu > button:hover, nav.top .navmenu.open > button { color: var(--ink); }
-nav.top .navmenu > button.current { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
-nav.top .navmenu .menu { display: none; position: absolute; top: calc(100% + 6px); left: -12px; z-index: 50; min-width: 230px; max-height: calc(100vh - 70px); overflow-y: auto; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
-nav.top .navmenu .menu::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
-nav.top .navmenu.open .menu { display: block; }
-nav.top .navmenu .menu a { display: block; padding: 6px 10px; border-radius: 6px; border: 0; white-space: nowrap; color: var(--ink-2); }
-nav.top .navmenu .menu a:hover, nav.top .navmenu .menu a:focus-visible { background: var(--chip); color: var(--ink); outline: none; }
-nav.top .navmenu .menu a[aria-current] { color: var(--ink); font-weight: 650; border: 0; background: var(--chip); }
-nav.top .navmenu .menu .sub { padding: 8px 10px 3px; margin-top: 4px; border-top: 1px solid var(--line); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
-nav.top .navmenu .menu .sub ~ a, nav.top .navmenu .menu .subtoggle { padding-left: 16px; }
-nav.top .navmenu .menu .subtoggle { display: flex; align-items: center; gap: 6px; width: 100%; padding-top: 6px; padding-bottom: 6px; padding-right: 10px; border: 0; border-radius: 6px; background: none; font: inherit; color: var(--ink-2); text-align: left; cursor: pointer; white-space: nowrap; }
-nav.top .navmenu .menu .subtoggle::before { content: ""; border: 4px solid transparent; border-left: 5px solid currentColor; border-right: 0; opacity: .7; transition: transform .15s; }
-nav.top .navmenu .menu .subtoggle[aria-expanded="true"]::before { transform: rotate(90deg); }
-nav.top .navmenu .menu .subtoggle:hover, nav.top .navmenu .menu .subtoggle:focus-visible { background: var(--chip); color: var(--ink); outline: none; }
-nav.top .navmenu .menu .subtoggle.current { color: var(--ink); font-weight: 650; }
-nav.top .navmenu .menu .subtoggle .hint { margin-left: auto; padding-left: 10px; font-size: 11px; font-weight: 400; color: var(--ink-3); }
-nav.top .navmenu .menu .subitems { margin: 0 0 4px 22px; padding-left: 6px; border-left: 1px solid var(--line); }
-nav.top .navmenu .menu .subitems[hidden] { display: none; }
-nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
-.updated { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 14px 0 4px; padding: 14px 18px; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-left: 6px solid #1f66bd; border-radius: 12px; font-size: 14px; line-height: 1.35; }
-.updated .when { flex: 1 1 230px; min-width: 0; }
-.updated .when span { display: block; font-size: 12.5px; color: var(--ink-2); }
-.updated .when b { display: block; font-size: 23px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; }
-.updated .ask { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
-.updated .ask button { font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.2; color: #fff; background: #1f66bd; border: 0; border-radius: 10px; padding: 14px 22px; min-height: 50px; cursor: pointer; }
-.updated .ask button:hover:not(:disabled) { background: #17529b; }
-.updated .ask button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-.updated .ask button:disabled { background: var(--chip); color: var(--ink); cursor: default; }
-.updated .asked { max-width: 250px; font-size: 13px; color: var(--ink-2); }
-.updated .asked b { color: var(--ink); font-size: 20px; font-variant-numeric: tabular-nums; }
-.updated .asked a { color: var(--ink); }
-@media (max-width: 560px) { .updated .ask, .updated .ask button { width: 100%; } .updated .asked { max-width: none; } }
-@media print { .updated { display: none; } }
-`;
+  // pages that exist on the live site (menus list only these); a page can override with window.SITE_PAGES
+  const LIVE = PAGES.map(p => p[0]);
+  const BY = Object.fromEntries(PAGES.map(([key, href, label, line]) => [key, { href, label, line }]));
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const nav = () => document.getElementById("nav");
+  const base = () => (nav() && nav().dataset.base) || "";
+  const at = href => /^https?:/.test(href) ? href : (base() + href) || "./";
+  // files loaded only when needed carry this script's own ?v=, so they always match it
+  const V = ((document.currentScript && String(document.currentScript.src).match(/\?v=\w+/)) || [""])[0];
+  const script = (src, ready) => { const s = document.createElement("script"); s.src = src + V; s.onload = ready; document.head.appendChild(s); };
+  const day = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
-  function render() {
-    const nav = document.getElementById("nav");
-    if (!nav) return;
-    if (!document.getElementById("navmenu-css")) {
-      const st = document.createElement("style"); st.id = "navmenu-css"; st.textContent = CSS; document.head.appendChild(st);
+  // ================================================================ header bar
+  function bar() {
+    const n = nav();
+    if (!n) return;
+    const cur = n.dataset.current, have = window.SITE_PAGES || LIVE;
+    let head = document.querySelector(".site-head");
+    if (!head) {
+      const wrap = n.closest(".wrap") || document.body;
+      head = document.createElement("div"); head.className = "site-head"; head.setAttribute("role", "banner");
+      head.innerHTML = `<div class="site-in"><a class="brand" href="${at("")}" aria-label="High-Dimensional Universities: home page">${MARK}<span><b>High-Dimensional Universities</b><small>An open analysis of 3,304 universities</small></span></a>` +
+        `<button type="button" class="find-btn" aria-haspopup="dialog">${ICON.find}<span>Find a university</span><kbd aria-hidden="true">/</kbd></button>` +
+        `<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>`;
+      const room = getComputedStyle(wrap).maxWidth;
+      if (/px$/.test(room)) document.documentElement.style.setProperty("--wrap", room);
+      document.body.prepend(head);
+      head.querySelector(".brand").after(n);
+      n.setAttribute("aria-label", "Main");
+      head.querySelector(".find-btn").addEventListener("click", () => find());
+      const mb = head.querySelector(".menu-btn");
+      mb.addEventListener("click", () => { const open = head.classList.toggle("open"); mb.setAttribute("aria-expanded", String(open)); mb.textContent = open ? "Close" : "Menu"; });
     }
-    const base = nav.dataset.base || "";
-    const cur = nav.dataset.current;
-    const have = window.SITE_PAGES || LIVE;
-    const link = (key, label, attrs = "") => `<a href="${base}${BY[key].href}"${key === cur ? ' aria-current="page"' : ""}${attrs}>${label || BY[key].label}</a>`;
+    const link = (key, label) => `<a href="${at(BY[key].href)}"${key === cur ? ' aria-current="page"' : ""}><span>${esc(label || BY[key].label)}${BY[key].line && !label ? `<small>${esc(BY[key].line)}</small>` : ""}</span></a>`;
     const member = (location.hash.match(/(?:^#|&)m=([^&]+)/) || [])[1] || "";
-    // an entry that expands into its own list (the University of London's members); open on its own pages
+    // an entry that opens into its own list (the University of London's members); open on its own pages
     const expander = it => {
-      const here = it.key === cur, at = (m, attrs = "") => here && member === m ? ' aria-current="page"' : "";
-      return `<button type="button" class="subtoggle${here ? " current" : ""}" aria-expanded="${here}" aria-controls="navsub-${it.key}">${it.label}<span class="hint">${it.hint}</span></button>` +
-        `<div class="subitems" id="navsub-${it.key}"${here ? "" : " hidden"}><a href="${base}${BY[it.key].href}"${at("")}>${it.all}</a>` +
-        it.members.map(([m, name]) => `<a href="${base}${BY[it.key].href}#m=${m}"${at(m)}>${name}</a>`).join("") + `</div>`;
+      const here = it.key === cur, on = m => here && member === m ? ' aria-current="page"' : "";
+      return `<button type="button" class="subtoggle${here ? " current" : ""}" aria-expanded="${here}" aria-controls="navsub-${it.key}">${esc(it.label)}<span class="hint">${it.hint}</span></button>` +
+        `<div class="subitems" id="navsub-${it.key}"${here ? "" : " hidden"}><a href="${at(BY[it.key].href)}"${on("")}>${it.all}</a>` +
+        it.members.map(([m, name]) => `<a href="${at(BY[it.key].href)}#m=${m}"${on(m)}>${esc(name)}</a>`).join("") + `</div>`;
     };
-    nav.innerHTML = BAR.map(entry => {
-      if (typeof entry === "string") return have.includes(entry) ? link(entry) : "";
-      const items = entry.items.map(it => typeof it === "string" && BY[it] ? [it, null] : it)
-        .filter(it => typeof it === "string" || have.includes(Array.isArray(it) ? it[0] : it.key));
-      const keys = items.filter(it => typeof it !== "string").map(it => Array.isArray(it) ? it[0] : it.key);
-      if (!keys.length) return "";
-      const id = `navmenu-${entry.key}`, here = keys.includes(cur);
-      return `<span class="navmenu" data-menu="${entry.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${entry.label}</button>` +
-        `<span class="menu" id="${id}">${items.map(it => typeof it === "string" ? `<div class="sub">${it}</div>` : Array.isArray(it) ? link(it[0], it[1]) : expander(it)).join("")}</span></span>`;
-    }).join("") + `<a href="https://github.com/sthsci/cooked-whatif">GitHub</a>`;
-    nav.querySelectorAll(".navmenu").forEach(wire);
+    const entry = it => typeof it === "string" ? (BY[it] ? (have.includes(it) ? link(it) : "") : `<div class="sub">${esc(it)}</div>`)
+      : Array.isArray(it) ? `<a href="${at(it[0])}"><span>${esc(it[1])}${it[2] ? `<small>${esc(it[2])}</small>` : ""}</span></a>` : have.includes(it.key) ? expander(it) : "";
+    const keys = items => items.flatMap(it => typeof it === "string" ? [it] : Array.isArray(it) ? (it.some(x => BY[x]) || it.some(x => typeof x === "object") ? keys(it) : []) : [it.key]);
+    n.innerHTML = BAR.map(b => {
+      if (typeof b === "string") return have.includes(b) ? link(b) : "";
+      const id = `navmenu-${b.key}`, here = keys(b.items).includes(cur);
+      const body = b.two ? b.items.map(col => `<div>${col.map(entry).join("")}</div>`).join("") : b.items.map(entry).join("");
+      return `<span class="navmenu${b.right ? " right" : ""}" data-menu="${b.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${b.label}</button><div class="menu${b.two ? " two" : ""}" id="${id}">${body}</div></span>`;
+    }).join("");
+    n.querySelectorAll(".navmenu").forEach(wire);
   }
 
+  const wide = matchMedia("(min-width: 1121px)");
   function wire(box) {
     const btn = box.querySelector(":scope > button");
     const links = () => [...box.querySelectorAll(".menu a, .menu .subtoggle")].filter(e => e.getClientRects().length);
     let shut = 0;
     const set = open => { clearTimeout(shut); box.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); };
-    // with a mouse, hovering has already opened it, so a click keeps it open; touch and keyboard toggle
-    btn.addEventListener("click", e => set(e.pointerType === "mouse" ? true : !box.classList.contains("open")));
-    box.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") set(true); });
-    box.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { clearTimeout(shut); shut = setTimeout(() => set(false), 220); } });
+    // with a mouse on a wide screen, hovering has already opened it, so a click keeps it open; touch and keyboard toggle
+    btn.addEventListener("click", e => set(e.pointerType === "mouse" && wide.matches ? true : !box.classList.contains("open")));
+    box.addEventListener("pointerenter", e => { if (e.pointerType === "mouse" && wide.matches) set(true); });
+    box.addEventListener("pointerleave", e => { if (e.pointerType === "mouse" && wide.matches) { clearTimeout(shut); shut = setTimeout(() => set(false), 220); } });
     box.querySelectorAll(".subtoggle").forEach(t => t.addEventListener("click", () => {
       const open = t.getAttribute("aria-expanded") !== "true";
       t.setAttribute("aria-expanded", String(open)); document.getElementById(t.getAttribute("aria-controls")).hidden = !open;
@@ -155,33 +196,36 @@ nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
       else if (e.key === "ArrowDown") { e.preventDefault(); ls[Math.min(i + 1, ls.length - 1)].focus(); }
       else if (e.key === "ArrowUp") { e.preventDefault(); if (i > 0) ls[i - 1].focus(); else { set(false); btn.focus(); } }
     });
-    box.addEventListener("focusout", e => { if (e.relatedTarget && !box.contains(e.relatedTarget)) set(false); });
+    box.addEventListener("focusout", e => { if (wide.matches && e.relatedTarget && !box.contains(e.relatedTarget)) set(false); });
     box.close = () => set(false);
   }
   // a press anywhere else closes an open menu; a new #m= (a member picked on the London page) redraws the bar
-  document.addEventListener("pointerdown", e => document.querySelectorAll("nav.top .navmenu.open").forEach(b => { if (!b.contains(e.target) && b.close) b.close(); }));
-  window.addEventListener("hashchange", render);
+  document.addEventListener("pointerdown", e => { if (wide.matches) document.querySelectorAll(".navmenu.open").forEach(b => { if (!b.contains(e.target) && b.close) b.close(); }); });
+  window.addEventListener("hashchange", bar);
 
+  // ================================================================ when the site was last updated, and a button that asks for an update
   function updated() {
-    const nav = document.getElementById("nav");
-    if (!nav || document.getElementById("updated")) return;
-    const day = new Date(UPDATED + "T12:00:00"), days = Math.max(0, Math.round((new Date().setHours(12, 0, 0, 0) - day) / 864e5));
+    const wrap = document.querySelector(".wrap");
+    if (!nav() || !wrap || document.getElementById("updated")) return;
+    const days = Math.max(0, Math.round((new Date().setHours(12, 0, 0, 0) - new Date(UPDATED + "T12:00:00")) / 864e5));
     const ago = days === 0 ? "today" : days === 1 ? "yesterday" : days < 60 ? `${days} days ago` : `about ${Math.round(days / 30.4)} months ago`;
     const box = document.createElement("section");
     box.id = "updated"; box.className = "updated"; box.setAttribute("aria-label", "Last update of this site");
-    box.innerHTML = `<div class="when"><span>This site was last updated</span><b><time datetime="${UPDATED}">${day.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time></b><span>${ago}</span></div>` +
-      `<div class="ask"><button type="button">Ask for an update</button><div class="asked" role="status"></div></div>`;
-    nav.insertAdjacentElement("afterend", box);
+    box.innerHTML = `<div class="when">${ICON.edition}<span>This site was last updated</span><b><time datetime="${UPDATED}">${day(UPDATED)}</time></b><span>${ago} · edition ${EDITION}</span></div>` +
+      `<div class="ask"><button type="button" class="bigbtn run">Ask for an update</button><div class="asked" role="status"></div></div>`;
+    wrap.prepend(box);
     const btn = box.querySelector("button"), out = box.querySelector(".asked"), KEY = "update-asked";
     let mine = false, n = null;
     try { mine = localStorage.getItem(KEY) === UPDATED; } catch (e) { /* storage is off: the button simply works again next time */ }
-    const issue = "https://github.com/sthsci/cooked-whatif/issues/new?" + new URLSearchParams({ title: "Please update the site",
+    const issue = `${REPO}/issues/new?` + new URLSearchParams({ title: "Please update the site",
       body: `@sthsci, please update this page: ${location.origin}${location.pathname}\n\nWhat is out of date or missing:\n` });
     const show = failed => {
       btn.disabled = mine; btn.textContent = mine ? "\u2713 You asked for an update" : "Ask for an update";
-      const tally = n === null ? "" : n === 0 ? "Nobody has asked since this update." : `<b>${n.toLocaleString("en-GB")}</b> ${n === 1 ? "request" : "requests"} since this update.`;
+      const tally = n === null ? "" : n === 0 ? "Nobody has asked since this update." : `<b class="num">${n.toLocaleString("en-GB")}</b> ${n === 1 ? "request" : "requests"} since this update.`;
       out.innerHTML = (failed ? "The counter did not answer, so this was not counted. " : tally + " ") +
         (mine || failed ? `<a href="${issue}" target="_blank" rel="noopener">Say what needs updating</a> (GitHub)` : "");
+      const num = out.querySelector(".num");
+      if (num && window.Motion) window.Motion.digits(num, n);
     };
     const call = what => fetch(ASKS.replace("%", what), { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store" })
       .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : Promise.reject(r.status)).then(d => { n = Math.max(0, Number(d.value) || 0); });
@@ -192,17 +236,207 @@ nav.top .navmenu .menu .subitems a { padding: 4px 10px; font-size: 12.5px; }
     show(); call("get").then(() => show(), () => {});
   }
 
-  function count() {
-    if (!GOATCOUNTER || location.hostname !== "sthsci.github.io" || document.getElementById("goatcounter-js")) return;
-    const s = document.createElement("script");
-    s.id = "goatcounter-js"; s.async = true; s.src = "https://gc.zgo.at/count.js";
-    s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
-    s.dataset.goatcounterSettings = JSON.stringify({ path: location.pathname || "/" });  // the hash is never sent
-    document.head.appendChild(s);
+  // ================================================================ tags under the title
+  const kindTag = (k, cls = "tag") => `<a class="${cls} k-${k}" href="${at("methods/#evidence")}" title="${esc(KINDS[k][1])}">${ICON[k]}<b>${KINDS[k][0]}</b></a>`;
+  function tags() {
+    const n = nav(), info = n && INFO[n.dataset.current], lede = document.querySelector(".wrap > header .lede");
+    if (!info || !lede || document.querySelector(".tags.auto") || n.dataset.current === "university") return;
+    const [kinds, cover, folder] = info, ul = document.createElement("div");
+    ul.className = "tags auto"; ul.setAttribute("aria-label", "About this page");
+    ul.innerHTML = (kinds ? kinds.split(" ").map(k => kindTag(k)).join("") : "") +
+      (cover ? `<span class="tag">${ICON.place}${esc(cover)}</span>` : "") + `<span class="tag">${ICON.edition}Edition ${EDITION}</span>` +
+      (DOI ? `<a class="tag doi" href="https://doi.org/${DOI}"><i>DOI</i>${DOI}</a>` : "") +
+      (folder ? `<a class="tag" href="${REPO}/tree/main/${folder}">${ICON.data}Open data</a>` : "") +
+      `<button type="button" class="tag" data-cite>${ICON.cite}Cite and sources</button>`;
+    lede.after(ul);
   }
-  count();
 
-  window.SiteNav = { render, PAGES, LONDON, GOATCOUNTER, UPDATED };
-  const start = () => { render(); updated(); };
-  if (document.readyState !== "loading") start(); else document.addEventListener("DOMContentLoaded", start);
+  // ================================================================ dialogs
+  function dialog(id, html) {
+    let d = document.getElementById(id);
+    if (!d) {
+      d = document.createElement("dialog"); d.id = id; d.className = "dlg"; document.body.appendChild(d);
+      d.addEventListener("click", e => { if (e.target === d || e.target.closest(".x")) d.close(); });
+    }
+    d.innerHTML = html;
+    if (!d.open) d.showModal();
+    return d;
+  }
+
+  // ---- find a university
+  const fold = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/ł/gi, "l").replace(/ø/gi, "o").replace(/ı/g, "i").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  let list = null;
+  function lookup(q, most = 12) {  // best matches first: a whole name or acronym, the start of the short name, of the name, of every word, of a name in another language, then anywhere
+    const f = fold(q), words = f.split(" ");
+    if (!f || !list) return [];
+    const hits = [];
+    for (const u of list) {
+      const s = u.fs, m = u.fn;
+      const r = s === f || m === f || u.more.includes(f) ? 0 : s.startsWith(f) ? 1 : m.startsWith(f) ? 2 : words.every(w => u.ws.some(x => x.startsWith(w))) ? 3
+        : u.more.some(x => x.startsWith(f) || (f.length > 1 && /[^\u0000-\u024f]/.test(f) && x.includes(f))) ? 4 : m.includes(f) ? 5 : -1;
+      if (r >= 0) hits.push([r, u]);
+    }
+    return hits.sort((a, b) => a[0] - b[0]).slice(0, most).map(h => h[1]);  // the list is in order of research volume, so ties keep the larger first
+  }
+  function initials(name, short) {
+    if (short && /^[A-Z][A-Za-z&]{1,4}$/.test(short) && short.replace(/[^A-Z]/g, "").length >= 2) return short.slice(0, 5);
+    const w = name.replace(/\(.*?\)|["“”„'’]/g, "").split(/[\s,–-]+/).filter(x => x && !/^(university|universit\w*|universid\w*|of|the|and|&|at|in|for|de|la|di|da|do|du|del|des|college|institute|national|state)$/i.test(x));
+    if (!w.length) return name.slice(0, 2).toUpperCase();
+    return w.length === 1 ? w[0][0].toUpperCase() + (w[0][1] || "").toLowerCase() : w.slice(0, 3).map(x => x[0].toUpperCase()).join("");
+  }
+  const badge = (u, big = "") => { const t = u.b || initials(u.name, u.short); return `<span class="ubadge${big ? " big" : ""}" style="--c:var(--${u.ed});--t:var(--on-${u.ed})${t.length === 3 ? "" : `;font-size:${((big ? 25 : 13) * [0, 1.5, 1.22, 1, .82, .68][t.length]).toFixed(1)}px`}" aria-hidden="true">${esc(t)}</span>`; };
+  function withList(then) {
+    if (list) return then();
+    const ready = () => {
+      list = (window.FIND || []).map(([id, name, short, where, more, b]) => ({ id, name, short, where, b, more: more ? more.split(" | ").map(fold) : [], ed: id.split(":")[0], fn: fold(name), fs: fold(short || name), ws: fold(name + " " + short + " " + where + " " + (REGIONS[id.split(":")[0]] || "")).split(" ") }));
+      then();
+    };
+    if (window.FIND) ready(); else script(at("assets/find.js"), ready);  // ids that start with "s:" are universities on the subject pages only
+  }
+  function find(start = "", then = null) {  // then: what to do with the chosen id, instead of opening its profile
+    const d = dialog("find-dlg", `<div class="dhead">${ICON.find.replace("<svg", '<svg width="20" height="20"')}<input type="search" placeholder="Name, short name or place: UCL, Kyoto, 清华" aria-label="Find a university" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="find-list"><button type="button" class="x" aria-label="Close">×</button></div>` +
+      `<ul class="found" id="find-list" role="listbox"></ul><div class="foot">3,304 universities in eight regions. Arrow keys to move, Enter to open.</div>`);
+    const inp = d.querySelector("input"), ul = d.querySelector("ul");
+    let hits = [], on = 0;
+    const paint = () => {
+      ul.innerHTML = hits.length ? hits.map((u, i) => `<li role="option" id="find-${i}" aria-selected="${i === on}"><a href="${u.ed === "s" ? `${at("students/cs/")}#u=${u.id.slice(2)}` : `${at("university/")}#${encodeURIComponent(u.id).replace("%3A", ":")}`}" class="${i === on ? "on" : ""}" tabindex="-1">${badge(u)}<span>${esc(u.name)}${u.short && fold(u.short) !== fold(u.name) && u.short.length < 14 ? ` <small style="display:inline">(${esc(u.short)})</small>` : ""}<small>${esc(u.where)} · ${REGIONS[u.ed] || "on the subject pages only"}</small></span></a></li>`).join("")
+        : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Most universities in Japan, Switzerland, Norway, Russia, Latin America and Africa are not covered yet." : "Start typing a name."}</li>`;
+      inp.setAttribute("aria-activedescendant", hits.length ? `find-${on}` : "");
+      const a = ul.querySelector("a.on"); if (a) a.scrollIntoView({ block: "nearest" });
+    };
+    const go = () => withList(() => { hits = (inp.value.trim() ? lookup(inp.value, 40) : list.slice(0, 8)).filter(u => !then || u.ed !== "s").slice(0, 12); on = 0; paint(); });
+    inp.addEventListener("input", go);
+    inp.addEventListener("keydown", e => {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); on = Math.max(0, Math.min(hits.length - 1, on + (e.key === "ArrowDown" ? 1 : -1))); paint(); }
+      else if (e.key === "Enter" && hits[on]) { e.preventDefault(); ul.querySelector("a.on").click(); }
+    });
+    ul.addEventListener("click", e => {
+      const a = e.target.closest("a"); if (!a) return;
+      if (then) { e.preventDefault(); then(hits[[...ul.children].indexOf(a.closest("li"))].id); }
+      d.close();
+    });
+    inp.value = start; inp.focus(); go();
+  }
+  document.addEventListener("keydown", e => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || "")) || e.target.isContentEditable;
+    if ((e.key === "/" && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) || (e.key.toLowerCase() === "k" && (e.metaKey || e.ctrlKey))) { e.preventDefault(); find(); }
+  });
+
+  // ---- cite this page, and the sources behind it
+  function citation(title, url, whole = false) {  // whole: the title is the site's own, so it is not named twice
+    const y = UPDATED.slice(0, 4), today = new Date().toISOString().slice(0, 10);
+    const where = DOI ? `https://doi.org/${DOI}` : url;
+    return { text: `Marsian, J. (${y}). ${title}${whole ? ` (edition ${EDITION})` : `. High-Dimensional Universities, edition ${EDITION}`}. ${DOI ? where : `Retrieved ${day(today)}, from ${url}`}`,
+      bib: `@misc{hdu${y},\n  author = {Marsian, Jiggle},\n  title  = {${title.replace(/#/g, "\\#").replace(/&/g, "\\&")}},\n  year   = {${y}},\n  howpublished = {${whole ? "Website" : "High-Dimensional Universities"}, edition ${EDITION}},\n${DOI ? `  doi    = {${DOI}},\n` : ""}  url    = {${url}},\n  note   = {Accessed ${today}}\n}` };
+  }
+  const sourceList = (keys, licence) => `<ul class="srcs">${keys.filter(k => window.SOURCES[k]).map(k => { const [name, use, doi, url, lic, , what] = window.SOURCES[k];
+    return `<li><b>${url ? `<a href="${url}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name)}</b>: ${esc(use)}.${doi ? ` <span class="d">DOI <a href="https://doi.org/${doi}" target="_blank" rel="noopener">${doi}</a></span>${what === "data" ? "" : ` (${what})`}` : ""}${licence && lic ? ` <span style="color:var(--ink-3)">${esc(lic)}</span>` : ""}</li>`; }).join("")}</ul>`;
+  const withSources = then => window.SOURCES ? then() : script(at("assets/sources.js"), then);
+  function cite() {
+    withSources(() => {
+      const n = nav(), key = BY[n.dataset.current] ? n.dataset.current : "home", info = INFO[key] || [], h = key === n.dataset.current && document.querySelector(".wrap > header h1");
+      const whole = key === "home", title = whole ? NAME : (h ? h.textContent : document.title).replace(/\s+/g, " ").trim(), url = SITE + BY[key].href + (key === "university" ? location.hash : "");
+      const c = citation(title, url, whole), keys = info[3] === "*" ? Object.keys(window.SOURCES) : (info[3] || "").split(" ").filter(Boolean);
+      const d = dialog("cite-dlg", `<div class="dhead"><h2>Cite this page</h2><button type="button" class="x" aria-label="Close">×</button></div><div class="dbody">` +
+        `<div class="citebox"><span>${esc(c.text)}</span><button type="button" class="copy">Copy</button></div>` +
+        `<div class="citebox"><pre>${esc(c.bib)}</pre><button type="button" class="copy">Copy</button></div>` +
+        (/rated/.test(info[0] || "") ? `<p><b>AI-rated figures</b> are Claude Opus 5.6's opinions. If you quote one, please say so.</p>` : "") +
+        (keys.length ? `<h2 style="font:650 17px/1.3 var(--display);margin:4px 0 4px">Sources behind this page</h2>${sourceList(keys)}` : "") +
+        `<p><a href="${at("methods/")}" style="color:var(--link)">How the numbers are made</a></p></div>`);
+      wireCopy(d);
+    });
+  }
+  function wireCopy(root) {
+    root.querySelectorAll(".copy").forEach(b => b.addEventListener("click", () => {
+      const t = b.parentElement.querySelector("span, pre").textContent;
+      const done = ok => { b.textContent = ok ? "Copied" : "Press ⌘C"; setTimeout(() => { b.textContent = "Copy"; }, 1600); };
+      const pick = () => { const r = document.createRange(); r.selectNodeContents(b.parentElement.querySelector("span, pre")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(() => done(true), () => { pick(); done(false); }); else { pick(); done(false); }
+    }));
+  }
+  document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); });
+
+  // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
+  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
+  function talk() {
+    const n = nav(), term = n && TALK[n.dataset.current], foot = document.querySelector(".wrap > footer");
+    if (!term || !foot || document.querySelector(".giscus, #comments")) return;
+    const s = document.createElement("section");
+    s.id = "comments"; s.className = "talk";
+    s.innerHTML = `<h2>Comments</h2><p class="sub">Something wrong, missing or surprising? Leave a comment or a reply. Comments are kept as a GitHub Discussion, so you need a GitHub account to post.</p><div class="giscus"></div>`;
+    foot.before(s);
+    const load = () => {
+      const g = document.createElement("script");
+      const set = { repo: "sthsci/cooked-whatif", "repo-id": "R_kgDOWAUxdw", category: "Announcements", "category-id": "DIC_kwDOWAUxd84DMPyK", mapping: "specific", term: `Comments: ${term}`, strict: "0",
+        "reactions-enabled": "1", "emit-metadata": "0", "input-position": "top", theme: "preferred_color_scheme", lang: "en", loading: "lazy" };
+      Object.entries(set).forEach(([k, v]) => g.setAttribute("data-" + k, v));
+      g.src = "https://giscus.app/client.js"; g.crossOrigin = "anonymous"; g.async = true; document.body.appendChild(g);
+    };
+    // only when someone scrolls down to it
+    if ("IntersectionObserver" in window) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "600px" }); io.observe(s); } else load();
+  }
+
+  // ================================================================ footer
+  function foot() {
+    if (!nav() || document.querySelector(".site-foot")) return;
+    const li = (key, label) => `<li><a href="${at(BY[key].href)}">${esc(label || BY[key].label)}</a></li>`;
+    const f = document.createElement("div");
+    f.className = "site-foot"; f.setAttribute("role", "contentinfo");
+    f.innerHTML = `<div class="in"><div class="me">${MARK}<b>High-Dimensional Universities</b>An independent, open analysis. No university pays for, sees or approves its numbers.` +
+      `<blockquote>“Everybody has won, and all must have prizes.”<cite>The Dodo, asked who won the race, in <i>Alice’s Adventures in Wonderland</i> (1865)</cite></blockquote></div>` +
+      `<div><h3>Rankings</h3><ul>${["atlas", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Subjects</h3><ul>${li("students")}${li("cs")}${li("eee")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
+      `<div class="base"><span>Edition ${EDITION}, updated ${day(UPDATED)}</span>${DOI ? `<a href="https://doi.org/${DOI}">DOI ${DOI}</a>` : ""}<span>Code under the MIT licence; data under each source’s own</span><span>Not affiliated with any university</span></div>`;
+    document.body.appendChild(f);
+  }
+
+  // ================================================================ visits and page views: plain totals, no names, no cookies
+  // A visit is counted once per browser tab and day, a view once per page, tab and day. Read back on the Visitors page.
+  const SINCE = "2026-12-24";  // the day counting began
+  const KEYS = { visits: "visits-all", day: d => `visits-day-${d}`, views: "views-all", page: key => `views-page-${key}` };
+  function visits() {
+    const n = nav();
+    if (!n || !BY[n.dataset.current]) return;
+    const key = n.dataset.current, today = new Date().toISOString().slice(0, 10), first = k => { if (sessionStorage.getItem(k) === today) return false; sessionStorage.setItem(k, today); return true; };
+    let hits = [];
+    try { if (first(`seen-${key}`)) hits = [KEYS.page(key), KEYS.views, ...(first("seen") ? [KEYS.day(today), KEYS.visits] : [])]; } catch (e) { return; }  // no storage: not counted rather than counted twice
+    hits.forEach(k => fetch(`${ABACUS}hit/${SPACE}/${k}`, { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store", keepalive: true }).catch(() => {}));
+    if (GOATCOUNTER && ONLINE && !document.getElementById("goatcounter-js")) {
+      const s = document.createElement("script");
+      s.id = "goatcounter-js"; s.async = true; s.src = "https://gc.zgo.at/count.js";
+      s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+      s.dataset.goatcounterSettings = JSON.stringify({ path: location.pathname || "/" });  // the hash is never sent
+      document.head.appendChild(s);
+    }
+  }
+
+  window.SiteNav = { render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, KINDS, ICON, REGIONS, INFO, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
+    find, cite, citation, badge, initials, withList, lookup, sourceList, withSources, wireCopy, kindTag, at, esc, list: () => list };
+  // ---- heatmaps on the regional pages: the names of the measures can be longer than the room left for them, so the
+  // drawing's box is widened until every name is inside it, on screen and in an exported figure
+  const fits = [], fitLabels = () => fits.forEach(f => f());
+  function roomy() {
+    document.querySelectorAll("svg#corr, svg#famHeat, svg#rankHeat, svg#rankCoef, svg#rankAgree").forEach(s => {
+      const fit = () => {
+        const v = s.viewBox.baseVal; if (!v || !s.childElementCount || !s.getClientRects().length) return;
+        const b = s.getBBox(), x0 = Math.min(v.x, Math.floor(b.x - 2)), y0 = Math.min(v.y, Math.floor(b.y - 2)), x1 = Math.max(v.x + v.width, Math.ceil(b.x + b.width + 2)), y1 = Math.max(v.y + v.height, Math.ceil(b.y + b.height + 2));
+        if (x0 !== v.x || y0 !== v.y || x1 !== v.x + v.width || y1 !== v.y + v.height) s.setAttribute("viewBox", `${x0} ${y0} ${x1 - x0} ${y1 - y0}`);
+      };
+      fits.push(fit);
+      let t = 0; const soon = () => { clearTimeout(t); t = setTimeout(fit, 30); };
+      new MutationObserver(soon).observe(s, { childList: true, attributes: true, attributeFilter: ["viewBox"] });
+      new ResizeObserver(soon).observe(s);
+    });
+  }
+
+  const start = () => { bar(); updated(); tags(); talk(); foot(); visits(); roomy(); document.dispatchEvent(new Event("sitenav")); };
+  if (document.readyState !== "loading") start();
+  else {
+    // the header, the update band and the tags go in as soon as the page's own header has arrived, not after its big data files
+    const early = new MutationObserver(() => { const h = document.querySelector(".wrap > header"); if (nav() && h && h.nextElementSibling) { early.disconnect(); bar(); updated(); tags(); } });
+    early.observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener("DOMContentLoaded", () => { early.disconnect(); start(); });
+  }
 })();

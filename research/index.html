@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research powerhouses: universities and national research organisations</title>
 <meta name="description" content="Universities and state-level research organisations (the Chinese Academy of Sciences, CNRS, the Max Planck Society, NIH, RIKEN, CSIRO and about 100 more) on research volume and citation impact, on the same scale. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
-<script src="../assets/nav.js"></script>
+<script src="../assets/nav.js?v=fd59c94c"></script>
 <style>
 :root {
   color-scheme: light;
@@ -108,7 +108,32 @@ table.rank tr.is-org td:nth-child(2) { font-weight: 650; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 [hidden] { display: none !important; }
 </style>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/research/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="Research powerhouses: universities and national research organisations">
+<meta property="og:description" content="Universities and state-level research organisations (the Chinese Academy of Sciences, CNRS, the Max Planck Society, NIH, RIKEN, CSIRO and about 100 more) on research volume and citation impact…">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/research/">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/research.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A chart of papers against highly cited share: research organisations as diamonds among universities as dots">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Research powerhouses: universities and national research organisations">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/24">
+<link rel="stylesheet" href="../assets/brand.css?v=fd59c94c">
+<script src="../assets/motion.js?v=fd59c94c" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Research powerhouses: universities and national research organisations","description":"Universities and state-level research organisations (the Chinese Academy of Sciences, CNRS, the Max Planck Society, NIH, RIKEN, CSIRO and about 100 more) on research volume and citation impact, on the same scale. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/research/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.1145/2629489"],"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/research","encodingFormat":"text/csv"}}</script>
+<!-- /brand -->
 </head>
 <body>
 <div class="wrap">
@@ -177,8 +202,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="../world/data.js"></script>
-<script src="orgs.js"></script>
+<script src="../world/data.js?v=0f555903"></script>
+<script src="orgs.js?v=d7fc433a"></script>
 <script>
 (function () {
   const W = window.WORLD, ORGS = window.ORGS || [], META = window.ORGS_META || {};
@@ -320,7 +345,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (org) return org;
     return Math.hypot(X(d) - mx, Y(d) - my) < 14 ? d : null;
   }
-  const badge = r => `<span class="badge" style="background:${regColour(r)}">${regName(r)}</span>`;
+  const badge = r => `<span class="badge" style="background:${regColour(r)}${REG[r] ? `;color:var(--on-${r})` : ""}">${regName(r)}</span>`;
   function cardHTML(d) {
     const isOrg = d.kind === "org";
     const typ = isOrg ? `<span class="tbadge is-org">◆ ${TYPES[d.type]}</span>` : `<span class="tbadge">University</span>`;

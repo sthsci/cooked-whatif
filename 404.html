@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · High-Dimensional Universities</title>
+<meta name="robots" content="noindex">
+<script src="/cooked-whatif/assets/nav.js?v=fd59c94c"></script>
+<link rel="stylesheet" href="/cooked-whatif/students/students.css?v=04ecf7b7">
+<style>
+.lost { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 30px 50px; align-items: center; padding: 40px 0 30px; }
+.lost h1 { font-family: var(--display); font-weight: 650; letter-spacing: -.012em; line-height: 1.08; }
+.lost .pic svg { width: 100%; height: auto; display: block; overflow: visible; }
+.lost .go { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; }
+.lost .go a, .lost .go button { font: 600 14px/1.2 var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 11px 16px; text-decoration: none; cursor: pointer; }
+.lost .go button { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+@media (max-width: 760px) { .lost { grid-template-columns: minmax(0, 1fr); } .lost .pic { max-width: 240px; } }
+</style>
+<!-- brand -->
+<link rel="icon" href="/cooked-whatif/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/cooked-whatif/assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/cooked-whatif/assets/brand/icon-180.png">
+<link rel="manifest" href="/cooked-whatif/assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/cooked-whatif/assets/brand.css?v=fd59c94c">
+<script src="/cooked-whatif/assets/motion.js?v=fd59c94c" defer></script>
+<!-- /brand -->
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="/cooked-whatif/" data-current="missing"></nav>
+  <main class="lost">
+    <div>
+      <header style="padding:0"><div class="kicker">Page not found</div>
+      <h1>Gone the way of the dodo</h1>
+      <p class="lede">There is no page at this address. It may have moved, or the link may be mistyped.</p></header>
+      <div class="go"><button type="button" data-find>Find a university</button><a href="/cooked-whatif/">Home page</a><a href="/cooked-whatif/world/atlas.html">Map of all universities</a><a href="/cooked-whatif/university/">Table of all universities</a></div>
+    </div>
+    <div class="pic" id="pic" aria-hidden="true"></div>
+  </main>
+  <footer>High-Dimensional Universities: an open analysis of 3,304 universities. Not affiliated with any of them.</footer>
+</div>
+<script>document.addEventListener("sitenav", function () { document.getElementById("pic").innerHTML = window.SiteNav.MARK; });</script>
+</body>
+</html>

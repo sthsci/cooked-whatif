@@ -1,0 +1,89 @@
+# Written by scripts/brand_head.py
+cff-version: 1.2.0
+message: "If you use this site or its data, please cite it as below, and the sources behind the figures you use."
+type: dataset
+title: "High-Dimensional Universities: an open analysis of 3,304 universities"
+version: "2026.12"
+date-released: 2026-12-24
+authors:
+  - family-names: Marsian
+    given-names: Jiggle
+url: "https://sthsci.github.io/cooked-whatif/"
+repository-code: "https://github.com/sthsci/cooked-whatif"
+license: MIT
+abstract: "Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,304 universities in eight regions, put on one scale and drawn with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. Every figure is tagged as measured, modelled or AI-rated."
+keywords:
+  - higher education
+  - universities
+  - bibliometrics
+  - dimensionality reduction
+  - UMAP
+  - AI exposure
+  - retractions
+  - open data
+references:
+  - type: generic
+    title: "OpenAlex"
+    authors:
+      - name: "Priem, Piwowar and Orr"
+    doi: 10.48550/arXiv.2205.01833
+  - type: generic
+    title: "CWTS Leiden Ranking Open Edition 2026"
+    authors:
+      - name: "Van Eck"
+    doi: 10.5281/zenodo.23598718
+  - type: generic
+    title: "Retraction Watch database, via Crossref"
+    authors:
+      - name: "Crossref and the Center for Scientific Integrity"
+    doi: 10.13003/c23rw1d9
+  - type: generic
+    title: "Research Organization Registry (ROR)"
+    authors:
+      - name: "Research Organization Registry"
+    doi: 10.5281/zenodo.6347574
+  - type: generic
+    title: "Wikidata and Wikipedia"
+    authors:
+      - name: "Vrandečić and Krötzsch"
+    doi: 10.1145/2629489
+  - type: generic
+    title: "Microsoft Research, Working with AI"
+    authors:
+      - name: "Tomlinson, Jaffe, Wang, Counts and Suri"
+    doi: 10.48550/arXiv.2507.07935
+  - type: generic
+    title: "European Tertiary Education Register (ETER)"
+    authors:
+      - name: "Lepori"
+    doi: 10.5281/zenodo.8081160
+  - type: generic
+    title: "Statistics Canada, postsecondary graduates"
+    authors:
+      - name: "Statistics Canada"
+    doi: 10.25318/3710027801-eng
+  - type: generic
+    title: "Statistics Canada, enrolments"
+    authors:
+      - name: "Statistics Canada"
+    doi: 10.25318/3710027701-eng
+  - type: generic
+    title: "UMAP"
+    authors:
+      - name: "McInnes, Healy, Saul and Großberger"
+    doi: 10.21105/joss.00861
+  - type: generic
+    title: "Bonsai"
+    authors:
+      - name: "de Groot, Morillo Leonardo, Pachkov and van Nimwegen"
+    doi: 10.1038/s41587-026-03220-2
+  - type: generic
+    title: "Extreme deconvolution"
+    authors:
+      - name: "Bovy, Hogg and Roweis"
+    doi: 10.1214/10-AOAS439
+  - type: generic
+    title: "Multiple factor analysis"
+    authors:
+      - name: "Abdi, Williams and Valentin"
+    doi: 10.1002/wics.1246

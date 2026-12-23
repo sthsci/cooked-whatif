@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
-<script src="../assets/figure.js"></script>
-<script src="../assets/nav.js"></script>
+<script src="../assets/figure.js?v=5c9ed705"></script>
+<script src="../assets/nav.js?v=fd59c94c"></script>
 <style>
 :root {
   color-scheme: light;
@@ -240,7 +240,32 @@ html[data-look="gazette"] .mh-orn { height: 70px; align-items: center; }
 .famcard .members { line-height: 1.5; margin: 4px 0 0; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 </style>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/eu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="AI Exposure of EU Universities">
+<meta property="og:description" content="How exposed to AI is your university? 766 universities across the 27 EU countries, placed by the AI exposure of their graduates&#x27; fields of study, fame, research, internationalisation and more…">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/eu/">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/eu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The map of 3,304 universities, with those of this edition in colour">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="AI Exposure of EU Universities">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/24">
+<link rel="stylesheet" href="../assets/brand.css?v=fd59c94c">
+<script src="../assets/motion.js?v=fd59c94c" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Exposure of EU Universities","description":"How exposed to AI is your university? 766 universities across the 27 EU countries, placed by the AI exposure of their graduates' fields of study, fame, research, internationalisation and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/eu/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://doi.org/10.5281/zenodo.8081160","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/eu","encodingFormat":"text/csv"}}</script>
+<!-- /brand -->
 </head>
 <body>
 <div class="wrap">
@@ -401,7 +426,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="data.js"></script>
+<script src="data.js?v=f457f8b4"></script>
 <script>
 (function () {
   "use strict";
@@ -545,7 +570,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ------------------------------------------------------------------ colour
   let cssCache = {};
   const css = name => cssCache[name] || (cssCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim());
-  const dark = () => css("--bg").toLowerCase() === "#161615";
+  const dark = () => FK.dark();
   const span = (lo, hi, dlo, dhi) => t => dark() ? dlo + t * (dhi - dlo) : lo + t * (hi - lo);
   const PALETTES = {
     viridis: { name: "Viridis", f: t => d3.interpolateViridis(span(0.04, 0.9, 0.2, 1)(t)) },
@@ -771,7 +796,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         .text(dx.cat ? catLabel(dx, v, narrow) : dx.tick(v));
     });
     gAx.append("line").attr("x1", M.l).attr("x2", W - M.r).attr("y1", H - M.b).attr("y2", H - M.b).attr("stroke", "var(--ink)");
-    gAx.append("text").attr("x", W - M.r).attr("y", H - M.b + 40).attr("text-anchor", "end").attr("font-size", fsz(narrow ? 13 : 15)).attr("font-weight", 700).attr("fill", "var(--ink)").text(dx.long + " →");
+    gAx.append("text").attr("x", W - M.r).attr("y", H - M.b + 40).attr("text-anchor", "end").attr("font-size", fsz(narrow ? 13 : 15)).attr("font-weight", 700).attr("fill", "var(--ink)").text((narrow ? dx.label : dx.long) + " →");
     if (dy) {
       const yt = dy.cat ? dy.cats.map(c => c[0]) : (dy.log ? logTicks(Y, narrow ? 5 : 8) : Y.ticks(narrow ? 5 : 8));
       yt.forEach(v => {
@@ -782,13 +807,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
           .text(dy.cat ? catLabel(dy, v, true) : dy.tick(v));
       });
       gAx.append("line").attr("x1", M.l).attr("x2", M.l).attr("y1", M.t).attr("y2", H - M.b).attr("stroke", "var(--ink)");
-      gAx.append("text").attr("x", M.l).attr("y", M.t - 16).attr("font-size", fsz(narrow ? 13 : 15)).attr("font-weight", 700).attr("fill", "var(--ink)").text("↑ " + dy.long);
+      gAx.append("text").attr("x", M.l).attr("y", M.t - 16).attr("font-size", fsz(narrow ? 13 : 15)).attr("font-weight", 700).attr("fill", "var(--ink)").text("↑ " + (narrow ? dy.label : dy.long));
     }
     // PCA axes: say what each end of the component means
     if (dx.ends) {
       gAx.append("text").attr("x", M.l).attr("y", H - M.b + 34).attr("font-size", fsz(11)).attr("fill", "var(--ink-2)").text("← more " + dx.ends[0]);
       gAx.append("text").attr("x", W - M.r).attr("y", H - M.b + 34).attr("text-anchor", "end").attr("font-size", fsz(11)).attr("fill", "var(--ink-2)").text("more " + dx.ends[1] + " →");
-      gAx.selectAll("text").filter(function () { return this.textContent === dx.long + " →"; }).attr("x", (M.l + W - M.r) / 2).attr("y", H - M.b + 52).attr("text-anchor", "middle").attr("font-size", fsz(narrow ? 12 : 13));
+      gAx.selectAll("text").filter(function () { return this.textContent === (narrow ? dx.label : dx.long) + " →"; }).attr("x", (M.l + W - M.r) / 2).attr("y", H - M.b + 52).attr("text-anchor", "middle").attr("font-size", fsz(narrow ? 12 : 13));
     }
     if (dy && dy.ends) {
       gMed.append("text").attr("x", M.l + 6).attr("y", M.t + 12).attr("font-size", fsz(11)).attr("fill", "var(--ink-2)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text("↑ more " + dy.ends[1]);
@@ -1390,8 +1415,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         if (i !== j && Math.abs(r) >= 0.3) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", Math.abs(r) > 0.6 ? "#fff" : "var(--ink)").text(r.toFixed(1).replace("0.", ".").replace("-.", "−."));
       });
     });
-    cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("Blue: move in opposite directions · red: move together · numbers shown where |r| ≥ 0.3");
-    cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 24}`);
+    ["Blue: move in opposite directions · red: move together", "Numbers are shown where |r| ≥ 0.3"].forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
+    cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 38}`);
     // loadings table
     const order = PCA.dims.slice().sort((a, b) => PCA.loadings[0][b] - PCA.loadings[0][a]);
     document.getElementById("loadings").innerHTML = `<thead><tr><th>Dimension</th>${[0, 1, 2].map(j => `<th>PCA ${j + 1} <span class="lval">${Math.round(ex[j] * 100)}%</span></th>`).join("")}</tr></thead><tbody>` +
@@ -1571,7 +1596,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       cs.append("text").attr("x", v > 0 ? xc(v) + 4 : xc(v) - 4).attr("y", y + 12.5).attr("text-anchor", v > 0 ? "start" : "end").attr("font-size", 9.5).attr("fill", "var(--ink-2)").text((v > 0 ? "+" : "−") + Math.abs(v).toFixed(1));
     });
     cs.append("text").attr("x", Lc + cw2 / 2).attr("y", top + cf.length * rh + 18).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text("Places gained per standard deviation, all else equal");
-    const lifts = cf.filter(d => d[1] > 0).slice(0, 3).map(d => AN.features.find(f => f.key === d[0]).label.replace(/ \(.*\)$/, "").toLowerCase());
+    const lifts = cf.filter(d => d[1] > 0).slice(0, 3).map(d => FK.lower(AN.features.find(f => f.key === d[0]).label.replace(/ \(.*\)$/, "")));
     document.getElementById("rankCoefNote").innerHTML = `The same model's weights. Each bar shows how many places one standard deviation more of a measure is worth, with the other 19 held fixed. Correlated measures share credit (research output and EU projects, for example), so read the order rather than the exact sizes. In the ${scopeName}, the biggest lifts come from ${lifts.slice(0, -1).join(", ")} and ${lifts[lifts.length - 1]}.`;
 
     // over- and under-placed
@@ -1704,9 +1729,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const autoTitle = () => {
     const L = k2 => DIM[k2].label;
     if (mode === "tree") return "The Bonsai tree of EU universities";
-    return mode === "3d" ? `${L(state.x)} × ${L(state.y)} × ${L(state.z)}` : mode === "1d" ? `How ${L(state.x).toLowerCase()} is spread across EU universities` : `${L(state.y)} against ${L(state.x).toLowerCase()}`;
+    return mode === "3d" ? `${L(state.x)} × ${L(state.y)} × ${L(state.z)}` : mode === "1d" ? `How ${FK.lower(L(state.x))} is spread across EU universities` : `${L(state.y)} against ${FK.lower(L(state.x))}`;
   };
-  const autoSubtitle = () => `${visible().length} EU universities, one mark each${state.c ? `, coloured by ${DIM[state.c].label.toLowerCase()}` : ""}.`;
+  const autoSubtitle = () => `${visible().length} EU universities, one mark each${state.c ? `, coloured by ${FK.lower(DIM[state.c].label)}` : ""}.`;
   const vb = el => { const v = el.getAttribute("viewBox").split(/\s+/).map(Number); return { viewBox: v.join(" "), width: v[2] * 2, height: v[3] * 2 }; };
   const panel = FK.mountPanel(document.getElementById("figpanel"), {
     autoTitle, autoSubtitle,

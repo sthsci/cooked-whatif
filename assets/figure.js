@@ -27,6 +27,7 @@
     typewriter: '"Special Elite", "Courier Prime", "Courier New", monospace',
     headline: '"Playfair Display", "Old Standard TT", Georgia, serif',
   };
+  const DISPLAY = '"Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Noto Serif", Georgia, serif';  // the site's own headline type
   const chartFont = () => FONTS[style.typeface === "theme" ? (look === "gazette" ? "serif" : "sans") : style.typeface];
   const titleFont = () => look === "gazette" && style.typeface === "theme" ? FONTS.headline : chartFont();
 
@@ -46,6 +47,10 @@
   const mono = () => style.colours === "mono";
   const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
   const resolveVars = v => v.replace(/var\((--[\w-]+)(?:,\s*([^)]+))?\)/g, (m, n, fb) => css(n) || (fb || "").trim() || m);
+  // is the page dark? from how bright its background is, whatever the exact colour
+  const dark = () => { const m = css("--bg").match(/^#(..)(..)(..)$/); return !!m && [1, 2, 3].reduce((a, k) => a + parseInt(m[k], 16) * [.3, .59, .11][k - 1], 0) < 110; };
+  // a label inside a sentence: small first letter, except for names and abbreviations
+  const lower = s => s.replace(/^(?!Erasmus|Bonsai|Wikipedia|Pell|Leiden|Carnegie|World|PCA|UMAP)[A-Z](?=[a-z-])/, m => m.toLowerCase());
   const aspectRatio = () => ({ auto: null, "4:3": 4 / 3, "3:2": 1.5, "16:9": 16 / 9, "1:1": 1, a4: Math.SQRT2, "4:5": 0.8 })[style.aspect] || null;
 
   // ---------------------------------------------------------------- look switch (in the nav)
@@ -118,13 +123,13 @@
     el.querySelector(".fp-go").onclick = async () => {
       const f = o.figures[+figSel.value || 0]; if (!f) return;
       say("Preparing…");
-      try { const name = await exportFigure(f.get(), style.format); say(`Saved ${name}`); }
+      try { const name = await take(f.get, fig => exportFigure(fig, style.format)); say(`Saved ${name}`); }
       catch (e) { console.error(e); say("Export failed: " + e.message); }
     };
     el.querySelector(".fp-copy").onclick = async () => {
       const f = o.figures[+figSel.value || 0]; if (!f) return;
       try {
-        const blob = await renderPNG(f.get());
+        const blob = await take(f.get, renderPNG);
         await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
         say("Copied as PNG.");
       } catch (e) { say("Copy isn't available here. Use Download instead."); }
@@ -153,6 +158,14 @@
   // ---------------------------------------------------------------- export
   // fig = { chart: SVGElement | {svg: string}, width, height, legend: [groups], title, subtitle, source, name }
   //   legend group: { title, items: [{ shape, color, label }] } or { title, ramp: [colours], min, max }
+  // On a white page the figure needs the light colours, so in dark mode the page turns light while the figure is taken.
+  async function take(get, use) {
+    const r = document.documentElement, was = r.dataset.theme, flip = style.background === "white" && dark();
+    if (flip) { r.dataset.theme = "light"; emit(); }
+    try { if (window.SiteNav && window.SiteNav.fitLabels) window.SiteNav.fitLabels(); return await use(get()); }
+    finally { if (flip) { if (was) r.dataset.theme = was; else delete r.dataset.theme; emit(); } }
+  }
+
   let fontCSSPromise = null;
   function embeddedFonts() {
     if (fontCSSPromise) return fontCSSPromise;
@@ -271,7 +284,15 @@
       const src = fig.source || SITE.source;
       y += 4;
       if (gaz) { parts.push(`<line x1="${pad}" x2="${W + pad}" y1="${y}" y2="${y}" stroke="${ink}" stroke-width="0.7"/>`); y += 2; }
-      wrap(src, font, W).forEach(line => { y += size * 1.45; parts.push(`<text x="${pad}" y="${y}" font-family='${esc(cf)}' font-size="${size}" fill="${ink3}">${esc(line)}</text>`); });
+      // the site's mark and name at the right, level with the sources
+      const M = window.SiteNav && window.SiteNav.MARK, name = "High-Dimensional Universities", ms = 13 * ts, mh = 30 * ts, mw = mh * 119 / 104, nw = M ? textW(name, `700 ${ms}px ${DISPLAY}`) : 0, own = M && W > 460 ? mw + 9 * ts + nw : 0, y1 = y;
+      if (own) {
+        const x = pad + W - own;
+        parts.push(`<svg x="${x}" y="${y + 5 * ts}" width="${mw}" height="${mh}" viewBox="-13 -3 119 104">${resolveVars(M.replace(/^<svg[^>]*>|<\/svg>$/g, ""))}</svg>`,
+          `<text x="${x + mw + 9 * ts}" y="${y + 5 * ts + mh * .62}" font-family='${esc(DISPLAY)}' font-size="${ms}" font-weight="700" fill="${ink2}">${esc(name)}</text>`);
+      }
+      wrap(src, font, W - (own ? own + 28 * ts : 0)).forEach(line => { y += size * 1.45; parts.push(`<text x="${pad}" y="${y}" font-family='${esc(cf)}' font-size="${size}" fill="${ink3}">${esc(line)}</text>`); });
+      if (own) y = Math.max(y, y1 + 7 * ts + mh);
     }
     y += pad;
     const TW = W + 2 * pad, TH = Math.ceil(y);
@@ -324,7 +345,7 @@
     obj(4, () => { push(`<< /Type /XObject /Subtype /Image /Width ${canvas.width} /Height ${canvas.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${bytes.length} >>\nstream\n`); push(bytes); push("\nendstream"); });
     const content = `q ${pw} 0 0 ${ph} 0 0 cm /Im0 Do Q`;
     obj(5, () => push(`<< /Length ${content.length} >>\nstream\n${content}\nendstream`));
-    obj(6, () => push(`<< /Producer (Imperial programme explorer) /Title (${(style.title || fig.title || "Figure").replace(/[^\x20-\x7E]/g, "").replace(/[()\\]/g, "")}) >>`));
+    obj(6, () => push(`<< /Producer (High-Dimensional Universities) /Title (${(style.title || fig.title || "Figure").replace(/[^\x20-\x7E]/g, "").replace(/[()\\]/g, "")}) >>`));
     const xref = pos;
     let x = `xref\n0 7\n0000000000 65535 f \n`;
     for (let i = 1; i <= 6; i++) x += String(offsets[i]).padStart(10, "0") + " 00000 n \n";
@@ -338,7 +359,7 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
   async function exportFigure(fig, format) {
-    const base = (fig.name || "imperial-figure").replace(/[^\w-]+/g, "-");
+    const base = (fig.name || "high-dimensional-universities").replace(/[^\w-]+/g, "-");
     let blob, name;
     if (format === "svg") { const { svg } = await composeSVG(fig); blob = new Blob([svg], { type: "image/svg+xml" }); name = base + ".svg"; }
     else if (format === "pdf") { blob = await renderPDF(fig); name = base + ".pdf"; }
@@ -350,7 +371,7 @@
   window.FigureKit = {
     get style() { return style; }, get look() { return look; },
     setStyle, setLook, resetStyle, onChange: f => subs.add(f), configure: o => Object.assign(SITE, o),
-    fs, mono, chartFont, titleFont, aspectRatio, css, resolveVars,
+    fs, mono, chartFont, titleFont, aspectRatio, css, resolveVars, dark, lower,
     mountLookSwitch, mountPanel, exportFigure, composeSVG, renderPNG, renderPDF, panels,
   };
 })();

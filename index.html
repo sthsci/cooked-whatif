@@ -4,19 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>High-Dimensional Universities</title>
-<meta name="description" content="How exposed to AI is your degree? Interactive maps of 3,304 universities in eight regions (the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East) and of the programmes at Imperial, Oxford, Cambridge and the University of London, scored by how much of their graduates' typical work AI can already do. Recreations of charts by @Ananth7e and @lesliedqbb, built with Claude as a test.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="High-Dimensional Universities">
-<meta property="og:title" content="High-Dimensional Universities">
-<meta property="og:description" content="Interactive maps of 3,304 universities in eight regions (the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East) and of the programmes at Imperial, Oxford, Cambridge and the University of London, scored by how much of their graduates' typical work AI can already do. Recreations of charts by @Ananth7e and @lesliedqbb, built with Claude as a test.">
-<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/">
-<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/home.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="High-Dimensional Universities. How exposed to AI is your degree? Interactive maps of 3,304 universities in eight regions, drawn as a map of coloured dots, one per university.">
-<meta name="twitter:card" content="summary_large_image">
-<script src="assets/figure.js"></script>
-<script src="assets/nav.js"></script>
+<meta name="description" content="How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students rated subject by subject. Built with Claude as a test.">
+<script src="assets/figure.js?v=5c9ed705"></script>
+<script src="assets/nav.js?v=fd59c94c"></script>
 <style>
 :root {
   color-scheme: light;
@@ -111,27 +101,118 @@ details.lon summary:hover { color: var(--ink); }
 section { padding: 30px 0 4px; }
 section h2 { font-size: 21px; letter-spacing: -.01em; margin: 0 0 8px; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+/* hero */
+header.hero { gap: 18px 40px; padding-top: 30px; }
+header.hero h1 .w { display: inline-block; animation: rise .7s cubic-bezier(.2, .8, .2, 1) backwards; }
+header.hero h1 .w + .w { animation-delay: .12s; }
+@keyframes rise { from { opacity: 0; transform: translateY(.5em); } }
+@media (prefers-reduced-motion: reduce) { header.hero h1 .w { animation: none; } }
+.search { display: flex; align-items: center; gap: 12px; width: 100%; max-width: 540px; margin: 22px 0 0; padding: 15px 16px; border: 2px solid var(--navy); border-radius: 13px; background: var(--card); color: var(--ink-2); font: 16.5px/1.2 var(--font); text-align: left; cursor: text; box-shadow: var(--shadow); }
+.search svg { width: 20px; height: 20px; color: var(--ink); flex: none; }
+.search kbd { margin-left: auto; font: 600 12px/1 var(--mono); padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink-3); }
+.cta a.go { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+.cta a { border-radius: 10px; padding: 10px 16px; background: var(--card); }
+.hmap .tabs { position: absolute; right: 0; top: 0; z-index: 2; }
+.hmap figcaption { min-height: 3.2em; }
+/* key figures */
+.facts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 26px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
+.facts div { padding: 14px 18px; border-left: 1px solid var(--line); }
+.facts div:first-child { border-left: 0; }
+.facts dt { font-size: 13px; color: var(--ink-2); line-height: 1.35; }
+.facts dd { margin: 0 0 2px; font: 650 28px/1.2 var(--display); font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .facts dd { font-size: 24px; white-space: nowrap; } .facts div { padding: 12px 14px; } }
+.facts { display: grid; } .facts div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+@media (max-width: 900px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .facts div { border-top: 1px solid var(--line); } .facts div:nth-child(-n+2) { border-top: 0; } .facts div:nth-child(odd) { border-left: 0; } .facts div:last-child { grid-column: 1 / -1; } }
+/* who comes first */
+.board { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
+.board .tabs { margin: 12px 12px 0; }
+.board .what { margin: 10px 18px 6px; color: var(--ink-2); font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.board ol { list-style: none; margin: 0; padding: 4px 8px 10px; display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, auto); gap: 0 20px; }
+.board li a { display: grid; grid-template-columns: 26px 38px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 8px 10px; border-radius: 10px; text-decoration: none; color: var(--ink); }
+.board li a:hover { background: var(--chip); }
+.board .r { font: 650 17px/1 var(--display); color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
+.board .n { font-weight: 620; line-height: 1.25; }
+.board .n small { display: block; font-weight: 400; font-size: 12.5px; color: var(--ink-3); }
+.board .v { font-variant-numeric: tabular-nums; font-weight: 650; }
+.board .b { grid-column: 3 / -1; height: 4px; border-radius: 2px; background: var(--grid); overflow: hidden; }
+.board .b i { display: block; height: 100%; border-radius: 2px; background: var(--c); transition: width .5s cubic-bezier(.2, .8, .2, 1); }
+.board .more { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; padding: 11px 18px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); }
+.board .more a { color: var(--link); font-weight: 600; }
+@media (max-width: 760px) { .board ol { grid-template-columns: 1fr; grid-auto-flow: row; grid-template-rows: none; } .board .tabs { display: flex; } }
+/* how the numbers are made */
+.kinds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; padding: 14px 0 6px; }
+@media (max-width: 900px) { .kinds { grid-template-columns: 1fr 1fr; } } @media (max-width: 520px) { .kinds { grid-template-columns: 1fr; } }
+.kinds div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; font-size: 13.5px; color: var(--ink-2); }
+.kinds .tag { margin-bottom: 8px; }
+.news { list-style: none; margin: 10px 0 0; padding: 0; max-width: 860px; }
+.news li { display: grid; grid-template-columns: 120px 1fr; gap: 4px 16px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.news li:first-child { border-top: 0; } .news time { color: var(--ink-3); font-variant-numeric: tabular-nums; } .news a { color: var(--link); }
+@media (max-width: 560px) { .news li { grid-template-columns: 1fr; } }
 </style>
+<!-- brand -->
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/icon-180.png">
+<link rel="manifest" href="assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="High-Dimensional Universities">
+<meta property="og:description" content="How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner.">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A dodo drawn with 3,304 coloured dots, one for each university">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="High-Dimensional Universities">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/24">
+<link rel="stylesheet" href="assets/brand.css?v=fd59c94c">
+<script src="assets/motion.js?v=fd59c94c" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"]}</script>
+<!-- /brand -->
 </head>
 <body>
 <div class="wrap">
   <nav class="top" id="nav" data-base="" data-current="home"></nav>
   <header class="hero">
     <div class="intro">
-      <h1>High-Dimensional Universities</h1>
-      <p class="lede"><b>How exposed to AI is your degree?</b> Interactive maps of <span id="leadN">3,304</span> universities in eight regions, scored by how much of their graduates' typical work AI can already do, alongside pay, research, fees and more; and of every programme at four UK universities.</p>
-      <div class="cta"><a class="go" href="world/atlas.html">Explore all universities</a><a href="#regions">Pick a region</a><a href="universities/number-one.html">Make your university #1</a></div>
-      <p class="views"><span>Atlas views</span><a href="world/atlas.html#m=pca">PCA</a><a href="world/atlas.html#m=umap">UMAP</a><a href="world/atlas.html#m=tsne&amp;c=group">t-SNE</a><a href="world/atlas.html#m=bonsai">Bonsai tree</a><a href="world/atlas.html#m=research">Research</a><a href="world/atlas.html#m=fees&amp;c=region">Fame &amp; fees</a></p>
+      <h1><span class="w">High-Dimensional</span> <span class="w">Universities</span></h1>
+      <p class="lede"><b>How exposed to AI is your degree?</b> An open analysis of <span id="leadN">3,304</span> universities in eight regions: how much of their graduates' typical work AI can already do, alongside research, pay, fees, retractions and more. No single winner: you choose what counts.</p>
+      <button type="button" class="search" data-find><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.7"/><path d="m10.7 10.7 3.8 3.8"/></svg>Find a university<kbd aria-hidden="true">/</kbd></button>
+      <div class="cta"><a class="go" href="world/atlas.html">Explore the map</a><a href="university/">Browse the table</a><a href="universities/number-one.html">Make yours #1</a></div>
     </div>
     <figure class="hmap" id="heroMap">
-      <canvas role="img" aria-label="Map of every university on the site, placed by similarity on eleven shared measures and coloured by profile group"></canvas>
+      <div class="tabs" role="tablist" aria-label="How to draw the map"><button type="button" role="tab" data-k="dodo" aria-selected="true">Dodo</button><button type="button" role="tab" data-k="map" aria-selected="false" tabindex="-1">Map</button></div>
+      <canvas role="img" aria-label="Map of every university on the site, placed by similarity on eleven shared measures, coloured by profile group and turned so that its outline is a dodo"></canvas>
       <div class="htip" hidden></div>
-      <figcaption>Each dot is one of <span id="heroN">3,304</span> universities, placed near the ones most like it on eleven shared measures (UMAP) and coloured by profile group. Hover a group, or click to open it in the atlas.</figcaption>
+      <figcaption id="heroCap"></figcaption>
       <div class="gkey" id="heroKey"></div>
     </figure>
   </header>
 
-  <div class="jump" aria-label="On this page"><a href="#regions">Regions</a><a href="#tools">Rankings &amp; research</a><a href="#programmes">UK programmes</a><a href="#about">About</a></div>
+  <dl class="facts" aria-label="Key figures">
+    <div><dt>universities, each with its own page</dt><dd data-count="3304">3,304</dd></div>
+    <div><dt>regions, from the UK to the Middle East</dt><dd data-count="8">8</dd></div>
+    <div><dt>measures shared by every university</dt><dd data-count="11">11</dd></div>
+    <div><dt>of papers checked for retractions, 2015–2024</dt><dd data-count="56.6" data-nd="1" data-after="&nbsp;million">56.6 million</dd></div>
+    <div><dt>national research organisations alongside</dt><dd data-count="107">107</dd></div>
+  </dl>
+
+  <section class="group" id="first">
+    <div class="ghead"><h2>Who comes first?</h2><p>It depends on what you count. The first two lists are measured; the others are an AI's opinion.</p></div>
+    <div class="board" id="board">
+      <div class="tabs" role="tablist" aria-label="Measure">
+        <button type="button" role="tab" data-k="research" aria-selected="true">Research volume</button><button type="button" role="tab" data-k="impact" aria-selected="false" tabindex="-1">Highly cited papers</button><button type="button" role="tab" data-k="cs" aria-selected="false" tabindex="-1">CS students</button><button type="button" role="tab" data-k="eee" aria-selected="false" tabindex="-1">EEE students</button>
+      </div>
+      <p class="what" id="boardWhat"></p>
+      <ol id="boardList"></ol>
+      <div class="more"><span>Japan, Switzerland, Norway, Russia, Latin America and Africa outside Egypt are not in the regional editions yet.</span><a id="boardMore" href="university/">See all 3,304 →</a></div>
+    </div>
+  </section>
 
   <section class="group" id="regions">
     <div class="ghead"><h2>Eight regions</h2><p>Each university as the sum of its graduates' fields of study, with fame, research and about 20 more measures: PCA, UMAP, a Bonsai tree and the world rankings.</p></div>
@@ -298,6 +379,23 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     </div>
   </section>
 
+  <section class="group" id="numbers">
+    <div class="ghead"><h2>How the numbers are made</h2><p>Every figure carries one of four tags, so a count is never mistaken for an opinion.</p></div>
+    <div class="kinds" id="kinds"></div>
+    <p style="margin:6px 0 0;font-size:14px"><a href="methods/" style="color:var(--link);font-weight:600">Methods, sources and DOIs →</a></p>
+  </section>
+
+  <section class="group" id="news">
+    <div class="ghead"><h2>What's new</h2></div>
+    <ul class="news">
+      <li><time datetime="2026-12-23">23 December 2026</time><span>A new look, search, and <a href="university/">a page for each university</a>.</span></li>
+      <li><time datetime="2026-12-23">23 December 2026</time><span>The <a href="retractions/">retraction index</a>; retractions are now the eleventh measure of <a href="world/atlas.html#m=umap&amp;c=retract">the map of all universities</a>.</span></li>
+      <li><time datetime="2026-12-23">23 December 2026</time><span><a href="students/eee/">Electrical and electronic engineering</a> joins <a href="students/cs/">computer science</a>, both with 285 universities.</span></li>
+      <li><time datetime="2026-12-18">18 December 2026</time><span>Profile groups in two ways: k-means and a mixture model.</span></li>
+      <li><time datetime="2026-12-17">17 December 2026</time><span>Tuition for every university, and <a href="world/atlas.html#m=fees&amp;c=region">what each charges against how well known it is</a>.</span></li>
+    </ul>
+  </section>
+
   <section class="group" id="about">
     <div class="ghead"><h2>About</h2></div>
     <div class="about">
@@ -305,28 +403,30 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <details class="data"><summary>Data sources and licences</summary><p><b>Data.</b> DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; ONS ASHE 2026; ETER, the European Tertiary Education Register (CC BY 4.0); Eurostat; IPEDS and the College Scorecard (US Department of Education); Statistics Canada (Statistics Canada Open Licence); Australia's Department of Education and TEQSA; New Zealand's Ministry of Education (Education Counts) and Tertiary Education Commission; Taiwan's Ministry of Education; South Korea's Ministry of Education and KEDI (data.go.kr); Hong Kong's University Grants Committee; Turkey's Council of Higher Education (YÖK); Malaysia's Ministry of Higher Education; Singapore's Ministry of Education (data.gov.sg); CWTS Leiden Ranking (CC0); OpenAlex (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); university course listings; Wikipedia and Wikidata. Code and data: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p></details>
     </div>
   </section>
-  <footer>This site started from the charts “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e, and was built with Claude (Opus 5.5) as a test. Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the TEC, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's UGC, YÖK, Malaysia's or Singapore's education ministries, @lesliedqbb or @Ananth7e.</footer>
+  <footer>This site started from the charts “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e, and was built with Claude (Opus 5.5 and 5.6) as a test. Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the TEC, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's UGC, YÖK, Malaysia's or Singapore's education ministries, @lesliedqbb or @Ananth7e.</footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="universities/data.js"></script>
+<script src="universities/data.js?v=fe4fc3e3"></script>
 <script>window.COOKED = null;</script>
-<script src="imperial/data.js"></script>
+<script src="imperial/data.js?v=40cb3aad"></script>
 <script>window.ED_IMP = window.COOKED; window.COOKED = null;</script>
-<script src="oxford/data.js"></script>
+<script src="oxford/data.js?v=aa021524"></script>
 <script>window.ED_OX = window.COOKED; window.COOKED = null;</script>
-<script src="cambridge/data.js"></script>
+<script src="cambridge/data.js?v=6ab0da21"></script>
 <script>window.ED_CAM = window.COOKED; window.COOKED = null;</script>
-<script src="london/data.js"></script>
+<script src="london/data.js?v=806a1f43"></script>
 <script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
-<script src="eu/preview.js"></script>
-<script src="us/preview.js"></script>
-<script src="canada/preview.js"></script>
-<script src="anz/preview.js"></script>
-<script src="world/atlas-preview.js"></script>
-<script src="east-asia/preview.js"></script>
-<script src="south-asia/preview.js"></script>
-<script src="middle-east/preview.js"></script>
-<script src="research/preview.js"></script>
+<script src="eu/preview.js?v=0e2ca653"></script>
+<script src="us/preview.js?v=c7193b31"></script>
+<script src="canada/preview.js?v=6f8867b5"></script>
+<script src="anz/preview.js?v=045e80c8"></script>
+<script src="world/atlas-preview.js?v=4575513e"></script>
+<script src="assets/brand/dodo-map.js?v=9c45d384"></script>
+<script src="assets/home.js?v=a6c93713"></script>
+<script src="east-asia/preview.js?v=a7e38b79"></script>
+<script src="south-asia/preview.js?v=2ff1a9e5"></script>
+<script src="middle-east/preview.js?v=c3bec005"></script>
+<script src="research/preview.js?v=7729918b"></script>
 <script>
 (function () {
   "use strict";
@@ -359,72 +459,141 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         .attr("font-size", 10).attr("fill", css("--ink-2")).attr("paint-order", "stroke").attr("stroke", css("--card")).attr("stroke-width", 2.5).text(d.label);
     });
   }
-  // the hero: every university on one map, coloured by profile group
-  let heroHi = null, heroW = 0;
+  // the hero: every university on one map. The map has no up or down; turned by 120 degrees, its outline is the site's dodo
+  const still = matchMedia("(prefers-reduced-motion: reduce)");
+  const H = { t: 0, want: 1, hi: null, w: 0, mx: 0, my: 0, push: 0, pushTo: 0 };  // t: 0 the usual map, 1 the dodo
   function hero() {
-    const A = window.ED_ATLAS, box = document.getElementById("heroMap");
-    if (!A || !A.groups || !box) return;
-    const cv = box.querySelector("canvas"), tip = box.querySelector(".htip"), keyBox = document.getElementById("heroKey");
-    const W = heroW = cv.clientWidth || 520, H = Math.round(W * 0.86), dpr = window.devicePixelRatio || 1;
-    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.height = H + "px";
-    const g = cv.getContext("2d"); g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const P = A.pts, pad = 6, fmt = d3.format(",");
-    const [x0, x1] = d3.extent(P, p => p[0]), [y0, y1] = d3.extent(P, p => p[1]);
-    const k = Math.min((W - 2 * pad) / (x1 - x0), (H - 2 * pad) / (y1 - y0)), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-    const X = P.map(p => W / 2 + (p[0] - cx) * k), Y = P.map(p => H / 2 - (p[1] - cy) * k);
-    const col = A.groups.map((_, i) => css("--g" + i)), halo = css("--bg"), ink = css("--ink");
+    const A = window.ED_ATLAS, D = window.DODO, box = document.getElementById("heroMap");
+    if (!A || !D || !box) return;
+    const cv = box.querySelector("canvas"), tip = box.querySelector(".htip"), keyBox = document.getElementById("heroKey"), cap = document.getElementById("heroCap");
+    const W = H.w = cv.clientWidth || 520, Ht = Math.round(W * 0.88), dpr = window.devicePixelRatio || 1, n = A.pts.length;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(Ht * dpr); cv.style.height = Ht + "px";
+    const g = cv.getContext("2d"), fmt = d3.format(",");
+    const k = Math.min(W / 119, Ht / 104), CX = 44.64, CY = 43.3;            // the drawing's box is 119 x 104; the map turns about its own middle
+    const col = A.groups.map((_, i) => css("--g" + i)), halo = css("--bg"), ink = css("--ink"), part = {};
+    ["body", "face", "bill", "hook", "toes", "tail", "wing", "white", "line"].forEach(q => { part[q] = css("--dodo-" + q); });
+    const path = Object.fromEntries(Object.entries(D.parts).map(([q, d]) => [q, new Path2D(d)]));
     const short = A.groups.map(gr => gr.name.replace(/ (universities|colleges)$/, "").replace(" and ", " & "));
-    const r = W < 480 ? 2 : 2.7, font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
-    const order = d3.range(P.length).sort((a, b) => A.groups[P[b][3]].n - A.groups[P[a][3]].n);  // big groups first
-    // where each group's name goes: the member nearest the group's median position
-    const anchor = A.groups.map((_, gi) => {
-      const ids = order.filter(i => P[i][3] === gi), mx = d3.median(ids, i => X[i]), my = d3.median(ids, i => Y[i]);
-      return ids[d3.minIndex(ids, i => (X[i] - mx) ** 2 + (Y[i] - my) ** 2)];
-    });
-    function paint(hi) {
-      g.clearRect(0, 0, W, H);
-      const dot = i => { g.fillStyle = col[P[i][3]]; g.beginPath(); g.arc(X[i], Y[i], r, 0, 2 * Math.PI); g.fill(); };
-      g.globalAlpha = hi == null ? 0.78 : 0.12;
-      order.forEach(i => { if (hi == null || P[i][3] !== hi) dot(i); });
-      if (hi != null) { g.globalAlpha = 0.95; order.forEach(i => { if (P[i][3] === hi) dot(i); }); }
-      g.globalAlpha = 1; g.font = font; g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
+    const G = [...D.g].map(Number), r = W < 480 ? 1.9 : 2.5, font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
+    const order = d3.range(n).sort((a, b) => A.groups[G[b]].n - A.groups[G[a]].n);  // big groups first
+    const X = new Float64Array(n), Y = new Float64Array(n), M = [1, 0, 0, 1, 0, 0];  // M: the drawing's own coordinates to the canvas, turned like the dots
+    let del = null, anchor = null, frame = 0, last = 0;
+    const ease = u => u * u * (3 - 2 * u);
+    function place() {  // where every dot is at this moment of the turn
+      const e = ease(H.t), a = -(1 - e) * 2 * Math.PI / 3, c = Math.cos(a), s = Math.sin(a), z = k * (1.1 - .1 * e);
+      const ox = W / 2 + e * (CX - 46.5) * k, oy = Ht / 2 + e * (CY - 49) * k;
+      for (let i = 0; i < n; i++) { const x = D.xy[2 * i] - CX, y = D.xy[2 * i + 1] - CY; X[i] = ox + (x * c + y * s) * z; Y[i] = oy + (-x * s + y * c) * z; }
+      const [p, q] = [c * z, s * z]; M[0] = p; M[1] = -q; M[2] = q; M[3] = p; M[4] = ox - CX * p - CY * q; M[5] = oy + CX * q - CY * p;
+      del = null;
+    }
+    function settle() {
+      del = d3.Delaunay.from(order, i => X[i], i => Y[i]);
+      // each group's name sits on the member nearest the middle of its group
+      anchor = A.groups.map((_, gi) => { const ids = order.filter(i => G[i] === gi), mx = d3.median(ids, i => X[i]), my = d3.median(ids, i => Y[i]); return ids[d3.minIndex(ids, i => (X[i] - mx) ** 2 + (Y[i] - my) ** 2)]; });
+    }
+    const PI2 = 2 * Math.PI, R = 46;
+    function paint() {
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, Ht);
+      const a = Math.max(0, (H.t - .55) / .45), hi = H.hi;
+      const bird = () => g.setTransform(...M.map(v => v * dpr)), flat = () => g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (a > 0) {
+        bird(); g.globalAlpha = a * .13; g.fillStyle = part.body; g.fill(path.body);
+        g.globalAlpha = a * (hi == null ? .9 : .35); g.fillStyle = part.tail; g.fill(path.tail);
+        g.strokeStyle = part.toes; g.lineWidth = 4.4; g.lineCap = "round"; g.stroke(path.toes); flat();
+      }
+      const dot = i => {
+        let x = X[i], y = Y[i];
+        if (H.push > 0) { const dx = x - H.mx, dy = y - H.my, d = Math.hypot(dx, dy); if (d < R && d > .01) { const m = H.push * 15 * (1 - d / R) ** 2 / d; x += dx * m; y += dy * m; } }
+        g.fillStyle = col[G[i]]; g.beginPath(); g.arc(x, y, r, 0, PI2); g.fill();
+      };
+      g.globalAlpha = hi == null ? .8 : .12;
+      order.forEach(i => { if (hi == null || G[i] !== hi) dot(i); });
+      if (hi != null) { g.globalAlpha = .95; order.forEach(i => { if (G[i] === hi) dot(i); }); }
+      if (a > 0) {
+        bird(); const f = hi == null ? 1 : .3;
+        g.globalAlpha = a * .45 * f; g.fillStyle = part.face; g.fill(path.face); g.fillStyle = part.wing; g.fill(path.wing);
+        g.globalAlpha = a * f; g.fillStyle = part.bill; g.fill(path.bill); g.fillStyle = part.hook; g.fill(path.hook);
+        g.strokeStyle = part.line; g.lineWidth = 1.4; g.stroke(path.mouth);
+        g.fillStyle = part.white; g.beginPath(); g.arc(D.eye[0], D.eye[1], 4.4, 0, PI2); g.fill();
+        // the eye follows the pointer a little
+        const px = H.push > 0 ? (H.mx - W / 2) / W * 3 : .7, py = H.push > 0 ? (H.my - Ht / 2) / Ht * 2.4 : 0;
+        g.fillStyle = part.line; g.beginPath(); g.arc(D.eye[0] + px, D.eye[1] + py, 2.4, 0, PI2); g.fill(); flat();
+      }
+      g.globalAlpha = 1;
+      if (!anchor || (H.t > 0 && H.t < 1) || (H.t === 1 && hi == null)) return;  // no names over the dodo's face until a group is picked
+      g.font = font; g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
       const placed = [];
       A.groups.forEach((_, gi) => {
         if (hi != null && gi !== hi) return;
-        const t = short[gi], w = g.measureText(t).width + 6, x = Math.max(pad + w / 2, Math.min(W - pad - w / 2, X[anchor[gi]]));
-        const y = [0, 15, -15, 30, -30].map(d => Y[anchor[gi]] + d).find(y => y > 8 && y < H - 8 && !placed.some(b => Math.abs(b.x - x) < (b.w + w) / 2 && Math.abs(b.y - y) < 14));
+        const t = short[gi], w = g.measureText(t).width + 6, x = Math.max(6 + w / 2, Math.min(W - 6 - w / 2, X[anchor[gi]]));
+        const y = [0, 15, -15, 30, -30].map(d => Y[anchor[gi]] + d).find(y => y > 8 && y < Ht - 8 && !placed.some(b => Math.abs(b.x - x) < (b.w + w) / 2 && Math.abs(b.y - y) < 14));
         if (y === undefined) return;
         placed.push({ x, y, w });
         g.lineWidth = 3.5; g.strokeStyle = halo; g.strokeText(t, x, y); g.fillStyle = ink; g.fillText(t, x, y);
       });
     }
-    const keyLinks = () => keyBox.querySelectorAll("a");
-    const focusGroup = hi => { if (hi === heroHi) return; heroHi = hi; paint(hi); keyLinks().forEach(a => a.classList.toggle("on", +a.dataset.g === hi)); };
+    function step(now) {
+      frame = 0; const dt = Math.min(50, now - last); last = now;
+      let more = false;
+      if (H.t !== H.want) { H.t = H.want > H.t ? Math.min(1, H.t + dt / 1500) : Math.max(0, H.t - dt / 1500); place(); if (H.t === H.want) settle(); else more = true; }
+      if (H.push !== H.pushTo) { H.push = H.pushTo > H.push ? Math.min(1, H.push + dt / 150) : Math.max(0, H.push - dt / 250); if (H.push !== H.pushTo) more = true; }
+      paint(); if (more) kick();
+    }
+    const kick = () => { if (!frame) { last = last || performance.now(); frame = requestAnimationFrame(step); } };
+    const CAP = [`Each dot is one of ${fmt(n)} universities, placed near the ones most like it on eleven shared measures (UMAP) and coloured by profile group. Hover a group, or click to open it in the atlas.`,
+      `The same map, turned by 120 degrees. A map like this has no up or down, and this one turns out to be a dodo: medical universities make the leg, STEM-leaning ones the head. <a href="methods/#logo" style="color:var(--link)">Why a dodo?</a>`];
+    H.go = want => { H.want = want; cap.innerHTML = CAP[want]; tip.hidden = true; H.hi = null; if (still.matches) { H.t = want; place(); settle(); paint(); } else { last = performance.now(); kick(); } };
+    const links = () => keyBox.querySelectorAll("a");
+    const focusGroup = hi => { if (hi === H.hi) return; H.hi = hi; if (still.matches) paint(); else kick(); links().forEach(a => a.classList.toggle("on", +a.dataset.g === hi)); };
     keyBox.innerHTML = A.groups.map((gr, i) => `<a href="world/atlas.html#c=group&amp;g=${i}" data-g="${i}" title="${gr.desc}"><i style="background:${col[i]}"></i>${short[i]} <span>${fmt(gr.n)}</span></a>`).join("");
-    keyLinks().forEach(a => {
+    links().forEach(a => {
       a.addEventListener("mouseenter", () => focusGroup(+a.dataset.g)); a.addEventListener("focus", () => focusGroup(+a.dataset.g));
       a.addEventListener("mouseleave", () => focusGroup(null)); a.addEventListener("blur", () => focusGroup(null));
     });
-    const del = d3.Delaunay.from(order, i => X[i], i => Y[i]);
-    cv.onmousemove = ev => {
+    cv.onpointermove = ev => {
+      if (!del) return;
       const b = cv.getBoundingClientRect(), mx = ev.clientX - b.left, my = ev.clientY - b.top, i = order[del.find(mx, my)];
-      const hi = (X[i] - mx) ** 2 + (Y[i] - my) ** 2 < 14 * 14 ? P[i][3] : null;
+      if (ev.pointerType === "mouse" && !still.matches) { H.mx = mx; H.my = my; H.pushTo = 1; last = performance.now(); kick(); }
+      const hi = (X[i] - mx) ** 2 + (Y[i] - my) ** 2 < 14 * 14 ? G[i] : null;
       focusGroup(hi); cv.style.cursor = hi == null ? "default" : "pointer";
       if (hi == null) { tip.hidden = true; return; }
       const gr = A.groups[hi];
       tip.innerHTML = `<b>${gr.name}</b><br>${fmt(gr.n)} universities: ${gr.desc}<br><span>Click to see them in the atlas</span>`;
       tip.hidden = false;
-      const tw = tip.offsetWidth, th = tip.offsetHeight;
-      tip.style.left = Math.max(0, Math.min(W - tw, mx + 14 + tw > W ? mx - tw - 14 : mx + 14)) + "px";
-      tip.style.top = Math.max(0, Math.min(H - th, my - th - 10 < 0 ? my + 16 : my - th - 10)) + "px";
+      const tw = tip.offsetWidth, th = tip.offsetHeight, top = cv.offsetTop;
+      tip.style.left = Math.max(0, Math.min(W - tw, mx + 18 + tw > W ? mx - tw - 18 : mx + 18)) + "px";
+      tip.style.top = top + Math.max(0, Math.min(Ht - th, my - th - 14 < 0 ? my + 20 : my - th - 14)) + "px";
     };
-    cv.onmouseleave = () => { focusGroup(null); tip.hidden = true; };
-    cv.onclick = () => { location.href = heroHi == null ? "world/atlas.html#c=group" : `world/atlas.html#c=group&g=${heroHi}`; };
-    document.getElementById("heroN").textContent = fmt(A.n);
+    cv.onpointerleave = () => { focusGroup(null); tip.hidden = true; H.pushTo = 0; last = performance.now(); if (!still.matches) kick(); };
+    cv.onclick = () => { location.href = H.hi == null ? "world/atlas.html#c=group" : `world/atlas.html#c=group&g=${H.hi}`; };
     const ln = document.getElementById("leadN"); if (ln) ln.textContent = fmt(A.n);
-    heroHi = undefined; focusGroup(null);
+    cap.innerHTML = CAP[H.want];
+    if (still.matches) H.t = H.want;
+    place(); settle(); paint();
+    if (H.t !== H.want) setTimeout(() => { last = performance.now(); kick(); }, 700);
   }
-  window.addEventListener("resize", () => { const c = document.querySelector("#heroMap canvas"); if (c && c.clientWidth !== heroW) hero(); });
+  window.addEventListener("resize", () => { const c = document.querySelector("#heroMap canvas"); if (c && c.clientWidth !== H.w) hero(); });
+
+  // who comes first: the first ten on four measures
+  function board() {
+    const S = window.SiteNav, L = window.HOME, fmt = d3.format(","), list = document.getElementById("boardList"), what = document.getElementById("boardWhat"), more = document.getElementById("boardMore");
+    const T = {
+      research: ["measured", "Papers from 2021–2024, as the Leiden Ranking counts them.", v => fmt(v), "university/#sort=research", 0],
+      impact: ["measured", "Share of a university's papers among the 10% most cited in the world in their field; at least 1,000 papers.", v => v.toFixed(1) + "%", "university/#sort=impact", 0],
+      cs: ["rated", "Technical brilliance of computer science students, out of 100: Claude's impression, not a measurement.", v => v.toFixed(0), "students/cs/", 60],
+      eee: ["rated", "Technical brilliance of electrical and electronic engineering students, out of 100: Claude's impression, not a measurement.", v => v.toFixed(0), "students/eee/", 60],
+    };
+    const show = key => {
+      const [kind, text, f, all, from] = T[key], rows = L[key], top = rows[0][5];
+      what.innerHTML = `${S.kindTag(kind)}<span>${text}</span>`;
+      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, #5a6579)"><span class="r">${i + 1}</span>${S.badge({ name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
+      setTimeout(() => list.querySelectorAll("[data-w]").forEach(b => { b.style.width = b.dataset.w + "%"; }), 30);
+      more.href = all; more.textContent = /^students/.test(all) ? "See all 285 →" : "See all 3,304 →";
+    };
+    window.Motion.tabs(document.querySelector("#board .tabs"), show); show("research");
+    document.getElementById("kinds").innerHTML = Object.keys(S.KINDS).map(k => `<div>${S.kindTag(k)}<br>${S.KINDS[k][1]}</div>`).join("");
+    window.Motion.tabs(document.querySelector("#heroMap .tabs"), k => H.go(k === "dodo" ? 1 : 0));
+  }
 
   function draw() {
     hero();
@@ -486,7 +655,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const unis = ED_RES.unis.filter(d => d[0] >= 2), orgs = ED_RES.orgs, all = [...unis, ...orgs];
       const xs = d3.scaleLinear().domain([2, d3.max(all, d => d[0]) + 0.08]).range([m.l, W - m.r]);
       const ys = d3.scaleLinear().domain([0, d3.max(all, d => d[1]) * 1.04]).range([H - m.b, m.t]);
-      const rcol = { uk: "--ug", eu: "--pgt", us: "--pgr", ca: "--r-ca", anz: "--r-anz", ea: "--r-ea", sa: "--r-sa", me: "--r-me", other: "--f-com" };
+      const rcol = { uk: "--uk", eu: "--eu", us: "--us", ca: "--ca", anz: "--anz", ea: "--ea", sa: "--sa", me: "--me", other: "--f-com" };
       svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", css("--ink-3")).text("more papers (log scale) →");
       svg.append("text").attr("x", m.l + 2).attr("y", m.t - 3).attr("font-size", 10.5).attr("fill", css("--ink-3")).text("↑ share in the world's 10% most cited");
       unis.forEach(d => svg.append("circle").attr("cx", xs(d[0])).attr("cy", ys(d[1])).attr("r", 1.6).attr("fill", css("--ink-3")).attr("fill-opacity", 0.4));
@@ -518,6 +687,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
   draw();
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+  if (document.readyState === "complete" || window.Motion) board(); else document.addEventListener("DOMContentLoaded", board);
 })();
 </script>
 </body>

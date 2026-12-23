@@ -3,163 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Visitors · High-Dimensional Universities</title>
-<meta name="description" content="How many people visit this site, counted without cookies.">
-<meta name="robots" content="noindex">
-<script src="../assets/nav.js"></script>
+<title>Visitors: how many people open these pages</title>
+<meta name="description" content="Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.">
+<script src="../assets/nav.js?v=fd59c94c"></script>
+<link rel="stylesheet" href="../students/students.css?v=04ecf7b7">
 <style>
-:root {
-  color-scheme: light;
-  --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
-  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --ug: #2a78d6; --pgt: #eb6834; --mres: #b8327a; --pgr: #1baf7a; --f-com: #6b6a64; --r-ca: #c8364b; --r-anz: #7c5cc4; --r-ea: #c99212; --r-sa: #1295a5; --r-me: #b8327a; --f-bus: #eda100; --f-med: #e87ba4; --fam6: #008300;
-  --g0: #2a78d6; --g1: #eb6834; --g2: #1baf7a; --g3: #d55181; --g4: #c99212; --g5: #7c5cc4; --g6: #5e8f2a;
-  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
-}
-@media (prefers-color-scheme: dark) {
-  :root:where(:not([data-theme="light"])) {
-    color-scheme: dark;
-    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531; --r-sa: #2bb0bf; --r-me: #cf5296; --f-bus: #c98500; --f-med: #d55181; --fam6: #0ca30c;
-    --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
-  }
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-  --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531; --r-sa: #2bb0bf; --r-me: #cf5296; --f-bus: #c98500; --f-med: #d55181; --fam6: #0ca30c;
-  --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
-}
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
-a { color: inherit; }
-.wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
-@media (max-width: 640px) { .wrap { padding: 0 16px; } }
-nav.top { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; padding: 14px 0 0; }
-nav.top a { text-decoration: none; color: var(--ink-2); }
-nav.top a[aria-current] { color: var(--ink); font-weight: 650; border-bottom: 2px solid var(--ink); }
-header { padding: 30px 0 6px; }
-h1 { font-size: clamp(28px, 4.5vw, 42px); line-height: 1.05; letter-spacing: -.025em; margin: 0; font-weight: 780; }
-.lede { font-size: 17px; color: var(--ink-2); margin: 10px 0 0; max-width: 680px; }
-.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0 0; }
-@media (max-width: 560px) { .tiles { grid-template-columns: 1fr; } }
-.tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
-.tile .k { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
-.tile .v { font-size: 34px; font-weight: 750; letter-spacing: -.02em; font-variant-numeric: tabular-nums; line-height: 1.15; margin-top: 4px; }
-section { padding: 28px 0 0; }
-section h2 { font-size: 20px; letter-spacing: -.01em; margin: 0 0 4px; }
-.sub { color: var(--ink-3); font-size: 13.5px; margin: 0 0 10px; }
-#daily { width: 100%; height: auto; display: block; }
-#daily text { font-family: var(--font); }
-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); font-weight: 600; padding: 0 8px 6px 0; border-bottom: 1px solid var(--line); }
-td { padding: 7px 8px 7px 0; border-bottom: 1px solid var(--grid); vertical-align: middle; }
-td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; width: 1%; }
-td.bar { width: 40%; }
-td.bar i { display: block; height: 8px; border-radius: 4px; background: var(--accent); min-width: 2px; }
-td a { text-decoration: none; }
-td a:hover { text-decoration: underline; }
-.note { color: var(--ink-2); font-size: 13.5px; max-width: 720px; }
-.note p { margin: 0 0 10px; }
-.wait { background: var(--chip); border-radius: 12px; padding: 16px 18px; margin-top: 24px; color: var(--ink-2); }
-footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 36px; }
+.nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 22px 0 0; }
+.nums div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+.nums b { display: block; font: 650 34px/1.15 var(--display); font-variant-numeric: tabular-nums; }
+.nums div > span { font-size: 13px; color: var(--ink-2); }
+@media (max-width: 760px) { .nums { grid-template-columns: 1fr 1fr; } }
+.days { position: relative; }
+.days svg { display: block; width: 100%; height: 240px; overflow: visible; }
+.days rect.hit { fill: transparent; } .days rect.hit:hover + rect, .days g:focus-visible rect.b { filter: brightness(1.15); }
+.days g:focus { outline: none; }
+table.v { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.v th { text-align: left; font-size: 12.5px; font-weight: 600; color: var(--ink-2); padding: 4px 8px 8px 0; border-bottom: 1px solid var(--line); }
+table.v td { padding: 8px 8px 8px 0; border-bottom: 1px solid var(--grid); }
+table.v tr:last-child td { border-bottom: 0; }
+table.v td.n { text-align: right; font-variant-numeric: tabular-nums; width: 1%; white-space: nowrap; font-weight: 650; }
+table.v td.b { width: 45%; } table.v td.b i { display: block; height: 10px; border-radius: 0 4px 4px 0; background: var(--link); min-width: 2px; }
+table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) { table.v td.b { width: 30%; } }
+.how p { max-width: 78ch; color: var(--ink-2); } .how a { color: var(--link); }
 </style>
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/visitors/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="Visitors: how many people open these pages">
+<meta property="og:description" content="Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/visitors/">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/visitors.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A dodo drawn with 3,304 coloured dots, one for each university">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Visitors: how many people open these pages">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/24">
+<link rel="stylesheet" href="../assets/brand.css?v=fd59c94c">
+<script src="../assets/motion.js?v=fd59c94c" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Visitors: how many people open these pages","description":"Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.","url":"https://sthsci.github.io/cooked-whatif/visitors/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":[]}</script>
+<!-- /brand -->
 </head>
 <body>
 <div class="wrap">
   <nav class="top" id="nav" data-base="../" data-current="visitors"></nav>
   <header>
-    <h1>Visitors</h1>
-    <p class="lede">How many people open the pages of this site, counted without cookies by GoatCounter.</p>
+    <div class="kicker">Visitors</div>
+    <h1>How many people come here</h1>
+    <p class="lede">Visits to the site per day, and which pages they open.</p>
   </header>
-  <div id="wait" class="wait" hidden>Visit counting has not been switched on yet, so there is nothing to show here.</div>
-  <div id="stats">
-    <div class="tiles">
-      <div class="tile"><div class="k">All time</div><div class="v" id="tAll">…</div></div>
-      <div class="tile"><div class="k">Last 30 days</div><div class="v" id="tMonth">…</div></div>
-      <div class="tile"><div class="k">Last 7 days</div><div class="v" id="tWeek">…</div></div>
-    </div>
+  <main>
+    <div class="nums"><div><b id="nToday">…</b><span>visits today</span></div><div><b id="nWeek">…</b><span>visits in the last 7 days</span></div><div><b id="nAll">…</b><span id="lAll">visits in all</span></div><div><b id="nViews">…</b><span>pages opened in all</span></div></div>
     <section>
       <h2>Visits per day</h2>
-      <p class="sub">The last 30 days, all pages together (days in UTC).</p>
-      <svg id="daily" viewBox="0 0 900 220" role="img" aria-label="Bar chart of visits per day over the last 30 days"></svg>
+      <p class="sub" id="dSub"></p>
+      <div class="panel days" id="days"></div>
     </section>
     <section>
-      <h2>By page</h2>
-      <p class="sub">All visits since counting began. Views inside a page (an atlas method, a London member) count as one page.</p>
-      <table><thead><tr><th>Page</th><th></th><th style="text-align:right">Visits</th></tr></thead><tbody id="pages"></tbody></table>
+      <h2>Pages</h2>
+      <p class="sub" id="pSub">Asking the counter…</p>
+      <div class="panel"><table class="v"><thead><tr><th>Page</th><th aria-hidden="true"></th><th style="text-align:right">Views</th></tr></thead><tbody id="pages"></tbody></table></div>
     </section>
-  </div>
-  <section class="note">
-    <h2>How visits are counted</h2>
-    <p>Each page loads <a href="https://www.goatcounter.com">GoatCounter</a>'s counting script on the live site. A visit is the first time someone opens a page: reloading it, or leaving and coming back within about eight hours, does not count again. No cookies are set, and GoatCounter keeps the IP address and browser string only in memory to recognise a repeat visit, never on disk (<a href="https://www.goatcounter.com/help/sessions">how it works</a>).</p>
-    <p>The numbers here are GoatCounter's public counts, which it refreshes up to every four hours, so the latest visits can take a while to appear. People who block scripts or trackers are not counted, so the true numbers are somewhat higher.</p>
-  </section>
-  <footer>This site started from the charts “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e, and was built with Claude (Opus 5.5) as a test. Visit counts by GoatCounter.</footer>
+    <section class="how">
+      <h2>How visits are counted</h2>
+      <p>The first page you open in a browser tab on a day adds one to that day's visits, and each page you open adds one to its own total. Opening the same page again in that tab does not count. Days follow Greenwich time.</p>
+      <p>Only totals are kept, at <a href="https://v2.jasoncameron.dev/abacus/">Abacus</a>, a free public counter. No cookies are set, and neither your name nor anything that would recognise you later is stored. Like any website, the counter sees your IP address when your browser calls it.</p>
+      <p>Read the numbers as a rough guide. People who block scripts are missing, some robots are included, and nothing stops a person from adding to a public counter on purpose.</p>
+    </section>
+  </main>
+  <footer><b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Counts by Abacus.</footer>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
 (function () {
   "use strict";
-  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-  const nf = d3.format(",");
-  const ROOT = "/cooked-whatif/";  // the site's path on GitHub Pages, as GoatCounter records it
-  const day = d => d.toISOString().slice(0, 10);
+  const $ = id => document.getElementById(id), nf = v => v.toLocaleString("en-GB"), iso = d => d.toISOString().slice(0, 10);
+  const sum = a => a.reduce((x, y) => x + (y || 0), 0);
+  let N;
 
-  // a few requests at a time, to be gentle with GoatCounter's free service
-  function queue(n) {
-    let active = 0; const waiting = [];
-    const next = () => { if (active >= n || !waiting.length) return; active++; const [job, ok, no] = waiting.shift(); job().then(ok, no).finally(() => { active--; next(); }); };
-    return job => new Promise((ok, no) => { waiting.push([job, ok, no]); next(); });
+  // The counter allows each visitor 30 requests in 10 seconds and the page's shell uses up to five, so eight go out at once
+  // and the rest follow 0.9 seconds apart. Answers are kept for ten minutes in this tab, so a reload asks again only for what is missing.
+  const KEEP = 600e3; let sent = 0, next = 0;
+  function count(key) {
+    const memo = `n-${key}`; try { const m = JSON.parse(sessionStorage.getItem(memo)); if (m && Date.now() - m[0] < KEEP) return Promise.resolve(m[1]); } catch (e) { /* no storage */ }
+    const ask = again => new Promise(r => { const now = performance.now(); next = sent++ < 8 ? now : Math.max(next + 900, now); setTimeout(r, next - now); })
+      .then(() => fetch(`${N.ABACUS}get/${N.SPACE}/${key}`, { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store" }))
+      .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : r.status === 429 && again ? new Promise(ok => { next = performance.now() + 10e3; ok(null); }).then(() => ask(false)) : Promise.reject(r.status));
+    return ask(true).then(d => { const v = typeof d === "number" ? d : Math.max(0, Number(d.value) || 0); try { sessionStorage.setItem(memo, JSON.stringify([Date.now(), v])); } catch (e) { /* no storage */ } return v; });
+  }
+  const put = (id, p) => p.then(v => { $(id).textContent = nf(v); if (window.Motion) window.Motion.digits($(id), v); }, () => { $(id).textContent = "–"; });
+
+  // ---- visits per day
+  const T = new Date(), dates = [];
+  const label = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  const got = {};
+  function chart() {
+    const box = $("days"), W = Math.max(280, box.clientWidth - 36), H = 240, L = 34, B = 24, Tp = 22, n = dates.length, top = Math.max(4, ...dates.map(d => got[d] || 0));
+    const step = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find(s => top / s <= 4) || 10000, max = Math.ceil(top / step) * step;
+    const slot = (W - L) / Math.max(n, 14), w = Math.min(34, slot - 2), x = i => L + slot * i + (slot - w) / 2, y = v => Tp + (H - B - Tp) * (1 - v / max);
+    let s = ""; for (let v = 0; v <= max; v += step) s += `<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(${v ? "--grid" : "--line"})"/><text class="ax" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
+    const peak = dates.reduce((a, d) => (got[d] || 0) > (got[a] || 0) ? d : a, dates[0]), every = Math.ceil(64 / slot);
+    dates.forEach((d, i) => {
+      const v = got[d], h = v ? Math.max(2, H - B - y(v)) : 0, r = Math.min(4, h, w / 2), yy = H - B - h;
+      s += `<g tabindex="0" role="img" aria-label="${label(d)}: ${v === undefined ? "loading" : v === null ? "no answer" : `${v} ${v === 1 ? "visit" : "visits"}`}" data-d="${d}"><rect class="hit" x="${L + slot * i}" y="${Tp}" width="${slot}" height="${H - B - Tp}"/>${h ? `<path class="b" d="M${x(i)} ${H - B}V${yy + r}q0 ${-r} ${r} ${-r}h${w - 2 * r}q${r} 0 ${r} ${r}V${H - B}Z" fill="var(--link)"/>` : ""}` +
+        (v && (d === peak || i === n - 1) ? `<text x="${x(i) + w / 2}" y="${yy - 6}" text-anchor="middle" style="font-weight:650;fill:var(--ink)">${nf(v)}</text>` : "") +
+        ((n - 1 - i) % every === 0 ? `<text class="ax" x="${x(i) + w / 2}" y="${H - 6}" text-anchor="middle">${i === n - 1 ? "today" : label(d)}</text>` : "") + `</g>`;
+    });
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Bar chart of visits per day">${s}</svg><div class="tip" hidden></div>`;
+    const tip = box.querySelector(".tip"), show = g => { const d = g.dataset.d, v = got[d], i = dates.indexOf(d); tip.innerHTML = `<b>${v == null ? "–" : nf(v)}</b> ${v === 1 ? "visit" : "visits"}<br><span class="m">${label(d)}</span>`; tip.hidden = false; tip.style.left = Math.max(4, Math.min(box.clientWidth - tip.offsetWidth - 4, 18 + x(i) + w / 2 - tip.offsetWidth / 2)) + "px"; tip.style.top = Math.max(2, 16 + y(v || 0) - tip.offsetHeight - 10) + "px"; };
+    box.querySelectorAll("g[data-d]").forEach(g => { g.addEventListener("pointerenter", () => show(g)); g.addEventListener("focus", () => show(g)); g.addEventListener("pointerleave", () => { tip.hidden = true; }); g.addEventListener("blur", () => { tip.hidden = true; }); });
   }
 
-  function load(code) {
-    const run = queue(4);
-    // one count: a page path (or TOTAL for the whole site), optionally between two dates; a path never visited is a 404
-    const count = (path, q = {}) => run(() => fetch(`https://${code}.goatcounter.com/counter/${encodeURIComponent(path)}.json?${new URLSearchParams(q)}`)
-      .then(r => r.ok ? r.json() : r.status === 404 ? { count: "0" } : Promise.reject(new Error(r.status)))
-      .then(j => +String(j.count).replace(/\D/g, "") || 0));
-    const show = (id, p) => p.then(v => { document.getElementById(id).textContent = nf(v); }, () => { document.getElementById(id).textContent = "–"; });
-    show("tAll", count("TOTAL"));
-    show("tMonth", count("TOTAL", { start: "month" }));
-    show("tWeek", count("TOTAL", { start: "week" }));
-
-    const today = new Date(), days = d3.range(29, -1, -1).map(k => new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() - k)));
-    Promise.all(days.map(d => count("TOTAL", { start: day(d), end: day(d) }).catch(() => null))).then(v => daily(days, v));
-
-    const pages = SiteNav.PAGES.map(([key, href, label]) => ({ key, href, label, path: ROOT + href }));
-    Promise.all(pages.map(p => count(p.path).catch(() => null))).then(v => byPage(pages.map((p, i) => ({ ...p, n: v[i] }))));
+  // ---- views per page
+  function pages() {
+    const P = N.PAGES.map(([key, href, name]) => ({ key, href, name: key === "imperial" || key === "oxford" || key === "cambridge" ? `${name} programmes` : name, n: undefined }));
+    let done = 0;
+    const draw = () => {
+      const top = Math.max(1, ...P.map(p => p.n || 0)), rows = P.filter(p => p.n).sort((a, b) => b.n - a.n), none = P.filter(p => p.n === 0), lost = P.filter(p => p.n === null);
+      $("pages").innerHTML = rows.map(p => `<tr><td><a href="${N.at(p.href)}">${N.esc(p.name)}</a></td><td class="b"><i style="width:${100 * p.n / top}%"></i></td><td class="n">${nf(p.n)}</td></tr>`).join("") +
+        (none.length ? `<tr><td colspan="3" style="color:var(--ink-2)">Not opened yet: ${none.map(p => `<a href="${N.at(p.href)}" style="color:inherit">${N.esc(p.name)}</a>`).join(", ")}</td></tr>` : "") +
+        (lost.length ? `<tr><td colspan="3" style="color:var(--ink-2)">No answer from the counter: ${lost.map(p => N.esc(p.name)).join(", ")}</td></tr>` : "");
+      $("pSub").textContent = done < P.length ? `Asking the counter, one page at a time: ${done} of ${P.length}.` : "A view inside a page, such as another map or another university, belongs to that page.";
+    };
+    draw();
+    return Promise.all(P.map(p => count(N.KEYS.page(p.key)).then(v => { p.n = v; }, () => { p.n = null; }).then(() => { done++; draw(); }))).then(() => sum(P.map(p => p.n)));
   }
 
-  function daily(days, v) {
-    const svg = d3.select("#daily"); svg.selectAll("*").remove();
-    const W = 900, H = 220, m = { l: 40, r: 8, t: 10, b: 26 };
-    const x = d3.scaleBand().domain(days.map(day)).range([m.l, W - m.r]).padding(0.18);
-    const y = d3.scaleLinear().domain([0, Math.max(1, d3.max(v, d => d || 0))]).nice().range([H - m.b, m.t]);
-    svg.append("g").selectAll("line").data(y.ticks(4)).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y).attr("stroke", css("--grid"));
-    svg.append("g").selectAll("text").data(y.ticks(4)).join("text").attr("x", m.l - 6).attr("y", d => y(d) + 4).attr("text-anchor", "end").attr("font-size", 11).attr("fill", css("--ink-3")).text(nf);
-    svg.append("g").selectAll("rect").data(days).join("rect").attr("x", d => x(day(d))).attr("width", x.bandwidth())
-      .attr("y", (d, i) => y(v[i] || 0)).attr("height", (d, i) => y(0) - y(v[i] || 0)).attr("rx", 2).attr("fill", css("--accent"))
-      .append("title").text((d, i) => `${d3.utcFormat("%-d %b")(d)}: ${v[i] == null ? "no data" : nf(v[i]) + " visits"}`);
-    const lab = days.filter((d, i) => (days.length - 1 - i) % 7 === 0);  // weekly, ending today
-    svg.append("g").selectAll("text").data(lab).join("text").attr("x", d => x(day(d)) + x.bandwidth() / 2).attr("y", H - 8)
-      .attr("text-anchor", "middle").attr("font-size", 11).attr("fill", css("--ink-3")).text(d3.utcFormat("%-d %b"));
+  function start() {
+    N = window.SiteNav;
+    for (let k = 29; k >= 0; k--) { const d = iso(new Date(T.getTime() - k * 864e5)); if (d >= N.SINCE || !k) dates.push(d); }  // today is always there, even if this computer's clock is behind
+    const since = new Date(N.SINCE + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    $("lAll").textContent = `visits since ${since}`;
+    $("dSub").textContent = `${dates.length < 30 ? `Counting began on ${since}.` : "The last 30 days."}${N.ONLINE ? "" : " These are test counts: this is not the live site."}`;
+    chart();
+    // newest first; the shell has just added this visit, so wait a moment for it to arrive
+    setTimeout(() => {
+      // the counter can miss a hit when it is busy, so a total is never shown below the sum of its parts
+      const total = (id, key, parts) => { const p = count(key); put(id, p); parts.then(s => p.then(v => { if (s > v) put(id, Promise.resolve(s)); }, () => { if (s) put(id, Promise.resolve(s)); })); };
+      const day = d => count(N.KEYS.day(d)).then(v => { got[d] = v; }, () => { got[d] = null; }).then(chart), new7 = dates.slice(-7).reverse(), week = new7.map(day);
+      week[0].then(() => put("nToday", got[new7[0]] == null ? Promise.reject() : Promise.resolve(got[new7[0]])));
+      Promise.all(week).then(() => put("nWeek", Promise.resolve(sum(new7.map(d => got[d])))));
+      total("nAll", N.KEYS.visits, Promise.all([...week, ...dates.slice(0, -7).reverse().map(day)]).then(() => sum(dates.map(d => got[d]))));
+      total("nViews", N.KEYS.views, pages());
+    }, 900);
+    let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; chart(); } });
   }
-
-  function byPage(rows) {
-    rows = rows.filter(r => r.n).sort((a, b) => b.n - a.n);
-    const top = d3.max(rows, r => r.n) || 1;
-    document.getElementById("pages").innerHTML = rows.length ? rows.map(r =>
-      `<tr><td><a href="../${r.href}">${r.label}</a></td><td class="bar"><i style="width:${100 * r.n / top}%"></i></td><td class="n">${nf(r.n)}</td></tr>`).join("")
-      : `<tr><td colspan="3" class="sub">No visits recorded yet.</td></tr>`;
-  }
-
-  window.Visitors = { load };  // for testing
-  if (SiteNav.GOATCOUNTER) load(SiteNav.GOATCOUNTER);
-  else { document.getElementById("wait").hidden = false; document.getElementById("stats").hidden = true; }
+  if (document.querySelector(".site-head")) start(); else document.addEventListener("sitenav", start);
 })();
 </script>
 </body>

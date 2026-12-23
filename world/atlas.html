@@ -4,18 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Every university on one map: PCA, UMAP, t-SNE and Bonsai</title>
-<meta name="description" content="All 3,304 universities from this site's regional editions (the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East) on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="AI exposure of degrees and universities">
-<meta property="og:title" content="Every university on one map">
-<meta property="og:description" content="All 3,304 universities from eight regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
-<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/world/atlas.html">
-<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/atlas.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Every university on one map: 3,304 dots coloured by region.">
-<meta name="twitter:card" content="summary_large_image">
-<script src="../assets/nav.js"></script>
+<meta name="description" content="All 3,304 universities of this site's eight regional editions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
+<script src="../assets/nav.js?v=fd59c94c"></script>
 <style>
 :root {
   color-scheme: light;
@@ -88,6 +78,7 @@ input[type="search"] { width: min(300px, 100%); }
 .tools button[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-3); font-weight: 600; }
 .axcap { position: absolute; left: 14px; bottom: 10px; right: 120px; font-size: 12px; color: var(--ink-3); pointer-events: none; }
 .axcap div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 700px) { .axcap { position: static; padding: 2px 12px 11px; line-height: 1.4; } .axcap div { white-space: normal; } }
 .hint { font-size: 12.5px; color: var(--ink-3); margin: 8px 2px 0; }
 .mnote { color: var(--ink-2); font-size: 14px; margin: 10px 2px 0; max-width: 900px; }
 
@@ -168,7 +159,32 @@ table.cmp b { font-variant-numeric: tabular-nums; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 [hidden] { display: none !important; }
 </style>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/world/atlas.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="Every university on one map: PCA, UMAP, t-SNE and Bonsai">
+<meta property="og:description" content="All 3,304 universities of this site&#x27;s eight regional editions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree…">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/world/atlas.html">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/atlas.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A map of 3,304 dots, one for each university, coloured by region">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Every university on one map: PCA, UMAP, t-SNE and Bonsai">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/24">
+<link rel="stylesheet" href="../assets/brand.css?v=fd59c94c">
+<script src="../assets/motion.js?v=fd59c94c" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Every university on one map: PCA, UMAP, t-SNE and Bonsai","description":"All 3,304 universities of this site's eight regional editions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/atlas.html","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://www.jmlr.org/papers/v9/vandermaaten08a.html","https://doi.org/10.1214/10-AOAS439","https://doi.org/10.1002/wics.1246"],"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
+<!-- /brand -->
 </head>
 <body>
 <div class="wrap">
@@ -187,6 +203,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </div>
   <div class="legend" id="legend"></div>
   <div class="plotwrap" id="plotwrap">
+    <div class="mload" role="status"><i aria-hidden="true"></i>Placing 3,304 universities…</div>
     <svg id="plot" role="img" aria-label="Scatter plot of every university, placed by similarity across eleven measures"></svg>
     <div class="tools">
       <button type="button" id="arrBtn" aria-pressed="true" title="Show how each measure points (PCA)">Arrows</button>
@@ -263,10 +280,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="data.js"></script>
-<script src="atlas.js"></script>
-<script src="atlas-bonsai.js"></script>
-<script src="../research/orgs.js"></script>
+<script src="data.js?v=0f555903"></script>
+<script src="atlas.js?v=811baf54"></script>
+<script src="atlas-bonsai.js?v=228e394b"></script>
+<script src="../research/orgs.js?v=d7fc433a"></script>
 <script>
 (function () {
   const W = window.WORLD, A = window.ATLAS, B = window.ATLAS_BONSAI, ORGS = window.ORGS || [], OMETA = window.ORGS_META || {};
@@ -378,7 +395,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const svg = d3.select("#plot"), wrap = document.getElementById("plotwrap");
   let Wd = 900, Ht = 640, sx, sy, T = d3.zoomIdentity, busy = false;
   const M = { l: 18, r: 18, t: 46, b: 46 };
-  const gGrid = svg.append("g"), gTree = svg.append("g"), gArr = svg.append("g"), gLinks = svg.append("g"), gDots = svg.append("g"), gOrg = svg.append("g"), gRing = svg.append("g"), gLbl = svg.append("g");
+  const gGrid = svg.append("g"), gTree = svg.append("g"), gLinks = svg.append("g"), gDots = svg.append("g"), gOrg = svg.append("g"), gArr = svg.append("g").style("pointer-events", "none"), gRing = svg.append("g"), gLbl = svg.append("g");
   const diamond = d3.symbol().type(d3.symbolDiamond);
 
   function size() {
@@ -557,7 +574,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       gGrid.append("line").attr("x1", xm).attr("x2", xm).attr("y1", top).attr("y2", bot - 12).attr("stroke", ink3).attr("stroke-width", 1.2).attr("stroke-dasharray", "5 4");
       gGrid.append("text").attr("x", xm + 5).attr("y", bot - 16).attr("font-size", 11).attr("fill", ink2).attr("paint-order", "stroke").attr("stroke", bg).attr("stroke-width", 3).text(`median fee ${money(Math.round(feeMed / 100) * 100)}`);
     }
-    gGrid.append("text").attr("x", L).attr("y", M.t - 18).attr("font-size", 12).attr("fill", ink2).text("↑ better known than the universities most like it (overrated?)   ↓ less known (underrated?)");
+    gGrid.append("text").attr("x", L).attr("y", M.t - 18).attr("font-size", 12).attr("fill", ink2).text(Wd < 700 ? "↑ better known" : "↑ better known than the universities most like it (overrated?)   ↓ less known (underrated?)");
     quadBoxes = [];
     const fs = 12.5, quad = [
       [L + 8, top + 18, "start", xm > L + 170 && ym > top + 34, "Better known · lower fees"],
@@ -599,15 +616,21 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       if (len / maxLen < 0.3) return;
       const tx = ox + v[0] * s, ty = oy - v[1] * s;
       const X1 = T.applyX(ox), Y1 = T.applyY(oy), X2 = T.applyX(tx), Y2 = T.applyY(ty);
-      gArr.append("line").attr("x1", X1).attr("y1", Y1).attr("x2", X2).attr("y2", Y2).attr("stroke", ink).attr("stroke-width", 1.4).attr("stroke-opacity", F[j].space === false ? 0.45 : 0.75)
+      gArr.append("line").attr("x1", X1).attr("y1", Y1).attr("x2", X2).attr("y2", Y2).attr("stroke", bg).attr("stroke-width", 4).attr("stroke-opacity", .75);
+      gArr.append("line").attr("x1", X1).attr("y1", Y1).attr("x2", X2).attr("y2", Y2).attr("stroke", ink).attr("stroke-width", 1.6).attr("stroke-opacity", F[j].space === false ? 0.6 : 1)
         .attr("stroke-dasharray", F[j].space === false ? "4 3" : null).attr("marker-end", "url(#ah)");  // dashed: shown for comparison, not part of the axes
       const ang = Math.atan2(Y2 - Y1, X2 - X1), lx = X2 + Math.cos(ang) * 8, ly = Y2 + Math.sin(ang) * 8 + 4;
-      const anchor = Math.cos(ang) > 0.3 ? "start" : Math.cos(ang) < -0.3 ? "end" : "middle", tw = F[j].label.length * 12 * 0.56;
-      arrowBoxes.push({ x: anchor === "start" ? lx : anchor === "end" ? lx - tw : lx - tw / 2, y: ly - 12, w: tw, h: 15 });
-      gArr.append("text").attr("x", lx).attr("y", ly)
-        .attr("text-anchor", anchor)
-        .attr("font-size", 12).attr("font-weight", 650).attr("fill", ink).attr("paint-order", "stroke").attr("stroke", bg).attr("stroke-width", 3.5).text(F[j].label);
+      const tw = F[j].label.length * 12 * 0.56, x0 = Math.cos(ang) > 0.3 ? lx : Math.cos(ang) < -0.3 ? lx - tw : lx - tw / 2;
+      arrowBoxes.push({ x: Math.max(6, Math.min(Wd - tw - 6, x0)), y: ly - 12, w: tw, h: 15, t: F[j].label });
     });
+    // labels that would touch are moved apart, up or down
+    arrowBoxes.sort((a, b) => a.y - b.y);
+    for (let turn = 0; turn < 8; turn++) for (let a = 0; a < arrowBoxes.length; a++) for (let b = a + 1; b < arrowBoxes.length; b++) {
+      const p = arrowBoxes[a], q = arrowBoxes[b], d = p.y + 15 - q.y;
+      if (d > 0 && p.x < q.x + q.w + 4 && q.x < p.x + p.w + 4) { p.y -= d / 2; q.y += d / 2; }
+    }
+    arrowBoxes.forEach(b => gArr.append("text").attr("x", b.x).attr("y", b.y + 12).attr("font-size", 12).attr("font-weight", 650).attr("fill", ink)
+      .attr("paint-order", "stroke").attr("stroke", bg).attr("stroke-width", 4).attr("stroke-linejoin", "round").text(b.t));
   }
   function drawLinks() {
     gLinks.selectAll("*").remove(); gRing.selectAll("*").remove();
@@ -1075,6 +1098,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   // ---- go ----------------------------------------------------------------------------------
   readHash();
+  document.querySelector(".mload").remove();
   size();
   render(false);
   if (state.pin) showCard(state.pin, true);

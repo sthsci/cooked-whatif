@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works: measures, models, sources and DOIs</title>
+<meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
+<script src="../assets/nav.js?v=fd59c94c"></script>
+<link rel="stylesheet" href="../students/students.css?v=04ecf7b7">
+<style>
+section { scroll-margin-top: 10px; padding-top: 40px; }
+section > h2 { font-size: 25px; }
+main p, main li { max-width: 78ch; }
+main > section > p { margin: 0 0 12px; }
+main a { color: var(--link); }
+.jump { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 20px 0 0; padding: 0; list-style: none; }
+.jump a { display: inline-block; padding: 7px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--card); color: var(--ink); font-size: 14px; font-weight: 550; text-decoration: none; }
+.jump a:hover { border-color: var(--ink-3); }
+.kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 14px; }
+.kinds > div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; font-size: 14px; color: var(--ink-2); }
+.kinds .tag { margin-bottom: 10px; font-size: 13.5px; } .kinds b.h { display: block; color: var(--ink); margin-top: 8px; font-weight: 600; }
+.steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin: 14px 0 0; padding: 0; list-style: none; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
+.steps li { position: relative; padding: 16px 16px 18px 20px; font-size: 13.5px; color: var(--ink-2); border-left: 1px solid var(--line); line-height: 1.45; }
+.steps li:first-child { border-left: 0; }
+.steps li + li::before { content: ""; position: absolute; left: -7px; top: 22px; width: 12px; height: 12px; transform: rotate(45deg); background: var(--card); border: 1px solid var(--line); border-left: 0; border-bottom: 0; }
+.steps b { display: block; color: var(--ink); font: 650 17px/1.3 var(--display); margin-bottom: 4px; }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr; } .steps li { border-left: 0; border-top: 1px solid var(--line); } .steps li:first-child { border-top: 0; } .steps li + li::before { left: 22px; top: -7px; transform: rotate(135deg); } }
+.tw { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--card); margin: 12px 0 10px; }
+table.m { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+table.m th, table.m td { padding: 9px 12px; border-top: 1px solid var(--grid); text-align: right; vertical-align: top; }
+table.m thead th { border-top: 0; border-bottom: 1px solid var(--line); font-size: 12.5px; font-weight: 600; color: var(--ink-2); vertical-align: bottom; }
+table.m th:first-child, table.m td:first-child { text-align: left; }
+table.m td:first-child b { font-weight: 640; } table.m td:first-child small { display: block; color: var(--ink-3); font-size: 12.5px; line-height: 1.35; min-width: 210px; }
+table.m td.c { position: relative; min-width: 74px; }
+table.m td.c i { display: block; height: 5px; border-radius: 3px; margin-top: 5px; background: linear-gradient(90deg, var(--link) 0 var(--a), color-mix(in srgb, var(--link) 32%, var(--card)) var(--a) var(--b), var(--grid) var(--b)); }
+table.m td.c small { color: var(--ink-3); }
+.key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-2); } .key i { display: inline-block; width: 22px; height: 6px; border-radius: 3px; margin-right: 7px; vertical-align: 2px; }
+.note { font-size: 13.5px; color: var(--ink-2); }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; } @media (max-width: 860px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+.duo .panel h3 { font: 650 17px/1.3 var(--display); }
+input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; padding: 8px 12px; border-radius: 10px; }
+.src h3 { font: 650 17px/1.3 var(--display); margin: 20px 0 2px; }
+.srcs li { max-width: none; }
+.log { list-style: none; margin: 8px 0 0; padding: 0; } .log li { display: grid; grid-template-columns: 150px 1fr; gap: 2px 16px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; max-width: 900px; } .log li:first-child { border-top: 0; } .log time { color: var(--ink-3); } @media (max-width: 560px) { .log li { grid-template-columns: 1fr; } }
+.act { display: inline-block; margin: 4px 0 6px; font: 600 14px/1.2 var(--font); padding: 11px 16px; border-radius: 10px; background: var(--navy); color: var(--on-navy) !important; text-decoration: none; }
+.bird { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: center; } @media (max-width: 860px) { .bird { grid-template-columns: minmax(0, 1fr); } }
+.bird canvas { width: 100%; display: block; touch-action: pan-y; }
+.bird .ctl { display: flex; align-items: center; gap: 12px; padding: 4px 4px 2px; font-size: 14px; } .bird input { flex: 1; accent-color: var(--navy); min-width: 0; height: 28px; } .bird output { width: 48px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
+.files { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; } .files a { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); text-decoration: none; color: var(--ink); font-size: 13.5px; } .files img { width: 34px; height: 30px; object-fit: contain; }
+</style>
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/methods/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="How it works: measures, models, sources and DOIs">
+<meta property="og:description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs…">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/methods/">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/methods.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/brand.css?v=fd59c94c">
+<script src="../assets/motion.js?v=fd59c94c" defer></script>
+<!-- /brand -->
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="methods"></nav>
+  <header>
+    <div class="kicker">Methods</div>
+    <h1>How it works</h1>
+    <p class="lede">Where each number comes from, what was done to it, how far to trust it, and how to cite it.</p>
+    <ul class="jump"><li><a href="#evidence">What the tags mean</a></li><li><a href="#measures">The measures</a></li><li><a href="#gaps">How gaps are filled</a></li><li><a href="#maps">What the maps keep</a></li><li><a href="#groups">Profile groups</a></li><li><a href="#ratings">Claude's ratings</a></li><li><a href="#limits">Limits</a></li><li><a href="#sources">Sources and DOIs</a></li><li><a href="#cite">How to cite</a></li><li><a href="#corrections">Corrections</a></li><li><a href="#logo">Why a dodo?</a></li></ul>
+  </header>
+  <main>
+    <section id="evidence">
+      <h2>Four kinds of figure</h2>
+      <p>Every page carries at least one of these tags, so a count is never mistaken for an opinion.</p>
+      <div class="kinds" id="kinds"></div>
+    </section>
+
+    <section id="steps">
+      <h2>From sources to a map</h2>
+      <ol class="steps">
+        <li><b>Collect</b>Open data only: statistics offices, paper databases and registers, all listed below.</li>
+        <li><b>Match</b>Each university gets one entry, found by its ROR or national identifier, or by name where it has neither.</li>
+        <li><b>Put on one scale</b>Each measure is compared with the average of all universities. Nothing counts as more than three standard deviations from it.</li>
+        <li><b>Weigh</b>Measures that move together share a vote, so five subject shares cannot outvote everything else.</li>
+        <li><b>Draw</b>PCA, UMAP, t-SNE and a Bonsai tree each fold the eleven dimensions onto a page in their own way.</li>
+      </ol>
+    </section>
+
+    <section id="measures">
+      <h2>The measures</h2>
+      <p>Eleven measures place the 3,304 universities on the map. Tuition is shown but does not: country alone explains 77% of it, so it would act as a country label.</p>
+      <div class="key"><span><i style="background:var(--link)"></i>measured</span><span><i style="background:color-mix(in srgb, var(--link) 32%, var(--card))"></i>estimated</span><span><i style="background:var(--grid)"></i>no figure</span></div>
+      <div class="tw"><table class="m" id="cover"><thead></thead><tbody></tbody></table></div>
+      <p class="note">The percentages are the share of universities with a figure, estimates included. The weight is how much one step on that measure counts on the map.</p>
+    </section>
+
+    <section id="gaps">
+      <h2>How gaps are filled</h2>
+      <div class="duo">
+        <div class="panel"><h3>Graduates by subject</h3><p>Mainland China, India and most other countries in South and Southeast Asia and the Middle East do not publish graduates by university and subject. For 1,167 universities the mix is estimated from what they publish in five broad fields.</p><p>Tested on regions the estimate had never seen, it follows the real figures at a correlation of 0.71 for AI exposure, 0.77 for STEM and 0.82 for health, but only 0.21 for arts and humanities.</p></div>
+        <div class="panel"><h3>Papers and citations</h3><p>About 900 universities are not in the Leiden Ranking. Their papers are counted in OpenAlex and scaled by how the two sources compare where both cover a university.</p></div>
+        <div class="panel"><h3>Tuition</h3><p>2,226 universities have their own fee or one set by law. Another 280 get a typical fee for their country and sector. The rest have none.</p></div>
+        <div class="panel"><h3>Everything else</h3><p>A missing value is shown as “–” and counts as average on the maps. Estimates are marked “est.” wherever they appear.</p></div>
+      </div>
+    </section>
+
+    <section id="maps">
+      <h2>What the maps keep</h2>
+      <p>No flat picture can keep eleven dimensions. This is how many of each university's ten nearest neighbours are still among its ten nearest on the picture.</p>
+      <div class="tw"><table class="m"><thead><tr><th>Method</th><th>Neighbours kept</th><th>Trustworthiness</th><th>Agreement over all distances</th></tr></thead><tbody id="keep"></tbody></table></div>
+      <p class="note">Trustworthiness is 1 when no stranger lands next to a university. The last column is a rank correlation: high means that far apart on the picture is far apart in the data. When it matters, use the nearest matches on a <a href="../university/">university's own page</a>: they are worked out in all eleven dimensions.</p>
+    </section>
+
+    <section id="groups">
+      <h2>Profile groups</h2>
+      <p>The universities spread out without clear gaps, so any grouping draws borders through a crowd. The atlas offers two: <b>k-means</b>, seven groups around typical members, and a <b>mixture model</b>, which also takes each figure's uncertainty into account and gives odds of belonging. Both were refitted 50 times on resampled data; a university's card says how often it stayed in its group.</p>
+      <p>The names follow fixed rules from what a group's typical member has more or less of. They describe the middle of a group, not everyone in it.</p>
+    </section>
+
+    <section id="ratings">
+      <h2>What Claude's ratings are</h2>
+      <p>On the subject pages, a language model (Claude Opus 5.6) says how it sees the students of each university. It rated every university in four separate runs, each in a different order and without looking anything up; the average is shown. The runs agree closely, but that shows the opinion is steady, not that it is right.</p>
+      <p>Each subject page checks the ratings against measured facts and shows where they follow reputation or region instead. They describe reputations. They say nothing about any person.</p>
+    </section>
+
+    <section id="limits">
+      <h2>Limits</h2>
+      <ul>
+        <li><b>This is not an official ranking.</b> It is one person's independent project. No university, ranking company or government has reviewed, paid for or approved it.</li>
+        <li><b>Places are missing.</b> Japan, Switzerland, Norway, Russia, Northern Ireland, Latin America and Africa outside Egypt are not in the regional editions yet. Some of their universities are on the subject pages.</li>
+        <li><b>Regions count differently.</b> Each has its own statistics on graduates, with its own subject classes. Comparisons within a region are safer than across.</li>
+        <li><b>AI exposure is not job loss.</b> It says how much of a job's work people already do successfully with an AI chatbot. The authors of that measure stress that it does not predict which jobs will go.</li>
+        <li><b>A retraction names a paper, not a guilty university.</b> Papers have authors at several places, and a university that checks its own work can end up with more.</li>
+        <li><b>The lettered badges are ours.</b> Crests belong to the universities and would suggest that they endorse this site.</li>
+      </ul>
+    </section>
+
+    <section id="sources" class="src">
+      <h2>Sources and DOIs</h2>
+      <p id="count"></p>
+      <input type="search" class="srch" id="sq" placeholder="Filter: Leiden, Canada, UMAP" aria-label="Filter the sources">
+      <div id="srcs"></div>
+    </section>
+
+    <section id="cite">
+      <h2>How to cite</h2>
+      <p id="doi"></p>
+      <div id="boxes"></div>
+      <p class="note">Every page has its own Cite button, which names that page and its sources. If you quote an AI-rated figure, please say that it is Claude's opinion.</p>
+    </section>
+
+    <section id="corrections">
+      <h2>Corrections</h2>
+      <p>Found a wrong figure, a missing university or a bad match? Say which page and which number, with a link to the right one if you have it.</p>
+      <a class="act" href="https://github.com/sthsci/cooked-whatif/issues/new?title=Correction%3A%20&amp;body=Page%3A%20%0AWhat%20is%20wrong%3A%20%0AWhat%20it%20should%20be%2C%20and%20where%20that%20is%20published%3A%20" target="_blank" rel="noopener">Report a mistake on GitHub</a>
+      <h3 style="margin-top:22px">Known problems in this edition</h3>
+      <ul>
+        <li>The share of women rests on very few graduates at Hannover Medical School (5) and the University of Nova Gorica (40), so their 100% means little.</li>
+        <li>Adnan Menderes University in Turkey was matched to an old entry with one graduate, so its subject figures are wrong.</li>
+        <li>Global profile is too high for a few universities whose Wikipedia articles exist in many languages but are hardly read, among them Niccolò Cusano University and York University in Canada.</li>
+      </ul>
+      <h3 style="margin-top:22px">What has changed</h3>
+      <ul class="log">
+        <li><time datetime="2026-12-23">23 December 2026</time><span>Retractions became the eleventh measure of the map. Of each university's ten nearest neighbours, 62% stayed the same.</span></li>
+        <li><time datetime="2026-12-23">23 December 2026</time><span>Computer science students: papers and alumni of merged universities are now counted with the universities they came from. The first edition missed them.</span></li>
+        <li><time datetime="2026-12-18">18 December 2026</time><span>The map's measures are now weighted. Before, five measures of the subject mix carried about half of every distance.</span></li>
+        <li><time datetime="2026-12-18">18 December 2026</time><span>Tuition no longer places universities on the map; it had pulled countries apart.</span></li>
+      </ul>
+      <p class="note">Every change is in the <a href="https://github.com/sthsci/cooked-whatif/commits/main">history on GitHub</a>.</p>
+    </section>
+
+    <section id="logo">
+      <h2>Why a dodo?</h2>
+      <div class="bird">
+        <div class="panel"><canvas id="turn" role="img" aria-label="The map of all 3,304 universities, which can be turned; at 120 degrees its outline is a dodo"></canvas><div class="ctl"><label for="deg">Turn the map</label><input type="range" id="deg" min="0" max="360" value="120" step="1"><output for="deg" id="dego">120°</output></div></div>
+        <div>
+          <p>The logo is the map. UMAP places the universities by likeness, and the result has no up or down. Turned by 120 degrees, its outline is a stout bird on one leg: medical universities make the leg, STEM-leaning ones the head, older and well-known ones the tail.</p>
+          <p>Four fresh copies of Claude were shown early drafts without a hint. All four had a dodo among their first three guesses, one of them first. The beak, foot and tail feathers were added to the outline.</p>
+          <p>It suits a site about rankings. In <i>Alice's Adventures in Wonderland</i> (1865) the Dodo is asked who won a race in which everyone ran as they liked. “Everybody has won,” it says, “and all must have prizes.”</p>
+          <div class="files"><a href="../assets/brand/dodo.svg" download><img src="../assets/brand/dodo.svg" alt="">SVG</a><a href="../assets/brand/icon-512.png" download><img src="../assets/brand/icon-512.png" alt="">PNG</a></div>
+        </div>
+      </div>
+      <p class="note">The drawing was made from the map of December 2026 and stays as it is when the map changes.</p>
+    </section>
+  </main>
+  <footer>
+    <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Code: MIT licence. Data: each source's own licence, listed above. Not affiliated with or endorsed by any university or data provider.
+  </footer>
+</div>
+<script src="data.js?v=11d9d66d"></script>
+<script src="../assets/brand/dodo-map.js?v=9c45d384"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = id => document.getElementById(id), css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim(), nf = v => v.toLocaleString("en-GB");
+  const USED = { measured: "Papers, citations, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
+    rated: "How Claude sees computer science and engineering students.", pilot: "Career paths of 833 life scientists." };
+  const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
+    ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods", "umap tsne bonsai xd mfa"]];
+
+  function table() {
+    const D = window.METHODS, R = SiteNav.REGIONS, total = D.sizes.reduce((a, b) => a + b, 0);
+    const cell = (m, e, n) => `<td class="c" title="${nf(m)} measured, ${nf(e)} estimated, ${nf(n - m - e)} without a figure">${Math.round(100 * (m + e) / n)}%<i style="--a:${100 * m / n}%;--b:${100 * (m + e) / n}%"></i></td>`;
+    $("cover").tHead.innerHTML = `<tr><th>Measure</th><th>Weight</th><th>All</th>${D.eds.map(e => `<th>${R[e].replace("United Kingdom", "UK").replace("European Union", "EU").replace("United States", "US").replace("Australia & New Zealand", "Australia, NZ").replace("South & Southeast Asia", "South, SE Asia")}</th>`).join("")}</tr>`;
+    $("cover").tBodies[0].innerHTML = D.measures.map(([key, label, what, w, by]) => `<tr><td><b>${label}</b><small>${SiteNav.esc(what)}</small></td><td>${w ? w.toFixed(2) : "–"}</td>${cell(by.reduce((s, c) => s + c[0], 0), by.reduce((s, c) => s + c[1], 0), total)}${by.map((c, i) => cell(c[0], c[1], D.sizes[i])).join("")}</tr>`).join("");
+    const f = D.fidelity, pc = v => Math.round(100 * v) + "%";
+    $("keep").innerHTML = [["t-SNE", pc(f.tsne.knn), f.tsne.trust.toFixed(2), "0.62"], ["Bonsai tree, along its branches", "41%", "0.91", "0.67"], ["UMAP", pc(f.umap.knn), f.umap.trust.toFixed(2), "0.60"], ["PCA, first two components", pc(f.pca.knn), f.pca.trust.toFixed(2), "0.71"]]
+      .map(r => `<tr>${r.map((c, i) => `<td>${i ? c : `<b>${c}</b>`}</td>`).join("")}</tr>`).join("");
+  }
+
+  function sources(q = "") {
+    const S = window.SOURCES, all = Object.keys(S), f = q.trim().toLowerCase();
+    $("count").textContent = `${all.length} sources and methods, ${all.filter(k => S[k][2]).length} with a DOI, each checked in its register. A DOI names the data itself or, where it says so, a paper, handbook or announcement about it. The rest are official statistics, registers and tools without one.`;
+    const inGroups = GROUPS.flatMap(g => g[1].split(" ")), rest = all.filter(k => !inGroups.includes(k));
+    const html = [...GROUPS, ...(rest.length ? [["Also used", rest.join(" ")]] : [])].map(([name, keys]) => {
+      const ks = keys.split(" ").filter(k => S[k] && (!f || S[k].join(" ").toLowerCase().includes(f)));
+      return ks.length ? `<h3>${name}</h3>${SiteNav.sourceList(ks, true)}` : "";
+    }).join("");
+    $("srcs").innerHTML = html || `<p class="note">No source fits “${SiteNav.esc(q)}”.</p>`;
+  }
+
+  function cite() {
+    const N = SiteNav, c = N.citation(N.NAME, N.SITE, true);
+    $("doi").innerHTML = N.DOI ? `This edition is archived as <a href="https://doi.org/${N.DOI}">${N.DOI}</a>.` : "This edition has no DOI of its own yet, so cite it by its address and the day you read it. The sources above have theirs.";
+    $("boxes").innerHTML = `<div class="citebox"><span>${N.esc(c.text)}</span><button type="button" class="copy">Copy</button></div><div class="citebox"><pre>${N.esc(c.bib)}</pre><button type="button" class="copy">Copy</button></div>`;
+    N.wireCopy($("boxes"));
+  }
+
+  // the map, turned by hand; near 120 degrees the drawing fades in
+  function bird() {
+    const D = window.DODO, cv = $("turn"), W = cv.clientWidth || 520, H = Math.round(W * .92), r = devicePixelRatio || 1, g = cv.getContext("2d");
+    cv.width = W * r; cv.height = H * r; cv.style.height = H + "px";
+    const G = [...D.g].map(Number), k = Math.min(W / 122, H / 112), CX = 44.64, CY = 43.3, col = D.groups.map((_, i) => css("--g" + i)), path = {}, part = {};
+    Object.entries(D.parts).forEach(([q, d]) => { path[q] = new Path2D(d); });
+    ["body", "face", "bill", "hook", "toes", "tail", "wing", "white", "line"].forEach(q => { part[q] = css("--dodo-" + q); });
+    const deg = +$("deg").value, off = Math.abs(((deg - 120 + 540) % 360) - 180), a = Math.max(0, 1 - off / 14), t = -(120 - deg) * Math.PI / 180, c = Math.cos(t) * k, s = Math.sin(t) * k;
+    // the drawing's middle glides to the middle of the box as the bird comes upright
+    const ox = W / 2 - a * 1.9 * k, oy = H / 2 - a * 8.5 * k, M = [c, -s, s, c, ox - CX * c - CY * s, oy + CX * s - CY * c].map(v => v * r);
+    g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, W, H); g.setTransform(...M);
+    if (a > 0) { g.globalAlpha = .13 * a; g.fillStyle = part.body; g.fill(path.body); g.globalAlpha = a; g.fillStyle = part.tail; g.fill(path.tail); g.strokeStyle = part.toes; g.lineWidth = 4.4; g.lineCap = "round"; g.stroke(path.toes); }
+    g.globalAlpha = .8; const rad = (W < 420 ? 1.5 : 1.9) / k;
+    for (let i = 0; i < G.length; i++) { g.fillStyle = col[G[i]]; g.beginPath(); g.arc(D.xy[2 * i], D.xy[2 * i + 1], rad, 0, 7); g.fill(); }
+    if (a > 0) {
+      g.globalAlpha = .45 * a; g.fillStyle = part.face; g.fill(path.face); g.fillStyle = part.wing; g.fill(path.wing); g.globalAlpha = a; g.fillStyle = part.bill; g.fill(path.bill); g.fillStyle = part.hook; g.fill(path.hook);
+      g.strokeStyle = part.line; g.lineWidth = 1.4; g.stroke(path.mouth); g.fillStyle = part.white; g.beginPath(); g.arc(D.eye[0], D.eye[1], 4.4, 0, 7); g.fill(); g.fillStyle = part.line; g.beginPath(); g.arc(D.eye[0] + .7, D.eye[1], 2.4, 0, 7); g.fill();
+    }
+    g.globalAlpha = 1; $("dego").textContent = deg + "°";
+  }
+
+  const start = () => {
+    $("kinds").innerHTML = Object.keys(SiteNav.KINDS).map(k => `<div>${SiteNav.kindTag(k)}<br>${SiteNav.KINDS[k][1]}<b class="h">On this site</b>${USED[k]}</div>`).join("");
+    table(); bird(); cite(); SiteNav.withSources(() => { sources(); if (location.hash.length > 1) { const e = document.getElementById(location.hash.slice(1)); if (e) e.scrollIntoView(); } });
+    $("sq").addEventListener("input", e => sources(e.target.value)); $("deg").addEventListener("input", bird);
+    let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; bird(); } }); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", bird);
+  };
+  if (document.querySelector(".site-head")) start(); else document.addEventListener("sitenav", start);
+})();
+</script>
+</body>
+</html>

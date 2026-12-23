@@ -1,0 +1,172 @@
+"""
+Gives every page the same head: icons, colours, the shared style and movement, its link preview (Open Graph, with the
+picture that scripts/og_cards.py drew) and machine-readable citation data.
+
+    python3 scripts/brand_head.py          # needs node, to read the registers in assets/nav.js and assets/sources.js
+
+Run it after changing nav.js, brand.css, motion.js, sources.js or find.js, or after adding a page. It writes the block
+between <!-- brand --> and <!-- /brand --> at the end of each page's <head>, and stamps the address of every script and
+style sheet of our own with ?v=<checksum>, so a browser never mixes a new page with an old copy of them. Everything else in
+a page is left alone. It also writes the machine-readable citation of the whole site: CITATION.cff and .zenodo.json.
+"""
+import hashlib
+import html
+import json
+import re
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://sthsci.github.io/cooked-whatif/"
+SHARED = ["nav.js", "brand.css", "motion.js", "sources.js", "find.js"]
+SKIP = {"cs/index.html"}                         # an old address that only redirects
+LIVE = "/cooked-whatif/"                         # where the site sits on its host; only 404.html needs it, since any address can lead there
+
+READ = """
+const noop=()=>{}, el=new Proxy(function(){}, {get:(t,k)=>k==='readyState'?'loading':k===Symbol.toPrimitive?()=>'':el, apply:()=>el, construct:()=>el});
+global.window={addEventListener:noop}; global.document=el; global.location={hostname:'',origin:'',pathname:'',hash:''}; global.matchMedia=()=>({matches:false}); global.addEventListener=noop; global.MutationObserver=class{observe(){}disconnect(){}};
+require(process.argv[1]+'/assets/nav.js'); require(process.argv[1]+'/assets/sources.js');
+const S=window.SiteNav; console.log(JSON.stringify({name:S.NAME,pages:S.PAGES,info:S.INFO,updated:S.UPDATED,edition:S.EDITION,doi:S.DOI,sources:window.SOURCES}));
+"""
+
+
+# what the preview picture shows, for people who cannot see it
+ALT = {"home": "A dodo drawn with 3,304 coloured dots, one for each university", "visitors": "A dodo drawn with 3,304 coloured dots, one for each university",
+       "atlas": "A map of 3,304 dots, one for each university, coloured by region", "world": "Sliders for the weights of ten measures",
+       "number-one": "Four example press releases, from Harvard as the world's #1 to Arts University Bournemouth with anything goes",
+       "research": "A chart of papers against highly cited share: research organisations as diamonds among universities as dots",
+       "university": "Forty-two lettered badges in the colours of their regions", "retractions": "The map of universities, darker where more papers were retracted",
+       "careers": "833 dots, one for each researcher, with the 343 who went on to lead a group in gold", "methods": "The four kinds of evidence: measured, modelled, AI-rated and pilot",
+       "students": "A chart of universities: ratings in computer science against ratings in electrical engineering"}
+ALT |= {k: "A chart of 285 universities by two of Claude's ratings" for k in ("cs", "eee")}
+ALT |= {k: "A chart of programmes: AI exposure against typical pay" for k in ("imperial", "imperial-explore", "oxford", "cambridge", "london")}
+
+
+def short(text, most=200):
+    """The first sentences of a description, as many as fit; a long first sentence is cut at a comma or a space."""
+    got = ""
+    for part in re.findall(r".+?[.?!](?=\s|$)|.+$", text):
+        if len(got) + len(part) > most:
+            break
+        got += part
+    if len(got) >= 70:
+        return got.strip()
+    cut = text[:most]
+    return cut[:max(cut.rfind(", "), cut.rfind(" ") if ", " not in cut[90:] else 0)].rstrip(" ,;:") + "…"
+
+
+def preview(key, title, desc, url):
+    if not (ROOT / "assets" / "og" / f"{key}.png").is_file():
+        return []
+    e, pic = html.escape, f"{SITE}assets/og/{key}.png"
+    og = {"type": "website", "site_name": "High-Dimensional Universities", "title": title, "description": short(desc), "url": url, "image": pic, "image:width": 1200, "image:height": 630,
+          "image:alt": ALT.get(key, "The map of 3,304 universities, with those of this edition in colour")}
+    return [f'<link rel="canonical" href="{url}">', *[f'<meta property="og:{k}" content="{e(str(v))}">' for k, v in og.items()], '<meta name="twitter:card" content="summary_large_image">']
+
+
+def pages():
+    out = []
+    for f in sorted(ROOT.rglob("*.html")):
+        rel = f.relative_to(ROOT).as_posix()
+        if rel in SKIP or re.search(r"(^|/)(scripts|og|sources|node_modules)/", rel) or rel.startswith("."):
+            continue
+        out.append((f, rel))
+    return out
+
+
+def ld(key, title, desc, url, reg):
+    kinds, cover, folder, sources = reg["info"].get(key, ["", "", "", ""])
+    if not kinds:
+        return None
+    src = [reg["sources"][k] for k in sources.split() if k in reg["sources"]]
+    d = {"@context": "https://schema.org", "@type": "Dataset", "name": title, "description": desc, "url": url, "version": reg["edition"],
+         "dateModified": reg["updated"], "isAccessibleForFree": True, "creator": {"@type": "Person", "name": "Jiggle Marsian"},
+         "includedInDataCatalog": {"@type": "DataCatalog", "name": "High-Dimensional Universities", "url": SITE},
+         "license": "https://github.com/sthsci/cooked-whatif#licences",
+         "isBasedOn": [f"https://doi.org/{s[2]}" if s[2] else s[3] for s in src if s[2] or s[3]]}
+    if reg["doi"]:
+        d["identifier"] = f"https://doi.org/{reg['doi']}"
+    if folder:
+        d["distribution"] = {"@type": "DataDownload", "contentUrl": f"https://github.com/sthsci/cooked-whatif/tree/main/{folder}", "encodingFormat": "text/csv"}
+    return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
+def cite(reg):
+    """CITATION.cff (GitHub's "Cite this repository") and .zenodo.json (what Zenodo writes on the record when a release is archived)."""
+    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,304 universities in eight regions, put on one scale and drawn "
+             "with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. "
+             "Every figure is tagged as measured, modelled or AI-rated.")
+    words = ["higher education", "universities", "bibliometrics", "dimensionality reduction", "UMAP", "AI exposure", "retractions", "open data"]
+    src = [s for s in reg["sources"].values() if s[2]]
+    q = lambda t: json.dumps(t, ensure_ascii=False)
+    lines = ["# Written by scripts/brand_head.py", "cff-version: 1.2.0", 'message: "If you use this site or its data, please cite it as below, and the sources behind the figures you use."',
+             "type: dataset", f"title: {q(reg['name'])}", f"version: {q(reg['edition'])}", f"date-released: {reg['updated']}",
+             "authors:", "  - family-names: Marsian", "    given-names: Jiggle", f"url: {q(SITE)}", 'repository-code: "https://github.com/sthsci/cooked-whatif"', "license: MIT",
+             *([f"doi: {reg['doi']}"] if reg["doi"] else []), f"abstract: {q(about)}", "keywords:", *[f"  - {w}" for w in words], "references:"]
+    for s in src:
+        lines += ["  - type: generic", f"    title: {q(s[0])}", "    authors:", f"      - name: {q(s[5])}", f"    doi: {s[2]}"]
+    (ROOT / "CITATION.cff").write_text("\n".join(lines) + "\n")
+    z = {"title": reg["name"], "description": f"<p>{about}</p><p>Site: <a href=\"{SITE}\">{SITE}</a>. Code: MIT licence. Data: each source's own licence, listed on the site's methods page and in each folder's README.</p>",
+         "upload_type": "dataset", "version": reg["edition"], "creators": [{"name": "Marsian, Jiggle"}], "access_right": "open", "license": "MIT", "language": "eng", "keywords": words,
+         "related_identifiers": [{"identifier": SITE, "relation": "isSupplementTo", "scheme": "url"}] + [{"identifier": s[2], "relation": "isDerivedFrom", "scheme": "doi"} for s in src]}
+    (ROOT / ".zenodo.json").write_text(json.dumps(z, ensure_ascii=False, indent=2) + "\n")
+
+
+def main():
+    reg = json.loads(subprocess.run(["node", "-e", READ, str(ROOT)], check=True, capture_output=True, text=True).stdout)
+    v = hashlib.sha1(b"".join((ROOT / "assets" / n).read_bytes() for n in SHARED)).hexdigest()[:8]
+    n = 0
+
+    def stamp(f):
+        """?v=<checksum> on each local script and style sheet; the shared ones carry the same one, because nav.js loads some of them itself."""
+        def one(m):
+            path = (ROOT / m[2].removeprefix(LIVE)) if m[2].startswith("/") else (f.parent / m[2]).resolve()
+            if not path.is_file():
+                return m[0]
+            shared = path.parent == ROOT / "assets" and path.name in SHARED
+            return f'{m[1]}{m[2]}?v={v if shared else hashlib.sha1(path.read_bytes()).hexdigest()[:8]}"'
+        return one
+
+    for f, rel in pages():
+        s = f.read_text()
+        m = re.search(r'id="nav" data-base="([^"]*)" data-current="([^"]*)"', s)
+        if not m:
+            print("no header in", rel); continue
+        base, key = m.groups()
+        a = base + "assets/"
+        title = html.unescape(re.search(r"<title>(.*?)</title>", s, re.S).group(1)).strip()
+        d = re.search(r'<meta name="description" content="([^"]*)"', s)
+        url = SITE + re.sub(r"(^|/)index\.html$", r"\1", rel)
+        desc = html.unescape(d.group(1)) if d else title
+        data = ld(key, title, desc, url, reg)
+        block = "\n".join(x for x in [
+            "<!-- brand -->",
+            f'<link rel="icon" href="{a}brand/favicon.svg" type="image/svg+xml">',
+            f'<link rel="alternate icon" href="{a}brand/icon-32.png" sizes="32x32" type="image/png">',
+            f'<link rel="apple-touch-icon" href="{a}brand/icon-180.png">',
+            f'<link rel="manifest" href="{a}brand/site.webmanifest">',
+            '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">',
+            '<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">',
+            *preview(key, title, desc, url),
+            f'<meta name="citation_title" content="{html.escape(title)}">' if data else "",
+            '<meta name="citation_author" content="Marsian, Jiggle">' if data else "",
+            f'<meta name="citation_publication_date" content="{reg["updated"].replace("-", "/")}">' if data else "",
+            f'<meta name="citation_doi" content="{reg["doi"]}">' if reg["doi"] else "",
+            f'<link rel="cite-as" href="https://doi.org/{reg["doi"]}">' if reg["doi"] else "",
+            f'<link rel="stylesheet" href="{a}brand.css?v={v}">',
+            f'<script src="{a}motion.js?v={v}" defer></script>',
+            f'<script type="application/ld+json">{data}</script>' if data else "",
+            "<!-- /brand -->"] if x)
+        s = re.sub(r"<!-- brand -->.*?<!-- /brand -->\n?", "", s, flags=re.S)
+        s = re.sub(r'<meta (?:property="og:[^"]*"|name="twitter:card") content="[^"]*">\n?', "", s)  # older, hand-written ones
+        assert s.count("</head>") == 1, rel
+        s = s.replace("</head>", block + "\n</head>")
+        s = re.sub(r'(<script\b[^>]*?\bsrc="|<link rel="stylesheet" href=")([^":?]+\.(?:js|css))(?:\?v=\w+)?"', stamp(f), s)
+        if s != f.read_text():
+            f.write_text(s); n += 1
+    cite(reg)
+    print(len(pages()), "pages,", n, "changed; shared files", v)
+
+
+if __name__ == "__main__":
+    main()

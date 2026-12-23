@@ -1,0 +1,96 @@
+{
+  "title": "High-Dimensional Universities: an open analysis of 3,304 universities",
+  "description": "<p>Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,304 universities in eight regions, put on one scale and drawn with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. Every figure is tagged as measured, modelled or AI-rated.</p><p>Site: <a href=\"https://sthsci.github.io/cooked-whatif/\">https://sthsci.github.io/cooked-whatif/</a>. Code: MIT licence. Data: each source's own licence, listed on the site's methods page and in each folder's README.</p>",
+  "upload_type": "dataset",
+  "version": "2026.12",
+  "creators": [
+    {
+      "name": "Marsian, Jiggle"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "higher education",
+    "universities",
+    "bibliometrics",
+    "dimensionality reduction",
+    "UMAP",
+    "AI exposure",
+    "retractions",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sthsci.github.io/cooked-whatif/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.48550/arXiv.2205.01833",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23598718",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.13003/c23rw1d9",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.6347574",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/2629489",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2507.07935",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.8081160",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.25318/3710027801-eng",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.25318/3710027701-eng",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.21105/joss.00861",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41587-026-03220-2",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/10-AOAS439",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1002/wics.1246",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}
