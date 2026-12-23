@@ -11,8 +11,8 @@
 # NP > 1 runs it on NP cores through MPI (needs mpi4py and an MPI installation); NP=1 (default) uses one core.
 #
 # Input (written by `python3 -I scripts/bonsai_world.py prep`): data/bonsai_input/
-#   features.txt             the 10 space measures x 3,304 universities, z-scored, capped at +-3, weighted by block
-#   standard_deviations.txt  matching error bars (0.1 measured, 0.5 estimated, 5.0 missing; times the same weights)
+#   features.txt             the 11 space measures x 3,304 universities, z-scored, capped at +-3, weighted by block
+#   standard_deviations.txt  matching error bars (0.1 measured, 0.5 estimated, 5.0 missing, 0.1 to 1 for retraction rates; times the same weights)
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
 : "${BONSAI_DIR:?set BONSAI_DIR to a clone of Bonsai-data-representation}"

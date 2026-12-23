@@ -1,11 +1,11 @@
 """
 A Bonsai tree of every university in the world pool, in the same space as the atlas's PCA, UMAP and t-SNE
-(scripts/space_world.py: ten measures, weighted by block; tuition is shown on the cards but takes no part in distances).
+(scripts/space_world.py: eleven measures, weighted by block; tuition is shown on the cards but takes no part in distances).
 
 Bonsai (de Groot, Morillo Leonardo, Pachkov & van Nimwegen, University of Basel; Nature Biotechnology, 2026;
 code at github.com/dhdegroot/Bonsai-data-representation under CC BY-NC 4.0) finds the most likely tree that links
 all the universities: the length of the path between two of them along the branches stands for how far apart they
-are in the ten measures. A tree can be drawn flat without folding, so the branches are drawn to scale; what is lost
+are in the eleven measures. A tree can be drawn flat without folding, so the branches are drawn to scale; what is lost
 goes in fitting the measures to a tree, and straight-line distance means little (follow the branches instead). Same
 official code and commit as the regional editions' trees; no Bonsai code is redistributed here.
 
@@ -13,7 +13,7 @@ official code and commit as the regional editions' trees; no Bonsai code is redi
     BONSAI_DIR=... PYTHON=... [NP=4] scripts/run_bonsai.sh        # data/bonsai_output/final_bonsai*, then post:
     BONSAI_DIR=... $PYTHON -I scripts/bonsai_world.py post          # atlas-bonsai.js, data/atlas_bonsai.csv
 
-Inputs. The ten space measures, z-scored across the pool, capped at +-3 and weighted by block exactly as in
+Inputs. The eleven space measures, z-scored across the pool, capped at +-3 and weighted by block exactly as in
 embed_world.py (research volume and highly cited share x 0.83, the five subject-mix measures x 0.59, the rest x 1).
 Bonsai takes an error bar for every value, which lets it treat gaps honestly instead of counting them as average. In
 pool standard deviations, before the same weighting:
@@ -21,8 +21,9 @@ pool standard deviations, before the same weighting:
 - an estimate: 0.5 (research volume or highly cited share estimated from OpenAlex for universities outside the Leiden
   Ranking; AI exposure, hands-on work and the STEM, health and arts shares from the research proxy where there are
   no open data on graduates by field);
+- a retraction rate: its own error bar, from 0.1 for a large university to 1 for one with few papers (space_world.py);
 - no data: value 0 with an error bar of 5, which carries almost no information (as in the regional editions).
-All ten measures are kept (Bonsai's own rescaling is off).
+All eleven measures are kept (Bonsai's own rescaling is off).
 
 post draws the tree with Bonsai-scout's own layout (equal angle, then equal daylight; from BONSAI_DIR) and writes
 atlas-bonsai.js (window.ATLAS_BONSAI: positions of every university and every inner node, the branches, and how
@@ -66,8 +67,7 @@ def prep(out=IN):
     (out / "geneID.txt").write_text("\n".join(SPACE_KEYS) + "\n")
     raw = np.where(np.isnan(sp["Ss"]), SD_MISSING, sp["Ss"] / sp["wt"])
     print(f"{len(w)} universities x {len(SPACE_KEYS)} measures -> {out}; weights {dict(zip(SPACE_KEYS, sp['wt'].round(3)))}")
-    print("error bars:", {k: dict(measured=int(np.isclose(raw[:, j], SD_MEASURED).sum()), estimated=int(np.isclose(raw[:, j], SD_ESTIMATED).sum()),
-                                  missing=int(np.isclose(raw[:, j], SD_MISSING).sum())) for j, k in enumerate(SPACE_KEYS)})
+    print("error bars:", {k: {str(v): int(c) for v, c in zip(*np.unique(raw[:, j].round(3), return_counts=True))} for j, k in enumerate(SPACE_KEYS)})
 
 
 def knn_sets(D, k):
@@ -152,7 +152,7 @@ def post(results=OUT):
     # how many branch points (inner nodes with three or more branches) and how many universities sit on an inner node
     deg = np.bincount(E.ravel(), minlength=nn)
     blob = dict(
-        built="2026-12-18", n=n, nodes=nn, xy=[round(float(v), 4) for v in allxy.ravel()],
+        built="2026-12-23", n=n, nodes=nn, xy=[round(float(v), 4) for v in allxy.ravel()],
         edges=[int(v) for v in E.ravel()], len=[round(float(v), 4) for v in L],
         fidelity=fid, k_nn=K_NN, leaves=int((deg[:n] == 1).sum()),
         sd=dict(measured=SD_MEASURED, estimated=SD_ESTIMATED, missing=SD_MISSING), weighted=True,

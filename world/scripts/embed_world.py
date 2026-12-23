@@ -1,16 +1,17 @@
 """
-Every university in the world pool on one map: PCA, UMAP and t-SNE of the ten measures the regional editions share,
-with tuition shown alongside but kept out of the distances, and profile groups two ways (k-means and a mixture model).
+Every university in the world pool on one map: PCA, UMAP and t-SNE of eleven measures (ten the regional editions share,
+and the retraction rate), with tuition shown alongside but kept out of the distances, and profile groups two ways (k-means and a mixture model).
 
     python3 -I scripts/build_world.py     # data/world.csv (run first)
     python3 -I scripts/tuition_world.py   # data/tuition.csv (run before this)
+    python3 -I scripts/retraction_index.py    # data/retraction_index.csv (run before this)
     NP=4 python3 -I scripts/groups_world.py   # data/groups.json (profile groups; heavy, best on a server)
     python3 -I scripts/embed_world.py     # data/atlas.csv, atlas.js, atlas-preview.js (home page)
 
 The space (scripts/space_world.py, shared with the Bonsai tree): research volume (log papers), highly cited share,
 global profile (log Wikipedia language editions), AI exposure, hands-on work, age (log years), share of women
-graduates, and the STEM, health and arts & humanities shares, each z-scored across the pool and capped at +-3, then
-weighted by block (Multiple Factor Analysis) so that the five subject-mix measures, which largely move together,
+graduates, the STEM, health and arts & humanities shares, and the retraction rate (log), each z-scored across the pool
+and capped at +-3, then weighted by block (Multiple Factor Analysis) so that the five subject-mix measures, which largely move together,
 count about as much as one measure. Tuition (log of US$ PPP + 1,000, data/tuition.csv) is shown on every card and can
 colour the map, but takes no part in the distances: country explains 77% of it. For the maps and k-means, a missing
 value counts as average (0); the mixture model treats it as unknown instead.
@@ -56,6 +57,7 @@ WORDS = {
     "hands_on": ("more hands-on", "more desk-based"), "age": ("older", "younger"), "women": ("more women", "more men"),
     "stem": ("more STEM", "less STEM"), "health": ("more health", "less health"),
     "arts": ("more arts & humanities", "fewer arts & humanities"), "tuition": ("higher fees", "lower fees"),
+    "retract": ("more retractions", "fewer retractions"),
 }
 
 
@@ -67,7 +69,7 @@ def describe_group(c, labels):
 
 
 def name_group(c, labels, taken=()):
-    """A plain name for a group's centre (z-scores of the ten space measures), from the pattern of its measures;
+    """A plain name for a group's centre (z-scores of the eleven space measures), from the pattern of its measures;
     the first rule that fits and whose name is not yet taken."""
     v = dict(zip(labels, c))
     rules = [
@@ -79,6 +81,7 @@ def name_group(c, labels, taken=()):
         (v["profile"] > 0.5 and v["age"] > 0.4, "Older, well-known universities"),
         (v["arts"] > 0.3 and v["profile"] > 0, "Arts-strong comprehensive universities"),
         (v["profile"] > 0.3 and abs(v["stem"]) < 0.5 and v["research"] > -0.3, "Broad comprehensive universities"),
+        (v["arts"] > 0.3 and v["research"] > -0.5, "Arts-leaning comprehensive universities"),
         (v["research"] < -0.8 and v["stem"] < -0.4, "Teaching-focused colleges"),
         (v["stem"] > 1.0, "Technical universities"),
         (v["arts"] > 1.0, "Arts and humanities colleges"),
@@ -140,20 +143,20 @@ def grouping(w, sp, G, key):
     """One of the two groupings in data/groups.json, named and described for the atlas."""
     g = G[key]
     lab, same, K = np.array(g["labels"]), np.array(g["refit_same"]), g["k"]
-    cent = np.array(g["centres"])                     # unweighted z-scores of the ten space measures
+    cent = np.array(g["centres"])                     # unweighted z-scores of the eleven space measures
     Zt = sp["Z"][:, KEYS.index("tuition")]
     proxy = (w.field_source == "research proxy").to_numpy()
     groups, taken = [], []
     for k in range(K):
-        mm, c11 = lab == k, np.zeros(len(KEYS))
-        c11[SPACE] = cent[k]
-        c11[KEYS.index("tuition")] = np.nanmean(Zt[mm])  # members' average fee, for comparison only
+        mm, c = lab == k, np.zeros(len(KEYS))
+        c[SPACE] = cent[k]
+        c[KEYS.index("tuition")] = np.nanmean(Zt[mm])  # members' average fee, for comparison only
         name = name_group(cent[k], SPACE_KEYS, taken)
         taken.append(name)
         sure = mm & (same >= 100 * SURE)
         groups.append(dict(name=name, desc=describe_group(cent[k], SPACE_KEYS), n=int(mm.sum()), sure=int(sure.sum()),
                            est=round(float(proxy[mm].mean()), 2),  # share whose subject mix is estimated from research
-                           centroid=[round(float(v), 2) for v in c11],
+                           centroid=[round(float(v), 2) for v in c],
                            eds={e: int(v) for e, v in w.ed[mm].value_counts().items()},
                            # best known among those that stay in the group; others if fewer than three do
                            examples=(w[sure].sort_values("fame", ascending=False).short.head(3).tolist() +
@@ -194,9 +197,9 @@ def main():
 
     pca = PCA(n_components=4, random_state=SEED).fit(X)
     P = pca.transform(X)
-    R = corr_with(Z, P)                                # how each of the eleven measures goes with each axis
-    # sign convention: PC1 points towards global profile, PC2 towards AI exposure, PC3 towards research volume, PC4 towards age
-    for j, key in [(0, "profile"), (1, "ai"), (2, "research"), (3, "age")]:
+    R = corr_with(Z, P)                                # how each of the twelve measures goes with each axis
+    # sign convention: PC1 points towards global profile, PC2 towards retractions, PC3 towards AI exposure, PC4 towards age
+    for j, key in [(0, "profile"), (1, "retract"), (2, "ai"), (3, "age")]:
         if R[KEYS.index(key), j] < 0:
             P[:, j] *= -1
             R[:, j] *= -1
@@ -212,6 +215,17 @@ def main():
     G = json.loads((ROOT / "data" / "groups.json").read_text())
     assert G["ids"] == w.id.tolist(), "data/groups.json is out of date: rerun scripts/groups_world.py"
     GR = {key: grouping(w, sp, G, key) for key in ("km", "mix")}
+
+    # what the newest measure, the retraction rate, changes: neighbours in the same space without it (it is a block of its
+    # own, so the other weights stay as they are), and how much of each measure the country alone explains
+    ed = w.ed.to_numpy()
+    near10 = lambda A: NearestNeighbors(n_neighbors=K_NN + 1).fit(A).kneighbors(A, return_distance=False)[:, 1:]
+    old, now = near10(np.delete(X, SPACE_KEYS.index("retract"), axis=1)), near10(X)
+    by_country = {k: 1 - np.nanvar(Z[:, j] - pd.Series(Z[:, j]).groupby(w.country.to_numpy()).transform("mean")) / np.nanvar(Z[:, j]) for j, k in enumerate(KEYS)}
+    effect = dict(mix_without=round(float((ed[old] != ed[:, None]).mean()), 3),
+                  kept=round(float(np.mean([len(set(a) & set(b)) / K_NN for a, b in zip(old, now)])), 3),
+                  country=round(float(by_country["retract"]), 2), country_tuition=round(float(by_country["tuition"]), 2),
+                  country_others=round(float(max(by_country[k] for k in SPACE_KEYS if k != "retract")), 2))
 
     # neighbours in the space
     nn = NearestNeighbors(n_neighbors=60).fit(X)
@@ -231,19 +245,22 @@ def main():
 
     hype, look, r2 = lookalike_fame(w, Zfill, KEYS)
 
+    ri = pd.read_csv(ROOT / "data" / "retraction_index.csv").set_index("id").loc[w.id]
+    cell = lambda col, d: [None if pd.isna(v) else round(float(v), d) if d else int(v) for v in ri[col]]
+
     out = pd.DataFrame({"id": w.id, "ed": w.ed, "name": w.name,
                         "pc1": P[:, 0], "pc2": P[:, 1], "pc3": P[:, 2], "pc4": P[:, 3],
                         "umap1": U[:, 0], "umap2": U[:, 1], "tsne1": T[:, 0], "tsne2": T[:, 1],
                         **{c: v for key in ("km", "mix") for c, v in group_columns(G, GR, key).items()},
                         "nearest_abroad": [w.id.iat[j] if j >= 0 else "" for j in abroad],
-                        "tuition_ppp": w.tuition_ppp, "fame_vs_lookalikes": hype})
+                        "tuition_ppp": w.tuition_ppp, "retractions_per_10000": w.retract_rate, "fame_vs_lookalikes": hype})
     out.round(4).to_csv(ROOT / "data" / "atlas.csv", index=False)
 
     r3 = lambda a: [round(float(v), 3) for v in np.asarray(a).ravel()]
     Ps = P / np.percentile(np.abs(P[:, :2]), 99)
     wt = dict(zip(SPACE_KEYS, sp["wt"]))
     blob = dict(
-        built="2026-12-18", n=n, ids=w.id.tolist(),
+        built="2026-12-23", n=n, ids=w.id.tolist(),
         features=[dict(key=k, label=l, space=bool(b), block=b, weight=round(float(wt[k]), 3) if b else 0)
                   for k, _, _, l, b in FEATURES],
         blocks={b: dict(name=BLOCK_NAMES[b], eig=round(v, 2)) for b, v in sp["lam"].items()},
@@ -258,6 +275,9 @@ def main():
         feat=[r3(Zfill[:, j]) for j in range(Z.shape[1])],
         tuition=dict(usd=[None if pd.isna(v) else int(v) for v in w.tuition_ppp],
                      basis=["" if pd.isna(b) else b[0] for b in w.basis]),  # i(nstitution), r(egulated), c(ountry)
+        # retracted papers and papers published, 2015-2024, with the two rates per 10,000 (scripts/retraction_index.py)
+        retr=dict(rate=cell("rate_per_10000", 2), copy=cell("plagiarism_duplication_per_10000", 2), n=cell("retracted", 0), papers=cell("papers_2015_2024", 0),
+                  effect=effect),
         hype=dict(z=[None if np.isnan(v) else round(float(v), 3) for v in hype], look=look, k=K_LOOK, r2=round(r2, 3),
                   by=LOOK),
     )
@@ -273,6 +293,7 @@ def main():
     print("fidelity", fid)
     print(f"neighbours from another region: {region_mix.mean():.3f} (if region did not matter: {expected:.3f})",
           blob["mix"]["by_ed"])
+    print("retraction rate:", effect, "| country explains", {k: round(float(v), 2) for k, v in by_country.items()})
     print(f"the two groupings agree at ARI {G['agree']}")
     for key in ("km", "mix"):
         print(key, GR[key]["summary"] if key == "km" else {k: v for k, v in GR[key]["summary"].items() if k != "table"})

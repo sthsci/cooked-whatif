@@ -104,10 +104,7 @@ details.lon summary:hover { color: var(--ink); }
 .ed .links a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .ed.soon { box-shadow: none; border-style: dashed; }
 .mock { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 10px 13px; display: flex; flex-direction: column; gap: 4px; aspect-ratio: 420 / 220; justify-content: center; overflow: hidden; }
-@media (min-width: 1000px) { /* five cards: three, then two */
-  #tools .editions { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  #tools .ed { grid-column: span 2; } #tools .ed:nth-child(n+4) { grid-column: span 3; } #tools .ed:nth-child(n+4) .mock { aspect-ratio: auto; min-height: 112px; }
-}
+@media (min-width: 1000px) { #tools .editions { grid-template-columns: repeat(3, minmax(0, 1fr)); } } /* six cards: three and three */
 .mock .mk { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
 .mock b { font-size: 15.5px; line-height: 1.15; letter-spacing: -.01em; }
 .mock span { color: var(--ink-2); font-size: 12.5px; line-height: 1.3; }
@@ -127,9 +124,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <p class="views"><span>Atlas views</span><a href="world/atlas.html#m=pca">PCA</a><a href="world/atlas.html#m=umap">UMAP</a><a href="world/atlas.html#m=tsne&amp;c=group">t-SNE</a><a href="world/atlas.html#m=bonsai">Bonsai tree</a><a href="world/atlas.html#m=research">Research</a><a href="world/atlas.html#m=fees&amp;c=region">Fame &amp; fees</a></p>
     </div>
     <figure class="hmap" id="heroMap">
-      <canvas role="img" aria-label="Map of every university on the site, placed by similarity on ten shared measures and coloured by profile group"></canvas>
+      <canvas role="img" aria-label="Map of every university on the site, placed by similarity on eleven shared measures and coloured by profile group"></canvas>
       <div class="htip" hidden></div>
-      <figcaption>Each dot is one of <span id="heroN">3,304</span> universities, placed near the ones most like it on ten shared measures (UMAP) and coloured by profile group. Hover a group, or click to open it in the atlas.</figcaption>
+      <figcaption>Each dot is one of <span id="heroN">3,304</span> universities, placed near the ones most like it on eleven shared measures (UMAP) and coloured by profile group. Hover a group, or click to open it in the atlas.</figcaption>
       <div class="gkey" id="heroKey"></div>
     </figure>
   </header>
@@ -229,6 +226,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <svg id="pvRes" viewBox="0 0 420 220" role="img" aria-label="Preview: universities (grey dots) and national research organisations (diamonds) by research volume and highly cited share"></svg>
         <p>CAS, CNRS, the Max Planck Society, NIH and about 100 more national research organisations, set against every university on research volume and citations.</p>
         <div class="links"><a class="go" href="research/">Open the chart</a><a href="world/atlas.html#m=research">On the atlas</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick">3,046 universities</span>
+        <h3>Retraction index</h3>
+        <div class="mock" aria-hidden="true">
+          <span class="mk">Retracted per 10,000 papers</span>
+          <b>EU 4.5 · US 5.2 · UK 6.3 · East Asia 26</b>
+          <span>Articles and reviews published 2015–2024.</span>
+        </div>
+        <p>How many of each university's papers were withdrawn, and why: plagiarism, paper mills, fake data, ethics or honest error.</p>
+        <div class="links"><a class="go" href="retractions/">Open the index</a><a href="world/atlas.html#m=umap&amp;c=retract">On the atlas</a></div>
       </article>
       <article class="ed">
         <span class="kick">285 universities · CS and EEE</span>

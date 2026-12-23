@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Every university on one map: PCA, UMAP, t-SNE and Bonsai</title>
-<meta name="description" content="All 3,304 universities from this site's regional editions (the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East) on one map, placed by ten shared measures with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
+<meta name="description" content="All 3,304 universities from this site's regional editions (the UK, the EU, the US, Canada, Australia and New Zealand, East Asia, South and Southeast Asia and the Middle East) on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI exposure of degrees and universities">
 <meta property="og:title" content="Every university on one map">
-<meta property="og:description" content="All 3,304 universities from eight regions on one map, placed by ten shared measures with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
+<meta property="og:description" content="All 3,304 universities from eight regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/world/atlas.html">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/atlas.png">
 <meta property="og:image:width" content="1200">
@@ -176,7 +176,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <span class="kicker">All regions together</span>
     <h1>Every university on one map</h1>
-    <p class="lede"><b id="nAll">3,304</b> universities from the eight regional editions of this site, placed by ten measures they all share: research, citations, global profile, AI exposure, hands-on work, age, women graduates and the STEM, health and arts shares. Tuition is on every card too, but does not decide who sits near whom. PCA, UMAP and t-SNE each fold those ten dimensions into two in their own way; Bonsai grows them into a tree instead. Switch between them and watch the universities move. Two more views need no folding: Research places them by research alone, next to <a href="../research/">national research organisations</a> such as CAS, CNRS, the Max Planck Society and NIH, and Fame &amp; fees sets what each charges against how much better or less known it is than the universities most like it.</p>
+    <p class="lede"><b id="nAll">3,304</b> universities from the eight regional editions of this site, placed by eleven measures: research, citations, global profile, AI exposure, hands-on work, age, women graduates, the STEM, health and arts shares, and <a href="../retractions/">how often their papers are retracted</a>. Tuition is on every card too, but does not decide who sits near whom. PCA, UMAP and t-SNE each fold those eleven dimensions into two in their own way; Bonsai grows them into a tree instead. Switch between them and watch the universities move. Two more views need no folding: Research places them by research alone, next to <a href="../research/">national research organisations</a> such as CAS, CNRS, the Max Planck Society and NIH, and Fame &amp; fees sets what each charges against how much better or less known it is than the universities most like it.</p>
   </header>
 
   <div class="bar">
@@ -187,7 +187,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </div>
   <div class="legend" id="legend"></div>
   <div class="plotwrap" id="plotwrap">
-    <svg id="plot" role="img" aria-label="Scatter plot of every university, placed by similarity across ten measures"></svg>
+    <svg id="plot" role="img" aria-label="Scatter plot of every university, placed by similarity across eleven measures"></svg>
     <div class="tools">
       <button type="button" id="arrBtn" aria-pressed="true" title="Show how each measure points (PCA)">Arrows</button>
       <button type="button" id="lblBtn" aria-pressed="true">Labels</button>
@@ -196,18 +196,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <div class="axcap" id="axcap"></div>
     <div class="card" id="card" hidden></div>
   </div>
-  <p class="hint">Scroll or pinch to zoom, drag to pan. Hover a dot for its profile; click it to pin it and draw lines to the universities most like it in all ten measures (in the Bonsai view, the lines follow the branches). In the Research view, the diamonds are national research organisations; in Fame &amp; fees, the lines go to a university's closest look-alikes.</p>
+  <p class="hint">Scroll or pinch to zoom, drag to pan. Hover a dot for its profile; click it to pin it and draw lines to the universities most like it in all eleven measures (in the Bonsai view, the lines follow the branches). In the Research view, the diamonds are national research organisations; in Fame &amp; fees, the lines go to a university's closest look-alikes.</p>
   <p class="mnote" id="mNote"></p>
 
   <section>
     <h2>How faithful is each picture?</h2>
-    <p class="sub">Ten dimensions cannot fit in two without loss. One test: take each university's <span id="kNN">10</span> most similar universities in the ten measures, and count how many are still among its nearest dots on the map. Trustworthiness (0 to 1) asks the reverse: are the dots that look close really alike?</p>
+    <p class="sub">Eleven dimensions cannot fit in two without loss. One test: take each university's <span id="kNN">10</span> most similar universities in the eleven measures, and count how many are still among its nearest dots on the map. Trustworthiness (0 to 1) asks the reverse: are the dots that look close really alike?</p>
     <div class="grid3" id="fid"></div>
   </section>
 
   <section>
     <h2 id="grpH">Profile groups, two ways</h2>
-    <p class="sub" id="grpSub">Two methods sort the universities into groups by their ten measures. Switch between them here or above the map. Click a group to show it alone.</p>
+    <p class="sub" id="grpSub">Two methods sort the universities into groups by their eleven measures. Switch between them here or above the map. Click a group to show it alone.</p>
     <div class="gm"><span class="seg" id="gmSeg" role="group" aria-label="Grouping method"></span><span class="sub" id="gmNote" style="margin:0"></span></div>
     <div class="scroll"><table class="load cmp" id="gmCmp"></table></div>
     <div class="groups" id="groups"></div>
@@ -231,17 +231,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <div class="method">
       <div>
         <p><b>The universities.</b> <span id="poolDesc">Every university in the regional editions of this site.</span> Each edition chose its universities in its own way, so this is broad but not a census of the world.</p>
-        <p><b>The ten measures.</b> Research volume (Leiden Ranking papers 2021–2024, or OpenAlex works scaled to Leiden), highly cited share (Leiden's top 10%, or OpenAlex citedness calibrated to it), global profile (Wikipedia language editions), AI exposure and hands-on work (the Microsoft Research scores of each university's graduate fields), age, the share of women graduates, and the STEM (without health), health and arts &amp; humanities shares. Research volume, profile and age are logged. Each measure is z-scored across all universities and capped at ±3. They are the measures of the <a href="./">World #1 page</a>, except that women's share is used as it is rather than as distance from 50%.</p>
+        <p><b>The eleven measures.</b> Research volume (Leiden Ranking papers 2021–2024, or OpenAlex works scaled to Leiden), highly cited share (Leiden's top 10%, or OpenAlex citedness calibrated to it), global profile (Wikipedia language editions), AI exposure and hands-on work (the Microsoft Research scores of each university's graduate fields), age, the share of women graduates, the STEM (without health), health and arts &amp; humanities shares, and the retraction rate (below). Research volume, profile, age and retraction rate are logged. Each measure is z-scored across all universities and capped at ±3. The first ten are the measures of the <a href="./">World #1 page</a>, except that women's share is used as it is rather than as distance from 50%.</p>
         <p><b>Weighting.</b> Some measures move together, and counting each one fully would let their shared pattern decide most distances: the five subject-mix measures (AI exposure, hands-on work and the three field shares) would carry about half of every distance. So the measures are weighted by block, as in multiple factor analysis: each block is scaled so that its strongest shared pattern counts as much as one measure. <span id="wDesc"></span> In the maps and k-means a missing value counts as average; the mixture model treats it as unknown instead.</p>
         <p><b>Tuition.</b> What a home student pays a year in tuition and compulsory fees for a full-time first degree, at sticker price, before grants, scholarships or loans, for the latest year available (mostly 2024/25 to 2026/27). <span id="feeCov"></span> Each figure is either the university's own (published, or reported in official statistics), a fee set by law for every university of its kind (England's cap, free public universities in much of Europe and the Middle East), or, where neither exists, a country's typical fee for its sector, marked ‡ in the card. Fees are converted to US dollars at purchasing power for household consumption (World Bank, for the fee's year), so a fee weighs what it costs in its own country, not at the exchange rate. Every figure and its source is listed in <a href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/tuition.csv">tuition.csv</a>. Tuition is shown on every card, can colour the map and drives the Fame &amp; fees view, but takes no part in placing universities, in their neighbours or in the profile groups: country alone explains about three quarters of the differences in fees, so inside the distances tuition mostly marked out each country. A university without a reliable figure is left out of Fame &amp; fees.</p>
       </div>
       <div>
         <p><b>The maps.</b> PCA: the first four principal components of the standardised measures. UMAP: 30 neighbours, minimum distance 0.35. t-SNE: perplexity 40, started from PCA. All are seeded, so the picture is the same on every visit. UMAP and t-SNE axes have no units; only who sits near whom carries meaning, and the size of and gaps between clusters are not to scale.</p>
-        <p><b>The Bonsai tree.</b> Bonsai, by Daan de Groot, Sarah Morillo Leonardo, Mikhail Pachkov and Erik van Nimwegen at the University of Basel (<i>Nature Biotechnology</i>, 2026; <a href="https://github.com/dhdegroot/Bonsai-data-representation">code</a>, CC BY-NC 4.0), was built for single-cell biology: it finds the most likely tree linking the objects, so that the path between two of them along the branches matches how far apart they are in all their measures. Here it runs on the same ten weighted measures as the other maps. Bonsai takes an error bar for every value: 0.1 standard deviations for a measured value, 0.5 for an estimate (research figures from OpenAlex, or field shares from the research proxy), and a gap gets an error bar so wide (5) that it carries almost no information, instead of counting as average; the error bars are weighted like the measures. The drawing is Bonsai-scout's equal-daylight layout. Its inner nodes are not universities but the branch points between them.</p>
-        <p><b>The Research view.</b> No folding: research volume across (log scale) and highly cited share up, the first two of the ten measures. The diamonds are the state-level research organisations of the <a href="../research/">Research powerhouses</a> page, on the same scale: OpenAlex works over all their institutes, converted to the Leiden Ranking's paper counts, and their share of the world's 10% most cited papers, calibrated to Leiden's. They have no graduates, so they appear in this view only. <span id="noRS"></span></p>
+        <p><b>The Bonsai tree.</b> Bonsai, by Daan de Groot, Sarah Morillo Leonardo, Mikhail Pachkov and Erik van Nimwegen at the University of Basel (<i>Nature Biotechnology</i>, 2026; <a href="https://github.com/dhdegroot/Bonsai-data-representation">code</a>, CC BY-NC 4.0), was built for single-cell biology: it finds the most likely tree linking the objects, so that the path between two of them along the branches matches how far apart they are in all their measures. Here it runs on the same eleven weighted measures as the other maps. Bonsai takes an error bar for every value: 0.1 standard deviations for a measured value, 0.5 for an estimate (research figures from OpenAlex, or field shares from the research proxy), and 0.1 to 1 for a retraction rate, depending on how many papers it rests on. A gap gets an error bar so wide (5) that it carries almost no information, instead of counting as average; the error bars are weighted like the measures. The drawing is Bonsai-scout's equal-daylight layout. Its inner nodes are not universities but the branch points between them.</p>
+        <p><b>The Research view.</b> No folding: research volume across (log scale) and highly cited share up, the first two of the eleven measures. The diamonds are the state-level research organisations of the <a href="../research/">Research powerhouses</a> page, on the same scale: OpenAlex works over all their institutes, converted to the Leiden Ranking's paper counts, and their share of the world's 10% most cited papers, calibrated to Leiden's. They have no graduates, so they appear in this view only. <span id="noRS"></span></p>
         <p><b>The Fame &amp; fees view.</b> Its idea comes from a chart shared online (credited below) that sorted famous universities into overrated and underrated by cost. Here “overrated” has a definition: for each university, find the <span id="kLook">15</span> universities most like it in research volume, highly cited share and the STEM, health and arts shares (the standardised measures, as above), and compare its global profile (log Wikipedia languages, in standard deviations) with their average. Positive: better known than its look-alikes; negative: less known. The look-alikes explain <span id="r2Look">about half</span> of the spread in fame. Age and fees are left out of the comparison on purpose: old universities are famous partly for being old, and the chart asks how fame relates to fees. Fame on Wikipedia also follows language, sport, politics and history, so the score says how a name travels, not how good a university is. Across: tuition on a scale that is logarithmic above about $1,000 and runs down to free. The quadrants split at the dashed lines: as well known as its look-alikes, and the median fee. Dots are spread a few pixels sideways so universities with the same fee can be seen.</p>
+        <p><b>Retractions.</b> Papers published 2015–2024 and since retracted, per 10,000 published, from the open Retraction Watch database and OpenAlex. A small university's rate is drawn towards the typical one, because one or two retractions there say little; one with fewer than 500 papers has no rate. How papers are matched, the reasons, and what the numbers can and cannot say are on the <a href="../retractions/">Retraction index</a> page. The rate joined the measures that place universities in December 2026. <span id="retrEffect"></span> Plagiarism and duplication alone can colour the map, but place no one: most universities have too few such cases.</p>
         <p><b>The profile groups.</b> <span id="grpMethod"></span></p>
-        <p><b>Neighbours.</b> The lines drawn from a pinned university, and the “most alike” names in its card, are computed in all ten weighted measures, not on the map. Comparing them with the map shows what each method keeps and what it loses.</p>
+        <p><b>Neighbours.</b> The lines drawn from a pinned university, and the “most alike” names in its card, are computed in all eleven weighted measures, not on the map. Comparing them with the map shows what each method keeps and what it loses.</p>
         <p><b>Not included.</b> Size and international students (the UK's open graduate data counts only UK-domiciled graduates), pay and entry grades (not shared by every edition). Mainland China, Japan and much of the world have no open data by university and field.</p>
       </div>
     </div>
@@ -258,7 +259,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             crossorigin="anonymous" async></script>
   </section>
 
-  <footer><b>Acknowledgement.</b> The site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. The Fame &amp; fees view is after “The most overrated universities :)” by @shokhkarim1212. Built with Claude (Opus 5.5) as a test; none of these authors has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr; Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Tuition: official fee data and university fee pages, each listed in <a href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/tuition.csv">tuition.csv</a> (among them IPEDS, Eurydice, Statistics Canada, Australia's Department of Education, Taiwan's Ministry of Education, KOSAF via data.go.kr, Hong Kong's government, China's provincial fee standards, YÖK Atlas and UNESCO's PEER profiles); price levels: World Bank PPP conversion factors and exchange rates (CC BY 4.0), and the Asian Development Bank's ICP 2021 results for Taiwan. Methods: scikit-learn (PCA, t-SNE), umap-learn, k-means (scikit-learn), a Student-t mixture (Peel and McLachlan, <i>Statistics and Computing</i>, 2000) fitted by extreme deconvolution (Bovy, Hogg and Roweis, <i>Annals of Applied Statistics</i>, 2011; implemented here), Bonsai and Bonsai-scout (de Groot, Morillo Leonardo, Pachkov and van Nimwegen, University of Basel; CC BY-NC 4.0). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
+  <footer><b>Acknowledgement.</b> The site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring. The Fame &amp; fees view is after “The most overrated universities :)” by @shokhkarim1212. Built with Claude (Opus 5.5) as a test; none of these authors has any connection to this page. <b>Data.</b> CWTS Leiden Ranking Open Edition 2026 (CC0); OpenAlex (CC0); Retraction Watch database (Crossref); Wikidata (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); UK: DfE LEO graduate outcomes (OGL v3.0); EU: ETER (CC BY 4.0); US: IPEDS (US Department of Education); Canada: Statistics Canada (Statistics Canada Open Licence); Australia: Department of Education award course completions and the TEQSA National Register; New Zealand: Ministry of Education (Education Counts) and the Tertiary Education Commission; Taiwan: Ministry of Education (Open Government Data License); South Korea: Ministry of Education and KEDI via data.go.kr; Hong Kong: University Grants Committee via DATA.GOV.HK; Turkey: Council of Higher Education (YÖK) higher education statistics 2023–24; Malaysia: Ministry of Higher Education statistics 2024; Singapore: Ministry of Education via data.gov.sg (Singapore Open Data Licence); ROR (CC0). Tuition: official fee data and university fee pages, each listed in <a href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/tuition.csv">tuition.csv</a> (among them IPEDS, Eurydice, Statistics Canada, Australia's Department of Education, Taiwan's Ministry of Education, KOSAF via data.go.kr, Hong Kong's government, China's provincial fee standards, YÖK Atlas and UNESCO's PEER profiles); price levels: World Bank PPP conversion factors and exchange rates (CC BY 4.0), and the Asian Development Bank's ICP 2021 results for Taiwan. Methods: scikit-learn (PCA, t-SNE), umap-learn, k-means (scikit-learn), a Student-t mixture (Peel and McLachlan, <i>Statistics and Computing</i>, 2000) fitted by extreme deconvolution (Bovy, Hogg and Roweis, <i>Annals of Applied Statistics</i>, 2011; implemented here), Bonsai and Bonsai-scout (de Groot, Morillo Leonardo, Pachkov and van Nimwegen, University of Basel; CC BY-NC 4.0). Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
@@ -286,16 +287,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const METHODS = [["pca", "PCA"], ["umap", "UMAP"], ["tsne", "t-SNE"], ...(B ? [["bonsai", "Bonsai"]] : []), ["research", "Research"], ...(A.hype ? [["fees", "Fame & fees"]] : [])];
   const FOLD = METHODS.filter(m => m[0] !== "research" && m[0] !== "fees");  // the views that use all the measures
   const F = A.features, NF = F.length;
-  const JT = F.findIndex(f => f.key === "tuition"), JH = NF, HY = A.hype, TU = A.tuition || { usd: [], basis: [] };
-  const CF = HY ? [...F, { key: "hype", label: "Fame vs look-alikes" }] : F;  // what the dots can be coloured by: the measures, and fame vs look-alikes
+  const JT = F.findIndex(f => f.key === "tuition"), JR = F.findIndex(f => f.key === "retract"), JH = NF, JC = NF + 1, HY = A.hype, TU = A.tuition || { usd: [], basis: [] };
+  const RT = A.retr;  // retracted papers per 10,000 published: all reasons (a measure like the others) and plagiarism or duplication (a colour only)
+  const CF = [...F, { key: "hype", label: "Fame vs look-alikes" }, { key: "copied", label: "Plagiarism & duplication" }];  // what the dots can be coloured by
   const NUM = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
   const NS = F.filter(f => f.space !== false).length, NW = NUM[NS] || String(NS);  // the measures that place universities (tuition is shown, not used)
   const PCL = A.pca.corr || A.pca.loadings;  // how each measure goes with each principal component
   const GS = A.groupings, SURE = 0.8;  // the two groupings; "clearly in a group": in it in 80% or more of refits
   GS.order.forEach(k => { GS[k].key = k; GS[k].oddSet = new Set(GS[k].odd || []); });
   let GM = GS[GS.default];  // the grouping shown
-  const MKEY = W.measures.map(m => m.key);
-  const PX = new Set([3, 4, 7, 8, 9]);  // measures that come from the field mix, so from the research proxy where px  // World #1 keys, same order as the features
+  const MKEY = W.measures.map(m => m.key);  // World #1 keys, same order as the first ten features
+  const PX = new Set([3, 4, 7, 8, 9]);  // measures that come from the field mix, so from the research proxy where px
   const andList = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
   const lc = t => t.replace(/^[A-Z](?=[a-z])/, c => c.toLowerCase());  // "Hands-on work" -> "hands-on work", "AI exposure" stays
 
@@ -304,7 +306,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const U = A.ids.map((id, i) => {
     const w = byId.get(id), raw = w.raw.slice(), miss = new Set(w.miss || []);
     if (JT >= 0) { raw[JT] = TU.usd[i]; if (TU.usd[i] == null) miss.add(JT); }
-    if (HY) raw[JH] = HY.z[i];
+    raw[JR] = RT.rate[i]; if (RT.rate[i] == null) miss.add(JR);
+    raw[JH] = HY.z[i]; raw[JC] = RT.copy[i];
     return { i, id, ed: w.ed, name: w.name, short: w.short || w.name, where: w.where, raw, miss, tb: TU.basis[i] || "",
       est: w.est || [0, 0], px: !!w.px, group: GM.group[i], f: A.feat.map(col => col[i]), fame: w.raw[2] || 0,
       rs: w.raw[0] > 0 && w.raw[1] != null ? [Math.log10(w.raw[0]), w.raw[1]] : null,
@@ -750,12 +753,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const k = delaunay.find(mx, my), u = dpts[k];
     return Math.hypot(X(u) - mx, Y(u) - my) < 16 ? u : null;
   }
-  const fmt = (j, v) => v == null ? "–" : [
-    () => nf(Math.round(v)), () => v.toFixed(1) + "%", () => nf(v), () => v.toFixed(3), () => v.toFixed(0) + "%",
-    () => nf(Math.round(v)) + " y", () => v.toFixed(0) + "%", () => v.toFixed(0) + "%", () => v.toFixed(0) + "%", () => v.toFixed(0) + "%",
-    () => v === 0 ? "free" : "$" + nf(Math.round(v / 100) * 100), () => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2)][j]();
-  const UNIT = ["papers", "top 10% papers", "Wikipedia languages", "AI exposure score", "hands-on", "", "women", "of graduates", "of graduates", "of graduates",
-    "US$ a year at purchasing power", "standard deviations of fame"];
+  const whole = v => nf(Math.round(v)), pct = v => v.toFixed(0) + "%", per = v => (v < 10 ? v.toFixed(1) : whole(v)) + "/10k";
+  const FMT = { research: whole, impact: v => v.toFixed(1) + "%", profile: v => nf(v), ai: v => v.toFixed(3), hands_on: pct, age: v => whole(v) + " y", women: pct, stem: pct, health: pct, arts: pct,
+    retract: per, tuition: v => v === 0 ? "free" : "$" + nf(Math.round(v / 100) * 100), hype: v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2), copied: per };
+  const UNIT = { research: "papers", impact: "top 10% papers", profile: "Wikipedia languages", ai: "AI exposure score", hands_on: "hands-on", women: "women", stem: "of graduates", health: "of graduates", arts: "of graduates",
+    retract: "retracted papers per 10,000 published", tuition: "US$ a year at purchasing power" };
+  const per10 = v => v < 10 ? v.toFixed(1) : whole(v);
+  const fmt = (j, v) => v == null ? "–" : FMT[CF[j].key](v);
   const badge = ed => `<span class="ed ${ed}">${ED[ed].name}</span>`;
   function orgCardHTML(o) {
     const col = state.c === "region" ? css("--" + o.ed) : css("--ink-2"), age = o.founded ? 2026 - o.founded : null;
@@ -789,17 +793,19 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const bar = miss ? `<span class="na">no data (counted as average)</span>` :
         `<span class="zb" title="${z.toFixed(2)} standard deviations from the average"><i style="left:${z >= 0 ? 50 : 50 - w}%;width:${Math.max(w, 1)}%;background:${col}"></i></span>`;
       const est = (j === 0 && u.est[0]) || (j === 1 && u.est[1]), px = u.px && PX.has(j), typ = j === JT && u.tb === "c";
-      return `<div class="pr"><span title="${f.label}${UNIT[j] ? " (" + UNIT[j] + ")" : ""}">${f.label}</span>${bar}<span class="v">${miss ? "" : fmt(j, u.raw[j]) + (est ? "*" : "") + (px ? "†" : "") + (typ ? "‡" : "")}</span></div>`;
+      return `<div class="pr"><span title="${f.label}${UNIT[f.key] ? " (" + UNIT[f.key] + ")" : ""}">${f.label}</span>${bar}<span class="v">${miss ? "" : fmt(j, u.raw[j]) + (est ? "*" : "") + (px ? "†" : "") + (typ ? "‡" : "")}</span></div>`;
     }).join("");
     const near = A.near[u.i].map(k => U[k]), ab = A.abroad[u.i] >= 0 ? U[A.abroad[u.i]] : null;
     const anyEst = u.est[0] || u.est[1], hz = HY ? u.raw[JH] : null;
     const hype = hz == null ? "" : `<div class="nb">Fame vs look-alikes: <b>${fmt(JH, hz)}</b>, ${Math.abs(hz) < 0.25 ? "about as well known as" : hz > 0 ? "better known than" : "less known than"} the universities most like it in research and fields, such as ${andList(HY.look[u.i].map(k => `<b>${U[k].short}</b>`))}.</div>`;
+    const retr = u.raw[JR] == null ? "" : `<div class="nb">Retracted: <b>${nf(RT.n[u.i])}</b> of ${nf(RT.papers[u.i])} papers from 2015–2024. That is ${per10(u.raw[JR])} per 10,000, of which ${per10(u.raw[JC])} for plagiarism or duplication. A retraction names a paper, not a guilty university.${card.classList.contains("pinned") ? ` <a href="../retractions/#u=${encodeURIComponent(u.id)}">See the reasons →</a>` : ""}</div>`;
     return `<button class="x" type="button" aria-label="Close">×</button>
       <div class="cn">${u.name}</div>
       <div class="cw">${badge(u.ed)} ${u.where}</div>
       <div class="cg">${groupLine(u)}</div>
       ${rows}
       ${hype}
+      ${retr}
       <div class="nb">Most alike in all ${NW} measures: ${near.map(q => `<b>${q.short}</b> ${badge(q.ed)}`).join(", ")}${ab && !near.includes(ab) ? `<br>Most alike in another region: <b>${ab.short}</b> ${badge(ab.ed)}` : ""}
       ${state.m === "bonsai" ? `<br>Nearest along the Bonsai branches: ${treeNear(u.i).map(k => `<b>${U[k].short}</b> ${badge(U[k].ed)}`).join(", ")}` : ""}
       ${card.classList.contains("pinned") ? `<br><a href="${ED[u.ed].page}">Open the ${ED[u.ed].name === "EU" || ED[u.ed].name === "US" || ED[u.ed].name === "UK" ? ED[u.ed].name : ED[u.ed].long} map →</a>` : ""}</div>
@@ -965,6 +971,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   if (HY) { document.getElementById("kLook").textContent = HY.k; document.getElementById("r2Look").textContent = pf(HY.r2); }
   if (JT >= 0) {
     const nb = { i: 0, r: 0, c: 0 }; U.forEach(u => { if (u.raw[JT] != null) nb[u.tb]++; });
+    const e = RT.effect;
+    document.getElementById("retrEffect").textContent = `It made the map somewhat more regional: ${pf(A.mix.observed)} of a university's nearest neighbours are in another region, against ${pf(e.mix_without)} without it, and ${pf(e.kept)} of the neighbours stayed the same. That is because country explains ${pf(e.country)} of the differences in retraction rates (tuition, which is left out for this reason: ${pf(e.country_tuition)}; no other measure more than ${pf(e.country_others)}). The rest is differences between universities of the same country.`;
     document.getElementById("feeCov").textContent = `${nf(nb.i + nb.r + nb.c)} of the ${nf(N)} universities have one: ${nf(nb.i)} their own figure, ${nf(nb.r)} a fee set by law and ${nf(nb.c)} a typical figure for their country.`;
   }
   document.getElementById("noRS").textContent = noRS ? `${["", "One university", "Two universities", "Three universities"][noRS] || nf(noRS) + " universities"} without research figures ${noRS === 1 ? "is" : "are"} left out of it.` : "";

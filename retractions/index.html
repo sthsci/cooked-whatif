@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retraction index: whose papers are withdrawn, and why</title>
+<meta name="description" content="Retracted papers per 10,000 published at universities in 8 world regions, split by reason: plagiarism and duplication, paper mills, unreliable data, ethics and honest error. From the open Retraction Watch database. Built with Claude as a test.">
+<script src="../assets/nav.js"></script>
+<link rel="stylesheet" href="../students/students.css">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.rk .row { grid-template-columns: minmax(130px, 40%) minmax(0, 1fr) 54px; }
+.rk .row .t { background: none; }
+.rk .row .t .fill { left: 0; height: 11px; border-radius: 0 4px 4px 0; background: var(--a); transform: translateY(-50%); }
+.rk .row .t .whisk { height: 2px; background: var(--ink-3); transform: translateY(-50%); }
+.rk .row button { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.rk .row button:focus-visible { outline: 2px solid var(--ink); }
+.rk .row small { color: var(--ink-3); }
+.check { flex-direction: row !important; align-items: center; gap: 7px !important; font-size: 13.5px !important; color: var(--ink) !important; padding-bottom: 7px; }
+#one .row { grid-template-columns: minmax(150px, 34%) minmax(0, 1fr) 96px; }
+.bigrate { font-size: 30px; font-weight: 720; letter-spacing: -.01em; line-height: 1.15; }
+.bigrate small { font-size: 14px; font-weight: 500; color: var(--ink-2); letter-spacing: 0; }
+td.heat { text-align: right; }
+@media (max-width: 560px) {
+  .bar label.check { flex: 1 1 100%; padding-bottom: 0; } .bar label.check input { flex: none; width: auto; min-width: 0; }
+  #one .row { grid-template-columns: minmax(0, 1fr) auto; gap: 1px 10px; padding: 5px 0; }
+  #one .row .t { grid-column: 1 / -1; grid-row: 2; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="retractions"></nav>
+  <header>
+    <span class="kicker">Retraction index · worldwide</span>
+    <h1>Whose papers are withdrawn, and why</h1>
+    <p class="lede">Journals retract papers that should not be relied on: copied, bought from a paper mill, built on fake data, or simply wrong. This page counts them for <b id="nU"></b> universities, per 10,000 papers published, and splits them by reason.</p>
+    <p class="notice"><b>A retraction names a paper, not a guilty university.</b> Papers have authors at several places, and the notice often does not say who was at fault. Publishers differ widely in how hard they look, and a university that investigates its own papers can end up with more retractions, not fewer.</p>
+    <div class="tiles" id="tiles"></div>
+  </header>
+
+  <section id="chart">
+    <h2>Every university, by reason</h2>
+    <p class="sub" id="csub"></p>
+    <div class="bar"><span class="seg" id="why" role="group" aria-label="Reason for retraction"></span></div>
+    <div class="bar">
+      <label>Find a university<input type="search" id="find" list="names" placeholder="e.g. Imperial" autocomplete="off"></label>
+      <label class="check"><input type="checkbox" id="noh"> Leave out Hindawi's mass retractions</label>
+    </div>
+    <datalist id="names"></datalist>
+    <div class="chips" id="regs" role="group" aria-label="Show one region"></div>
+    <div class="plot" id="p"><svg class="c" role="img" aria-label="Scatter chart: papers published against retractions per 10,000 papers"></svg><div class="tip" hidden></div></div>
+    <p class="hint" id="chint"></p>
+    <div class="panel" id="one" style="margin-top:14px"></div>
+  </section>
+
+  <section id="lists">
+    <h2>Highest and lowest</h2>
+    <div class="bar"><label>Universities with at least<select id="minp"><option value="1000">1,000 papers</option><option value="5000" selected>5,000 papers</option><option value="20000">20,000 papers</option></select></label></div>
+    <div class="two" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+      <div class="panel rk"><h3 id="hh"></h3><div id="hl"></div></div>
+      <div class="panel rk"><h3 id="lh"></h3><div id="ll"></div></div>
+    </div>
+    <p class="hint">Thin line: the range the true rate most likely lies in (90%). Where two lines overlap, the order of those two universities means little.</p>
+  </section>
+
+  <section id="places">
+    <h2>Regions and countries</h2>
+    <p class="sub">All universities in a place taken together, per 10,000 papers. The five reasons cover only the retractions that Retraction Watch explains, about two thirds, and one paper can have several.</p>
+    <div class="scroll" style="max-height:none;margin-bottom:16px"><table id="rt"></table></div>
+    <div class="panel rk"><h3 id="ch"></h3><div id="cl" style="columns:2 300px;column-gap:30px"></div></div>
+  </section>
+
+  <section id="all">
+    <h2>All universities</h2>
+    <p class="sub" id="tsub"></p>
+    <div class="scroll"><table id="tb"></table></div>
+    <p class="hint"><button type="button" class="btn" id="more">Show all</button> <a href="../world/data/retraction_index.csv" download>Download the table (CSV)</a> · <a href="../world/atlas.html#m=umap&amp;c=retract">See it on the atlas</a></p>
+  </section>
+
+  <section id="method">
+    <h2>How it was made</h2>
+    <div class="method" id="meth"></div>
+  </section>
+  <footer>
+    <b>Data.</b> <a href="https://gitlab.com/crossref/retraction-watch-data">Retraction Watch database</a> (Center for Scientific Integrity, open through Crossref), copy of 22 December 2026; <a href="https://openalex.org">OpenAlex</a> (CC0) for papers published; <a href="https://ror.org">ROR</a> (CC0) for university names. No author is named or stored here. <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Not affiliated with Retraction Watch, Crossref or any university. To correct a figure, open an <a href="https://github.com/sthsci/cooked-whatif/issues">issue on GitHub</a>.
+  </footer>
+</div>
+<script src="../world/retractions-data.js"></script>
+<script src="../students/common.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

@@ -2,7 +2,7 @@
     "pathToOrigData": "world/data/bonsai_input",
     "dataset": "world_universities",
     "nCells": 3304,
-    "nGenes": 10,
+    "nGenes": 11,
     "cellIds": [
         "uk_10000291",
         "uk_10000385",
@@ -3319,10 +3319,11 @@
         "women",
         "stem",
         "health",
-        "arts"
+        "arts",
+        "retract"
     ],
-    "loglik": 57721.7527328744,
-    "loglikVarCorr": 19767.217323402052,
+    "loglik": 56329.99489647166,
+    "loglikVarCorr": 19947.375117961335,
     "geneVariances": [
         0.566864136696114,
         0.6463173281924721,
@@ -3333,9 +3334,10 @@
         0.9362199979437974,
         0.3113605145157699,
         0.25214306148733884,
-        0.21016614080966856
+        0.21016614080966856,
+        0.8561392785856086
     ],
-    "geneDiffusionScaling": 0.5496560672042514,
+    "geneDiffusionScaling": 0.5775181773298294,
     "processedDatafolder": "world/data/bonsai_output/zscorefiltered_-1.000_and_processed",
     "results_folder": "world/data/bonsai_output"
 }

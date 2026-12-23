@@ -1,11 +1,11 @@
 """
-The atlas's profile groups, two ways, in the weighted ten-measure space of scripts/space_world.py. The atlas shows
+The atlas's profile groups, two ways, in the weighted eleven-measure space of scripts/space_world.py. The atlas shows
 both and lets readers switch between them.
 
 k-means: K = 7, 50 starts, on the weighted measures with a missing value counted as average (as in the maps).
   Seven matches the mixture's choice below; k-means has no likelihood to choose K with.
 Mixture: Student-t groups with full covariances, fitted by extreme deconvolution. Each university's measures are its
-  true profile plus noise of known size (0.1 standard deviations where measured, 0.5 where estimated, weighted like
+  true profile plus noise of known size (0.1 standard deviations where measured, 0.5 where estimated, a retraction rate's own error bar, weighted like
   the measures), and a missing value is marginalised out exactly (the E-step works per pattern of known measures and
   error bars). Heavy tails, with degrees of freedom estimated per group (1 to 200), let an unusual university sit in
   a group without bending it. K by BIC over 2..12, 6 seeded starts each.

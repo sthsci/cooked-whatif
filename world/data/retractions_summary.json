@@ -1,0 +1,46 @@
+{
+ "years": [
+  2015,
+  2024
+ ],
+ "groups": [
+  [
+   "copy",
+   "Plagiarism and duplication"
+  ],
+  [
+   "mill",
+   "Paper mills and fake peer review"
+  ],
+  [
+   "data",
+   "Fake, manipulated or unreliable data and images"
+  ],
+  [
+   "ethics",
+   "Ethics, consent and authorship"
+  ],
+  [
+   "error",
+   "Honest error"
+  ]
+ ],
+ "papers": 39769,
+ "hindawi": 11244,
+ "mill": 22757,
+ "ethics": 6581,
+ "no_reason_group": 1854,
+ "in_atlas_countries": 36398,
+ "linked_by_openalex": 23377,
+ "matched": 23952,
+ "data": 9316,
+ "copy": 6896,
+ "error": 2846,
+ "matched_by_name": 575,
+ "left_out": 1481,
+ "forged_affiliation": 176,
+ "not_articles": 3854,
+ "name_confirmed": 0.893,
+ "universities_with_any": 2370,
+ "counted_for_universities": 41637
+}

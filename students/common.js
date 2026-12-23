@@ -17,8 +17,8 @@ window.Kit = (function () {
   const ticks = (a, b, n = 6) => { const s0 = (b - a) / n, p = 10 ** Math.floor(Math.log10(s0)), s = [1, 2, 5, 10].map(m => m * p).find(v => v >= s0); const o = []; for (let v = Math.ceil(a / s) * s; v <= b + 1e-9; v += s) o.push(+v.toFixed(6)); return o; };
 
   // labels: most noticeable first, each tried on four sides, dropped if it would cover a mark or another label
-  function labels(pts, box, first, max, name, picked) {
-    const placed = [], out = [], hit = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+  function labels(pts, box, first, max, name, picked, taken = []) {      // taken: boxes [x0, y0, x1, y1] of other text to keep clear
+    const placed = [...taken], out = [], hit = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
     const dots = pts.map(p => [p.x - 5, p.y - 5, p.x + 5, p.y + 5]);
     for (const p of [...pts].sort((a, b) => first(b) - first(a))) {
       if (out.length >= max && !picked(p.i)) continue;
