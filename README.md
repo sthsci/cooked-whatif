@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://sthsci.github.io/cooked-whatif/"><img src="https://img.shields.io/badge/site-live-0040c2" alt="Live site"></a>
   <a href="https://sthsci.github.io/cooked-whatif/methods/"><img src="https://img.shields.io/badge/edition-2026.12-1d3350" alt="Edition 2026.12"></a>
+  <a href="https://doi.org/10.5281/zenodo.25598877"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25598877.svg" alt="DOI 10.5281/zenodo.25598877"></a>
   <a href="#cite-it"><img src="https://img.shields.io/badge/cite-APA%20%C2%B7%20BibTeX-c9780a" alt="How to cite"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-46536a" alt="Code: MIT licence"></a>
 </p>
@@ -62,29 +63,25 @@ Every figure is tagged by how it was made:
 
 ## Cite it
 
-> Marsian, J. (2026). High-Dimensional Universities: an open analysis of 3,304 universities (edition 2026.12). https://sthsci.github.io/cooked-whatif/
+Use the [project DOI](https://doi.org/10.5281/zenodo.25598877) to cite the project as a whole. It resolves to the latest archived release.
+
+For the December 2026 edition, cite the archived version below.
+
+> Marsian, J. (2026). *High-Dimensional Universities: an open analysis of 3,304 universities* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25598878
 
 ```bibtex
 @misc{hdu2026,
-  author = {Marsian, Jiggle},
-  title  = {High-Dimensional Universities: an open analysis of 3,304 universities},
-  year   = {2026},
-  howpublished = {Website, edition 2026.12},
-  url    = {https://sthsci.github.io/cooked-whatif/}
+  author    = {Marsian, Jiggle},
+  title     = {High-Dimensional Universities: an open analysis of 3,304 universities},
+  year      = {2026},
+  version   = {2026.12},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25598878},
+  url       = {https://doi.org/10.5281/zenodo.25598878}
 }
 ```
 
-GitHub's "Cite this repository" button gives the same from [`CITATION.cff`](CITATION.cff), and every page has its own "Cite" button. Please cite the sources behind the figures you use as well. Their DOIs are in [`assets/sources.js`](assets/sources.js) and on the [methods page](https://sthsci.github.io/cooked-whatif/methods/#sources). This is a hobby project, not peer reviewed. It has no DOI of its own yet.
-
-<details><summary><b>Getting a DOI</b> (for the owner of this repository)</summary>
-
-[Zenodo](https://zenodo.org), run by CERN, gives a free DOI to releases on GitHub. Only the owner can switch this on:
-
-1. Sign in at zenodo.org with GitHub, open **GitHub** in the account menu, and switch `cooked-whatif` on.
-2. On GitHub, publish a release with the tag `v2026.12`. Zenodo archives releases made after the switch, not earlier ones. The title, authors, keywords and related DOIs come from [`.zenodo.json`](.zenodo.json).
-3. Copy the DOI for *all versions* into `DOI` at the top of [`assets/nav.js`](assets/nav.js) and run `python3 scripts/brand_head.py`. Every Cite box, the page heads and `CITATION.cff` then carry it.
-
-</details>
+Please also cite the sources behind any figures you use. You can find their DOIs on the [methods page](https://sthsci.github.io/cooked-whatif/methods/#sources) and in [`assets/sources.js`](assets/sources.js). This hobby project has not been peer reviewed.
 
 ## Run it, change it
 
