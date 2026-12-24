@@ -32,7 +32,7 @@ def render(card):
     with tempfile.TemporaryDirectory() as profile:  # a throwaway profile, so a running Chrome is not touched
         subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
                         "--no-first-run", "--no-default-browser-check", f"--user-data-dir={profile}", "--allow-file-access-from-files",
-                        "--window-size=1200,630", "--virtual-time-budget=3000", f"--screenshot={out}",
+                        "--window-size=1200,630", "--virtual-time-budget=3000", "--force-prefers-reduced-motion", f"--screenshot={out}",
                         (OG / "cards.html").as_uri() + f"?card={card}"], check=True, capture_output=True)
     try:
         from PIL import Image

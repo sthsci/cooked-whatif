@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- built by scripts/build_field.py from scripts/field.html and scripts/field_texts.py: edit those, not this file -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Claude rates the world's {{who}}</title>
+<meta name="description" content="Claude's impressions of the {{who}} at {{n}} places worldwide on twelve aspects of the field, set beside their papers, with an interactive model and a timeline of discoveries. Built with Claude as a test.">
+<script src="../../assets/nav.js"></script>
+<link rel="stylesheet" href="../students.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../field.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../../" data-current="{{key}}"></nav>
+  <header>
+    <span class="kicker">Research fields · {{name}}</span>
+    <h1>How Claude rates the world's {{who}}</h1>
+    <p class="lede">{{lede}}</p>
+    <div class="subs" role="group" aria-label="Subject">{{switch}}</div>
+    <p class="notice"><b>The ratings are a language model's opinions, not measurements.</b> Claude has met none of these people. It repeats the reputations it has read about, and it rates each place as a group, never a person.</p>
+    <noscript><p class="notice">The model, the charts and the table on this page need JavaScript. The ratings are also in <a href="https://github.com/sthsci/cooked-whatif/tree/main/students/{{key}}/data">the data folder</a>.</p></noscript>
+  </header>
+
+  <section id="try">
+    <h2>{{lab_h}}</h2>
+    <p class="sub">{{lab_sub}}</p>
+    <div class="lab" id="lab" data-m="{{key}}"></div>
+    <p class="hint">{{lab_src}}</p>
+  </section>
+
+  <section id="known">
+    <h2>Who is known for what?</h2>
+    <p class="sub">Pick a corner of the field. First come the places Claude rates highest for it, then the places that publish most on it.</p>
+    <div class="chips asp" id="asp" role="group" aria-label="Choose an aspect"></div>
+    <p class="means" id="means"></p>
+    <div class="two even">
+      <div class="panel co"><h3>Claude's opinion</h3><div id="ka"></div></div>
+      <div class="panel co"><h3 id="kbh"></h3><div id="kb"></div></div>
+    </div>
+    <p class="hint" id="khint"></p>
+  </section>
+
+  <section id="chart">
+    <h2>All {{n}} places</h2>
+    <p class="sub" id="csub"></p>
+    <div class="bar">
+      <div class="seg" id="mode" role="group" aria-label="Kind of chart"><button type="button" data-k="axes" aria-pressed="true">Two things at a time</button><button type="button" data-k="map" aria-pressed="false">Twelve aspects on one map</button></div>
+      <label data-only="axes">Across<select id="ax"></select></label>
+      <label data-only="axes">Up<select id="ay"></select></label>
+      <label>Find a place<input type="search" id="find" list="names" placeholder="e.g. {{eg}}" autocomplete="off"></label>
+    </div>
+    <datalist id="names"></datalist>
+    <div class="chips" id="regs" role="group" aria-label="Show one region"></div>
+    <div class="key" id="gkey" hidden></div>
+    <div class="plot" id="p1"><svg class="c" role="img" aria-label="Chart of the places"></svg><div class="tip" hidden></div></div>
+    <p class="hint" id="chint"></p>
+  </section>
+
+  <section id="profile">
+    <h2>One place up close</h2>
+    <div class="bar">
+      <label>Place<select id="ua"></select></label>
+      <label>Compare with<select id="ub"></select></label>
+    </div>
+    <div class="two">
+      <div class="panel"><h3>Claude's ratings</h3><div class="key" id="pkey"></div><div id="prof"></div><div id="alike"></div></div>
+      <div class="panel" id="facts"></div>
+    </div>
+  </section>
+
+  <section id="found">
+    <h2>Where it was found out</h2>
+    <p class="sub">Thirteen discoveries that made the field, and the places they came from. Ours is one choice among many. Each links to its paper.</p>
+    <ol class="firsts" id="tl"></ol>
+  </section>
+
+  <section id="check">
+    <h2>Does Claude's opinion follow the papers?</h2>
+    <p class="sub">For the aspects we can count, two questions. Does Claude rate a place higher when it publishes more on the subject? And does Claude know what a place specialises in, once its overall reputation is set aside? For the first, a place below the last one listed counts as half that number; the second leaves such places out.</p>
+    <div class="two">
+      <div class="panel"><div class="key" id="ckey"></div><div id="cbars"></div></div>
+      <div class="panel" id="csay"></div>
+    </div>
+    <p class="callout" id="din"></p>
+  </section>
+
+  <section id="table">
+    <h2>All the ratings</h2>
+    <p class="sub">Averages of four runs, 0 to 100. Click a heading to sort and a name to open its profile.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Table of all ratings"><table id="full"></table></div>
+    <p class="hint">Every run separately, and the counts, are in <a href="https://github.com/sthsci/cooked-whatif/tree/main/students/{{key}}/data">the data folder</a>.</p>
+  </section>
+
+  <section id="how">
+    <h2>How this was made</h2>
+    <div class="method">
+      <p><b>Which places.</b> Universities, hospitals and institutes with the most highly cited papers in the field, 2016–2025: at most {{us}} in the United States and {{other}} in any other country, {{first}} in all (each has {{cut}} or more). We added {{added}} by hand, because a discovery was made there or they lead a niche; each profile says why. Companies, funders and umbrella bodies such as the CNRS are left out. A hospital is rated together with its university unless it is well known by its own name. The counts follow OpenAlex, which files many university hospitals on their own, so papers that name only the hospital can be missing.</p>
+      <p><b>The papers.</b> {{npapers}} {{papers}}; {{ntop}} of them are among the most cited tenth for their year and subject (<a href="https://openalex.org">OpenAlex</a>). A paper counts for every place among its authors.{{extra}}{{loose}} We asked OpenAlex for the 200 institutions with the most papers on each question, so smaller counts show as “under” the last one listed. Counted in December 2026.</p>
+      <p><b>The discoveries.</b> Our choice, and one of many possible. The places are the authors' addresses in OpenAlex; where it has none, we looked them up.{{checked}}</p>
+      <p><b>The ratings.</b> Four separate runs of Claude Opus 5.6 rated all {{n}} places, each in a different shuffled order, told not to search the web or look at each other's answers. The brief asked for impressions of everyone at a place who works on {{about}}, from PhD students to group leaders, as one group. <a href="https://github.com/sthsci/cooked-whatif/blob/main/students/{{key}}/data/rater_prompt.md">Read the brief</a>.</p>
+      <p><b>Agreement is not accuracy.</b> <span data-s="within5" data-f="pct"></span> of single scores fall within five points of the average of the four runs. That shows Claude is consistent. Four runs of one model share the same blind spots.</p>
+      <p><b>What to be careful with.</b> Claude knows famous places in rich, English-speaking countries best. With the same number of highly cited papers, it rates places in East Asia about 9 to 19 points lower than places in the United States, depending on the field. People move, and a reputation can outlive the group that earned it. Papers are a poor measure of clinical work, teaching and tools. At some places the field is one or two small groups: read their scores as the reputation of a name, not as a judgement of the people there.</p>
+      <p><b>The map.</b> We subtract each place's average, so what is left is what it is known for. UMAP then puts places with similar profiles close together; distances between far-apart clusters mean little. Colours are four k-means groups, named after the one or two aspects on which a group clearly stands out, if there are any. A group with no shared speciality can still hold specialists. In repeated refits a place stays in its group <span data-s="keep" data-f="pct"></span> of the time.</p>
+    </div>
+  </section>
+  <footer>
+    The idea of asking Claude comes from Bryan Owens' chart <a href="https://x.com/BryanOwens/status/2135161078950584365">“How Claude Opus 5.6 rates CS majors”</a> (@BryanOwens) and Sian Gooding's <a href="https://x.com/SianGooding/status/2135734637859098862">UK version</a> (@SianGooding). This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Data: OpenAlex and ROR (CC0){{credit}}.
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="../common.js"></script>
+<script src="../models/lab.js"></script>
+<script src="../models/{{key}}.js"></script>
+<script src="../field.js"></script>
+</body>
+</html>

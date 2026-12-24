@@ -38,6 +38,9 @@ ALT = {"home": "A dodo drawn with 3,304 coloured dots, one for each university",
        "university": "Forty-two lettered badges in the colours of their regions", "retractions": "The map of universities, darker where more papers were retracted",
        "careers": "833 dots, one for each researcher, with the 343 who went on to lead a group in gold", "methods": "The four kinds of evidence: measured, modelled, AI-rated and pilot",
        "students": "A chart of universities: ratings in computer science against ratings in electrical engineering"}
+ALT |= {"mathematical-biology": "Spots that grew from two chemicals reacting and spreading in a dish", "theoretical-physics": "A square of 236,196 tiny magnets, dark or light, with patches of every size",
+        "cell-immunology": "A drop of blood in which large cells, neutrophils, hunt small round bacteria", "t-cells": "Twelve T cell receptors: six meet the body's own peptides, six hold on to a foreign one",
+        "b-cells": "240 B cells as coloured dots, spread out by how tightly their antibody holds a virus", "nk-cells": "A natural killer cell touching another cell, above a balance of leave-it and go signals"}
 ALT |= {k: "A chart of 285 universities by two of Claude's ratings" for k in ("cs", "eee")}
 ALT |= {k: "A chart of programmes: AI exposure against typical pay" for k in ("imperial", "imperial-explore", "oxford", "cambridge", "london")}
 

@@ -1,0 +1,68 @@
+{
+ "rule": {
+  "us": 34,
+  "other": 8,
+  "top": 90,
+  "cut": 97
+ },
+ "highly_cited": {
+  "n": 17157,
+  "smallest": 105
+ },
+ "papers": {
+  "n": 78374,
+  "smallest": 283
+ },
+ "topics": {
+  "tcr": {
+   "n": 5261,
+   "smallest": 21,
+   "source": "openalex"
+  },
+  "thymus": {
+   "n": 10736,
+   "smallest": 38,
+   "source": "openalex"
+  },
+  "structure": {
+   "n": 6224,
+   "smallest": 25,
+   "source": "openalex"
+  },
+  "exhaustion": {
+   "n": 7071,
+   "smallest": 29,
+   "source": "openalex"
+  },
+  "memory": {
+   "n": 7230,
+   "smallest": 31,
+   "source": "openalex"
+  },
+  "treg": {
+   "n": 9209,
+   "smallest": 28,
+   "source": "openalex"
+  },
+  "helper": {
+   "n": 12975,
+   "smallest": 47,
+   "source": "openalex"
+  },
+  "metabolism": {
+   "n": 3285,
+   "smallest": 14,
+   "source": "openalex"
+  },
+  "engineering": {
+   "n": 24120,
+   "smallest": 93,
+   "source": "openalex"
+  },
+  "unconventional": {
+   "n": 8116,
+   "smallest": 30,
+   "source": "openalex"
+  }
+ }
+}

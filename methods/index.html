@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=fd59c94c"></script>
-<link rel="stylesheet" href="../students/students.css?v=04ecf7b7">
+<script src="../assets/nav.js?v=af01fff7"></script>
+<link rel="stylesheet" href="../students/students.css?v=cb085a48">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
 section > h2 { font-size: 25px; }
@@ -66,8 +66,8 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/brand.css?v=fd59c94c">
-<script src="../assets/motion.js?v=fd59c94c" defer></script>
+<link rel="stylesheet" href="../assets/brand.css?v=af01fff7">
+<script src="../assets/motion.js?v=af01fff7" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -131,6 +131,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     <section id="ratings">
       <h2>What Claude's ratings are</h2>
       <p>On the subject pages, a language model (Claude Opus 5.6) says how it sees the students of each university. It rated every university in four separate runs, each in a different order and without looking anything up; the average is shown. The runs agree closely, but that shows the opinion is steady, not that it is right.</p>
+      <p>The six research fields work the same way, but the places are those with the most highly cited papers in the field, institutes and hospitals included, and each field has twelve aspects of its own.</p>
       <p>Each subject page checks the ratings against measured facts and shows where they follow reputation or region instead. They describe reputations. They say nothing about any person.</p>
     </section>
 
@@ -166,12 +167,16 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       <a class="act" href="https://github.com/sthsci/cooked-whatif/issues/new?title=Correction%3A%20&amp;body=Page%3A%20%0AWhat%20is%20wrong%3A%20%0AWhat%20it%20should%20be%2C%20and%20where%20that%20is%20published%3A%20" target="_blank" rel="noopener">Report a mistake on GitHub</a>
       <h3 style="margin-top:22px">Known problems in this edition</h3>
       <ul>
+        <li>The European edition leaves out long first degrees, such as medicine, law and many engineering diplomas: about 335,000 graduates a year. Medical universities therefore look smaller and less medical than they are, on the atlas and in the profiles too. We are counting them again.</li>
+        <li>Politecnica Salesiana University is filed under India in a register we use. It is in Cuenca, Ecuador, and does not belong in this edition.</li>
+        <li>The founding years of Ilam, Iranshahr and Lorestan universities are in the Iranian calendar: 1355 there is 1976.</li>
         <li>The share of women rests on very few graduates at Hannover Medical School (5) and the University of Nova Gorica (40), so their 100% means little.</li>
         <li>Adnan Menderes University in Turkey was matched to an old entry with one graduate, so its subject figures are wrong.</li>
         <li>Global profile is too high for a few universities whose Wikipedia articles exist in many languages but are hardly read, among them Niccolò Cusano University and York University in Canada.</li>
       </ul>
       <h3 style="margin-top:22px">What has changed</h3>
       <ul class="log">
+        <li><time datetime="2026-12-24">24 December 2026</time><span>Six research fields joined the students' subjects. They rate places, research institutes and hospitals included, not only universities.</span></li>
         <li><time datetime="2026-12-23">23 December 2026</time><span>Retractions became the eleventh measure of the map. Of each university's ten nearest neighbours, 62% stayed the same.</span></li>
         <li><time datetime="2026-12-23">23 December 2026</time><span>Computer science students: papers and alumni of merged universities are now counted with the universities they came from. The first edition missed them.</span></li>
         <li><time datetime="2026-12-18">18 December 2026</time><span>The map's measures are now weighted. Before, five measures of the subject mix carried about half of every distance.</span></li>
@@ -205,8 +210,8 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
   "use strict";
   const $ = id => document.getElementById(id), css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim(), nf = v => v.toLocaleString("en-GB");
   const USED = { measured: "Papers, citations, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
-    rated: "How Claude sees computer science and engineering students.", pilot: "Career paths of 833 life scientists." };
-  const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
+    rated: "How Claude sees students in two subjects and researchers in six fields.", pilot: "Career paths of 833 life scientists." };
+  const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror inspire pubmed wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
     ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods", "umap tsne bonsai xd mfa"]];
 
   function table() {

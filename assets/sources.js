@@ -20,6 +20,8 @@ window.SOURCES = {
   eastasia: ["Taiwan's and South Korea's education ministries; Hong Kong's UGC", "graduates by field in East Asia", "", "https://www.data.go.kr", ""],
   mysg: ["Malaysia's and Singapore's education ministries", "women and size in Malaysia and Singapore", "", "https://data.gov.sg", "Singapore Open Data Licence"],
   yok: ["Turkey's Council of Higher Education (YÖK)", "graduates by faculty in Turkey", "", "https://istatistik.yok.gov.tr", ""],
+  inspire: ["INSPIRE", "papers in high-energy and theoretical physics, by arXiv category", "", "https://inspirehep.net", "CC0"],
+  pubmed: ["PubMed", "where the authors of landmark papers in immunology worked", "", "https://pubmed.ncbi.nlm.nih.gov", ""],
   orcid: ["ORCID", "where people at each company studied, as counts only", "", "https://orcid.org", "CC0"],
   icpc: ["ICPC World Finals results", "programming contests", "", "https://icpc.global", ""],
   claude: ["Claude Opus 5.6 (Anthropic)", "the ratings: four separate runs, averaged", "", "https://www.anthropic.com", ""],

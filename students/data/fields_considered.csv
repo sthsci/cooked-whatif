@@ -1,0 +1,1110 @@
+field,openalex,name,country,highly_cited,decision
+mathematical-biology,I1294671590,Centre National de la Recherche Scientifique,FR,270,left out: government body or funder
+mathematical-biology,I124357947,University of London,GB,216,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I40120149,University of Oxford,GB,191,rated
+mathematical-biology,I136199984,Harvard University,US,135,rated
+mathematical-biology,I154526488,Inserm,FR,129,left out: government body or funder
+mathematical-biology,I149899117,Max Planck Society,DE,125,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I47508984,Imperial College London,GB,120,rated
+mathematical-biology,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,111,left out: government body or funder
+mathematical-biology,I1326498283,Institut national de recherche en sciences et technologies du numérique,FR,100,left out: government body or funder
+mathematical-biology,I39804081,Sorbonne Université,FR,96,rated
+mathematical-biology,I45129253,University College London,GB,95,rated
+mathematical-biology,I97018004,Stanford University,US,94,rated
+mathematical-biology,I4210096427,Institut des Sciences Biologiques,FR,88,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I63966007,Massachusetts Institute of Technology,US,77,rated
+mathematical-biology,I1299022934,United States Department of Health and Human Services,US,76,left out: government body or funder
+mathematical-biology,I241749,University of Cambridge,GB,76,rated
+mathematical-biology,I204730241,Université Paris Cité,FR,75,rated
+mathematical-biology,I35440088,ETH Zurich,CH,72,rated
+mathematical-biology,I4210088668,"Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",FR,71,left out: government body or funder
+mathematical-biology,I20089843,Princeton University,US,68,rated
+mathematical-biology,I27837315,University of Michigan,US,64,rated
+mathematical-biology,I1305996414,Helmholtz Association of German Research Centres,DE,62,left out: government body or funder
+mathematical-biology,I277688954,Université Paris-Saclay,FR,62,rated
+mathematical-biology,I36258959,University of California San Diego,US,60,rated
+mathematical-biology,I4210089966,London School of Hygiene & Tropical Medicine,GB,58,rated
+mathematical-biology,I2746051580,Université Paris Sciences et Lettres,FR,56,rated with École Normale Supérieure - PSL
+mathematical-biology,I1299303238,National Institutes of Health,US,55,rated
+mathematical-biology,I145311948,Johns Hopkins University,US,54,rated
+mathematical-biology,I201448701,University of Washington,US,53,rated
+mathematical-biology,I4210087105,UK Research and Innovation,GB,53,left out: government body or funder
+mathematical-biology,I154425047,University of Alberta,CA,51,rated
+mathematical-biology,I165779595,The University of Melbourne,AU,51,rated
+mathematical-biology,I95457486,"University of California, Berkeley",US,51,rated
+mathematical-biology,I33213144,University of Florida,US,49,rated
+mathematical-biology,I4210141950,Institut National des Sciences Mathématiques et de leurs Interactions,FR,49,left out: government body or funder
+mathematical-biology,I55732556,Arizona State University,US,49,rated
+mathematical-biology,I39555362,University of Warwick,GB,48,rated
+mathematical-biology,I2802818602,Gouvernement de la République française,FR,47,left out: government body or funder
+mathematical-biology,I78577930,Columbia University,US,45,rated
+mathematical-biology,I32971472,Yale University,US,44,rated
+mathematical-biology,I4210090127,Ministère de l'Europe et des Affaires étrangères,FR,44,left out: government body or funder
+mathematical-biology,I4210131494,"Ministère de l'Enseignement Supérieur, de la Recherche et de l'Espace",FR,44,left out: government body or funder
+mathematical-biology,I4210166444,Institut de Recherche pour le Développement,FR,44,left out: government body or funder
+mathematical-biology,I12912129,Northeastern University,US,42,rated
+mathematical-biology,I1308548392,Santa Fe Institute,US,42,rated
+mathematical-biology,I79576946,University of Pennsylvania,US,42,rated
+mathematical-biology,I87048295,Wellcome Trust,GB,42,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I5124864,École Polytechnique Fédérale de Lausanne,CH,41,rated
+mathematical-biology,I19820366,Chinese Academy of Sciences,CN,40,left out: government body or funder
+mathematical-biology,I27804330,Brown University,US,40,rated
+mathematical-biology,I141945490,University of British Columbia,CA,39,rated
+mathematical-biology,I1330989302,United States Department of Energy,US,38,left out: government body or funder
+mathematical-biology,I98677209,University of Edinburgh,GB,38,rated
+mathematical-biology,I19894307,Université de Montpellier,FR,37,rated
+mathematical-biology,I203339264,Université de Lyon,FR,37,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I130701444,Georgia Institute of Technology,US,36,rated
+mathematical-biology,I130769515,Pennsylvania State University,US,36,rated
+mathematical-biology,I180670191,"University of California, San Francisco",US,36,rated
+mathematical-biology,I90344618,Medical Research Council,GB,36,left out: government body or funder
+mathematical-biology,I28407311,University of Manchester,GB,35,rated
+mathematical-biology,I29607241,École Normale Supérieure - PSL,FR,35,rated
+mathematical-biology,I7877124,Charité – Universitätsmedizin Berlin,DE,35,rated with Humboldt-Universität zu Berlin
+mathematical-biology,I100532134,Lyon 1 Université,FR,34,rated
+mathematical-biology,I21491767,Aix-Marseille Université,FR,34,rated
+mathematical-biology,I48633490,Mass General Brigham,US,34,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I56590836,Monash University,AU,34,rated
+mathematical-biology,I57206974,New York University,US,34,rated
+mathematical-biology,I121934306,Tufts University,US,33,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I134820265,Consejo Superior de Investigaciones Científicas,ES,33,left out: government body or funder
+mathematical-biology,I185261750,University of Toronto,CA,33,rated
+mathematical-biology,I592451,Indiana University,US,33,rated with Indiana University Bloomington
+mathematical-biology,I84218800,"University of California, Davis",US,33,rated
+mathematical-biology,I135310074,University of Wisconsin–Madison,US,32,rated
+mathematical-biology,I150468666,Emory University,US,32,rated
+mathematical-biology,I161318765,"University of California, Los Angeles",US,32,rated
+mathematical-biology,I74973139,Carnegie Mellon University,US,32,rated
+mathematical-biology,I1174212,University of Southern California,US,31,rated
+mathematical-biology,I124055696,University of Copenhagen,DK,31,rated
+mathematical-biology,I160993911,Queensland University of Technology,AU,31,rated
+mathematical-biology,I192455969,York University,CA,31,rated
+mathematical-biology,I223822909,Heidelberg University,DE,31,rated
+mathematical-biology,I4210107625,CNRS Écologie & Environnement,FR,31,left out: government body or funder
+mathematical-biology,I4210119109,Indiana University Bloomington,US,31,rated
+mathematical-biology,I4210155236,National Research Council,IT,31,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I7882870,University of Glasgow,GB,31,over the limit for its country
+mathematical-biology,I183935753,King's College London,GB,30,over the limit for its country
+mathematical-biology,I39343248,Humboldt-Universität zu Berlin,DE,30,rated
+mathematical-biology,I170486558,Universitat Pompeu Fabra,ES,29,rated
+mathematical-biology,I40347166,University of Chicago,US,29,rated
+mathematical-biology,I859038795,Virginia Tech,US,29,rated
+mathematical-biology,I11932220,Institució Catalana de Recerca i Estudis Avançats,ES,28,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I157536573,Institut Pasteur,FR,28,rated
+mathematical-biology,I205783295,Cornell University,US,28,rated
+mathematical-biology,I36234482,University of Bristol,GB,28,over the limit for its country
+mathematical-biology,I4387153040,CERCA Institution,ES,28,left out: government body or funder
+mathematical-biology,I4405264447,Université Pierre-et-Marie-Curie,FR,28,rated with Sorbonne Université
+mathematical-biology,I12708293,SIB Swiss Institute of Bioinformatics,CH,27,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I170201317,University of Pittsburgh,US,27,rated
+mathematical-biology,I202697423,University of Zurich,CH,27,rated
+mathematical-biology,I23923803,University of Exeter,GB,27,over the limit for its country
+mathematical-biology,I4210095849,CNRS Ingénierie,FR,27,left out: government body or funder
+mathematical-biology,I74801974,The University of Tokyo,JP,27,rated
+mathematical-biology,I165143802,The University of Queensland,AU,26,rated
+mathematical-biology,I5023651,McGill University,CA,26,rated
+mathematical-biology,I865915315,Vrije Universiteit Amsterdam,NL,26,rated
+mathematical-biology,I874236823,Fogarty International Center,US,26,rated with National Institutes of Health
+mathematical-biology,I88830068,Shaanxi Normal University,CN,26,rated
+mathematical-biology,I130238516,University of Minnesota,US,25,over the limit for its country
+mathematical-biology,I162608824,University of Sussex,GB,25,rated: added by hand
+mathematical-biology,I181547552,Baylor College of Medicine,US,25,over the limit for its country
+mathematical-biology,I22299242,Kyoto University,JP,25,rated
+mathematical-biology,I2801539370,Harris Health System,US,25,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I3019308854,Moffitt Cancer Center,US,25,rated
+mathematical-biology,I4405258862,Université de Toulouse,FR,25,over the limit for its country
+mathematical-biology,I887064364,University of Amsterdam,NL,25,rated
+mathematical-biology,I154130895,University of Auckland,NZ,24,rated
+mathematical-biology,I16391192,Tel Aviv University,IL,24,rated
+mathematical-biology,I20231570,Peking University,CN,24,rated
+mathematical-biology,I51556381,University of Virginia,US,24,over the limit for its country
+mathematical-biology,I52357470,The Ohio State University,US,24,over the limit for its country
+mathematical-biology,I74775410,Rice University,US,24,over the limit for its country
+mathematical-biology,I107606265,Broad Institute,US,23,over the limit for its country
+mathematical-biology,I137902535,North Carolina State University,US,23,over the limit for its country
+mathematical-biology,I142263535,University of Nottingham,GB,23,over the limit for its country
+mathematical-biology,I14243506,Hong Kong Polytechnic University,HK,23,rated
+mathematical-biology,I161593684,Stockholm University,SE,23,rated
+mathematical-biology,I166337079,Queen Mary University of London,GB,23,over the limit for its country
+mathematical-biology,I185163786,King Abdulaziz University,SA,23,rated
+mathematical-biology,I4210092532,National Bernstein Network Computational Neuroscience,DE,23,left out: government body or funder
+mathematical-biology,I4405259976,Université Jean Monnet,FR,23,rated with Lyon 1 Université
+mathematical-biology,I4577782,Technische Universität Berlin,DE,23,rated
+mathematical-biology,I75027704,University of Tennessee at Knoxville,US,23,over the limit for its country
+mathematical-biology,I91136226,University of Sheffield,GB,23,over the limit for its country
+mathematical-biology,I133731052,University of Helsinki,FI,22,rated
+mathematical-biology,I4210112164,Complexity Science Hub,AT,22,rated
+mathematical-biology,I8087733,University of Tübingen,DE,22,rated
+mathematical-biology,I913481162,Wageningen University & Research,NL,22,rated
+mathematical-biology,I114027177,University of North Carolina at Chapel Hill,US,21,over the limit for its country
+mathematical-biology,I118564535,University of Bern,CH,21,rated
+mathematical-biology,I1344073410,Howard Hughes Medical Institute,US,21,"left out: network, umbrella body, wrong or doubled record"
+mathematical-biology,I135598925,Kyushu University,JP,21,rated
+mathematical-biology,I15057530,Université de Bordeaux,FR,21,over the limit for its country
+mathematical-biology,I165524941,Wellcome Centre for Human Neuroimaging,GB,21,rated with University College London
+mathematical-biology,I170897317,Duke University,US,21,over the limit for its country
+mathematical-biology,I17974374,Universidade de São Paulo,BR,21,rated
+mathematical-biology,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,21,left out: government body or funder
+mathematical-biology,I4210159245,Institut des Sciences de l'Information et de leurs Interactions,FR,21,left out: government body or funder
+mathematical-biology,I79619799,University of Birmingham,GB,21,over the limit for its country
+mathematical-biology,I94234084,Indian Institute of Technology Kanpur,IN,21,rated
+mathematical-biology,I111088046,Boston University,US,20,over the limit for its country
+mathematical-biology,I177477856,Politecnico di Torino,IT,20,"tied at the cut, not taken"
+mathematical-biology,I181877577,Shanxi University,CN,20,"tied at the cut, not taken"
+mathematical-biology,I184942183,University of Oslo,NO,20,"tied at the cut, not taken"
+mathematical-biology,I204250578,"University of California, Irvine",US,20,over the limit for its country
+mathematical-biology,I204337017,Aarhus University,DK,20,"tied at the cut, not taken"
+mathematical-biology,I31746571,UNSW Sydney,AU,20,"tied at the cut, not taken"
+mathematical-biology,I4210117091,Ministère de l'Agriculture et de la Souveraineté alimentaire,FR,20,left out: government body or funder
+mathematical-biology,I4210152351,Max Planck Institute for Evolutionary Biology,DE,20,rated
+mathematical-biology,I48430043,Institut National des Sciences Appliquées de Lyon,FR,20,rated with Lyon 1 Université
+mathematical-biology,I62916508,Technical University of Munich,DE,20,rated
+mathematical-biology,I66946132,"University of Maryland, College Park",US,20,over the limit for its country
+mathematical-biology,I86519309,The University of Texas at Austin,US,20,over the limit for its country
+mathematical-biology,I87445476,Xi'an Jiaotong University,CN,20,rated
+mathematical-biology,I8961855,Universidad Nacional Autónoma de México,MX,20,rated
+mathematical-biology,I1343871089,Los Alamos National Laboratory,US,17,rated: added by hand
+mathematical-biology,I223532165,University of Utah,US,,rated: added by hand
+theoretical-physics,I160013858,Istituto Nazionale di Fisica Nucleare,IT,2109,left out: government body or funder
+theoretical-physics,I1294671590,Centre National de la Recherche Scientifique,FR,1944,left out: government body or funder
+theoretical-physics,I1330989302,United States Department of Energy,US,1506,left out: government body or funder
+theoretical-physics,I39565521,Office of Science,US,1377,left out: government body or funder
+theoretical-physics,I149899117,Max Planck Society,DE,1113,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I19820366,Chinese Academy of Sciences,CN,962,left out: government body or funder
+theoretical-physics,I1305996414,Helmholtz Association of German Research Centres,DE,950,left out: government body or funder
+theoretical-physics,I67311998,European Organization for Nuclear Research,CH,862,rated
+theoretical-physics,I277688954,Université Paris-Saclay,FR,755,rated
+theoretical-physics,I134820265,Consejo Superior de Investigaciones Científicas,ES,739,left out: government body or funder
+theoretical-physics,I183974707,Perimeter Institute,CA,715,rated
+theoretical-physics,I124357947,University of London,GB,694,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I4210098836,Institut de Physique,FR,689,left out: government body or funder
+theoretical-physics,I74801974,The University of Tokyo,JP,649,rated
+theoretical-physics,I136199984,Harvard University,US,630,rated
+theoretical-physics,I63966007,Massachusetts Institute of Technology,US,578,rated
+theoretical-physics,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,568,left out: government body or funder
+theoretical-physics,I39804081,Sorbonne Université,FR,560,rated
+theoretical-physics,I95457486,"University of California, Berkeley",US,550,rated
+theoretical-physics,I40120149,University of Oxford,GB,544,rated
+theoretical-physics,I40036882,Institute for Advanced Study,US,524,rated
+theoretical-physics,I122411786,California Institute of Technology,US,510,rated
+theoretical-physics,I97018004,Stanford University,US,495,rated
+theoretical-physics,I20089843,Princeton University,US,492,rated
+theoretical-physics,I2801876189,Deutsches Elektronen-Synchrotron DESY,DE,491,rated
+theoretical-physics,I241749,University of Cambridge,GB,472,rated
+theoretical-physics,I4210165038,University of Chinese Academy of Sciences,CN,467,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I4405286593,The University of Tokyo Institutes for Advanced Study,JP,465,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I166644833,Kavli Institute for the Physics and Mathematics of the Universe,JP,463,rated
+theoretical-physics,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,457,left out: government body or funder
+theoretical-physics,I204730241,Université Paris Cité,FR,453,rated
+theoretical-physics,I40347166,University of Chicago,US,441,rated
+theoretical-physics,I4210127646,Max Planck Institute for Gravitational Physics,DE,439,rated
+theoretical-physics,I138549579,Scuola Internazionale Superiore di Studi Avanzati,IT,437,rated
+theoretical-physics,I148283060,Lawrence Berkeley National Laboratory,US,417,"rated with University of California, Berkeley"
+theoretical-physics,I2746051580,Université Paris Sciences et Lettres,FR,388,rated with École Normale Supérieure - PSL
+theoretical-physics,I16097986,Universitat de València,ES,381,rated
+theoretical-physics,I190082696,Durham University,GB,369,rated
+theoretical-physics,I59553526,Stony Brook University,US,365,rated
+theoretical-physics,I22299242,Kyoto University,JP,359,rated
+theoretical-physics,I4210113668,Direction de la Recherche Fondamentale,FR,356,left out: government body or funder
+theoretical-physics,I887064364,University of Amsterdam,NL,354,rated
+theoretical-physics,I4210133362,Institut National de Physique Nucléaire et de Physique des Particules,FR,353,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I63634437,Universidad Autónoma de Madrid,ES,351,rated with Instituto de Física Teórica
+theoretical-physics,I4210151851,"Istituto Nazionale di Fisica Nucleare, Sezione di Trieste",IT,345,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I223822909,Heidelberg University,DE,327,rated
+theoretical-physics,I62916508,Technical University of Munich,DE,322,rated
+theoretical-physics,I20231570,Peking University,CN,318,rated
+theoretical-physics,I4210163633,Institut de Physique Théorique,FR,318,rated
+theoretical-physics,I4210112966,Instituto de Física Teórica,ES,317,rated
+theoretical-physics,I183935753,King's College London,GB,316,rated
+theoretical-physics,I1313323035,Russian Academy of Sciences,RU,314,left out: government body or funder
+theoretical-physics,I114457229,University of Geneva,CH,313,rated
+theoretical-physics,I4210125404,Institute of Theoretical Physics,CN,311,rated
+theoretical-physics,I200870766,Brookhaven National Laboratory,US,310,rated
+theoretical-physics,I4210142672,Brookhaven Science Associates,US,310,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I35440088,ETH Zurich,CH,296,rated
+theoretical-physics,I154570441,"University of California, Santa Barbara",US,294,rated
+theoretical-physics,I66946132,"University of Maryland, College Park",US,291,rated
+theoretical-physics,I202697423,University of Zurich,CH,290,rated
+theoretical-physics,I4210089019,Max Planck Institute for Physics,DE,289,rated
+theoretical-physics,I161593684,Stockholm University,SE,287,rated
+theoretical-physics,I1314696892,Fermi National Accelerator Laboratory,US,281,rated
+theoretical-physics,I4210114836,Fermi Research Alliance,US,281,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I4399657944,Yukawa Institute for Theoretical Physics,JP,274,rated with Kyoto University
+theoretical-physics,I141596103,University of Lisbon,PT,271,rated with Instituto Superior Técnico
+theoretical-physics,I138689650,University of Padua,IT,265,rated
+theoretical-physics,I4405255903,Institute of Physics,NL,264,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I98677209,University of Edinburgh,GB,264,rated
+theoretical-physics,I4210105455,"Istituto Nazionale di Fisica Nucleare, Sezione di Padova",IT,263,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I4210096333,Physical Sciences Division,RU,260,left out: government body or funder
+theoretical-physics,I4210101901,Instituto de Física Corpuscular,ES,260,rated with Universitat de València
+theoretical-physics,I99065089,Tsinghua University,CN,257,rated
+theoretical-physics,I151746483,University of Waterloo,CA,255,rated
+theoretical-physics,I126520041,University of Science and Technology of China,CN,253,rated
+theoretical-physics,I47508984,Imperial College London,GB,253,rated
+theoretical-physics,I197323543,Johannes Gutenberg University Mainz,DE,249,rated
+theoretical-physics,I4210110652,RIKEN,JP,246,rated
+theoretical-physics,I57206974,New York University,US,245,rated
+theoretical-physics,I1286959531,United Nations,US,243,left out: government body or funder
+theoretical-physics,I1293226324,UNESCO,FR,243,left out: government body or funder
+theoretical-physics,I2801247003,United Nations Economic and Social Council,US,243,left out: government body or funder
+theoretical-physics,I861853513,Sapienza University of Rome,IT,243,rated
+theoretical-physics,I12323705,The Abdus Salam International Centre for Theoretical Physics (ICTP),IT,240,rated
+theoretical-physics,I4210148025,Institut National des Sciences de l'Univers,FR,240,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I29607241,École Normale Supérieure - PSL,FR,239,rated
+theoretical-physics,I2800004676,Observatoire de Paris,FR,233,rated with École Normale Supérieure - PSL
+theoretical-physics,I71999127,Universitat de Barcelona,ES,232,rated
+theoretical-physics,I2799351866,Government of India,IN,230,left out: government body or funder
+theoretical-physics,I3149292468,Department of Atomic Energy,IN,230,left out: government body or funder
+theoretical-physics,I166337079,Queen Mary University of London,GB,229,rated
+theoretical-physics,I43439940,University of Southampton,GB,228,rated
+theoretical-physics,I145311948,Johns Hopkins University,US,227,rated
+theoretical-physics,I102335020,Karlsruhe Institute of Technology,DE,225,rated
+theoretical-physics,I11947397,Tata Institute of Fundamental Research,IN,225,rated
+theoretical-physics,I4210099850,"Istituto Nazionale di Fisica Nucleare, Sezione di Torino",IT,225,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I124055696,University of Copenhagen,DK,220,rated
+theoretical-physics,I169556180,GSI Helmholtz Centre for Heavy Ion Research,DE,218,rated
+theoretical-physics,I201448701,University of Washington,US,218,rated
+theoretical-physics,I4210157426,"Istituto Nazionale di Fisica Nucleare, Sezione di Roma I",IT,217,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I8204097,Ludwig-Maximilians-Universität München,DE,217,over the limit for its country
+theoretical-physics,I157725225,University of Illinois Urbana-Champaign,US,216,rated
+theoretical-physics,I86987016,KTH Royal Institute of Technology,SE,215,rated
+theoretical-physics,I1319490839,"Ministry of Education, Culture, Sports, Science and Technology",JP,214,left out: government body or funder
+theoretical-physics,I161318765,"University of California, Los Angeles",US,214,rated
+theoretical-physics,I4387153040,CERCA Institution,ES,209,left out: government body or funder
+theoretical-physics,I4387152517,Instituto Superior Técnico,PT,206,rated
+theoretical-physics,I5124864,École Polytechnique Fédérale de Lausanne,CH,206,rated
+theoretical-physics,I157485424,Korea Advanced Institute of Science and Technology,KR,205,rated
+theoretical-physics,I121797337,Leiden University,NL,201,rated
+theoretical-physics,I159176309,Universität Hamburg,DE,199,over the limit for its country
+theoretical-physics,I2800991832,Dutch Research Council,NL,195,left out: government body or funder
+theoretical-physics,I2801935854,SLAC National Accelerator Laboratory,US,195,rated
+theoretical-physics,I205783295,Cornell University,US,194,rated
+theoretical-physics,I4405262988,NWO-I,NL,194,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I183067930,Shanghai Jiao Tong University,CN,193,rated
+theoretical-physics,I135140700,University of Bonn,DE,189,over the limit for its country
+theoretical-physics,I193662353,Utrecht University,NL,184,rated
+theoretical-physics,I4210160428,International Solvay Institutes,BE,184,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I119971240,Nordic Institute for Theoretical Physics,SE,182,rated
+theoretical-physics,I132053463,Université libre de Bruxelles,BE,181,rated
+theoretical-physics,I4392021189,Institut de Ciències del Cosmos,ES,180,rated with Universitat de Barcelona
+theoretical-physics,I4405254722,Institute for Theoretical Physics,CH,178,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I123387679,Uppsala University,SE,177,rated
+theoretical-physics,I4210140564,"Istituto Nazionale di Fisica Nucleare, Sezione di Milano Bicocca",IT,177,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I4405253744,Institute for Theoretical Physics Amsterdam,NL,177,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I138728355,High Energy Accelerator Research Organization,JP,176,rated
+theoretical-physics,I198811213,National Nuclear Security Administration,US,176,left out: government body or funder
+theoretical-physics,I55143463,University of Turin,IT,176,rated
+theoretical-physics,I125608817,Korea Institute for Advanced Study,KR,174,rated
+theoretical-physics,I4210093566,National Institute for Subatomic Physics,NL,173,rated
+theoretical-physics,I4210145102,Institut Polytechnique de Paris,FR,173,rated
+theoretical-physics,I133731052,University of Helsinki,FI,169,rated
+theoretical-physics,I4210108560,"Istituto Nazionale di Fisica Nucleare, Sezione di Napoli",IT,167,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I11932220,Institució Catalana de Recerca i Estudis Avançats,ES,165,"left out: network, umbrella body, wrong or doubled record"
+theoretical-physics,I53964585,Weizmann Institute of Science,IL,165,rated
+theoretical-physics,I66752286,University of Milano-Bicocca,IT,165,rated
+theoretical-physics,I114090438,Goethe University Frankfurt,DE,161,over the limit for its country
+theoretical-physics,I94722563,University of Jyväskylä,FI,161,rated
+theoretical-physics,I102197404,Université Paris-Sud,FR,160,rated with Université Paris-Saclay
+theoretical-physics,I1343871089,Los Alamos National Laboratory,US,160,rated
+theoretical-physics,I4210120050,Triad National Security (United States),US,160,left out: company
+theoretical-physics,I4210141950,Institut National des Sciences Mathématiques et de leurs Interactions,FR,160,left out: government body or funder
+theoretical-physics,I60134161,Nagoya University,JP,158,rated
+theoretical-physics,I142476485,École Polytechnique,FR,157,rated with Institut Polytechnique de Paris
+theoretical-physics,I5023651,McGill University,CA,157,rated
+theoretical-physics,I9927081,Aalto University,FI,157,rated
+theoretical-physics,I78577930,Columbia University,US,155,"tied at the cut, not taken"
+theoretical-physics,I79576946,University of Pennsylvania,US,155,rated
+theoretical-physics,I84909340,Institut des Hautes Études Scientifiques,FR,,rated: added by hand
+theoretical-physics,I102322142,"Rutgers, The State University of New Jersey",US,,rated: added by hand
+theoretical-physics,I86519309,The University of Texas at Austin,US,,rated: added by hand
+theoretical-physics,I196576671,Landau Institute for Theoretical Physics,RU,,rated: added by hand
+theoretical-physics,I4387153999,Flatiron Institute,US,,rated: added by hand
+theoretical-physics,I2802473995,Balseiro Institute,AR,,rated: added by hand
+cell-immunology,I136199984,Harvard University,US,680,rated
+cell-immunology,I1299022934,United States Department of Health and Human Services,US,611,left out: government body or funder
+cell-immunology,I154526488,Inserm,FR,602,left out: government body or funder
+cell-immunology,I1299303238,National Institutes of Health,US,598,rated
+cell-immunology,I48633490,Mass General Brigham,US,482,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I1294671590,Centre National de la Recherche Scientifique,FR,425,left out: government body or funder
+cell-immunology,I1344073410,Howard Hughes Medical Institute,US,418,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I4210134534,National Institute of Allergy and Infectious Diseases,US,348,rated with National Institutes of Health
+cell-immunology,I4210096427,Institut des Sciences Biologiques,FR,341,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I1305996414,Helmholtz Association of German Research Centres,DE,304,left out: government body or funder
+cell-immunology,I4210087915,Massachusetts General Hospital,US,304,rated
+cell-immunology,I204465549,Washington University in St. Louis,US,288,rated
+cell-immunology,I204730241,Université Paris Cité,FR,282,rated
+cell-immunology,I4210087105,UK Research and Innovation,GB,279,left out: government body or funder
+cell-immunology,I19820366,Chinese Academy of Sciences,CN,275,left out: government body or funder
+cell-immunology,I124357947,University of London,GB,266,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I79576946,University of Pennsylvania,US,262,rated
+cell-immunology,I205783295,Cornell University,US,261,rated with Weill Cornell Medicine
+cell-immunology,I121934306,Tufts University,US,256,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I165779595,The University of Melbourne,AU,247,rated
+cell-immunology,I32971472,Yale University,US,246,rated
+cell-immunology,I36258959,University of California San Diego,US,242,rated
+cell-immunology,I1283280774,Brigham and Women's Hospital,US,237,rated
+cell-immunology,I4387153466,Weill Cornell Medicine,US,237,rated
+cell-immunology,I180670191,"University of California, San Francisco",US,235,rated
+cell-immunology,I90344618,Medical Research Council,GB,229,left out: government body or funder
+cell-immunology,I97018004,Stanford University,US,223,rated
+cell-immunology,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,221,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I63966007,Massachusetts Institute of Technology,US,214,rated
+cell-immunology,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,212,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I40120149,University of Oxford,GB,201,rated
+cell-immunology,I56590836,Monash University,AU,194,rated
+cell-immunology,I28166907,Karolinska Institutet,SE,192,rated
+cell-immunology,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,190,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I1334819555,Memorial Sloan Kettering Cancer Center,US,187,rated
+cell-immunology,I183067930,Shanghai Jiao Tong University,CN,187,rated
+cell-immunology,I201448701,University of Washington,US,182,rated
+cell-immunology,I1320796813,Mount Sinai Health System,US,179,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I98704320,Icahn School of Medicine at Mount Sinai,US,179,rated
+cell-immunology,I1322918889,United States Department of Veterans Affairs,US,176,left out: government body or funder
+cell-immunology,I2799886695,Veterans Health Administration,US,176,left out: government body or funder
+cell-immunology,I1288882113,Boston Children's Hospital,US,174,rated
+cell-immunology,I170201317,University of Pittsburgh,US,173,rated
+cell-immunology,I4210140884,National Cancer Institute,US,167,rated with National Institutes of Health
+cell-immunology,I107606265,Broad Institute,US,166,rated
+cell-immunology,I83399316,Rockefeller University,US,166,rated
+cell-immunology,I170897317,Duke University,US,163,rated
+cell-immunology,I8204097,Ludwig-Maximilians-Universität München,DE,163,rated
+cell-immunology,I1320473756,The Royal Melbourne Hospital,AU,159,rated with The University of Melbourne
+cell-immunology,I4210158168,Melbourne Health,AU,159,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I149899117,Max Planck Society,DE,155,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I241749,University of Cambridge,GB,155,rated
+cell-immunology,I99065089,Tsinghua University,CN,153,rated
+cell-immunology,I27837315,University of Michigan,US,152,rated
+cell-immunology,I2802422659,"Ragon Institute of MGH, MIT and Harvard",US,145,rated
+cell-immunology,I150468666,Emory University,US,143,rated
+cell-immunology,I4210105123,Peter Doherty Institute,AU,143,rated with The University of Melbourne
+cell-immunology,I47508984,Imperial College London,GB,140,rated
+cell-immunology,I62916508,Technical University of Munich,DE,138,rated
+cell-immunology,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,137,rated
+cell-immunology,I4210120235,Hôpitaux Universitaires Paris-Ouest,FR,137,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I315704651,Leibniz Association,DE,136,left out: government body or funder
+cell-immunology,I145311948,Johns Hopkins University,US,135,rated
+cell-immunology,I196021976,Walter and Eliza Hall Institute of Medical Research,AU,132,rated
+cell-immunology,I4210137306,Stanford Medicine,US,132,rated with Stanford University
+cell-immunology,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,130,left out: government body or funder
+cell-immunology,I20231570,Peking University,CN,129,rated
+cell-immunology,I4210151833,Amsterdam UMC,NL,129,rated
+cell-immunology,I1311191458,La Jolla Institute for Immunology,US,128,rated
+cell-immunology,I21491767,Aix-Marseille Université,FR,127,rated with Centre d’Immunologie de Marseille-Luminy
+cell-immunology,I135140700,University of Bonn,DE,126,rated
+cell-immunology,I157536573,Institut Pasteur,FR,125,rated
+cell-immunology,I57206974,New York University,US,125,rated
+cell-immunology,I7877124,Charité – Universitätsmedizin Berlin,DE,125,rated
+cell-immunology,I4210100892,Association Francaise contre les Myopathies,FR,124,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I4210165077,Institut des Maladies Génétiques Imagine,FR,123,rated
+cell-immunology,I1288880153,Hôpital Necker-Enfants Malades,FR,122,rated with Institut des Maladies Génétiques Imagine
+cell-immunology,I202697423,University of Zurich,CH,122,rated
+cell-immunology,I115228651,"Agency for Science, Technology and Research",SG,121,left out: government body or funder
+cell-immunology,I161046081,University of Freiburg,DE,120,rated
+cell-immunology,I4210117453,Dana-Farber Cancer Institute,US,120,rated
+cell-immunology,I39804081,Sorbonne Université,FR,119,rated
+cell-immunology,I17937529,German Cancer Research Center,DE,118,rated
+cell-immunology,I2801752549,Biomedical Research Council,SG,117,left out: government body or funder
+cell-immunology,I123431417,Scripps Research Institute,US,116,rated
+cell-immunology,I98285908,The University of Osaka,JP,114,rated
+cell-immunology,I166722992,University of Massachusetts Chan Medical School,US,113,rated
+cell-immunology,I130238516,University of Minnesota,US,112,rated
+cell-immunology,I1335113835,Karolinska University Hospital,SE,111,rated with Karolinska Institutet
+cell-immunology,I4210165038,University of Chinese Academy of Sciences,CN,111,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I87048295,Wellcome Trust,GB,110,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I185261750,University of Toronto,CA,109,rated
+cell-immunology,I2800824516,Singapore Immunology Network,SG,109,rated
+cell-immunology,I181369854,Friedrich-Alexander-Universität Erlangen-Nürnberg,DE,107,rated
+cell-immunology,I4210144005,Centre d’Immunologie de Marseille-Luminy,FR,106,rated
+cell-immunology,I45129253,University College London,GB,106,rated
+cell-immunology,I165143802,The University of Queensland,AU,105,rated
+cell-immunology,I32597200,Ghent University,BE,104,rated with VIB-UGent Center for Inflammation Research
+cell-immunology,I76130692,Zhejiang University,CN,104,rated
+cell-immunology,I165932596,National University of Singapore,SG,103,rated
+cell-immunology,I2801081054,The Francis Crick Institute,GB,103,rated
+cell-immunology,I2802017950,Vlaams Instituut voor Biotechnologie,BE,103,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I40347166,University of Chicago,US,103,rated
+cell-immunology,I1313298211,St. Jude Children's Research Hospital,US,102,rated
+cell-immunology,I2802152183,Novant Health,US,102,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I2802928900,Amsterdam UMC Location University of Amsterdam,NL,102,rated with Amsterdam UMC
+cell-immunology,I98677209,University of Edinburgh,GB,101,rated
+cell-immunology,I183935753,King's College London,GB,100,rated
+cell-immunology,I161318765,"University of California, Los Angeles",US,99,rated
+cell-immunology,I97565354,University of Lausanne,CH,99,rated
+cell-immunology,I24943067,Fudan University,CN,98,rated
+cell-immunology,I35440088,ETH Zurich,CH,98,rated
+cell-immunology,I867280407,The University of Texas Southwestern Medical Center,US,98,rated
+cell-immunology,I114027177,University of North Carolina at Chapel Hill,US,97,over the limit for its country
+cell-immunology,I118019719,F. Hoffmann-La Roche AG,CH,94,left out: company
+cell-immunology,I2799503643,Columbia University Irving Medical Center,US,94,rated with Columbia University
+cell-immunology,I4210089486,Fred Hutch Cancer Center,US,94,over the limit for its country
+cell-immunology,I4210109986,Parker Institute for Cancer Immunotherapy,US,94,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I76134821,Medical University of Vienna,AT,93,rated
+cell-immunology,I277688954,Université Paris-Saclay,FR,92,rated
+cell-immunology,I887064364,University of Amsterdam,NL,92,rated
+cell-immunology,I1343551460,The University of Texas MD Anderson Cancer Center,US,89,over the limit for its country
+cell-immunology,I34809795,Medizinische Hochschule Hannover,DE,89,rated
+cell-immunology,I4405276944,Shanghai Institute of Immunology,CN,88,rated with Shanghai Jiao Tong University
+cell-immunology,I79510175,Cardiff University,GB,88,rated
+cell-immunology,I32389192,University of Alabama at Birmingham,US,87,over the limit for its country
+cell-immunology,I78577930,Columbia University,US,87,over the limit for its country
+cell-immunology,I4387156284,Université Paris Descartes,FR,86,rated with Université Paris Cité
+cell-immunology,I28407311,University of Manchester,GB,85,over the limit for its country
+cell-immunology,I4210139803,VIB-UGent Center for Inflammation Research,BE,85,rated
+cell-immunology,I4210160507,Center for Life Sciences,CN,85,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I1316535847,Beth Israel Deaconess Medical Center,US,84,over the limit for its country
+cell-immunology,I1850255,University of Basel,CH,84,rated
+cell-immunology,I2801240073,University Medical Center Freiburg,DE,83,rated with University of Freiburg
+cell-immunology,I34931013,National Institute for Health and Care Research,GB,81,left out: government body or funder
+cell-immunology,I4210115305,German Center for Infection Research,DE,81,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I5023651,McGill University,CA,81,rated
+cell-immunology,I51713134,University of Colorado Anschutz,US,81,over the limit for its country
+cell-immunology,I157773358,Sun Yat-sen University,CN,79,rated
+cell-immunology,I2799391451,University Hospital Bonn,DE,79,rated with University of Bonn
+cell-immunology,I74801974,The University of Tokyo,JP,79,rated
+cell-immunology,I111979921,Northwestern University,US,78,over the limit for its country
+cell-immunology,I2801902503,Gouvernement du Québec,CA,78,left out: government body or funder
+cell-immunology,I4210139015,Ministère de la Santé et des Services Sociaux (Québec),CA,78,left out: government body or funder
+cell-immunology,I4405279980,Santé Québec,CA,78,left out: government body or funder
+cell-immunology,I129302853,Roche (United States),US,77,left out: company
+cell-immunology,I4210110652,RIKEN,JP,77,rated
+cell-immunology,I4405268911,Vaccine Research Center,US,77,rated with National Institutes of Health
+cell-immunology,I183934855,Genentech,US,76,left out: company
+cell-immunology,I3018771216,LMU Klinikum,DE,76,rated with Ludwig-Maximilians-Universität München
+cell-immunology,I4210088053,Universitätsklinikum Erlangen,DE,76,rated with Friedrich-Alexander-Universität Erlangen-Nürnberg
+cell-immunology,I4210144876,Duke University Health System,US,75,rated with Duke University
+cell-immunology,I4210150094,Ludwig Cancer Research,US,75,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I58956616,Case Western Reserve University,US,75,over the limit for its country
+cell-immunology,I2800006345,Leiden University Medical Center,NL,74,rated
+cell-immunology,I2801952686,Erasmus MC,NL,74,rated
+cell-immunology,I4210091437,Sorbonne Paris Cité,FR,74,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I4210126298,Duke Medical Center,US,74,rated with Duke University
+cell-immunology,I79619799,University of Birmingham,GB,74,over the limit for its country
+cell-immunology,I2799693246,Biotechnology and Biological Sciences Research Council,GB,73,left out: government body or funder
+cell-immunology,I4210110594,MRC Weatherall Institute of Molecular Medicine,GB,73,rated with University of Oxford
+cell-immunology,I1330342723,Mayo Clinic,US,72,over the limit for its country
+cell-immunology,I31746571,UNSW Sydney,AU,72,rated
+cell-immunology,I4387153040,CERCA Institution,ES,72,left out: government body or funder
+cell-immunology,I4405287342,"Immunology Frontier Research Center, The University of Osaka",JP,72,rated with The University of Osaka
+cell-immunology,I1285204247,Cincinnati Children's Hospital Medical Center,US,71,over the limit for its country
+cell-immunology,I159176309,Universität Hamburg,DE,71,rated with University Medical Center Hamburg-Eppendorf
+cell-immunology,I4210149717,Center for Cancer Research,US,71,rated with National Institutes of Health
+cell-immunology,I223822909,Heidelberg University,DE,70,over the limit for its country
+cell-immunology,I2802934949,Radboud University Medical Center,NL,70,rated
+cell-immunology,I4210155509,Délégation Régionale Auvergne-Rhône-Alpes,FR,70,left out: government body or funder
+cell-immunology,I53964585,Weizmann Institute of Science,IL,70,rated
+cell-immunology,I166337079,Queen Mary University of London,GB,69,over the limit for its country
+cell-immunology,I4210108711,University Medical Center Hamburg-Eppendorf,DE,69,over the limit for its country
+cell-immunology,I4210124929,Helmholtz Centre for Infection Research,DE,69,over the limit for its country
+cell-immunology,I1335321130,Children's Hospital of Philadelphia,US,68,over the limit for its country
+cell-immunology,I4210147381,Oxford University Hospitals NHS Trust,GB,68,rated with University of Oxford
+cell-immunology,I4210150921,RIKEN Center for Integrative Medical Sciences,JP,68,rated with RIKEN
+cell-immunology,I4210162046,Human Genetic of Infectious Diseases,FR,68,"left out: network, umbrella body, wrong or doubled record"
+cell-immunology,I52357470,The Ohio State University,US,68,over the limit for its country
+cell-immunology,I126520041,University of Science and Technology of China,CN,67,rated
+cell-immunology,I2746051580,Université Paris Sciences et Lettres,FR,67,rated
+cell-immunology,I2801533059,German Center for Neurodegenerative Diseases,DE,67,over the limit for its country
+cell-immunology,I4210162197,Vanderbilt Health,US,67,over the limit for its country
+cell-immunology,I901861585,Vanderbilt University Medical Center,US,67,over the limit for its country
+cell-immunology,I170203145,MRC Laboratory of Molecular Biology,GB,,rated: added by hand
+cell-immunology,I4210087223,Max Planck Institute for Infection Biology,DE,,rated: added by hand
+cell-immunology,I4210115256,Jackson Laboratory,US,,rated: added by hand
+cell-immunology,I68947357,Université de Strasbourg,FR,,rated: added by hand
+cell-immunology,I84884186,Newcastle University,GB,,rated: added by hand
+t-cells,I136199984,Harvard University,US,1000,rated
+t-cells,I1299022934,United States Department of Health and Human Services,US,830,left out: government body or funder
+t-cells,I154526488,Inserm,FR,823,left out: government body or funder
+t-cells,I48633490,Mass General Brigham,US,815,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1299303238,National Institutes of Health,US,788,rated
+t-cells,I79576946,University of Pennsylvania,US,756,rated
+t-cells,I124357947,University of London,GB,584,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1294671590,Centre National de la Recherche Scientifique,FR,545,left out: government body or funder
+t-cells,I4210087915,Massachusetts General Hospital,US,544,rated
+t-cells,I97018004,Stanford University,US,541,rated
+t-cells,I1334819555,Memorial Sloan Kettering Cancer Center,US,517,rated
+t-cells,I1305996414,Helmholtz Association of German Research Centres,DE,497,left out: government body or funder
+t-cells,I19820366,Chinese Academy of Sciences,CN,496,left out: government body or funder
+t-cells,I1343551460,The University of Texas MD Anderson Cancer Center,US,487,rated
+t-cells,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,458,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4210117453,Dana-Farber Cancer Institute,US,451,rated
+t-cells,I121934306,Tufts University,US,428,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I180670191,"University of California, San Francisco",US,425,rated
+t-cells,I4210140884,National Cancer Institute,US,415,rated with National Institutes of Health
+t-cells,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,410,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,410,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1283280774,Brigham and Women's Hospital,US,400,rated
+t-cells,I183067930,Shanghai Jiao Tong University,CN,387,rated
+t-cells,I201448701,University of Washington,US,383,rated
+t-cells,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,377,rated
+t-cells,I204730241,Université Paris Cité,FR,377,rated
+t-cells,I165779595,The University of Melbourne,AU,367,rated
+t-cells,I205783295,Cornell University,US,363,rated with Weill Cornell Medicine
+t-cells,I4210089486,Fred Hutch Cancer Center,US,362,rated
+t-cells,I4210096427,Institut des Sciences Biologiques,FR,360,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1344073410,Howard Hughes Medical Institute,US,355,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1330342723,Mayo Clinic,US,338,rated
+t-cells,I4387153466,Weill Cornell Medicine,US,338,rated
+t-cells,I40120149,University of Oxford,GB,323,rated
+t-cells,I150468666,Emory University,US,321,rated
+t-cells,I36258959,University of California San Diego,US,318,rated
+t-cells,I4210137306,Stanford Medicine,US,315,rated with Stanford University
+t-cells,I4387153040,CERCA Institution,ES,298,left out: government body or funder
+t-cells,I4210134534,National Institute of Allergy and Infectious Diseases,US,294,rated with National Institutes of Health
+t-cells,I45129253,University College London,GB,293,rated
+t-cells,I4210109986,Parker Institute for Cancer Immunotherapy,US,284,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I17937529,German Cancer Research Center,DE,279,rated
+t-cells,I47720641,Huazhong University of Science and Technology,CN,275,rated
+t-cells,I28166907,Karolinska Institutet,SE,274,rated
+t-cells,I56590836,Monash University,AU,274,rated
+t-cells,I1320796813,Mount Sinai Health System,US,273,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I145311948,Johns Hopkins University,US,273,rated
+t-cells,I4210087105,UK Research and Innovation,GB,272,left out: government body or funder
+t-cells,I8204097,Ludwig-Maximilians-Universität München,DE,271,rated
+t-cells,I32971472,Yale University,US,270,rated
+t-cells,I24943067,Fudan University,CN,269,rated
+t-cells,I1322918889,United States Department of Veterans Affairs,US,266,left out: government body or funder
+t-cells,I4210158168,Melbourne Health,AU,266,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1320473756,The Royal Melbourne Hospital,AU,265,rated with The University of Melbourne
+t-cells,I157773358,Sun Yat-sen University,CN,264,rated
+t-cells,I2799886695,Veterans Health Administration,US,263,left out: government body or funder
+t-cells,I4210143392,University of Pennsylvania Health System,US,262,rated with University of Pennsylvania
+t-cells,I170201317,University of Pittsburgh,US,261,rated
+t-cells,I1301076528,City Of Hope National Medical Center,US,260,rated
+t-cells,I204465549,Washington University in St. Louis,US,258,rated
+t-cells,I98704320,Icahn School of Medicine at Mount Sinai,US,256,rated
+t-cells,I161318765,"University of California, Los Angeles",US,253,rated
+t-cells,I4210151833,Amsterdam UMC,NL,249,rated
+t-cells,I3019308854,Moffitt Cancer Center,US,240,rated
+t-cells,I107606265,Broad Institute,US,236,rated
+t-cells,I76130692,Zhejiang University,CN,236,rated
+t-cells,I4210149717,Center for Cancer Research,US,235,rated with National Institutes of Health
+t-cells,I4390039297,Abramson Cancer Center,US,234,rated with University of Pennsylvania
+t-cells,I130238516,University of Minnesota,US,233,rated
+t-cells,I170897317,Duke University,US,233,rated
+t-cells,I63966007,Massachusetts Institute of Technology,US,230,rated
+t-cells,I1335321130,Children's Hospital of Philadelphia,US,224,rated
+t-cells,I4391767962,Deutsches Konsortium für Translationale Krebsforschung,DE,224,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4210105123,Peter Doherty Institute,AU,222,rated with The University of Melbourne
+t-cells,I39804081,Sorbonne Université,FR,221,rated
+t-cells,I4210165038,University of Chinese Academy of Sciences,CN,212,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I2802152183,Novant Health,US,211,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I99065089,Tsinghua University,CN,209,rated
+t-cells,I1313298211,St. Jude Children's Research Hospital,US,207,rated
+t-cells,I1311191458,La Jolla Institute for Immunology,US,205,rated
+t-cells,I90344618,Medical Research Council,GB,205,left out: government body or funder
+t-cells,I7877124,Charité – Universitätsmedizin Berlin,DE,203,rated
+t-cells,I181547552,Baylor College of Medicine,US,201,rated
+t-cells,I2801539370,Harris Health System,US,201,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I62916508,Technical University of Munich,DE,199,rated
+t-cells,I24185976,Sichuan University,CN,198,rated
+t-cells,I114027177,University of North Carolina at Chapel Hill,US,197,rated
+t-cells,I20231570,Peking University,CN,197,over the limit for its country
+t-cells,I183935753,King's College London,GB,189,rated
+t-cells,I1335113835,Karolinska University Hospital,SE,180,rated with Karolinska Institutet
+t-cells,I159176309,Universität Hamburg,DE,177,rated with University Medical Center Hamburg-Eppendorf
+t-cells,I2800006345,Leiden University Medical Center,NL,177,rated
+t-cells,I40347166,University of Chicago,US,175,rated
+t-cells,I27837315,University of Michigan,US,174,over the limit for its country
+t-cells,I4210108711,University Medical Center Hamburg-Eppendorf,DE,174,rated
+t-cells,I4210162197,Vanderbilt Health,US,172,over the limit for its country
+t-cells,I901861585,Vanderbilt University Medical Center,US,172,over the limit for its country
+t-cells,I241749,University of Cambridge,GB,171,rated
+t-cells,I867280407,The University of Texas Southwestern Medical Center,US,171,over the limit for its country
+t-cells,I4210089761,West China Hospital of Sichuan University,CN,169,rated with Sichuan University
+t-cells,I51713134,University of Colorado Anschutz,US,169,over the limit for its country
+t-cells,I47508984,Imperial College London,GB,167,rated
+t-cells,I76134821,Medical University of Vienna,AT,167,rated
+t-cells,I165932596,National University of Singapore,SG,161,rated
+t-cells,I3018771216,LMU Klinikum,DE,161,rated with Ludwig-Maximilians-Universität München
+t-cells,I34931013,National Institute for Health and Care Research,GB,160,left out: government body or funder
+t-cells,I2801952686,Erasmus MC,NL,156,rated
+t-cells,I97565354,University of Lausanne,CH,155,rated
+t-cells,I118019719,F. Hoffmann-La Roche AG,CH,154,left out: company
+t-cells,I4210160344,Tongji Hospital,CN,154,rated with Huazhong University of Science and Technology
+t-cells,I71999127,Universitat de Barcelona,ES,154,rated with Hospital Clínic de Barcelona
+t-cells,I79510175,Cardiff University,GB,154,rated
+t-cells,I2799853436,Johns Hopkins Medicine,US,153,rated with Johns Hopkins University
+t-cells,I4210115097,Hospital Clínic de Barcelona,ES,151,rated
+t-cells,I223822909,Heidelberg University,DE,150,rated
+t-cells,I34809795,Medizinische Hochschule Hannover,DE,150,rated
+t-cells,I4210139293,Comunidad de Madrid,ES,149,left out: government body or funder
+t-cells,I1316902750,Cleveland Clinic,US,148,over the limit for its country
+t-cells,I183519381,Capital Medical University,CN,148,over the limit for its country
+t-cells,I116953780,Tongji University,CN,147,over the limit for its country
+t-cells,I161046081,University of Freiburg,DE,147,rated
+t-cells,I2802928900,Amsterdam UMC Location University of Amsterdam,NL,147,rated with Amsterdam UMC
+t-cells,I157913058,Generalitat de Catalunya,ES,146,left out: government body or funder
+t-cells,I2801240073,University Medical Center Freiburg,DE,146,rated with University of Freiburg
+t-cells,I315704651,Leibniz Association,DE,145,left out: government body or funder
+t-cells,I111979921,Northwestern University,US,144,over the limit for its country
+t-cells,I1288882113,Boston Children's Hospital,US,144,over the limit for its country
+t-cells,I149899117,Max Planck Society,DE,143,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,143,left out: government body or funder
+t-cells,I134820265,Consejo Superior de Investigaciones Científicas,ES,142,left out: government body or funder
+t-cells,I4210126310,Universitätsklinikum Würzburg,DE,142,over the limit for its country
+t-cells,I57206974,New York University,US,142,over the limit for its country
+t-cells,I165690674,Oregon Health & Science University,US,141,over the limit for its country
+t-cells,I4210120235,Hôpitaux Universitaires Paris-Ouest,FR,141,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4210153292,Institut Català de la Salut,ES,141,rated with Hospital Clínic de Barcelona
+t-cells,I2802164966,University Hospital Heidelberg,DE,140,rated with Heidelberg University
+t-cells,I2799503643,Columbia University Irving Medical Center,US,139,rated with Columbia University
+t-cells,I4210091812,Bristol-Myers Squibb (United States),US,138,left out: company
+t-cells,I4210144876,Duke University Health System,US,138,rated with Duke University
+t-cells,I78577930,Columbia University,US,138,over the limit for its country
+t-cells,I2801902503,Gouvernement du Québec,CA,137,left out: government body or funder
+t-cells,I4210139015,Ministère de la Santé et des Services Sociaux (Québec),CA,137,left out: government body or funder
+t-cells,I4405279980,Santé Québec,CA,137,left out: government body or funder
+t-cells,I204308271,Medical College of Wisconsin,US,136,over the limit for its country
+t-cells,I277688954,Université Paris-Saclay,FR,136,rated
+t-cells,I4210126298,Duke Medical Center,US,136,rated with Duke University
+t-cells,I58200834,Southern Medical University,CN,136,over the limit for its country
+t-cells,I202697423,University of Zurich,CH,135,rated
+t-cells,I52357470,The Ohio State University,US,135,over the limit for its country
+t-cells,I2801357902,Instituto de Salud Carlos III,ES,134,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4387152914,"Ministerio de Ciencia, Innovación y Universidades",ES,134,left out: government body or funder
+t-cells,I185261750,University of Toronto,CA,133,rated
+t-cells,I4210110459,City of Hope,US,133,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4210166576,First Affiliated Hospital Zhejiang University,CN,133,rated with Zhejiang University
+t-cells,I165143802,The University of Queensland,AU,132,rated
+t-cells,I4210133214,IRCCS Ospedale San Raffaele,IT,131,rated
+t-cells,I79619799,University of Birmingham,GB,131,rated
+t-cells,I2802422659,"Ragon Institute of MGH, MIT and Harvard",US,130,over the limit for its country
+t-cells,I887064364,University of Amsterdam,NL,130,rated
+t-cells,I181369854,Friedrich-Alexander-Universität Erlangen-Nürnberg,DE,128,over the limit for its country
+t-cells,I1316535847,Beth Israel Deaconess Medical Center,US,127,over the limit for its country
+t-cells,I2800570007,Renji Hospital,CN,126,rated with Shanghai Jiao Tong University
+t-cells,I4210144610,Hôpital Saint-Louis,FR,126,rated with Université Paris Cité
+t-cells,I4210115305,German Center for Infection Research,DE,124,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1281400175,Oslo University Hospital,NO,123,rated
+t-cells,I2746051580,Université Paris Sciences et Lettres,FR,122,rated
+t-cells,I139660479,Central South University,CN,121,over the limit for its country
+t-cells,I2802229882,Centre Hospitalier Universitaire Vaudois,CH,120,rated with University of Lausanne
+t-cells,I4210128526,UPMC Hillman Cancer Center,US,120,rated with University of Pittsburgh
+t-cells,I129604602,The University of Sydney,AU,119,rated
+t-cells,I1325899441,University Health Network,CA,119,rated
+t-cells,I189158943,University of Milan,IT,119,rated
+t-cells,I2800555584,Peter MacCallum Cancer Centre,AU,119,rated
+t-cells,I4210147381,Oxford University Hospitals NHS Trust,GB,119,rated with University of Oxford
+t-cells,I4390039329,UNC Lineberger Comprehensive Cancer Center,US,119,rated with University of North Carolina at Chapel Hill
+t-cells,I4210100596,Hospices Civils de Lyon,FR,118,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4210164401,Sidney Kimmel Comprehensive Cancer Center,US,118,rated with Johns Hopkins University
+t-cells,I87048295,Wellcome Trust,GB,118,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I31746571,UNSW Sydney,AU,117,rated
+t-cells,I115228651,"Agency for Science, Technology and Research",SG,115,left out: government body or funder
+t-cells,I1174212,University of Southern California,US,115,over the limit for its country
+t-cells,I4210158561,Centro de Investigación Biomédica en Red de Cáncer,ES,115,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1295876152,Houston Methodist,US,114,over the limit for its country
+t-cells,I196021976,Walter and Eliza Hall Institute of Medical Research,AU,113,rated
+t-cells,I1330063522,Johnson & Johnson (United States),US,112,left out: company
+t-cells,I203339264,Université de Lyon,FR,112,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I1850255,University of Basel,CH,111,rated
+t-cells,I2801453606,Australian Government,AU,111,left out: government body or funder
+t-cells,I4210110664,University of California San Francisco Medical Center,US,111,"rated with University of California, San Francisco"
+t-cells,I145608581,University of Miami,US,110,over the limit for its country
+t-cells,I2801752549,Biomedical Research Council,SG,110,left out: government body or funder
+t-cells,I4210150094,Ludwig Cancer Research,US,110,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I4403928279,Fundació de Recerca Clínic Barcelona-Institut d’Investigacions Biomèdiques August Pi i Sunyer,ES,110,rated with Hospital Clínic de Barcelona
+t-cells,I32389192,University of Alabama at Birmingham,US,109,over the limit for its country
+t-cells,I4210160192,Consorci Institut D'Investigacions Biomediques August Pi I Sunyer,ES,109,rated with Hospital Clínic de Barcelona
+t-cells,I2802841970,The Ohio State University Wexner Medical Center,US,106,rated with The Ohio State University
+t-cells,I58956616,Case Western Reserve University,US,106,over the limit for its country
+t-cells,I83519826,Nanjing Medical University,CN,106,over the limit for its country
+t-cells,I100532134,Lyon 1 Université,FR,105,rated
+t-cells,I16391192,Tel Aviv University,IL,105,rated
+t-cells,I889458895,University of Hong Kong,HK,105,rated
+t-cells,I98285908,The University of Osaka,JP,103,rated
+t-cells,I35440088,ETH Zurich,CH,101,rated
+t-cells,I4210117758,Ludwig Cancer Research,CH,98,"left out: network, umbrella body, wrong or doubled record"
+t-cells,I70931966,Université de Montréal,CA,97,rated
+t-cells,I22299242,Kyoto University,JP,94,rated: added by hand
+t-cells,I2898336195,The Netherlands Cancer Institute,NL,,rated: added by hand
+t-cells,I3019586173,National Jewish Health,US,,rated: added by hand
+t-cells,I95457486,"University of California, Berkeley",US,,rated: added by hand
+t-cells,I4210164321,Max Planck Institute of Immunobiology and Epigenetics,DE,,rated: added by hand
+t-cells,I177639307,University of Dundee,GB,,rated: added by hand
+b-cells,I136199984,Harvard University,US,393,rated
+b-cells,I1299022934,United States Department of Health and Human Services,US,370,left out: government body or funder
+b-cells,I1299303238,National Institutes of Health,US,348,rated
+b-cells,I154526488,Inserm,FR,310,left out: government body or funder
+b-cells,I48633490,Mass General Brigham,US,296,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I124357947,University of London,GB,246,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210087915,Massachusetts General Hospital,US,221,rated
+b-cells,I1294671590,Centre National de la Recherche Scientifique,FR,216,left out: government body or funder
+b-cells,I4210134534,National Institute of Allergy and Infectious Diseases,US,199,rated with National Institutes of Health
+b-cells,I1344073410,Howard Hughes Medical Institute,US,198,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,186,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I1305996414,Helmholtz Association of German Research Centres,DE,175,left out: government body or funder
+b-cells,I28166907,Karolinska Institutet,SE,165,rated
+b-cells,I97018004,Stanford University,US,164,rated
+b-cells,I63966007,Massachusetts Institute of Technology,US,160,rated
+b-cells,I79576946,University of Pennsylvania,US,158,rated
+b-cells,I40120149,University of Oxford,GB,156,rated
+b-cells,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,156,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210087105,UK Research and Innovation,GB,150,left out: government body or funder
+b-cells,I204730241,Université Paris Cité,FR,147,rated
+b-cells,I123431417,Scripps Research Institute,US,145,rated
+b-cells,I4210096427,Institut des Sciences Biologiques,FR,143,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I180670191,"University of California, San Francisco",US,142,rated
+b-cells,I150468666,Emory University,US,139,rated
+b-cells,I32971472,Yale University,US,135,rated
+b-cells,I205783295,Cornell University,US,134,rated with Weill Cornell Medicine
+b-cells,I2802422659,"Ragon Institute of MGH, MIT and Harvard",US,134,rated
+b-cells,I36258959,University of California San Diego,US,130,rated
+b-cells,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,130,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I7877124,Charité – Universitätsmedizin Berlin,DE,130,rated
+b-cells,I1320796813,Mount Sinai Health System,US,127,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4387153466,Weill Cornell Medicine,US,127,rated
+b-cells,I19820366,Chinese Academy of Sciences,CN,125,left out: government body or funder
+b-cells,I98704320,Icahn School of Medicine at Mount Sinai,US,125,rated
+b-cells,I4210140884,National Cancer Institute,US,121,rated with National Institutes of Health
+b-cells,I45129253,University College London,GB,118,rated
+b-cells,I4387153040,CERCA Institution,ES,115,left out: government body or funder
+b-cells,I121934306,Tufts University,US,114,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I90344618,Medical Research Council,GB,111,left out: government body or funder
+b-cells,I1283280774,Brigham and Women's Hospital,US,109,rated
+b-cells,I241749,University of Cambridge,GB,104,rated
+b-cells,I204465549,Washington University in St. Louis,US,102,rated
+b-cells,I201448701,University of Washington,US,100,rated
+b-cells,I2801952686,Erasmus MC,NL,99,rated
+b-cells,I4210117453,Dana-Farber Cancer Institute,US,99,rated
+b-cells,I165779595,The University of Melbourne,AU,97,rated
+b-cells,I170897317,Duke University,US,95,rated
+b-cells,I39804081,Sorbonne Université,FR,94,rated
+b-cells,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,93,rated
+b-cells,I83399316,Rockefeller University,US,93,rated
+b-cells,I1311191458,La Jolla Institute for Immunology,US,92,rated
+b-cells,I183067930,Shanghai Jiao Tong University,CN,92,rated
+b-cells,I1288882113,Boston Children's Hospital,US,91,rated
+b-cells,I4210151833,Amsterdam UMC,NL,89,rated
+b-cells,I17937529,German Cancer Research Center,DE,88,rated
+b-cells,I47508984,Imperial College London,GB,88,rated
+b-cells,I56590836,Monash University,AU,88,rated
+b-cells,I4210137306,Stanford Medicine,US,87,rated with Stanford University
+b-cells,I145311948,Johns Hopkins University,US,85,rated
+b-cells,I1335113835,Karolinska University Hospital,SE,84,rated with Karolinska Institutet
+b-cells,I4210089486,Fred Hutch Cancer Center,US,84,rated
+b-cells,I1343551460,The University of Texas MD Anderson Cancer Center,US,83,rated
+b-cells,I315704651,Leibniz Association,DE,83,left out: government body or funder
+b-cells,I2800006345,Leiden University Medical Center,NL,82,rated
+b-cells,I4405268911,Vaccine Research Center,US,82,rated with National Institutes of Health
+b-cells,I34931013,National Institute for Health and Care Research,GB,81,left out: government body or funder
+b-cells,I1334819555,Memorial Sloan Kettering Cancer Center,US,77,rated
+b-cells,I107606265,Broad Institute,US,74,rated
+b-cells,I31746571,UNSW Sydney,AU,74,rated
+b-cells,I1310987316,International AIDS Vaccine Initiative,US,73,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I1322918889,United States Department of Veterans Affairs,US,73,left out: government body or funder
+b-cells,I170201317,University of Pittsburgh,US,73,rated
+b-cells,I2799886695,Veterans Health Administration,US,73,left out: government body or funder
+b-cells,I4210115097,Hospital Clínic de Barcelona,ES,73,rated
+b-cells,I8204097,Ludwig-Maximilians-Universität München,DE,73,rated
+b-cells,I71999127,Universitat de Barcelona,ES,72,rated with Hospital Clínic de Barcelona
+b-cells,I181369854,Friedrich-Alexander-Universität Erlangen-Nürnberg,DE,71,rated
+b-cells,I118019719,F. Hoffmann-La Roche AG,CH,70,left out: company
+b-cells,I20231570,Peking University,CN,70,rated
+b-cells,I1330342723,Mayo Clinic,US,69,rated
+b-cells,I24943067,Fudan University,CN,69,rated
+b-cells,I166337079,Queen Mary University of London,GB,67,rated
+b-cells,I87048295,Wellcome Trust,GB,67,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210133214,IRCCS Ospedale San Raffaele,IT,66,rated
+b-cells,I202697423,University of Zurich,CH,63,rated
+b-cells,I2802928900,Amsterdam UMC Location University of Amsterdam,NL,63,rated with Amsterdam UMC
+b-cells,I76134821,Medical University of Vienna,AT,63,rated
+b-cells,I185261750,University of Toronto,CA,62,rated
+b-cells,I4210147381,Oxford University Hospitals NHS Trust,GB,62,rated with University of Oxford
+b-cells,I4210165038,University of Chinese Academy of Sciences,CN,62,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I99065089,Tsinghua University,CN,62,rated
+b-cells,I149899117,Max Planck Society,DE,60,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210160192,Consorci Institut D'Investigacions Biomediques August Pi I Sunyer,ES,60,rated with Hospital Clínic de Barcelona
+b-cells,I4403928279,Fundació de Recerca Clínic Barcelona-Institut d’Investigacions Biomèdiques August Pi i Sunyer,ES,60,rated with Hospital Clínic de Barcelona
+b-cells,I157773358,Sun Yat-sen University,CN,59,rated
+b-cells,I4210126298,Duke Medical Center,US,59,rated with Duke University
+b-cells,I4210144876,Duke University Health System,US,59,rated with Duke University
+b-cells,I4210149717,Center for Cancer Research,US,59,rated with National Institutes of Health
+b-cells,I40347166,University of Chicago,US,58,rated
+b-cells,I78577930,Columbia University,US,58,rated
+b-cells,I157536573,Institut Pasteur,FR,57,rated
+b-cells,I157913058,Generalitat de Catalunya,ES,57,left out: government body or funder
+b-cells,I4210087284,St Vincent's Hospital Sydney,AU,56,rated with Garvan Institute of Medical Research
+b-cells,I4210153292,Institut Català de la Salut,ES,56,rated with Hospital Clínic de Barcelona
+b-cells,I4391767962,Deutsches Konsortium für Translationale Krebsforschung,DE,56,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I114027177,University of North Carolina at Chapel Hill,US,55,rated
+b-cells,I4210095248,German Rheumatism Research Centre,DE,55,rated
+b-cells,I136750679,Garvan Institute of Medical Research,AU,54,rated
+b-cells,I183935753,King's College London,GB,54,rated
+b-cells,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,54,left out: government body or funder
+b-cells,I51713134,University of Colorado Anschutz,US,54,rated
+b-cells,I79619799,University of Birmingham,GB,54,rated
+b-cells,I223822909,Heidelberg University,DE,53,rated
+b-cells,I32389192,University of Alabama at Birmingham,US,53,rated
+b-cells,I98285908,The University of Osaka,JP,52,rated
+b-cells,I1320473756,The Royal Melbourne Hospital,AU,51,rated with The University of Melbourne
+b-cells,I134820265,Consejo Superior de Investigaciones Científicas,ES,51,left out: government body or funder
+b-cells,I161046081,University of Freiburg,DE,51,rated
+b-cells,I1850255,University of Basel,CH,51,rated
+b-cells,I188950975,GlaxoSmithKline (United Kingdom),GB,51,left out: company
+b-cells,I4210158168,Melbourne Health,AU,51,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210110652,RIKEN,JP,50,rated
+b-cells,I74801974,The University of Tokyo,JP,50,rated
+b-cells,I887064364,University of Amsterdam,NL,50,rated
+b-cells,I184942183,University of Oslo,NO,49,rated with Oslo University Hospital
+b-cells,I2801240073,University Medical Center Freiburg,DE,49,rated with University of Freiburg
+b-cells,I2802542264,University Hospital of Basel,CH,49,rated with University of Basel
+b-cells,I4210120235,Hôpitaux Universitaires Paris-Ouest,FR,49,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I57206974,New York University,US,49,over the limit for its country
+b-cells,I129604602,The University of Sydney,AU,48,rated
+b-cells,I1302444339,Northwell Health,US,48,over the limit for its country
+b-cells,I154387261,Vita-Salute San Raffaele University,IT,48,rated with IRCCS Ospedale San Raffaele
+b-cells,I277688954,Université Paris-Saclay,FR,48,rated
+b-cells,I2799693246,Biotechnology and Biological Sciences Research Council,GB,48,left out: government body or funder
+b-cells,I4210088053,Universitätsklinikum Erlangen,DE,48,rated with Friedrich-Alexander-Universität Erlangen-Nürnberg
+b-cells,I4210115305,German Center for Infection Research,DE,48,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I111979921,Northwestern University,US,47,over the limit for its country
+b-cells,I2801081054,The Francis Crick Institute,GB,47,rated
+b-cells,I44260953,Heinrich Heine University Düsseldorf,DE,47,rated
+b-cells,I145608581,University of Miami,US,46,over the limit for its country
+b-cells,I161318765,"University of California, Los Angeles",US,46,over the limit for its country
+b-cells,I35440088,ETH Zurich,CH,46,rated
+b-cells,I39343248,Humboldt-Universität zu Berlin,DE,46,rated with Charité – Universitätsmedizin Berlin
+b-cells,I4210158561,Centro de Investigación Biomédica en Red de Cáncer,ES,46,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I5388228,University of Rochester,US,46,over the limit for its country
+b-cells,I62916508,Technical University of Munich,DE,46,over the limit for its country
+b-cells,I130238516,University of Minnesota,US,45,over the limit for its country
+b-cells,I1335321130,Children's Hospital of Philadelphia,US,45,over the limit for its country
+b-cells,I189158943,University of Milan,IT,45,rated
+b-cells,I4210105123,Peter Doherty Institute,AU,45,rated with The University of Melbourne
+b-cells,I4210150921,RIKEN Center for Integrative Medical Sciences,JP,45,rated with RIKEN
+b-cells,I1281400175,Oslo University Hospital,NO,44,rated
+b-cells,I196349391,Universität Ulm,DE,44,over the limit for its country
+b-cells,I4210100468,University Hospital Zurich,CH,43,rated with University of Zurich
+b-cells,I1288880153,Hôpital Necker-Enfants Malades,FR,42,rated with Institut des Maladies Génétiques Imagine
+b-cells,I4210100892,Association Francaise contre les Myopathies,FR,42,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210121705,Pitié-Salpêtrière Hospital,FR,42,rated with Sorbonne Université
+b-cells,I4210162197,Vanderbilt Health,US,42,over the limit for its country
+b-cells,I123387679,Uppsala University,SE,41,rated
+b-cells,I2802164966,University Hospital Heidelberg,DE,41,rated with Heidelberg University
+b-cells,I34809795,Medizinische Hochschule Hannover,DE,41,over the limit for its country
+b-cells,I4210165077,Institut des Maladies Génétiques Imagine,FR,41,rated
+b-cells,I47720641,Huazhong University of Science and Technology,CN,41,rated
+b-cells,I901861585,Vanderbilt University Medical Center,US,41,over the limit for its country
+b-cells,I141945490,University of British Columbia,CA,40,rated
+b-cells,I180923762,University of Cologne,DE,40,rated: added by hand
+b-cells,I4210112713,University Hospital Schleswig-Holstein,DE,40,over the limit for its country
+b-cells,I4210153755,University Hospital Cologne,DE,40,rated with University of Cologne
+b-cells,I4387156284,Université Paris Descartes,FR,40,rated with Université Paris Cité
+b-cells,I4392738091,Emory National Primate Research Center,US,40,rated with Emory University
+b-cells,I129302853,Roche (United States),US,39,left out: company
+b-cells,I1334415907,University Medical Center Groningen,NL,39,rated
+b-cells,I165932596,National University of Singapore,SG,39,rated
+b-cells,I196021976,Walter and Eliza Hall Institute of Medical Research,AU,39,rated
+b-cells,I27837315,University of Michigan,US,39,over the limit for its country
+b-cells,I2799503643,Columbia University Irving Medical Center,US,39,rated with Columbia University
+b-cells,I2802476451,Wellcome Sanger Institute,GB,39,over the limit for its country
+b-cells,I4210100596,Hospices Civils de Lyon,FR,39,"left out: network, umbrella body, wrong or doubled record"
+b-cells,I4210155144,University Hospital Ulm,DE,39,rated with Universität Ulm
+b-cells,I52357470,The Ohio State University,US,39,over the limit for its country
+b-cells,I889458895,University of Hong Kong,HK,39,rated
+b-cells,I170203145,MRC Laboratory of Molecular Biology,GB,,rated: added by hand
+b-cells,I22299242,Kyoto University,JP,,rated: added by hand
+b-cells,I205582932,Max Delbrück Center,DE,,rated: added by hand
+b-cells,I43439940,University of Southampton,GB,,rated: added by hand
+nk-cells,I154526488,Inserm,FR,151,left out: government body or funder
+nk-cells,I136199984,Harvard University,US,114,rated
+nk-cells,I1294671590,Centre National de la Recherche Scientifique,FR,113,left out: government body or funder
+nk-cells,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,98,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I1299022934,United States Department of Health and Human Services,US,87,left out: government body or funder
+nk-cells,I19820366,Chinese Academy of Sciences,CN,87,left out: government body or funder
+nk-cells,I1299303238,National Institutes of Health,US,85,rated
+nk-cells,I4210096427,Institut des Sciences Biologiques,FR,81,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I28166907,Karolinska Institutet,SE,79,rated
+nk-cells,I48633490,Mass General Brigham,US,75,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I1305996414,Helmholtz Association of German Research Centres,DE,67,left out: government body or funder
+nk-cells,I130238516,University of Minnesota,US,65,rated
+nk-cells,I204730241,Université Paris Cité,FR,64,rated
+nk-cells,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,62,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I124357947,University of London,GB,60,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I1343551460,The University of Texas MD Anderson Cancer Center,US,59,rated
+nk-cells,I21491767,Aix-Marseille Université,FR,57,rated with Centre d’Immunologie de Marseille-Luminy
+nk-cells,I204465549,Washington University in St. Louis,US,52,rated
+nk-cells,I4210087915,Massachusetts General Hospital,US,52,rated
+nk-cells,I17937529,German Cancer Research Center,DE,49,rated
+nk-cells,I63966007,Massachusetts Institute of Technology,US,49,rated
+nk-cells,I1335113835,Karolinska University Hospital,SE,48,rated with Karolinska Institutet
+nk-cells,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,48,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,45,rated
+nk-cells,I180670191,"University of California, San Francisco",US,44,rated
+nk-cells,I4210140884,National Cancer Institute,US,44,rated with National Institutes of Health
+nk-cells,I4210144005,Centre d’Immunologie de Marseille-Luminy,FR,42,rated
+nk-cells,I4391767962,Deutsches Konsortium für Translationale Krebsforschung,DE,42,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I97018004,Stanford University,US,42,rated
+nk-cells,I126520041,University of Science and Technology of China,CN,41,rated
+nk-cells,I4210117453,Dana-Farber Cancer Institute,US,41,rated
+nk-cells,I205783295,Cornell University,US,40,rated with Weill Cornell Medicine
+nk-cells,I83816512,University of Genoa,IT,40,rated
+nk-cells,I1334819555,Memorial Sloan Kettering Cancer Center,US,39,rated
+nk-cells,I121934306,Tufts University,US,38,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I40120149,University of Oxford,GB,38,rated
+nk-cells,I4210087487,Assistance Publique Hôpitaux de Marseille,FR,38,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I24943067,Fudan University,CN,37,rated
+nk-cells,I4387153466,Weill Cornell Medicine,US,37,rated
+nk-cells,I52357470,The Ohio State University,US,37,rated
+nk-cells,I1283280774,Brigham and Women's Hospital,US,34,rated
+nk-cells,I165779595,The University of Melbourne,AU,34,rated
+nk-cells,I183067930,Shanghai Jiao Tong University,CN,34,rated
+nk-cells,I4210134534,National Institute of Allergy and Infectious Diseases,US,34,rated with National Institutes of Health
+nk-cells,I79576946,University of Pennsylvania,US,34,rated
+nk-cells,I1281400175,Oslo University Hospital,NO,33,rated
+nk-cells,I165932596,National University of Singapore,SG,33,rated
+nk-cells,I241749,University of Cambridge,GB,33,rated
+nk-cells,I2802422659,"Ragon Institute of MGH, MIT and Harvard",US,33,rated
+nk-cells,I4210123352,Bambino Gesù Children's Hospital,IT,33,rated
+nk-cells,I2801339556,Government of the Republic of Korea,KR,32,left out: government body or funder
+nk-cells,I2802841970,The Ohio State University Wexner Medical Center,US,32,rated with The Ohio State University
+nk-cells,I76130692,Zhejiang University,CN,32,rated
+nk-cells,I4210143497,Innate Pharma (France),FR,31,left out: company
+nk-cells,I4210162909,Hôpital de la Timone,FR,31,rated with Aix-Marseille Université
+nk-cells,I45129253,University College London,GB,31,rated
+nk-cells,I114090438,Goethe University Frankfurt,DE,30,rated
+nk-cells,I2799885155,The Ohio State University Comprehensive Cancer Center – Arthur G. James Cancer Hospital and Richard J. Solove Research Institute,US,30,rated with The Ohio State University
+nk-cells,I1320796813,Mount Sinai Health System,US,29,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I315704651,Leibniz Association,DE,29,left out: government body or funder
+nk-cells,I4390039358,Masonic Cancer Center,US,29,rated with University of Minnesota
+nk-cells,I861853513,Sapienza University of Rome,IT,29,rated
+nk-cells,I98704320,Icahn School of Medicine at Mount Sinai,US,29,rated
+nk-cells,I1301076528,City Of Hope National Medical Center,US,28,rated
+nk-cells,I2800006345,Leiden University Medical Center,NL,28,rated
+nk-cells,I34809795,Medizinische Hochschule Hannover,DE,28,rated
+nk-cells,I58200834,Southern Medical University,CN,28,rated
+nk-cells,I7877124,Charité – Universitätsmedizin Berlin,DE,28,rated
+nk-cells,I154099455,Shandong University,CN,27,rated
+nk-cells,I184942183,University of Oslo,NO,27,rated with Oslo University Hospital
+nk-cells,I4210149717,Center for Cancer Research,US,27,rated with National Institutes of Health
+nk-cells,I4387152098,Ministry of Science and ICT,KR,27,left out: government body or funder
+nk-cells,I1288882113,Boston Children's Hospital,US,26,rated
+nk-cells,I161318765,"University of California, Los Angeles",US,26,rated
+nk-cells,I181547552,Baylor College of Medicine,US,26,rated
+nk-cells,I2801539370,Harris Health System,US,26,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210087105,UK Research and Innovation,GB,26,left out: government body or funder
+nk-cells,I4210100596,Hospices Civils de Lyon,FR,26,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210146472,Ospedale Policlinico San Martino,IT,26,rated with University of Genoa
+nk-cells,I4405264730,IRCCS Azienda Ospedaliera Metropolitana,IT,26,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I100532134,Lyon 1 Université,FR,25,rated with Centre International de Recherche en Infectiologie
+nk-cells,I203339264,Université de Lyon,FR,25,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4387153040,CERCA Institution,ES,25,left out: government body or funder
+nk-cells,I47508984,Imperial College London,GB,25,rated
+nk-cells,I223822909,Heidelberg University,DE,24,rated
+nk-cells,I277688954,Université Paris-Saclay,FR,24,rated
+nk-cells,I4210144610,Hôpital Saint-Louis,FR,24,rated with Université Paris Cité
+nk-cells,I4210151833,Amsterdam UMC,NL,24,rated
+nk-cells,I4210165038,University of Chinese Academy of Sciences,CN,24,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I56590836,Monash University,AU,24,rated
+nk-cells,I90344618,Medical Research Council,GB,24,left out: government body or funder
+nk-cells,I1322918889,United States Department of Veterans Affairs,US,23,left out: government body or funder
+nk-cells,I201448701,University of Washington,US,23,rated
+nk-cells,I2799886695,Veterans Health Administration,US,23,left out: government body or funder
+nk-cells,I34931013,National Institute for Health and Care Research,GB,23,left out: government body or funder
+nk-cells,I4210144908,National Research Council of Science and Technology,KR,23,left out: government body or funder
+nk-cells,I78577930,Columbia University,US,23,rated
+nk-cells,I113428412,École Normale Supérieure de Lyon,FR,22,rated with Centre International de Recherche en Infectiologie
+nk-cells,I116953780,Tongji University,CN,22,rated
+nk-cells,I139264467,Seoul National University,KR,22,rated
+nk-cells,I150468666,Emory University,US,22,rated
+nk-cells,I170201317,University of Pittsburgh,US,22,rated
+nk-cells,I170897317,Duke University,US,22,rated
+nk-cells,I4210109986,Parker Institute for Cancer Immunotherapy,US,22,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210161906,Centre International de Recherche en Infectiologie,FR,22,rated
+nk-cells,I4405259976,Université Jean Monnet,FR,22,rated with Lyon 1 Université
+nk-cells,I1314135232,Nationwide Children's Hospital,US,21,rated
+nk-cells,I159948400,Jinan University,CN,21,over the limit for its country
+nk-cells,I183519381,Capital Medical University,CN,21,over the limit for its country
+nk-cells,I202697423,University of Zurich,CH,21,rated
+nk-cells,I2801952686,Erasmus MC,NL,21,rated
+nk-cells,I4210091437,Sorbonne Paris Cité,FR,21,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210139293,Comunidad de Madrid,ES,21,left out: government body or funder
+nk-cells,I99065089,Tsinghua University,CN,21,over the limit for its country
+nk-cells,I157773358,Sun Yat-sen University,CN,20,over the limit for its country
+nk-cells,I159176309,Universität Hamburg,DE,20,rated with University Medical Center Hamburg-Eppendorf
+nk-cells,I189158943,University of Milan,IT,20,rated
+nk-cells,I32971472,Yale University,US,20,rated
+nk-cells,I36258959,University of California San Diego,US,20,rated
+nk-cells,I4210089486,Fred Hutch Cancer Center,US,20,rated
+nk-cells,I4210108711,University Medical Center Hamburg-Eppendorf,DE,20,rated
+nk-cells,I76134821,Medical University of Vienna,AT,20,rated
+nk-cells,I99464096,KU Leuven,BE,20,rated
+nk-cells,I111979921,Northwestern University,US,19,rated
+nk-cells,I2801463291,Istituto Giannina Gaslini,IT,19,rated with University of Genoa
+nk-cells,I2801931480,German Red Cross,DE,19,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210153469,Georg Speyer Haus,DE,19,rated with Goethe University Frankfurt
+nk-cells,I115228651,"Agency for Science, Technology and Research",SG,18,left out: government body or funder
+nk-cells,I1344073410,Howard Hughes Medical Institute,US,18,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I145311948,Johns Hopkins University,US,18,rated
+nk-cells,I153718931,University of Ottawa,CA,18,rated
+nk-cells,I185261750,University of Toronto,CA,18,rated
+nk-cells,I193775966,Yonsei University,KR,18,rated
+nk-cells,I24185976,Sichuan University,CN,18,over the limit for its country
+nk-cells,I2802164966,University Hospital Heidelberg,DE,18,rated with Heidelberg University
+nk-cells,I4210103894,Hefei National Center for Physical Sciences at Nanoscale,CN,18,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210137306,Stanford Medicine,US,18,rated with Stanford University
+nk-cells,I4387154366,Université Paris Diderot,FR,18,rated with Université Paris Cité
+nk-cells,I4387156284,Université Paris Descartes,FR,18,rated with Université Paris Cité
+nk-cells,I47720641,Huazhong University of Science and Technology,CN,18,over the limit for its country
+nk-cells,I62916508,Technical University of Munich,DE,18,rated
+nk-cells,I114027177,University of North Carolina at Chapel Hill,US,17,rated
+nk-cells,I1330342723,Mayo Clinic,US,17,rated
+nk-cells,I151075929,Army Medical University,CN,17,over the limit for its country
+nk-cells,I2801752549,Biomedical Research Council,SG,17,left out: government body or funder
+nk-cells,I2801843802,Institut Gustave Roussy,FR,17,rated
+nk-cells,I28407311,University of Manchester,GB,17,rated
+nk-cells,I4210089761,West China Hospital of Sichuan University,CN,17,rated with Sichuan University
+nk-cells,I4210106489,"National Heart, Lung, and Blood Institute",US,17,rated with National Institutes of Health
+nk-cells,I4210120235,Hôpitaux Universitaires Paris-Ouest,FR,17,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210147586,Texas Children's Hospital,US,17,rated with Baylor College of Medicine
+nk-cells,I4210161239,Frankfurt Cancer Institute,DE,17,rated with Goethe University Frankfurt
+nk-cells,I87048295,Wellcome Trust,GB,17,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I118019719,F. Hoffmann-La Roche AG,CH,16,left out: company
+nk-cells,I1320473756,The Royal Melbourne Hospital,AU,16,rated with The University of Melbourne
+nk-cells,I133868755,Shanghai Medical College of Fudan University,CN,16,rated with Fudan University
+nk-cells,I157536573,Institut Pasteur,FR,16,rated
+nk-cells,I161046081,University of Freiburg,DE,16,rated
+nk-cells,I165143802,The University of Queensland,AU,16,rated
+nk-cells,I183935753,King's College London,GB,16,rated
+nk-cells,I2801240073,University Medical Center Freiburg,DE,16,rated with University of Freiburg
+nk-cells,I2802934949,Radboud University Medical Center,NL,16,rated
+nk-cells,I39343248,Humboldt-Universität zu Berlin,DE,16,rated with Charité – Universitätsmedizin Berlin
+nk-cells,I4210158168,Melbourne Health,AU,16,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210166576,First Affiliated Hospital Zhejiang University,CN,16,rated with Zhejiang University
+nk-cells,I889458895,University of Hong Kong,HK,16,rated
+nk-cells,I39804081,Sorbonne Université,FR,15,rated
+nk-cells,I4210100892,Association Francaise contre les Myopathies,FR,15,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4210105123,Peter Doherty Institute,AU,15,rated with The University of Melbourne
+nk-cells,I4210119759,Essen University Hospital,DE,15,over the limit for its country
+nk-cells,I4210136596,First Affiliated Hospital of Anhui Medical University,CN,15,over the limit for its country
+nk-cells,I4210144876,Duke University Health System,US,15,rated with Duke University
+nk-cells,I4210161528,Qilu Hospital of Shandong University,CN,15,rated with Shandong University
+nk-cells,I4210165077,Institut des Maladies Génétiques Imagine,FR,15,rated
+nk-cells,I51713134,University of Colorado Anschutz,US,15,over the limit for its country
+nk-cells,I78650965,Technische Universität Dresden,DE,15,over the limit for its country
+nk-cells,I8204097,Ludwig-Maximilians-Universität München,DE,15,over the limit for its country
+nk-cells,I92039509,Guangzhou Medical University,CN,15,over the limit for its country
+nk-cells,I1285204247,Cincinnati Children's Hospital Medical Center,US,14,over the limit for its country
+nk-cells,I27837315,University of Michigan,US,14,over the limit for its country
+nk-cells,I3019204325,Centre Hospitalier Universitaire de Nantes,FR,14,over the limit for its country
+nk-cells,I4210126298,Duke Medical Center,US,14,rated with Duke University
+nk-cells,I4210143392,University of Pennsylvania Health System,US,14,rated with University of Pennsylvania
+nk-cells,I4210144466,ImmunityBio (United States),US,14,left out: company
+nk-cells,I4210150365,Institut Paoli-Calmettes,FR,14,rated with Aix-Marseille Université
+nk-cells,I4210163047,IRCCS Humanitas Research Hospital,IT,14,rated
+nk-cells,I4387156432,Beckman Research Institute,US,14,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I4390039328,Tisch Cancer Institute,US,14,rated with Icahn School of Medicine at Mount Sinai
+nk-cells,I4403386632,"Ecotaxie, Microenvironnement et développement lymphocytaire",FR,14,"left out: network, umbrella body, wrong or doubled record"
+nk-cells,I79510175,Cardiff University,GB,14,rated
+nk-cells,I8087733,University of Tübingen,DE,14,over the limit for its country
+nk-cells,I97565354,University of Lausanne,CH,14,rated
+nk-cells,I1288880153,Hôpital Necker-Enfants Malades,FR,13,rated with Institut des Maladies Génétiques Imagine
+nk-cells,I1316535847,Beth Israel Deaconess Medical Center,US,13,over the limit for its country
+nk-cells,I1339471597,Humanitas University,IT,13,rated with IRCCS Humanitas Research Hospital
+nk-cells,I166337079,Queen Mary University of London,GB,13,"tied at the cut, not taken"
+nk-cells,I196021976,Walter and Eliza Hall Institute of Medical Research,AU,13,"tied at the cut, not taken"
+nk-cells,I20231570,Peking University,CN,13,over the limit for its country
+nk-cells,I217937681,QIMR Berghofer Medical Research Institute,AU,13,rated
+nk-cells,I2800231306,Universitair Ziekenhuis Leuven,BE,13,rated with KU Leuven
+nk-cells,I27483092,University of Perugia,IT,,rated: added by hand
+nk-cells,I197251160,Hebrew University of Jerusalem,IL,,rated: added by hand

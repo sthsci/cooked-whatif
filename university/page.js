@@ -126,11 +126,11 @@
     const cards = D.subjects.map((s, k) => {
       const xs = us.filter(x => x.rated[k]);
       if (!xs.length) return "";
-      return `<div class="panel"><h3>${s.name}</h3><p class="sub" style="margin:0">Out of 100, among ${s.n} universities</p>${xs.map(x => { const [slug, br, top] = x.rated[k];
+      return `<div class="panel"><h3>${s.name}</h3><p class="sub" style="margin:0">${s.field ? "Its researchers" : "Its students"}, out of 100, among ${s.n} ${s.field ? "places" : "universities"}</p>${xs.map(x => { const [slug, br, top] = x.rated[k];
         return `${us.length > 1 ? `<p class="note" style="margin-top:12px"><b>${S.esc(x.short || x.name)}</b></p>` : ""}<div class="bars" style="--c:var(--k-rated)"><div><span>${s.aspects[0]}</span><i style="width:${br}%"></i><b>${Math.round(br)}</b></div>${top.map(([j, m]) => `<div><span>${s.aspects[j]}</span><i style="width:${m}%"></i><b>${Math.round(m)}</b></div>`).join("")}</div>`; }).join("")}
-        <p class="note"><a href="../students/${s.key}/#u=${xs[0].rated[k][0]}${xs[1] ? `&v=${xs[1].rated[k][0]}` : ""}">All aspects, checked against facts →</a></p></div>`;
+        <p class="note"><a href="../students/${s.key}/#${s.field ? "p" : "u"}=${xs[0].rated[k][0]}${xs[1] ? `&v=${xs[1].rated[k][0]}` : ""}">All aspects, checked against ${s.field ? "papers" : "facts"} →</a></p></div>`;
     }).join("");
-    return cards && `<section><h2>How Claude rates its students ${S.kindTag("rated")}</h2><p class="sub">Brilliance and its three strongest aspects in each subject. These are a language model's impressions, not measurements.</p><div class="rated">${cards}</div></section>`;
+    return cards && `<section><h2>How Claude rates its people ${S.kindTag("rated")}</h2><p class="sub">Brilliance and the three strongest aspects, for students in two subjects and researchers in six fields, where we have them. These are a language model's impressions, not measurements.</p><div class="rated">${cards}</div></section>`;
   }
 
   function further(u) {

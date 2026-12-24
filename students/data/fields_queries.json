@@ -1,0 +1,1456 @@
+{
+ "mathematical-biology": {
+  "papers": {
+   "journals": {
+    "Bull Math Biol": "S118940690",
+    "J Math Biol": "S171842551",
+    "J Theor Biol": "S109682412",
+    "Math Biosci": "S4210190100",
+    "Math Biosci Eng": "S113214489",
+    "Math Med Biol": "S4210193328",
+    "PLoS Comput Biol": "S86033158",
+    "Theor Popul Biol": "S17807283",
+    "J Biol Dyn": "S156936584",
+    "Epidemics": "S24717195",
+    "npj Syst Biol Appl": "S4210213125",
+    "Phys Biol": "S728652",
+    "Math Model Nat Phenom": "S15090102",
+    "J R Soc Interface": "S129150467",
+    "Int J Biomath": "S197333199"
+   }
+  },
+  "topics": {
+   "dynamics": {
+    "any": [
+     "hopf-bifurcation",
+     "bifurcation-analysis",
+     "bistability",
+     "global-stability",
+     "stability-analysis",
+     "limit-cycles",
+     "saddle-node-bifurcation",
+     "periodic-solutions",
+     "time-delay",
+     "delay-differential-equations",
+     "transcritical-bifurcation",
+     "multistability",
+     "lyapunov-function",
+     "local-stability",
+     "global-asymptotic-stability"
+    ]
+   },
+   "stochastic": {
+    "any": [
+     "parameter-estimation",
+     "bayesian-inference",
+     "parameter-identifiability",
+     "stochastic-simulation",
+     "stochastic-differential-equations",
+     "stochastic-modeling",
+     "model-selection",
+     "uncertainty-quantification",
+     "maximum-likelihood-estimation",
+     "approximate-bayesian-computation",
+     "model-calibration"
+    ]
+   },
+   "epidemics": {
+    "any": [
+     "basic-reproduction-number",
+     "epidemic-modeling",
+     "sir-model",
+     "seir-model",
+     "non-pharmaceutical-interventions",
+     "epidemic-control",
+     "epidemic-forecasting",
+     "infectious-disease-transmission",
+     "compartmental-model",
+     "contact-tracing",
+     "stochastic-epidemic-model",
+     "effective-reproduction-number",
+     "transmission-dynamics",
+     "reproduction-number"
+    ]
+   },
+   "evolution": {
+    "any": [
+     "population-genetics",
+     "evolutionary-game-theory",
+     "evolution-of-cooperation",
+     "fixation-probability",
+     "adaptive-dynamics",
+     "mutation-rate",
+     "evolutionary-dynamics",
+     "natural-selection",
+     "genetic-drift",
+     "coalescent-theory",
+     "fitness-landscape"
+    ]
+   },
+   "ecology": {
+    "any": [
+     "predator-prey-model",
+     "predator-prey-dynamics",
+     "predator-prey-interactions",
+     "species-coexistence",
+     "population-dynamics",
+     "allee-effect",
+     "coexistence",
+     "dispersal",
+     "metapopulation-model",
+     "regime-shifts",
+     "extinction",
+     "carrying-capacity",
+     "lotka-volterra-model"
+    ]
+   },
+   "cancer": {
+    "any": [
+     "tumor-growth-modeling",
+     "tumor-growth",
+     "tumor-heterogeneity",
+     "tumor-microenvironment",
+     "tumor-invasion",
+     "tumor-progression",
+     "cancer-immunotherapy",
+     "breast-cancer",
+     "adaptive-therapy",
+     "metastasis",
+     "glioblastoma",
+     "tumor-evolution"
+    ]
+   },
+   "networks": {
+    "any": [
+     "gene-regulatory-networks",
+     "stochastic-gene-expression",
+     "single-cell-rna-sequencing",
+     "genome-scale-metabolic-models",
+     "gene-expression-regulation",
+     "cell-differentiation",
+     "circadian-rhythm",
+     "synthetic-biology",
+     "flux-balance-analysis"
+    ]
+   },
+   "patterns": {
+    "any": [
+     "reaction-diffusion-systems",
+     "pattern-formation",
+     "turing-instability",
+     "traveling-waves",
+     "traveling-wave-solutions",
+     "cell-migration",
+     "chemotaxis",
+     "morphogenesis",
+     "self-organization",
+     "tissue-mechanics",
+     "collective-cell-migration",
+     "cell-motility",
+     "wound-healing"
+    ]
+   },
+   "neuro": {
+    "any": [
+     "synaptic-plasticity",
+     "primary-visual-cortex",
+     "recurrent-neural-networks",
+     "spiking-neural-networks",
+     "neural-dynamics",
+     "neuronal-excitability",
+     "hippocampus",
+     "neural-coding",
+     "computational-neuroscience"
+    ]
+   }
+  },
+  "topics_within": "journals"
+ },
+ "theoretical-physics": {
+  "papers": {
+   "journals": {
+    "JHEP": "S187585107",
+    "PRD": "S4210238307",
+    "Nucl Phys B": "S4210194812",
+    "CQG": "S171172751",
+    "CMP": "S100601982",
+    "JCAP": "S120662888",
+    "Phys Lett B": "S173952182",
+    "J Phys A": "S79244937",
+    "J Stat Mech": "S167943036",
+    "SciPost Phys": "S4210195687",
+    "J Stat Phys": "S185067381",
+    "Ann Phys": "S173877794",
+    "ATMP": "S207372152",
+    "LMP": "S99746170",
+    "Quantum": "S4210226432"
+   },
+   "max_authors": 10
+  },
+  "topics": {
+   "matter": {
+    "any": [
+     "hubbard-model",
+     "quantum-many-body-systems",
+     "quantum-phase-transitions",
+     "many-body-localization",
+     "quantum-spin-liquid",
+     "topological-order",
+     "fractional-quantum-hall-effect",
+     "matrix-product-states",
+     "tensor-networks",
+     "density-matrix-renormalization-group",
+     "symmetry-protected-topological-phases",
+     "strongly-correlated-systems",
+     "quantum-criticality",
+     "dynamical-mean-field-theory"
+    ]
+   },
+   "statmech": {
+    "any": [
+     "ising-model",
+     "critical-exponents",
+     "critical-phenomena",
+     "stochastic-thermodynamics",
+     "active-matter",
+     "spin-glass",
+     "percolation",
+     "random-matrix-theory",
+     "nonequilibrium-statistical-mechanics",
+     "universality-class",
+     "finite-size-scaling",
+     "glass-transition",
+     "large-deviations"
+    ]
+   },
+   "qinfo": {
+    "any": [
+     "quantum-error-correction",
+     "quantum-algorithms",
+     "quantum-channels",
+     "entanglement-distillation",
+     "quantum-information",
+     "resource-theory",
+     "bell-inequalities",
+     "quantum-circuits",
+     "fault-tolerant-quantum-computation",
+     "variational-quantum-algorithms",
+     "quantum-steering",
+     "bell-nonlocality"
+    ]
+   }
+  },
+  "topics_within": "max_authors",
+  "inspire": {
+   "categories": {
+    "strings": [
+     "hep-th"
+    ],
+    "particles": [
+     "hep-ph",
+     "hep-lat"
+    ],
+    "cosmology": [
+     "gr-qc",
+     "astro-ph.CO"
+    ],
+    "maths": [
+     "math-ph"
+    ]
+   },
+   "names": {
+    "cern": [
+     "CERN"
+    ],
+    "universite-paris-saclay": [
+     "LPS, Orsay",
+     "U. Paris-Saclay",
+     "IJCLab, Orsay",
+     "LPT, Orsay",
+     "Orsay, LPT",
+     "Orsay",
+     "Orsay, LAL",
+     "Orsay, IPN",
+     "AIM, Saclay",
+     "LPTMS, Orsay",
+     "Orsay, LPTMS"
+    ],
+    "perimeter-institute": [
+     "Perimeter Inst. Theor. Phys."
+    ],
+    "university-of-tokyo": [
+     "Tokyo U., CNS, Saitama",
+     "Tokyo U., Math. Sci.",
+     "Tokyo U., Appl. Phys. Dept.",
+     "Tokyo U., ISSP",
+     "Tokyo U., Komaba",
+     "Tokyo U., ICEPP",
+     "Tokyo U.",
+     "U. Tokyo (main)",
+     "Tokyo U., RESCEU",
+     "Tokyo U., ICRR",
+     "Tokyo U., Astron. Dept."
+    ],
+    "harvard-university": [
+     "Harvard U., CMSA",
+     "Harvard U., Dept. Math.",
+     "Harvard U.",
+     "Harvard U., Phys. Dept.",
+     "Harvard U. (main)"
+    ],
+    "mit": [
+     "MIT, Cambridge, Dept. Phys.",
+     "MIT, MKI",
+     "MIT, LNS",
+     "MIT",
+     "MIT, Cambridge, CTP"
+    ],
+    "sorbonne-universite": [
+     "ILP, Paris",
+     "Paris U., IV",
+     "UPMC, Paris (main)",
+     "Paris U., VI, LPTL",
+     "Paris, LPTHE",
+     "Paris, Inst. Astrophys."
+    ],
+    "uc-berkeley": [
+     "UC, Berkeley, Materials Sci. Dept.",
+     "UC, Berkeley, Space Sci. Dept.",
+     "UC, Berkeley (main)",
+     "UC, Berkeley, Math. Dept.",
+     "UC, Berkeley",
+     "UC, Berkeley, Astron. Dept.",
+     "LBNL, Berkeley",
+     "LBL, Berkeley"
+    ],
+    "university-of-oxford": [
+     "Trinity Coll., Oxford",
+     "U. Oxford, Astrophys. Dept.",
+     "Balliol Coll., Oxford",
+     "Oxford U., Ctr. Quantum Comp.",
+     "Merton Coll., Oxford",
+     "Oxford U., Inst. Math.",
+     "Christ Church Coll., Oxford",
+     "Oxford U., Theor. Phys.",
+     "U. Oxford (main)",
+     "Oxford U."
+    ],
+    "institute-for-advanced-study": [
+     "Princeton, Inst. Advanced Study"
+    ],
+    "caltech": [
+     "Caltech, IQI",
+     "Caltech, Pasadena (main)",
+     "Caltech"
+    ],
+    "stanford-university": [
+     "Stanford U., Math. Dept.",
+     "Stanford U., Dept. Aeronaut. Astronaut.",
+     "Stanford U., ITP",
+     "Stanford U.",
+     "Stanford U., Phys. Dept."
+    ],
+    "princeton-university": [
+     "Princeton U., Math. Dept.",
+     "Princeton U., Chem. Eng. Dept.",
+     "Princeton U., Chem. Dept.",
+     "Princeton U. Observ.",
+     "Princeton U. (main)",
+     "Princeton U., Astrophys. Sci. Dept.",
+     "Princeton U., PCTS",
+     "Princeton U."
+    ],
+    "desy": [
+     "DESY",
+     "DESY, Zeuthen"
+    ],
+    "university-of-cambridge": [
+     "Emmanuel Coll., Cambridge",
+     "Newton Inst. Math. Sci., Cambridge",
+     "Queens' Coll., Cambridge",
+     "Lucy Cavendish Coll., Cambridge",
+     "Trinity Coll., Cambridge",
+     "St John's Coll., Cambridge",
+     "King's Coll., Cambridge",
+     "Cambridge U., KICC",
+     "Cambridge U., Inst. of Astron.",
+     "Cambridge U., DAMTP",
+     "Cambridge U.",
+     "Cambridge U. (main)"
+    ],
+    "kavli-ipmu": [
+     "Tokyo U., IPMU"
+    ],
+    "universite-paris-cite": [
+     "Paris City U.",
+     "APC, Paris",
+     "Diderot U., Paris"
+    ],
+    "university-of-chicago": [
+     "Yerkes Observ.",
+     "Chicago U., FLASH",
+     "Chicago U., MRSEC",
+     "Chicago U., Dept. Math.",
+     "Chicago U.",
+     "Chicago U., EFI",
+     "Chicago U., KICP",
+     "Chicago U., Astron. Astrophys. Ctr.",
+     "U. Chicago (main)"
+    ],
+    "mpi-for-gravitational-physics": [
+     "Hannover, Max Planck Inst. Grav.",
+     "Potsdam, Max Planck Inst."
+    ],
+    "sissa": [
+     "SISSA, Trieste"
+    ],
+    "university-of-valencia": [
+     "Valencia U.",
+     "Valencia U., IFIC"
+    ],
+    "durham-university": [
+     "Durham U., CfAI",
+     "Durham U., CPT",
+     "Durham U.",
+     "Durham U., ICC",
+     "Durham U., Dept. of Math.",
+     "Durham U. (main)",
+     "Durham U., IPPP"
+    ],
+    "stony-brook-university": [
+     "SUNY, Stony Brook, Math.",
+     "SUNY, Stony Brook, Chem. Dept.",
+     "Stony Brook U., New York, SCGP",
+     "YITP, Stony Brook",
+     "Stony Brook U.",
+     "SUNY, Stony Brook"
+    ],
+    "kyoto-university": [
+     "Kyoto U., RIMS",
+     "Kyoto U.",
+     "Kyoto U., Yukawa Inst., Kyoto"
+    ],
+    "university-of-amsterdam": [
+     "QUVA Lab, Amsterdam",
+     "Amsterdam U., Inst. Math.",
+     "Amsterdam U., Astron. Inst.",
+     "U. Amsterdam, GRAPPA",
+     "Amsterdam U."
+    ],
+    "heidelberg-university": [
+     "Inst. Appl. Math., Heidelberg",
+     "U. Heidelberg (main)",
+     "Heidelberg U.",
+     "Kirchhoff Inst. Phys.",
+     "U. Heidelberg, ITP"
+    ],
+    "technical-university-of-munich": [
+     "TUM-IAS, Munich",
+     "Munich, Tech. U.",
+     "Tech. U., Munich (main)"
+    ],
+    "ipht": [
+     "IPhT, Saclay"
+    ],
+    "peking-university": [
+     "Peking U., Beijing",
+     "Peking U., CHEP",
+     "Peking U.",
+     "Peking U., SKLNPT"
+    ],
+    "ift": [
+     "Madrid, IFT",
+     "Madrid, Autonoma U."
+    ],
+    "kings-college-london": [
+     "King's Coll. London, Dept. Math",
+     "King's Coll. London"
+    ],
+    "university-of-geneva": [
+     "ISDC, Versoix",
+     "Geneva U., Dept. Theor. Phys.",
+     "U. Geneva (main)",
+     "Geneva U.",
+     "Geneva U., CAP"
+    ],
+    "institute-of-theoretical-physics": [
+     "Beijing, Inst. Theor. Phys."
+    ],
+    "brookhaven-national-laboratory": [
+     "BNL, NSLS",
+     "Brookhaven Natl. Lab.",
+     "RIKEN BNL",
+     "Brookhaven"
+    ],
+    "eth-zurich": [
+     "ETH, Zurich (main)",
+     "Zurich, ETH"
+    ],
+    "uc-santa-barbara": [
+     "UC, Santa Barbara, Dept. Math.",
+     "UC, Santa Barbara (main)",
+     "UC, Santa Barbara",
+     "Santa Barbara, KITP"
+    ],
+    "university-of-maryland": [
+     "Maryland U.",
+     "Maryland U., College Park"
+    ],
+    "university-of-zurich": [
+     "Zurich U., Inst. Math.",
+     "U. Zurich (main)",
+     "Zurich U."
+    ],
+    "mpi-for-physics": [
+     "Munich, Max Planck Inst."
+    ],
+    "stockholm-university": [
+     "Stockholm U. (main)",
+     "Stockholm U.",
+     "Stockholm U., OKC"
+    ],
+    "fermilab": [
+     "Fermilab"
+    ],
+    "university-of-padua": [
+     "U. Padua (main)",
+     "Padua U.",
+     "U. Padua, Dept. Phys. Astron."
+    ],
+    "university-of-edinburgh": [
+     "Edinburgh U., EPCC",
+     "Edinburgh U., Inst. Astron.",
+     "Edinburgh U.",
+     "Edinburgh U., Sch. Math.",
+     "U. Edinburgh, Higgs Ctr. Theor. Phys.",
+     "U. Edinburgh (main)"
+    ],
+    "tsinghua-university": [
+     "Tsinghua U., Beijing, Dept. Eng. Phys.",
+     "Tsinghua U., Beijing"
+    ],
+    "university-of-waterloo": [
+     "U. Waterloo (main)",
+     "Waterloo U., IQC",
+     "Waterloo U.",
+     "IQC, Waterloo"
+    ],
+    "imperial-college-london": [
+     "Imperial Coll., London"
+    ],
+    "university-of-science-and-technology-of-china": [
+     "Hefei, NSRL",
+     "USTC, Hefei",
+     "Hefei, CUST"
+    ],
+    "university-of-mainz": [
+     "Mainz U., Inst. Kernchem.",
+     "Mainz U., Inst. Kernphys.",
+     "Mainz U.",
+     "Mainz U., Inst. Phys.",
+     "U. Mainz, PRISMA"
+    ],
+    "riken": [
+     "RIKEN (main)",
+     "Wako, RIKEN"
+    ],
+    "new-york-university": [
+     "New York U., CCPP",
+     "New York U. (main)",
+     "New York U."
+    ],
+    "sapienza-university-of-rome": [
+     "Rome U.",
+     "U. Rome La Sapienza (main)",
+     "Rome U., La Sapienza, Dip. di Matematica"
+    ],
+    "ictp": [
+     "ICTP, Trieste"
+    ],
+    "ecole-normale-superieure": [
+     "Ecole Normale Superieure, Dept. Math.",
+     "Ecole Normale Supérieure, Paris",
+     "Cachan, Ecole Normale Superieure",
+     "Ecole Normale Superieure",
+     "LPENS, Paris"
+    ],
+    "university-of-barcelona": [
+     "Barcelona U., ECM",
+     "Barcelona U.",
+     "U. Barcelona (main)",
+     "ICC, Barcelona U."
+    ],
+    "queen-mary-university-of-london": [
+     "Queen Mary, U. of London, Math. Sci.",
+     "Queen Mary, U. of London (main)",
+     "Queen Mary, U. of London"
+    ],
+    "university-of-southampton": [
+     "Southampton U.",
+     "U. Southampton (main)"
+    ],
+    "johns-hopkins-university": [
+     "Johns Hopkins U., Dept. Math.",
+     "Johns Hopkins U., APL",
+     "Johns Hopkins U."
+    ],
+    "tifr": [
+     "TIFR, Mumbai, Dept. Theor. Phys.",
+     "TIFR, Mumbai, DHEP",
+     "Tata Inst."
+    ],
+    "karlsruhe-institute-of-technology": [
+     "KIT, Karlsruhe, SCC",
+     "KIT, Karlsruhe, EKP",
+     "KIT, Karlsruhe, ETP",
+     "KIT, Karlsruhe, IKP",
+     "KIT, Karlsruhe, IPE",
+     "KIT, Karlsruhe, TTP",
+     "KIT, Karlsruhe, TP",
+     "KIT, Karlsruhe"
+    ],
+    "university-of-copenhagen": [
+     "U. Copenhagen (main)",
+     "Copenhagen U.",
+     "DARK Cosmology Ctr.",
+     "Bohr Inst."
+    ],
+    "university-of-washington": [
+     "NASA Astrobiology Inst., Seattle",
+     "Washington U., Seattle, Astron. Dept.",
+     "CENPA, Seattle",
+     "U. Washington, Seattle (main)",
+     "Washington U., Seattle"
+    ],
+    "gsi": [
+     "Darmstadt, GSI"
+    ],
+    "university-of-illinois-urbana-champaign": [
+     "Illinois U., Urbana, Math. Dept.",
+     "Illinois U., Urbana (main)",
+     "Illinois U., Urbana, Astron. Dept.",
+     "Illinois U., Urbana"
+    ],
+    "kth": [
+     "Royal Inst. Tech., Stockholm"
+    ],
+    "ucla": [
+     "IGPP, UCLA",
+     "UCLA, Los Angeles (main)",
+     "UCLA"
+    ],
+    "epfl": [
+     "ITPP, Lausanne",
+     "EPFL, Lausanne, LPPC",
+     "EPFL, Lausanne, LPTP",
+     "EPFL, Lausanne, FSL",
+     "LPHE, Lausanne",
+     "Ecole Polytechnique, Lausanne"
+    ],
+    "instituto-superior-tecnico": [
+     "Lisbon, IST",
+     "CENTRA, Lisbon",
+     "Lisbon, CENTRA",
+     "Lisbon, CFTP",
+     "CFTP, Lisbon",
+     "IST, Lisbon (main)",
+     "LIP, Lisbon"
+    ],
+    "kaist": [
+     "KAIST, Taejon"
+    ],
+    "leiden-university": [
+     "Leiden U.",
+     "U. Leiden (main)"
+    ],
+    "slac": [
+     "SLAC"
+    ],
+    "cornell-university": [
+     "Cornell U., CLASSE",
+     "Cornell U., Chem. Dept.",
+     "Cornell U., Phys. Dept.",
+     "Cornell U.",
+     "Cornell U., LNS",
+     "Cornell U., LEPP"
+    ],
+    "shanghai-jiao-tong-university": [
+     "Shanghai Jiaotong U., INPAC",
+     "Shanghai Jiaotong U.",
+     "Shanghai Jiao Tong U.",
+     "Tsung-Dao Lee Inst., Shanghai"
+    ],
+    "utrecht-university": [
+     "Utrecht U., Spinoza Inst.",
+     "Utrecht U.",
+     "Utrecht U. (main)"
+    ],
+    "nordita": [
+     "Nordita"
+    ],
+    "universite-libre-de-bruxelles": [
+     "Brussels U., PNTPM",
+     "U. Brussels (main)",
+     "Brussels U.",
+     "Brussels U., PTM",
+     "Intl. Solvay Inst., Brussels"
+    ],
+    "uppsala-university": [
+     "Uppsala U. (main)",
+     "Uppsala U., Dept. Math.",
+     "Uppsala U."
+    ],
+    "university-of-turin": [
+     "U. Turin (main)",
+     "Turin U."
+    ],
+    "kek": [
+     "KEK, Tanashi",
+     "KEK, Tsukuba"
+    ],
+    "kias": [
+     "Korea Inst. Advanced Study, Seoul"
+    ],
+    "institut-polytechnique-de-paris": [
+     "Institut Polytechnique de Paris",
+     "Ecole Polytechnique, CPHT",
+     "Ecole Polytechnique"
+    ],
+    "nikhef": [
+     "Nikhef, Amsterdam"
+    ],
+    "university-of-helsinki": [
+     "U. Helsinki (main)",
+     "Helsinki U."
+    ],
+    "university-of-milano-bicocca": [
+     "Milan Bicocca U. (main)",
+     "Milan Bicocca U."
+    ],
+    "weizmann-institute-of-science": [
+     "Weizmann Inst."
+    ],
+    "university-of-jyvaskyla": [
+     "Jyvaskyla U."
+    ],
+    "los-alamos-national-laboratory": [
+     "Los Alamos Natl. Lab., Phys. Div.",
+     "LANL, Ctr. for Nonlinear Studies",
+     "Los Alamos Natl. Lab., Theor. Div.",
+     "Los Alamos"
+    ],
+    "nagoya-university": [
+     "Nagoya U., Math. Dept.",
+     "Nagoya U. (main)",
+     "Nagoya U., ISEE",
+     "Nagoya U.",
+     "KMI, Nagoya"
+    ],
+    "aalto-university": [
+     "Aalto U."
+    ],
+    "mcgill-university": [
+     "McGill U., Math. Stat.",
+     "McGill U., Montreal (main)",
+     "McGill U."
+    ],
+    "university-of-pennsylvania": [
+     "UPenn, Philadelphia",
+     "Pennsylvania U., Dept. Math.",
+     "Pennsylvania U."
+    ],
+    "ihes": [
+     "IHES, Bures-sur-Yvette"
+    ],
+    "rutgers-university": [
+     "Rutgers U., Piscataway"
+    ],
+    "university-of-texas-at-austin": [
+     "Texas U., Ctr. Space Res.",
+     "Texas U., Math Dept.",
+     "Texas U., TCC",
+     "U. Texas, Austin (main)",
+     "Texas U."
+    ],
+    "landau-institute": [
+     "Landau Inst.",
+     "Landau ITP, Chernogolovka"
+    ],
+    "flatiron-institute": [
+     "CCA, New York",
+     "Flatiron Inst., New York"
+    ],
+    "balseiro-institute": [
+     "Centro Atomico Bariloche"
+    ]
+   }
+  },
+  "also_asked_for_countries": [
+   "jp",
+   "kr",
+   "it",
+   "es",
+   "be",
+   "dk",
+   "no",
+   "fi",
+   "at",
+   "il",
+   "ie",
+   "ca",
+   "sg",
+   "in",
+   "br",
+   "pt",
+   "pl",
+   "cz",
+   "hu",
+   "gr",
+   "tw",
+   "hk",
+   "nz",
+   "ch",
+   "se"
+  ]
+ },
+ "cell-immunology": {
+  "papers": {
+   "journals": {
+    "Immunity": "S199671312",
+    "Nat Immunol": "S41063453",
+    "J Exp Med": "S22947807",
+    "Sci Immunol": "S2764653179",
+    "J Immunol": "S38008053",
+    "Eur J Immunol": "S126191069",
+    "Mucosal Immunol": "S68384121",
+    "Cell Mol Immunol": "S19143454",
+    "J Leukoc Biol": "S199011235",
+    "Immunology": "S89865888",
+    "Immunol Cell Biol": "S41617351",
+    "Cell Immunol": "S193466101"
+   }
+  },
+  "topics": {
+   "macrophages": {
+    "any": [
+     "macrophages",
+     "macrophage-polarization",
+     "alveolar-macrophages",
+     "monocyte-derived-macrophages",
+     "microglia",
+     "tissue-resident-macrophages",
+     "monocytes",
+     "tumor-associated-macrophages",
+     "m2-macrophages",
+     "kupffer-cells"
+    ]
+   },
+   "dendritic": {
+    "any": [
+     "dendritic-cells",
+     "plasmacytoid-dendritic-cells",
+     "myeloid-dendritic-cells",
+     "antigen-presentation",
+     "mhc-class-ii",
+     "antigen-presenting-cells",
+     "dendritic-cell-maturation",
+     "cross-presentation",
+     "langerhans-cells"
+    ]
+   },
+   "neutrophils": {
+    "any": [
+     "neutrophils",
+     "neutrophil-extracellular-traps",
+     "neutrophil-recruitment",
+     "mast-cells",
+     "eosinophils",
+     "basophils",
+     "neutrophil-migration"
+    ]
+   },
+   "sensing": {
+    "any": [
+     "nlrp3-inflammasome",
+     "inflammasome",
+     "toll-like-receptor-signaling",
+     "tlr4",
+     "sting",
+     "pattern-recognition-receptors",
+     "pyroptosis",
+     "caspase-1",
+     "type-i-interferon",
+     "cgas-sting-pathway",
+     "cgas",
+     "toll-like-receptors"
+    ]
+   },
+   "mucosal": {
+    "any": [
+     "mucosal-immunity",
+     "gut-microbiota",
+     "intestinal-homeostasis",
+     "intestinal-inflammation",
+     "colitis",
+     "dss-induced-colitis",
+     "skin-inflammation",
+     "allergic-airway-inflammation",
+     "airway-inflammation",
+     "psoriasis"
+    ]
+   },
+   "infection": {
+    "any": [
+     "viral-infection",
+     "antiviral-immunity",
+     "mycobacterium-tuberculosis",
+     "tuberculosis",
+     "influenza",
+     "influenza-a-virus",
+     "sars-cov-2",
+     "chronic-viral-infection",
+     "host-pathogen-interaction",
+     "host-defense",
+     "hiv-infection",
+     "malaria"
+    ]
+   },
+   "tumour": {
+    "any": [
+     "tumor-immunology",
+     "tumor-microenvironment",
+     "cancer-immunotherapy",
+     "antitumor-immunity",
+     "tumor-infiltrating-lymphocytes",
+     "immune-checkpoint-blockade",
+     "tumor-immunosuppression",
+     "melanoma",
+     "tumor-immune-evasion"
+    ]
+   },
+   "autoimmunity": {
+    "any": [
+     "autoimmunity",
+     "autoimmune-disease",
+     "multiple-sclerosis",
+     "experimental-autoimmune-encephalomyelitis",
+     "systemic-lupus-erythematosus",
+     "type-1-diabetes",
+     "rheumatoid-arthritis",
+     "asthma",
+     "food-allergy"
+    ]
+   },
+   "singlecell": {
+    "any": [
+     "single-cell-rna-sequencing",
+     "single-cell-transcriptomics",
+     "mass-cytometry",
+     "spatial-transcriptomics",
+     "chromatin-accessibility",
+     "flow-cytometry",
+     "single-cell-analysis"
+    ]
+   }
+  },
+  "topics_within": "journals",
+  "also_asked_for_countries": [
+   "jp",
+   "kr",
+   "it",
+   "es",
+   "be",
+   "dk",
+   "no",
+   "fi",
+   "at",
+   "il",
+   "ie",
+   "ca",
+   "sg",
+   "in",
+   "br",
+   "pt",
+   "pl",
+   "cz",
+   "hu",
+   "gr",
+   "tw",
+   "hk",
+   "nz",
+   "ch",
+   "se"
+  ]
+ },
+ "t-cells": {
+  "papers": {
+   "keywords": [
+    "t-cell-activation",
+    "t-cell-receptor",
+    "t-cell-receptor-signaling",
+    "t-cell-differentiation",
+    "t-cell-exhaustion",
+    "t-cell-development",
+    "memory-t-cells",
+    "tissue-resident-memory-t-cells",
+    "effector-t-cells",
+    "effector-memory-t-cells",
+    "naive-t-cells",
+    "t-cell-metabolism",
+    "t-follicular-helper-cells",
+    "treg-suppressive-function",
+    "gamma-delta-t-cells",
+    "mucosa-associated-invariant-t-cells",
+    "tcr-repertoire",
+    "t-cell-migration",
+    "t-cell-homeostasis",
+    "t-cell-proliferation",
+    "adoptive-t-cell-therapy",
+    "chimeric-antigen-receptor-t-cells",
+    "car-t-cell-therapy",
+    "t-cell-response",
+    "th17-differentiation",
+    "immunological-synapse",
+    "thymocytes"
+   ]
+  },
+  "topics": {
+   "tcr": {
+    "any": [
+     "t-cell-receptor-signaling",
+     "immunological-synapse",
+     "zap-70",
+     "lck",
+     "t-cell-receptor-activation"
+    ]
+   },
+   "thymus": {
+    "any": [
+     "t-cell-development",
+     "thymocytes",
+     "thymic-epithelial-cells",
+     "negative-selection",
+     "positive-selection",
+     "thymopoiesis"
+    ]
+   },
+   "structure": {
+    "any": [
+     "tcr-repertoire",
+     "peptide-mhc-complex",
+     "t-cell-epitopes",
+     "immunodominance"
+    ]
+   },
+   "helper": {
+    "any": [
+     "t-follicular-helper-cells",
+     "th17-differentiation",
+     "th2-differentiation",
+     "t-cell-differentiation",
+     "bcl6",
+     "rorgammat"
+    ]
+   },
+   "treg": {
+    "any": [
+     "treg-suppressive-function",
+     "foxp3",
+     "treg-differentiation",
+     "treg-stability",
+     "treg-expansion"
+    ]
+   },
+   "memory": {
+    "any": [
+     "memory-t-cells",
+     "tissue-resident-memory-t-cells",
+     "effector-memory-t-cells",
+     "central-memory-t-cells",
+     "stem-cell-memory-t-cells",
+     "memory-cd8-t-cells"
+    ]
+   },
+   "exhaustion": {
+    "any": [
+     "t-cell-exhaustion",
+     "tox",
+     "tcf1",
+     "chronic-viral-infection"
+    ],
+    "also": [
+     "t-cell-exhaustion",
+     "cd8-t-cells",
+     "t-cells"
+    ]
+   },
+   "metabolism": {
+    "any": [
+     "t-cell-metabolism",
+     "immunometabolism",
+     "metabolic-reprogramming",
+     "glycolysis",
+     "mtor-signaling",
+     "mtorc1"
+    ],
+    "also": [
+     "t-cells",
+     "cd8-t-cells",
+     "cd4-t-cells",
+     "regulatory-t-cells",
+     "t-cell-activation",
+     "t-cell-metabolism",
+     "t-cell-differentiation"
+    ]
+   },
+   "unconventional": {
+    "any": [
+     "gamma-delta-t-cells",
+     "mucosa-associated-invariant-t-cells",
+     "inkt-cells",
+     "nkt-cells",
+     "mr1",
+     "cd1d"
+    ]
+   },
+   "engineering": {
+    "any": [
+     "chimeric-antigen-receptor-t-cells",
+     "car-t-cell-therapy",
+     "adoptive-t-cell-therapy",
+     "tcr-t-cell-therapy",
+     "tcr-gene-therapy",
+     "chimeric-antigen-receptor"
+    ]
+   }
+  },
+  "topics_within": "anything",
+  "also_asked_for_countries": [
+   "jp",
+   "kr",
+   "it",
+   "es",
+   "be",
+   "dk",
+   "no",
+   "fi",
+   "at",
+   "il",
+   "ie",
+   "ca",
+   "sg",
+   "in",
+   "br",
+   "pt",
+   "pl",
+   "cz",
+   "hu",
+   "gr",
+   "tw",
+   "hk",
+   "nz",
+   "ch",
+   "se"
+  ]
+ },
+ "b-cells": {
+  "papers": {
+   "keywords": [
+    "b-cell-development",
+    "b-cell-differentiation",
+    "b-cell-activation",
+    "b-cell-receptor",
+    "b-cell-receptor-signaling",
+    "b-cell-response",
+    "b-cell-proliferation",
+    "germinal-center",
+    "germinal-center-b-cells",
+    "memory-b-cells",
+    "plasma-cell-differentiation",
+    "long-lived-plasma-cells",
+    "somatic-hypermutation",
+    "class-switch-recombination",
+    "affinity-maturation",
+    "b-cell-repertoire",
+    "b-cell-tolerance",
+    "b-cell-subsets",
+    "naive-b-cells",
+    "marginal-zone-b-cells",
+    "regulatory-b-cells",
+    "autoreactive-b-cells",
+    "antibody-secreting-cells",
+    "plasmablasts",
+    "activation-induced-cytidine-deaminase",
+    "v-d-j-recombination",
+    "b-cell-depletion",
+    "transitional-b-cells",
+    "antibody-repertoire"
+   ]
+  },
+  "topics": {
+   "development": {
+    "any": [
+     "b-cell-development",
+     "v-d-j-recombination",
+     "pre-b-cells",
+     "pro-b-cells",
+     "pre-b-cell-receptor",
+     "rag1",
+     "b-cell-tolerance"
+    ]
+   },
+   "bcr": {
+    "any": [
+     "b-cell-receptor-signaling",
+     "b-cell-receptor",
+     "b-cell-activation",
+     "bruton-tyrosine-kinase"
+    ]
+   },
+   "germinal": {
+    "any": [
+     "germinal-center",
+     "germinal-center-b-cells",
+     "affinity-maturation",
+     "follicular-dendritic-cells"
+    ]
+   },
+   "diversification": {
+    "any": [
+     "somatic-hypermutation",
+     "class-switch-recombination",
+     "activation-induced-cytidine-deaminase"
+    ]
+   },
+   "plasma": {
+    "any": [
+     "long-lived-plasma-cells",
+     "plasma-cell-differentiation",
+     "memory-b-cells",
+     "antibody-secreting-cells",
+     "plasmablasts",
+     "blimp-1"
+    ]
+   },
+   "antibodies": {
+    "any": [
+     "broadly-neutralizing-antibodies",
+     "antibody-engineering",
+     "antibody-discovery",
+     "antibody-antigen-interaction",
+     "epitope-mapping"
+    ]
+   },
+   "autoimmunity": {
+    "any": [
+     "autoreactive-b-cells",
+     "b-cell-depletion",
+     "b-cell-tolerance",
+     "autoantibodies",
+     "systemic-lupus-erythematosus",
+     "rituximab"
+    ],
+    "also": [
+     "b-cells",
+     "b-cell-depletion",
+     "autoreactive-b-cells",
+     "b-cell-tolerance",
+     "memory-b-cells",
+     "plasmablasts",
+     "b-cell-subsets"
+    ]
+   },
+   "lymphoma": {
+    "any": [
+     "diffuse-large-b-cell-lymphoma",
+     "b-cell-lymphoma",
+     "chronic-lymphocytic-leukemia",
+     "follicular-lymphoma",
+     "mantle-cell-lymphoma",
+     "burkitt-lymphoma"
+    ]
+   },
+   "repertoire": {
+    "any": [
+     "b-cell-repertoire",
+     "antibody-repertoire",
+     "immune-repertoire"
+    ]
+   },
+   "patients": {
+    "any": [
+     "primary-immunodeficiency",
+     "common-variable-immunodeficiency",
+     "x-linked-agammaglobulinemia",
+     "activated-pi3k-delta-syndrome",
+     "hypogammaglobulinemia",
+     "agammaglobulinemia"
+    ]
+   }
+  },
+  "topics_within": "anything"
+ },
+ "nk-cells": {
+  "papers": {
+   "keywords": [
+    "nk-cell-cytotoxicity",
+    "nk-cell-activation",
+    "nk-cell-receptors",
+    "nk-cell-subsets",
+    "nk-cell-differentiation",
+    "nk-cell-maturation",
+    "nk-cell-development",
+    "nk-cell-degranulation",
+    "nk-cell-proliferation",
+    "nk-cell-expansion",
+    "nk-cell-dysfunction",
+    "nk-cell-exhaustion",
+    "nk-cell-therapy",
+    "nk-cell-education",
+    "nk-cell-licensing",
+    "nk-cell-memory",
+    "car-nk-cells",
+    "cd56bright-nk-cells",
+    "cd56dim-nk-cells",
+    "killer-cell-immunoglobulin-like-receptors",
+    "kir-receptors",
+    "nkg2a",
+    "nkg2c",
+    "nkg2d",
+    "nkg2d-ligands",
+    "nkp46",
+    "nkp30",
+    "nkp44",
+    "natural-cytotoxicity-receptors",
+    "uterine-natural-killer-cells",
+    "decidual-natural-killer-cells",
+    "decidual-nk-cells",
+    "adaptive-nk-cells",
+    "memory-like-nk-cells",
+    "nk-92-cells",
+    "missing-self",
+    "ly49",
+    "ly49-receptors"
+   ]
+  },
+  "topics": {
+   "missing_self": {
+    "any": [
+     "killer-cell-immunoglobulin-like-receptors",
+     "kir-receptors",
+     "nkg2a",
+     "missing-self",
+     "ly49",
+     "ly49-receptors",
+     "kir2dl1",
+     "kir-genes",
+     "kir-genotype",
+     "kir3dl1",
+     "hla-c"
+    ]
+   },
+   "activating": {
+    "any": [
+     "nkg2d",
+     "nkg2d-ligands",
+     "nkp46",
+     "nkp30",
+     "nkp44",
+     "natural-cytotoxicity-receptors",
+     "dnam-1",
+     "mica",
+     "micb",
+     "ulbp"
+    ]
+   },
+   "education": {
+    "any": [
+     "nk-cell-education",
+     "nk-cell-licensing",
+     "nk-cell-maturation",
+     "nk-cell-differentiation",
+     "nk-cell-development",
+     "cd56bright-nk-cells",
+     "eomes"
+    ]
+   },
+   "killing": {
+    "any": [
+     "perforin",
+     "granzyme-b",
+     "cytotoxic-granules",
+     "lytic-granules",
+     "immunological-synapse",
+     "nk-cell-degranulation"
+    ],
+    "also": [
+     "natural-killer-cells"
+    ]
+   },
+   "memory": {
+    "any": [
+     "cytomegalovirus",
+     "human-cytomegalovirus",
+     "cytomegalovirus-infection",
+     "adaptive-nk-cells",
+     "memory-like-nk-cells",
+     "nkg2c",
+     "nk-cell-memory"
+    ],
+    "also": [
+     "natural-killer-cells",
+     "nk-cell-subsets",
+     "adaptive-nk-cells",
+     "memory-like-nk-cells",
+     "nkg2c"
+    ]
+   },
+   "ilc": {
+    "any": [
+     "innate-lymphoid-cells",
+     "group-2-innate-lymphoid-cells",
+     "ilc1",
+     "ilc3"
+    ]
+   },
+   "uterine": {
+    "any": [
+     "uterine-natural-killer-cells",
+     "decidual-natural-killer-cells",
+     "decidual-nk-cells",
+     "recurrent-pregnancy-loss",
+     "decidua",
+     "trophoblast"
+    ],
+    "also": [
+     "natural-killer-cells",
+     "uterine-natural-killer-cells",
+     "decidual-natural-killer-cells",
+     "decidual-nk-cells"
+    ]
+   },
+   "tumour": {
+    "any": [
+     "hematopoietic-stem-cell-transplantation",
+     "allogeneic-hematopoietic-stem-cell-transplantation",
+     "haploidentical-transplantation",
+     "graft-versus-host-disease",
+     "graft-versus-leukemia-effect",
+     "acute-myeloid-leukemia"
+    ],
+    "also": [
+     "natural-killer-cells"
+    ]
+   },
+   "engineering": {
+    "any": [
+     "car-nk-cells",
+     "nk-cell-therapy",
+     "nk-cell-expansion",
+     "nk-92-cells"
+    ]
+   }
+  },
+  "topics_within": "anything"
+ }
+}

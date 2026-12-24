@@ -1,0 +1,63 @@
+{
+ "rule": {
+  "us": 34,
+  "other": 8,
+  "top": 90,
+  "cut": 67
+ },
+ "highly_cited": {
+  "n": 7823,
+  "smallest": 61
+ },
+ "papers": {
+  "n": 24544,
+  "smallest": 126
+ },
+ "topics": {
+  "macrophages": {
+   "n": 2863,
+   "smallest": 14,
+   "source": "openalex"
+  },
+  "dendritic": {
+   "n": 2209,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "neutrophils": {
+   "n": 1552,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "sensing": {
+   "n": 2132,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "mucosal": {
+   "n": 2329,
+   "smallest": 13,
+   "source": "openalex"
+  },
+  "infection": {
+   "n": 2628,
+   "smallest": 15,
+   "source": "openalex"
+  },
+  "tumour": {
+   "n": 2577,
+   "smallest": 13,
+   "source": "openalex"
+  },
+  "autoimmunity": {
+   "n": 2854,
+   "smallest": 15,
+   "source": "openalex"
+  },
+  "singlecell": {
+   "n": 798,
+   "smallest": 7,
+   "source": "openalex"
+  }
+ }
+}

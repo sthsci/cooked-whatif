@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>High-Dimensional Universities</title>
-<meta name="description" content="How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students rated subject by subject. Built with Claude as a test.">
+<meta name="description" content="How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
 <script src="assets/figure.js?v=5c9ed705"></script>
-<script src="assets/nav.js?v=fd59c94c"></script>
+<script src="assets/nav.js?v=af01fff7"></script>
 <style>
 :root {
   color-scheme: light;
@@ -94,7 +94,8 @@ details.lon summary:hover { color: var(--ink); }
 .ed .links a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .ed.soon { box-shadow: none; border-style: dashed; }
 .mock { background: var(--surface); border: 1px solid var(--grid); border-radius: 8px; padding: 10px 13px; display: flex; flex-direction: column; gap: 4px; aspect-ratio: 420 / 220; justify-content: center; overflow: hidden; }
-@media (min-width: 1000px) { #tools .editions { grid-template-columns: repeat(3, minmax(0, 1fr)); } } /* six cards: three and three */
+@media (min-width: 1000px) { #people .editions { grid-template-columns: repeat(3, minmax(0, 1fr)); } } /* three cards */
+.tops dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; font-size: 12.5px; line-height: 1.35; } .tops dt { color: var(--ink-3); } .mock.tops { overflow: visible; } .tops dd { margin: 0; font-weight: 600; white-space: normal; }
 .mock .mk { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); }
 .mock b { font-size: 15.5px; line-height: 1.15; letter-spacing: -.01em; }
 .mock span { color: var(--ink-2); font-size: 12.5px; line-height: 1.3; }
@@ -170,9 +171,9 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="citation_title" content="High-Dimensional Universities">
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/24">
-<link rel="stylesheet" href="assets/brand.css?v=fd59c94c">
-<script src="assets/motion.js?v=fd59c94c" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"]}</script>
+<link rel="stylesheet" href="assets/brand.css?v=af01fff7">
+<script src="assets/motion.js?v=af01fff7" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"]}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -319,6 +320,12 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         <p>How many of each university's papers were withdrawn, and why: plagiarism, paper mills, fake data, ethics or honest error.</p>
         <div class="links"><a class="go" href="retractions/">Open the index</a><a href="world/atlas.html#m=umap&amp;c=retract">On the atlas</a></div>
       </article>
+    </div>
+  </section>
+
+  <section class="group" id="people">
+    <div class="ghead"><h2>Students, researchers and careers</h2><p>What Claude thinks of the people in a subject, checked against what can be counted, and where careers in the life sciences lead.</p></div>
+    <div class="editions">
       <article class="ed">
         <span class="kick">285 universities · CS and EEE</span>
         <h3>How Claude rates the world's students</h3>
@@ -329,6 +336,13 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         </div>
         <p>Claude's impressions of students, one subject at a time, checked against research, contests, alumni and who ends up at AI labs, tech and chip companies.</p>
         <div class="links"><a class="go" href="students/">All subjects</a><a href="students/cs/">Computer science</a><a href="students/eee/">EEE</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick">Six research fields · 259 places</span>
+        <h3>Who is known for what</h3>
+        <div class="mock tops"><span class="mk">Claude's pick for brilliance</span><dl id="kFields"></dl></div>
+        <p>Grow leopard spots, melt a magnet, judge like an NK cell. Then see what Claude thinks of the researchers at about 95 places per field, next to the papers they publish.</p>
+        <div class="links"><a class="go" href="students/#fields">All six fields</a><a href="students/mathematical-biology/">Mathematical biology</a><a href="students/theoretical-physics/">Theoretical physics</a><a href="students/cell-immunology/">Cell immunology</a><a href="students/t-cells/">T cells</a><a href="students/b-cells/">B cells</a><a href="students/nk-cells/">NK cells</a></div>
       </article>
       <article class="ed">
         <span class="kick">Pilot · life sciences</span>
@@ -388,6 +402,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <section class="group" id="news">
     <div class="ghead"><h2>What's new</h2></div>
     <ul class="news">
+      <li><time datetime="2026-12-24">24 December 2026</time><span>Six research fields: <a href="students/mathematical-biology/">mathematical biology</a>, <a href="students/theoretical-physics/">theoretical physics</a>, <a href="students/cell-immunology/">cell immunology</a>, <a href="students/t-cells/">T cells</a>, <a href="students/b-cells/">B cells</a> and <a href="students/nk-cells/">NK cells</a>, each with a model you can play with.</span></li>
       <li><time datetime="2026-12-23">23 December 2026</time><span>A new look, search, and <a href="university/">a page for each university</a>.</span></li>
       <li><time datetime="2026-12-23">23 December 2026</time><span>The <a href="retractions/">retraction index</a>; retractions are now the eleventh measure of <a href="world/atlas.html#m=umap&amp;c=retract">the map of all universities</a>.</span></li>
       <li><time datetime="2026-12-23">23 December 2026</time><span><a href="students/eee/">Electrical and electronic engineering</a> joins <a href="students/cs/">computer science</a>, both with 285 universities.</span></li>
@@ -422,7 +437,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script src="anz/preview.js?v=045e80c8"></script>
 <script src="world/atlas-preview.js?v=4575513e"></script>
 <script src="assets/brand/dodo-map.js?v=9c45d384"></script>
-<script src="assets/home.js?v=a6c93713"></script>
+<script src="assets/home.js?v=b90a50ea"></script>
 <script src="east-asia/preview.js?v=a7e38b79"></script>
 <script src="south-asia/preview.js?v=2ff1a9e5"></script>
 <script src="middle-east/preview.js?v=c3bec005"></script>
@@ -576,6 +591,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 
   // who comes first: the first ten on four measures
   function board() {
+    document.getElementById("kFields").innerHTML = window.HOME.fields.map(f => `<dt>${f[1]}</dt><dd>${f[3]}</dd>`).join("");
     const S = window.SiteNav, L = window.HOME, fmt = d3.format(","), list = document.getElementById("boardList"), what = document.getElementById("boardWhat"), more = document.getElementById("boardMore");
     const T = {
       research: ["measured", "Papers from 2021–2024, as the Leiden Ranking counts them.", v => fmt(v), "university/#sort=research", 0],

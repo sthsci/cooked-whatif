@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SUBJECTS = ["cs", "eee"]
+FIELDS = ["mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"]
 MEASURES = [  # key, name, unit in the table, decimals, what it is
     ("research", "Research volume", "papers", 0, "Papers from 2021–2024, as the Leiden Ranking counts them"),
     ("impact", "Highly cited papers", "%", 1, "Share of its papers among the 10% most cited in the world in their field and year"),
@@ -97,6 +98,17 @@ def subject(key, by_ror):
     return dict(key=key, name=d["name"], n=len(d["unis"]), aspects=[a[1] for a in d["aspects"]]), out
 
 
+def field(key):
+    """The same for a research field, whose places carry the id of their university in the regional editions."""
+    d = js(f"students/{key}/data.js")
+    out = {}
+    for u in d["places"]:
+        if u[7]:
+            top = sorted(range(1, 13), key=lambda j: -u[10][j])[:3]
+            out[u[7]] = [u[0], u[10][0], [[j, u[10][j]] for j in top]]
+    return dict(key=key, name=d["name"], n=len(d["places"]), field=1, aspects=[a[1] for a in d["aspects"]]), out
+
+
 def leaders(unis, tag, n=10):
     """The first ten on a few measures. Highly cited: only universities Leiden covers, with at least 1,000 papers."""
     row = lambda u, v: [u[0], u[1], u[2], u[0].split(":")[0], u[4] if u[3] == u[4] or u[3] in ("England", "Scotland", "Wales", "Northern Ireland") else f"{u[3]}, {u[4]}" if u[4] not in u[3] else u[3], v, u[15]]
@@ -105,6 +117,10 @@ def leaders(unis, tag, n=10):
     for k in SUBJECTS:
         d = js(f"students/{k}/data.js")
         out[k] = [[u["id"], u["n"], u["s"] if u["s"] != u["n"] else "", u["r"], u["c"], u["m"][0], tag.get(u["id"]) or letters(u["n"], u["s"], "")] for u in sorted(d["unis"], key=lambda u: -u["m"][0])[:n]]
+    out["fields"] = []  # each research field and the place Claude thinks most brilliant
+    for k in FIELDS:
+        d = js(f"students/{k}/data.js"); u = max(d["places"], key=lambda u: u[10][0])
+        out["fields"].append([k, d["name"], u[0], u[20]])  # the short name
     return out
 
 
@@ -138,7 +154,7 @@ def main():
     assert [r["id"] for r in rows] == A["ids"], "world.csv and atlas.js are in different orders"
     R = {r["id"]: r for r in csv.DictReader(open(ROOT / "world" / "data" / "retraction_index.csv"))}
     by_ror = {r["ror"][-9:]: r["id"] for r in rows if r["ror"]}
-    subs = [subject(k, by_ror) for k in SUBJECTS]
+    subs = [subject(k, by_ror) for k in SUBJECTS] + [field(k) for k in FIELDS]
     km = A["groupings"]["km"]
     # universities rated on the subject pages but in none of the regional editions: the search box finds them too
     extra = [dict(r, id=f"s:{r['id']}", where=r["country"]) for r in csv.DictReader(open(ROOT / "students" / "data" / "universities.csv")) if r["ror"][-9:] not in by_ror]

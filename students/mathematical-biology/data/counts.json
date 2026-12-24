@@ -1,0 +1,63 @@
+{
+ "rule": {
+  "us": 34,
+  "other": 8,
+  "top": 90,
+  "cut": 20
+ },
+ "highly_cited": {
+  "n": 3993,
+  "smallest": 17
+ },
+ "papers": {
+  "n": 24300,
+  "smallest": 77
+ },
+ "topics": {
+  "dynamics": {
+   "n": 2311,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "stochastic": {
+   "n": 1295,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "epidemics": {
+   "n": 2666,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "evolution": {
+   "n": 785,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "ecology": {
+   "n": 1461,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "cancer": {
+   "n": 950,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "networks": {
+   "n": 965,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "patterns": {
+   "n": 1260,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "neuro": {
+   "n": 428,
+   "smallest": 2,
+   "source": "openalex"
+  }
+ }
+}

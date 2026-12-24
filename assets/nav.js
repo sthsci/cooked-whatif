@@ -5,8 +5,9 @@
 (function () {
   "use strict";
   // ================================================================ settings
-  // CHANGE THIS DATE WITH EVERY UPDATE: every page shows it, and the count of update requests starts again from it.
-  const UPDATED = "2026-12-24";
+  // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
+  // date, and the count of update requests starts again from zero.
+  const RELEASE = "2026-12-24.2", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // The DOI of the archived edition, once there is one (README, "Getting a DOI"): "10.5281/zenodo.…". Empty: no DOI is shown.
   const DOI = "";
@@ -18,7 +19,7 @@
   // Presses of the update button and visits are counted by Abacus (abacus.jasoncameron.dev), a free counter: numbers only, no
   // sign-in, no names, no cookies. Anywhere but on the live site a separate test space is used.
   const ABACUS = "https://abacus.jasoncameron.dev/", SPACE = `cooked-whatif${ONLINE ? "" : "-test"}`;
-  const ASKS = `${ABACUS}%/${SPACE}/update-${UPDATED}`;
+  const ASKS = `${ABACUS}%/${SPACE}/update-${RELEASE}`;
 
   // ================================================================ the pages: key, address, name, a line for the menu
   const PAGES = [
@@ -39,6 +40,12 @@
     ["students", "students/", "All subjects", "How Claude rates the people in each field"],
     ["cs", "students/cs/", "Computer science"],
     ["eee", "students/eee/", "Electrical & electronic engineering"],
+    ["mathematical-biology", "students/mathematical-biology/", "Mathematical biology"],
+    ["theoretical-physics", "students/theoretical-physics/", "Theoretical physics"],
+    ["cell-immunology", "students/cell-immunology/", "Cell immunology"],
+    ["t-cells", "students/t-cells/", "T cell biology"],
+    ["b-cells", "students/b-cells/", "B cell biology"],
+    ["nk-cells", "students/nk-cells/", "NK cell biology"],
     ["retractions", "retractions/", "Retractions"],
     ["careers", "careers/", "Careers"],
     ["imperial", "imperial/", "Imperial"],
@@ -63,7 +70,9 @@
       ["One region", "universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"],
       ["UK programmes, course by course", "imperial", "imperial-explore", "oxford", "cambridge",
         { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }]] },
-    { key: "by-subject", label: "Subjects", items: ["students", "One subject", "cs", "eee"] },
+    { key: "by-subject", label: "Subjects", two: true, items: [
+      ["students", "Students", "cs", "eee"],
+      ["Research fields", "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"]] },
     "retractions", "careers",
     { key: "about", label: "Methods", right: true, items: ["methods", ["methods/#sources", "Sources and DOIs", "Every dataset and method, with its reference"],
       ["methods/#cite", "How to cite"], ["methods/#corrections", "Corrections"], "visitors", [REPO, "Code and data", "Everything on GitHub"]] },
@@ -85,9 +94,15 @@
     "east-asia": ["measured modelled", "689 universities", "east-asia", `ai onet eastasia leiden openalex ror wikidata ${MAPS}`],
     "south-asia": ["measured modelled", "564 universities, 13 countries", "south-asia", `ai onet mysg leiden wikidata ${MAPS}`],
     "middle-east": ["measured modelled", "317 universities", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
-    students: ["rated measured", "285 universities, two subjects", "students", "claude openalex ror wikidata icpc orcid umap"],
+    students: ["rated measured", "Two student subjects, six research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
     cs: ["rated measured", "285 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
     eee: ["rated measured", "285 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
+    "mathematical-biology": ["rated measured", "93 places", "students/mathematical-biology", "claude openalex ror umap"],
+    "theoretical-physics": ["rated measured", "96 places", "students/theoretical-physics", "claude openalex inspire ror umap"],
+    "cell-immunology": ["rated measured", "95 places", "students/cell-immunology", "claude openalex ror pubmed umap"],
+    "t-cells": ["rated measured", "96 places", "students/t-cells", "claude openalex ror pubmed umap"],
+    "b-cells": ["rated measured", "95 places", "students/b-cells", "claude openalex ror pubmed umap"],
+    "nk-cells": ["rated measured", "92 places", "students/nk-cells", "claude openalex ror pubmed umap"],
     retractions: ["measured modelled", "3,046 universities, 54,372 retracted papers", "retractions", "openalex retractionwatch ror leiden"],
     careers: ["pilot modelled", "833 researchers", "careers", "openalex orcid ror"],
     imperial: ["measured modelled", "265 programmes", "imperial", "ai onet ashe"],
@@ -216,7 +231,7 @@
     wrap.prepend(box);
     const btn = box.querySelector("button"), out = box.querySelector(".asked"), KEY = "update-asked";
     let mine = false, n = null;
-    try { mine = localStorage.getItem(KEY) === UPDATED; } catch (e) { /* storage is off: the button simply works again next time */ }
+    try { mine = localStorage.getItem(KEY) === RELEASE; } catch (e) { /* storage is off: the button simply works again next time */ }
     const issue = `${REPO}/issues/new?` + new URLSearchParams({ title: "Please update the site",
       body: `@sthsci, please update this page: ${location.origin}${location.pathname}\n\nWhat is out of date or missing:\n` });
     const show = failed => {
@@ -231,7 +246,7 @@
       .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : Promise.reject(r.status)).then(d => { n = Math.max(0, Number(d.value) || 0); });
     btn.addEventListener("click", () => {
       btn.disabled = true; btn.textContent = "Sending\u2026";
-      call("hit").then(() => { mine = true; try { localStorage.setItem(KEY, UPDATED); } catch (e) { /* as above */ } show(); }, () => show(true));
+      call("hit").then(() => { mine = true; try { localStorage.setItem(KEY, RELEASE); } catch (e) { /* as above */ } show(); }, () => show(true));
     });
     show(); call("get").then(() => show(), () => {});
   }
@@ -357,7 +372,7 @@
   document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); });
 
   // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
-  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
+  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", "mathematical-biology": "Mathematical biology", "theoretical-physics": "Theoretical physics", "cell-immunology": "Cell immunology", "t-cells": "T cell biology", "b-cells": "B cell biology", "nk-cells": "NK cell biology", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
   function talk() {
     const n = nav(), term = n && TALK[n.dataset.current], foot = document.querySelector(".wrap > footer");
     if (!term || !foot || document.querySelector(".giscus, #comments")) return;
@@ -386,7 +401,7 @@
       `<blockquote>“Everybody has won, and all must have prizes.”<cite>The Dodo, asked who won the race, in <i>Alice’s Adventures in Wonderland</i> (1865)</cite></blockquote></div>` +
       `<div><h3>Rankings</h3><ul>${["atlas", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>Subjects</h3><ul>${li("students")}${li("cs")}${li("eee")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Subjects</h3><ul>${["students", "cs", "eee", "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
       `<div class="base"><span>Edition ${EDITION}, updated ${day(UPDATED)}</span>${DOI ? `<a href="https://doi.org/${DOI}">DOI ${DOI}</a>` : ""}<span>Code under the MIT licence; data under each source’s own</span><span>Not affiliated with any university</span></div>`;
     document.body.appendChild(f);

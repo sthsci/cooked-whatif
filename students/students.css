@@ -98,12 +98,13 @@ td.n, th.n { text-align: right; }
 th button { all: unset; cursor: pointer; }
 th button:focus-visible { outline: 2px solid var(--ink); }
 th[aria-sort] button { color: var(--ink); }
-.scroll { overflow: auto; max-height: 560px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.scroll { scroll-padding: 104px 0 0 min(320px, 40%); overflow: auto; max-height: 560px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
 .scroll thead th { position: sticky; top: 0; background: var(--card); z-index: 1; }
 .scroll th:first-child, .scroll td:first-child { position: sticky; left: 0; background: var(--card); padding-left: 12px; white-space: nowrap; }
 .scroll thead th:first-child { z-index: 2; }
-.scroll td button { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
-.scroll td button:focus-visible { outline: 2px solid var(--ink); }
+.scroll tbody th { font: inherit; color: inherit; border-bottom: 1px solid var(--grid); padding: 5px 6px 5px 12px; vertical-align: middle; }
+.scroll td button, .scroll tbody th button { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.scroll td button:focus-visible, .scroll tbody th button:focus-visible { outline: 2px solid var(--ink); }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 14px; }
 .cards .panel { padding: 14px 16px; }
 .cards h3 { display: flex; align-items: center; gap: 8px; }
@@ -120,6 +121,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 [hidden] { display: none !important; }
 @media (max-width: 860px) { .two { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .wrap { padding: 0 14px; } .tile .v { font-size: 22px; } .method { grid-template-columns: minmax(0, 1fr); } .bar label { flex: 1 1 140px; } .bar select, .bar input { width: 100%; } }
+@media print { .scroll { max-height: none; overflow: visible; } .scroll th, .scroll td { position: static !important; } }
 .subs { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 0; }
 .subs a { border: 1px solid var(--line); background: var(--card); color: var(--ink-2); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 13.5px; text-decoration: none; }
 .subs a:hover { color: var(--ink); }
@@ -132,3 +134,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 .cards.big .go { font-weight: 650; color: var(--ink); }
 .co .row.same button { font-weight: 700; }
 #gcards { grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); }
+.heat td { padding: 3px 4px; } .heat td:first-child { padding: 7px 12px; white-space: nowrap; } .heat td:first-child span { color: var(--ink-3); font-size: 12px; margin-left: 4px; }
+.heat td a { display: block; min-width: 58px; padding: 6px 8px; border-radius: 6px; text-align: center; text-decoration: none; font-weight: 600; color: var(--ink); background: color-mix(in srgb, var(--seq1) var(--v), var(--seq0)); }
+/* five steps, chosen so that the number stays readable on each in light and dark */
+.heat .s0 { --v: 4%; } .heat .s1 { --v: 14%; } .heat .s2 { --v: 26%; } .heat .s3 { --v: 70%; } .heat .s4 { --v: 100%; } @supports (color: color-mix(in srgb, red, blue)) { .heat td a.s3, .heat td a.s4 { color: var(--card); } } .heat td a:hover, .heat td a:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; } .heat th.n button { text-align: center; }
+.heat .slim { display: none; }
+@media (max-width: 600px) { /* a frozen first column must leave room for the numbers */
+  .scroll th:first-child, .scroll td:first-child { white-space: normal; width: 122px; min-width: 122px; max-width: 122px; padding-left: 10px; line-height: 1.3; }
+  .heat { width: 100%; } .heat .wide, .heat td:first-child span { display: none; } .heat .slim { display: inline; } .heat th.n, .heat td { padding-left: 2px; padding-right: 2px; } .heat td:first-child { padding: 6px 4px 6px 10px; } .heat td a { min-width: 0; padding: 6px 2px; } .heat th.n { text-align: center; }
+}

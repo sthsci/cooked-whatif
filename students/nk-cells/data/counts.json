@@ -1,0 +1,63 @@
+{
+ "rule": {
+  "us": 34,
+  "other": 8,
+  "top": 90,
+  "cut": 13
+ },
+ "highly_cited": {
+  "n": 2233,
+  "smallest": 13
+ },
+ "papers": {
+  "n": 12531,
+  "smallest": 45
+ },
+ "topics": {
+  "missing_self": {
+   "n": 2807,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "activating": {
+   "n": 4426,
+   "smallest": 14,
+   "source": "openalex"
+  },
+  "education": {
+   "n": 1625,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "memory": {
+   "n": 696,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "ilc": {
+   "n": 4527,
+   "smallest": 20,
+   "source": "openalex"
+  },
+  "killing": {
+   "n": 1330,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "uterine": {
+   "n": 875,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "tumour": {
+   "n": 918,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "engineering": {
+   "n": 2652,
+   "smallest": 10,
+   "source": "openalex"
+  }
+ }
+}

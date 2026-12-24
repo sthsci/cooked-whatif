@@ -1,0 +1,96 @@
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_development,n_bcr,n_germinal,n_diversification,n_antibodies,n_autoimmunity,n_lymphoma,n_repertoire,n_patients
+harvard-university,Harvard University,Harvard,with the medical school; its hospitals are listed separately,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,393,894,,131,193,246,160,372,123,607,103,223
+nih,"NIH, Bethesda",NIH,all its institutes together,Bethesda,United States,us,38.981,-77.1,01cwqze88,I1299303238,institute,348,890,,138,215,194,167,355,94,548,78,521
+massachusetts-general-hospital,Massachusetts General Hospital,Mass General,,Boston,United States,us,42.358,-71.06,002pd6e78,I4210087915,hospital,221,447,,38,69,127,81,213,79,297,62,114
+karolinska-institute,Karolinska Institute,Karolinska,with its university hospital,Stockholm,Sweden,eu,59.329,18.069,056d84691,I28166907,university,165,473,,64,113,71,97,55,102,456,32,275
+stanford-university,Stanford University,Stanford,with its medical school,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,164,341,,55,71,65,59,86,69,396,56,79
+mit,MIT,MIT,,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,160,299,,26,49,127,71,219,,,50,
+university-of-pennsylvania,University of Pennsylvania,Penn,with the Abramson Cancer Center,Philadelphia,United States,us,39.952,-75.164,00b30xv10,I79576946,university,158,367,,61,58,68,46,114,104,352,23,135
+university-of-oxford,University of Oxford,Oxford,with the Weatherall Institute,Oxford,United Kingdom,uk,51.752,-1.256,052gg0110,I40120149,university,156,381,,51,66,80,51,134,56,183,55,62
+universite-paris-cite,Université Paris Cité,Paris Cité,,Paris,France,eu,48.853,2.349,05f82e368,I204730241,university,147,458,,82,86,78,64,64,103,411,44,498
+scripps-research-institute,Scripps Research Institute,Scripps,,San Diego,United States,us,32.716,-117.165,02dxx6824,I123431417,institute,145,288,,41,42,98,72,305,25,,50,
+uc-san-francisco,UC San Francisco,UCSF,,San Francisco,United States,us,37.775,-122.419,043mz5j54,I180670191,university,142,313,,47,80,69,35,74,89,174,25,127
+emory-university,Emory University,Emory,with its primate centre,Atlanta,United States,us,33.749,-84.388,03czfpz43,I150468666,university,139,355,,24,55,86,58,87,52,261,16,68
+yale-university,Yale University,Yale,,New Haven,United States,us,41.308,-72.928,03v76x132,I32971472,university,135,325,,78,49,70,81,37,74,,37,
+ragon-institute,Ragon Institute,Ragon,,Cambridge,United States,us,42.375,-71.106,053r20n13,I2802422659,hospital,134,237,,16,29,99,57,190,,,46,
+charite,"Charité, Berlin",Charité,,Berlin,Germany,eu,52.524,13.411,001w7jn25,I7877124,hospital,130,308,,30,62,38,32,,99,169,14,83
+uc-san-diego,UC San Diego,UC San Diego,,San Diego,United States,us,32.716,-117.165,0168r3w48,I36258959,university,130,234,,33,46,62,36,89,,245,27,
+weill-cornell-medicine,Weill Cornell Medicine,Weill Cornell,the medical school of Cornell,New York,United States,us,40.714,-74.006,02r109517,I4387153466,university,127,261,,23,67,75,58,123,30,564,16,
+mount-sinai,"Mount Sinai, New York",Mount Sinai,,New York,United States,us,40.714,-74.006,04a9tmd77,I98704320,university,125,252,,17,35,53,40,76,43,,23,156
+university-college-london,University College London,UCL,,London,United Kingdom,uk,51.509,-0.126,02jx3x895,I45129253,university,118,267,,36,42,43,26,55,88,189,25,229
+brigham-and-womens-hospital,Brigham and Women's Hospital,Brigham & Women's,,Boston,United States,us,42.358,-71.06,04b6nzv94,I1283280774,hospital,109,249,,23,64,54,34,40,41,274,18,
+university-of-cambridge,University of Cambridge,Cambridge,the MRC and Babraham institutes are separate,Cambridge,United Kingdom,uk,52.2,0.117,013meh722,I241749,university,104,227,,41,42,51,33,42,46,,22,77
+washington-university-in-st-louis,Washington University in St. Louis,WashU,,St Louis,United States,us,38.627,-90.198,01yc7t268,I204465549,university,102,200,,30,31,50,22,69,35,314,10,75
+university-of-washington,University of Washington,Washington,,Seattle,United States,us,47.606,-122.332,00cvxb145,I201448701,university,100,294,,42,75,67,60,148,46,291,31,140
+dana-farber-cancer-institute,Dana-Farber Cancer Institute,Dana-Farber,,Boston,United States,us,42.358,-71.06,02jzgtq86,I4210117453,institute,99,188,,29,103,32,33,50,,699,15,
+erasmus-mc,Erasmus MC,Erasmus MC,,Rotterdam,Netherlands,eu,51.922,4.479,018906e22,I2801952686,hospital,99,252,,45,68,30,42,,33,207,21,125
+university-of-melbourne,University of Melbourne,Melbourne,with the Doherty Institute,Melbourne,Australia,anz,-37.814,144.963,01ej9dk98,I165779595,university,97,280,,47,41,73,28,72,31,386,,56
+duke-university,Duke University,Duke,,Durham,United States,us,35.994,-78.899,00py81415,I170897317,university,95,259,,27,44,61,48,142,35,184,32,65
+sorbonne-universite,Sorbonne Université,Sorbonne,with the Pitié-Salpêtrière hospital,Paris,France,eu,48.853,2.349,02en5vm52,I39804081,university,94,240,,36,39,47,36,35,56,260,39,67
+rockefeller-university,Rockefeller University,Rockefeller,,New York,United States,us,40.714,-74.006,0420db125,I83399316,university,93,163,,16,,60,52,90,,,12,229
+peking-union-medical-college,Peking Union Medical College,Peking Union,,Beijing,China,ea,39.907,116.397,02drdmm93,I200296433,university,93,337,,25,81,49,30,68,68,338,40,55
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,with the Shanghai Institute of Immunology,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,92,300,,27,65,69,33,54,63,266,16,
+la-jolla-institute-for-immunology,La Jolla Institute for Immunology,La Jolla,,San Diego,United States,us,32.716,-117.165,05vkpd318,I1311191458,institute,92,141,,,,53,18,43,,,15,
+boston-childrens-hospital,Boston Children's Hospital,Boston Children's,,Boston,United States,us,42.358,-71.06,00dvg7y05,I1288882113,hospital,91,233,,68,45,59,53,36,31,,29,182
+amsterdam-umc,Amsterdam UMC,Amsterdam UMC,,Amsterdam,Netherlands,eu,52.374,4.89,05grdyy37,I4210151833,hospital,89,285,,24,59,58,54,117,63,353,30,73
+monash-university,Monash University,Monash,,Melbourne,Australia,anz,-37.814,144.963,02bfwt286,I56590836,university,88,250,,22,46,75,29,61,36,203,13,
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,uk,51.509,-0.126,041kmwe10,I47508984,university,88,188,,28,43,29,17,50,39,,,
+dkfz,"DKFZ, Heidelberg",DKFZ,,Heidelberg,Germany,eu,49.408,8.691,04cdgtt98,I17937529,institute,88,184,,23,65,35,21,,,333,13,
+johns-hopkins-university,Johns Hopkins University,Johns Hopkins,with the Kimmel Cancer Center,Baltimore,United States,us,39.29,-76.612,00za53h95,I145311948,university,85,231,,40,43,38,35,93,53,,25,89
+fred-hutch-cancer-center,Fred Hutch Cancer Center,Fred Hutch,,Seattle,United States,us,47.606,-122.332,007ps6h72,I4210089486,institute,84,190,,25,39,41,45,145,,319,31,
+md-anderson-cancer-center,MD Anderson Cancer Center,MD Anderson,,Houston,United States,us,29.763,-95.363,04twxam07,I1343551460,hospital,83,219,,,116,49,28,,,1271,16,
+leiden-university-medical-center,Leiden University Medical Center,Leiden UMC,,Leiden,Netherlands,eu,52.158,4.493,05xvt9f17,I2800006345,hospital,82,240,,41,49,21,53,,60,,20,104
+memorial-sloan-kettering,Memorial Sloan Kettering,Sloan Kettering,,New York,United States,us,40.714,-74.006,02yrq0923,I1334819555,hospital,77,155,,17,52,45,44,,,702,,
+unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,74,182,,34,33,50,33,30,29,,17,102
+broad-institute,Broad Institute,Broad,,Cambridge,United States,us,42.375,-71.106,05a0ya142,I107606265,institute,74,134,,17,40,31,28,,,,12,
+lmu-munich,LMU Munich,LMU Munich,,Munich,Germany,eu,48.137,11.575,05591te55,I8204097,university,73,196,,20,47,35,19,32,58,345,,144
+hospital-clinic,"Hospital Clínic, Barcelona",Hospital Clínic,with IDIBAPS and the University of Barcelona,Barcelona,Spain,eu,41.389,2.159,02a2kzf50,I4210115097,hospital,73,154,,,45,30,23,,25,462,,
+university-of-pittsburgh,University of Pittsburgh,Pittsburgh,with the Hillman Cancer Center,Pittsburgh,United States,us,40.441,-79.996,01an3r305,I170201317,university,73,183,,,41,46,23,33,33,,16,
+university-of-erlangen-nuremberg,University of Erlangen–Nuremberg,Erlangen–Nuremberg,,Erlangen,Germany,eu,49.591,11.008,00f7hpc57,I181369854,university,71,196,,23,52,32,,,73,,,
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,70,220,,27,58,47,35,43,40,,23,
+fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,69,254,,18,73,41,30,83,34,173,19,
+mayo-clinic,Mayo Clinic,Mayo Clinic,,Rochester,United States,us,44.022,-92.47,02qp3tb03,I1330342723,hospital,69,201,,15,50,25,20,,56,986,11,150
+queen-mary-university-of-london,Queen Mary University of London,Queen Mary,,London,United Kingdom,uk,51.509,-0.126,026zzn846,I166337079,university,67,148,,,41,37,20,,59,169,,
+san-raffaele,"San Raffaele, Milan",San Raffaele,,Milan,Italy,eu,45.464,9.19,039zxt351,I4210133214,hospital,66,165,,17,59,25,31,,38,387,,75
+medical-university-of-vienna,Medical University of Vienna,MedUni Vienna,,Vienna,Austria,eu,48.208,16.372,05n3x4p02,I76134821,university,63,188,,33,39,33,,,52,,,101
+university-of-zurich,University of Zurich,Zurich,with its university hospital,Zurich,Switzerland,eu,47.367,8.55,02crff812,I202697423,university,63,157,,,,33,25,33,25,,13,59
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,62,174,,17,61,49,23,61,,,15,
+university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,ca,43.706,-79.399,03dbr7087,I185261750,university,62,192,,20,47,38,32,32,51,208,9,111
+sun-yat-sen-university,Sun Yat-sen University,Sun Yat-sen,,Guangzhou,China,ea,23.117,113.25,0064kty71,I157773358,university,59,177,,18,38,24,28,36,,190,16,
+columbia-university,Columbia University,Columbia,,New York,United States,us,40.714,-74.006,00hj8s172,I78577930,university,58,135,,23,,32,47,63,,,13,63
+university-of-chicago,University of Chicago,Chicago,,Chicago,United States,us,41.85,-87.65,024mw5h28,I40347166,university,58,157,,20,31,42,24,41,30,188,18,
+institut-pasteur,Institut Pasteur,Institut Pasteur,,Paris,France,eu,48.853,2.349,0495fxg12,I157536573,institute,57,138,,21,,21,22,49,,,19,
+drfz,"DRFZ, Berlin",DRFZ,,Berlin,Germany,eu,52.524,13.411,00shv0x82,I4210095248,institute,55,142,,14,27,,,,46,,9,
+unc-chapel-hill,UNC Chapel Hill,UNC,,Chapel Hill,United States,us,35.913,-79.056,0130frc33,I114027177,university,55,126,,,,22,,73,,209,11,
+university-of-birmingham,University of Birmingham,Birmingham,,Birmingham,United Kingdom,uk,52.481,-1.9,03angcq70,I79619799,university,54,114,,,27,32,,,41,,,
+university-of-colorado-anschutz,University of Colorado Anschutz,Colorado,,Aurora,United States,us,39.729,-104.832,03wmf1y16,I51713134,university,54,176,,31,44,25,,,81,,11,62
+kings-college-london,King's College London,King's,with Guy's Hospital,London,United Kingdom,uk,51.509,-0.126,0220mzb33,I183935753,university,54,166,,21,39,37,26,32,32,,12,
+garvan-institute,Garvan Institute,Garvan,with St Vincent's Hospital,Darlinghurst,Australia,anz,-33.879,151.219,01b3dvp57,I136750679,institute,54,140,,28,29,49,37,,,,12,93
+university-of-alabama-at-birmingham,University of Alabama at Birmingham,Alabama (UAB),,Birmingham,United States,us,33.521,-86.802,008s83205,I32389192,university,53,175,,39,31,28,22,37,50,,16,
+heidelberg-university,Heidelberg University,Heidelberg,,Heidelberg,Germany,eu,49.408,8.691,038t36y30,I223822909,university,53,116,,,32,,17,,,217,10,
+osaka-university,Osaka University,Osaka,with the Immunology Frontier Research Center,Osaka,Japan,ea,34.694,135.501,035t8zc32,I98285908,university,52,174,,19,44,60,22,37,24,,11,
+university-of-basel,University of Basel,Basel,with its university hospital,Basel,Switzerland,eu,47.558,7.573,02s6k3f65,I1850255,university,51,116,,,,,,,39,,11,
+university-of-freiburg,University of Freiburg,Freiburg,with its medical center,Freiburg im Breisgau,Germany,eu,47.996,7.852,0245cg223,I161046081,university,51,204,,45,85,30,19,,38,,,226
+university-of-amsterdam,University of Amsterdam,Amsterdam,,Amsterdam,Netherlands,eu,52.374,4.89,04dkp9463,I887064364,university,50,174,,,38,38,40,91,30,160,20,
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,50,194,,21,31,53,27,63,33,,28,
+riken,RIKEN,RIKEN,,Wako,Japan,ea,35.789,139.623,01sjwvz98,I4210110652,institute,50,141,,22,38,45,18,,,,,
+universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,48,144,,29,31,28,19,34,,192,9,
+university-of-sydney,University of Sydney,Sydney,,Sydney,Australia,anz,-33.868,151.207,0384j8v12,I129604602,university,48,120,,15,,,,,46,157,,
+university-of-dusseldorf,University of Düsseldorf,Düsseldorf,,Düsseldorf,Germany,eu,51.223,6.779,024z2rq82,I44260953,university,47,,,,,,,,52,,,
+francis-crick-institute,Francis Crick Institute,Crick,,London,United Kingdom,uk,51.509,-0.126,04tnbqb63,I2801081054,institute,47,,,16,41,34,,,,,,
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,46,121,,15,,37,31,33,,,29,
+university-of-milan,University of Milan,Milan,,Milan,Italy,eu,45.464,9.19,00wjc7c48,I189158943,university,45,119,,,28,,,,36,277,,73
+oslo-university-hospital,Oslo University Hospital,Oslo,with the University of Oslo,Oslo,Norway,eu,59.913,10.746,00j9c2840,I1281400175,hospital,44,125,,15,37,,16,,23,,17,58
+huazhong-university-of-science-and-technology,Huazhong University of Science and Technology,HUST Wuhan,with Tongji Hospital,Wuhan,China,ea,30.583,114.267,00p991c53,I47720641,university,41,230,,20,78,45,,,31,206,,
+imagine-institute,"Imagine Institute, Paris",Imagine,with the Necker hospital,Paris,France,eu,48.853,2.349,05rq3rb55,I4210165077,institute,41,,,30,,,20,,,,,413
+uppsala-university,Uppsala University,Uppsala,,Uppsala,Sweden,eu,59.859,17.639,048a87296,I123387679,university,41,110,,15,28,25,18,,25,231,,
+university-of-british-columbia,University of British Columbia,UBC,,Vancouver,Canada,ca,49.25,-123.119,03rmrcq20,I141945490,university,40,118,,,42,,,,,250,,
+university-of-hong-kong,University of Hong Kong,Hong Kong,,Pok Fu Lam,Hong Kong,ea,22.269,114.129,02zhqgq86,I889458895,university,39,113,,,32,,,34,35,,11,63
+walter-and-eliza-hall-institute,Walter and Eliza Hall Institute,WEHI,,Melbourne,Australia,anz,-37.814,144.963,01b6kha49,I196021976,institute,39,127,,29,,42,,,,,,
+national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,39,111,,16,27,23,,37,,,,
+umc-groningen,UMC Groningen,UMC Groningen,,Groningen,Netherlands,eu,53.219,6.567,03cv38k47,I1334415907,hospital,39,,,,,,,,,,,
+mrc-laboratory-of-molecular-biology,MRC Laboratory of Molecular Biology,MRC LMB,,Cambridge,United Kingdom,uk,52.2,0.117,00tw3jy02,I170203145,institute,,,here monoclonal antibodies were made (1975),,,,,,,,,
+kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,,127,"here AID, the enzyme that edits antibody genes, was found (1999)",21,,33,32,,,,,
+max-delbruck-center,Max Delbrück Center,Max Delbrück Center,,Berlin,Germany,eu,52.524,13.411,04p5ggc03,I205582932,institute,,,mouse genetics of B cells and lymphoma,21,,,,,,,,
+university-of-southampton,University of Southampton,Southampton,,Southampton,United Kingdom,uk,50.904,-1.404,01ryk1543,I43439940,university,,,the B cell receptor in leukaemia,,44,,,37,,183,,
+university-of-cologne,University of Cologne,Cologne,,Cologne,Germany,eu,50.933,6.95,00rcxh774,I180923762,university,40,,here human germinal centres were taken apart cell by cell (1993),,30,,17,36,,292,9,

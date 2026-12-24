@@ -1,0 +1,68 @@
+{
+ "rule": {
+  "us": 34,
+  "other": 8,
+  "top": 90,
+  "cut": 39
+ },
+ "highly_cited": {
+  "n": 5236,
+  "smallest": 36
+ },
+ "papers": {
+  "n": 26742,
+  "smallest": 103
+ },
+ "topics": {
+  "development": {
+   "n": 3029,
+   "smallest": 14,
+   "source": "openalex"
+  },
+  "bcr": {
+   "n": 6645,
+   "smallest": 24,
+   "source": "openalex"
+  },
+  "germinal": {
+   "n": 4786,
+   "smallest": 21,
+   "source": "openalex"
+  },
+  "diversification": {
+   "n": 2872,
+   "smallest": 16,
+   "source": "openalex"
+  },
+  "plasma": {
+   "n": 6428,
+   "smallest": 28,
+   "source": "openalex"
+  },
+  "antibodies": {
+   "n": 7470,
+   "smallest": 27,
+   "source": "openalex"
+  },
+  "autoimmunity": {
+   "n": 5767,
+   "smallest": 22,
+   "source": "openalex"
+  },
+  "lymphoma": {
+   "n": 40880,
+   "smallest": 156,
+   "source": "openalex"
+  },
+  "repertoire": {
+   "n": 1606,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "patients": {
+   "n": 12337,
+   "smallest": 53,
+   "source": "openalex"
+  }
+ }
+}

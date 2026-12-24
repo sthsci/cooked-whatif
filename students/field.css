@@ -1,0 +1,40 @@
+/* The research-field pages of the students channel; loaded after students.css. */
+.lab { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); gap: 18px 26px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px 20px; }
+.lab canvas { display: block; width: 100%; }
+.lab .stage > canvas { border-radius: 10px; }
+.lab .stage, .lab .side { min-width: 0; }
+.lab .side > * { margin: 0 0 12px; } .lab .side > :last-child { margin-bottom: 0; }
+.lab .say { font-size: 14px; color: var(--ink-2); line-height: 1.5; } .lab .say b { color: var(--ink); } .lab .say:empty { margin: 0; }
+.lab .fine { font-size: 12.5px; color: var(--ink-3); line-height: 1.45; }
+.lab .stage .fine { margin: 10px 0 8px; }
+.lab .pick { display: flex; flex-wrap: wrap; gap: 6px; }
+.lab .pick button, .lab .togs button { border: 1px solid var(--line); background: var(--card); color: var(--ink-2); border-radius: 8px; padding: 6px 11px; font: 600 12.5px var(--font); cursor: pointer; }
+.lab .pick button:hover, .lab .togs button:hover { color: var(--ink); border-color: var(--ink-3); }
+.lab .pick button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+.lab .slide { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; font-size: 13px; color: var(--ink-2); }
+.lab .slide output { font-weight: 650; color: var(--ink); font-variant-numeric: tabular-nums; }
+.lab .slide input { grid-column: 1 / -1; width: 100%; margin: 0; accent-color: var(--navy); height: 22px; }
+.lab .acts { display: flex; flex-wrap: wrap; gap: 8px; } .lab .acts.big .btn { font-size: 15px; padding: 9px 22px; }
+.lab .nums3 { display: flex; flex-wrap: wrap; gap: 4px 26px; font-size: 13px; color: var(--ink-2); } .lab .nums3 b { font: 650 24px/1.1 var(--display); color: var(--ink); margin-right: 7px; font-variant-numeric: tabular-nums; }
+.lab .togs { display: grid; gap: 6px; } .lab .togs button { text-align: left; display: flex; align-items: center; gap: 8px; } .lab .togs small { margin-left: auto; color: var(--ink-3); font-weight: 500; font-size: 12px; }
+.lab .togs i { width: 10px; height: 10px; border-radius: 50%; flex: none; opacity: .35; } .lab .togs button[aria-pressed="true"] { border-color: var(--ink-2); color: var(--ink); background: var(--chip); } .lab .togs button[aria-pressed="true"] i { opacity: 1; }
+.lab[data-m="theoretical-physics"] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.lab .stage .nums3 { margin-top: 12px; } .lab .stage .say { margin: 4px 0 0; } .lab .stage .small { margin-top: 14px; }
+@media (max-width: 860px) { .lab, .lab[data-m] { grid-template-columns: minmax(0, 1fr); padding: 14px; } }
+.two.even { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.means { font-size: 14px; color: var(--ink-2); margin: 2px 0 12px; max-width: 860px; } .means b { color: var(--ink); }
+.chips.asp button { padding: 5px 11px; }
+#facts td .m, .firsts .m { color: var(--ink-3); } #facts td .m { font-size: 12px; margin-left: 6px; }
+#facts td { padding: 5px 0; } #facts .by td { color: var(--ink-3); font-size: 12.5px; padding-top: 12px; } #alike { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); } #alike h3 { font-size: 15px; } #alike .near + h3 { margin-top: 14px; } .near a.btn { text-decoration: none; }
+.firsts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+.firsts li { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.firsts .y { font: 650 20px/1.2 var(--display); color: var(--gold); font-variant-numeric: tabular-nums; }
+.firsts p { margin: 0; font-size: 14.5px; line-height: 1.45; } .firsts .m { font-size: 12.5px; margin-top: 3px; }
+.firsts button { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; } .firsts button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.duo { display: grid; grid-template-columns: minmax(110px, 36%) minmax(0, 1fr) 40px; gap: 10px; align-items: center; font-size: 13px; padding: 5px 0; }
+.duo .b { display: grid; gap: 3px; } .duo i { height: 9px; border-radius: 0 3px 3px 0; min-width: 1px; } .duo .n { text-align: right; font-variant-numeric: tabular-nums; line-height: 1.25; font-size: 12px; }
+.lab .togs button[aria-pressed="true"] small { color: var(--ink-2); }
+@media (forced-colors: active) { .lab .pick [aria-pressed="true"], .lab .togs [aria-pressed="true"], .seg [aria-pressed="true"] { forced-color-adjust: none; background: Highlight !important; color: HighlightText !important; } .lab .togs [aria-pressed="true"] small { color: HighlightText !important; } .row .t i, .duo i, .key i, .lab .togs i { forced-color-adjust: none; } }
+#profile h2:focus { outline: none; }
+@media print { #full { font-size: 8px; } #full th { font-size: 7px; } #full th, #full td { padding: 3px 2px; } #full th.n button { min-width: 0; } #full tr > :first-child { white-space: normal; } }
+#full th.n button { min-width: 72px; text-align: right; } #full td:nth-child(2) { white-space: nowrap; }

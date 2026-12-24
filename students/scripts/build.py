@@ -18,6 +18,7 @@ import warnings
 from pathlib import Path
 import numpy as np, pandas as pd
 from subjects import SUBJECTS, LOG, SHARE
+from fields import switch
 warnings.filterwarnings("ignore")
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -132,10 +133,6 @@ def subject(key):
 
 
 WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
-
-
-def switch(cur, up):
-    return "".join(f'<a href="{up}{p}"{" aria-current=page" if k == cur else ""} data-k="{k}">{l}</a>' for k, p, l in [("hub", "", "All subjects")] + [(k, k + "/", C["name"]) for k, C in SUBJECTS.items()])
 
 
 def page(key):

@@ -9,7 +9,7 @@ html:root {
   --bg: #f5f7fa; --surface: #ffffff; --card: #ffffff; --ink: #14213a; --ink-2: #46536a; --ink-3: #64718a;
   --line: #cdd6e2; --grid: rgba(20, 33, 58, .08); --chip: #e9eef5; --chip-on: #ffffff;
   --shadow: 0 12px 32px rgba(20, 33, 58, .10), 0 1px 3px rgba(20, 33, 58, .08);
-  --navy: #1d3350; --on-navy: #ffffff; --navy-2: #2b4a72; --gold: #c9780a; --gold-soft: #fbf1df; --link: #1f5fae;
+  --navy: #1d3350; --on-navy: #ffffff; --navy-2: #2b4a72; --gold: #c9780a; --kicker: #a05d05; --gold-soft: #fbf1df; --link: #1f5fae;
   --k-measured: #1f5fae; --k-modelled: #6d4fb8; --k-rated: #b36a05; --k-pilot: #5a6579;
   --dodo-body: #1d3350; --dodo-face: #c9d6e4; --dodo-bill: #e9b44c; --dodo-hook: #c9780a; --dodo-toes: #c9780a;
   --dodo-tail: #8ea6bf; --dodo-wing: #5b7796; --dodo-white: #ffffff; --dodo-line: #16263d;
@@ -24,7 +24,7 @@ html:root {
     --bg: #0e151f; --surface: #141d2a; --card: #172231; --ink: #eaf0f8; --ink-2: #b9c5d6; --ink-3: #8f9db2;
     --line: #33435a; --grid: rgba(234, 240, 248, .08); --chip: #1f2c3e; --chip-on: #2c3c53;
     --shadow: 0 12px 32px rgba(0, 0, 0, .45);
-    --navy: #dfe8f3; --on-navy: #14213a; --navy-2: #ffffff; --gold: #f0a52e; --gold-soft: #2a2416; --link: #7fb1ee;
+    --navy: #dfe8f3; --on-navy: #14213a; --navy-2: #ffffff; --gold: #f0a52e; --kicker: #f0a52e; --gold-soft: #2a2416; --link: #7fb1ee;
     --k-measured: #7fb1ee; --k-modelled: #b49cf0; --k-rated: #f0b454; --k-pilot: #a9b5c7;
     --dodo-body: #7f9ab6; --dodo-face: #dfe8f1; --dodo-bill: #f2c572; --dodo-hook: #e08a14; --dodo-toes: #e08a14;
     --dodo-tail: #c4d2e0; --dodo-wing: #c4d2e0; --dodo-line: #11161f;
@@ -38,7 +38,7 @@ html:root[data-theme="dark"] {
   --bg: #0e151f; --surface: #141d2a; --card: #172231; --ink: #eaf0f8; --ink-2: #b9c5d6; --ink-3: #8f9db2;
   --line: #33435a; --grid: rgba(234, 240, 248, .08); --chip: #1f2c3e; --chip-on: #2c3c53;
   --shadow: 0 12px 32px rgba(0, 0, 0, .45);
-  --navy: #dfe8f3; --on-navy: #14213a; --navy-2: #ffffff; --gold: #f0a52e; --gold-soft: #2a2416; --link: #7fb1ee;
+  --navy: #dfe8f3; --on-navy: #14213a; --navy-2: #ffffff; --gold: #f0a52e; --kicker: #f0a52e; --gold-soft: #2a2416; --link: #7fb1ee;
   --k-measured: #7fb1ee; --k-modelled: #b49cf0; --k-rated: #f0b454; --k-pilot: #a9b5c7;
   --dodo-body: #7f9ab6; --dodo-face: #dfe8f1; --dodo-bill: #f2c572; --dodo-hook: #e08a14; --dodo-toes: #e08a14;
   --dodo-tail: #c4d2e0; --dodo-wing: #c4d2e0; --dodo-line: #11161f;
@@ -52,7 +52,7 @@ body { overflow-wrap: break-word; }
 :where(a, button, summary, select, input, [tabindex]):focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 6px; }
 .wrap > header h1, .wrap > header.hero h1 { font-family: var(--display); font-weight: 650; letter-spacing: -.012em; line-height: 1.08; text-wrap: balance; }
 .wrap h2, .ghead h2 { font-family: var(--display); font-weight: 650; letter-spacing: -.005em; }
-.wrap > header .kicker, .kicker { color: var(--gold); font-weight: 650; letter-spacing: .09em; }
+.wrap > header .kicker, .kicker { color: var(--kicker); font-weight: 650; letter-spacing: .09em; }
 .wrap > header .lede { text-wrap: pretty; }
 .notice { border-left: 4px solid var(--gold) !important; }
 

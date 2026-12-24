@@ -277,7 +277,7 @@ def main():
         print(f"{t[3]:7} rho={r['rho']:.2f} n={r['n']:4}  " + ", ".join(f"{lab} {w:.0%}" for w, lab in top), flush=True)
     G = groups(U)
     print(len(G), "peer groups", flush=True)
-    with Pool(os.cpu_count(), initializer=_init, initargs=(Z, recipes, G)) as pool:
+    with Pool(min(4, os.cpu_count()), initializer=_init, initargs=(Z, recipes, G)) as pool:
         res = pool.map(_solve_one, range(n), chunksize=8)
     sols = [r[0] for r in res]
     for r in res:

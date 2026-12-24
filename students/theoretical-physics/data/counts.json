@@ -1,0 +1,54 @@
+{
+ "rule": {
+  "us": 34,
+  "other": 8,
+  "top": 90,
+  "cut": 155
+ },
+ "highly_cited": {
+  "n": 21713,
+  "smallest": 115
+ },
+ "papers": {
+  "n": 103687,
+  "smallest": 467
+ },
+ "topics": {
+  "matter": {
+   "n": 14530,
+   "smallest": 65,
+   "source": "openalex"
+  },
+  "statmech": {
+   "n": 28867,
+   "smallest": 84,
+   "source": "openalex"
+  },
+  "qinfo": {
+   "n": 13543,
+   "smallest": 38,
+   "source": "openalex"
+  },
+  "strings": {
+   "n": 0,
+   "smallest": 40,
+   "source": "inspire"
+  },
+  "particles": {
+   "n": 0,
+   "smallest": 27,
+   "source": "inspire"
+  },
+  "cosmology": {
+   "n": 0,
+   "smallest": 40,
+   "source": "inspire"
+  },
+  "maths": {
+   "n": 0,
+   "smallest": 2,
+   "source": "inspire"
+  }
+ },
+ "counted_inspire": "2026-12-24"
+}
