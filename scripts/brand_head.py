@@ -26,7 +26,7 @@ READ = """
 const noop=()=>{}, el=new Proxy(function(){}, {get:(t,k)=>k==='readyState'?'loading':k===Symbol.toPrimitive?()=>'':el, apply:()=>el, construct:()=>el});
 global.window={addEventListener:noop}; global.document=el; global.location={hostname:'',origin:'',pathname:'',hash:''}; global.matchMedia=()=>({matches:false}); global.addEventListener=noop; global.MutationObserver=class{observe(){}disconnect(){}};
 require(process.argv[1]+'/assets/nav.js'); require(process.argv[1]+'/assets/sources.js');
-const S=window.SiteNav; console.log(JSON.stringify({name:S.NAME,pages:S.PAGES,info:S.INFO,updated:S.UPDATED,edition:S.EDITION,doi:S.DOI,sources:window.SOURCES}));
+const S=window.SiteNav; console.log(JSON.stringify({name:S.NAME,pages:S.PAGES,info:S.INFO,updated:S.UPDATED,edition:S.EDITION,doi:S.DOI,archive:S.ARCHIVE,sources:window.SOURCES}));
 """
 
 
@@ -87,8 +87,10 @@ def ld(key, title, desc, url, reg):
          "includedInDataCatalog": {"@type": "DataCatalog", "name": "High-Dimensional Universities", "url": SITE},
          "license": "https://github.com/sthsci/cooked-whatif#licences",
          "isBasedOn": [f"https://doi.org/{s[2]}" if s[2] else s[3] for s in src if s[2] or s[3]]}
-    if reg["doi"]:
+    if key == "home":
         d["identifier"] = f"https://doi.org/{reg['doi']}"
+    else:
+        d["isPartOf"] = {"@type": "Dataset", "name": reg["name"], "identifier": f"https://doi.org/{reg['doi']}", "url": SITE}
     if folder:
         d["distribution"] = {"@type": "DataDownload", "contentUrl": f"https://github.com/sthsci/cooked-whatif/tree/main/{folder}", "encodingFormat": "text/csv"}
     return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -100,12 +102,13 @@ def cite(reg):
              "with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. "
              "Every figure is tagged as measured, modelled or AI-rated.")
     words = ["higher education", "universities", "bibliometrics", "dimensionality reduction", "UMAP", "AI exposure", "retractions", "open data"]
-    src = [s for s in reg["sources"].values() if s[2]]
+    src, old = [s for s in reg["sources"].values() if s[2]], reg["archive"]
     q = lambda t: json.dumps(t, ensure_ascii=False)
     lines = ["# Written by scripts/brand_head.py", "cff-version: 1.2.0", 'message: "If you use this site or its data, please cite it as below, and the sources behind the figures you use."',
-             "type: dataset", f"title: {q(reg['name'])}", f"version: {q(reg['edition'])}", f"date-released: {reg['updated']}",
+             "type: dataset", f"title: {q(reg['name'])}", f"version: {q(old['edition'])}", f"date-released: {old['date']}",
              "authors:", "  - family-names: Marsian", "    given-names: Jiggle", f"url: {q(SITE)}", 'repository-code: "https://github.com/sthsci/cooked-whatif"', "license: MIT",
-             *([f"doi: {reg['doi']}"] if reg["doi"] else []), f"abstract: {q(about)}", "keywords:", *[f"  - {w}" for w in words], "references:"]
+             f"doi: {old['doi']}", "identifiers:", "  - type: doi", f"    value: {old['doi']}", f"    description: The archived edition {old['edition']}",
+             "  - type: doi", f"    value: {reg['doi']}", "    description: All editions; leads to the newest", f"abstract: {q(about)}", "keywords:", *[f"  - {w}" for w in words], "references:"]
     for s in src:
         lines += ["  - type: generic", f"    title: {q(s[0])}", "    authors:", f"      - name: {q(s[5])}", f"    doi: {s[2]}"]
     (ROOT / "CITATION.cff").write_text("\n".join(lines) + "\n")
@@ -154,8 +157,8 @@ def main():
             f'<meta name="citation_title" content="{html.escape(title)}">' if data else "",
             '<meta name="citation_author" content="Marsian, Jiggle">' if data else "",
             f'<meta name="citation_publication_date" content="{reg["updated"].replace("-", "/")}">' if data else "",
-            f'<meta name="citation_doi" content="{reg["doi"]}">' if reg["doi"] else "",
-            f'<link rel="cite-as" href="https://doi.org/{reg["doi"]}">' if reg["doi"] else "",
+            f'<meta name="citation_doi" content="{reg["doi"]}">' if key == "home" else "",
+            f'<link rel="cite-as" href="https://doi.org/{reg["doi"]}">',
             f'<link rel="stylesheet" href="{a}brand.css?v={v}">',
             f'<script src="{a}motion.js?v={v}" defer></script>',
             f'<script type="application/ld+json">{data}</script>' if data else "",

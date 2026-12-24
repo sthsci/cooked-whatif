@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=af01fff7"></script>
+<script src="../assets/nav.js?v=8effd68b"></script>
 <link rel="stylesheet" href="../students/students.css?v=cb085a48">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
@@ -66,8 +66,9 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/brand.css?v=af01fff7">
-<script src="../assets/motion.js?v=af01fff7" defer></script>
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
+<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
+<script src="../assets/motion.js?v=8effd68b" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -158,7 +159,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       <h2>How to cite</h2>
       <p id="doi"></p>
       <div id="boxes"></div>
-      <p class="note">Every page has its own Cite button, which names that page and its sources. If you quote an AI-rated figure, please say that it is Claude's opinion.</p>
+      <p class="note">Every page has its own Cite button, which names that page and its sources. The site goes on changing after an edition has been archived, so a page is cited with the day you read it. If you quote an AI-rated figure, please say that it is Claude's opinion.</p>
     </section>
 
     <section id="corrections">
@@ -176,6 +177,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       </ul>
       <h3 style="margin-top:22px">What has changed</h3>
       <ul class="log">
+        <li><time datetime="2026-12-24">24 December 2026</time><span>The site has a DOI: edition 2026.12 is archived at Zenodo.</span></li>
         <li><time datetime="2026-12-24">24 December 2026</time><span>Six research fields joined the students' subjects. They rate places, research institutes and hospitals included, not only universities.</span></li>
         <li><time datetime="2026-12-23">23 December 2026</time><span>Retractions became the eleventh measure of the map. Of each university's ten nearest neighbours, 62% stayed the same.</span></li>
         <li><time datetime="2026-12-23">23 December 2026</time><span>Computer science students: papers and alumni of merged universities are now counted with the universities they came from. The first edition missed them.</span></li>
@@ -237,7 +239,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 
   function cite() {
     const N = SiteNav, c = N.citation(N.NAME, N.SITE, true);
-    $("doi").innerHTML = N.DOI ? `This edition is archived as <a href="https://doi.org/${N.DOI}">${N.DOI}</a>.` : "This edition has no DOI of its own yet, so cite it by its address and the day you read it. The sources above have theirs.";
+    $("doi").innerHTML = `Edition ${N.ARCHIVE.edition} is archived at Zenodo as <a href="https://doi.org/${N.ARCHIVE.doi}">${N.ARCHIVE.doi}</a>. The DOI <a href="https://doi.org/${N.DOI}">${N.DOI}</a> stands for the whole project and always leads to its newest archive.`;
     $("boxes").innerHTML = `<div class="citebox"><span>${N.esc(c.text)}</span><button type="button" class="copy">Copy</button></div><div class="citebox"><pre>${N.esc(c.bib)}</pre><button type="button" class="copy">Copy</button></div>`;
     N.wireCopy($("boxes"));
   }

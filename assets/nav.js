@@ -7,10 +7,11 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-24.2", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-24.3", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
-  // The DOI of the archived edition, once there is one (README, "Getting a DOI"): "10.5281/zenodo.…". Empty: no DOI is shown.
-  const DOI = "";
+  // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
+  // when a new release on GitHub has been archived, then run scripts/brand_head.py.
+  const DOI = "10.5281/zenodo.25598877", ARCHIVE = { edition: "2026.12", doi: "10.5281/zenodo.25598878", date: "2026-12-24" };
   // Visits: Abacus counts them without an account (see visits() below); a GoatCounter code here adds GoatCounter's own count.
   const GOATCOUNTER = "";  // "abc" for abc.goatcounter.com
   const NAME = "High-Dimensional Universities: an open analysis of 3,304 universities";
@@ -338,11 +339,13 @@
   });
 
   // ---- cite this page, and the sources behind it
-  function citation(title, url, whole = false) {  // whole: the title is the site's own, so it is not named twice
-    const y = UPDATED.slice(0, 4), today = new Date().toISOString().slice(0, 10);
-    const where = DOI ? `https://doi.org/${DOI}` : url;
-    return { text: `Marsian, J. (${y}). ${title}${whole ? ` (edition ${EDITION})` : `. High-Dimensional Universities, edition ${EDITION}`}. ${DOI ? where : `Retrieved ${day(today)}, from ${url}`}`,
-      bib: `@misc{hdu${y},\n  author = {Marsian, Jiggle},\n  title  = {${title.replace(/#/g, "\\#").replace(/&/g, "\\&")}},\n  year   = {${y}},\n  howpublished = {${whole ? "Website" : "High-Dimensional Universities"}, edition ${EDITION}},\n${DOI ? `  doi    = {${DOI}},\n` : ""}  url    = {${url}},\n  note   = {Accessed ${today}}\n}` };
+  // The whole project is cited by the archived edition. A page is cited as it was read, with the DOI of the project: pages change between archives.
+  function citation(title, url, whole = false) {
+    const y = UPDATED.slice(0, 4), today = new Date().toISOString().slice(0, 10), tex = title.replace(/#/g, "\\#").replace(/&/g, "\\&"), entry = o => `@misc{hdu${y},\n${Object.entries(o).map(([k, v]) => `  ${k.padEnd(9)} = {${v}}`).join(",\n")}\n}`;
+    if (whole) return { text: `Marsian, J. (${ARCHIVE.date.slice(0, 4)}). ${title} (Version ${ARCHIVE.edition}) [Data set]. Zenodo. https://doi.org/${ARCHIVE.doi}`,
+      bib: entry({ author: "Marsian, Jiggle", title: tex, year: ARCHIVE.date.slice(0, 4), version: ARCHIVE.edition, publisher: "Zenodo", doi: ARCHIVE.doi, url: `https://doi.org/${ARCHIVE.doi}` }) };
+    return { text: `Marsian, J. (${y}). ${title}. High-Dimensional Universities. https://doi.org/${DOI}. Page read on ${day(today)}: ${url}`,
+      bib: entry({ author: "Marsian, Jiggle", title: tex, year: y, howpublished: "High-Dimensional Universities", doi: DOI, url, note: `Site updated ${UPDATED}, page read ${today}` }) };
   }
   const sourceList = (keys, licence) => `<ul class="srcs">${keys.filter(k => window.SOURCES[k]).map(k => { const [name, use, doi, url, lic, , what] = window.SOURCES[k];
     return `<li><b>${url ? `<a href="${url}" target="_blank" rel="noopener">${esc(name)}</a>` : esc(name)}</b>: ${esc(use)}.${doi ? ` <span class="d">DOI <a href="https://doi.org/${doi}" target="_blank" rel="noopener">${doi}</a></span>${what === "data" ? "" : ` (${what})`}` : ""}${licence && lic ? ` <span style="color:var(--ink-3)">${esc(lic)}</span>` : ""}</li>`; }).join("")}</ul>`;
@@ -427,7 +430,7 @@
     }
   }
 
-  window.SiteNav = { render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, KINDS, ICON, REGIONS, INFO, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
+  window.SiteNav = { render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, ARCHIVE, KINDS, ICON, REGIONS, INFO, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
     find, cite, citation, badge, initials, withList, lookup, sourceList, withSources, wireCopy, kindTag, at, esc, list: () => list };
   // ---- heatmaps on the regional pages: the names of the measures can be longer than the room left for them, so the
   // drawing's box is widened until every name is inside it, on screen and in an exported figure
