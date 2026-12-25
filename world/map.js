@@ -23,6 +23,10 @@
     retractions: { label: "Retractions per 10,000", kind: "num", log: true, fmt: v => v.toFixed(1) },
     tuition: { label: "Tuition a year", kind: "num", log: true, fmt: v => "$" + nf(v) },
     age: { label: "Years since founded", kind: "num", fmt: nf },
+    near: { label: "Papers within 25 km", kind: "num", log: true, fmt: nf },
+    stations: { label: "Stations within 2 km", kind: "num", fmt: nf },
+    pax: { label: "Air passengers within 100 km", kind: "num", log: true, fmt: nf },
+    conf: { label: "Conferences 2016–2025 in its town", kind: "num", log: true, fmt: nf },
   };
 
   // ---------------------------------------------------------------- Equal Earth (Šavrič, Patterson & Jenny 2018): equal areas, so a crowd is a real crowd
@@ -50,7 +54,7 @@
   }
 
   // ---------------------------------------------------------------- which universities are drawn
-  const state = { by: "ed", size: "papers", country: "", q: "", off: new Set(), pick: null };
+  const state = { by: "ed", size: "papers", country: "", q: "", sort: "papers", off: new Set(), pick: null };
   const has = u => u[I.lat] != null;
   function keys() {                                                            // the groups of the colour, in order
     if (state.by === "ed") return EDS.map((e, i) => ({ id: e, name: REGIONS[e], shape: i }));
@@ -174,28 +178,50 @@
     box.innerHTML = `<h3>${u[I.name]}</h3><p class="m">${place(u)}${u[I.age] ? ` · founded ${new Date().getFullYear() - u[I.age]}` : ""}${u[I.group] >= 0 ? ` · ${M.groups[u[I.group]]}` : ""}</p>` +
       `<dl>${row("Papers 2021–2024", u[I.papers] == null ? null : nf(u[I.papers]))}${row("Highly cited", u[I.top10] == null ? null : u[I.top10].toFixed(1) + "%")}` +
       `${row("Wikipedia languages", u[I.profile] == null ? null : nf(u[I.profile]))}${row("AI exposure", u[I.ai] == null ? null : u[I.ai].toFixed(3))}` +
-      `${row("Retractions per 10,000", u[I.retractions] == null ? null : u[I.retractions].toFixed(1))}${row("Tuition a year", u[I.tuition] == null ? null : "$" + nf(u[I.tuition]))}</dl>` +
+      `${row("Retractions per 10,000", u[I.retractions] == null ? null : u[I.retractions].toFixed(1))}${row("Tuition a year", u[I.tuition] == null ? null : "$" + nf(u[I.tuition]))}` +
+      `${row("Papers within 25 km", u[I.near] == null ? null : nf(u[I.near]))}${row("Stations within 2 km", u[I.stations] == null ? null : nf(u[I.stations]))}` +
+      `${row("Air passengers within 100 km", u[I.pax] == null || !u[I.pax] ? null : nf(u[I.pax]))}${row("Conferences in its town", u[I.conf] == null ? null : nf(u[I.conf]))}</dl>` +
       `<div class="go">${site}<a href="../university/?u=${encodeURIComponent(u[I.id])}">Its profile here</a></div>`;
   }
   function pick(u) { state.pick = u; card(u); draw(); if (u) location.replace("#u=" + encodeURIComponent(u[I.id])); }
 
-  // ---------------------------------------------------------------- the cities table
-  function cities() {
-    const pts = U.filter(has).map(u => ({ u, lat: u[I.lat], lng: u[I.lng], done: false })), out = [];
-    const km = (a, b) => { const p = a.lat * Math.PI / 180, q = b.lat * Math.PI / 180; return 12742 * Math.asin(Math.sqrt(Math.sin((p - q) / 2) ** 2 + Math.cos(p) * Math.cos(q) * Math.sin((a.lng - b.lng) * Math.PI / 360) ** 2)); };
-    pts.sort((a, b) => (b.u[I.papers] || 0) - (a.u[I.papers] || 0));
-    for (const p of pts) {                                                     // a place is everything within 25 km of the biggest member
-      if (p.done) continue; p.done = true; const set = [p];
-      for (const q of pts) if (!q.done && Math.abs(q.lat - p.lat) < .3 && km(p, q) <= 25) { q.done = true; set.push(q); }
-      const papers = set.reduce((s, x) => s + (x.u[I.papers] || 0), 0);
-      const top = set.reduce((s, x) => s + (x.u[I.papers] || 0) * (x.u[I.top10] || 0), 0) / (papers || 1);
-      out.push({ name: p.u[I.town] || p.u[I.where] || p.u[I.name], country: p.u[I.country], n: set.length, papers, top, lat: p.lat, lng: p.lng, members: set.map(x => x.u) });
-    }
-    out.sort((a, b) => b.papers - a.papers);
-    const body = $("cities").tBodies[0];
-    body.innerHTML = out.slice(0, 14).map(c => `<tr><td><button type="button" data-lat="${c.lat}" data-lng="${c.lng}">${c.name}</button><span class="m">, ${c.country}</span></td><td>${nf(c.n)}</td><td>${nf(Math.round(c.papers))}</td><td>${c.top.toFixed(1)}%</td></tr>`).join("");
+  // ---------------------------------------------------------------- the places table: what each city has within reach
+  const PL = (window.PROX && window.PROX.places) || [];
+  const SORT = { papers: "papers", reach: "reach", conf: "conferences_2016_2025", stations: "stations_2km", pax: "air_pax_100km" };
+  function places() {
+    const body = $("cities").tBodies[0], key = SORT[state.sort] || "papers";
+    const rows = PL.slice().sort((a, b) => b[key] - a[key]).slice(0, 15);
+    body.innerHTML = rows.map(c => `<tr><td><button type="button" data-lat="${c.lat}" data-lng="${c.lng}">${c.place}</button><span class="m">, ${c.country}</span></td>` +
+      `<td>${nf(c.unis)}</td><td>${nf(c.papers)}</td><td>${nf(c.stations_2km)}</td><td>${c.air_pax_100km ? nf(Math.round(c.air_pax_100km / 1e6)) + "m" : "–"}</td>` +
+      `<td>${nf(c.conferences_2016_2025)}</td><td>${c.reach.toFixed(2)}</td></tr>`).join("");
     body.querySelectorAll("button").forEach(b => b.onclick = () => { const q = project(+b.dataset.lat, +b.dataset.lng); view.x = q[0]; view.y = q[1]; view.k = 14; draw(); });
-    return out;
+  }
+
+  // ---------------------------------------------------------------- whether strong universities sit together
+  function stats() {
+    const box = $("stats"), S = (window.PROX && window.PROX.stats) || {};
+    if (!box || !Object.keys(S).length) return;
+    const pp = v => v < .001 ? "p &lt; 0.001" : "p = " + v.toFixed(3);
+    box.innerHTML = Object.keys(S).map(ed => {
+      const s = S[ed], I = s.morans_i, clustered = s.p <= .05, spread = s.p >= .95;
+      const verdict = clustered ? "Research clusters" : spread ? "Research is spread out" : "No pattern either way";
+      const sense = clustered ? "A university with a lot of papers tends to have neighbours with a lot of papers."
+        : spread ? "A university with a lot of papers tends to have quieter neighbours: the strong ones keep their distance."
+        : "Strong and quiet universities sit next to each other about as often as chance would put them there.";
+      let near = "";
+      for (let j = 0; j < s.pcf.length; j++) if (s.pcf_p[j] <= .05 && s.pcf[j] > 1) {
+        near = `${clustered ? "" : "Even so, w"}${clustered ? "W" : ""}ithin ${s.pcf_edges[j + 1]} km the strongest tenth have ${s.pcf[j].toFixed(2)} times as many neighbours as the shuffle gives them.`; break;
+      }
+      const hot = clustered ? `<ol>${s.hot.slice(0, 3).map(h => `<li>${h.town || h.name} <span class="m">${h.z.toFixed(1)}</span></li>`).join("")}</ol>` : "";
+      return `<div class="stat"><h3>${s.label}</h3><div class="big">${I > 0 ? "+" : ""}${I.toFixed(3)}</div>` +
+        `<p><b>${verdict}.</b> Moran's I over ${nf(s.n)} universities, ${pp(s.p)}. ${sense} ${near}</p>` +
+        `${hot ? "<p class=\"m\">The hottest neighbourhoods, by Getis-Ord G*:</p>" + hot : ""}</div>`;
+    }).join("");
+    const c = (window.PROX && window.PROX.counts) || {};
+    $("statnote").innerHTML = `Canada is left out: it has fewer than 40 universities with papers here, too few to ask the question of. ` +
+      `${nf(c.universities || 0)} universities have a place on the map; ${nf(c.with_station || 0)} have a station within 2 km, ${nf(c.with_airport || 0)} an airport within 100 km, ` +
+      `and ${nf(c.with_conference || 0)} sit in a town that has held a conference. Written by <a href="scripts/proximity.py">world/scripts/proximity.py</a>, with ` +
+      `<a href="https://www.muspan.co.uk/">MuSpAn</a>.`;
   }
 
   // ---------------------------------------------------------------- moving about
@@ -243,7 +269,7 @@
   window.addEventListener("resize", () => { clearTimeout(window._mz); window._mz = setTimeout(size, 150); });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
   if (window.Paint && Paint.redraw) Paint.redraw(() => { drawKeys(); draw(); });
-  range(); drawKeys(); size(); cities();
+  range(); drawKeys(); size(); places(); stats(); if ($("sort")) $("sort").onchange = e => { state.sort = e.target.value; places(); };
   const want = new URLSearchParams(location.hash.slice(1)).get("u");
   const first = want && U.find(u => u[I.id] === want);
   if (first && has(first)) { const q = project(first[I.lat], first[I.lng]); view.x = q[0]; view.y = q[1]; view.k = 18; pick(first); }

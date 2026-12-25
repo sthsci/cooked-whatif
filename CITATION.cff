@@ -51,6 +51,11 @@ references:
       - name: "Research Organization Registry"
     doi: 10.5281/zenodo.6347574
   - type: generic
+    title: "MuSpAn"
+    authors:
+      - name: "Bull, Moore, Corry, Lin and colleagues"
+    doi: 10.1101/2024.12.06.627195
+  - type: generic
     title: "Wikidata and Wikipedia"
     authors:
       - name: "Vrandečić and Krötzsch"

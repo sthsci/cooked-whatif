@@ -6,6 +6,8 @@ window.SOURCES = {
   retractionwatch: ["Retraction Watch database, via Crossref", "why papers were retracted", "10.13003/c23rw1d9", "https://gitlab.com/crossref/retraction-watch-data", "", "Crossref and the Center for Scientific Integrity", "announcement"],
   ror: ["Research Organization Registry (ROR)", "which name is which organisation", "10.5281/zenodo.6347574", "https://ror.org", "CC0", "Research Organization Registry", "data"],
   naturalearth: ["Natural Earth", "coastlines and borders, 1:50m", "", "https://www.naturalearthdata.com/", "public domain"],
+  crossrefevents: ["Crossref", "conference proceedings from 2016 to 2025 and where each event was held", "", "https://www.crossref.org", "open metadata"],
+  muspan: ["MuSpAn", "the spatial statistics: Moran's I and Getis-Ord G*", "10.1101/2024.12.06.627195", "https://www.muspan.co.uk/", "free for academic use", "Bull, Moore, Corry, Lin and colleagues", "paper"],
   wikidata: ["Wikidata and Wikipedia", "founding years, language editions, page views, alumni", "10.1145/2629489", "https://www.wikidata.org", "CC0", "Vrandečić and Krötzsch", "paper"],
   ai: ["Microsoft Research, Working with AI", "how much of each occupation's work AI can already do", "10.48550/arXiv.2507.07935", "https://github.com/microsoft/working-with-ai", "CC BY 4.0", "Tomlinson, Jaffe, Wang, Counts and Suri", "paper"],
   onet: ["O*NET", "how physical each occupation's work is", "", "https://www.onetonline.org", "CC BY 4.0"],

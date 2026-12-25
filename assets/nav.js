@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.9", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.10", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -26,7 +26,7 @@
   const PAGES = [
     ["home", "", "Home"],
     ["atlas", "world/atlas.html", "All universities on one map", "3,304 universities in eleven dimensions"],
-    ["map", "world/map.html", "Where they are in the world", "Every university on the world map, with its own website"],
+    ["map", "world/map.html", "Where they are in the world", "Every university on the world map, with what each place has within reach"],
     ["world", "world/", "Design your own ranking", "Set the weights, see who comes first"],
     ["number-one", "universities/number-one.html", "Make any university #1", "The smallest change that puts it on top"],
     ["research", "research/", "Research powerhouses", "CAS, CNRS, Max Planck, NIH and 103 more"],
