@@ -5,12 +5,74 @@
   "cut": 149
  },
  "highly_cited": {
-  "n": 38280,
-  "smallest": 145
+  "n": 38260,
+  "smallest": 99
  },
  "papers": {
-  "n": 163942
+  "n": 163945,
+  "smallest": 246
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "cathodes": {
+   "n": 12857,
+   "smallest": 51,
+   "source": "openalex"
+  },
+  "anodes": {
+   "n": 23001,
+   "smallest": 80,
+   "source": "openalex"
+  },
+  "electrolytes": {
+   "n": 10216,
+   "smallest": 37,
+   "source": "openalex"
+  },
+  "solid": {
+   "n": 10322,
+   "smallest": 42,
+   "source": "openalex"
+  },
+  "sodium": {
+   "n": 10299,
+   "smallest": 40,
+   "source": "openalex"
+  },
+  "sulfur": {
+   "n": 8034,
+   "smallest": 30,
+   "source": "openalex"
+  },
+  "grid": {
+   "n": 1656,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "inside": {
+   "n": 392,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "modelling": {
+   "n": 1179,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "ageing": {
+   "n": 11332,
+   "smallest": 36,
+   "source": "openalex"
+  },
+  "recycling": {
+   "n": 379,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "cells": {
+   "n": 7538,
+   "smallest": 29,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

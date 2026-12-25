@@ -1,100 +1,100 @@
-id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because
-sichuan-university,Sichuan University,Sichuan,with its polymer-engineering state laboratory,Chengdu,China,ea,30.667,104.067,011ashp19,I24185976,university,636,,
-south-china-university-of-technology,South China University of Technology,SCUT,,Guangzhou,China,ea,23.117,113.25,0530pts50,I90610280,university,495,,
-zhejiang-university,Zhejiang University,Zhejiang,,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,386,,
-university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,334,,
-shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,311,,
-beijing-university-of-chemical-technology,Beijing University of Chemical Technology,BUCT,,Beijing,China,ea,39.907,116.397,00df5yc52,I75390827,university,305,,
-tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,246,,
-changchun-institute-of-applied-chemistry,Changchun Institute of Applied Chemistry,Changchun,,Changchun,China,ea,43.88,125.323,00h52n341,I4210092888,institute,237,,
-institute-of-chemistry,"Institute of Chemistry, CAS Beijing",CAS Chemistry,,Beijing,China,ea,39.907,116.397,048y1rc66,I4210155088,institute,221,,
-fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,219,,
-donghua-university,"Donghua University, Shanghai",Donghua,,Shanghai,China,ea,31.222,121.458,035psfh38,I181326427,university,216,,
-tianjin-university,Tianjin University,Tianjin,,Tianjin,China,ea,39.142,117.177,012tb2g32,I162868743,university,208,,
-jilin-university,Jilin University,Jilin,,Changchun,China,ea,43.88,125.323,00js3aw79,I194450716,university,204,,
-university-of-the-basque-country,University of the Basque Country,Basque Country,,Leioa,Spain,eu,43.327,-2.989,000xsnr85,I169108374,university,190,,
-unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,189,,
-xian-jiaotong-university,Xi'an Jiaotong University,Xi'an Jiaotong,,Xi'an,China,ea,34.258,108.929,017zhmm22,I87445476,university,189,,
-ningbo-institute-of-materials-technology,Ningbo Institute of Materials Technology,Ningbo,,Ningbo,China,ea,29.878,121.549,05nqg3g04,I4210165339,institute,177,,
-mit,MIT,MIT,,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,177,,
-northwestern-university,Northwestern University,Northwestern,,Evanston,United States,us,42.041,-87.69,000e0be47,I111979921,university,173,,
-northwestern-polytechnical-university,"Northwestern Polytechnical University, Xi'an",NPU Xi'an,,Xi'an,China,ea,34.258,108.929,01y0j0j86,I17145004,university,172,,
-sun-yat-sen-university,Sun Yat-sen University,Sun Yat-sen,,Guangzhou,China,ea,23.117,113.25,0064kty71,I157773358,university,169,,
-nanjing-forestry-university,Nanjing Forestry University,Nanjing Forestry,,Nanjing,China,ea,32.062,118.778,03m96p165,I167027274,university,166,,
-stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,164,,
-east-china-university-of-science-and-technology,East China University of Science and Technology,ECUST,,Shanghai,China,ea,31.222,121.458,01vyrm377,I143593769,university,161,,
-ghent-university,Ghent University,Ghent,,Ghent,Belgium,eu,51.05,3.717,00cv9y106,I32597200,university,160,,
-harvard-university,Harvard University,Harvard,,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,159,,
-university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,ca,43.706,-79.399,03dbr7087,I185261750,university,151,,
-university-of-strasbourg,University of Strasbourg,Strasbourg,,Strasbourg,France,eu,48.584,7.746,00pg6eq24,I68947357,university,149,,
-soochow-university,"Soochow University, Suzhou",Soochow,,Suzhou,China,ea,31.304,120.595,05t8y2r12,I3923682,university,148,,
-national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,147,,
-carnegie-mellon-university,Carnegie Mellon University,Carnegie Mellon,,Pittsburgh,United States,us,40.441,-79.996,05x2bcf33,I74973139,university,142,,
-polymat,"POLYMAT, San Sebastián",POLYMAT,,Donostia / San Sebastian,Spain,eu,43.313,-1.975,00yz2sm97,I4210098496,institute,139,,
-eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,138,,
-kaust,"KAUST, Thuwal",KAUST,,Jeddah,Saudi Arabia,me,21.49,39.186,01q3tbs38,I71920554,university,136,,
-uc-santa-barbara,UC Santa Barbara,UC Santa Barbara,,Santa Barbara,United States,us,34.421,-119.698,02t274463,I154570441,university,135,,
-aix-marseille-universite,Aix-Marseille Université,Aix-Marseille,,Marseille,France,eu,43.297,5.381,035xkbk20,I21491767,university,135,,
-university-of-haute-alsace,"University of Haute-Alsace, Mulhouse",Mulhouse,with the materials institute IS2M,Mulhouse,France,eu,47.752,7.329,04k8k6n84,I2800745255,university,135,,
-nanyang-technological-university,Nanyang Technological University,NTU,,Singapore,Singapore,sa,1.29,103.85,02e7b5302,I172675005,university,130,,
-cornell-university,Cornell University,Cornell,,Ithaca,United States,us,42.441,-76.497,05bnh6r87,I205783295,university,125,,
-university-of-colorado-boulder,University of Colorado Boulder,Colorado,,Boulder,United States,us,40.015,-105.271,02ttsq026,I188538660,university,122,,
-georgia-tech,Georgia Tech,Georgia Tech,,Atlanta,United States,us,33.749,-84.388,01zkghx44,I130701444,university,121,,
-imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,uk,51.509,-0.126,041kmwe10,I47508984,university,120,,
-university-of-warwick,University of Warwick,Warwick,,Coventry,United Kingdom,uk,52.407,-1.512,01a77tt86,I39555362,university,119,,
-seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,116,,
-monash-university,Monash University,Monash,,Melbourne,Australia,anz,-37.814,144.963,02bfwt286,I56590836,university,113,,
-university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,uk,51.752,-1.256,052gg0110,I40120149,university,112,,
-university-of-minnesota,University of Minnesota,Minnesota,,Minneapolis,United States,us,44.98,-93.264,017zqws13,I130238516,university,108,,
-university-of-tehran,University of Tehran,Tehran,,Tehran,Iran,me,35.694,51.422,05vf56z40,I23946033,university,106,,
-university-of-illinois-urbana-champaign,University of Illinois Urbana-Champaign,Illinois,,Urbana,United States,us,40.111,-88.207,047426m28,I157725225,university,105,,
-university-of-tennessee,"University of Tennessee, Knoxville",Tennessee,,Knoxville,United States,us,35.961,-83.921,020f3ap87,I75027704,university,105,,
-eindhoven-university-of-technology,Eindhoven University of Technology,Eindhoven,,Eindhoven,Netherlands,eu,51.441,5.478,02c2kyt77,I83019370,university,103,,
-islamic-azad-university,Islamic Azad University,Azad,,Tehran,Iran,me,35.694,51.422,01kzn7k21,I110525433,university,99,,
-linkoping-university,Linköping University,Linköping,,Linköping,Sweden,eu,58.411,15.622,05ynxx418,I102134673,university,95,,
-universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,95,,
-imre,"IMRE, Singapore",IMRE,,Singapore,Singapore,sa,1.298,103.776,02sepg748,I4210123095,institute,94,,
-university-of-florida,University of Florida,Florida,,Gainesville,United States,us,29.652,-82.325,02y3ad647,I33213144,university,93,,
-university-of-pennsylvania,University of Pennsylvania,Penn,,Philadelphia,United States,us,39.952,-75.164,00b30xv10,I79576946,university,93,,
-karlsruhe-institute-of-technology,Karlsruhe Institute of Technology,Karlsruhe,,Karlsruhe,Germany,eu,49.009,8.404,04t3en479,I102335020,university,91,,
-ucla,UCLA,UCLA,,Los Angeles,United States,us,34.052,-118.244,046rm7j60,I161318765,university,89,,
-university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,88,,
-university-of-montpellier,University of Montpellier,Montpellier,,Montpellier,France,eu,43.611,3.876,051escj72,I19894307,university,86,,
-university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,uk,52.2,0.117,013meh722,I241749,university,86,,
-university-of-akron,University of Akron,Akron,,Akron,United States,us,41.081,-81.519,02kyckx55,I110152177,university,85,,
-istanbul-technical-university,Istanbul Technical University,ITU,,Istanbul,Turkey,me,41.014,28.95,059636586,I48912391,university,84,,
-colorado-state-university,Colorado State University,Colorado State,,Fort Collins,United States,us,40.585,-105.084,03k1gpj17,I92446798,university,84,,
-institute-of-science-tokyo,Institute of Science Tokyo,Science Tokyo,,Tokyo,Japan,ea,35.69,139.692,05dqf9946,I4400009020,university,83,,
-chinese-university-of-hong-kong,Chinese University of Hong Kong,CUHK,,Hong Kong,Hong Kong,ea,22.278,114.175,00t33hh48,I177725633,university,80,,
-leibniz-institute-of-polymer-research,"Leibniz Institute of Polymer Research, Dresden",IPF Dresden,,Dresden,Germany,eu,51.051,13.738,01tspta37,I4210111834,institute,79,,
-kaist,"KAIST, Daejeon",KAIST,,Daejeon,South Korea,ea,36.349,127.385,05apxxy63,I157485424,university,78,,
-university-of-queensland,University of Queensland,Queensland,"with its bioengineering institute, AIBN",Brisbane,Australia,anz,-27.468,153.028,00rqy9422,I165143802,university,78,,
-hokkaido-university,Hokkaido University,Hokkaido,,Sapporo,Japan,ea,43.067,141.35,02e16g702,I205349734,university,78,,
-amirkabir-university-of-technology,Amirkabir University of Technology,Amirkabir,,Tehran,Iran,me,35.694,51.422,04gzbav43,I158248296,university,77,,
-kth,"KTH, Stockholm",KTH,,Stockholm,Sweden,eu,59.329,18.069,026vcq606,I86987016,university,76,,
-university-of-washington,University of Washington,Washington,,Seattle,United States,us,47.606,-122.332,00cvxb145,I201448701,university,75,,
-university-of-manchester,University of Manchester,Manchester,,Manchester,United Kingdom,uk,53.481,-2.237,027m9bs27,I28407311,university,75,,
-institute-for-color-science,"Institute for Color Science, Tehran",Color Science,,Tehran,Iran,me,35.777,51.479,047yd9004,I4210145678,institute,75,,
-university-of-sheffield,University of Sheffield,Sheffield,,Sheffield,United Kingdom,uk,53.383,-1.466,05krs5044,I91136226,university,75,,
-queensland-university-of-technology,Queensland University of Technology,QUT,,Brisbane,Australia,anz,-27.468,153.028,03pnv4752,I160993911,university,74,,
-university-of-birmingham,University of Birmingham,Birmingham,,Birmingham,United Kingdom,uk,52.481,-1.9,03angcq70,I79619799,university,74,,
-hong-kong-polytechnic-university,Hong Kong Polytechnic University,HK Polytechnic,,Hong Kong,Hong Kong,ea,22.278,114.175,0030zas98,I14243506,university,73,,
-university-of-chicago,University of Chicago,Chicago,,Chicago,United States,us,41.85,-87.65,024mw5h28,I40347166,university,73,,
-oak-ridge-national-laboratory,Oak Ridge National Laboratory,Oak Ridge,,Oak Ridge,United States,us,36.01,-84.27,01qz5mb56,I1289243028,institute,72,,
-university-of-lyon-1,University of Lyon 1,Lyon 1,,Villeurbanne,France,eu,45.766,4.88,029brtt94,I100532134,university,70,,
-mpi-for-polymer-research,"MPI for Polymer Research, Mainz",MPI Mainz,,Mainz,Germany,eu,49.984,8.279,00sb7hc59,I4210095245,institute,70,,
-university-of-toulouse,University of Toulouse,Toulouse,,Toulouse,France,eu,43.604,1.444,01ahyrz84,I4405258862,university,70,,
-yonsei-university,Yonsei University,Yonsei,,Seoul,South Korea,ea,37.566,126.978,01wjejq96,I193775966,university,69,,
-rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,67,,
-national-taiwan-university,National Taiwan University,NTU Taiwan,,Taipei,Taiwan,ea,25.053,121.526,05bqach95,I16733864,university,66,,
-university-of-bordeaux,University of Bordeaux,Bordeaux,,Bordeaux,France,eu,44.841,-0.58,057qpr032,I15057530,university,65,,
-university-of-groningen,University of Groningen,Groningen,,Groningen,Netherlands,eu,53.219,6.567,012p63287,I169381384,university,65,,
-umass-amherst,UMass Amherst,UMass Amherst,,Amherst Center,United States,us,42.375,-72.519,0072zz521,I24603500,university,,,one of the first and largest polymer departments
-virginia-tech,Virginia Tech,Virginia Tech,,Blacksburg,United States,us,37.23,-80.414,02smfhw86,I859038795,university,,,"a large polymer school: membranes, adhesives, printing"
-case-western-reserve-university,Case Western Reserve University,Case Western,,Cleveland,United States,us,41.499,-81.695,051fd9666,I58956616,university,,,the first accredited polymer engineering degree in the US
-kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,63,,living radical polymerization
-university-of-bayreuth,University of Bayreuth,Bayreuth,,Bayreuth,Germany,eu,49.948,11.579,0234wmv40,I54009628,university,,,a whole research centre on polymers and colloids
-unc-chapel-hill,UNC Chapel Hill,UNC,,Chapel Hill,United States,us,35.913,-79.056,0130frc33,I114027177,university,,,"block copolymers, brushes and particles made in moulds"
-university-of-texas-at-austin,University of Texas at Austin,UT Austin,,Austin,United States,us,30.267,-97.743,00hj54h04,I86519309,university,63,,membranes and gels
-espci-paris,ESPCI Paris,ESPCI,,Paris,France,eu,48.853,2.349,03zx86w41,I98910050,university,,,"vitrimers, tough gels and the school of Pierre-Gilles de Gennes"
-university-of-southern-mississippi,University of Southern Mississippi,Southern Miss,,Hattiesburg,United States,us,31.327,-89.29,0270vfa57,I44854399,university,,,a small university with a large polymer school
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_synthesis,n_physics,n_blocks,n_gels,n_strength,n_conducting,n_bio,n_membranes,n_recycling
+sichuan-university,Sichuan University,Sichuan,with its polymer-engineering state laboratory,Chengdu,China,ea,30.667,104.067,011ashp19,I24185976,university,636,3325,,160,436,188,464,711,82,359,6,383
+south-china-university-of-technology,South China University of Technology,SCUT,,Guangzhou,China,ea,23.117,113.25,0530pts50,I90610280,university,495,2152,,106,241,153,353,414,105,185,5,192
+zhejiang-university,Zhejiang University,Zhejiang,,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,386,1900,,175,202,142,277,271,72,200,7,144
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,334,1617,,175,185,121,217,212,46,143,3,128
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,311,1395,,111,135,121,282,169,49,227,2,65
+beijing-university-of-chemical-technology,Beijing University of Chemical Technology,BUCT,,Beijing,China,ea,39.907,116.397,00df5yc52,I75390827,university,305,1983,,164,322,148,248,453,41,102,6,174
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,246,1177,,87,83,96,184,123,57,145,0,148
+changchun-institute-of-applied-chemistry,Changchun Institute of Applied Chemistry,Changchun,,Changchun,China,ea,43.88,125.323,00h52n341,I4210092888,institute,237,1559,,179,250,153,137,237,28,132,5,221
+institute-of-chemistry,"Institute of Chemistry, CAS Beijing",CAS Chemistry,,Beijing,China,ea,39.907,116.397,048y1rc66,I4210155088,institute,221,1514,,151,239,154,116,176,44,91,2,88
+fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,219,1135,,130,103,205,131,100,46,119,1,74
+donghua-university,"Donghua University, Shanghai",Donghua,,Shanghai,China,ea,31.222,121.458,035psfh38,I181326427,university,216,1261,,60,189,59,129,225,63,134,1,128
+tianjin-university,Tianjin University,Tianjin,,Tianjin,China,ea,39.142,117.177,012tb2g32,I162868743,university,208,1059,,120,95,96,155,97,41,120,1,80
+jilin-university,Jilin University,Jilin,,Changchun,China,ea,43.88,125.323,00js3aw79,I194450716,university,204,950,,99,105,62,121,140,41,116,2,76
+university-of-the-basque-country,University of the Basque Country,Basque Country,,Leioa,Spain,eu,43.327,-2.989,000xsnr85,I169108374,university,190,1090,,132,214,74,109,136,65,101,9,200
+unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,188,508,,151,30,77,30,61,31,52,3,18
+xian-jiaotong-university,Xi'an Jiaotong University,Xi'an Jiaotong,,Xi'an,China,ea,34.258,108.929,017zhmm22,I87445476,university,189,740,,45,80,32,180,121,52,114,0,42
+ningbo-institute-of-materials-technology,Ningbo Institute of Materials Technology,Ningbo,,Ningbo,China,ea,29.878,121.549,05nqg3g04,I4210165339,institute,177,751,,41,182,35,63,122,14,33,2,91
+mit,MIT,MIT,,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,177,543,,26,34,67,71,39,33,88,2,33
+northwestern-university,Northwestern University,Northwestern,,Evanston,United States,us,42.041,-87.69,000e0be47,I111979921,university,174,421,,33,43,48,56,29,31,21,3,28
+northwestern-polytechnical-university,"Northwestern Polytechnical University, Xi'an",NPU Xi'an,,Xi'an,China,ea,34.258,108.929,01y0j0j86,I17145004,university,172,726,,57,81,50,89,166,48,60,3,40
+sun-yat-sen-university,Sun Yat-sen University,Sun Yat-sen,,Guangzhou,China,ea,23.117,113.25,0064kty71,I157773358,university,169,704,,73,52,47,111,79,33,92,2,40
+nanjing-forestry-university,Nanjing Forestry University,Nanjing Forestry,,Nanjing,China,ea,32.062,118.778,03m96p165,I167027274,university,166,703,,40,79,24,144,121,39,51,2,88
+stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,164,433,,30,36,29,68,25,51,60,0,31
+east-china-university-of-science-and-technology,East China University of Science and Technology,ECUST,,Shanghai,China,ea,31.222,121.458,01vyrm377,I143593769,university,161,1393,,151,228,143,96,278,39,107,0,128
+ghent-university,Ghent University,Ghent,,Ghent,Belgium,eu,51.05,3.717,00cv9y106,I32597200,university,160,673,,108,61,50,90,55,9,81,0,74
+harvard-university,Harvard University,Harvard,,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,159,488,,26,18,30,122,37,15,176,0,
+university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,ca,43.706,-79.399,03dbr7087,I185261750,university,151,543,,20,65,34,49,92,38,50,1,53
+university-of-strasbourg,University of Strasbourg,Strasbourg,,Strasbourg,France,eu,48.584,7.746,00pg6eq24,I68947357,university,150,619,,109,47,23,44,106,19,49,0,69
+soochow-university,"Soochow University, Suzhou",Soochow,,Suzhou,China,ea,31.304,120.595,05t8y2r12,I3923682,university,148,894,,245,84,79,79,73,29,65,0,57
+national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,147,502,,26,22,21,105,60,57,112,1,102
+carnegie-mellon-university,Carnegie Mellon University,Carnegie Mellon,,Pittsburgh,United States,us,40.441,-79.996,05x2bcf33,I74973139,university,142,401,,229,36,44,26,20,14,20,0,
+polymat,"POLYMAT, San Sebastián",POLYMAT,,Donostia / San Sebastian,Spain,eu,43.313,-1.975,00yz2sm97,I4210098496,institute,139,697,,95,166,52,52,83,40,42,8,136
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,138,497,,99,60,47,60,36,13,56,1,67
+kaust,"KAUST, Thuwal",KAUST,,Jeddah,Saudi Arabia,me,21.49,39.186,01q3tbs38,I71920554,university,136,402,,86,40,58,,,52,,0,23
+uc-santa-barbara,UC Santa Barbara,UC Santa Barbara,,Santa Barbara,United States,us,34.421,-119.698,02t274463,I154570441,university,135,419,,63,29,70,45,18,29,38,1,26
+aix-marseille-universite,Aix-Marseille Université,Aix-Marseille,,Marseille,France,eu,43.297,5.381,035xkbk20,I21491767,university,136,388,,102,,19,,76,10,21,0,20
+university-of-haute-alsace,"University of Haute-Alsace, Mulhouse",Mulhouse,with the materials institute IS2M,Mulhouse,France,eu,47.752,7.329,04k8k6n84,I2800745255,university,136,614,,129,41,27,18,142,11,23,0,20
+nanyang-technological-university,Nanyang Technological University,NTU,,Singapore,Singapore,sa,1.29,103.85,02e7b5302,I172675005,university,130,506,,37,29,33,66,52,45,68,1,38
+cornell-university,Cornell University,Cornell,,Ithaca,United States,us,42.441,-76.497,05bnh6r87,I205783295,university,125,454,,47,43,53,37,38,23,31,1,46
+university-of-colorado-boulder,University of Colorado Boulder,Colorado,,Boulder,United States,us,40.015,-105.271,02ttsq026,I188538660,university,122,363,,37,35,,59,34,9,39,0,20
+georgia-tech,Georgia Tech,Georgia Tech,,Atlanta,United States,us,33.749,-84.388,01zkghx44,I130701444,university,121,491,,39,38,36,46,36,66,42,0,33
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,uk,51.509,-0.126,041kmwe10,I47508984,university,120,426,,20,31,32,37,47,60,53,0,25
+university-of-warwick,University of Warwick,Warwick,,Coventry,United Kingdom,uk,52.407,-1.512,01a77tt86,I39555362,university,118,511,,148,45,89,30,38,,42,0,44
+seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,116,666,,30,62,54,83,95,51,66,0,60
+monash-university,Monash University,Monash,,Melbourne,Australia,anz,-37.814,144.963,02bfwt286,I56590836,university,112,502,,146,40,76,46,24,14,68,0,31
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,uk,51.752,-1.256,052gg0110,I40120149,university,112,306,,30,21,22,,,31,,0,45
+university-of-minnesota,University of Minnesota,Minnesota,,Minneapolis,United States,us,44.98,-93.264,017zqws13,I130238516,university,108,480,,55,47,95,,53,9,20,2,101
+university-of-tehran,University of Tehran,Tehran,,Tehran,Iran,me,35.694,51.422,05vf56z40,I23946033,university,106,538,,23,87,16,57,123,35,91,4,65
+university-of-illinois-urbana-champaign,University of Illinois Urbana-Champaign,Illinois,,Urbana,United States,us,40.111,-88.207,047426m28,I157725225,university,105,382,,33,46,27,53,25,13,24,1,18
+university-of-tennessee,"University of Tennessee, Knoxville",Tennessee,,Knoxville,United States,us,35.961,-83.921,020f3ap87,I75027704,university,105,368,,30,48,49,37,86,28,,3,48
+eindhoven-university-of-technology,Eindhoven University of Technology,Eindhoven,,Eindhoven,Netherlands,eu,51.441,5.478,02c2kyt77,I83019370,university,103,464,,29,56,56,39,49,9,33,0,39
+islamic-azad-university,Islamic Azad University,Azad,,Tehran,Iran,me,35.694,51.422,01kzn7k21,I110525433,university,99,966,,49,123,,120,317,64,177,5,107
+linkoping-university,Linköping University,Linköping,,Linköping,Sweden,eu,58.411,15.622,05ynxx418,I102134673,university,95,314,,18,27,,,,125,,2,29
+universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,95,478,,67,63,45,22,56,27,40,1,72
+imre,"IMRE, Singapore",IMRE,,Singapore,Singapore,sa,1.298,103.776,02sepg748,I4210123095,institute,94,276,,,21,,66,36,29,67,0,69
+university-of-florida,University of Florida,Florida,,Gainesville,United States,us,29.652,-82.325,02y3ad647,I33213144,university,93,256,,49,34,41,30,,,24,0,26
+university-of-pennsylvania,University of Pennsylvania,Penn,,Philadelphia,United States,us,39.952,-75.164,00b30xv10,I79576946,university,93,346,,33,20,45,47,54,,43,2,
+karlsruhe-institute-of-technology,Karlsruhe Institute of Technology,Karlsruhe,,Karlsruhe,Germany,eu,49.009,8.404,04t3en479,I102335020,university,91,522,,94,32,40,32,33,12,22,1,26
+ucla,UCLA,UCLA,,Los Angeles,United States,us,34.052,-118.244,046rm7j60,I161318765,university,89,318,,39,,21,56,18,29,76,0,19
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,88,718,,66,78,54,104,64,38,68,0,82
+university-of-montpellier,University of Montpellier,Montpellier,,Montpellier,France,eu,43.611,3.876,051escj72,I19894307,university,86,595,,116,68,66,59,60,11,61,2,92
+university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,uk,52.2,0.117,013meh722,I241749,university,87,275,,,17,,32,26,63,31,1,
+university-of-akron,University of Akron,Akron,,Akron,United States,us,41.081,-81.519,02kyckx55,I110152177,university,85,513,,40,66,61,40,66,9,35,1,44
+istanbul-technical-university,Istanbul Technical University,ITU,,Istanbul,Turkey,me,41.014,28.95,059636586,I48912391,university,84,667,,145,58,40,83,76,60,51,0,60
+colorado-state-university,Colorado State University,Colorado State,,Fort Collins,United States,us,40.585,-105.084,03k1gpj17,I92446798,university,84,241,,45,24,30,,19,,,0,73
+institute-of-science-tokyo,Institute of Science Tokyo,Science Tokyo,,Tokyo,Japan,ea,35.69,139.692,05dqf9946,I4400009020,university,83,873,,82,82,105,56,58,34,39,0,89
+chinese-university-of-hong-kong,Chinese University of Hong Kong,CUHK,,Hong Kong,Hong Kong,ea,22.278,114.175,00t33hh48,I177725633,university,80,285,,23,20,,59,18,10,44,0,
+leibniz-institute-of-polymer-research,"Leibniz Institute of Polymer Research, Dresden",IPF Dresden,,Dresden,Germany,eu,51.051,13.738,01tspta37,I4210111834,institute,79,695,,33,84,48,57,106,26,70,5,54
+kaist,"KAIST, Daejeon",KAIST,,Daejeon,South Korea,ea,36.349,127.385,05apxxy63,I157485424,university,78,395,,26,25,60,26,24,20,21,1,48
+university-of-queensland,University of Queensland,Queensland,"with its bioengineering institute, AIBN",Brisbane,Australia,anz,-27.468,153.028,00rqy9422,I165143802,university,78,359,,57,27,32,20,,,51,1,70
+hokkaido-university,Hokkaido University,Hokkaido,,Sapporo,Japan,ea,43.067,141.35,02e16g702,I205349734,university,78,508,,47,38,99,53,44,11,19,0,46
+amirkabir-university-of-technology,Amirkabir University of Technology,Amirkabir,,Tehran,Iran,me,35.694,51.422,04gzbav43,I158248296,university,77,732,,26,138,45,97,198,46,122,5,90
+kth,"KTH, Stockholm",KTH,,Stockholm,Sweden,eu,59.329,18.069,026vcq606,I86987016,university,76,466,,40,64,34,39,41,52,39,0,112
+university-of-washington,University of Washington,Washington,,Seattle,United States,us,47.606,-122.332,00cvxb145,I201448701,university,75,250,,25,17,,29,,21,35,0,15
+university-of-manchester,University of Manchester,Manchester,,Manchester,United Kingdom,uk,53.481,-2.237,027m9bs27,I28407311,university,75,389,,37,46,24,41,73,21,44,4,65
+institute-for-color-science,"Institute for Color Science, Tehran",Color Science,,Tehran,Iran,me,35.777,51.479,047yd9004,I4210145678,institute,75,241,,,58,,,50,13,,1,
+university-of-sheffield,University of Sheffield,Sheffield,,Sheffield,United Kingdom,uk,53.383,-1.466,05krs5044,I91136226,university,75,355,,56,28,95,,34,9,35,0,28
+queensland-university-of-technology,Queensland University of Technology,QUT,,Brisbane,Australia,anz,-27.468,153.028,03pnv4752,I160993911,university,73,343,,59,,,34,21,16,25,0,15
+university-of-birmingham,University of Birmingham,Birmingham,,Birmingham,United Kingdom,uk,52.481,-1.9,03angcq70,I79619799,university,74,287,,40,25,38,30,26,,43,0,61
+hong-kong-polytechnic-university,Hong Kong Polytechnic University,HK Polytechnic,,Hong Kong,Hong Kong,ea,22.278,114.175,0030zas98,I14243506,university,73,213,,,,,28,29,14,39,0,23
+university-of-chicago,University of Chicago,Chicago,,Chicago,United States,us,41.85,-87.65,024mw5h28,I40347166,university,73,354,,25,18,100,,33,13,,2,22
+oak-ridge-national-laboratory,Oak Ridge National Laboratory,Oak Ridge,,Oak Ridge,United States,us,36.01,-84.27,01qz5mb56,I1289243028,institute,72,363,,20,50,56,38,59,32,,4,32
+university-of-lyon-1,University of Lyon 1,Lyon 1,,Villeurbanne,France,eu,45.766,4.88,029brtt94,I100532134,university,70,632,,84,109,69,35,105,11,,5,69
+mpi-for-polymer-research,"MPI for Polymer Research, Mainz",MPI Mainz,,Mainz,Germany,eu,49.984,8.279,00sb7hc59,I4210095245,institute,70,359,,49,28,58,18,,20,35,1,25
+university-of-toulouse,University of Toulouse,Toulouse,,Toulouse,France,eu,43.604,1.444,01ahyrz84,I4405258862,university,70,520,,99,55,37,36,30,14,44,0,43
+yonsei-university,Yonsei University,Yonsei,,Seoul,South Korea,ea,37.566,126.978,01wjejq96,I193775966,university,69,469,,26,41,22,41,45,64,62,0,51
+rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,67,552,,64,36,29,38,40,18,65,0,81
+national-taiwan-university,National Taiwan University,NTU Taiwan,,Taipei,Taiwan,ea,25.053,121.526,05bqach95,I16733864,university,66,506,,41,42,35,80,30,49,88,2,40
+university-of-bordeaux,University of Bordeaux,Bordeaux,,Bordeaux,France,eu,44.841,-0.58,057qpr032,I15057530,university,65,453,,74,30,83,27,,42,26,1,54
+university-of-groningen,University of Groningen,Groningen,,Groningen,Netherlands,eu,53.219,6.567,012p63287,I169381384,university,65,370,,51,42,41,55,40,15,39,0,61
+umass-amherst,UMass Amherst,UMass Amherst,,Amherst Center,United States,us,42.375,-72.519,0072zz521,I24603500,university,50,349,one of the first and largest polymer departments,28,29,69,28,29,,25,0,19
+virginia-tech,Virginia Tech,Virginia Tech,,Blacksburg,United States,us,37.23,-80.414,02smfhw86,I859038795,university,47,323,"a large polymer school: membranes, adhesives, printing",43,59,40,30,38,,24,0,47
+case-western-reserve-university,Case Western Reserve University,Case Western,,Cleveland,United States,us,41.499,-81.695,051fd9666,I58956616,university,50,258,the first accredited polymer engineering degree in the US,26,26,19,25,33,,26,0,
+kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,63,666,living radical polymerization,91,69,79,61,31,13,28,0,32
+university-of-bayreuth,University of Bayreuth,Bayreuth,,Bayreuth,Germany,eu,49.948,11.579,0234wmv40,I54009628,university,48,405,a whole research centre on polymers and colloids,41,66,37,,58,17,42,0,59
+unc-chapel-hill,UNC Chapel Hill,UNC,,Chapel Hill,United States,us,35.913,-79.056,0130frc33,I114027177,university,55,250,"block copolymers, brushes and particles made in moulds",34,20,27,30,21,,39,0,
+university-of-texas-at-austin,University of Texas at Austin,UT Austin,,Austin,United States,us,30.267,-97.743,00hj54h04,I86519309,university,63,291,membranes and gels,22,,32,39,25,10,42,2,
+espci-paris,ESPCI Paris,ESPCI,,Paris,France,eu,48.853,2.349,03zx86w41,I98910050,university,56,206,"vitrimers, tough gels and the school of Pierre-Gilles de Gennes",,26,30,59,29,,,0,
+university-of-southern-mississippi,University of Southern Mississippi,Southern Miss,,Hattiesburg,United States,us,31.327,-89.29,0270vfa57,I44854399,university,,165,a small university with a large polymer school,22,35,22,,,16,,0,

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Claude rates the world's developmental biologists</title>
 <meta name="description" content="Claude's impressions of the developmental biologists at 100 places worldwide on twelve aspects of the field, set beside their papers, with an interactive model and a timeline of discoveries. Built with Claude as a test.">
-<script src="../../assets/nav.js?v=0f3ef0fa"></script>
+<script src="../../assets/nav.js?v=8cfb6402"></script>
 <link rel="stylesheet" href="../students.css?v=b649e83a">
 <link rel="stylesheet" href="../../assets/site.css?v=ee286ba3">
 <link rel="stylesheet" href="../field.css?v=92a25f98">
@@ -32,10 +32,10 @@
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../../assets/paint.js?v=0f3ef0fa"></script>
-<link rel="stylesheet" href="../../assets/brand.css?v=0f3ef0fa">
-<script src="../../assets/motion.js?v=0f3ef0fa" defer></script>
-<script src="../../assets/savechart.js?v=0f3ef0fa" defer></script>
+<script src="../../assets/paint.js?v=8cfb6402"></script>
+<link rel="stylesheet" href="../../assets/brand.css?v=8cfb6402">
+<script src="../../assets/motion.js?v=8cfb6402" defer></script>
+<script src="../../assets/savechart.js?v=8cfb6402" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How Claude rates the world's developmental biologists","description":"Claude's impressions of the developmental biologists at 100 places worldwide on twelve aspects of the field, set beside their papers, with an interactive model and a timeline of discoveries. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/students/developmental-biology/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://www.anthropic.com","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.5281/zenodo.6347574","https://pubmed.ncbi.nlm.nih.gov","https://doi.org/10.21105/joss.00861"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,424 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/students/developmental-biology","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
@@ -125,7 +125,7 @@
     <h2>How this was made</h2>
     <div class="method">
       <p><b>Which places.</b> Universities, hospitals and institutes with the most highly cited papers in the field, 2016–2025: at most 20 in any one country, 90 in all (each has 21 or more). We added 10 by hand, because a discovery was made there or they lead a niche; each profile says why. Funders and umbrella bodies such as the CNRS are left out, and so are companies. The first six fields on this site allowed 34 places in the United States and eight elsewhere, so compare their lists with care. A hospital is rated together with its university unless it is well known by its own name. The counts follow OpenAlex, which files many university hospitals on their own, so papers that name only the hospital can be missing.</p>
-      <p><b>The papers.</b> 48,455 articles and reviews on developmental biology, pluripotent stem cells, zebrafish, and the Hedgehog and Wnt signals in any journal, by OpenAlex topic; 3,249 of them are among the most cited tenth for their year and subject (<a href="https://openalex.org">OpenAlex</a>). A paper counts for every place among its authors. Work on flies, plants or frogs that OpenAlex files under genetics or cell biology is counted only in part. We asked OpenAlex for the 200 institutions with the most papers on each question, so smaller counts show as “under” the last one listed. Counted in December 2026. <b>Papers on single aspects are not counted yet</b>: OpenAlex allows a limited number of free questions a day. They will follow.</p>
+      <p><b>The papers.</b> 48,477 articles and reviews on developmental biology, pluripotent stem cells, zebrafish, and the Hedgehog and Wnt signals in any journal, by OpenAlex topic; 3,252 of them are among the most cited tenth for their year and subject (<a href="https://openalex.org">OpenAlex</a>). A paper counts for every place among its authors. Work on flies, plants or frogs that OpenAlex files under genetics or cell biology is counted only in part. We asked OpenAlex for the 200 institutions with the most papers on each question, so smaller counts show as “under” the last one listed. Counted in December 2026.</p>
       <p><b>The discoveries.</b> Our choice, and one of many possible. The places are the authors' addresses in OpenAlex; where it has none, we looked them up.According to PubMed, the Bicoid gradient was measured at Princeton (<a href="https://doi.org/10.1016/j.cell.2007.05.026">DOI</a>), the four genes that turn a skin cell back into a stem cell came from Kyoto University (<a href="https://doi.org/10.1016/j.cell.2006.07.024">DOI</a>), the first cerebral organoids were grown at the Institute of Molecular Biotechnology in Vienna (<a href="https://doi.org/10.1038/nature12517">DOI</a>).</p>
       <p><b>The ratings.</b> Four separate runs of Claude Opus 5.6 rated all 100 places, each in a different shuffled order, told not to search the web or look at each other's answers. The brief asked for impressions of everyone at a place who works on developmental biology: how one cell becomes an animal or a plant, from PhD students to group leaders, as one group. <a href="https://github.com/sthsci/cooked-whatif/blob/main/students/developmental-biology/data/rater_prompt.md">Read the brief</a>.</p>
       <p><b>Agreement is not accuracy.</b> <span data-s="within5" data-f="pct"></span> of single scores fall within five points of the average of the four runs. That shows Claude is consistent. Four runs of one model share the same blind spots.</p>
@@ -137,7 +137,7 @@
     The idea of asking Claude comes from Bryan Owens' chart <a href="https://x.com/BryanOwens/status/2135161078950584365">“How Claude Opus 5.6 rates CS majors”</a> (@BryanOwens) and Sian Gooding's <a href="https://x.com/SianGooding/status/2135734637859098862">UK version</a> (@SianGooding). This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Data: OpenAlex and ROR (CC0).
   </footer>
 </div>
-<script src="data.js?v=128a7042"></script>
+<script src="data.js?v=47d6aef7"></script>
 <script src="../common.js?v=b0ddc9ce"></script>
 <script src="../models/lab.js?v=14be9217"></script>
 <script src="../models/developmental-biology.js?v=8203c6ac"></script>

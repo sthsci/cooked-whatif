@@ -5,12 +5,64 @@
   "cut": 1006
  },
  "highly_cited": {
-  "n": 15319,
-  "smallest": 889
+  "n": 15337,
+  "smallest": 871
  },
  "papers": {
-  "n": 113828
+  "n": 113834,
+  "smallest": 1692
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "higgs": {
+   "n": 6239,
+   "smallest": 594,
+   "source": "openalex"
+  },
+  "flavour": {
+   "n": 4732,
+   "smallest": 299,
+   "source": "openalex"
+  },
+  "qcd": {
+   "n": 6898,
+   "smallest": 315,
+   "source": "openalex"
+  },
+  "neutrinos": {
+   "n": 3093,
+   "smallest": 56,
+   "source": "openalex"
+  },
+  "dark": {
+   "n": 3852,
+   "smallest": 70,
+   "source": "openalex"
+  },
+  "precision": {
+   "n": 1169,
+   "smallest": 29,
+   "source": "openalex"
+  },
+  "sky": {
+   "n": 3813,
+   "smallest": 94,
+   "source": "openalex"
+  },
+  "detectors": {
+   "n": 3738,
+   "smallest": 56,
+   "source": "openalex"
+  },
+  "data": {
+   "n": 662,
+   "smallest": 16,
+   "source": "openalex"
+  },
+  "accelerators": {
+   "n": 1232,
+   "smallest": 12,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

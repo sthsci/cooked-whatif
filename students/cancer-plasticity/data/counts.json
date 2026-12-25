@@ -5,12 +5,74 @@
   "cut": 59
  },
  "highly_cited": {
-  "n": 13190,
-  "smallest": 59
+  "n": 13194,
+  "smallest": 46
  },
  "papers": {
-  "n": 73418
+  "n": 73418,
+  "smallest": 118
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "emt": {
+   "n": 13485,
+   "smallest": 58,
+   "source": "openalex"
+  },
+  "stemness": {
+   "n": 6521,
+   "smallest": 33,
+   "source": "openalex"
+  },
+  "persisters": {
+   "n": 2282,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "lineage": {
+   "n": 821,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "chromatin": {
+   "n": 1255,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "metastasis": {
+   "n": 6273,
+   "smallest": 30,
+   "source": "openalex"
+  },
+  "surroundings": {
+   "n": 5072,
+   "smallest": 26,
+   "source": "openalex"
+  },
+  "skinbrain": {
+   "n": 1553,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "singlecell": {
+   "n": 1497,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "models": {
+   "n": 31,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "immune": {
+   "n": 1742,
+   "smallest": 9,
+   "source": "openalex"
+  },
+  "treatment": {
+   "n": 1555,
+   "smallest": 9,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

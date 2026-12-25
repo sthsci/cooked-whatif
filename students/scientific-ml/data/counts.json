@@ -5,12 +5,64 @@
   "cut": 51
  },
  "highly_cited": {
-  "n": 12571,
-  "smallest": 45
+  "n": 12578,
+  "smallest": 30
  },
  "papers": {
-  "n": 53368
+  "n": 53358,
+  "smallest": 60
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "proteins": {
+   "n": 261,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "genomes": {
+   "n": 354,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "molecules": {
+   "n": 737,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "materials": {
+   "n": 806,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "physics": {
+   "n": 102,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "climate": {
+   "n": 314,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "solvers": {
+   "n": 319,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "inference": {
+   "n": 333,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "labs": {
+   "n": 252,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "open": {
+   "n": 211,
+   "smallest": 2,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

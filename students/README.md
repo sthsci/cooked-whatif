@@ -111,12 +111,17 @@ Seventeen fields, each with its own list of places, twelve aspects of its own an
 | [T cell biology](https://sthsci.github.io/cooked-whatif/students/t-cells/) | 96 (18) | 78,374 | 17,157 | any journal, by keyword | Kinetic proofreading: telling friend from foe by waiting |
 | [B cell biology](https://sthsci.github.io/cooked-whatif/students/b-cells/) | 95 (17) | 26,742 | 5,236 | any journal, by keyword | A germinal centre |
 | [NK cell biology](https://sthsci.github.io/cooked-whatif/students/nk-cells/) | 92 (18) | 12,531 | 2,233 | any journal, by keyword | Kill or spare: nine cells to judge |
-| [Particle physics](https://sthsci.github.io/cooked-whatif/students/particle-physics/) | 100 (25) | 113,828 | 15,319 | eight topics | Find the bump: a particle, or only chance |
-| [Polymer science](https://sthsci.github.io/cooked-whatif/students/polymers/) | 99 (20) | 187,982 | 19,158 | fifteen topics | Gelation: when soup becomes jelly |
-| [Optoelectronic nanomaterials](https://sthsci.github.io/cooked-whatif/students/optoelectronics/) | 100 (21) | 215,629 | 37,121 | eight topics | Quantum dots: a colour chosen by size |
-| [Nanocatalysis](https://sthsci.github.io/cooked-whatif/students/nanocatalysis/) | 93 (19) | 335,250 | 48,844 | nine topics | CO and oxygen on platinum: the best mixture sits next to a cliff |
-| [Batteries](https://sthsci.github.io/cooked-whatif/students/batteries/) | 95 (19) | 163,942 | 38,280 | three topics | Lithium needles: what happens when you charge too fast |
-| [Machine learning for science](https://sthsci.github.io/cooked-whatif/students/scientific-ml/) | 100 (19) | 53,368 | 12,571 | eleven sciences, by keyword | A physics-informed network: teach it the law of a swing |
+| [Particle physics](https://sthsci.github.io/cooked-whatif/students/particle-physics/) | 100 (25) | 113,834 | 15,337 | eight topics | Find the bump: a particle, or only chance |
+| [Polymer science](https://sthsci.github.io/cooked-whatif/students/polymers/) | 99 (20) | 187,979 | 19,166 | fifteen topics | Gelation: when soup becomes jelly |
+| [Optoelectronic nanomaterials](https://sthsci.github.io/cooked-whatif/students/optoelectronics/) | 100 (21) | 215,631 | 37,153 | eight topics | Quantum dots: a colour chosen by size |
+| [Nanocatalysis](https://sthsci.github.io/cooked-whatif/students/nanocatalysis/) | 93 (19) | 335,259 | 48,851 | nine topics | CO and oxygen on platinum: the best mixture sits next to a cliff |
+| [Batteries](https://sthsci.github.io/cooked-whatif/students/batteries/) | 95 (19) | 163,945 | 38,260 | three topics | Lithium needles: what happens when you charge too fast |
+| [Nanomedicine](https://sthsci.github.io/cooked-whatif/students/nanomedicine/) | 92 (25) | 156,967 | 20,627 | five topics | Where an injected dose goes, and how little of it arrives |
+| [Cell cycle](https://sthsci.github.io/cooked-whatif/students/cell-cycle/) | 99 (18) | 44,624 | 5,560 | any journal, by keyword | The spindle checkpoint: what waiting buys, and what it misses |
+| [Developmental biology](https://sthsci.github.io/cooked-whatif/students/developmental-biology/) | 100 (18) | 48,477 | 3,252 | five topics | The French flag: one gradient, three stripes, and whether they stay put |
+| [Cancer cell plasticity](https://sthsci.github.io/cooked-whatif/students/cancer-plasticity/) | 96 (19) | 73,418 | 13,194 | any journal, by keyword | Drug-tolerant persisters: the cells that sit it out |
+| [Machine learning for science](https://sthsci.github.io/cooked-whatif/students/scientific-ml/) | 100 (19) | 53,358 | 12,578 | eleven sciences, by keyword | A physics-informed network: teach it the law of a swing |
+| [AI & machine learning](https://sthsci.github.io/cooked-whatif/students/ai-research/) | 99 (19) | 142,918 | 15,989 | sixteen topics | Double descent: the bigger model that was supposed to be worse |
 <!-- /fields -->
 
 **Places.** Ranked by highly cited papers in the field (OpenAlex), at most 34 from the United States and eight from any other country, until there were 90. Then a few were added by hand; `places.csv` says why. A hospital or an institute is rated together with its university unless it is well known by its own name; the counts follow OpenAlex, which files many hospitals on their own. Funders, umbrella bodies, networks and companies are left out. `data/fields_considered.csv` lists every institution we saw above the cut and what was decided about it. Where places tied at the cut, the order of their OpenAlex ids decided, which is arbitrary: eight places with as many papers as the last one taken were left out that way. For T cells the cut (97) is below the 200th institution on OpenAlex's list (105); places with 97 to 104 papers were visible only in the 25 countries we asked for separately, which do not include the UK, France, the Netherlands or Australia. In theoretical physics six of the fifteen journals, on particles, gravity and cosmology, publish about three quarters of the papers; Physical Review Letters and the large condensed-matter journals are not among them, so places strong in quantum matter or quantum information can be missing.
@@ -134,12 +139,17 @@ Seventeen fields, each with its own list of places, twelve aspects of its own an
 | T cell biology | 0.92, 0.83 | 75% | 0.98 | 0.34 | 0.44 | 0.48 | 70% |
 | B cell biology | 0.89, 0.75 | 67% | 0.96 | 0.39 | 0.57 | 0.54 | 73% |
 | NK cell biology | 0.91, 0.89 | 72% | 0.99 | 0.33 | 0.56 | 0.47 | 71% |
-| Particle physics | 0.92, 0.82 | 71% | 0.96 | 0.11 | to come | to come | 64% |
-| Polymer science | 0.88, 0.81 | 69% | 0.92 | -0.02 | to come | to come | 72% |
-| Optoelectronic nanomaterials | 0.90, 0.83 | 64% | 0.90 | 0.00 | to come | to come | 70% |
-| Nanocatalysis | 0.86, 0.79 | 67% | 0.96 | -0.17 | to come | to come | 73% |
-| Batteries | 0.87, 0.80 | 63% | 0.90 | 0.17 | to come | to come | 71% |
-| Machine learning for science | 0.91, 0.83 | 70% | 0.98 | 0.42 | to come | to come | 69% |
+| Particle physics | 0.92, 0.82 | 71% | 0.96 | 0.11 | 0.56 | 0.48 | 64% |
+| Polymer science | 0.88, 0.81 | 69% | 0.92 | -0.02 | 0.34 | 0.47 | 72% |
+| Optoelectronic nanomaterials | 0.90, 0.83 | 64% | 0.90 | 0.00 | 0.36 | 0.48 | 70% |
+| Nanocatalysis | 0.86, 0.79 | 67% | 0.96 | -0.15 | 0.32 | 0.52 | 73% |
+| Batteries | 0.87, 0.80 | 63% | 0.90 | 0.17 | 0.45 | 0.52 | 71% |
+| Nanomedicine | 0.93, 0.87 | 76% | 0.94 | -0.03 | 0.25 | 0.49 | 75% |
+| Cell cycle | 0.90, 0.82 | 71% | 0.99 | 0.22 | 0.49 | 0.46 | 73% |
+| Developmental biology | 0.90, 0.85 | 67% | 0.98 | 0.41 | 0.44 | 0.35 | 72% |
+| Cancer cell plasticity | 0.91, 0.86 | 76% | 0.98 | -0.03 | 0.25 | 0.37 | 66% |
+| Machine learning for science | 0.91, 0.83 | 70% | 0.98 | 0.43 | 0.52 | 0.44 | 69% |
+| AI & machine learning | 0.90, 0.82 | 70% | 0.98 | 0.14 | 0.24 | 0.49 | 71% |
 <!-- /checks -->
 
 Speciality is what a place is known for, given how good it is thought to be: its twelve aspects minus their mean. About three in ten places change group when the data are resampled, so read the groups as a sketch.

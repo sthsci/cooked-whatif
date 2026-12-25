@@ -5,12 +5,59 @@
   "cut": 65
  },
  "highly_cited": {
-  "n": 19158,
-  "smallest": 58
+  "n": 19166,
+  "smallest": 32
  },
  "papers": {
-  "n": 187982
+  "n": 187979,
+  "smallest": 151
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "synthesis": {
+   "n": 5378,
+   "smallest": 16,
+   "source": "openalex"
+  },
+  "physics": {
+   "n": 5792,
+   "smallest": 17,
+   "source": "openalex"
+  },
+  "blocks": {
+   "n": 4394,
+   "smallest": 16,
+   "source": "openalex"
+  },
+  "gels": {
+   "n": 5701,
+   "smallest": 18,
+   "source": "openalex"
+  },
+  "strength": {
+   "n": 6930,
+   "smallest": 18,
+   "source": "openalex"
+  },
+  "conducting": {
+   "n": 2401,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "bio": {
+   "n": 4980,
+   "smallest": 19,
+   "source": "openalex"
+  },
+  "membranes": {
+   "n": 112,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "recycling": {
+   "n": 4975,
+   "smallest": 15,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

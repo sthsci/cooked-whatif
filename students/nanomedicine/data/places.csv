@@ -1,93 +1,93 @@
-id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because
-shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,with its hospitals,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,701,,
-zhejiang-university,Zhejiang University,Zhejiang,with its hospitals,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,622,,
-fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,564,,
-sichuan-university,Sichuan University,Sichuan,with West China Hospital,Chengdu,China,ea,30.667,104.067,011ashp19,I24185976,university,548,,
-soochow-university,"Soochow University, Suzhou",Soochow,,Suzhou,China,ea,31.304,120.595,05t8y2r12,I3923682,university,503,,
-shenzhen-university,Shenzhen University,Shenzhen,,Shenzhen,China,ea,22.546,114.068,01vy4gh70,I180726961,university,473,,
-changchun-institute-of-applied-chemistry,Changchun Institute of Applied Chemistry,Changchun,,Changchun,China,ea,43.88,125.323,00h52n341,I4210092888,institute,465,,
-harvard-university,Harvard University,Harvard,with the Wyss Institute; its hospitals are listed separately,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,459,,
-sun-yat-sen-university,Sun Yat-sen University,Sun Yat-sen,,Guangzhou,China,ea,23.117,113.25,0064kty71,I157773358,university,435,,
-university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,431,,
-tongji-university,Tongji University,Tongji,,Shanghai,China,ea,31.222,121.458,03rc6as71,I116953780,university,334,,
-huazhong-university-of-science-and-technology,Huazhong University of Science and Technology,HUST Wuhan,,Wuhan,China,ea,30.583,114.267,00p991c53,I47720641,university,333,,
-peking-union-medical-college,Peking Union Medical College,Peking Union,,Beijing,China,ea,39.907,116.397,02drdmm93,I200296433,university,332,,
-wuhan-university,Wuhan University,Wuhan,,Wuhan,China,ea,30.583,114.267,033vjfk17,I37461747,university,324,,
-national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,321,,
-national-center-for-nanoscience,"National Center for Nanoscience, Beijing",NCNST,,Beijing,China,ea,39.907,116.397,04f49ff35,I4210141483,institute,320,,
-nanjing-university,Nanjing University,Nanjing,,Nanjing,China,ea,32.062,118.778,01rxvg760,I881766915,university,318,,
-tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,314,,
-jilin-university,Jilin University,Jilin,,Changchun,China,ea,43.88,125.323,00js3aw79,I194450716,university,293,,
-nanyang-technological-university,Nanyang Technological University,NTU,,Singapore,Singapore,sa,1.29,103.85,02e7b5302,I172675005,university,284,,
-southern-medical-university,Southern Medical University,Southern Medical,,Guangzhou,China,ea,23.117,113.25,01vjw4z39,I58200834,university,282,,
-peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,281,,
-china-pharmaceutical-university,China Pharmaceutical University,China Pharmaceutical,,Nanjing,China,ea,32.062,118.778,01sfm2718,I161716053,university,261,,
-mit,MIT,MIT,with the Koch Institute,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,232,,
-chinese-university-of-hong-kong,Chinese University of Hong Kong,CUHK,,Hong Kong,Hong Kong,ea,22.278,114.175,00t33hh48,I177725633,university,214,,
-nih,"NIH, Bethesda",NIH,all its institutes together,Bethesda,United States,us,38.981,-77.1,01cwqze88,I1299303238,institute,209,,
-brigham-and-womens-hospital,Brigham and Women's Hospital,Brigham & Women's,,Boston,United States,us,42.358,-71.06,04b6nzv94,I1283280774,hospital,197,,
-university-of-macau,University of Macau,Macau,,Macao,Macau,ea,22.201,113.546,01r4q9n85,I204512498,university,186,,
-king-saud-university,"King Saud University, Riyadh",King Saud,,Riyadh,Saudi Arabia,me,24.688,46.722,02f81g417,I28022161,university,153,,
-cairo-university,Cairo University,Cairo,,Giza,Egypt,me,30.009,31.209,03q21mh05,I145487455,university,152,,
-korea-university,Korea University,Korea,,Seoul,South Korea,ea,37.566,126.978,047dqcg40,I197347611,university,150,,
-university-of-pennsylvania,University of Pennsylvania,Penn,,Philadelphia,United States,us,39.952,-75.164,00b30xv10,I79576946,university,148,,
-university-of-porto,University of Porto,Porto,,Porto,Portugal,eu,41.148,-8.611,043pwc612,I182534213,university,144,,
-city-university-of-hong-kong,City University of Hong Kong,CityU,,Hong Kong,Hong Kong,ea,22.278,114.175,03q8dnn23,I168719708,university,142,,
-tehran-university-of-medical-sciences,Tehran University of Medical Sciences,Tehran Medical,,Tehran,Iran,me,35.694,51.422,01c4pz451,I70640408,university,140,,
-tabriz-university-of-medical-sciences,Tabriz University of Medical Sciences,Tabriz,,Tabriz,Iran,me,38.08,46.292,04krpx645,I163205636,university,138,,
-university-of-queensland,University of Queensland,Queensland,"with its bioengineering institute, AIBN",Brisbane,Australia,anz,-27.468,153.028,00rqy9422,I165143802,university,135,,
-massachusetts-general-hospital,Massachusetts General Hospital,Mass General,,Boston,United States,us,42.358,-71.06,002pd6e78,I4210087915,hospital,133,,
-islamic-azad-university,Islamic Azad University,Azad,,Tehran,Iran,me,35.694,51.422,01kzn7k21,I110525433,university,128,,
-hong-kong-university-of-science-and-technology,Hong Kong University of Science and Technology,HKUST,,Hong Kong,Hong Kong,ea,22.278,114.175,00q4vv597,I200769079,university,126,,
-unc-chapel-hill,UNC Chapel Hill,UNC,,Chapel Hill,United States,us,35.913,-79.056,0130frc33,I114027177,university,120,,
-university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,ca,43.706,-79.399,03dbr7087,I185261750,university,120,,
-stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,115,,
-university-of-hong-kong,University of Hong Kong,Hong Kong,,Pok Fu Lam,Hong Kong,ea,22.269,114.129,02zhqgq86,I889458895,university,114,,
-university-of-tehran,University of Tehran,Tehran,,Tehran,Iran,me,35.694,51.422,05vf56z40,I23946033,university,113,,
-university-college-london,University College London,UCL,,London,United Kingdom,uk,51.509,-0.126,02jx3x895,I45129253,university,105,,
-johns-hopkins-university,Johns Hopkins University,Johns Hopkins,,Baltimore,United States,us,39.29,-76.612,00za53h95,I145311948,university,104,,
-monash-university,Monash University,Monash,,Melbourne,Australia,anz,-37.814,144.963,02bfwt286,I56590836,university,94,,
-uc-san-diego,UC San Diego,UC San Diego,,San Diego,United States,us,32.716,-117.165,0168r3w48,I36258959,university,89,,
-ohio-state-university,Ohio State University,Ohio State,,Columbus,United States,us,39.961,-82.999,00rs6vg23,I52357470,university,89,,
-university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,us,42.278,-83.741,00jmfr291,I27837315,university,86,,
-university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,86,,
-seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,85,,
-ewha-womans-university,Ewha Womans University,Ewha Womans,,Seoul,South Korea,ea,37.566,126.978,053fp5c05,I138925566,university,84,,
-king-abdulaziz-university,King Abdulaziz University,King Abdulaziz,,Jeddah,Saudi Arabia,me,21.49,39.186,02ma4wv74,I185163786,university,84,,
-sungkyunkwan-university,Sungkyunkwan University,Sungkyunkwan,,Seoul,South Korea,ea,37.566,126.978,04q78tk20,I848706,university,84,,
-university-of-sao-paulo,University of São Paulo,São Paulo,,São Paulo,Brazil,la,-23.547,-46.636,036rp1748,I17974374,university,83,,
-ucla,UCLA,UCLA,,Los Angeles,United States,us,34.052,-118.244,046rm7j60,I161318765,university,82,,
-georgia-tech,Georgia Tech,Georgia Tech,,Atlanta,United States,us,33.749,-84.388,01zkghx44,I130701444,university,81,,
-jamia-hamdard,Jamia Hamdard,Jamia Hamdard,,New Delhi,India,sa,28.621,77.215,03dwxvb85,I19716509,university,79,,
-university-of-helsinki,University of Helsinki,Helsinki,,Helsinki,Finland,eu,60.17,24.935,040af2s02,I133731052,university,77,,
-emory-university,Emory University,Emory,,Atlanta,United States,us,33.749,-84.388,03czfpz43,I150468666,university,77,,
-uc-santa-barbara,UC Santa Barbara,UC Santa Barbara,,Santa Barbara,United States,us,34.421,-119.698,02t274463,I154570441,university,76,,
-nova-university-lisbon,NOVA University Lisbon,NOVA Lisbon,,Lisbon,Portugal,eu,38.725,-9.15,02xankh89,I83558840,university,76,,
-mashhad-university-of-medical-sciences,Mashhad University of Medical Sciences,Mashhad,,Mashhad,Iran,me,36.298,59.606,04sfka033,I165560825,university,74,,
-university-of-coimbra,University of Coimbra,Coimbra,,Coimbra,Portugal,eu,40.207,-8.42,04z8k9a98,I76903346,university,74,,
-italian-institute-of-technology,"Italian Institute of Technology, Genoa",IIT Genoa,,Genoa,Italy,eu,44.405,8.944,042t93s57,I30771326,institute,73,,
-university-of-british-columbia,University of British Columbia,UBC,,Vancouver,Canada,ca,49.25,-123.119,03rmrcq20,I141945490,university,72,,
-prince-sattam-university,"Prince Sattam University, Al Kharj",Prince Sattam,,Al Kharj,Saudi Arabia,me,24.155,47.335,04jt46d36,I142608572,university,72,,
-unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,72,,
-imcb,"IMCB, Singapore",IMCB,,Singapore,Singapore,sa,1.29,103.85,04xpsrn94,I75573869,institute,72,,
-northeastern-university,Northeastern University,Northeastern,,Boston,United States,us,42.358,-71.06,04t5xt781,I12912129,university,,,liposomes and micelles; combination nanomedicines
-university-of-texas-at-austin,University of Texas at Austin,UT Austin,,Austin,United States,us,30.267,-97.743,00hj54h04,I86519309,university,,,hydrogels that carry drugs
-northwestern-university,Northwestern University,Northwestern,,Evanston,United States,us,42.041,-87.69,000e0be47,I111979921,university,,,spherical nucleic acids and peptide nanofibres
-yale-university,Yale University,Yale,,New Haven,United States,us,41.308,-72.928,03v76x132,I32971472,university,,,particles that deliver genes to a fetus or the skin
-utrecht-university,Utrecht University,Utrecht,,Utrecht,Netherlands,eu,52.091,5.122,04pp8hn57,I193662353,university,,,"liposomes and polymer micelles, taken to patients"
-leiden-university,Leiden University,Leiden,,Leiden,Netherlands,eu,52.158,4.493,027bh9e22,I121797337,university,,,lipid particles and vaccines
-university-of-mainz,University of Mainz,Mainz,,Mainz,Germany,eu,49.982,8.28,023b0x485,I197323543,university,,,"polymer carriers, next door to BioNTech"
-university-of-santiago-de-compostela,University of Santiago de Compostela,Santiago,,Santiago de Compostela,Spain,eu,42.881,-8.546,030eybx10,I200284239,university,,,nanocapsules for the nose and the gut
-universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,,,drugs that carry themselves: squalene nanoparticles
-eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,,,drug formulation and particles that absorb poisons
-university-of-basel,University of Basel,Basel,,Basel,Switzerland,eu,47.558,7.573,02s6k3f65,I1850255,university,,,how liposomes move in a living fish
-university-of-nottingham,University of Nottingham,Nottingham,,Nottingham,United Kingdom,uk,52.954,-1.15,01ee9ar58,I142263535,university,,,polymers and polyplexes
-queen-s-university-belfast,Queen's University Belfast,Belfast,,Belfast,United Kingdom,uk,54.597,-5.925,00hswnk62,I126231945,university,,,microneedles
-tel-aviv-university,Tel Aviv University,Tel Aviv,,Tel Aviv,Israel,me,32.081,34.781,04mhzgx49,I16391192,university,,,"RNA in lipid particles, aimed at chosen cells"
-technion,"Technion, Haifa",Technion,,Haifa,Israel,me,32.813,34.999,03qryx823,I174306211,university,,,liposomes that make drugs inside the body
-hokkaido-university,Hokkaido University,Hokkaido,,Sapporo,Japan,ea,43.067,141.35,02e16g702,I205349734,university,,,"mitochondria, lipids and RNA"
-kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,,,cell-penetrating peptides and drug targeting
-lmu-munich,LMU Munich,LMU Munich,,Munich,Germany,eu,48.137,11.575,05591te55,I8204097,university,,,RNA carriers and lung delivery
-rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,,,imaging where the drug goes
-university-of-copenhagen,University of Copenhagen,Copenhagen,,Copenhagen,Denmark,eu,55.676,12.566,035b05819,I124055696,university,,,what the immune system does to particles
-university-of-manchester,University of Manchester,Manchester,,Manchester,United Kingdom,uk,53.481,-2.237,027m9bs27,I28407311,university,,,graphene and the protein corona
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_rna,n_carriers,n_tumour,n_genes,n_immune,n_barriers,n_release,n_nature,n_imaging,n_fate,n_making,n_clinic
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,with its hospitals,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,700,2675,,211,295,922,144,288,133,212,65,954,192,68,129
+zhejiang-university,Zhejiang University,Zhejiang,with its hospitals,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,622,2427,,190,339,860,135,242,108,200,50,726,240,88,100
+fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,564,2044,,153,288,720,91,180,160,151,60,643,200,57,139
+sichuan-university,Sichuan University,Sichuan,with West China Hospital,Chengdu,China,ea,30.667,104.067,011ashp19,I24185976,university,548,2374,,186,426,855,165,232,164,245,66,541,271,96,188
+soochow-university,"Soochow University, Suzhou",Soochow,,Suzhou,China,ea,31.304,120.595,05t8y2r12,I3923682,university,503,1420,,78,173,572,63,172,59,84,36,534,124,51,45
+shenzhen-university,Shenzhen University,Shenzhen,,Shenzhen,China,ea,22.546,114.068,01vy4gh70,I180726961,university,474,1159,,50,98,360,35,121,30,52,31,688,49,15,39
+changchun-institute-of-applied-chemistry,Changchun Institute of Applied Chemistry,Changchun,,Changchun,China,ea,43.88,125.323,00h52n341,I4210092888,institute,465,1378,,39,151,472,69,217,17,81,7,570,70,24,52
+harvard-university,Harvard University,Harvard,with the Wyss Institute; its hospitals are listed separately,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,459,1409,,210,174,341,61,83,114,136,27,284,171,57,98
+sun-yat-sen-university,Sun Yat-sen University,Sun Yat-sen,,Guangzhou,China,ea,23.117,113.25,0064kty71,I157773358,university,435,1619,,147,210,532,78,200,87,114,33,588,125,39,72
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,431,1497,,66,176,527,67,203,26,81,17,613,88,30,56
+tongji-university,Tongji University,Tongji,,Shanghai,China,ea,31.222,121.458,03rc6as71,I116953780,university,334,1184,,55,110,421,49,159,31,85,35,464,70,21,49
+huazhong-university-of-science-and-technology,Huazhong University of Science and Technology,HUST Wuhan,,Wuhan,China,ea,30.583,114.267,00p991c53,I47720641,university,334,1297,,64,147,535,45,161,37,130,45,517,105,27,64
+peking-union-medical-college,Peking Union Medical College,Peking Union,,Beijing,China,ea,39.907,116.397,02drdmm93,I200296433,university,332,1415,,105,185,477,51,178,103,149,43,419,120,48,86
+wuhan-university,Wuhan University,Wuhan,,Wuhan,China,ea,30.583,114.267,033vjfk17,I37461747,university,324,952,,51,80,399,39,142,24,61,35,389,58,13,29
+national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,321,901,,76,118,251,37,80,53,95,22,292,103,36,47
+national-center-for-nanoscience,"National Center for Nanoscience, Beijing",NCNST,,Beijing,China,ea,39.907,116.397,04f49ff35,I4210141483,institute,320,909,,110,124,326,35,84,31,50,21,267,108,19,38
+nanjing-university,Nanjing University,Nanjing,,Nanjing,China,ea,32.062,118.778,01rxvg760,I881766915,university,318,1281,,73,138,543,42,127,31,79,35,529,102,32,57
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,314,1011,,88,103,307,32,109,22,73,16,432,87,23,34
+jilin-university,Jilin University,Jilin,,Changchun,China,ea,43.88,125.323,00js3aw79,I194450716,university,293,1315,,95,176,460,75,128,46,127,35,470,124,48,66
+nanyang-technological-university,Nanyang Technological University,NTU,,Singapore,Singapore,sa,1.29,103.85,02e7b5302,I172675005,university,284,691,,47,80,229,35,84,29,69,9,300,58,25,28
+southern-medical-university,Southern Medical University,Southern Medical,,Guangzhou,China,ea,23.117,113.25,01vjw4z39,I58200834,university,282,1105,,45,115,424,43,195,43,70,36,488,46,38,31
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,282,970,,139,121,297,45,95,40,59,29,288,125,33,63
+china-pharmaceutical-university,China Pharmaceutical University,China Pharmaceutical,,Nanjing,China,ea,32.062,118.778,01sfm2718,I161716053,university,261,1434,,127,234,558,76,115,99,159,42,356,213,76,142
+mit,MIT,MIT,with the Koch Institute,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,232,542,,141,51,110,40,38,48,57,15,76,63,17,37
+chinese-university-of-hong-kong,Chinese University of Hong Kong,CUHK,,Hong Kong,Hong Kong,ea,22.278,114.175,00t33hh48,I177725633,university,214,592,,30,43,151,16,57,32,28,14,321,48,16,13
+nih,"NIH, Bethesda",NIH,all its institutes together,Bethesda,United States,us,38.981,-77.1,01cwqze88,I1299303238,institute,209,589,,62,48,186,14,43,15,29,,168,48,,30
+brigham-and-womens-hospital,Brigham and Women's Hospital,Brigham & Women's,,Boston,United States,us,42.358,-71.06,04b6nzv94,I1283280774,hospital,197,532,,98,76,150,17,34,50,60,14,84,73,26,55
+university-of-macau,University of Macau,Macau,,Macao,Macau,ea,22.201,113.546,01r4q9n85,I204512498,university,186,547,,26,80,206,23,76,40,36,11,198,42,17,20
+king-saud-university,"King Saud University, Riyadh",King Saud,,Riyadh,Saudi Arabia,me,24.688,46.722,02f81g417,I28022161,university,153,811,,29,172,185,20,,160,334,12,101,108,243,26
+cairo-university,Cairo University,Cairo,,Giza,Egypt,me,30.009,31.209,03q21mh05,I145487455,university,152,725,,,110,105,10,,213,256,,93,141,227,12
+korea-university,Korea University,Korea,,Seoul,South Korea,ea,37.566,126.978,047dqcg40,I197347611,university,151,509,,36,38,189,20,63,22,42,10,190,53,13,33
+university-of-pennsylvania,University of Pennsylvania,Penn,,Philadelphia,United States,us,39.952,-75.164,00b30xv10,I79576946,university,149,427,,129,42,58,28,22,24,,7,91,56,,22
+university-of-porto,University of Porto,Porto,,Porto,Portugal,eu,41.148,-8.611,043pwc612,I182534213,university,144,766,,63,223,145,24,,172,145,32,106,103,114,38
+city-university-of-hong-kong,City University of Hong Kong,CityU,,Hong Kong,Hong Kong,ea,22.278,114.175,03q8dnn23,I168719708,university,142,370,,24,28,90,11,25,,,,204,,,10
+tehran-university-of-medical-sciences,Tehran University of Medical Sciences,Tehran Medical,,Tehran,Iran,me,35.694,51.422,01c4pz451,I70640408,university,140,1053,,86,232,286,87,19,71,232,14,182,160,156,48
+tabriz-university-of-medical-sciences,Tabriz University of Medical Sciences,Tabriz,,Tabriz,Iran,me,38.08,46.292,04krpx645,I163205636,university,138,831,,68,190,314,49,25,75,203,18,151,110,118,32
+university-of-queensland,University of Queensland,Queensland,"with its bioengineering institute, AIBN",Brisbane,Australia,anz,-27.468,153.028,00rqy9422,I165143802,university,135,557,,68,91,121,33,41,52,82,14,75,106,49,26
+massachusetts-general-hospital,Massachusetts General Hospital,Mass General,,Boston,United States,us,42.358,-71.06,002pd6e78,I4210087915,hospital,133,491,,44,42,112,19,26,15,30,8,160,39,,30
+islamic-azad-university,Islamic Azad University,Azad,,Tehran,Iran,me,35.694,51.422,01kzn7k21,I110525433,university,128,1379,,67,310,427,65,19,53,411,20,295,89,308,68
+hong-kong-university-of-science-and-technology,Hong Kong University of Science and Technology,HKUST,,Hong Kong,Hong Kong,ea,22.278,114.175,00q4vv597,I200769079,university,126,283,,19,,63,,22,,,,160,,,
+unc-chapel-hill,UNC Chapel Hill,UNC,,Chapel Hill,United States,us,35.913,-79.056,0130frc33,I114027177,university,120,418,,47,69,121,13,29,21,54,8,,80,21,38
+university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,ca,43.706,-79.399,03dbr7087,I185261750,university,120,465,,47,45,96,16,19,24,45,9,139,79,21,29
+stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,115,380,,58,46,95,20,23,31,37,11,80,50,15,19
+university-of-hong-kong,University of Hong Kong,Hong Kong,,Pok Fu Lam,Hong Kong,ea,22.269,114.129,02zhqgq86,I889458895,university,114,307,,28,,73,14,27,26,30,7,101,26,,
+university-of-tehran,University of Tehran,Tehran,,Tehran,Iran,me,35.694,51.422,05vf56z40,I23946033,university,113,665,,62,169,220,50,,43,233,9,119,73,136,32
+university-college-london,University College London,UCL,,London,United Kingdom,uk,51.509,-0.126,02jx3x895,I45129253,university,105,533,,34,85,92,32,,72,93,9,126,51,44,32
+johns-hopkins-university,Johns Hopkins University,Johns Hopkins,,Baltimore,United States,us,39.29,-76.612,00za53h95,I145311948,university,104,454,,67,73,108,62,24,52,53,29,58,64,18,19
+monash-university,Monash University,Monash,,Melbourne,Australia,anz,-37.814,144.963,02bfwt286,I56590836,university,94,621,,89,117,146,40,30,53,92,21,74,156,58,37
+uc-san-diego,UC San Diego,UC San Diego,,San Diego,United States,us,32.716,-117.165,0168r3w48,I36258959,university,89,361,,51,47,67,16,15,19,25,33,55,52,,
+ohio-state-university,Ohio State University,Ohio State,,Columbus,United States,us,39.961,-82.999,00rs6vg23,I52357470,university,89,336,,100,47,81,21,17,17,46,17,,68,31,29
+university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,us,42.278,-83.741,00jmfr291,I27837315,university,86,341,,33,47,88,24,19,23,62,16,54,51,19,17
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,86,413,,101,67,90,17,,25,27,6,,72,,13
+seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,85,568,,60,78,155,56,37,49,87,30,133,86,16,21
+ewha-womans-university,Ewha Womans University,Ewha Womans,,Seoul,South Korea,ea,37.566,126.978,053fp5c05,I138925566,university,84,270,,36,,90,,28,,,13,136,25,,
+king-abdulaziz-university,King Abdulaziz University,King Abdulaziz,,Jeddah,Saudi Arabia,me,21.49,39.186,02ma4wv74,I185163786,university,84,485,,29,116,129,19,,87,132,9,,85,120,26
+sungkyunkwan-university,Sungkyunkwan University,Sungkyunkwan,,Seoul,South Korea,ea,37.566,126.978,04q78tk20,I848706,university,84,410,,46,84,148,19,31,23,51,6,116,43,18,20
+university-of-sao-paulo,University of São Paulo,São Paulo,,São Paulo,Brazil,la,-23.547,-46.636,036rp1748,I17974374,university,83,811,,26,97,61,12,,75,88,10,285,59,85,27
+ucla,UCLA,UCLA,,Los Angeles,United States,us,34.052,-118.244,046rm7j60,I161318765,university,82,305,,30,57,91,20,24,21,41,,58,46,,19
+georgia-tech,Georgia Tech,Georgia Tech,,Atlanta,United States,us,33.749,-84.388,01zkghx44,I130701444,university,81,252,,62,,,,,23,24,,,41,11,10
+jamia-hamdard,Jamia Hamdard,Jamia Hamdard,,New Delhi,India,sa,28.621,77.215,03dwxvb85,I19716509,university,79,516,,33,193,177,24,,172,177,11,,105,123,31
+university-of-helsinki,University of Helsinki,Helsinki,,Helsinki,Finland,eu,60.17,24.935,040af2s02,I133731052,university,77,331,,26,65,65,14,,55,54,15,,71,35,19
+emory-university,Emory University,Emory,,Atlanta,United States,us,33.749,-84.388,03czfpz43,I150468666,university,77,243,,58,,64,13,,24,26,,,33,,10
+uc-santa-barbara,UC Santa Barbara,UC Santa Barbara,,Santa Barbara,United States,us,34.421,-119.698,02t274463,I154570441,university,76,212,,25,43,64,16,,,,,,37,,20
+nova-university-lisbon,NOVA University Lisbon,NOVA Lisbon,,Lisbon,Portugal,eu,38.725,-9.15,02xankh89,I83558840,university,76,454,,43,97,97,22,,72,69,20,98,50,69,27
+mashhad-university-of-medical-sciences,Mashhad University of Medical Sciences,Mashhad,,Mashhad,Iran,me,36.298,59.606,04sfka033,I165560825,university,74,704,,50,206,277,76,19,45,148,19,123,132,83,20
+university-of-coimbra,University of Coimbra,Coimbra,,Coimbra,Portugal,eu,40.207,-8.42,04z8k9a98,I76903346,university,74,492,,40,101,87,45,,108,85,14,115,78,64,21
+italian-institute-of-technology,"Italian Institute of Technology, Genoa",IIT Genoa,,Genoa,Italy,eu,44.405,8.944,042t93s57,I30771326,institute,73,379,,36,80,82,22,,43,40,15,73,64,39,19
+university-of-british-columbia,University of British Columbia,UBC,,Vancouver,Canada,ca,49.25,-123.119,03rmrcq20,I141945490,university,72,312,,111,48,,33,,22,29,7,,55,25,21
+prince-sattam-university,"Prince Sattam University, Al Kharj",Prince Sattam,,Al Kharj,Saudi Arabia,me,24.155,47.335,04jt46d36,I142608572,university,72,336,,,107,88,,,87,169,6,,61,107,15
+unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,72,368,,35,76,91,15,,42,55,7,54,87,33,24
+imcb,"IMCB, Singapore",IMCB,,Singapore,Singapore,sa,1.29,103.85,04xpsrn94,I75573869,institute,72,,,,,,,26,,,,,,,
+northeastern-university,Northeastern University,Northeastern,,Boston,United States,us,42.358,-71.06,04t5xt781,I12912129,university,64,321,liposomes and micelles; combination nanomedicines,60,76,84,24,,44,44,13,,64,22,34
+university-of-texas-at-austin,University of Texas at Austin,UT Austin,,Austin,United States,us,30.267,-97.743,00hj54h04,I86519309,university,64,260,hydrogels that carry drugs,29,36,55,13,,40,45,7,58,36,12,
+northwestern-university,Northwestern University,Northwestern,,Evanston,United States,us,42.041,-87.69,000e0be47,I111979921,university,58,296,spherical nucleic acids and peptide nanofibres,48,48,64,18,21,,25,12,,60,,13
+yale-university,Yale University,Yale,,New Haven,United States,us,41.308,-72.928,03v76x132,I32971472,university,62,222,particles that deliver genes to a fetus or the skin,28,46,55,14,,28,,9,,42,,
+utrecht-university,Utrecht University,Utrecht,,Utrecht,Netherlands,eu,52.091,5.122,04pp8hn57,I193662353,university,59,254,"liposomes and polymer micelles, taken to patients",43,83,68,14,,,42,9,,54,19,21
+leiden-university,Leiden University,Leiden,,Leiden,Netherlands,eu,52.158,4.493,027bh9e22,I121797337,university,,,lipid particles and vaccines,31,,,12,,,,,,26,,
+university-of-mainz,University of Mainz,Mainz,,Mainz,Germany,eu,49.982,8.28,023b0x485,I197323543,university,,,"polymer carriers, next door to BioNTech",41,42,,22,,,,,,60,,
+university-of-santiago-de-compostela,University of Santiago de Compostela,Santiago,,Santiago de Compostela,Spain,eu,42.881,-8.546,030eybx10,I200284239,university,62,371,nanocapsules for the nose and the gut,29,77,,27,,76,94,18,,55,47,14
+universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,,411,drugs that carry themselves: squalene nanoparticles,52,75,74,24,,30,60,14,56,85,37,26
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,,219,drug formulation and particles that absorb poisons,24,32,,19,,,26,11,,49,15,
+university-of-basel,University of Basel,Basel,,Basel,Switzerland,eu,47.558,7.573,02s6k3f65,I1850255,university,,,how liposomes move in a living fish,,,,18,,,,6,,32,14,9
+university-of-nottingham,University of Nottingham,Nottingham,,Nottingham,United Kingdom,uk,52.954,-1.15,01ee9ar58,I142263535,university,,257,polymers and polyplexes,28,58,,17,,32,47,17,,51,39,
+queen-s-university-belfast,Queen's University Belfast,Belfast,,Belfast,United Kingdom,uk,54.597,-5.925,00hswnk62,I126231945,university,53,271,microneedles,,57,,11,,50,106,12,,36,34,16
+tel-aviv-university,Tel Aviv University,Tel Aviv,,Tel Aviv,Israel,me,32.081,34.781,04mhzgx49,I16391192,university,50,191,"RNA in lipid particles, aimed at chosen cells",64,28,59,,,16,,,,,,18
+technion,"Technion, Haifa",Technion,,Haifa,Israel,me,32.813,34.999,03qryx823,I174306211,university,,176,liposomes that make drugs inside the body,,37,,,,36,23,6,,30,21,13
+hokkaido-university,Hokkaido University,Hokkaido,,Sapporo,Japan,ea,43.067,141.35,02e16g702,I205349734,university,53,281,"mitochondria, lipids and RNA",119,39,56,30,29,,,7,,58,16,13
+kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,,316,cell-penetrating peptides and drug targeting,36,30,,23,,,,43,,66,,
+lmu-munich,LMU Munich,LMU Munich,,Munich,Germany,eu,48.137,11.575,05591te55,I8204097,university,65,327,RNA carriers and lung delivery,123,50,,56,,32,22,10,,88,12,10
+rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,,,imaging where the drug goes,,30,,,,,25,,,27,,14
+university-of-copenhagen,University of Copenhagen,Copenhagen,,Copenhagen,Denmark,eu,55.676,12.566,035b05819,I124055696,university,,335,what the immune system does to particles,39,42,,,,49,52,26,,49,28,13
+university-of-manchester,University of Manchester,Manchester,,Manchester,United Kingdom,uk,53.481,-2.237,027m9bs27,I28407311,university,,,graphene and the protein corona,26,,,16,,,,,,35,,

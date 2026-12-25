@@ -121,7 +121,7 @@
     "middle-east": ["measured modelled", "317 universities", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
     students: ["rated measured", "Nine student subjects, seventeen research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
     cs: ["rated measured", "285 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
-    eee: ["rated measured", "285 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
+    eee: ["rated measured", "345 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
     "biology": ["rated measured", "345 universities, 83 companies", "students/biology", "claude openalex ror wikidata orcid umap leiden"],
     "biochemistry": ["rated measured", "345 universities, 62 companies", "students/biochemistry", "claude openalex ror wikidata orcid umap leiden"],
     "chemistry": ["rated measured", "345 universities, 111 companies", "students/chemistry", "claude openalex ror wikidata orcid umap leiden"],

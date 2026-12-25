@@ -5,12 +5,69 @@
   "cut": 149
  },
  "highly_cited": {
-  "n": 37121,
-  "smallest": 148
+  "n": 37153,
+  "smallest": 104
  },
  "papers": {
-  "n": 215629
+  "n": 215631,
+  "smallest": 318
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "oled": {
+   "n": 6783,
+   "smallest": 21,
+   "source": "openalex"
+  },
+  "dots": {
+   "n": 4951,
+   "smallest": 19,
+   "source": "openalex"
+  },
+  "perovskites": {
+   "n": 17643,
+   "smallest": 81,
+   "source": "openalex"
+  },
+  "plastic": {
+   "n": 9864,
+   "smallest": 42,
+   "source": "openalex"
+  },
+  "flat": {
+   "n": 808,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "nitrides": {
+   "n": 911,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "detectors": {
+   "n": 1875,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "nanophotonics": {
+   "n": 2842,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "spectroscopy": {
+   "n": 5779,
+   "smallest": 26,
+   "source": "openalex"
+  },
+  "chemistry": {
+   "n": 10054,
+   "smallest": 40,
+   "source": "openalex"
+  },
+  "devices": {
+   "n": 23219,
+   "smallest": 96,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

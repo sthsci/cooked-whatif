@@ -5,12 +5,74 @@
   "cut": 202
  },
  "highly_cited": {
-  "n": 48844,
-  "smallest": 202
+  "n": 48851,
+  "smallest": 124
  },
  "papers": {
-  "n": 335250
+  "n": 335259,
+  "smallest": 405
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "particles": {
+   "n": 6516,
+   "smallest": 27,
+   "source": "openalex"
+  },
+  "single": {
+   "n": 3984,
+   "smallest": 20,
+   "source": "openalex"
+  },
+  "oxygen": {
+   "n": 10509,
+   "smallest": 50,
+   "source": "openalex"
+  },
+  "water": {
+   "n": 23876,
+   "smallest": 105,
+   "source": "openalex"
+  },
+  "carbon": {
+   "n": 10706,
+   "smallest": 47,
+   "source": "openalex"
+  },
+  "nitrogen": {
+   "n": 4084,
+   "smallest": 20,
+   "source": "openalex"
+  },
+  "light": {
+   "n": 22296,
+   "smallest": 78,
+   "source": "openalex"
+  },
+  "pores": {
+   "n": 2519,
+   "smallest": 11,
+   "source": "openalex"
+  },
+  "thermal": {
+   "n": 8994,
+   "smallest": 39,
+   "source": "openalex"
+  },
+  "theory": {
+   "n": 8069,
+   "smallest": 36,
+   "source": "openalex"
+  },
+  "operando": {
+   "n": 645,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "reactor": {
+   "n": 14383,
+   "smallest": 61,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

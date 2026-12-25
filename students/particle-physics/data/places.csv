@@ -1,101 +1,101 @@
-id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because
-cern,"CERN, Geneva",CERN,,Geneva,Switzerland,eu,46.202,6.146,01ggx4157,I67311998,institute,2808,,
-universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,"with IJCLab, once the Orsay laboratory",Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,2534,,
-desy,"DESY, Hamburg",DESY,,Hamburg,Germany,eu,53.551,9.993,01js2sh04,I2801876189,institute,2225,,
-frascati-national-laboratory,Frascati National Laboratory,Frascati,,Frascati,Italy,eu,41.809,12.679,049jf1a25,I4210142660,institute,1985,,
-institute-of-high-energy-physics,"Institute of High Energy Physics, Beijing",IHEP Beijing,,Beijing,China,ea,39.907,116.397,03v8tnc06,I4210137180,institute,1785,,
-irfu,"Irfu, CEA Saclay",CEA Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,05k705z76,I4210165232,institute,1745,,
-ohio-state-university,Ohio State University,Ohio State,,Columbus,United States,us,39.961,-82.999,00rs6vg23,I52357470,university,1742,,
-tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,1699,,
-universite-paris-cite,Université Paris Cité,Paris Cité,with the APC laboratory,Paris,France,eu,48.853,2.349,05f82e368,I204730241,university,1696,,
-university-of-bologna,University of Bologna,Bologna,with its INFN section,Bologna,Italy,eu,44.494,11.339,01111rn36,I9360294,university,1687,,
-sapienza-university-of-rome,Sapienza University of Rome,Sapienza,,Rome,Italy,eu,41.892,12.511,02be6w209,I861853513,university,1648,,
-mit,MIT,MIT,,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,1603,,
-rutherford-appleton-laboratory,Rutherford Appleton Laboratory,Rutherford,,Didcot,United Kingdom,uk,51.609,-1.242,03gq8fr08,I1286704778,institute,1578,,
-autonomous-university-of-madrid,Autonomous University of Madrid,UAM Madrid,"with its joint theory institute, the IFT",Madrid,Spain,eu,40.416,-3.703,01cby8j38,I63634437,university,1553,,
-university-of-wisconsin-madison,University of Wisconsin–Madison,Wisconsin,,Madison,United States,us,43.073,-89.401,01y2jtd41,I135310074,university,1531,,
-jinr,"JINR, Dubna",JINR,,Dubna,Russia,ru,56.74,37.186,044yd9t77,I32699454,institute,1510,,
-peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,1505,,
-university-of-chicago,University of Chicago,Chicago,"its count includes Fermilab and Argonne, which it helps run",Chicago,United States,us,41.85,-87.65,024mw5h28,I40347166,university,1504,,
-university-of-tokyo,University of Tokyo,Tokyo,"with ICRR, which runs Super-Kamiokande",Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,1502,,
-brookhaven-national-laboratory,Brookhaven National Laboratory,Brookhaven,,Upton,United States,us,40.87,-72.887,02ex6cf31,I200870766,institute,1474,,
-university-of-pisa,University of Pisa,Pisa,with its INFN section,Pisa,Italy,eu,43.709,10.404,03ad39j10,I108290504,university,1468,,
-heidelberg-university,Heidelberg University,Heidelberg,,Heidelberg,Germany,eu,49.408,8.691,038t36y30,I223822909,university,1461,,
-charles-university,"Charles University, Prague",Charles,,Prague,Czechia,eu,50.088,14.421,024d6js02,I21250087,university,1452,,
-university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,uk,51.752,-1.256,052gg0110,I40120149,university,1452,,
-nikhef,"Nikhef, Amsterdam",Nikhef,,Amsterdam,Netherlands,eu,52.374,4.89,00f9tz983,I4210093566,institute,1445,,
-university-of-athens,University of Athens,Athens,,Athens,Greece,eu,37.984,23.728,04gnjpq42,I200777214,university,1426,,
-university-of-valencia,University of Valencia,Valencia,with IFIC,Valencia,Spain,eu,39.474,-0.38,043nxc105,I16097986,university,1418,,
-institute-of-nuclear-physics,"Institute of Nuclear Physics, Krakow",IFJ Krakow,,Krakow,Poland,eu,50.061,19.937,01n78t774,I4210106918,institute,1405,,
-uc-berkeley,UC Berkeley,UC Berkeley,with the Berkeley Lab,Berkeley,United States,us,37.872,-122.273,01an7q238,I95457486,university,1402,,
-lip,"LIP, Lisbon",LIP,,Lisbon,Portugal,eu,38.717,-9.133,01hys1667,I2800204708,institute,1394,,
-university-of-mainz,University of Mainz,Mainz,,Mainz,Germany,eu,49.982,8.28,023b0x485,I197323543,university,1385,,
-ihep,"IHEP, Protvino",Protvino,,Protvino,Russia,ru,54.868,37.216,03kn4xv14,I3129407955,institute,1380,,
-university-of-maryland,"University of Maryland, College Park",Maryland,,College Park,United States,us,38.981,-76.937,047s2c258,I66946132,university,1363,,
-boston-university,Boston University,Boston,,Boston,United States,us,42.358,-71.06,05qwgg493,I111088046,university,1355,,
-sorbonne-universite,Sorbonne Université,Sorbonne,with LPNHE,Paris,France,eu,48.853,2.349,02en5vm52,I39804081,university,1352,,
-university-of-genoa,University of Genoa,Genoa,with its INFN section,Genoa,Italy,eu,44.405,8.944,0107c5v14,I83816512,university,1352,,
-university-of-naples-federico-ii,University of Naples Federico II,Naples Federico II,,Naples,Italy,eu,40.852,14.268,05290cv24,I71267560,university,1344,,
-university-of-pavia,University of Pavia,Pavia,with its INFN section,Pavia,Italy,eu,45.192,9.159,00s6t1f81,I25217355,university,1340,,
-university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,1318,,
-mephi,"MEPhI, Moscow",MEPhI,,Moscow,Russia,ru,55.752,37.618,04w8z7f34,I887846188,university,1318,,
-fermilab,Fermilab,Fermilab,,Batavia,United States,us,41.85,-88.313,020hgte69,I1314696892,institute,1315,,
-university-of-liverpool,University of Liverpool,Liverpool,,Liverpool,United Kingdom,uk,53.411,-2.978,04xs57h96,I146655781,university,1294,,
-university-of-iowa,University of Iowa,Iowa,,Iowa City,United States,us,41.661,-91.53,036jqmy94,I126307644,university,1293,,
-agh-university,"AGH University, Krakow",AGH Krakow,,Krakow,Poland,eu,50.061,19.937,00bas1c41,I686019,university,1292,,
-moscow-state-university,Moscow State University,Moscow State,with the Skobeltsyn Institute,Moscow,Russia,ru,55.752,37.618,010pmpe69,I19880235,university,1288,,
-university-of-zurich,University of Zurich,Zurich,,Zurich,Switzerland,eu,47.367,8.55,02crff812,I202697423,university,1284,,
-university-of-padua,University of Padua,Padua,,Padua,Italy,eu,45.408,11.886,00240q980,I138689650,university,1278,,
-yerevan-physics-institute,Yerevan Physics Institute,Yerevan,,Yerevan,Armenia,ru,40.181,44.514,00ad27c73,I132091411,institute,1277,,
-stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,1275,,
-university-of-bonn,University of Bonn,Bonn,,Bonn,Germany,eu,50.734,7.095,041nas322,I135140700,university,1266,,
-kurchatov-institute,Kurchatov Institute,Kurchatov,with ITEP and the Gatchina institute (PNPI),Moscow,Russia,ru,55.752,37.618,00n1nz186,I2800235667,institute,1264,,
-rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,1263,,
-savoie-mont-blanc-university,"Savoie Mont Blanc University, Annecy",Annecy,with LAPP,Chambéry,France,eu,45.566,5.921,04gqg1a07,I70900168,university,1262,,
-university-of-belgrade,University of Belgrade,Belgrade,,Belgrade,Serbia,eu,44.804,20.465,02qsmb048,I4068193,university,1247,,
-national-centre-for-nuclear-research,"National Centre for Nuclear Research, Warsaw",NCBJ Warsaw,,Warsaw,Poland,eu,52.23,21.012,00nzsxq20,I4210097150,institute,1247,,
-grenoble-alpes-university,Grenoble Alpes University,Grenoble,with LPSC,Saint-Martin-d'Hères,France,eu,45.179,5.763,02rx3b187,I899635006,university,1215,,
-bogazici-university,Boğaziçi University,Boğaziçi,,Istanbul,Turkey,me,41.014,28.95,03z9tma90,I4405392,university,1213,,
-yale-university,Yale University,Yale,,New Haven,United States,us,41.308,-72.928,03v76x132,I32971472,university,1202,,
-karlsruhe-institute-of-technology,Karlsruhe Institute of Technology,Karlsruhe,,Karlsruhe,Germany,eu,49.009,8.404,04t3en479,I102335020,university,1201,,
-university-of-turin,University of Turin,Turin,,Turin,Italy,eu,45.07,7.687,048tbm396,I55143463,university,1197,,
-stony-brook-university,Stony Brook University,Stony Brook,,Stony Brook,United States,us,40.926,-73.141,05qghxh33,I59553526,university,1168,,
-mpi-for-physics,"MPI for Physics, Munich",MPI Munich,,Munich,Germany,eu,48.137,11.575,0079jjr10,I4210089019,institute,1166,,
-university-of-hamburg,University of Hamburg,Hamburg,,Hamburg,Germany,eu,53.551,9.993,00g30e956,I159176309,university,1162,,
-slac,SLAC,SLAC,,Menlo Park,United States,us,37.454,-122.182,05gzmn429,I2801935854,institute,1155,,
-university-of-manchester,University of Manchester,Manchester,,Manchester,United Kingdom,uk,53.481,-2.237,027m9bs27,I28407311,university,1139,,
-university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,uk,52.2,0.117,013meh722,I241749,university,1124,,
-ifin-hh,"IFIN-HH, Bucharest",IFIN-HH,,Măgurele,Romania,eu,44.35,26.033,00d3pnh21,I4210092312,institute,1122,,
-university-of-edinburgh,University of Edinburgh,Edinburgh,,Edinburgh,United Kingdom,uk,55.952,-3.196,01nrxwf90,I98677209,university,1121,,
-university-of-clermont-auvergne,University of Clermont Auvergne,Clermont,with its corpuscular physics laboratory,Clermont-Ferrand,France,eu,45.78,3.087,01a8ajp46,I198244214,university,1112,,
-aix-marseille-universite,Aix-Marseille Université,Aix-Marseille,with CPPM,Marseille,France,eu,43.297,5.381,035xkbk20,I21491767,university,1108,,
-budker-institute,"Budker Institute, Novosibirsk",Budker,,Novosibirsk,Russia,ru,54.85,83.114,03e5eem51,I4843557,institute,1107,,
-university-of-birmingham,University of Birmingham,Birmingham,,Birmingham,United Kingdom,uk,52.481,-1.9,03angcq70,I79619799,university,1103,,
-michigan-state-university,Michigan State University,Michigan State,,East Lansing,United States,us,42.737,-84.484,05hs6h993,I87216513,university,1102,,
-national-technical-university-of-athens,National Technical University of Athens,NTUA,,Athens,Greece,eu,37.984,23.728,03cx6bg69,I174458059,university,1082,,
-lebedev-institute,"Lebedev Institute, Moscow",Lebedev,,Moscow,Russia,ru,55.752,37.618,01jkd3546,I118517470,institute,1078,,
-university-of-copenhagen,University of Copenhagen,Copenhagen,,Copenhagen,Denmark,eu,55.676,12.566,035b05819,I124055696,university,1076,,
-tbilisi-state-university,Tbilisi State University,Tbilisi State,,Tbilisi,Georgia,ru,41.691,44.834,05fd1hd85,I102808428,university,1072,,
-university-of-sao-paulo,University of São Paulo,São Paulo,,São Paulo,Brazil,la,-23.547,-46.636,036rp1748,I17974374,university,1069,,
-argonne-national-laboratory,Argonne National Laboratory,Argonne,,Lemont,United States,us,41.674,-88.002,05gvnxz63,I1282105669,institute,1063,,
-harvard-university,Harvard University,Harvard,,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,1047,,
-university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,us,42.278,-83.741,00jmfr291,I27837315,university,1044,,
-shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,1035,,
-university-of-jyvaskyla,University of Jyväskylä,Jyväskylä,,Jyväskylä,Finland,eu,62.241,25.721,05n3dz165,I94722563,university,1033,,
-imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,uk,51.509,-0.126,041kmwe10,I47508984,university,1031,,
-tu-dortmund,TU Dortmund,Dortmund,,Dortmund,Germany,eu,51.515,7.466,01k97gp34,I200332995,university,1028,,
-kek,"KEK, Tsukuba",KEK,,Tsukuba,Japan,ea,36.083,140.117,01g5y5k24,I138728355,institute,1024,,
-institute-for-nuclear-research,"Institute for Nuclear Research, Moscow",INR Moscow,,Moscow,Russia,ru,55.752,37.618,01a1xfd09,I4210102177,institute,1020,,
-czech-technical-university,"Czech Technical University, Prague",CTU Prague,,Prague,Czechia,eu,50.088,14.421,03kqpb082,I44504214,university,1016,,
-university-of-glasgow,University of Glasgow,Glasgow,,Glasgow,United Kingdom,uk,55.865,-4.258,00vtgdb53,I7882870,university,1015,,
-indiana-university,Indiana University,Indiana,,Bloomington,United States,us,39.165,-86.526,01kg8sb98,I592451,university,1006,,
-gran-sasso-national-laboratory,Gran Sasso National Laboratory,Gran Sasso,,L’Aquila,Italy,eu,42.351,13.4,02s8k0k61,I2800738734,institute,,,"one of the largest underground laboratories: XENON, CUORE, LEGEND, DarkSide"
-snolab,"SNOLAB, Sudbury",SNOLAB,,Sudbury,Canada,ca,46.49,-80.99,04ys6zh37,I4210155342,institute,,,"two kilometres down, on the site where SNO showed that neutrinos change (2001)"
-triumf,"TRIUMF, Vancouver",TRIUMF,,Vancouver,Canada,ca,49.25,-123.119,03kgj4539,I1304378839,institute,,,Canada's accelerator laboratory
-paul-scherrer-institute,"Paul Scherrer Institute, Villigen",PSI,,Villigen,Switzerland,eu,47.527,8.215,03eh3y714,I2802229908,institute,,,"the most intense muon beams: muons that turn into electrons, the neutron’s electric dipole"
-princeton-university,Princeton University,Princeton,,Princeton,United States,us,40.349,-74.659,00hx57361,I20089843,university,,,"the trigger, neutrinos and dark matter from tabletop to telescope"
-caltech,Caltech,Caltech,,Pasadena,United States,us,34.148,-118.145,05dxps055,I122411786,university,,,"Higgs, long-lived particles, networks for the LHC"
-columbia-university,Columbia University,Columbia,,New York,United States,us,40.714,-74.006,00hj8s172,I78577930,university,980,,leads XENON; neutrinos at Nevis Labs
-tifr,"TIFR, Mumbai",TIFR,,Mumbai,India,sa,19.073,72.883,03ht1xw27,I11947397,university,,,"India's centre for the field, with the Ooty cosmic-ray array"
-jefferson-lab,Jefferson Lab,Jefferson Lab,,Newport News,United States,us,36.98,-76.43,02vwzrd76,I29801172,institute,,,"the inside of the proton, seen with electrons"
-eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,,,"pixels for CMS, precision experiments at PSI"
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_higgs,n_flavour,n_qcd,n_neutrinos,n_dark,n_precision,n_sky,n_detectors,n_data,n_accelerators
+cern,"CERN, Geneva",CERN,,Geneva,Switzerland,eu,46.202,6.146,01ggx4157,I67311998,institute,2810,7488,,1723,944,1174,153,342,141,,712,104,165
+universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,"with IJCLab, once the Orsay laboratory",Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,2535,5922,,1383,1056,1026,291,241,109,274,268,53,50
+desy,"DESY, Hamburg",DESY,,Hamburg,Germany,eu,53.551,9.993,01js2sh04,I2801876189,institute,2227,4988,,1564,480,684,77,264,81,556,231,60,74
+frascati-national-laboratory,Frascati National Laboratory,Frascati,,Frascati,Italy,eu,41.809,12.679,049jf1a25,I4210142660,institute,1986,4697,,1190,1148,716,94,179,85,,214,33,34
+institute-of-high-energy-physics,"Institute of High Energy Physics, Beijing",IHEP Beijing,,Beijing,China,ea,39.907,116.397,03v8tnc06,I4210137180,institute,1786,5769,,1242,1219,472,228,207,71,191,351,73,98
+irfu,"Irfu, CEA Saclay",CEA Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,05k705z76,I4210165232,institute,1746,3504,,1133,348,680,158,129,44,164,146,32,19
+ohio-state-university,Ohio State University,Ohio State,,Columbus,United States,us,39.961,-82.999,00rs6vg23,I52357470,university,1743,3117,,1140,,803,,104,47,204,78,29,
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,1700,4153,,1042,1112,611,98,173,48,,159,40,13
+universite-paris-cite,Université Paris Cité,Paris Cité,with the APC laboratory,Paris,France,eu,48.853,2.349,05f82e368,I204730241,university,1697,4132,,742,844,559,212,201,76,465,192,34,36
+university-of-bologna,University of Bologna,Bologna,with its INFN section,Bologna,Italy,eu,44.494,11.339,01111rn36,I9360294,university,1688,3240,,1076,417,580,100,143,39,183,147,37,34
+sapienza-university-of-rome,Sapienza University of Rome,Sapienza,,Rome,Italy,eu,41.892,12.511,02be6w209,I861853513,university,1649,3285,,1089,370,503,163,216,63,103,145,32,37
+mit,MIT,MIT,,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,1604,3320,,700,668,586,215,176,42,189,114,48,28
+rutherford-appleton-laboratory,Rutherford Appleton Laboratory,Rutherford,,Didcot,United Kingdom,uk,51.609,-1.242,03gq8fr08,I1286704778,institute,1579,2990,,1165,703,373,63,125,57,,110,26,16
+autonomous-university-of-madrid,Autonomous University of Madrid,UAM Madrid,"with its joint theory institute, the IFT",Madrid,Spain,eu,40.416,-3.703,01cby8j38,I63634437,university,1554,2718,,1282,,365,174,180,70,,79,22,
+university-of-wisconsin-madison,University of Wisconsin–Madison,Wisconsin,,Madison,United States,us,43.073,-89.401,01y2jtd41,I135310074,university,1532,2790,,1107,,332,133,181,45,311,91,33,
+jinr,"JINR, Dubna",JINR,,Dubna,Russia,ru,56.74,37.186,044yd9t77,I32699454,institute,1510,5554,,887,666,1055,274,163,73,140,251,70,70
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,1507,4109,,1053,1103,492,124,208,72,,96,34,32
+university-of-chicago,University of Chicago,Chicago,"its count includes Fermilab and Argonne, which it helps run",Chicago,United States,us,41.85,-87.65,024mw5h28,I40347166,university,1506,3222,,804,,426,198,263,57,217,164,41,40
+university-of-tokyo,University of Tokyo,Tokyo,"with ICRR, which runs Super-Kamiokande",Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,1504,3977,,784,368,502,223,333,98,432,148,31,41
+brookhaven-national-laboratory,Brookhaven National Laboratory,Brookhaven,,Upton,United States,us,40.87,-72.887,02ex6cf31,I200870766,institute,1475,3457,,698,,1028,187,111,73,,165,32,36
+university-of-pisa,University of Pisa,Pisa,with its INFN section,Pisa,Italy,eu,43.709,10.404,03ad39j10,I108290504,university,1469,2893,,1070,500,349,,121,75,176,134,33,28
+heidelberg-university,Heidelberg University,Heidelberg,,Heidelberg,Germany,eu,49.408,8.691,038t36y30,I223822909,university,1462,3144,,664,651,757,,137,43,140,112,29,23
+charles-university,"Charles University, Prague",Charles,,Prague,Czechia,eu,50.088,14.421,024d6js02,I21250087,university,1453,2613,,1126,340,435,85,73,50,,79,25,
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,uk,51.752,-1.256,052gg0110,I40120149,university,1453,3302,,703,911,,144,185,47,216,149,36,22
+nikhef,"Nikhef, Amsterdam",Nikhef,,Amsterdam,Netherlands,eu,52.374,4.89,00f9tz983,I4210093566,institute,1446,2885,,701,692,585,69,121,47,112,119,35,
+university-of-athens,University of Athens,Athens,,Athens,Greece,eu,37.984,23.728,04gnjpq42,I200777214,university,1427,2342,,1075,,573,,,30,,,21,
+university-of-valencia,University of Valencia,Valencia,with IFIC,Valencia,Spain,eu,39.474,-0.38,043nxc105,I16097986,university,1419,3597,,891,915,,391,222,131,,158,28,
+institute-of-nuclear-physics,"Institute of Nuclear Physics, Krakow",IFJ Krakow,,Krakow,Poland,eu,50.061,19.937,01n78t774,I4210106918,institute,1406,3274,,640,813,728,,,40,224,79,27,19
+uc-berkeley,UC Berkeley,UC Berkeley,with the Berkeley Lab,Berkeley,United States,us,37.872,-122.273,01an7q238,I95457486,university,1403,2680,,,,563,206,344,34,187,100,43,15
+lip,"LIP, Lisbon",LIP,,Lisbon,Portugal,eu,38.717,-9.133,01hys1667,I2800204708,institute,1395,2352,,1114,,427,,87,34,94,91,33,
+university-of-mainz,University of Mainz,Mainz,,Mainz,Germany,eu,49.982,8.28,023b0x485,I197323543,university,1385,3282,,721,601,,129,226,103,127,102,27,
+ihep,"IHEP, Protvino",Protvino,,Protvino,Russia,ru,54.868,37.216,03kn4xv14,I3129407955,institute,1380,2723,,772,666,596,,,44,,,20,
+university-of-maryland,"University of Maryland, College Park",Maryland,,College Park,United States,us,38.981,-76.937,047s2c258,I66946132,university,1363,2802,,661,653,374,115,230,52,322,66,27,32
+boston-university,Boston University,Boston,,Boston,United States,us,42.358,-71.06,05qwgg493,I111088046,university,1356,2261,,1122,,335,72,88,49,94,,22,39
+sorbonne-universite,Sorbonne Université,Sorbonne,with LPNHE,Paris,France,eu,48.853,2.349,02en5vm52,I39804081,university,1353,2889,,777,659,,72,217,61,260,97,21,20
+university-of-genoa,University of Genoa,Genoa,with its INFN section,Genoa,Italy,eu,44.405,8.944,0107c5v14,I83816512,university,1353,2501,,1032,410,353,120,111,48,,104,29,
+university-of-naples-federico-ii,University of Naples Federico II,Naples Federico II,,Naples,Italy,eu,40.852,14.268,05290cv24,I71267560,university,1345,2597,,1025,,317,65,156,62,141,126,34,
+university-of-pavia,University of Pavia,Pavia,with its INFN section,Pavia,Italy,eu,45.192,9.159,00s6t1f81,I25217355,university,1341,2440,,1022,,542,,,43,,143,27,
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,1319,3960,,702,667,614,112,148,38,165,221,39,50
+mephi,"MEPhI, Moscow",MEPhI,,Moscow,Russia,ru,55.752,37.618,04w8z7f34,I887846188,university,1319,3367,,768,,783,99,106,39,225,131,32,39
+fermilab,Fermilab,Fermilab,,Batavia,United States,us,41.85,-88.313,020hgte69,I1314696892,institute,1315,3153,,793,,316,277,361,83,100,232,57,47
+university-of-liverpool,University of Liverpool,Liverpool,,Liverpool,United Kingdom,uk,53.411,-2.978,04xs57h96,I146655781,university,1295,2667,,652,668,499,71,118,66,,125,24,19
+university-of-iowa,University of Iowa,Iowa,,Iowa City,United States,us,41.661,-91.53,036jqmy94,I126307644,university,1294,2150,,1128,,360,,,40,,74,22,
+agh-university,"AGH University, Krakow",AGH Krakow,,Krakow,Poland,eu,50.061,19.937,00bas1c41,I686019,university,1293,2722,,866,655,603,,,37,,82,24,14
+moscow-state-university,Moscow State University,Moscow State,with the Skobeltsyn Institute,Moscow,Russia,ru,55.752,37.618,010pmpe69,I19880235,university,1288,3385,,841,509,467,103,124,33,330,64,39,21
+university-of-zurich,University of Zurich,Zurich,,Zurich,Switzerland,eu,47.367,8.55,02crff812,I202697423,university,1285,2495,,816,696,322,57,144,85,,86,27,
+university-of-padua,University of Padua,Padua,,Padua,Italy,eu,45.408,11.886,00240q980,I138689650,university,1278,2981,,614,523,457,135,141,59,267,143,33,30
+yerevan-physics-institute,Yerevan Physics Institute,Yerevan,,Yerevan,Armenia,ru,40.181,44.514,00ad27c73,I132091411,institute,1277,2323,,857,,594,,,,,,,
+stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,1276,2716,,661,,,140,338,,225,124,48,80
+university-of-bonn,University of Bonn,Bonn,,Bonn,Germany,eu,50.734,7.095,041nas322,I135140700,university,1266,2836,,670,566,529,,99,68,,111,20,
+kurchatov-institute,Kurchatov Institute,Kurchatov,with ITEP and the Gatchina institute (PNPI),Moscow,Russia,ru,55.752,37.618,00n1nz186,I2800235667,institute,1265,3732,,651,591,718,234,106,32,,131,32,32
+rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,1264,2698,,795,662,324,88,94,47,274,92,33,23
+savoie-mont-blanc-university,"Savoie Mont Blanc University, Annecy",Annecy,with LAPP,Chambéry,France,eu,45.566,5.921,04gqg1a07,I70900168,university,1262,2450,,865,679,,,115,61,130,,17,
+university-of-belgrade,University of Belgrade,Belgrade,,Belgrade,Serbia,eu,44.804,20.465,02qsmb048,I4068193,university,1248,2034,,1097,,378,,,30,,,,
+national-centre-for-nuclear-research,"National Centre for Nuclear Research, Warsaw",NCBJ Warsaw,,Warsaw,Poland,eu,52.23,21.012,00nzsxq20,I4210097150,institute,1247,2957,,626,892,597,57,84,48,,,19,
+grenoble-alpes-university,Grenoble Alpes University,Grenoble,with LPSC,Saint-Martin-d'Hères,France,eu,45.179,5.763,02rx3b187,I899635006,university,1216,2289,,666,,431,59,128,,161,86,17,32
+bogazici-university,Boğaziçi University,Boğaziçi,,Istanbul,Turkey,me,41.014,28.95,03z9tma90,I4405392,university,1214,1856,,1084,,324,,,30,,,18,
+yale-university,Yale University,Yale,,New Haven,United States,us,41.308,-72.928,03v76x132,I32971472,university,1203,2168,,,,552,184,132,,143,77,29,
+karlsruhe-institute-of-technology,Karlsruhe Institute of Technology,Karlsruhe,,Karlsruhe,Germany,eu,49.009,8.404,04t3en479,I102335020,university,1201,2775,,876,350,,147,160,62,277,154,38,13
+university-of-turin,University of Turin,Turin,,Turin,Italy,eu,45.07,7.687,048tbm396,I55143463,university,1198,3147,,,589,531,,93,34,321,173,37,25
+stony-brook-university,Stony Brook University,Stony Brook,,Stony Brook,United States,us,40.926,-73.141,05qghxh33,I59553526,university,1169,2406,,622,,666,119,106,,114,75,27,
+mpi-for-physics,"MPI for Physics, Munich",MPI Munich,,Munich,Germany,eu,48.137,11.575,0079jjr10,I4210089019,institute,1167,2507,,693,,385,157,195,39,181,113,20,13
+university-of-hamburg,University of Hamburg,Hamburg,,Hamburg,Germany,eu,53.551,9.993,00g30e956,I159176309,university,1164,2351,,904,,345,,133,,197,113,27,29
+slac,SLAC,SLAC,,Menlo Park,United States,us,37.454,-122.182,05gzmn429,I2801935854,institute,1156,2415,,645,,,112,266,,189,109,45,77
+university-of-manchester,University of Manchester,Manchester,,Manchester,United Kingdom,uk,53.481,-2.237,027m9bs27,I28407311,university,1140,2662,,670,922,,104,87,61,,79,25,23
+university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,uk,52.2,0.117,013meh722,I241749,university,1126,2105,,691,603,,65,72,36,,72,19,
+ifin-hh,"IFIN-HH, Bucharest",IFIN-HH,,Măgurele,Romania,eu,44.35,26.033,00d3pnh21,I4210092312,institute,1123,2243,,631,617,456,,,37,,57,,
+university-of-edinburgh,University of Edinburgh,Edinburgh,,Edinburgh,United Kingdom,uk,55.952,-3.196,01nrxwf90,I98677209,university,1122,2122,,610,603,,68,97,42,,70,18,
+university-of-clermont-auvergne,University of Clermont Auvergne,Clermont,with its corpuscular physics laboratory,Clermont-Ferrand,France,eu,45.78,3.087,01a8ajp46,I198244214,university,1113,2172,,631,632,468,,,38,,,,
+aix-marseille-universite,Aix-Marseille Université,Aix-Marseille,with CPPM,Marseille,France,eu,43.297,5.381,035xkbk20,I21491767,university,1109,2205,,656,673,,65,85,60,108,91,,
+budker-institute,"Budker Institute, Novosibirsk",Budker,,Novosibirsk,Russia,ru,54.85,83.114,03e5eem51,I4843557,institute,1107,3139,,,977,321,,,72,,79,21,74
+university-of-birmingham,University of Birmingham,Birmingham,,Birmingham,United Kingdom,uk,52.481,-1.9,03angcq70,I79619799,university,1104,2073,,,608,436,,75,32,,86,,
+michigan-state-university,Michigan State University,Michigan State,,East Lansing,United States,us,42.737,-84.484,05hs6h993,I87216513,university,1103,2062,,630,,410,108,,30,173,57,24,32
+national-technical-university-of-athens,National Technical University of Athens,NTUA,,Athens,Greece,eu,37.984,23.728,03cx6bg69,I174458059,university,1083,1756,,984,,,,,,,,18,
+lebedev-institute,"Lebedev Institute, Moscow",Lebedev,,Moscow,Russia,ru,55.752,37.618,01jkd3546,I118517470,institute,1078,2498,,760,395,,,,40,180,63,,21
+university-of-copenhagen,University of Copenhagen,Copenhagen,,Copenhagen,Denmark,eu,55.676,12.566,035b05819,I124055696,university,1077,1831,,602,,408,76,,,167,,,
+tbilisi-state-university,Tbilisi State University,Tbilisi State,,Tbilisi,Georgia,ru,41.691,44.834,05fd1hd85,I102808428,university,1073,1708,,910,,,,,32,,,,12
+university-of-sao-paulo,University of São Paulo,São Paulo,,São Paulo,Brazil,la,-23.547,-46.636,036rp1748,I17974374,university,1070,2227,,594,,610,,122,32,182,63,,
+argonne-national-laboratory,Argonne National Laboratory,Argonne,,Lemont,United States,us,41.674,-88.002,05gvnxz63,I1282105669,institute,1064,2211,,707,,413,131,,39,,101,21,36
+harvard-university,Harvard University,Harvard,,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,1050,2084,,634,,,137,122,,317,,28,48
+university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,us,42.278,-83.741,00jmfr291,I27837315,university,1045,2001,,630,439,,95,145,38,,71,20,
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,1036,2586,,692,551,,154,226,60,,91,23,
+university-of-jyvaskyla,University of Jyväskylä,Jyväskylä,,Jyväskylä,Finland,eu,62.241,25.721,05n3dz165,I94722563,university,1033,2223,,625,,682,87,91,,,73,19,
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,uk,51.509,-0.126,041kmwe10,I47508984,university,1031,2111,,634,633,,90,128,39,,86,25,
+tu-dortmund,TU Dortmund,Dortmund,,Dortmund,Germany,eu,51.515,7.466,01k97gp34,I200332995,university,1029,1935,,616,607,,,,45,217,61,19,
+kek,"KEK, Tsukuba",KEK,,Tsukuba,Japan,ea,36.083,140.117,01g5y5k24,I138728355,institute,1025,2965,,694,380,,101,110,82,,182,28,55
+institute-for-nuclear-research,"Institute for Nuclear Research, Moscow",INR Moscow,,Moscow,Russia,ru,55.752,37.618,01a1xfd09,I4210102177,institute,1020,2926,,,477,466,217,145,47,277,101,33,27
+czech-technical-university,"Czech Technical University, Prague",CTU Prague,,Prague,Czechia,eu,50.088,14.421,03kqpb082,I44504214,university,1017,2179,,,,634,109,,,,116,21,
+university-of-glasgow,University of Glasgow,Glasgow,,Glasgow,United Kingdom,uk,55.865,-4.258,00vtgdb53,I7882870,university,1016,2096,,668,617,,,,47,,97,20,
+indiana-university,Indiana University,Indiana,,Bloomington,United States,us,39.165,-86.526,01kg8sb98,I592451,university,1007,2376,,604,610,348,90,,51,,,19,17
+gran-sasso-national-laboratory,Gran Sasso National Laboratory,Gran Sasso,,L’Aquila,Italy,eu,42.351,13.4,02s8k0k61,I2800738734,institute,,,"one of the largest underground laboratories: XENON, CUORE, LEGEND, DarkSide",,,,204,218,,139,99,,
+snolab,"SNOLAB, Sudbury",SNOLAB,,Sudbury,Canada,ca,46.49,-80.99,04ys6zh37,I4210155342,institute,,,"two kilometres down, on the site where SNO showed that neutrinos change (2001)",,,,,77,,,,,
+triumf,"TRIUMF, Vancouver",TRIUMF,,Vancouver,Canada,ca,49.25,-123.119,03kgj4539,I1304378839,institute,,,Canada's accelerator laboratory,598,,,107,124,31,,75,,
+paul-scherrer-institute,"Paul Scherrer Institute, Villigen",PSI,,Villigen,Switzerland,eu,47.527,8.215,03eh3y714,I2802229908,institute,,,"the most intense muon beams: muons that turn into electrons, the neutron’s electric dipole",671,,,,,81,,78,20,32
+princeton-university,Princeton University,Princeton,,Princeton,United States,us,40.349,-74.659,00hx57361,I20089843,university,,,"the trigger, neutrinos and dark matter from tabletop to telescope",,,,57,153,,,,,15
+caltech,Caltech,Caltech,,Pasadena,United States,us,34.148,-118.145,05dxps055,I122411786,university,871,1695,"Higgs, long-lived particles, networks for the LHC",612,,,81,129,41,130,79,23,31
+columbia-university,Columbia University,Columbia,,New York,United States,us,40.714,-74.006,00hj8s172,I78577930,university,981,1728,leads XENON; neutrinos at Nevis Labs,,,,84,114,,153,60,20,24
+tifr,"TIFR, Mumbai",TIFR,,Mumbai,India,sa,19.073,72.883,03ht1xw27,I11947397,university,,,"India's centre for the field, with the Ooty cosmic-ray array",628,,,,,30,,,16,14
+jefferson-lab,Jefferson Lab,Jefferson Lab,,Newport News,United States,us,36.98,-76.43,02vwzrd76,I29801172,institute,,,"the inside of the proton, seen with electrons",,,368,,,,,,26,28
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,,1701,"pixels for CMS, precision experiments at PSI",632,,,,94,49,97,98,22,15

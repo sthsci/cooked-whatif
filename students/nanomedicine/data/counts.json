@@ -5,12 +5,74 @@
   "cut": 72
  },
  "highly_cited": {
-  "n": 20609,
-  "smallest": 71
+  "n": 20627,
+  "smallest": 50
  },
  "papers": {
-  "n": 156977
+  "n": 156967,
+  "smallest": 176
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "rna": {
+   "n": 4353,
+   "smallest": 18,
+   "source": "openalex"
+  },
+  "carriers": {
+   "n": 7170,
+   "smallest": 28,
+   "source": "openalex"
+  },
+  "tumour": {
+   "n": 14004,
+   "smallest": 54,
+   "source": "openalex"
+  },
+  "genes": {
+   "n": 2479,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "immune": {
+   "n": 3471,
+   "smallest": 15,
+   "source": "openalex"
+  },
+  "barriers": {
+   "n": 3502,
+   "smallest": 14,
+   "source": "openalex"
+  },
+  "release": {
+   "n": 5908,
+   "smallest": 20,
+   "source": "openalex"
+  },
+  "nature": {
+   "n": 1260,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "imaging": {
+   "n": 12501,
+   "smallest": 50,
+   "source": "openalex"
+  },
+  "fate": {
+   "n": 5606,
+   "smallest": 20,
+   "source": "openalex"
+  },
+  "making": {
+   "n": 3190,
+   "smallest": 11,
+   "source": "openalex"
+  },
+  "clinic": {
+   "n": 2289,
+   "smallest": 9,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

@@ -5,12 +5,69 @@
   "cut": 28
  },
  "highly_cited": {
-  "n": 5552,
-  "smallest": 26
+  "n": 5560,
+  "smallest": 20
  },
  "papers": {
-  "n": 44625
+  "n": 44624,
+  "smallest": 65
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "engine": {
+   "n": 1112,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "start": {
+   "n": 656,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "replication": {
+   "n": 2312,
+   "smallest": 11,
+   "source": "openalex"
+  },
+  "damage": {
+   "n": 1957,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "spindle": {
+   "n": 970,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "kinetochore": {
+   "n": 1083,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "chromosomes": {
+   "n": 1746,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "destruction": {
+   "n": 597,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "cytokinesis": {
+   "n": 2119,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "meiosis": {
+   "n": 1149,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "cancer": {
+   "n": 757,
+   "smallest": 4,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

@@ -5,12 +5,69 @@
   "cut": 53
  },
  "highly_cited": {
-  "n": 15960,
-  "smallest": 44
+  "n": 15989,
+  "smallest": 27
  },
  "papers": {
-  "n": 142864
+  "n": 142918,
+  "smallest": 95
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "language": {
+   "n": 3278,
+   "smallest": 9,
+   "source": "openalex"
+  },
+  "reasoning": {
+   "n": 671,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "vision": {
+   "n": 3264,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "generative": {
+   "n": 2517,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "rl": {
+   "n": 2724,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "robots": {
+   "n": 983,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "theory": {
+   "n": 2222,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "causal": {
+   "n": 1083,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "graphs": {
+   "n": 2450,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "safety": {
+   "n": 3991,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "systems": {
+   "n": 1254,
+   "smallest": 4,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }

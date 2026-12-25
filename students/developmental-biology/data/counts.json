@@ -5,12 +5,69 @@
   "cut": 21
  },
  "highly_cited": {
-  "n": 3249,
-  "smallest": 18
+  "n": 3252,
+  "smallest": 15
  },
  "papers": {
-  "n": 48455
+  "n": 48477,
+  "smallest": 75
  },
- "topics": {},
- "counted": "2026-12-24"
+ "topics": {
+  "axes": {
+   "n": 2743,
+   "smallest": 15,
+   "source": "openalex"
+  },
+  "segments": {
+   "n": 887,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "stem": {
+   "n": 2888,
+   "smallest": 16,
+   "source": "openalex"
+  },
+  "dish": {
+   "n": 704,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "brain": {
+   "n": 1142,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "organs": {
+   "n": 1185,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "mechanics": {
+   "n": 854,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "genomics": {
+   "n": 1733,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "regeneration": {
+   "n": 261,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "evodevo": {
+   "n": 201,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "zoo": {
+   "n": 1930,
+   "smallest": 8,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-25"
 }
