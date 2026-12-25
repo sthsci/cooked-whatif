@@ -5,23 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Make your university #1</title>
 <meta name="description" content="Pick any university in the UK, the EU, the US or the world and see the smallest change to a real league table's recipe that puts it top: Complete University Guide, Guardian, Times, QS, THE and ARWU for the UK; THE, ARWU and Leiden for the EU, the US and all 3,304 universities worldwide. Built with Claude as a test.">
-<script src="../assets/nav.js?v=8effd68b"></script>
+<script src="../assets/nav.js?v=d105c2ca"></script>
 <style>
 :root {
   color-scheme: light;
-  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
-  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --l0: #1baf7a; --l1: #2a78d6; --l2: #eb6834; --l3: #b8327a; --up: #1baf7a; --down: #d6453d;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --l0: #199e70; --l1: #3987e5; --l2: #d95926; --l3: #c4458b; --up: #199e70; --down: #e0605a;
-  }
+  :root { color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -58,9 +49,10 @@ section { padding: 30px 0 4px; }
 .release .basis { color: var(--ink-2); margin: 4px 0 0; }
 .banner { margin: 12px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--chip); font-size: 14px; }
 .meter { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 18px 0 4px; }
-.meter div { border-radius: 8px; padding: 8px 10px; background: var(--chip); color: var(--ink-3); font-size: 12.5px; line-height: 1.3; min-height: 54px; }
+.meter div { border-radius: 8px; padding: 8px 10px; background: var(--chip); color: var(--ink-2); font-size: 12.5px; line-height: 1.3; min-height: 54px; }
 .meter div b { display: block; font-size: 13.5px; }
-.meter div.on { color: #fff; }
+.meter .mk { margin-right: 4px; vertical-align: -3px; }
+@media (max-width: 560px) { .meter { grid-template-columns: 1fr 1fr; } }
 .meter div.past { color: var(--ink-2); }
 .meter-cap { font-size: 12px; color: var(--ink-3); margin: 0; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 16px; }
@@ -68,6 +60,11 @@ section { padding: 30px 0 4px; }
 .tile .k { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); }
 .tile .v { font-size: 22px; font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
 .tile .n { font-size: 12.5px; color: var(--ink-2); }
+.lv { border-radius: 6px; padding: 0 7px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.tile .lv { display: inline-block; margin: 2px 0; }
+/* accessible mode: no words on a colour, but a dark outline and the shape of the step */
+html[data-access="on"] :is(.lv, .meter div.on) { background: var(--card); color: var(--ink); outline: 2px solid var(--ink); }
+html[data-access="on"] :not(.v) > .lv { margin: 0 4px; }
 .fine { font-size: 12.5px; color: var(--ink-3); margin: 14px 0 0; border-top: 1px dashed var(--line); padding-top: 10px; }
 
 /* charts */
@@ -105,10 +102,12 @@ table.rank tr.me td { background: color-mix(in srgb, var(--accent) 12%, transpar
 @media (max-width: 900px) { .levels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .levels h4 { margin: 0 0 6px; font-size: 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; }
-.chips button { border: 0; border-radius: 999px; padding: 3px 9px; font: 12px var(--font); cursor: pointer; color: #fff; }
+.chips button { border: 0; border-radius: 999px; padding: 3px 9px; font: 12px var(--font); cursor: pointer; }
+html[data-access="on"] .chips button:not(.more) { background: var(--card); color: var(--ink); box-shadow: inset 0 0 0 1px var(--edge); }
 .chips button[aria-current="true"] { outline: 2px solid var(--ink); outline-offset: 1px; }
 .method { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 6px 36px; }
 .method p { color: var(--ink-2); margin: 0 0 10px; font-size: 14px; }
+#betaKey { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-bottom: 4px; }
 #betaPlot { width: 100%; height: auto; display: block; }
 table.recipes { border-collapse: collapse; font-size: 13px; width: 100%; margin: 6px 0 14px; }
 table.recipes td, table.recipes th { border-bottom: 1px solid var(--grid); padding: 5px 8px; text-align: left; vertical-align: top; }
@@ -116,7 +115,7 @@ table.recipes th { color: var(--ink-3); font-weight: 600; font-size: 11.5px; tex
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
 .sr { position: absolute; left: -9999px; }
 [hidden] { display: none !important; }
-.more { border: 1px dashed var(--line); background: transparent; color: var(--ink-2); border-radius: 999px; padding: 3px 9px; font: 12px var(--font); cursor: pointer; }
+.chips .more { border: 1px dashed var(--ink-3); background: transparent; color: var(--ink-2); border-radius: 999px; padding: 3px 9px; font: 12px var(--font); cursor: pointer; }
 </style>
 <!-- brand -->
 <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
@@ -138,11 +137,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Make your university #1">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Make your university #1","description":"Pick any university in the UK, the EU, the US or the world and see the smallest change to a real league table's recipe that puts it top: Complete University Guide, Guardian, Times, QS, THE and ARWU for the UK; THE, ARWU and Leiden for the EU, the US and all 3,304 universities worldwide. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/universities/number-one.html","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://explore-education-statistics.service.gov.uk","https://www.officeforstudents.org.uk","https://2021.ref.ac.uk"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/universities","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Make your university #1","description":"Pick any university in the UK, the EU, the US or the world and see the smallest change to a real league table's recipe that puts it top: Complete University Guide, Guardian, Times, QS, THE and ARWU for the UK; THE, ARWU and Leiden for the EU, the US and all 3,304 universities worldwide. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/universities/number-one.html","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://explore-education-statistics.service.gov.uk","https://www.officeforstudents.org.uk","https://2021.ref.ac.uk"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/universities","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -265,6 +265,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
        </div>
        <div>
         <p style="margin-bottom:4px"><b>What the shared standing rewards</b>, with every other measure held fixed (posterior mean and 90% interval, in standard deviations):</p>
+        <p id="betaKey"></p>
         <svg id="betaPlot" role="img" aria-label="Posterior effect of each measure on the shared standing"></svg>
        </div>
       </div>
@@ -310,6 +311,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   ];
   const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  // the four steps, of fudge and of belief (--l0 to --l3): words on the colour, in an ink that can be read on it (in accessible mode on
+  // plain ground, see .lv), and a mark, which in accessible mode has a shape of its own
+  const step = k => { if (Paint.on) return ""; const c = css(`--l${k}`); return `background:${c};color:${Paint.ink(c)}`; };
+  const mark = (k, px = 14) => Paint.icon(k, `var(--l${k})`, px);
+  const pill = (k, text) => `<span class="lv" style="${step(k)}">${text}</span>`;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const ord = n => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
   const pct = x => Math.round(x * 100);
@@ -437,7 +443,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     for (let s = 0; s < S; s++) { rc[s] = corr(sc, sm.thR[s]); if (rc[s] >= sm.rho[s]) hit++; }
     return { p: hit / S, rho: Array.from(rc).sort((a, b) => a - b)[S >> 1] };
   }
-  const grade = p => p >= 0.25 ? ["As believable as a real league table", "--l0"] : p >= 0.05 ? ["Raises an eyebrow", "--l1"] : p >= 0.01 ? ["A stretch", "--l2"] : ["Nobody would buy it", "--l3"];
+  const grade = p => p >= 0.25 ? ["As believable as a real league table", 0] : p >= 0.05 ? ["Raises an eyebrow", 1] : p >= 0.01 ? ["A stretch", 2] : ["Nobody would buy it", 3];
   const fmtBel = p => p === 0 ? "<0.5%" : p >= 0.995 ? ">99%" : p < 0.01 ? "0.5%" : Math.round(p * 100) + "%";
   const fmtOdds = p => p === 0 ? "<0.05%" : p < 0.01 ? (p * 100).toFixed(2) + "%" : p < 0.1 ? (p * 100).toFixed(1) + "%" : Math.round(p * 100) + "%";
 
@@ -549,7 +555,6 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const ranked = c.field.filter(k => t.ranks[k] != null);
     const rho = ranked.length > 4 ? spearman(ranked.map(k => score(k, c.w)), ranked.map(k => -t.ranks[k])) : null;
     const lvl = sol.level;
-    const colours = [css("--l0"), css("--l1"), css("--l2"), css("--l3")];
     const capped = D.z_cap ? `values beyond ${D.z_cap} standard deviations count as ${D.z_cap}; ` : "";
     document.getElementById("release").innerHTML = `
       <div class="stamp"><span>Press release · for immediate release</span><span>${E.place[0].toUpperCase() + E.place.slice(1)} · ${esc(t.short)}-based edition</span></div>
@@ -558,14 +563,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <p class="basis">${basis}</p>
       ${realOne.length ? `<p class="banner">${esc(uni.short)} already tops the real ${esc(realOne.join(" and "))} among ${E.place} universities. No fudge needed there.</p>` : ""}
       <div class="meter" role="img" aria-label="Fudge level ${lvl + 1} of 4: ${esc(D.levels[lvl])}">
-        ${D.levels.map((l, k) => `<div class="${k === lvl ? "on" : k < lvl ? "past" : ""}" style="${k === lvl ? `background:${colours[k]}` : ""}"><b>${k + 1} · ${esc(l)}</b>${esc(LEVEL_TEXT[k])}</div>`).join("")}
+        ${D.levels.map((l, k) => `<div class="${k === lvl ? "on" : k < lvl ? "past" : ""}" style="${k === lvl ? step(k) : ""}"><b>${Paint.on ? mark(k, 16) : ""}${k + 1} · ${esc(l)}</b>${esc(LEVEL_TEXT[k])}</div>`).join("")}
       </div>
-      <p class="meter-cap">Fudge level: how far we had to go.</p>
+      <p class="meter-cap">Fudge level ${lvl + 1} of 4: how far we had to go.</p>
       <div class="tiles">
         <div class="tile"><div class="k">Weight moved</div><div class="v">${moved} points</div><div class="n">out of 100, from the ${esc(t.short)} recipe</div></div>
         <div class="tile"><div class="k">Real position</div><div class="v">${real[0]}</div><div class="n">${real[1]}</div></div>
         <div class="tile"><div class="k">Field</div><div class="v">${c.field.length.toLocaleString("en")}</div><div class="n">${fname ? esc(fieldNoun(fname)) : `${E.place} universities: all of them`}</div></div>
-        ${c.bel ? (() => { const g = grade(c.bel.p), sm = sims(c.field), pf = sm.first[sm.pos.get(c.i)]; return `<div class="tile"><div class="k">Believability</div><div class="v" style="color:var(${g[1]})">${fmtBel(c.bel.p)}</div><div class="n">${g[0]}</div></div>
+        ${c.bel ? (() => { const g = grade(c.bel.p), sm = sims(c.field), pf = sm.first[sm.pos.get(c.i)]; return `<div class="tile"><div class="k">Believability</div><div class="v">${pill(g[1], fmtBel(c.bel.p))}</div><div class="n">${g[0]}</div></div>
         <div class="tile"><div class="k">Honest chance of #1</div><div class="v">${fmtOdds(pf)}</div><div class="n">in a believable league table${fname ? " of " + esc(fieldNoun(fname)) : ""}</div></div>`; })() : ""}
         <div class="tile"><div class="k">Still agrees with the real ${esc(t.short)}</div><div class="v">${rho == null ? "–" : "ρ = " + rho.toFixed(2)}</div><div class="n">${rho == null ? "too few ranked to compare" : rho > 0.8 ? "close enough to sound credible" : rho > 0.5 ? "a family resemblance" : "barely the same sport"}</div></div>
       </div>
@@ -586,7 +591,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       s += `<rect x="${labW}" y="${y + 3}" width="${Math.max(0, x(c.base[j]) - labW)}" height="18" rx="3" fill="none" stroke="${ink3}" stroke-dasharray="3 2"/>`;
       s += `<rect x="${labW}" y="${y + 6}" width="${Math.max(0, x(c.w[j]) - labW)}" height="12" rx="2" fill="${acc}"/>`;
       const dt = Math.round(d * 100);
-      s += `<text x="${W - 4}" y="${y + 16}" font-size="13.5" text-anchor="end" fill="${dt > 0 ? up : dt < 0 ? down : ink3}">${dt > 0 ? "+" : ""}${dt === 0 ? "±0" : dt}</text>`;
+      s += `<text x="${W - 4}" y="${y + 16}" font-size="13.5" text-anchor="end" fill="${dt > 0 ? up : dt < 0 ? down : ink3}">${dt > 0 ? "+" + dt : dt < 0 ? "−" + -dt : "±0"}</text>`;
     });
     const svg = document.getElementById("recipe");
     svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
@@ -603,17 +608,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const ink2 = css("--ink-2"), ink3 = css("--ink-3"), line = css("--line"), acc = css("--accent"), card = css("--card");
     let s = `<text x="${xl}" y="13" font-size="11.5" text-anchor="end" fill="${ink3}">${esc(c.t.short)} recipe (rebuilt)</text><text x="${xr}" y="13" font-size="11.5" fill="${ink3}">#1 recipe</text>`;
     s += `<line x1="8" x2="${W - 8}" y1="${top + 10 * rowH + 4}" y2="${top + 10 * rowH + 4}" stroke="${line}" stroke-dasharray="2 3"/>`;
-    s += `<text x="${W / 2}" y="${top + 10 * rowH + 18}" font-size="10.5" text-anchor="middle" fill="${ink3}">below the top 10</text>`;
     const order = [...show].sort((a, b) => (a === c.i) - (b === c.i));
     order.forEach(i => {
       const me = i === c.i, b = bpos.get(i), a = apos.get(i);
       s += `<line x1="${xl + 6}" y1="${y(b)}" x2="${xr - 6}" y2="${y(a)}" stroke="${me ? acc : line}" stroke-width="${me ? 3 : 1.3}"/>`;
     });
+    s += `<text x="${W / 2}" y="${top + 10 * rowH + 18}" font-size="10.5" text-anchor="middle" fill="${ink3}" paint-order="stroke" stroke="${card}" stroke-width="4">below the top 10</text>`;
     const labelled = { L: new Set(), R: new Set() };
     order.forEach(i => {
       const me = i === c.i, b = bpos.get(i), a = apos.get(i), u = D.unis[i], nm = esc(trunc(u.short, 25));
       const fill = me ? acc : ink2, fw = me ? 700 : 400;
-      s += `<circle cx="${xl + 6}" cy="${y(b)}" r="${me ? 4.5 : 3}" fill="${me ? acc : ink3}" stroke="${card}"/><circle cx="${xr - 6}" cy="${y(a)}" r="${me ? 4.5 : 3}" fill="${me ? acc : ink3}" stroke="${card}"/>`;
+      s += `<circle cx="${xl + 6}" cy="${y(b)}" r="${Paint.size(me ? 4.5 : 3)}" fill="${me ? acc : ink3}" stroke="${card}"/><circle cx="${xr - 6}" cy="${y(a)}" r="${Paint.size(me ? 4.5 : 3)}" fill="${me ? acc : ink3}" stroke="${card}"/>`;
       if (b <= 10 || me) { if (!labelled.L.has(y(b)) || me) { s += `<text x="${xl - 4}" y="${y(b) + 4}" font-size="13.5" text-anchor="end" fill="${fill}" font-weight="${fw}" paint-order="stroke" stroke="${card}" stroke-width="3">${b}. ${nm}</text>`; labelled.L.add(y(b)); } }
       if (a <= 10 || me) { if (!labelled.R.has(y(a)) || me) { s += `<text x="${xr + 4}" y="${y(a) + 4}" font-size="13.5" fill="${fill}" font-weight="${fw}" paint-order="stroke" stroke="${card}" stroke-width="3">${a}. ${nm}</text>`; labelled.R.add(y(a)); } }
     });
@@ -645,7 +650,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const sm = sims(c.field), mine = c.bel, uni = D.unis[c.i], fname = fieldName(c.sol);
     const rebuilt = D.tables.map(t => ({ t, ...believe(t.w, c.field) }));
     const g = grade(mine.p), nT = WORDS[D.tables.length];
-    document.getElementById("believeSub").innerHTML = `A Bayesian model learns what the ${nT} real ${E.place} tables agree on, and how far a real table typically strays from it. It then simulates believable league tables. ${esc(uni.short)}'s #1 recipe agrees with the shared standing at ρ = ${mine.rho.toFixed(2)}; <b>${fmtBel(mine.p)}</b> of believable tables agree less. Verdict: <b style="color:var(${g[1]})">${g[0].toLowerCase()}</b>.`;
+    document.getElementById("believeSub").innerHTML = `A Bayesian model learns what the ${nT} real ${E.place} tables agree on, and how far a real table typically strays from it. It then simulates believable league tables. ${esc(uni.short)}'s #1 recipe agrees with the shared standing at ρ = ${mine.rho.toFixed(2)}; <b>${fmtBel(mine.p)}</b> of believable tables agree less. Verdict: <b>${pill(g[1], g[0].toLowerCase())}</b>.`;
     // histogram (axis from the 2nd percentile of believable tables, so a few very noisy ones don't squash it)
     const sorted = Array.from(sm.rho).sort((a, b) => a - b), p2 = sorted[Math.floor(S * 0.02)];
     const lo = Math.max(-1, Math.floor((Math.min(p2, mine.rho, ...rebuilt.map(r => r.rho)) - 0.03) * 20) / 20), hi = 1;
@@ -660,21 +665,23 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     [lo, (lo + hi) / 2, hi].forEach((v, k) => { s += `<text x="${x(v)}" y="${H - 4}" font-size="11.5" fill="${ink3}" text-anchor="${["start", "middle", "end"][k]}">ρ = ${v.toFixed(2)}</text>`; });
     s += `<text x="${L}" y="${H - 20}" font-size="11.5" fill="${ink3}">← less like the consensus</text><text x="${R}" y="${H - 20}" font-size="11.5" fill="${ink3}" text-anchor="end">more like it →</text>`;
     // rebuilt tables: ticks on the axis, labels spread over rows so they never collide
-    const rowsEnd = [-1e9, -1e9, -1e9];
+    const rowsEnd = [-1e9, -1e9, -1e9, -1e9]; let names = "";  // written after all the ticks, so that no tick crosses a name
     rebuilt.slice().sort((a, b) => a.rho - b.rho).forEach(r => {
       const xx = x(r.rho), wl = r.t.short.length * 6.6 + 8;
       let row = rowsEnd.findIndex(e => xx - wl / 2 > e);
       if (row < 0) row = rowsEnd.indexOf(Math.min(...rowsEnd));
       rowsEnd[row] = xx + wl / 2;
       const yy = base + 16 + row * 14;
-      s += `<line x1="${xx}" x2="${xx}" y1="${base - 7}" y2="${yy - 10}" stroke="${ink2}" stroke-width="1.2" stroke-opacity="${row ? 0.6 : 1}"/><text x="${xx}" y="${yy}" font-size="11" text-anchor="middle" fill="${ink2}" paint-order="stroke" stroke="${card}" stroke-width="3">${esc(r.t.short)}</text>`;
+      s += `<line x1="${xx}" x2="${xx}" y1="${base - 7}" y2="${yy - 10}" stroke="${ink2}" stroke-width="1.2" stroke-opacity="${row ? 0.6 : 1}"/>`;
+      names += `<text x="${xx}" y="${yy}" font-size="11" text-anchor="middle" fill="${ink2}" paint-order="stroke" stroke="${card}" stroke-width="3">${esc(r.t.short)}</text>`;
     });
+    s += names;
     const mxx = x(mine.rho);
     s += `<line x1="${mxx}" x2="${mxx}" y1="22" y2="${base}" stroke="${acc}" stroke-width="3"/><text x="${Math.min(Math.max(mxx, L + 62), R - 62)}" y="14" font-size="12.5" font-weight="700" text-anchor="middle" fill="${acc}">#1 recipe · ${fmtBel(mine.p)}</text>`;
     const svg = document.getElementById("hist");
     svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
     svg.innerHTML = s;
-    document.getElementById("histCap").innerHTML = `Grey: ${S} believable league tables ${fname ? "of " + esc(fieldNoun(fname)) : `of all ${E.place} universities`}, by how closely they follow the shared standing. Ticks: the ${nT} real tables' rebuilt recipes. Blue: the #1 recipe.`;
+    document.getElementById("histCap").innerHTML = `Bars: ${S} believable league tables ${fname ? "of " + esc(fieldNoun(fname)) : `of all ${E.place} universities`}, by how closely they follow the shared standing. Ticks below: the ${nT} real tables' rebuilt recipes. Tall line: the #1 recipe.`;
     // odds
     const j = sm.pos.get(c.i);
     const ranked = c.field.map((i, k) => [i, sm.first[k]]).sort((a, b) => b[1] - a[1]);
@@ -699,14 +706,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const W = Math.max(340, Math.round(svg.parentNode.clientWidth) || 520);
     const labW = 200, R = W - 14, rowH = 21, top = 8, H = top + rows.length * rowH + 22;
     const x = v => labW + (v - lo) / (hi - lo) * (R - labW);
-    const ink2 = css("--ink-2"), ink3 = css("--ink-3"), line = css("--line"), up = css("--up"), down = css("--down");
+    const ink2 = css("--ink-2"), ink3 = css("--ink-3"), line = css("--line");
+    // which way a measure pulls, where the model is sure of it: colour, and in accessible mode an arrowhead or a dashed line
+    const WAYS = [[2, "--up", "raises the standing"], [5, "--down", "lowers it"], [0, "--ink-3", "could be either"]];
+    document.getElementById("betaKey").innerHTML = WAYS.map(([shape, col, text]) => `<span>${Paint.icon(shape, `var(${col})`, Paint.on ? 16 : 12)} ${text}</span>`).join("");
     let s = `<line x1="${x(0)}" x2="${x(0)}" y1="${top}" y2="${H - 18}" stroke="${line}"/>`;
     rows.forEach((r, k) => {
-      const y = top + k * rowH + 10, sure = r.lo > 0 || r.hi < 0, col = !sure ? ink3 : r.mean > 0 ? up : down;
+      const y = top + k * rowH + 10, [shape, col] = WAYS[r.lo > 0 ? 0 : r.hi < 0 ? 1 : 2];
       s += `<text x="${labW - 8}" y="${y + 4}" font-size="12.5" text-anchor="end" fill="${ink2}">${esc(r.label)}</text>`;
-      s += `<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="2"/><circle cx="${x(r.mean)}" cy="${y}" r="4" fill="${col}"/>`;
+      s += `<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="var(${col})" stroke-width="2"${Paint.on && !shape ? ' stroke-dasharray="5 3"' : ""}/><path transform="translate(${x(r.mean)},${y})" d="${Paint.path(shape, Paint.size(4))}" fill="var(${col})"${Paint.on ? ' stroke="var(--ink)"' : ""}/>`;
     });
-    s += `<text x="${x(lo)}" y="${H - 4}" font-size="11" fill="${ink3}">${lo.toFixed(1)}</text><text x="${x(0)}" y="${H - 4}" font-size="11" fill="${ink3}" text-anchor="middle">0</text><text x="${x(hi)}" y="${H - 4}" font-size="11" fill="${ink3}" text-anchor="end">+${hi.toFixed(1)}</text>`;
+    s += `<text x="${x(lo)}" y="${H - 4}" font-size="11" fill="${ink3}">${lo.toFixed(1).replace("-", "−")}</text><text x="${x(0)}" y="${H - 4}" font-size="11" fill="${ink3}" text-anchor="middle">0</text><text x="${x(hi)}" y="${H - 4}" font-size="11" fill="${ink3}" text-anchor="end">+${hi.toFixed(1)}</text>`;
     svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
     svg.innerHTML = s;
   }
@@ -739,7 +749,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     document.getElementById("liveRank").textContent = tot ? ord(pos) : "–";
     document.getElementById("liveOf").textContent = tot ? `of ${field.length}` : "add some weight";
     const bel = B && tot ? believe(w, field) : null, g = bel ? grade(bel.p) : null;
-    document.getElementById("liveBel").innerHTML = bel ? `Believability <b style="color:var(${g[1]})">${fmtBel(bel.p)}</b> · ${g[0].toLowerCase()}` : "";
+    document.getElementById("liveBel").innerHTML = bel ? `Believability <b>${pill(g[1], fmtBel(bel.p))}</b> · ${g[0].toLowerCase()}` : "";
     document.getElementById("liveTop").innerHTML = tot ? r.slice(0, 5).map(d => `<li class="${d.i === state.u ? "me" : ""}">${esc(D.unis[d.i].short)}</li>`).join("") + (pos > 5 ? `<li value="${pos}" class="me">${esc(D.unis[state.u].short)}</li>` : "") : "";
   }
   let pending = false;
@@ -752,15 +762,15 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ---------------------------------------------------------------- overview
   const SHOW_FIRST = 80;
   function renderLevels() {
-    const colours = [css("--l0"), css("--l1"), css("--l2"), css("--l3")];
     const counts = [0, 1, 2, 3].map(l => BEST.filter(b => b.s.level === l).length);
     document.getElementById("levels").innerHTML = D.levels.map((l, k) => {
       const these = BEST.filter(b => b.s.level === k).sort((a, b) => a.s.moved - b.s.moved);
       const cut = these.length > SHOW_FIRST + 20 && !expanded.has(k);
       let shown = cut ? these.slice(0, SHOW_FIRST) : these;
       if (cut && !shown.some(b => b.i === state.u)) shown = shown.concat(these.filter(b => b.i === state.u));
-      return `<div><h4 style="color:${colours[k]}">${k + 1} · ${esc(l)} <span style="color:var(--ink-3);font-weight:400">${these.length.toLocaleString("en")}</span></h4><div class="chips">${shown.map(b =>
-        `<button type="button" data-i="${b.i}" style="background:${colours[k]}" aria-current="${b.i === state.u}" title="${esc(D.unis[b.i].name)}: ${pct(b.s.moved)} points moved, from the ${esc(TAB[b.k].short)}">${esc(trunc(D.unis[b.i].short, 28))}</button>`).join("") || `<span style="color:var(--ink-3);font-size:13px">nobody</span>`}${cut ? `<button type="button" class="more" data-more="${k}">Show all ${these.length.toLocaleString("en")}</button>` : ""}</div></div>`;
+      const look = step(k), shape = Paint.on ? mark(k) + " " : "";
+      return `<div><h4>${mark(k)} ${k + 1} · ${esc(l)} <span style="color:var(--ink-3);font-weight:400">${these.length.toLocaleString("en")}</span></h4><div class="chips">${shown.map(b =>
+        `<button type="button" data-i="${b.i}" style="${look}" aria-current="${b.i === state.u}" title="${esc(D.unis[b.i].name)}: ${pct(b.s.moved)} points moved, from the ${esc(TAB[b.k].short)}">${shape}${esc(trunc(D.unis[b.i].short, 28))}</button>`).join("") || `<span style="color:var(--ink-3);font-size:13px">nobody</span>`}${cut ? `<button type="button" class="more" data-more="${k}">Show all ${these.length.toLocaleString("en")}</button>` : ""}</div></div>`;
     }).join("");
     document.getElementById("levelsSub").textContent = `Least fudge for every ${E.place} university, sorted by points of weight moved. ${counts[0].toLocaleString("en")} can top a real table by re-weighting its own measures; ${counts[1].toLocaleString("en")} need a measure the tables don't use; ${counts[2].toLocaleString("en")} need a smaller field; ${counts[3].toLocaleString("en")} need anything goes. Click one to see its ranking.`;
   }
@@ -779,7 +789,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   readHash();
   show();
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { update(); renderModel(); });
+  const repaint = () => { [renderRelease, renderRecipe, renderSlope, renderBelieve].forEach(f => f(current)); live(); renderLevels(); renderModel(); };  // new colours or marks, but the reader's own sliders stay
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", repaint);
+  Paint.redraw(repaint);
   let resizeT;
   window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(renderModel, 150); });
   window.addEventListener("hashchange", () => { readHash(); show(); });

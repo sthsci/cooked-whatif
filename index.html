@@ -5,34 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>High-Dimensional Universities</title>
 <meta name="description" content="How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
-<script src="assets/figure.js?v=5c9ed705"></script>
-<script src="assets/nav.js?v=8effd68b"></script>
+<script src="assets/figure.js?v=86c174cb"></script>
+<script src="assets/nav.js?v=d105c2ca"></script>
 <style>
 :root {
   color-scheme: light;
-  --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
-  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --ug: #2a78d6; --pgt: #eb6834; --mres: #b8327a; --pgr: #1baf7a; --f-com: #6b6a64; --r-ca: #c8364b; --r-anz: #7c5cc4; --r-ea: #c99212; --r-sa: #1295a5; --r-me: #b8327a; --f-bus: #eda100; --f-med: #e87ba4; --fam6: #008300;
-  --g0: #2a78d6; --g1: #eb6834; --g2: #1baf7a; --g3: #d55181; --g4: #c99212; --g5: #7c5cc4; --g6: #5e8f2a;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root:where(:not([data-theme="light"])) {
-    color-scheme: dark;
-    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531; --r-sa: #2bb0bf; --r-me: #cf5296; --f-bus: #c98500; --f-med: #d55181; --fam6: #0ca30c;
-    --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
-  }
+  :root:where(:not([data-theme="light"])) { color-scheme: dark; }
 }
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-  --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --chip-on: #33332e; --card: #1f1f1d;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --f-com: #8f8e86; --r-ca: #d9536a; --r-anz: #9479d6; --r-ea: #d6a531; --r-sa: #2bb0bf; --r-me: #cf5296; --f-bus: #c98500; --f-med: #d55181; --fam6: #0ca30c;
-  --g0: #3987e5; --g1: #d95926; --g2: #199e70; --g3: #d96b98; --g4: #d6a531; --g5: #9479d6; --g6: #7fae45;
-}
+:root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
 a { color: inherit; }
@@ -49,7 +32,6 @@ header.hero { max-width: none; display: grid; grid-template-columns: minmax(0, 1
 .hmap figcaption { font-size: 12.5px; color: var(--ink-3); margin: 6px 0 0; }
 .gkey { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .gkey a { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ink-2); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px 3px 8px; }
-.gkey a i { width: 9px; height: 9px; border-radius: 50%; flex: none; }
 .gkey a span { color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .gkey a:hover, .gkey a:focus-visible, .gkey a.on { color: var(--ink); border-color: var(--ink-3); }
 .htip { position: absolute; z-index: 2; pointer-events: none; background: var(--card); color: var(--ink); border: 1px solid var(--line); box-shadow: var(--shadow); border-radius: 10px; padding: 7px 10px; font-size: 12.5px; line-height: 1.4; max-width: 250px; }
@@ -170,12 +152,13 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="High-Dimensional Universities">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <meta name="citation_doi" content="10.5281/zenodo.25598877">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="assets/brand.css?v=8effd68b">
-<script src="assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
+<script src="assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="assets/brand.css?v=d105c2ca">
+<script src="assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -190,7 +173,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     </div>
     <figure class="hmap" id="heroMap">
       <div class="tabs" role="tablist" aria-label="How to draw the map"><button type="button" role="tab" data-k="dodo" aria-selected="true">Dodo</button><button type="button" role="tab" data-k="map" aria-selected="false" tabindex="-1">Map</button></div>
-      <canvas role="img" aria-label="Map of every university on the site, placed by similarity on eleven shared measures, coloured by profile group and turned so that its outline is a dodo"></canvas>
+      <canvas role="img" aria-label="Map of every university on the site, placed by similarity on eleven shared measures, marked by profile group and turned so that its outline is a dodo"></canvas>
       <div class="htip" hidden></div>
       <figcaption id="heroCap"></figcaption>
       <div class="gkey" id="heroKey"></div>
@@ -404,6 +387,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <section class="group" id="news">
     <div class="ghead"><h2>What's new</h2></div>
     <ul class="news">
+      <li><time datetime="2026-12-25">25 December 2026</time><span>New colours that are easier to tell apart, by <a href="https://sronpersonalpages.nl/~pault/">Paul Tol</a>, and an <a href="methods/#colours">accessible mode</a> with a shape for every colour. The switch is at the top right.</span></li>
       <li><time datetime="2026-12-24">24 December 2026</time><span>Six research fields: <a href="students/mathematical-biology/">mathematical biology</a>, <a href="students/theoretical-physics/">theoretical physics</a>, <a href="students/cell-immunology/">cell immunology</a>, <a href="students/t-cells/">T cells</a>, <a href="students/b-cells/">B cells</a> and <a href="students/nk-cells/">NK cells</a>, each with a model you can play with.</span></li>
       <li><time datetime="2026-12-23">23 December 2026</time><span>A new look, search, and <a href="university/">a page for each university</a>.</span></li>
       <li><time datetime="2026-12-23">23 December 2026</time><span>The <a href="retractions/">retraction index</a>; retractions are now the eleventh measure of <a href="world/atlas.html#m=umap&amp;c=retract">the map of all universities</a>.</span></li>
@@ -431,7 +415,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script>window.ED_OX = window.COOKED; window.COOKED = null;</script>
 <script src="cambridge/data.js?v=6ab0da21"></script>
 <script>window.ED_CAM = window.COOKED; window.COOKED = null;</script>
-<script src="london/data.js?v=806a1f43"></script>
+<script src="london/data.js?v=fbada1fd"></script>
 <script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
 <script src="eu/preview.js?v=0e2ca653"></script>
 <script src="us/preview.js?v=c7193b31"></script>
@@ -460,7 +444,8 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     svg.append("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", ys(my)).attr("y2", ys(my)).attr("stroke", css("--line"));
     svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", css("--ink-3")).text("more AI exposure →");
     svg.append("text").attr("x", m.l + 2).attr("y", m.t - 3).attr("font-size", 10.5).attr("fill", css("--ink-3")).text(opts.yLabel);
-    pts.forEach(d => svg.append("circle").attr("cx", xs(d[xKey])).attr("cy", ys(d[yKey])).attr("r", 3).attr("fill", d.colour).attr("stroke", css("--card")).attr("stroke-width", 0.8));
+    const Pt = window.Paint, kinds = opts.kinds || [...new Set(pts.map(d => d.kind ?? d.colour))], off = Pt.size(3) + 2, edge = css(Pt.on ? "--ink" : "--card");
+    pts.forEach(d => svg.append("path").attr("d", Pt.path(kinds.indexOf(d.kind ?? d.colour), Pt.size(3))).attr("transform", `translate(${xs(d[xKey])},${ys(d[yKey])})`).attr("fill", d.colour).attr("stroke", edge).attr("stroke-width", 0.8));
     // labels in order of priority: to the right of the dot, else to the left, else left out, so none overlap
     const placed = [{ x0: m.l, x1: m.l + 160, y0: 0, y1: m.t + 2 }];  // keep clear of the axis title
     const hit = r => placed.some(q => r.x0 < q.x1 && q.x0 < r.x1 && r.y0 < q.y1 && q.y0 < r.y1);
@@ -468,11 +453,11 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     (opts.labels || []).forEach(d => {
       if (shown >= (opts.maxLabels || 4)) return;
       const x = xs(d[xKey]), y = ys(d[yKey]), w = d.label.length * 5.4, box = { y0: y - 6, y1: y + 6 };
-      const right = { ...box, x0: x + 4, x1: x + 6 + w }, left = { ...box, x0: x - 6 - w, x1: x - 4 };
+      const right = { ...box, x0: x + off - 1, x1: x + off + 1 + w }, left = { ...box, x0: x - off - 1 - w, x1: x - off + 1 };
       const side = right.x1 <= W && !hit(right) ? "right" : left.x0 >= 0 && !hit(left) ? "left" : null;
       if (!side) return;
       placed.push(side === "right" ? right : left); shown++;
-      svg.append("text").attr("x", side === "right" ? x + 5 : x - 5).attr("y", y + 3.5).attr("text-anchor", side === "right" ? "start" : "end")
+      svg.append("text").attr("x", side === "right" ? x + off : x - off).attr("y", y + 3.5).attr("text-anchor", side === "right" ? "start" : "end")
         .attr("font-size", 10).attr("fill", css("--ink-2")).attr("paint-order", "stroke").attr("stroke", css("--card")).attr("stroke-width", 2.5).text(d.label);
     });
   }
@@ -487,11 +472,11 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     cv.width = Math.round(W * dpr); cv.height = Math.round(Ht * dpr); cv.style.height = Ht + "px";
     const g = cv.getContext("2d"), fmt = d3.format(",");
     const k = Math.min(W / 119, Ht / 104), CX = 44.64, CY = 43.3;            // the drawing's box is 119 x 104; the map turns about its own middle
-    const col = A.groups.map((_, i) => css("--g" + i)), halo = css("--bg"), ink = css("--ink"), part = {};
+    const Pt = window.Paint, col = A.groups.map((_, i) => css("--g" + i)), halo = css("--bg"), ink = css("--ink"), part = {};
     ["body", "face", "bill", "hook", "toes", "tail", "wing", "white", "line"].forEach(q => { part[q] = css("--dodo-" + q); });
     const path = Object.fromEntries(Object.entries(D.parts).map(([q, d]) => [q, new Path2D(d)]));
     const short = A.groups.map(gr => gr.name.replace(/ (universities|colleges)$/, "").replace(" and ", " & "));
-    const G = [...D.g].map(Number), r = W < 480 ? 1.9 : 2.5, font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
+    const G = [...D.g].map(Number), r = (W < 480 ? 1.9 : 2.5) * (Pt.on ? 1.25 : 1), font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
     const order = d3.range(n).sort((a, b) => A.groups[G[b]].n - A.groups[G[a]].n);  // big groups first
     const X = new Float64Array(n), Y = new Float64Array(n), M = [1, 0, 0, 1, 0, 0];  // M: the drawing's own coordinates to the canvas, turned like the dots
     let del = null, anchor = null, frame = 0, last = 0;
@@ -521,7 +506,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       const dot = i => {
         let x = X[i], y = Y[i];
         if (H.push > 0) { const dx = x - H.mx, dy = y - H.my, d = Math.hypot(dx, dy); if (d < R && d > .01) { const m = H.push * 15 * (1 - d / R) ** 2 / d; x += dx * m; y += dy * m; } }
-        g.fillStyle = col[G[i]]; g.beginPath(); g.arc(x, y, r, 0, PI2); g.fill();
+        g.fillStyle = col[G[i]]; Pt.trace(g, G[i], x, y, r); g.fill();
       };
       g.globalAlpha = hi == null ? .8 : .12;
       order.forEach(i => { if (hi == null || G[i] !== hi) dot(i); });
@@ -537,13 +522,13 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         g.fillStyle = part.line; g.beginPath(); g.arc(D.eye[0] + px, D.eye[1] + py, 2.4, 0, PI2); g.fill(); flat();
       }
       g.globalAlpha = 1;
-      if (!anchor || (H.t > 0 && H.t < 1) || (H.t === 1 && hi == null)) return;  // no names over the dodo's face until a group is picked
+      if (!anchor || (H.t > 0 && H.t < 1) || (H.t === 1 && hi == null && !Pt.on)) return;  // no names over the dodo until a group is picked, except in accessible mode
       g.font = font; g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
-      const placed = [];
+      const placed = a > 0 ? [{ x: M[0] * D.eye[0] + M[2] * D.eye[1] + M[4], y: M[1] * D.eye[0] + M[3] * D.eye[1] + M[5], w: 44, h: 28 }] : [];  // not over the eye
       A.groups.forEach((_, gi) => {
         if (hi != null && gi !== hi) return;
         const t = short[gi], w = g.measureText(t).width + 6, x = Math.max(6 + w / 2, Math.min(W - 6 - w / 2, X[anchor[gi]]));
-        const y = [0, 15, -15, 30, -30].map(d => Y[anchor[gi]] + d).find(y => y > 8 && y < Ht - 8 && !placed.some(b => Math.abs(b.x - x) < (b.w + w) / 2 && Math.abs(b.y - y) < 14));
+        const y = [0, 15, -15, 30, -30, 45].map(d => Y[anchor[gi]] + d).find(y => y > 8 && y < Ht - 8 && !placed.some(b => Math.abs(b.x - x) < (b.w + w) / 2 && Math.abs(b.y - y) < (b.h || 14)));
         if (y === undefined) return;
         placed.push({ x, y, w });
         g.lineWidth = 3.5; g.strokeStyle = halo; g.strokeText(t, x, y); g.fillStyle = ink; g.fillText(t, x, y);
@@ -557,12 +542,12 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       paint(); if (more) kick();
     }
     const kick = () => { if (!frame) { last = last || performance.now(); frame = requestAnimationFrame(step); } };
-    const CAP = [`Each dot is one of ${fmt(n)} universities, placed near the ones most like it on eleven shared measures (UMAP) and coloured by profile group. Hover a group, or click to open it in the atlas.`,
+    const CAP = [`Each dot is one of ${fmt(n)} universities, placed near the ones most like it on eleven shared measures (UMAP) and marked by profile group. Hover a group, or click to open it in the atlas.`,
       `The same map, turned by 120 degrees. A map like this has no up or down, and this one turns out to be a dodo: medical universities make the leg, STEM-leaning ones the head. <a href="methods/#logo" style="color:var(--link)">Why a dodo?</a>`];
     H.go = want => { H.want = want; cap.innerHTML = CAP[want]; tip.hidden = true; H.hi = null; if (still.matches) { H.t = want; place(); settle(); paint(); } else { last = performance.now(); kick(); } };
     const links = () => keyBox.querySelectorAll("a");
     const focusGroup = hi => { if (hi === H.hi) return; H.hi = hi; if (still.matches) paint(); else kick(); links().forEach(a => a.classList.toggle("on", +a.dataset.g === hi)); };
-    keyBox.innerHTML = A.groups.map((gr, i) => `<a href="world/atlas.html#c=group&amp;g=${i}" data-g="${i}" title="${gr.desc}"><i style="background:${col[i]}"></i>${short[i]} <span>${fmt(gr.n)}</span></a>`).join("");
+    keyBox.innerHTML = A.groups.map((gr, i) => `<a href="world/atlas.html#c=group&amp;g=${i}" data-g="${i}" title="${gr.desc}">${Pt.icon(i, col[i], 11)}${short[i]} <span>${fmt(gr.n)}</span></a>`).join("");
     links().forEach(a => {
       a.addEventListener("mouseenter", () => focusGroup(+a.dataset.g)); a.addEventListener("focus", () => focusGroup(+a.dataset.g));
       a.addEventListener("mouseleave", () => focusGroup(null)); a.addEventListener("blur", () => focusGroup(null));
@@ -604,7 +589,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     const show = key => {
       const [kind, text, f, all, from] = T[key], rows = L[key], top = rows[0][5];
       what.innerHTML = `${S.kindTag(kind)}<span>${text}</span>`;
-      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, #5a6579)"><span class="r">${i + 1}</span>${S.badge({ name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
+      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, var(--other))"><span class="r">${i + 1}</span>${S.badge({ name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
       setTimeout(() => list.querySelectorAll("[data-w]").forEach(b => { b.style.width = b.dataset.w + "%"; }), 30);
       more.href = all; more.textContent = /^students/.test(all) ? "See all 285 →" : "See all 3,304 →";
     };
@@ -622,47 +607,47 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     }
     if (window.ED_EU) {
       const rc = { W: "--ug", N: "--pgt", S: "--mres", E: "--pgr" };
-      const pts = ED_EU.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
+      const pts = ED_EU.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(ED_EU.fame === "pageviews" ? 0 : 1, 5);  // with sitelinks, the very top is an outlier (see the EU notes)
-      preview("#pvEU", pts, "x", "y", { logY: true, yLabel: ED_EU.fame === "pageviews" ? "↑ fame (Wikipedia views)" : "↑ fame (Wikipedia languages)", labels: lab });
+      preview("#pvEU", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: ED_EU.fame === "pageviews" ? "↑ fame (Wikipedia views)" : "↑ fame (Wikipedia languages)", labels: lab });
       document.querySelector("#kEU").textContent = `${ED_EU.n} universities · 27 countries`;
     }
     if (window.ED_US) {
       const rc = { NE: "--ug", MW: "--pgt", S: "--mres", W: "--pgr" };
-      const pts = ED_US.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
+      const pts = ED_US.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4);
-      preview("#pvUS", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: lab });
+      preview("#pvUS", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: lab });
       document.querySelector("#kUS").textContent = `${ED_US.n} universities · 50 states`;
     }
     if (window.ED_CA) {
       const rc = { ON: "--ug", QC: "--pgt", BC: "--pgr", PR: "--mres", AT: "--f-com" };
-      const pts = ED_CA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
-      preview("#pvCA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
+      const pts = ED_CA.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
+      preview("#pvCA", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
       document.querySelector("#kCA").textContent = `${ED_CA.n} universities · ten provinces`;
     }
     if (window.ED_ANZ) {
       const rc = { NSW: "--ug", ACT: "--ug", VIC: "--pgt", TAS: "--pgt", QLD: "--pgr", NT: "--pgr", WA: "--mres", SA: "--mres", NZ: "--f-com" };
-      const pts = ED_ANZ.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
-      preview("#pvANZ", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
+      const pts = ED_ANZ.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
+      preview("#pvANZ", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
       const nz = ED_ANZ.pts.filter(p => p[2] === "NZ").length;
       document.querySelector("#kANZ").textContent = `${ED_ANZ.n - nz} + ${nz} universities`;
     }
     if (window.ED_EA) {
       const rc = { TW: "--ug", KR: "--pgt", HK: "--pgr", CN: "--mres", MO: "--f-bus" };
-      const pts = ED_EA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
-      preview("#pvEA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
+      const pts = ED_EA.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
+      preview("#pvEA", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
       document.querySelector("#kEA").textContent = `${ED_EA.n} universities · five systems`;
     }
     if (window.ED_SA) {
-      const rc = { IN: "--ug", PK: "--pgt", SAO: "--mres", SGMY: "--pgr", ID: "--f-bus", SEO: "--f-med" };
-      const pts = ED_SA.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
-      preview("#pvSA", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
+      const rc = { IN: "--ug", PK: "--pgt", SAO: "--mres", SGMY: "--pgr", ID: "--f-bus", SEO: "--g4" };
+      const pts = ED_SA.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
+      preview("#pvSA", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
       document.querySelector("#kSA").textContent = `${ED_SA.n} universities · 13 countries`;
     }
     if (window.ED_ME) {
-      const rc = { TR: "--ug", IR: "--pgt", IL: "--pgr", GULF: "--f-bus", LEV: "--f-med", EG: "--fam6" };
-      const pts = ED_ME.pts.map(([x, y, r, label]) => ({ x, y, label, colour: css(rc[r]) }));
-      preview("#pvME", pts, "x", "y", { logY: true, yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
+      const rc = { TR: "--ug", IR: "--pgt", IL: "--pgr", GULF: "--f-bus", LEV: "--g4", EG: "--fam6" };
+      const pts = ED_ME.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
+      preview("#pvME", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
       const tr = ED_ME.pts.filter(p => p[2] === "TR").length;
       document.querySelector("#kME").textContent = `${ED_ME.n} universities, ${tr} in Turkey`;
     }
@@ -677,20 +662,21 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", css("--ink-3")).text("more papers (log scale) →");
       svg.append("text").attr("x", m.l + 2).attr("y", m.t - 3).attr("font-size", 10.5).attr("fill", css("--ink-3")).text("↑ share in the world's 10% most cited");
       unis.forEach(d => svg.append("circle").attr("cx", xs(d[0])).attr("cy", ys(d[1])).attr("r", 1.6).attr("fill", css("--ink-3")).attr("fill-opacity", 0.4));
-      const dia = d3.symbol().type(d3.symbolDiamond).size(40)();
+      const Pt = window.Paint, dia = d3.symbol().type(d3.symbolDiamond).size(Pt.on ? 130 : 40)(), gap = Pt.on ? 11 : 6;
       orgs.forEach(d => svg.append("path").attr("d", dia).attr("transform", `translate(${xs(d[0])},${ys(d[1])})`)
         .attr("fill", css(rcol[d[2]] || "--f-com")).attr("stroke", css("--ink")).attr("stroke-width", 0.7));
+      if (Pt.on) orgs.forEach(d => svg.append("path").attr("d", Pt.path(d[2], 2.6)).attr("transform", `translate(${xs(d[0])},${ys(d[1])})`).attr("fill", Pt.ink(css(rcol[d[2]] || "--f-com"))));  // the shape of the region inside, as on the research page
       const placed = [{ x0: m.l, x1: m.l + 200, y0: 0, y1: m.t + 2 }];
       const hit = r => placed.some(q => r.x0 < q.x1 && q.x0 < r.x1 && r.y0 < q.y1 && q.y0 < r.y1);
       let n = 0;
       orgs.slice().sort((a, b) => b[0] - a[0]).forEach(d => {
         if (n >= 5) return;
         const x = xs(d[0]), y = ys(d[1]), w = d[3].length * 6.6, box = { y0: y - 6, y1: y + 6 };
-        const right = { ...box, x0: x + 5, x1: x + 7 + w }, left = { ...box, x0: x - 7 - w, x1: x - 5 };
+        const right = { ...box, x0: x + gap - 1, x1: x + gap + 1 + w }, left = { ...box, x0: x - gap - 1 - w, x1: x - gap + 1 };
         const side = right.x1 <= W && !hit(right) ? "right" : left.x0 >= 0 && !hit(left) ? "left" : null;
         if (!side) return;
         placed.push(side === "right" ? right : left); n++;
-        svg.append("text").attr("x", side === "right" ? x + 6 : x - 6).attr("y", y + 3.5).attr("text-anchor", side === "right" ? "start" : "end")
+        svg.append("text").attr("x", side === "right" ? x + gap : x - gap).attr("y", y + 3.5).attr("text-anchor", side === "right" ? "start" : "end")
           .attr("font-size", 10).attr("font-weight", 650).attr("fill", css("--ink")).attr("paint-order", "stroke").attr("stroke", css("--card")).attr("stroke-width", 2.5).text(d[3]);
       });
       document.querySelector("#kRes").textContent = `${ED_RES.n} organisations`;
@@ -698,13 +684,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     const col = { UG: "--ug", PGT: "--pgt", MRES: "--mres", PGR: "--pgr" };
     [["#pvImp", window.ED_IMP], ["#pvOx", window.ED_OX, "#kOx", "{n} programmes"], ["#pvCam", window.ED_CAM, "#kCam", "{n} programmes"], ["#pvLon", window.ED_LON]].forEach(([sel, ed, kick, tpl]) => {
       if (!ed) return;
-      const pts = ed.programmes.filter(p => p.y > 0).map(p => ({ x: p.x, y: p.y, label: p.title, colour: css(col[p.level]) }));
-      preview(sel, pts, "x", "y", { logY: true, yLabel: "↑ typical pay", labels: [] });
+      const pts = ed.programmes.filter(p => p.y > 0).map(p => ({ x: p.x, y: p.y, label: p.title, kind: p.level, colour: css(col[p.level]) }));
+      preview(sel, pts, "x", "y", { logY: true, yLabel: "↑ typical pay", labels: [], kinds: Object.keys(col) });
       if (kick) document.querySelector(kick).textContent = tpl.replace("{n}", ed.programmes.length);
     });
   }
   draw();
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+  window.Paint.redraw(draw);
   if (document.readyState === "complete" || window.Motion) board(); else document.addEventListener("DOMContentLoaded", board);
 })();
 </script>

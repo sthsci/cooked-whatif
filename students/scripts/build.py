@@ -101,7 +101,7 @@ def subject(key):
         r2[k] = dict(record=a, fame=cv(fame.values[:, None], y)[1], region=cv(reg, y)[1], both=cv(np.c_[e.values, reg], y)[1], record_fame=cv(np.c_[e.values, fame.values], y)[1])
     near = lambda Q: [[int(j) for j in np.argsort(((Q - q) ** 2).sum(1), kind="stable") if j != i][:4] for i, q in enumerate(Q)]
     nc, ne = near(Z.values), near(Ze.values); num = co.replace(-1, 1.5)
-    facts = {**{k: e[k] for k in E}, **{"n_" + k: np.log1p(o[k]) for k in ("chips", "devices", "power", "comms", "control") if k in o}, **{"co:" + g: num["group_" + g] for g in C["companies"]}}
+    facts = {**{k: e[k] for k in E}, **{"n_" + k: np.log1p(o[k]) for k in o if k not in E}, **{"co:" + g: num["group_" + g] for g in C["companies"]}}
     F = C["focus"]; shown = [k for k in F["facts"] if k.startswith("n_")]
     S = dict(n=len(u), countries=int(u.country.nunique()), raters=C["raters"], halo=round(float(pc.explained_variance_ratio_[0]), 3), stability=round(stab, 2), silhouette=round(sil, 2),
              icc={k: round(float(icc(X[:, :, i])), 2) for i, k in enumerate(A + ["know"])}, within5=round(float((abs(X[:, :, :len(A)] - X.mean(0)[:, :len(A)]) <= 5).mean()), 3),

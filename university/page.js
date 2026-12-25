@@ -43,9 +43,9 @@
   const at = (j, v) => { const s = spread(j); return Math.max(1.5, Math.min(98.5, 100 * (f(j, v) - s.lo) / (s.hi - s.lo))); };
   function strip(j, us) {
     const s = spread(j), m = med(all(j, us[0].ed)), one = us.length === 1;
-    return `<div class="strip" role="img" aria-label="${M[j][1]}: ${us.map(u => `${u.name} ${val(j, u.raw[j])}`).join("; ")}"><svg viewBox="0 0 ${s.n} 34" preserveAspectRatio="none" aria-hidden="true"><path d="${s.path}" style="fill:var(--chip)"/></svg>` +
+    return `<div class="strip" role="img" aria-label="${M[j][1]}: ${us.map(u => `${u.name} ${val(j, u.raw[j])}`).join("; ")}"><svg viewBox="0 0 ${s.n} 34" preserveAspectRatio="none" aria-hidden="true"><path d="${s.path}"/></svg>` +
       (one && m != null ? `<i class="med" style="left:${at(j, m)}%" title="Middle of ${THE[us[0].ed]}: ${val(j, m)}"></i>` : "") +
-      us.map((u, k) => u.raw[j] == null ? "" : `<i class="dot${k ? " b" : ""}" style="--c:${k ? "var(--gold)" : "var(--link)"};left:${at(j, u.raw[j])}%" title="${S.esc(u.name)}: ${val(j, u.raw[j])}"></i>`).join("") + `</div>`;
+      us.map((u, k) => u.raw[j] == null ? "" : `<i class="dot${k ? " b" : ""}" style="left:${at(j, u.raw[j])}%" title="${S.esc(u.name)}: ${val(j, u.raw[j])}"></i>`).join("") + `</div>`;
   }
 
   const link = u => `#${u.id}`;
@@ -72,8 +72,8 @@
     const tagEst = (x, j) => est(x, j) ? `<span class="est" title="${est(x, j)}">est.</span>` : "";
     const any = us.some(x => M.some((_, j) => est(x, j)));
     view.innerHTML = (v ? "" : `<div class="four">${tile(K.research, "papers")}${tile(K.impact)}${tile(K.profile, "languages")}${tile(K.ai)}</div>`) +
-      `<section><h2>Measure by measure</h2><p class="sub">The grey shape is all ${nf(N)} universities.${v ? ` The blue dot is ${S.esc(u.short || u.name)}, the gold diamond ${S.esc(v.short || v.name)}; “over 80%” means higher than 80% of universities.` : ` The dot is ${S.esc(u.short || u.name)}; the upright line is the middle university in ${THE[u.ed]}. Higher is not always better: most of these describe a university rather than grade it.`}</p>
-        <div class="panel ms${v ? " duo" : ""}">${v ? `<div class="mr h"><span></span><span class="strip" style="height:auto"></span><span class="v">${S.esc(u.short || u.name)}</span><span class="v">${S.esc(v.short || v.name)}</span></div>` : ""}${M.map((_, j) => row(j)).join("")}</div>
+      `<section><h2>Measure by measure</h2><p class="sub">The shape in the background is all ${nf(N)} universities.${v ? ` The dot is ${S.esc(u.short || u.name)}, the diamond ${S.esc(v.short || v.name)}; “over 80%” means higher than 80% of universities.` : ` The dot is ${S.esc(u.short || u.name)}; the upright line is the middle university in ${THE[u.ed]}. Higher is not always better: most of these describe a university rather than grade it.`}</p>
+        <div class="panel ms${v ? " duo" : ""}">${v ? `<div class="mr h"><span></span><span class="strip" style="height:auto"></span><span class="v"><i class="dot"></i>${S.esc(u.short || u.name)}</span><span class="v"><i class="dot b"></i>${S.esc(v.short || v.name)}</span></div>` : ""}${M.map((_, j) => row(j)).join("")}</div>
         ${any ? `<p class="note"><span class="est">est.</span> marks an estimate; hold the pointer over it to see from what. <a href="../methods/#gaps">How gaps are filled</a></p>` : ""}</section>` +
       where(us) + (v ? "" : retracted(u)) + rated(us) + (v ? "" : further(u));
     drawMini(us);
@@ -93,20 +93,21 @@
     const W = cv.clientWidth || 520, H = Math.round(Math.min(W * .74, 440)), r = devicePixelRatio || 1, g = cv.getContext("2d");
     cv.width = W * r; cv.height = H * r; cv.style.height = `${H}px`; g.scale(r, r);
     const [x0, x1, y0, y1] = BOX, k = Math.min((W - 24) / (x1 - x0), (H - 24) / (y1 - y0)), X = u => W / 2 + (u.xy[0] - (x0 + x1) / 2) * k, Y = u => H / 2 - (u.xy[1] - (y0 + y1) / 2) * k;
-    g.fillStyle = css("--ink-3"); g.globalAlpha = .3; U.forEach(u => { g.beginPath(); g.arc(X(u), Y(u), 1.5, 0, 7); g.fill(); }); g.globalAlpha = 1;
+    g.fillStyle = css("--ink-3"); g.globalAlpha = Paint.on ? .4 : .3; U.forEach(u => { g.beginPath(); g.arc(X(u), Y(u), Paint.size(1.5), 0, 7); g.fill(); }); g.globalAlpha = 1;
     const u = us[0], near = us.length > 1 ? [] : [...new Set([...u.near, u.abroad].filter(i => i >= 0))].map(i => U[i]);
     g.strokeStyle = css("--ink-2"); g.lineWidth = 1; near.forEach(n => { g.beginPath(); g.moveTo(X(u), Y(u)); g.lineTo(X(n), Y(n)); g.stroke(); });
-    const mark = (p, col, big) => { g.fillStyle = col; g.strokeStyle = css("--card"); g.lineWidth = 2; g.beginPath(); g.arc(X(p), Y(p), big ? 7.5 : 4.5, 0, 7); g.fill(); g.stroke(); };
-    near.forEach(n => mark(n, css("--ink-2"))); if (us[1]) mark(us[1], css("--gold"), true); mark(u, css("--link"), true);
+    const close = us[1] && Math.hypot(X(us[1]) - X(u), Y(us[1]) - Y(u)) < 14 ? Paint.size(7) : 0;  // two that almost coincide stand side by side
+    const mark = (p, col, r, shape = 0, dx = 0) => { Paint.trace(g, shape, X(p) + dx, Y(p), Paint.size(r), true); g.fillStyle = col; g.strokeStyle = css(Paint.on ? "--ink" : "--card"); g.lineWidth = 2; g.fill(); g.stroke(); };
+    near.forEach(n => mark(n, css("--ink-2"), 4.5)); if (us[1]) mark(us[1], css("--gold"), 7.5, 3, close); mark(u, css("--link"), 7.5, 0, -close);  // the second is a diamond, as on the strips
     // names: the marked ones first, each on the side where it does not run into another
-    g.font = `650 12.5px ${css("--font")}`; g.textBaseline = "middle"; g.lineJoin = "round"; const boxes = [];
+    g.font = `650 12.5px ${css("--font")}`; g.textBaseline = "middle"; g.lineJoin = "round"; const at = p => X(p) + (p === us[1] ? close : p === u ? -close : 0), marks = [...us, ...near].map(p => [at(p) - 6, Y(p) - 6, at(p) + 6, Y(p) + 6]), boxes = [];  // no name on top of a mark, if there is any other place
     [...us, ...near].forEach(p => {
-      const t = p.short || p.name, w = g.measureText(t).width, x = X(p), y = Y(p);
-      for (const [bx, by] of [[x + 11, y], [x - 11 - w, y], [x - w / 2, y - 16], [x - w / 2, y + 16]]) {
-        const b = [bx, by - 8, bx + w, by + 8];
-        if (b[0] < 2 || b[2] > W - 2 || b[1] < 2 || b[3] > H - 2 || boxes.some(q => b[0] < q[2] + 4 && q[0] < b[2] + 4 && b[1] < q[3] && q[1] < b[3])) continue;
-        boxes.push(b); g.strokeStyle = css("--card"); g.lineWidth = 4; g.strokeText(t, bx, by); g.fillStyle = css("--ink"); g.fillText(t, bx, by); break;
-      }
+      const t = p.short || p.name, w = g.measureText(t).width, x = at(p), y = Y(p), [dx, dy] = Paint.on ? [17, 24] : [14, 18];
+      const spots = [1, 1.7].flatMap(m => [[x + dx, y], [x - dx - w, y], [x - w / 2, y - dy * m], [x - w / 2, y + dy * m], [x + dx, y - dy * m], [x - dx - w, y - dy * m], [x + dx, y + dy * m], [x - dx - w, y + dy * m]]);
+      const free = others => spots.find(([bx, by]) => bx >= 2 && bx + w <= W - 2 && by >= 10 && by <= H - 10 && !others.some(q => bx < q[2] + 2 && q[0] < bx + w + 2 && by - 8 < q[3] && q[1] < by + 8));
+      const spot = free([...marks, ...boxes]) || (us.includes(p) && free(boxes));
+      if (!spot) return;
+      const [bx, by] = spot; boxes.push([bx, by - 8, bx + w, by + 8]); g.strokeStyle = css("--card"); g.lineWidth = 4; g.strokeText(t, bx, by); g.fillStyle = css("--ink"); g.fillText(t, bx, by);
     });
     cv.onclick = () => { location.href = `../world/atlas.html#m=umap&c=group&u=${encodeURIComponent(u.id)}`; }; cv.style.cursor = "pointer"; cv.title = "Open in the atlas";
   }
@@ -199,5 +200,6 @@
   if (document.querySelector(".site-head")) start(); else document.addEventListener("sitenav", start);
   addEventListener("hashchange", () => route(false));
   let w = innerWidth, cur; addEventListener("resize", () => { if (innerWidth === w) return; w = innerWidth; clearTimeout(cur); cur = setTimeout(() => { const [id, ...r] = decodeURIComponent(location.hash.slice(1)).split("&"), u = BY.get(id); if (u) { const v = BY.get(new URLSearchParams(r.join("&")).get("vs")); drawMini(v ? [u, v] : [u]); } }, 150); });
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { const u = BY.get(decodeURIComponent(location.hash.slice(1)).split("&")[0]); if (u) route(true); });
+  const again = () => { if (BY.get(decodeURIComponent(location.hash.slice(1)).split("&")[0])) route(true); };  // the table needs no redrawing: its colours are all variables
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", again); Paint.redraw(again);
 })();

@@ -7,15 +7,15 @@ Lab.models["t-cells"] = (box, L) => {
   const make = foreign => ({ foreign, wait: R() * 1.2, hold: 0, at: 0, next: 0, flash: 0 });
   const rec = [...Array(6)].map(() => make(false)).concat([...Array(6)].map(() => make(true))), tally = { a: [0, 0], b: [0, 0] };
   const S = L.canvas(stage, w => w < 460 ? 380 : 330, "Twelve T cell receptors. Six meet the body's own peptides and let go quickly; six meet a foreign peptide and hold on.", (g, w, h) => {
-    const own1 = L.css("--link"), al = L.css("--gold"), ink = L.css("--ink-3"), row = h / 2;
+    const own1 = L.css("--link"), al = L.css("--gold"), ink = L.css("--ink-3"), row = h / 2, shapes = Paint.on, edge = L.css("--ink"); // in accessible mode: a circle for the body's own peptide, a diamond for the foreign one
     [[0, "The body's own peptide", tally.a, own1], [1, "A foreign peptide", tally.b, al]].forEach(([k, name, c, col]) => {
-      const y0 = k * row, mem = y0 + row * .5; g.fillStyle = L.css("--chip"); g.fillRect(0, mem - 5, w, 10); L.text(g, name, 12, y0 + 20, { w: 650, s: 13, c: L.css("--ink") });
+      const y0 = k * row, mem = y0 + row * .5 + (shapes && w < 460 ? 6 : 0); g.fillStyle = L.css("--chip"); g.fillRect(0, mem - 5, w, 10); if (shapes) Paint.dot(g, 3 * k, 20, y0 + 15, 5, col); L.text(g, name, shapes ? 34 : 12, y0 + 20, { w: 650, s: 13, c: L.css("--ink") });
       L.text(g, `${c[1]} ${c[1] === 1 ? "alarm" : "alarms"} from ${c[0]} bindings`, w < 460 ? 12 : w - 12, y0 + (w < 460 ? 37 : 20), { a: w < 460 ? "left" : "right" });
       rec.filter(r => r.foreign === !!k).forEach((r, i) => {
         const x = (i + .5) * w / 6, on = r.hold > 0; if (r.flash > 0) { g.globalAlpha = r.flash * .35; L.dot(g, x, mem, 26 + 20 * (1 - r.flash), col); g.globalAlpha = 1; }
         g.strokeStyle = ink; g.lineWidth = 3; g.beginPath(); g.moveTo(x - 5, mem - 20); g.lineTo(x - 5, mem + 14); g.moveTo(x + 5, mem - 20); g.lineTo(x + 5, mem + 14); g.stroke(); // the receptor
-        const py = on ? mem - 27 : mem - 39 - 6 * Math.sin(r.wait * 5); g.fillStyle = col; g.beginPath(); g.roundRect(x - 9, py - 6, 18, 9, 4.5); g.fill();                 // the peptide on its MHC
-        for (let j = 0; j < N; j++) { const cx = x + (j % 2 ? 5 : -5), cy = mem + 20 + Math.floor(j / 2) * 9; g.beginPath(); g.arc(cx, cy, 3.4, 0, 7); g.fillStyle = j < r.at ? col : L.css("--card"); g.fill(); g.strokeStyle = j < r.at ? col : ink; g.lineWidth = 1.3; g.stroke(); }
+        const py = on ? mem - 27 : mem - 39 - 6 * Math.sin(r.wait * 5); if (shapes) Paint.dot(g, 3 * k, x, py - 3, 5.4, col); else { g.fillStyle = col; g.beginPath(); g.roundRect(x - 9, py - 6, 18, 9, 4.5); g.fill(); } // the peptide on its MHC
+        for (let j = 0; j < N; j++) { const cx = x + (j % 2 ? 5 : -5), cy = mem + 20 + Math.floor(j / 2) * 9; g.beginPath(); g.arc(cx, cy, 3.4, 0, 7); g.fillStyle = j < r.at ? col : L.css("--card"); g.fill(); g.strokeStyle = shapes ? edge : j < r.at ? col : ink; g.lineWidth = 1.3; g.stroke(); }
       });
     });
   });
@@ -41,7 +41,7 @@ Lab.models["t-cells"] = (box, L) => {
   const mini = L.add(stage, "div", "small"), C = L.canvas(mini, w => Math.min(230, w * .56), "The chance of an alarm against how long a peptide stays bound, on logarithmic scales", (g, w, h) => {
     const lg = Math.log10, { X, Y } = L.axes(g, [46, 20, w - 8, h - 38], { x: [-1, 2], y: [-6, .1], xt: [-1, 0, 1, 2].map(v => [v, `${10 ** v} s`]), yt: [-6, -4, -2, 0].map(v => [v, v ? `10${{ 2: "⁻²", 4: "⁻⁴", 6: "⁻⁶" }[-v]}` : "1"]), xl: "how long it stays bound →", yl: "chance of an alarm ↑" });
     const at = v => Math.max(-6, lg(pass(10 ** v) || 1e-9)), e = []; for (let v = -1; v <= 2; v += .03) e.push([X(v), Y(at(v))]); L.line(g, e, L.css("--ink-2"), 2);
-    L.dot(g, X(lg(own)), Y(at(lg(own))), 6.5, L.css("--link"), L.css("--card")); L.dot(g, X(lg(alien)), Y(at(lg(alien))), 6.5, L.css("--gold"), L.css("--card"));
+    [[own, "--link", "own", -1], [alien, "--gold", "foreign", 1]].forEach(([v, c, s, d], k) => { const x = X(lg(v)), y = Y(at(lg(v))); Paint.dot(g, 3 * k, x, y, 6.5, L.css(c), { w: 2 }); if (Paint.on) L.text(g, s, Math.min(x + 13 * d, w - 54), d > 0 ? y + 18 : Math.max(y - 8, 38), { a: d > 0 ? "left" : "right", w: 650, c: L.css("--ink"), halo: L.css("--card") }); });
   });
   L.add(stage, "p", "fine", "More steps make the curve steeper, so a small difference in time becomes a large difference in alarms. But every step also loses some true ones.");
   const row = L.add(side, "div", "acts"), time = L.clock(box, tick); L.play(row, time);

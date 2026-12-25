@@ -4,7 +4,7 @@ picture that scripts/og_cards.py drew) and machine-readable citation data.
 
     python3 scripts/brand_head.py          # needs node, to read the registers in assets/nav.js and assets/sources.js
 
-Run it after changing nav.js, brand.css, motion.js, sources.js or find.js, or after adding a page. It writes the block
+Run it after changing nav.js, brand.css, paint.js, motion.js, sources.js or find.js, or after adding a page. It writes the block
 between <!-- brand --> and <!-- /brand --> at the end of each page's <head>, and stamps the address of every script and
 style sheet of our own with ?v=<checksum>, so a browser never mixes a new page with an old copy of them. Everything else in
 a page is left alone. It also writes the machine-readable citation of the whole site: CITATION.cff and .zenodo.json.
@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sthsci.github.io/cooked-whatif/"
-SHARED = ["nav.js", "brand.css", "motion.js", "sources.js", "find.js"]
+SHARED = ["nav.js", "brand.css", "paint.js", "motion.js", "sources.js", "find.js"]
 SKIP = {"cs/index.html"}                         # an old address that only redirects
 LIVE = "/cooked-whatif/"                         # where the site sits on its host; only 404.html needs it, since any address can lead there
 
@@ -159,6 +159,7 @@ def main():
             f'<meta name="citation_publication_date" content="{reg["updated"].replace("-", "/")}">' if data else "",
             f'<meta name="citation_doi" content="{reg["doi"]}">' if key == "home" else "",
             f'<link rel="cite-as" href="https://doi.org/{reg["doi"]}">',
+            f'<script src="{a}paint.js?v={v}"></script>',
             f'<link rel="stylesheet" href="{a}brand.css?v={v}">',
             f'<script src="{a}motion.js?v={v}" defer></script>',
             f'<script type="application/ld+json">{data}</script>' if data else "",

@@ -437,6 +437,7 @@ def build_london(min_share=0.02):
     meta = dict(slug="london", uni="University of London", short="University of London",
                 groups=UOL, groupLabel="All member institutions", site="",
                 levels={"UG": "Science & engineering", "PGT": "Social sciences, law & business", "MRES": "Arts & humanities", "PGR": "Medicine & health"},
+                levelShort={"UG": "Science", "PGT": "Social", "MRES": "Arts", "PGR": "Health"},
                 source="DfE LEO graduate outcomes 2022-23: each member institution's subject groups with at least 2% of its graduates")
     write("london", meta, progs)
 

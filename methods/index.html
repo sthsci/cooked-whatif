@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=8effd68b"></script>
-<link rel="stylesheet" href="../students/students.css?v=cb085a48">
+<script src="../assets/nav.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../students/students.css?v=f3728fa1">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
 section > h2 { font-size: 25px; }
@@ -34,6 +34,9 @@ table.m td:first-child b { font-weight: 640; } table.m td:first-child small { di
 table.m td.c { position: relative; min-width: 74px; }
 table.m td.c i { display: block; height: 5px; border-radius: 3px; margin-top: 5px; background: linear-gradient(90deg, var(--link) 0 var(--a), color-mix(in srgb, var(--link) 32%, var(--card)) var(--a) var(--b), var(--grid) var(--b)); }
 table.m td.c small { color: var(--ink-3); }
+/* accessible mode: the estimated part is striped, the part without a figure is an empty box */
+html[data-access="on"] table.m td.c i { height: 9px; box-shadow: inset 0 0 0 1px var(--ink-3); background: linear-gradient(90deg, var(--link) 0 var(--a), transparent var(--a)), linear-gradient(90deg, transparent var(--b), var(--card) var(--b)), repeating-linear-gradient(45deg, var(--link) 0 2px, var(--card) 2px 5px); }
+html[data-access="on"] .key i.e { background: repeating-linear-gradient(45deg, var(--link) 0 2px, var(--card) 2px 5px) !important; } html[data-access="on"] .key i { height: 10px; box-shadow: inset 0 0 0 1px var(--ink-3); } html[data-access="on"] .key i.none { background: var(--card) !important; }
 .key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-2); } .key i { display: inline-block; width: 22px; height: 6px; border-radius: 3px; margin-right: 7px; vertical-align: 2px; }
 .note { font-size: 13.5px; color: var(--ink-2); }
 .duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; } @media (max-width: 860px) { .duo { grid-template-columns: minmax(0, 1fr); } }
@@ -46,6 +49,11 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 .bird { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: center; } @media (max-width: 860px) { .bird { grid-template-columns: minmax(0, 1fr); } }
 .bird canvas { width: 100%; display: block; touch-action: pan-y; }
 .bird .ctl { display: flex; align-items: center; gap: 12px; padding: 4px 4px 2px; font-size: 14px; } .bird input { flex: 1; accent-color: var(--navy); min-width: 0; height: 28px; } .bird output { width: 48px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
+.sight { display: flex; flex-wrap: wrap; gap: 8px; } .sight button { font: 550 14px/1.2 var(--font); min-height: 40px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 9px; background: var(--card); color: var(--ink); cursor: pointer; } .sight button:hover { border-color: var(--ink-3); } .sight button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+#colours .panel { margin: 14px 0 18px; } .swrows { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 14px; align-items: center; margin: 16px 0 10px; font-size: 14px; } .swrows .sw { display: flex; border-radius: 9px; overflow: hidden; } .swrows .sw i { flex: 1; height: 46px; } .swrows small { display: block; color: var(--ink-2); font-size: 13px; }
+@media (max-width: 560px) { .swrows { grid-template-columns: minmax(0, 1fr); gap: 4px; } .swrows .sw { margin-bottom: 10px; } }
+.marks { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 0 14px; font-size: 14px; color: var(--ink); } .marks span { display: inline-flex; align-items: center; gap: 7px; }
+.acc-row.on-page { display: inline-flex; width: auto; margin: 0; font-size: 15px; padding: 11px 16px; }
 .files { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; } .files a { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); text-decoration: none; color: var(--ink); font-size: 13.5px; } .files img { width: 34px; height: 30px; object-fit: contain; }
 </style>
 <!-- brand -->
@@ -67,8 +75,9 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -78,7 +87,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     <div class="kicker">Methods</div>
     <h1>How it works</h1>
     <p class="lede">Where each number comes from, what was done to it, how far to trust it, and how to cite it.</p>
-    <ul class="jump"><li><a href="#evidence">What the tags mean</a></li><li><a href="#measures">The measures</a></li><li><a href="#gaps">How gaps are filled</a></li><li><a href="#maps">What the maps keep</a></li><li><a href="#groups">Profile groups</a></li><li><a href="#ratings">Claude's ratings</a></li><li><a href="#limits">Limits</a></li><li><a href="#sources">Sources and DOIs</a></li><li><a href="#cite">How to cite</a></li><li><a href="#corrections">Corrections</a></li><li><a href="#logo">Why a dodo?</a></li></ul>
+    <ul class="jump"><li><a href="#evidence">What the tags mean</a></li><li><a href="#measures">The measures</a></li><li><a href="#gaps">How gaps are filled</a></li><li><a href="#maps">What the maps keep</a></li><li><a href="#groups">Profile groups</a></li><li><a href="#ratings">Claude's ratings</a></li><li><a href="#limits">Limits</a></li><li><a href="#sources">Sources and DOIs</a></li><li><a href="#cite">How to cite</a></li><li><a href="#corrections">Corrections</a></li><li><a href="#colours">Colours and shapes</a></li><li><a href="#logo">Why a dodo?</a></li></ul>
   </header>
   <main>
     <section id="evidence">
@@ -101,7 +110,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     <section id="measures">
       <h2>The measures</h2>
       <p>Eleven measures place the 3,304 universities on the map. Tuition is shown but does not: country alone explains 77% of it, so it would act as a country label.</p>
-      <div class="key"><span><i style="background:var(--link)"></i>measured</span><span><i style="background:color-mix(in srgb, var(--link) 32%, var(--card))"></i>estimated</span><span><i style="background:var(--grid)"></i>no figure</span></div>
+      <div class="key"><span><i style="background:var(--link)"></i>measured</span><span><i class="e" style="background:color-mix(in srgb, var(--link) 32%, var(--card))"></i>estimated</span><span><i class="none" style="background:var(--grid)"></i>no figure</span></div>
       <div class="tw"><table class="m" id="cover"><thead></thead><tbody></tbody></table></div>
       <p class="note">The percentages are the share of universities with a figure, estimates included. The weight is how much one step on that measure counts on the map.</p>
     </section>
@@ -177,6 +186,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       </ul>
       <h3 style="margin-top:22px">What has changed</h3>
       <ul class="log">
+        <li><time datetime="2026-12-24">24 December 2026</time><span>New colours, Paul Tol's schemes, and an accessible mode in which every group also has a shape.</span></li>
         <li><time datetime="2026-12-24">24 December 2026</time><span>The site has a DOI: edition 2026.12 is archived at Zenodo.</span></li>
         <li><time datetime="2026-12-24">24 December 2026</time><span>Six research fields joined the students' subjects. They rate places, research institutes and hospitals included, not only universities.</span></li>
         <li><time datetime="2026-12-23">23 December 2026</time><span>Retractions became the eleventh measure of the map. Of each university's ten nearest neighbours, 62% stayed the same.</span></li>
@@ -185,6 +195,25 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
         <li><time datetime="2026-12-18">18 December 2026</time><span>Tuition no longer places universities on the map; it had pulled countries apart.</span></li>
       </ul>
       <p class="note">Every change is in the <a href="https://github.com/sthsci/cooked-whatif/commits/main">history on GitHub</a>.</p>
+    </section>
+
+    <section id="colours">
+      <h2>Colours and shapes</h2>
+      <p>The colours come from <a href="https://sronpersonalpages.nl/~pault/">Paul Tol's colour schemes</a>, which were worked out so that colour-blind readers can tell them apart too. About one man in twelve and one woman in two hundred sees red and green less distinctly than others.</p>
+      <div class="panel">
+        <div class="sight" id="sight" role="group" aria-label="See the region colours as"></div>
+        <div class="swrows" id="swrows"></div>
+        <p class="note" id="swnote" aria-live="polite"></p>
+      </div>
+      <p>No eight colours stay apart in grey, on a poor print or in strong sunlight. The <b>accessible mode</b> therefore does not rely on colour:</p>
+      <ul>
+        <li>Every region, group and level has a shape of its own, with a dark outline, in charts, legends and filters.</li>
+        <li>Bars carry stripes, heat tables show their numbers, and two-sided scales show a plus or a minus.</li>
+        <li>Marks are larger, small text and lines are darker, and links are underlined.</li>
+      </ul>
+      <div class="marks" id="marks"></div>
+      <p><button type="button" class="acc-row on-page" data-access-switch aria-pressed="false"></button></p>
+      <p class="note">The same switch is at the top of every page, on a phone in the menu. Your browser remembers it. An address that ends in <a href="?accessible=1#colours"><code>?accessible=1</code></a> opens with the mode switched on. If your system asks for more contrast, the site starts that way.</p>
     </section>
 
     <section id="logo">
@@ -214,7 +243,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
   const USED = { measured: "Papers, citations, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
     rated: "How Claude sees students in two subjects and researchers in six fields.", pilot: "Career paths of 833 life scientists." };
   const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror inspire pubmed wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
-    ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods", "umap tsne bonsai xd mfa"]];
+    ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods and design", "umap tsne bonsai xd mfa tol"]];
 
   function table() {
     const D = window.METHODS, R = SiteNav.REGIONS, total = D.sizes.reduce((a, b) => a + b, 0);
@@ -244,6 +273,28 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     N.wireCopy($("boxes"));
   }
 
+  // the region colours as people with other kinds of sight see them, after the formulas on Paul Tol's page; the differences were measured with CIEDE2000
+  const SIGHT = { normal: "Full colour sight", green: "Green-blind", red: "Red-blind", grey: "In grey" };
+  const OLD = { light: "#0040c2 #7b3f00 #0c894e #fa549c #9560f2 #c69a0a #00ade1 #8b0082".split(" "), dark: "#0064e2 #b34c00 #0b7d5c #dc7b93 #9d7dff #a69713 #1baecb #b531a4".split(" ") };
+  const GAP = { light: { normal: [21, 15], green: [11, 15], red: [10, 15], grey: [0, 2] }, dark: { normal: [20, 16], green: [10, 14], red: [10, 15], grey: [0, 1] } };
+  const ORDER = "uk eu us ca anz ea sa me".split(" ");
+  let sight = "green";
+  function seen(c, kind) {
+    const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), p = v.map(x => x ** 2.2), back = x => Math.round(Math.min(255, Math.max(0, x) ** (1 / 2.2)));
+    if (kind === "normal") return c;
+    if (kind === "grey") { const l = v.map(x => { x /= 255; return x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }), y = Math.round(255 * (.2126 * l[0] + .7152 * l[1] + .0722 * l[2]) ** (1 / 2.2)); return `rgb(${y},${y},${y})`; }
+    const [a, b] = kind === "green" ? [4211 + .677 * p[1] + .2802 * p[0], 4211 + .95724 * p[2] + .02138 * (p[1] - p[0])] : [782.7 + .8806 * p[1] + .1115 * p[0], 782.7 + .992052 * p[2] - .003974 * (p[1] - p[0])];
+    return `rgb(${back(a)},${back(a)},${back(b)})`;
+  }
+  function colours() {
+    const mode = Paint.dark() ? "dark" : "light", now = ORDER.map(k => css("--" + k));
+    $("sight").innerHTML = Object.entries(SIGHT).map(([k, n]) => `<button type="button" data-k="${k}" aria-pressed="${k === sight}">${n}</button>`).join("");
+    const row = (name, L) => `<div>${name}</div><div class="sw" role="img" aria-label="${name}: the eight region colours">${L.map((c, i) => `<i style="background:${seen(c, sight)}" title="${SiteNav.REGIONS[ORDER[i]]}"></i>`).join("")}</div>`;
+    $("swrows").innerHTML = row("Before", OLD[mode]) + row("Now", now);
+    $("swnote").textContent = `Smallest difference between two regions: ${GAP[mode][sight][0]} before, ${GAP[mode][sight][1]} now (CIEDE2000; differences under about 10 are hard to see on small marks).` + (sight === "normal" ? " That is the price of the change." : "");
+    $("marks").innerHTML = ORDER.map(k => `<span>${Paint.icon(k, `var(--${k})`, 18, true)}${SiteNav.REGIONS[k]}</span>`).join("");
+  }
+
   // the map, turned by hand; near 120 degrees the drawing fades in
   function bird() {
     const D = window.DODO, cv = $("turn"), W = cv.clientWidth || 520, H = Math.round(W * .92), r = devicePixelRatio || 1, g = cv.getContext("2d");
@@ -267,9 +318,10 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 
   const start = () => {
     $("kinds").innerHTML = Object.keys(SiteNav.KINDS).map(k => `<div>${SiteNav.kindTag(k)}<br>${SiteNav.KINDS[k][1]}<b class="h">On this site</b>${USED[k]}</div>`).join("");
-    table(); bird(); cite(); SiteNav.withSources(() => { sources(); if (location.hash.length > 1) { const e = document.getElementById(location.hash.slice(1)); if (e) e.scrollIntoView(); } });
+    table(); bird(); cite(); colours(); { const b = document.querySelector(".acc-btn"), own = document.querySelector(".acc-row.on-page"); if (b) { own.innerHTML = b.querySelector("svg").outerHTML + "<span>Accessible mode</span>"; own.setAttribute("aria-pressed", String(Paint.on)); } } $("sight").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; sight = b.dataset.k; colours(); $("sight").querySelector(`[data-k="${sight}"]`).focus(); });
+    Paint.redraw(() => { bird(); colours(); }); SiteNav.withSources(() => { sources(); if (location.hash.length > 1) { const e = document.getElementById(location.hash.slice(1)); if (e) e.scrollIntoView(); } });
     $("sq").addEventListener("input", e => sources(e.target.value)); $("deg").addEventListener("input", bird);
-    let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; bird(); } }); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", bird);
+    let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; bird(); } }); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { bird(); colours(); });
   };
   if (document.querySelector(".site-head")) start(); else document.addEventListener("sitenav", start);
 })();

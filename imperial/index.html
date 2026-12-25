@@ -8,47 +8,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
-<script src="../assets/figure.js?v=5c9ed705"></script>
-<script src="../assets/nav.js?v=8effd68b"></script>
+<script src="../assets/figure.js?v=86c174cb"></script>
+<script src="../assets/nav.js?v=d105c2ca"></script>
 <style>
 :root {
   color-scheme: light;
-  --bg: #fcfcfb;
-  --surface: #fcfcfb;
-  --ink: #111110;
-  --ink-2: #52514e;
-  --ink-3: #8a8882;
-  --line: #c9c7c1;
-  --grid: rgba(17, 17, 16, .055);
-  --chip: #f0efec;
-  --chip-on: #ffffff;
-  --card: #ffffff;
-  --shadow: 0 10px 34px rgba(0, 0, 0, .13), 0 1px 3px rgba(0, 0, 0, .08);
-  --ug: #2a78d6;
-  --pgt: #eb6834;
-  --pgr: #1baf7a;
-  --mres: #b8327a;
-  --expo-dot: #8f8d86;
-  --edge: #8a8882;
-  --ref: #9a9891;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root:where(:not([data-theme="light"])) {
-    color-scheme: dark;
-    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .06); --chip: #24241f; --chip-on: #33332e; --card: #22221f;
-    --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a; --expo-dot: #7c7b74; --edge: #8f8e86; --ref: #8f8e86;
-  }
+  :root:where(:not([data-theme="light"])) { color-scheme: dark; }
 }
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-  --line: #4a4a46; --grid: rgba(240, 239, 236, .06); --chip: #24241f; --chip-on: #33332e; --card: #22221f;
-  --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a; --expo-dot: #7c7b74; --edge: #8f8e86; --ref: #8f8e86;
-}
+:root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -83,6 +53,10 @@ input[type="search"] { width: 240px; max-width: 100%; }
 .chart > svg text { font-family: var(--fig-font, var(--font)); }
 .zoombar { position: absolute; right: 12px; top: 42px; display: flex; gap: 4px; }
 .card .head svg, td .lv svg, .chip svg { flex: none; }
+/* accessible mode: icons are larger and outlined like the marks, a level that is switched off is struck through, and the cross is explained */
+html[data-access="on"] .mk { width: 16px; height: 16px; stroke: var(--ink); stroke-width: .9; }
+html[data-access="on"] .chip[aria-pressed="false"] { text-decoration: line-through; }
+html[data-access="on"] .toggle::after { content: "×"; font: 700 20px/0 var(--font); color: var(--ink); }
 .zoombar button { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 16px/1 var(--font); cursor: pointer; }
 .zoombar button.reset { width: auto; padding: 0 10px; font-size: 12px; }
 .hint { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); background: var(--ink); color: var(--bg); font-size: 12px; padding: 6px 10px; border-radius: 6px; opacity: 0; transition: opacity .2s; pointer-events: none; }
@@ -108,7 +82,7 @@ input[type="search"] { width: 240px; max-width: 100%; }
 .card li .nm { position: relative; padding: 1px 0 1px 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card li .nm::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--w) * 100%); background: var(--chip); border-radius: 3px; z-index: -1; }
 .card li .nm { z-index: 0; }
-.card li .sh, .card li .ai, .card li .py { text-align: right; color: var(--ink-2); }
+.card li .sh, .card li .ai, .card li .py { text-align: right; color: var(--ink-2); white-space: nowrap; }
 .card li .ai { display: inline-flex; justify-content: flex-end; align-items: center; gap: 4px; }
 .card li .ai i { width: 7px; height: 7px; border-radius: 2px; background: var(--ink-2); opacity: var(--a); }
 .card .link { font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
@@ -164,11 +138,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="AI Exposure of Imperial Degrees">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Exposure of Imperial Degrees","description":"Every Imperial College London undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work AI can already do and what those jobs pay in the UK. A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/imperial/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://www.ons.gov.uk"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/imperial","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Exposure of Imperial Degrees","description":"Every Imperial College London undergraduate, master's and doctoral programme, placed by how much of its typical graduate jobs' work AI can already do and what those jobs pay in the UK. A recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/imperial/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://www.ons.gov.uk"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/imperial","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -199,7 +174,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <button id="zreset" class="reset">Reset</button>
     </div>
   </div>
-  <p class="howto">Each mark is a programme. Hover or tap one to see the jobs its graduates typically go into; click to pin it. Drag to pan; ⌘/Ctrl + scroll, pinch or the buttons to zoom.</p>
+  <p class="howto">Each mark is a programme; its shape and colour show the level. Hover or tap one to see the jobs its graduates typically go into; click to pin it. Drag to pan; ⌘/Ctrl + scroll, pinch or the buttons to zoom.</p>
 
   <details id="figpanel"></details>
 
@@ -285,9 +260,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const fmtAI = v => v.toFixed(2);
   const pctBelow = x => { let lo = 0, hi = AI_ALL.length; while (lo < hi) { const m = (lo + hi) >> 1; if (AI_ALL[m] < x) lo = m + 1; else hi = m; } return Math.round(100 * lo / AI_ALL.length); };
   const FK = window.FigureKit, ST = () => FK.style;
-  const symPath = (lv, scale = 1) => d3.symbol(LEVELS[lv].sym, LEVELS[lv].size * scale * ST().markScale * ST().markScale)();
+  // the shape shows the level in both modes; accessible mode (assets/paint.js) makes the marks larger and outlines them in dark ink
+  const markSize = () => Paint.size(ST().markScale), ringFill = () => Paint.on && !FK.mono() ? "var(--ink)" : "var(--surface)", ringWidth = w => Paint.on ? 1.1 : w;
+  const symPath = (lv, scale = 1) => d3.symbol(LEVELS[lv].sym, LEVELS[lv].size * scale * markSize() * markSize())();
   const levelFill = lv => FK.mono() ? "var(--ink)" : `var(--${lv.toLowerCase()})`;
-  const symIcon = lv => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(LEVELS[lv].sym, 46)()}" fill="var(--${lv.toLowerCase()})"/></svg>`;
+  const symIcon = lv => `<svg class="mk" width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(LEVELS[lv].sym, 46)()}" fill="var(--${lv.toLowerCase()})"/></svg>`;
 
   const state = { levels: new Set(["UG", "PGT", "MRES", "PGR"]), faculty: "all", query: "", refs: false, pinned: null, hover: null, sort: { k: "x", dir: -1 } };
 
@@ -405,7 +382,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const sim = d3.forceSimulation(nodes)
       .force("x", d3.forceX(n => n.tx).strength(0.35))
       .force("y", d3.forceY(n => n.ty).strength(0.35))
-      .force("c", d3.forceCollide(5.4 * Math.sqrt(markScale) * ST().markScale).iterations(2))
+      .force("c", d3.forceCollide(5.4 * Math.sqrt(markScale) * ST().markScale * (Paint.on ? 1.15 : 1)).iterations(2))
       .stop();
     for (let i = 0; i < 180; i++) sim.tick();
     nodes.forEach(n => { n.p.dx = n.x - n.tx; n.p.dy = n.y - n.ty; });
@@ -422,7 +399,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
     // exposure texture: from the vertical axis to the right edge, fading in
     const x0 = ax, x1 = W - M.r;
-    bgRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(0, x1 - x0)).attr("height", Math.max(0, H - M.t - M.b)).attr("display", ST().texture ? null : "none");
+    bgRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(0, x1 - x0)).attr("height", Math.max(0, H - M.t - M.b)).attr("display", ST().texture ? null : "none").attr("opacity", Paint.on ? .5 : null);
     gGrid.attr("display", ST().grid ? null : "none");
     maskRect.attr("x", x0).attr("y", M.t).attr("width", Math.max(1, x1 - x0)).attr("height", H - M.t - M.b);
     grad.attr("gradientUnits", "userSpaceOnUse").attr("x1", x0).attr("x2", x1);
@@ -485,25 +462,26 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       t(W - M.r - 2, M.t - 14, "Higher pay, more AI exposure", { size: 12, anchor: "end" });
       t(M.l + 2, H - 8, "Lower pay, less AI exposure", { size: 12 });
       t(W - M.r - 2, H - 8, "Lower pay, more AI exposure", { size: 12, anchor: "end" });
-      if (ST().guides && !ayBottom && !ayTop && !axLeft) t(ax + 10, ay + 30, `UK median pay ${fmtPay(META.ukMedianPay)} · median job ${fmtAI(META.medianAI)}`, { size: 10.5 });
+      if (ST().guides && !ayBottom && !ayTop && !axLeft && ay + 30 < H - M.b - 30) t(ax + 10, ay + 30, `UK median pay ${fmtPay(META.ukMedianPay)} · median job ${fmtAI(META.medianAI)}`, { size: 10.5 });
     }
 
     // reference jobs from the original chart
     const refs = state.refs ? REFS : [];
     gRefs.selectAll("g.ref").data(refs, d => d.label).join(enter => {
       const g = enter.append("g").attr("class", "ref");
-      g.append("path").attr("d", d3.symbol(d3.symbolCross, 46)()).attr("fill", "var(--ref)").attr("transform", "rotate(45)");
+      g.append("path").attr("fill", "var(--ref)").attr("transform", "rotate(45)");
       return g;
-    }).attr("transform", d => `translate(${zx(d.x)},${zy(d.y)})`);
+    }).attr("transform", d => `translate(${zx(d.x)},${zy(d.y)})`)
+      .select("path").attr("d", d3.symbol(d3.symbolCross, Paint.on ? 74 : 46)()).attr("stroke", Paint.on ? "var(--ink)" : null);
 
     // programmes
     const vis = visible();
     vis.forEach(p => { p.sx = zx(p.x) + p.dx; p.sy = zy(p.y) + p.dy; });
     const q = !!state.query;
     gPts.selectAll("path.pt").data(vis, d => d.id).join(
-      enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)")
+      enter => enter.append("path").attr("class", "pt")
     ).attr("d", d => symPath(d.level, markScale)).attr("transform", d => `translate(${d.sx},${d.sy})`)
-      .attr("fill", d => levelFill(d.level)).attr("fill-opacity", ST().markOpacity).attr("stroke-width", ST().outline ? 1.6 : 0)
+      .attr("fill", d => levelFill(d.level)).attr("fill-opacity", ST().markOpacity).attr("stroke", ringFill()).attr("stroke-width", ringWidth(ST().outline ? 1.6 : 0))
       .attr("opacity", d => (q && !matches(d)) ? 0.16 : 1);
 
     delaunay = d3.Delaunay.from(vis, d => d.sx, d => d.sy); visCache = vis;
@@ -528,7 +506,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const overlaps = b => boxes.some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
     // while searching, dimmed marks may sit under a label; only highlighted ones block it
     const blockers = state.query ? shown.filter(matches) : shown;
-    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
+    const near = Paint.size(3), away = Paint.size(8);
+    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - near && q.sx < b.x + b.w + near && q.sy > b.y - near && q.sy < b.y + b.h + near);
     const out = [];
     const LS = FK.fs(11);
     const font = `500 ${LS}px ${FK.chartFont()}`;
@@ -540,8 +519,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     function tryPlace(x, y, text, f, self, force) {
       const w = textW(text, f), h = LS + 2;
       const cands = [
-        { x: x + 8, y: y - h / 2, a: "start" }, { x: x - 8 - w, y: y - h / 2, a: "end" },
-        { x: x - w / 2, y: y - 8 - h, a: "middle" }, { x: x - w / 2, y: y + 7, a: "middle" },
+        { x: x + away, y: y - h / 2, a: "start" }, { x: x - away - w, y: y - h / 2, a: "end" },
+        { x: x - w / 2, y: y - away - h, a: "middle" }, { x: x - w / 2, y: y + away - 1, a: "middle" },
       ];
       for (const c of cands) {
         const b = { x: c.x, y: c.y, w, h };
@@ -579,7 +558,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     gLabels.selectAll("text").data(out, d => (d.id || d.text) + d.a).join("text")
       .attr("x", d => d.tx).attr("y", d => d.ty).attr("text-anchor", d => d.a).text(d => d.text)
       .attr("font-size", LS).attr("font-weight", d => d.ref ? 400 : 500).attr("font-style", d => d.ref ? "italic" : "normal")
-      .attr("fill", d => d.ref ? "var(--ref)" : (focusIds.has(d.id) ? "var(--ink)" : "var(--ink-2)"))
+      .attr("fill", d => d.ref ? (Paint.on ? "var(--ink-3)" : "var(--ref)") : (focusIds.has(d.id) ? "var(--ink)" : "var(--ink-2)"))
       .attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).attr("stroke-linejoin", "round");
   }
   const LEVEL_RANK = { UG: 0, PGR: 1, MRES: 2, PGT: 3 };
@@ -645,8 +624,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const items = [state.pinned, state.hover].filter((p, i, a) => p && a.indexOf(p) === i && inFilter(p));
     gFocus.selectAll("g").data(items, d => d.id).join(enter => {
       const g = enter.append("g");
-      g.append("circle").attr("r", 11).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
-      g.append("path").attr("d", d => symPath(d.level, 1.7)).attr("fill", d => levelFill(d.level)).attr("stroke", "var(--surface)").attr("stroke-width", 2);
+      g.append("circle").attr("r", Paint.size(11)).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
+      g.append("path").attr("d", d => symPath(d.level, 1.7)).attr("fill", d => levelFill(d.level)).attr("stroke", ringFill()).attr("stroke-width", ringWidth(2));
       return g;
     }).attr("transform", d => `translate(${zx(d.x) + d.dx},${zy(d.y) + d.dy})`);
   }
@@ -726,7 +705,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const items = Object.keys(LEVELS).filter(k => state.levels.has(k))
       .map(k => ({ shape: SHAPE_NAME[k], color: FK.mono() ? FK.css("--ink") : FK.css("--" + k.toLowerCase()), label: LEVELS[k].name }));
     const groups = [{ title: "Level", items }];
-    if (state.refs) groups.push({ title: "Reference", items: [{ shape: "cross", color: FK.css("--ref"), label: "Jobs from the original chart" }] });
+    if (state.refs) groups.push({ title: "Reference", items: [{ shape: Paint.on ? 7 : "cross", color: FK.css("--ref"), label: "Jobs from the original chart" }] });
     return groups;
   }
   const autoTitle = () => "How exposed to AI is your Imperial degree?";
@@ -742,6 +721,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   window.__refreshFig = panel.refreshPlaceholders;
   document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
   FK.onChange(() => { layout(); showCard(); renderTable(); panel.refreshPlaceholders(); });
+  Paint.redraw(() => { gFocus.selectAll("*").remove(); update(true); });
   layout(); renderTable();
   const fromHash = BY_ID.get(decodeURIComponent(location.hash.slice(1)));
   if (fromHash) pin(fromHash);

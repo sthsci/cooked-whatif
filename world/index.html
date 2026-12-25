@@ -5,23 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Design the world's #1 university</title>
 <meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 3,304 universities in eight regions, see which comes top, and download its card. Built with Claude as a test.">
-<script src="../assets/nav.js?v=8effd68b"></script>
+<script src="../assets/nav.js?v=d105c2ca"></script>
 <style>
 :root {
   color-scheme: light;
-  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
-  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .06);
-  --accent: #2a78d6; --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212; --sa: #1295a5; --me: #b8327a;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .4); --accent: #3987e5; --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531; --sa: #2bb0bf; --me: #cf5296;
-  }
+  :root { color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -50,7 +41,8 @@ section { padding: 30px 0 4px; }
 .presets button:hover { color: var(--ink); border-color: var(--ink-3); }
 .seg { display: inline-flex; flex-wrap: wrap; gap: 4px; }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.seg button i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+.seg button .mk { box-sizing: content-box; margin-right: 6px; padding: 1px; border-radius: 50%; background: var(--card); vertical-align: -2px; }  /* on a ground of its own: a chosen chip is dark */
+html[data-access="on"] .seg button .mk { padding: 2px; border-radius: 5px; vertical-align: -5px; }
 .sliders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 22px; }
 @media (max-width: 560px) { .sliders { grid-template-columns: 1fr; } }
 .sl { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: center; gap: 0 8px; font-size: 13.5px; }
@@ -66,7 +58,7 @@ input[type="text"], input[type="search"] { font: 15px var(--font); color: var(--
 .btn:disabled { opacity: .5; cursor: default; }
 .side { position: sticky; top: 12px; align-self: start; }
 .cardwrap { background: var(--chip); border-radius: 14px; padding: 14px; }
-#card { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow); background: #fbfaf7; }
+#card { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow); background: #fbfcfe; }
 .cardbtns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
 .msg { font-size: 12.5px; color: var(--ink-3); min-height: 1.2em; }
 .winner { margin: 0 0 12px; }
@@ -81,7 +73,8 @@ table.rank td.n { text-align: right; color: var(--ink-3); width: 42px; }
 table.rank tr.me td { background: color-mix(in srgb, var(--accent) 12%, transparent); font-weight: 650; }
 table.rank .why { color: var(--ink-3); font-size: 12.5px; }
 .pxm { font-size: 10.5px; color: var(--ink-3); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 4px; white-space: nowrap; }
-.ed { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: 1px; }
+.ed { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; vertical-align: 1px; }
+.ed .mk { margin: -4px 2px -4px -2px; vertical-align: 0; } .ed .mk path { stroke: none; }
 .ed.uk { background: var(--uk); } .ed.eu { background: var(--eu); } .ed.us { background: var(--us); }
 .ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); } .ed.sa { background: var(--sa); } .ed.me { background: var(--me); }
 .find { margin-top: 14px; font-size: 14px; color: var(--ink-2); }
@@ -112,11 +105,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Design the world&#x27;s #1 university">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Design the world's #1 university","description":"Design your own world university ranking: set the weights of ten measures shared by 3,304 universities in eight regions, see which comes top, and download its card. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Design the world's #1 university","description":"Design your own world university ranking: set the weights of ten measures shared by 3,304 universities in eight regions, see which comes top, and download its card. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -243,8 +237,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     `<label class="sl" id="sl${j}"><span class="nm">${esc(m.label)}</span><span class="pct" id="pct${j}"></span><input type="range" min="0" max="10" step="1" id="w${j}" aria-label="Weight of ${esc(m.label)}"></label>`).join("");
   M.forEach((m, j) => { document.getElementById("w" + j).oninput = e => { state.w[j] = +e.target.value; update(); }; });
   function syncSliders() { M.forEach((m, j) => { document.getElementById("w" + j).value = state.w[j]; }); }
-  const edSeg = document.getElementById("edSeg");
-  edSeg.innerHTML = Object.entries(ED).map(([k, e]) => `<button type="button" data-e="${k}"><i style="background:var(--${k})"></i>${e.name} <span style="opacity:.7">${D.counts[k]}</span></button>`).join("");
+  const edSeg = document.getElementById("edSeg"), mark = k => Paint.icon(k, `var(--${k})`, Paint.on ? 15 : 11);
+  const tag = k => `<span class="ed ${k}">${Paint.on ? Paint.icon(k, `var(--on-${k})`, 16) : ""}${ED[k].name}</span>`;  // a region's name on its colour, in accessible mode with its shape
+  edSeg.innerHTML = Object.entries(ED).map(([k, e]) => `<button type="button" data-e="${k}">${mark(k)}${e.name} <span style="opacity:.7">${D.counts[k]}</span></button>`).join("");
   edSeg.querySelectorAll("button").forEach(b => b.onclick = () => {
     const k = b.dataset.e;
     if (state.eds.has(k) && state.eds.size > 1) state.eds.delete(k); else state.eds.add(k);
@@ -332,9 +327,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const rob = robustness(state.w, win);
     current = { sc, ord, win, rob, n: ord.length };
     document.getElementById("winner").innerHTML = `<div class="kicker">${esc(rankName())}</div><div class="big">${esc(u.name)}</div>
-      <div class="where"><span class="ed ${u.ed}">${ED[u.ed].name}</span> ${esc(placeOf(u))} · #1 of ${nf(ord.length)}</div>
+      <div class="where">${tag(u.ed)} ${esc(placeOf(u))} · #1 of ${nf(ord.length)}</div>
       <div class="robust">Stays #1 in <b>${Math.round(rob * 100)}%</b> of nearby recipes. Runner-up: ${esc(U[ord[1]].short)}.</div>`;
-    document.getElementById("top").innerHTML = ord.slice(0, 20).map((i, r) => `<tr${i === findIdx ? ' class="me"' : ""}><td class="n">${r + 1}</td><td><b>${esc(U[i].name)}</b>${U[i].px ? PXM : ""}</td><td><span class="ed ${U[i].ed}">${ED[U[i].ed].name}</span> ${esc(U[i].where)}</td><td class="why">${esc(strongest(i, 2).join(", "))}</td></tr>`).join("");
+    document.getElementById("top").innerHTML = ord.slice(0, 20).map((i, r) => `<tr${i === findIdx ? ' class="me"' : ""}><td class="n">${r + 1}</td><td><b>${esc(U[i].name)}</b>${U[i].px ? PXM : ""}</td><td>${tag(U[i].ed)} ${esc(U[i].where)}</td><td class="why">${esc(strongest(i, 2).join(", "))}</td></tr>`).join("");
     const byEd = ORDER.filter(k => state.eds.has(k)).map(k => `${ord.slice(0, 20).filter(i => U[i].ed === k).length} ${ED[k].name}`).join(", ");
     document.getElementById("topSub").textContent = `Under ${rankName()}, of ${nf(ord.length)} universities in ${poolText()}. The top 20: ${byEd}.`;
     renderFind();
@@ -363,8 +358,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const cv = document.getElementById("card");
   const SERIF = '"Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Noto Serif", Georgia, serif';  // the site's own headline type
   const SANS = 'ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
-  // the light colours of assets/brand.css: the card is a light picture in either mode
-  const C = { bg: "#fbfcfe", ink: "#14213a", ink2: "#46536a", ink3: "#64718a", line: "#cdd6e2", bar: "#dfe6ef", gold: "#c9780a", uk: "#0040c2", eu: "#7b3f00", us: "#0c894e", ca: "#fa549c", anz: "#9560f2", ea: "#c69a0a", sa: "#00ade1", me: "#8b0082" };
+  // the light colours of assets/brand.css: the card is a light picture, whatever the page is; in accessible mode its small print is darker too
+  const C = { bg: "#fbfcfe", ink: "#14213a", get ink2() { return Paint.on ? "#26344d" : "#46536a"; }, get ink3() { return Paint.on ? "#35445e" : "#64718a"; }, line: "#cdd6e2", bar: "#dfe6ef", uk: "#332288", eu: "#882255", us: "#117733", ca: "#cc6677", anz: "#aa4499", ea: "#999933", sa: "#88ccee", me: "#44aa99" };
   const dodo = new Image(); dodo.onload = () => drawCard(); dodo.src = "../assets/brand/dodo.svg";
   function wrap(ctx, text, width) {
     const words = text.split(/\s+/), lines = []; let line = "";
@@ -395,7 +390,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const ctx = cv.getContext("2d");
     const L = layout(ctx);
     cv.width = L.W; cv.height = L.H;
-    const { u, W, X, IW } = L, H = L.H;
+    const { u, W, X, IW } = L, H = L.H, edge = Paint.on || Paint.light(C[u.ed]) > .3;  // a pale region colour gets a dark edge; in accessible mode all do
     ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
     ctx.strokeStyle = C.ink; ctx.lineWidth = 3; ctx.strokeRect(28, 28, W - 56, H - 56);
     ctx.lineWidth = 1; ctx.strokeRect(38, 38, W - 76, H - 76);
@@ -410,6 +405,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     // #1
     y += 196;
     ctx.fillStyle = C[u.ed]; ctx.font = `700 210px ${SERIF}`; ctx.fillText("#1", X - 8, y);
+    if (edge) { ctx.lineWidth = 3; ctx.lineJoin = "round"; ctx.strokeText("#1", X - 8, y); }
     const nx = X + ctx.measureText("#1").width + 28;
     // beside it, who it is first of: as large as fits in four lines, centred on the figure
     let ps = 32, pool; const fit = () => { ctx.font = `400 ${ps}px ${SANS}`; return [`of ${nf(current.n)} universities`, ...wrap(ctx, `in ${poolText()}`, X + IW - nx)]; };
@@ -431,6 +427,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       ctx.fillStyle = C.ink; ctx.font = `400 28px ${SANS}`; ctx.fillText(M[j].label, X, y);
       ctx.fillStyle = C.bar; ctx.fillRect(X + labW, y - 22, barW, 20);
       ctx.fillStyle = C[u.ed]; ctx.fillRect(X + labW, y - 22, barW * w / t, 20);
+      if (edge) { ctx.lineWidth = 2; ctx.strokeRect(X + labW, y - 22, barW * w / t, 20); }
       ctx.fillStyle = C.ink; ctx.font = `700 26px ${SANS}`; ctx.fillText(Math.round(100 * w / t) + "%", X + labW + barW + 12, y);
       ctx.textAlign = "right"; ctx.fillStyle = C.ink2; ctx.font = `400 23px ${SANS}`;
       const missing = u.miss.includes(j);
@@ -517,6 +514,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   if (!readHash()) setPreset(PRESETS[0][1]);
   syncSliders();
   update();
+  Paint.redraw(() => { edSeg.querySelectorAll("button").forEach(b => { b.firstElementChild.outerHTML = mark(b.dataset.e); }); update(); });
 })();
 </script>
 </body>

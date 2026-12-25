@@ -5,28 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Career paths: where life-science PhDs go (pilot)</title>
 <meta name="description" content="A pilot map of academic careers: researchers whose first life-science paper came out 1999–2008, traced through OpenAlex from PhD to postdoc to running their own lab, by region and for eight universities. Built with Claude as a test.">
-<script src="../assets/nav.js?v=8effd68b"></script>
+<script src="../assets/nav.js?v=d105c2ca"></script>
 <style>
 :root {
   color-scheme: light;
-  --bg: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
-  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --chip: #f0efec; --card: #ffffff;
-  --shadow: 0 10px 30px rgba(0, 0, 0, .10), 0 1px 3px rgba(0, 0, 0, .06);
-  --uk: #2a78d6; --eu: #eb6834; --us: #1baf7a; --ca: #c8364b; --anz: #7c5cc4; --ea: #c99212;
-  --sa: #1295a5; --me: #b8327a; --other: #6b6a64; --outcome: #d9d7d1;
-  --div-neg: #2a78d6; --div-mid: #efefef; --div-pos: #d23f3f; --land: #e9e7e1;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --bg: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --chip: #24241f; --card: #1f1f1d;
-    --shadow: 0 10px 30px rgba(0, 0, 0, .45);
-    --uk: #3987e5; --eu: #d95926; --us: #199e70; --ca: #d9536a; --anz: #9479d6; --ea: #d6a531;
-    --sa: #2bb0bf; --me: #cf5296; --other: #9a9890; --outcome: #44433f;
-    --div-neg: #3987e5; --div-mid: #383838; --div-pos: #e0605a; --land: #34332f;
-  }
+  :root { color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -53,15 +39,15 @@ section { padding: 34px 0 4px; }
 .tile .k { font-size: 12.5px; color: var(--ink-2); margin-top: 3px; }
 .tile .f { font-size: 11.5px; color: var(--ink-3); margin-top: 2px; }
 .plotwrap { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 6px 0; }
-.plotwrap svg { display: block; width: 100%; height: auto; }
+.plotwrap > svg { display: block; width: 100%; height: auto; }
 svg text { font-family: var(--font); fill: var(--ink-2); font-size: 12px; }
 svg .colh { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; fill: var(--ink-3); }
 svg .nlab { fill: var(--ink); font-size: 12.5px; }
-svg .nlab tspan.c { fill: var(--ink-3); }
+svg .nlab tspan.c { fill: var(--ink-2); }
 svg .axis line, svg .axis path { stroke: var(--line); }
 svg .axis text { fill: var(--ink-3); font-size: 11.5px; font-variant-numeric: tabular-nums; }
 svg .gridl line { stroke: var(--grid); }
-.tip { position: absolute; z-index: 5; pointer-events: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); padding: 8px 11px; font-size: 12.5px; max-width: 280px; line-height: 1.4; }
+.tip { position: absolute; z-index: 5; pointer-events: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); padding: 8px 11px; font-size: 12.5px; width: max-content; max-width: 280px; line-height: 1.4; }
 .tip b { font-weight: 650; }
 .tip .m { color: var(--ink-3); }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 0 0 10px; font-size: 12.5px; color: var(--ink-2); }
@@ -77,8 +63,7 @@ svg .gridl line { stroke: var(--grid); }
 .fpanel .tiles { margin-top: 4px; }
 .fpanel .tile { border-color: var(--grid); background: var(--bg); }
 .sbar { display: flex; gap: 2px; height: 30px; margin: 6px 0 6px; }
-.sbar div { border-radius: 4px; min-width: 2px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 650; color: #fff; white-space: nowrap; overflow: hidden; }
-.sbar div.lt { color: var(--ink); }
+.sbar div { border-radius: 4px; min-width: 2px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 650; white-space: nowrap; overflow: hidden; }
 .skey { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .skey i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
 .named { font-size: 13px; color: var(--ink-2); margin: 6px 0 0; }
@@ -94,7 +79,7 @@ table.t td .sw { display: inline-block; width: 9px; height: 9px; border-radius: 
 .callout { font-size: 15px; color: var(--ink-2); max-width: 860px; margin: 14px 0 0; }
 .callout b { color: var(--ink); }
 .mapwrap { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; touch-action: none; }
-.mapwrap svg { display: block; width: 100%; height: auto; cursor: grab; }
+.mapwrap > svg { display: block; width: 100%; height: auto; cursor: grab; }
 .mapwrap .tools { position: absolute; top: 10px; right: 10px; }
 .mapwrap .tools button { border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 88%, transparent); color: var(--ink-2); border-radius: 999px; padding: 4px 11px; font: 12.5px var(--font); cursor: pointer; }
 svg .land { fill: var(--land); stroke: var(--card); stroke-width: .6; }
@@ -109,6 +94,20 @@ svg .mlab { font-size: 11.5px; fill: var(--ink); paint-order: stroke; stroke: va
 .xrow .n { text-align: right; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 select { font: 13.5px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; max-width: 100%; }
 footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 30px; }
+/* accessible mode: the region's shape stands before its name, outcomes are hollow, and a chart wider than the screen scrolls in its frame */
+html:not([data-access="on"]) .in-acc, html[data-access="on"] .in-std { display: none; }
+html[data-access="on"] #regTable td { white-space: nowrap; }
+svg .nlab { paint-order: stroke; stroke: var(--card); stroke-width: 3px; stroke-linejoin: round; }
+table.t td .mk, .tip .mk, .xrow .mk { margin-right: 5px; vertical-align: -2px; }
+html[data-access="on"] .xrow .b { height: 13px; }
+html[data-access="on"] .xrow .l { display: flex; white-space: normal; }
+html[data-access="on"] .xrow .mk { margin-top: 2px; }
+html[data-access="on"] #oe .colh { letter-spacing: 0; }
+.legend .mk, .skey .mk { vertical-align: -2px; margin-right: 4px; }
+html[data-access="on"] .legend .grad { width: 130px; }
+html[data-access="on"] .plotwrap { overflow-x: auto; }
+.swipe { margin: 0 2px 8px; }
+@media (min-width: 641px) { .swipe { display: none; } }
 [hidden] { display: none !important; }
 </style>
 <link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
@@ -132,11 +131,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Career paths: where life-science PhDs go (pilot)">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Career paths: where life-science PhDs go (pilot)","description":"A pilot map of academic careers: researchers whose first life-science paper came out 1999–2008, traced through OpenAlex from PhD to postdoc to running their own lab, by region and for eight universities. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/careers/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2205.01833","https://orcid.org","https://doi.org/10.5281/zenodo.6347574"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/careers","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Career paths: where life-science PhDs go (pilot)","description":"A pilot map of academic careers: researchers whose first life-science paper came out 1999–2008, traced through OpenAlex from PhD to postdoc to running their own lab, by region and for eight universities. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/careers/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2205.01833","https://orcid.org","https://doi.org/10.5281/zenodo.6347574"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/careers","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -153,15 +153,16 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   <section>
     <h2>From PhD to postdoc to a lab of their own</h2>
-    <p class="sub">Each band is a group of people, from the region of their PhD institution, to the region of their postdoc, to the region where they first ran a group, if they did. People are counted once, whatever they did in between. Hover a band or a block for numbers.</p>
+    <p class="sub">Each band is a group of people, from the region of their PhD institution, to the region of their postdoc, to the region where they first ran a group, if they did. People are counted once, whatever they did in between. <span class="in-acc">Beside each name stands the shape of its region, and the larger bands carry the shape of the region they come from. </span>Hover a band or a block for numbers.</p>
+    <p class="hint in-acc swipe">Swipe the chart sideways to see all of it.</p>
     <div class="plotwrap" id="skWrap"><svg id="sankey" role="img" aria-label="Flows of researchers from PhD region to postdoc region to PI region"></svg><div class="tip" id="skTip" hidden></div></div>
-    <p class="hint">Outlined blocks are outcomes, not places. “Stopped publishing” means no journal paper since <span class="activeFrom">2022</span> and no PI stage: industry, teaching, other careers, or out of reach of OpenAlex. “No postdoc seen” means no papers between the end of the PhD and the first papers as a PI, or none in the six years after the PhD. Regions follow the site's editions; Elsewhere includes Switzerland, Norway, Latin America and Africa.</p>
+    <p class="hint">Hollow blocks are outcomes, not places. “Stopped publishing” means no journal paper since <span class="activeFrom">2022</span> and no PI stage: industry, teaching, other careers, or out of reach of OpenAlex. “No postdoc seen” means no papers between the end of the PhD and the first papers as a PI, or none in the six years after the PhD. Regions follow the site's editions; Elsewhere includes Switzerland, Norway, Latin America and Africa.</p>
     <div class="scroll"><table class="t" id="regTable"></table></div>
   </section>
 
   <section id="flows">
     <h2>From which university to which</h2>
-    <p class="sub">All <b class="nAll">…</b> people in the pilot, the eight universities' samples included. Grey arcs join countries, coloured arcs join institutions (in the colour of the region they leave), wherever at least <span class="minNamed">3</span> people made the same move; arcs bend clockwise from where people left. In a sample this size most moves between two universities are made by one person, so few institution pairs reach that bar: this map is a sketch of what the full OpenAlex data would fill in. Hover for numbers, scroll or pinch to zoom, click a university to see its breakdown below.</p>
+    <p class="sub">All <b class="nAll">…</b> people in the pilot, the eight universities' samples included. <span class="in-std">Grey arcs join countries, coloured arcs join institutions (in the colour of the region they leave)</span><span class="in-acc">Dashed arcs join countries, solid arcs join institutions (with the shape of the region they leave)</span>, wherever at least <span class="minNamed">3</span> people made the same move; arcs bend clockwise from where people left. In a sample this size most moves between two universities are made by one person, so few institution pairs reach that bar: this map is a sketch of what the full OpenAlex data would fill in. Hover for numbers, scroll or pinch to zoom, click a university to see its breakdown below.</p>
     <div class="bar2">
       <div class="seg" id="mapSeg" role="group" aria-label="Step"></div>
       <span class="legend" id="mapKey" style="margin:0"></span>
@@ -176,9 +177,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   <section>
     <h2>Does the PhD region still matter after a postdoc abroad?</h2>
-    <p class="sub">Rows are where people did their PhD, columns where they became PIs. Each cell shows the number of people. Its colour compares that number with what it would be if the PI region did not depend on the PhD region at all (each row spread like the column totals).</p>
+    <p class="sub">Rows are where people did their PhD, columns where they became PIs. Each cell shows the number of people. <span class="in-std">Its colour compares</span><span class="in-acc">Its colour and the small figure under it compare</span> that number with what it would be if the PI region did not depend on the PhD region at all (each row spread like the column totals).</p>
     <div class="legend" id="oeKey"></div>
-    <div class="plotwrap" id="oeWrap"><svg id="oe" role="img" aria-label="PhD region against PI region, observed counts coloured by ratio to chance"></svg><div class="tip" id="oeTip" hidden></div></div>
+    <p class="hint in-acc swipe">Swipe the chart sideways to see all of it.</p>
+    <div class="plotwrap" id="oeWrap"><svg id="oe" role="img" aria-label="PhD region against PI region, observed counts compared with chance"></svg><div class="tip" id="oeTip" hidden></div></div>
     <p class="callout" id="home"></p>
   </section>
 
@@ -186,6 +188,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <h2>How long to a lab of one's own</h2>
     <p class="sub">The share of each group with first papers as PIs, by years since their first paper. Leaving science counts against it, so a line flattens where people stop publishing. Regions with fewer than 40 people in the sample are left out.</p>
     <div class="legend" id="cifKey"></div>
+    <p class="hint in-acc swipe">Swipe the chart sideways to see all of it.</p>
     <div class="plotwrap" id="cifWrap"><svg id="cif" role="img" aria-label="Cumulative share who became PIs by years since first paper, by PhD region"></svg><div class="tip" id="cifTip" hidden></div></div>
   </section>
 
@@ -246,6 +249,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const SPECIAL_SHORT = { none: "No postdoc", nopi: "No PI stage", left: "Stopped" };
   const label = k => REG[k] || SPECIAL[k] || k;
   const colour = k => k in REG ? css("--" + k) : css("--outcome");
+  // Accessible mode: a region's shape stands before its name; what is not a region gets no shape, and its bar is hollow.
+  const shape = (k, c = colour(k)) => !Paint.on ? "" : k in REG ? Paint.icon(k, c, 14) : '<i class="mk" style="width:14px"></i>';
+  const paint = (k, c) => Paint.on && k in SPECIAL ? `background:var(--card);border:1.5px ${k === "none" ? "dashed" : "solid"} var(--ink)` : `background:${c}${Paint.on ? ";box-shadow:inset 0 0 0 1px var(--ink)" : ""}`;
   const S = C.summary;
 
   document.querySelectorAll(".nGlobal").forEach(e => e.textContent = nf(S.n_global));
@@ -264,7 +270,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         let x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
         if (x + w > r.width - 6) x = ev.clientX - r.left - w - 14;
         if (y + h > r.height - 6) y = Math.max(6, ev.clientY - r.top - h - 14);
-        tip.style.left = x + "px"; tip.style.top = y + "px";
+        tip.style.left = Math.max(6, x) + wrap.scrollLeft + "px"; tip.style.top = y + "px";
       },
       hide() { tip.hidden = true; },
     };
@@ -289,8 +295,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const tip = tipper(wrap, document.getElementById("skTip"));
     const W = Math.max(560, wrap.clientWidth), H = 470, top = 30, bottom = 10, nw = 12, pad = 7;
     const narrow = W < 760;
-    const ml = narrow ? 100 : 130, mr = narrow ? 112 : 210;
-    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
+    const acc = Paint.on, ink = css("--ink"), ml = (narrow ? 100 : 130) + (acc ? 16 : 0), mr = (narrow ? 112 : 210) + (acc ? 6 : 0);
+    svg.attr("viewBox", `0 0 ${W} ${H}`).style("min-width", acc ? W + "px" : null).selectAll("*").remove();
     const L0 = C.links.filter(l => l[0] === 0), L1 = C.links.filter(l => l[0] === 1);
     const sum = (ls, i) => { const m = new Map(); ls.forEach(l => m.set(l[i], (m.get(l[i]) || 0) + l[3])); return m; };
     const cols = [sum(L0, 1), sum(L0, 2), sum(L1, 2)];
@@ -298,13 +304,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const xs = [ml, ml + (W - ml - mr - nw) / 2, W - mr - nw];
     const avail = H - top - bottom;
     const k = d3.min(cols, m => (avail - pad * (m.size - 1)) / d3.sum([...m.values()]));
-    const nodes = cols.map((m, c) => { let y = top; return ord(m).map(key => { const h = m.get(key) * k; const n = { c, key, v: m.get(key), x: xs[c], y, h, out: 0, in: 0 }; y += h + pad; return n; }); });
+    // ly: where the name goes. Accessible mode names every block, also the smallest, so names keep 14 px between them.
+    const nodes = cols.map((m, c) => { let y = top, ly = -99; return ord(m).map(key => { const h = m.get(key) * k; ly = acc ? Math.max(y + h / 2, ly + 14) : y + h / 2; const n = { c, key, v: m.get(key), x: xs[c], y, h, ly, out: 0, in: 0 }; y += h + pad; return n; }); });
     const find = (c, key) => nodes[c].find(n => n.key === key);
     const heads = ["PhD", "Postdoc", narrow ? "PI" : "Lab of their own (PI)"];
     svg.append("g").selectAll("text").data(heads).join("text").attr("class", "colh")
       .attr("x", (d, i) => i === 0 ? xs[0] + nw : xs[i]).attr("text-anchor", (d, i) => i === 0 ? "end" : "start").attr("y", 16).text(d => d);
     const band = (x0, a0, b0, x1, a1, b1) => { const xm = (x0 + x1) / 2; return `M${x0},${a0}C${xm},${a0} ${xm},${a1} ${x1},${a1}L${x1},${b1}C${xm},${b1} ${xm},${b0} ${x0},${b0}Z`; };
-    const lg = svg.append("g");
+    const lg = svg.append("g"), rest = o => acc && o.l[3] * k < 3 ? .55 : .32;  // a thin band has no outline in accessible mode, so it is drawn stronger
     const total0 = d3.sum([...cols[0].values()]);
     [[L0, 0], [L1, 1]].forEach(([ls, c]) => {
       const sorted = ls.slice().sort((a, b) => {
@@ -317,7 +324,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       links.slice().sort((a, b) => nodes[c].indexOf(a.s) - nodes[c].indexOf(b.s)).forEach(o => { o.ty = o.t.y + o.t.in; o.t.in += o.l[3] * k; });
       lg.append("g").selectAll("path").data(links).join("path")
         .attr("d", o => band(o.s.x + nw, o.sy, o.sy + o.l[3] * k, o.t.x, o.ty, o.ty + o.l[3] * k))
-        .attr("fill", o => o.s.key in REG ? colour(o.s.key) : css("--ink-3")).attr("fill-opacity", .32)
+        .attr("fill", o => o.s.key in REG ? colour(o.s.key) : css("--ink-3")).attr("fill-opacity", rest)
+        .attr("stroke", o => acc && o.l[3] * k >= 3 ? ink : null).attr("stroke-width", .6).attr("stroke-opacity", .55)
         .on("mouseenter", function () { d3.select(this).attr("fill-opacity", .7); })
         .on("mousemove", (ev, o) => {
           const from = c === 0 ? `PhD in ${label(o.s.key)}` : (o.s.key === "none" ? "No postdoc seen" : `Postdoc in ${label(o.s.key)}`);
@@ -325,18 +333,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
             : (o.t.key in REG ? `PI in ${label(o.t.key)}` : label(o.t.key).toLowerCase());
           tip.show(`<b>${from}</b> → ${to}<br>${nf(o.l[3])} people <span class="m">(${pct(o.l[3], o.s.v)} of ${nf(o.s.v)})</span>`, ev);
         })
-        .on("mouseleave", function () { d3.select(this).attr("fill-opacity", .32); tip.hide(); });
+        .on("mouseleave", function (ev, o) { d3.select(this).attr("fill-opacity", rest(o)); tip.hide(); });
+      if (acc) lg.append("g").style("pointer-events", "none").selectAll("path").data(links.filter(o => o.s.key in REG && o.l[3] * k >= 6)).join("path")
+        .attr("transform", o => `translate(${o.t.x - 9},${o.ty + o.l[3] * k / 2})`).attr("d", o => Paint.path(o.s.key, Math.min(4.5, o.l[3] * k * .42)))
+        .attr("fill", o => colour(o.s.key)).attr("stroke", ink).attr("stroke-width", .8);
     });
     const ng = svg.append("g");
     nodes.flat().forEach(n => {
       const out = !(n.key in REG);
       ng.append("rect").attr("x", n.x + (out ? .75 : 0)).attr("y", n.y + (out ? .75 : 0)).attr("width", nw - (out ? 1.5 : 0)).attr("height", Math.max(1, n.h - (out ? 1.5 : 0))).attr("rx", 2)
-        .attr("fill", out ? css("--chip") : colour(n.key)).attr("stroke", out ? css("--ink-3") : null).attr("stroke-width", out ? 1.5 : null)
+        .attr("fill", out ? css("--chip") : colour(n.key)).attr("stroke", out ? css("--ink-3") : acc ? ink : null).attr("stroke-width", out ? 1.5 : acc ? 1 : null)
         .on("mousemove", ev => tip.show(`<b>${["PhD", "Postdoc", "Then"][n.c]}: ${label(n.key)}</b><br>${nf(n.v)} people <span class="m">(${pct(n.v, total0)} of all)</span>`, ev))
         .on("mouseleave", () => tip.hide());
-      if (n.h < 9) return;
-      const left = n.c === 0;
-      const t = ng.append("text").attr("class", "nlab").attr("x", left ? n.x - 6 : n.x + nw + 6).attr("y", n.y + n.h / 2).attr("dy", "0.35em")
+      if (n.h < 9 && !acc) return;
+      const left = n.c === 0, at = d => left ? n.x - d : n.x + nw + d, mk = acc && !out;
+      if (mk) ng.append("path").attr("d", Paint.path(n.key, 4.5)).attr("transform", `translate(${at(12)},${n.ly})`).attr("fill", colour(n.key)).attr("stroke", ink).attr("stroke-width", .9);
+      const t = ng.append("text").attr("class", "nlab").attr("x", at(mk ? 22 : 6)).attr("y", n.ly).attr("dy", "0.35em")
         .attr("text-anchor", left ? "end" : "start");
       t.append("tspan").text((narrow && SPECIAL_SHORT[n.key] ? SPECIAL_SHORT[n.key] : label(n.key)) + " ");
       t.append("tspan").attr("class", "c").text(nf(n.v));
@@ -346,7 +358,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   function regTable() {
     const rows = C.by_region.filter(r => r.n);
     const head = `<thead><tr><th>PhD region</th><th class="n">People</th><th class="n">Became PIs</th><th class="n">95% interval</th><th class="n">Still publishing, no PI</th><th class="n">Stopped publishing</th><th class="n">Postdoc outside the region</th><th class="n">PIs in the same region</th><th class="n">PIs at the PhD institution</th><th class="n">Years to PI (median)</th></tr></thead>`;
-    const body = rows.map(r => `<tr><td><span class="sw" style="background:${colour(r.key)}"></span>${label(r.key)}</td><td class="n">${nf(r.n)}</td><td class="n">${pct(r.pi, r.n)}</td><td class="n">${r.pi_ci[0]}–${r.pi_ci[1]}%</td><td class="n">${pct(r.nopi, r.n)}</td><td class="n">${pct(r.left, r.n)}</td><td class="n">${pct(r.post_away, r.with_post)}</td><td class="n">${pct(r.pi_same_region, r.pi)}</td><td class="n">${pct(r.pi_same_inst, r.pi)}</td><td class="n">${r.years_to_pi ?? "–"}</td></tr>`).join("");
+    const body = rows.map(r => `<tr><td>${shape(r.key) || `<span class="sw" style="background:${colour(r.key)}"></span>`}${label(r.key)}</td><td class="n">${nf(r.n)}</td><td class="n">${pct(r.pi, r.n)}</td><td class="n">${r.pi_ci[0]}–${r.pi_ci[1]}%</td><td class="n">${pct(r.nopi, r.n)}</td><td class="n">${pct(r.left, r.n)}</td><td class="n">${pct(r.post_away, r.with_post)}</td><td class="n">${pct(r.pi_same_region, r.pi)}</td><td class="n">${pct(r.pi_same_inst, r.pi)}</td><td class="n">${r.years_to_pi ?? "–"}</td></tr>`).join("");
     document.getElementById("regTable").innerHTML = head + "<tbody>" + body + "</tbody>";
   }
 
@@ -355,12 +367,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const svg = d3.select("#oe"), wrap = document.getElementById("oeWrap");
     const tip = tipper(wrap, document.getElementById("oeTip"));
     const rs = ORDER.filter(k => C.oe.some(c => c[0] === k)), cs = ORDER.filter(k => C.oe.some(c => c[1] === k));
-    const W = Math.max(520, wrap.clientWidth), ml = 112, mt = 34;
-    const cw = Math.min(78, (W - ml - 16) / cs.length), ch = 34;
+    const acc = Paint.on, W = Math.max(acc ? 710 : 520, wrap.clientWidth), ml = 112, mt = 34;
+    const cw = Math.min(78, (W - ml - 16) / cs.length), ch = acc ? 44 : 34;
     const H = mt + rs.length * ch + 12;
-    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
-    const neg = d3.interpolateRgb(css("--div-mid"), css("--div-neg")), pos = d3.interpolateRgb(css("--div-mid"), css("--div-pos"));
-    const fill = r => r >= 1 ? pos(Math.min(1, Math.log2(r) / 2)) : neg(Math.min(1, -Math.log2(Math.max(r, 1e-9)) / 2));
+    svg.attr("viewBox", `0 0 ${W} ${H}`).style("min-width", acc ? W + "px" : null).selectAll("*").remove();
+    const tint = t => Paint.div(acc ? .8 * t : t);  // accessible mode: lighter ends, so that the figures on them can be read with any kind of sight
+    const fill = r => tint(r > 0 ? Math.max(-1, Math.min(1, Math.log2(r) / 2)) : -1);  // from a quarter of chance to four times chance
+    const times = r => r >= 1 ? `+${r.toFixed(1)}×` : r > 0 ? `−${(1 / r).toFixed(1)}×` : "−";
     const M = new Map(C.oe.map(c => [c[0] + ">" + c[1], c]));
     svg.append("g").selectAll("text").data(cs).join("text").attr("class", "colh").attr("x", (d, i) => ml + i * cw + cw / 2).attr("y", 14)
       .attr("text-anchor", "middle").text(d => label(d).replace("S & SE Asia", "S/SE Asia").replace("Middle East", "Mid. East").replace("East Asia", "E Asia"));
@@ -373,17 +386,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         const f = thin ? css("--chip") : fill(ratio);
         const g = svg.append("g");
         g.append("rect").attr("x", ml + j * cw + 1).attr("y", mt + i * ch + 1).attr("width", cw - 2).attr("height", ch - 2).attr("rx", 4).attr("fill", f);
-        const dark = d3.hcl(f).l < 55;
-        g.append("text").attr("x", ml + j * cw + cw / 2).attr("y", mt + i * ch + ch / 2).attr("dy", "0.35em").attr("text-anchor", "middle")
-          .style("fill", thin ? css("--ink-3") : (dark ? "#fff" : "#111")).style("font-size", "12.5px").style("font-variant-numeric", "tabular-nums")
-          .style("font-weight", r === c ? 700 : 400).text(O);
+        const say = (dy, size, weight, txt) => g.append("text").attr("x", ml + j * cw + cw / 2).attr("y", mt + i * ch + ch / 2 + dy).attr("dy", "0.35em").attr("text-anchor", "middle")
+          .style("fill", thin ? css("--ink-3") : Paint.ink(f)).style("font-size", size).style("font-variant-numeric", "tabular-nums").style("font-weight", weight).text(txt);
+        say(acc && !thin ? -8 : 0, acc ? "14px" : "12.5px", r === c ? 700 : 400, O);
+        if (acc && !thin) say(10, "11.5px", 600, times(ratio));
         g.append("rect").attr("x", ml + j * cw).attr("y", mt + i * ch).attr("width", cw).attr("height", ch).attr("fill", "transparent")
           .on("mousemove", ev => tip.show(`<b>PhD in ${label(r)} → PI in ${label(c)}</b><br>${nf(O)} people; ${E.toFixed(1)} if the PI region did not depend on the PhD region${thin ? "" : `<br><span class="m">${ratio >= 1 ? (ratio).toFixed(1) + "× chance" : ratio > 0 ? (1 / ratio).toFixed(1) + "× fewer than chance" : "none"}</span>`}`, ev))
           .on("mouseleave", () => tip.hide());
       });
     });
-    const grad = `linear-gradient(90deg, ${css("--div-neg")}, ${css("--div-mid")}, ${css("--div-pos")})`;
-    document.getElementById("oeKey").innerHTML = `<span>¼ of chance</span><span class="grad" style="background:${grad}"></span><span>4× chance</span><span style="margin-left:14px"><i style="background:var(--chip)"></i>too few to say (under 2 expected, under 3 seen)</span>`;
+    document.getElementById("oeKey").innerHTML = `<span>${acc ? "− " : ""}¼ of chance</span><span class="grad" style="background:${Paint.gradient(tint, -1, 1)}"></span><span>${acc ? "+ " : ""}4× chance</span><span style="margin-left:14px"><i style="background:var(--chip)"></i>too few to say (under 2 expected, under 3 seen)</span>${acc
+      ? "<span>Small figures: +2× is twice as many people as chance would give, −2× half as many, and − none at all.</span>" : ""}`;
     const h = C.return_home;
     document.getElementById("home").innerHTML = h && h.n_away ? `Of the <b>${nf(h.n_away)}</b> PIs in the sample whose postdoc was in another region than their PhD, <b>${nf(h.returned)}</b> ran their first group back in their PhD region. If only the postdoc region mattered, about <b>${h.expected}</b> would have. ${h.p < 0.05 ? `A difference this large would arise by chance less than ${h.p < 0.001 ? "1 time in 1,000" : h.p < 0.01 ? "1 time in 100" : "1 time in 20"} (permutation test)` : `With this sample the difference could be chance (permutation p = ${h.p})`}: the PhD region still pulls people back after a postdoc abroad.` : "";
     if (h && h.p >= 0.05) document.getElementById("home").innerHTML = document.getElementById("home").innerHTML.replace(": the PhD region still pulls people back after a postdoc abroad.", ".");
@@ -395,8 +408,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const tip = tipper(wrap, document.getElementById("cifTip"));
     const series = [{ key: "all", name: "Everyone", n: S.n_global, v: C.cif_all, c: css("--ink"), w: 2.5 }]
       .concat(C.by_region.filter(r => r.cif).map(r => ({ key: r.key, name: label(r.key), n: r.n, v: r.cif, c: colour(r.key), w: 2 })));
-    const W = Math.max(520, wrap.clientWidth), H = 360, m = { l: 44, r: 120, t: 14, b: 36 };
-    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
+    const acc = Paint.on, ink = css("--ink"), W = Math.max(520, wrap.clientWidth), H = 360, m = { l: 44, r: acc ? 140 : 120, t: 14, b: 36 };
+    const mark = (g, k, x, y, r) => g.append("path").attr("d", Paint.path(k, r)).attr("transform", `translate(${x},${y})`).attr("fill", colour(k)).attr("stroke", ink).attr("stroke-width", .9);
+    svg.attr("viewBox", `0 0 ${W} ${H}`).style("min-width", acc ? W + "px" : null).selectAll("*").remove();
+    const key = s => `<svg class="mk" width="28" height="14" viewBox="-14 -7 28 14" aria-hidden="true"><path d="M-14,0H14" stroke="${s.c}" stroke-width="${s.w}"/>${s.key in REG ? `<path d="${Paint.path(s.key, 4)}" fill="${s.c}" stroke="var(--ink)" stroke-width=".9"/>` : ""}</svg>`;
     const T = C.cif_all.length - 1;
     const x = d3.scaleLinear([0, T], [m.l, W - m.r]);
     const ymax = Math.ceil((d3.max(series, s => d3.max(s.v)) + 5) / 10) * 10;
@@ -408,22 +423,25 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const line = d3.line().x((d, i) => x(i)).y(d => y(d));
     const lg = svg.append("g");
     series.slice().reverse().forEach(s => lg.append("path").attr("d", line(s.v)).attr("fill", "none").attr("stroke", s.c).attr("stroke-width", s.w).attr("stroke-linejoin", "round"));
+    // accessible mode: each line carries its region's shape every three years, half a year after the line before it
+    if (acc) series.forEach((s, i) => { if (s.key in REG) for (let t = 5 + i % 6 / 2; t < T; t += 3) mark(lg, s.key, x(t), y((s.v[Math.floor(t)] + s.v[Math.ceil(t)]) / 2), 4.2); });
     // end labels, nudged apart
     const ends = series.map(s => ({ s, y: y(s.v[T]) })).sort((a, b) => a.y - b.y);
     for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
-    ends.forEach(e => svg.append("text").attr("class", "nlab").attr("x", x(T) + 8).attr("y", e.y).attr("dy", "0.35em").style("font-weight", e.s.key === "all" ? 650 : 400).text(`${e.s.name} ${Math.round(e.s.v[T])}%`));
+    if (acc) ends.forEach(e => { if (e.s.key in REG) mark(svg, e.s.key, x(T) + 14, e.y, 4.5); });
+    ends.forEach(e => svg.append("text").attr("class", "nlab").attr("x", x(T) + (acc && e.s.key in REG ? 25 : 8)).attr("y", e.y).attr("dy", "0.35em").style("font-weight", e.s.key === "all" ? 650 : 400).text(`${e.s.name} ${Math.round(e.s.v[T])}%`));
     const cross = svg.append("line").attr("y1", m.t).attr("y2", H - m.b).attr("stroke", css("--line")).attr("visibility", "hidden");
     const dots = svg.append("g");
     svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", W - m.l - m.r).attr("height", H - m.t - m.b).attr("fill", "transparent")
       .on("mousemove", ev => {
         const [px] = d3.pointer(ev); const t = Math.max(0, Math.min(T, Math.round(x.invert(px))));
         cross.attr("x1", x(t)).attr("x2", x(t)).attr("visibility", "visible");
-        dots.selectAll("circle").data(series).join("circle").attr("cx", x(t)).attr("cy", s => y(s.v[t])).attr("r", 4).attr("fill", s => s.c).attr("stroke", css("--card")).attr("stroke-width", 2);
-        const rows = series.slice().sort((a, b) => b.v[t] - a.v[t]).map(s => `<span style="color:${s.c}">●</span> ${s.name} <b>${s.v[t]}%</b>`).join("<br>");
+        dots.selectAll("path").data(acc ? series.filter(s => s.key in REG) : series).join("path").attr("d", s => Paint.path(s.key, Paint.size(4))).attr("transform", s => `translate(${x(t)},${y(s.v[t])})`).attr("fill", s => s.c).attr("stroke", acc ? ink : css("--card")).attr("stroke-width", acc ? 1 : 2);
+        const rows = series.slice().sort((a, b) => b.v[t] - a.v[t]).map(s => `${acc ? key(s) : `<span style="color:${s.c}">●</span>`} ${s.name} <b>${s.v[t]}%</b>`).join("<br>");
         tip.show(`<b>${t} years after the first paper</b><br>${rows}`, ev);
       })
       .on("mouseleave", () => { cross.attr("visibility", "hidden"); dots.selectAll("*").remove(); tip.hide(); });
-    document.getElementById("cifKey").innerHTML = series.map(s => `<span><i class="ln" style="background:${s.c}"></i>${s.name} <span style="color:var(--ink-3)">(${nf(s.n)})</span></span>`).join("");
+    document.getElementById("cifKey").innerHTML = series.map(s => `<span>${acc ? key(s) : `<i class="ln" style="background:${s.c}"></i>`}${s.name} <span style="color:var(--ink-3)">(${nf(s.n)})</span></span>`).join("");
   }
 
   // ---- eight universities ------------------------------------------------------------------------------------------
@@ -437,26 +455,35 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); focusPanel();
     }));
   }
+  // a row for each group: its name, a bar, the number and its share
+  const rows = (list, total) => list.map(([l, n, c, o, k]) => `<div class="xrow"><span class="l${o ? " o" : ""}" title="${l}">${shape(k, c)}${l}</span><span class="b" style="width:${100 * n / (d3.max(list, r => r[1]) || 1)}%;${paint(k, c)}"></span><span class="n">${nf(n)} · ${pct(n, total)}</span></div>`).join("");
   function sbar(parts, n) {
-    const shown = parts.filter(p => p.v > 0);
+    const shown = parts.filter(p => p.v > 0), room = document.getElementById("fPanel").clientWidth - 38;
+    // accessible mode: on a small screen one person's part of the bar would be too narrow for a shape, so each group gets a row
+    if (Paint.on && room < 900) return rows(shown.map(p => [p.label, p.v, p.c, p.k in SPECIAL, p.k]), n);
     const bar = shown.map(p => {
-      const w = 100 * p.v / n, light = d3.hcl(p.c).l > 70;
-      const txt = w >= 9 ? pct(p.v, n) : "";
-      return `<div class="${light ? "lt" : ""}" style="flex:${p.v} 1 0;background:${p.c}" title="${p.label}: ${p.v} (${pct(p.v, n)})">${txt}</div>`;
+      const w = 100 * p.v / n, hollow = Paint.on && p.k in SPECIAL, tone = hollow ? "var(--ink)" : Paint.ink(p.c);
+      let txt = w >= 9 ? pct(p.v, n) : "";
+      if (Paint.on) {  // as much as fits: the region's shape or the name of the outcome, and the share
+        const word = p.k === "self" ? "Itself" : SPECIAL_SHORT[p.k], share = pct(p.v, n), wide = q => q.length * 7.4 + 9, px = (room - 2 * (shown.length - 1)) * p.v / n;
+        const own = word ? "" : `<svg class="mk" width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="${Paint.path(p.k, Math.min(4.4, px * .32))}" fill="${tone}"/></svg>`;
+        txt = word ? (wide(word + share) < px ? `${word} ${share}` : wide(share) < px ? share : "") : wide(share) + 20 < px ? `${own}&nbsp;${share}` : own;
+      }
+      return `<div style="flex:${p.v} 1 0;${paint(p.k, p.c)};color:${tone}" title="${p.label}: ${p.v} (${pct(p.v, n)})">${txt}</div>`;
     }).join("");
-    const key = shown.map(p => `<span><i style="background:${p.c}"></i>${p.label} ${nf(p.v)} (${pct(p.v, n)})</span>`).join("");
-    return `<div class="sbar">${bar}</div><div class="skey">${key}</div>`;
+    const key = shown.map(p => `<span>${Paint.on && p.k in REG ? shape(p.k) : `<i style="${paint(p.k, p.c)}"></i>`}${p.label} ${nf(p.v)} (${pct(p.v, n)})</span>`).join("");
+    return `<div class="sbar">${bar}</div><div class="skey"><span class="in-acc">In the order of the bar:</span>${key}</div>`;
   }
   function focusPanel() {
     const f = C.focus.find(x => x.key === current);
     const el = document.getElementById("fPanel");
     if (!f) { el.innerHTML = ""; return; }
     const self = css("--ink"), none = f.n - f.with_post - f.left_after_phd;
-    const regionParts = obj => ORDER.filter(k => obj[k]).map(k => ({ label: k === f.region ? `Elsewhere in ${label(k) === "US" ? "the US" : label(k) === "UK" ? "the UK" : label(k) === "EU" ? "the EU" : label(k)}` : label(k), v: obj[k], c: colour(k) }));
-    const post = [{ label: `${f.name} itself`, v: f.post_stay, c: self }, ...regionParts(f.post_regions),
-      { label: "No postdoc seen", v: none, c: css("--outcome") }, { label: "Stopped publishing after the PhD", v: f.left_after_phd, c: css("--outcome") }];
-    const pi = [{ label: `${f.name} itself`, v: f.pi_stay, c: self }, ...regionParts(f.pi_regions),
-      { label: "Still publishing, no PI stage", v: f.nopi, c: css("--outcome") }, { label: "Stopped publishing", v: f.left, c: css("--outcome") }];
+    const regionParts = obj => ORDER.filter(k => obj[k]).map(k => ({ label: k === f.region ? `Elsewhere in ${label(k) === "US" ? "the US" : label(k) === "UK" ? "the UK" : label(k) === "EU" ? "the EU" : label(k)}` : label(k), v: obj[k], c: colour(k), k }));
+    const post = [{ label: `${f.name} itself`, v: f.post_stay, c: self, k: "self" }, ...regionParts(f.post_regions),
+      { label: "No postdoc seen", v: none, c: css("--outcome"), k: "none" }, { label: "Stopped publishing after the PhD", v: f.left_after_phd, c: css("--outcome"), k: "left" }];
+    const pi = [{ label: `${f.name} itself`, v: f.pi_stay, c: self, k: "self" }, ...regionParts(f.pi_regions),
+      { label: "Still publishing, no PI stage", v: f.nopi, c: css("--outcome"), k: "nopi" }, { label: "Stopped publishing", v: f.left, c: css("--outcome"), k: "left" }];
     const named = (list, what) => {
       const l = list.filter(x => !x[3]);
       return l.length ? `<p class="named">${what} with at least ${C.min_named} people: ${l.map(x => `${x[0]} (${x[2]})`).join(", ")}.</p>` : "";
@@ -519,11 +546,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const cname = c => (I.countries[c] || [0, 0, c])[2];
     const cE = I.cedges.filter(e => e[0] === step), iE = I.edges.filter(e => e[0] === step);
     const roleN = (n, i) => (I.nodes[n].n[i] || 0);
+    const acc = Paint.on, ink = css("--ink");
     function arc(p0, p1) {
       const dx = p1[0] - p0[0], dy = p1[1] - p0[1], d = Math.hypot(dx, dy) || 1;
       const c = [(p0[0] + p1[0]) / 2 + dy * 0.22, (p0[1] + p1[1]) / 2 - dx * 0.22];
       const ang = Math.atan2(p1[1] - c[1], p1[0] - c[0]);
-      return { d: `M${p0[0]},${p0[1]}Q${c[0]},${c[1]} ${p1[0]},${p1[1]}`, ang, len: d };
+      return { d: `M${p0[0]},${p0[1]}Q${c[0]},${c[1]} ${p1[0]},${p1[1]}`, ang, len: d, mid: [(p0[0] + 2 * c[0] + p1[0]) / 4, (p0[1] + 2 * c[1] + p1[1]) / 4] };
     }
     const head = (p, ang, s) => `M${p[0]},${p[1]}L${p[0] - s * Math.cos(ang - 0.45)},${p[1] - s * Math.sin(ang - 0.45)}L${p[0] - s * Math.cos(ang + 0.45)},${p[1] - s * Math.sin(ang + 0.45)}Z`;
     function render(t) {
@@ -536,7 +564,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         const a = I.countries[e[1]], b = I.countries[e[2]];
         const p0 = P(a), p1 = P(b), A = arc(p0, p1), w = 0.8 + Math.sqrt(e[3]) * 0.9;
         const g = go.append("g").attr("class", "carc");
-        g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", css("--ink-3")).attr("stroke-opacity", .45).attr("stroke-width", w);
+        g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", css("--ink-3")).attr("stroke-opacity", acc ? .8 : .45).attr("stroke-width", w).attr("stroke-dasharray", acc ? "6 4" : null);
         g.append("path").attr("d", head(p1, A.ang, 4 + w)).attr("fill", css("--ink-3")).attr("fill-opacity", .6);
         g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", "transparent").attr("stroke-width", Math.max(10, w + 6))
           .on("mousemove", ev => tip.show(`<b>${w0} in ${cname(e[1])} → ${w1} in ${cname(e[2])}</b><br>${nf(e[3])} people`, ev))
@@ -547,8 +575,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         const a = I.nodes[e[1]], b = I.nodes[e[2]];
         const p0 = P(a.ll), p1 = P(b.ll), A = arc(p0, p1), w = 1.4 + Math.sqrt(e[3]) * 1.3, c = colour(a.region);
         const g = go.append("g");
+        if (acc) g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", ink).attr("stroke-width", w + 2.4).attr("stroke-linecap", "round");
         g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", c).attr("stroke-opacity", .9).attr("stroke-width", w).attr("stroke-linecap", "round");
         g.append("path").attr("d", head(p1, A.ang, 5 + w)).attr("fill", c);
+        if (acc && A.len > 60) g.append("path").attr("d", Paint.path(a.region, 6)).attr("transform", `translate(${A.mid})`).attr("fill", c).attr("stroke", ink).attr("stroke-width", 1.2);
         g.append("path").attr("d", A.d).attr("fill", "none").attr("stroke", "transparent").attr("stroke-width", Math.max(12, w + 8))
           .on("mousemove", ev => tip.show(`<b>${w0} at ${a.name} → ${w1} at ${b.name}</b><br>${nf(e[3])} people`, ev))
           .on("mouseleave", () => tip.hide());
@@ -558,9 +588,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const dots = Object.entries(I.nodes).filter(([k, v]) => v.n[role] >= C.min_named || iE.some(e => e[1] === k || e[2] === k))
         .sort((a, b) => b[1].n[role] - a[1].n[role]);
       const stayIx = { phd_post: 0, post_pi: 1, phd_pi: 2 }[step];
-      go.append("g").selectAll("circle").data(dots).join("circle")
-        .attr("cx", d => P(d[1].ll)[0]).attr("cy", d => P(d[1].ll)[1]).attr("r", d => 2.5 + Math.sqrt(d[1].n[role]) * 1.1)
-        .attr("fill", d => colour(d[1].region)).attr("stroke", css("--card")).attr("stroke-width", 1.5)
+      const rad = v => (acc && W > 640 ? 1.3 : 1) * (2.5 + Math.sqrt(v.n[role]) * 1.1);
+      go.append("g").selectAll("path").data(dots).join("path")
+        .attr("transform", d => `translate(${P(d[1].ll)})`).attr("d", d => Paint.path(d[1].region, rad(d[1])))
+        .attr("fill", d => colour(d[1].region)).attr("stroke", acc ? ink : css("--card")).attr("stroke-width", acc ? 1 : 1.5)
         .style("cursor", d => I.explorer[d[0]] ? "pointer" : "default")
         .on("mousemove", (ev, d) => tip.show(`<b>${d[1].name}</b><br>${nf(d[1].n[0])} PhDs, ${nf(d[1].n[1])} postdocs, ${nf(d[1].n[2])} PIs in the pilot<br><span class="m">${nf(d[1].stay[stayIx])} stayed from ${w0} to ${w1}${I.explorer[d[0]] ? "; click for its breakdown" : ""}</span>`, ev))
         .on("mouseleave", () => tip.hide())
@@ -569,7 +600,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const placed = [];
       const want = [...new Set(iE.flatMap(e => [e[1], e[2]]))].concat(dots.slice(0, 12).map(d => d[0]));
       [...new Set(want)].forEach(k => {
-        const v = I.nodes[k], p = P(v.ll), w = v.name.length * 6.3, box = [p[0] + 6, p[1] - 8, p[0] + 6 + w, p[1] + 6];
+        const v = I.nodes[k], p = P(v.ll), w = v.name.length * 6.3, off = acc ? 1.3 * rad(v) + 4 : 6, box = [p[0] + off, p[1] - 8, p[0] + off + w, p[1] + 6];
         if (box[2] > W - 4 || placed.some(b => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3]))) return;
         placed.push(box);
         go.append("text").attr("class", "mlab").attr("x", box[0]).attr("y", p[1]).attr("dy", "0.35em").text(v.name);
@@ -579,7 +610,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     svg.call(mapZoom).call(mapZoom.transform, zt);
     render(zt);
     document.getElementById("mapReset").onclick = () => svg.transition().duration(400).call(mapZoom.transform, d3.zoomIdentity);
-    document.getElementById("mapKey").innerHTML = `<span><i class="ln" style="background:${css("--ink-3")}"></i>between countries (${nf(cE.length)})</span><span><i class="ln" style="background:${css("--uk")};height:3px"></i>between institutions (${nf(iE.length)}), coloured by region left</span>`;
+    const sample = inner => `<svg class="mk" width="30" height="14" viewBox="-15 -7 30 14" aria-hidden="true">${inner}</svg>`;
+    document.getElementById("mapKey").innerHTML = !acc
+      ? `<span><i class="ln" style="background:${css("--ink-3")}"></i>between countries (${nf(cE.length)})</span><span><i class="ln" style="background:${css("--ink-2")};height:3px"></i>between institutions (${nf(iE.length)}), coloured by region left</span>`
+      : `<span>${sample('<path d="M-15,0H15" stroke="var(--ink-3)" stroke-width="2.5" stroke-dasharray="6 4"/>')}between countries (${nf(cE.length)})</span><span>${sample(`<path d="M-15,0H15" stroke="var(--ink-2)" stroke-width="4"/>`)}between institutions (${nf(iE.length)})</span>${ORDER.map(k => `<span>${shape(k)}${label(k)}</span>`).join("")}`;
     document.getElementById("mapNote").textContent = `${nf(cE.reduce((s, e) => s + e[3], 0))} people in country pairs and ${nf(iE.reduce((s, e) => s + e[3], 0))} in institution pairs with at least ${C.min_named} people each.`;
   }
   function xSel() {
@@ -593,17 +627,15 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const x = I.explorer[xCur], me = I.nodes[xCur];
     if (!x) { document.getElementById("xPanel").innerHTML = ""; return; }
     const restLabel = k => k === me.region ? `Elsewhere in ${label(k)}` : (k === "other" ? "Rest of the world" : label(k));
-    const items = (b, extra) => [[`${me.name} itself`, b.stay, css("--ink")],
-      ...b.named.map(([nm, key, n]) => [nm, n, colour(I.nodes[key] ? I.nodes[key].region : "other")]),
-      ...Object.entries(b.rest).sort((p, q) => q[1] - p[1]).map(([k, n]) => [restLabel(k), n, colour(k), true]),
-      ...(extra || []).map(([l, n]) => [l, n, css("--outcome"), true])].filter(r => r[1] > 0);
-    const block = (title, list, total) => {
-      const max = d3.max(list, r => r[1]) || 1;
-      return `<div><h3>${title}</h3>${list.map(([l, n, c, o]) => `<div class="xrow"><span class="l${o ? " o" : ""}" title="${l}">${l}</span><span class="b" style="width:${100 * n / max}%;background:${c}"></span><span class="n">${nf(n)} · ${pct(n, total)}</span></div>`).join("")}</div>`;
-    };
+    const regionOf = key => I.nodes[key] ? I.nodes[key].region : "other";
+    const items = (b, extra) => [[`${me.name} itself`, b.stay, css("--ink"), false, "self"],
+      ...b.named.map(([nm, key, n]) => [nm, n, colour(regionOf(key)), false, regionOf(key)]),
+      ...Object.entries(b.rest).sort((p, q) => q[1] - p[1]).map(([k, n]) => [restLabel(k), n, colour(k), true, k]),
+      ...(extra || []).map(([l, n, k]) => [l, n, css("--outcome"), true, k])].filter(r => r[1] > 0);
+    const block = (title, list, total) => `<div><h3>${title}</h3>${rows(list, total)}</div>`;
     document.getElementById("xPanel").innerHTML =
-      block(`Its ${nf(x.phd_n)} PhDs did a postdoc at`, items(x.post, [["No postdoc seen", x.no_post], ["Stopped after the PhD", x.left_after_phd]]), x.phd_n) +
-      block(`Its ${nf(x.phd_n)} PhDs became PIs at`, items(x.pi, [["Still publishing, no PI stage", x.nopi], ["Stopped publishing", x.left]]), x.phd_n);
+      block(`Its ${nf(x.phd_n)} PhDs did a postdoc at`, items(x.post, [["No postdoc seen", x.no_post, "none"], ["Stopped after the PhD", x.left_after_phd, "left"]]), x.phd_n) +
+      block(`Its ${nf(x.phd_n)} PhDs became PIs at`, items(x.pi, [["Still publishing, no PI stage", x.nopi, "nopi"], ["Stopped publishing", x.left, "left"]]), x.phd_n);
   }
   function startMap() {
     mapSeg(); xSel(); xPanel();
@@ -620,8 +652,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (k && k !== current && C.focus.some(f => f.key === k)) { current = k; focusSeg(); focusPanel(); }
   });
   tiles(); regTable(); focusSeg(); focusPanel(); validation(); startMap(); draw();
-  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { draw(); focusPanel(); regTable(); cif(); });
+  const again = () => { regTable(); focusPanel(); xPanel(); draw(); };
+  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { draw(); focusPanel(); }, 150); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", again);
+  Paint.redraw(again);
 })();
 </script>
 </body>

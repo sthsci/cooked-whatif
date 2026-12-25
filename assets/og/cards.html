@@ -12,7 +12,7 @@
 :root { --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, "PingFang SC", sans-serif; }
 html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--bg); color: var(--ink); font-family: var(--font); }
 .card { position: relative; width: 1200px; height: 630px; padding: 44px 56px 0; display: grid; grid-template-columns: 500px 560px; gap: 28px; }
-.card::before { content: ""; position: absolute; inset: 0 0 auto; height: 9px; background: linear-gradient(90deg, #1d3350 0 72%, #5b7796 0 86%, #e9b44c 0 95%, #c9780a 0); }
+.card::before { content: ""; position: absolute; inset: 0 0 auto; height: 9px; background: linear-gradient(90deg, #004488 0 72%, #6699cc 0 86%, #ddaa33 0 95%, #bb5566 0); }
 .brand { display: flex; align-items: center; gap: 14px; }
 .brand img { width: 74px; height: 65px; } .brand b { display: block; font: 650 25px/1.15 var(--display); } .brand small { font-size: 16px; color: var(--ink-3); }
 .kick { margin-top: 38px; font-size: 16px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
@@ -42,7 +42,7 @@ h1 { font: 650 58px/1.05 var(--display); letter-spacing: -.012em; margin: 12px 0
 <script>
 const key = new URLSearchParams(location.search).get("card") || "home";
 const SUBJ = { cs: "cs", eee: "eee" }, FIELD = ["mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"].includes(key), PROG = { imperial: "imperial", "imperial-explore": "imperial", oxford: "oxford", cambridge: "cambridge", london: "london" };
-const need = ["world/atlas-preview.js", "assets/brand/dodo-map.js", "university/data.js", ...(SUBJ[key] ? [`students/${key}/data.js`] : []), ...(PROG[key] ? [`${PROG[key]}/data.js`] : []), ...(key === "research" ? ["research/orgs.js"] : []), ...(FIELD ? ["students/models/lab.js", `students/models/${key}.js`, `students/${key}/data.js`] : [])];
+const need = ["world/atlas-preview.js", "assets/brand/dodo-map.js", "university/data.js", ...(SUBJ[key] ? [`students/${key}/data.js`] : []), ...(PROG[key] ? [`${PROG[key]}/data.js`] : []), ...(key === "research" ? ["research/orgs.js"] : []), ...(FIELD ? ["assets/paint.js", "students/models/lab.js", `students/models/${key}.js`, `students/${key}/data.js`] : [])];
 need.forEach(f => document.write(`<script src="../../${f}"><\/script>`));
 if (key === "students") document.write('<script src="../../students/cs/data.js"><\/script><script>window.CS = window.DATA;<\/script><script src="../../students/eee/data.js"><\/script>');
 </script>
@@ -75,7 +75,7 @@ if (key === "students") document.write('<script src="../../students/cs/data.js">
   }
   const byRegion = () => map(i => ["" + css("--" + A.pts[i][2]), .82], 3.3, i => -A.counts[A.pts[i][2]]);
   const only = ed => map(i => A.pts[i][2] === ed ? [css("--" + ed), .95, 4.6] : ["#cbd5e1", .7, 2.7], 3, i => A.pts[i][2] === ed);
-  const STEP = ["#f3dcae", "#e9b44c", "#d08a1b", "#a35d0b", "#6b3a06"], rate = i => U[i][6][10];
+  const STEP = ["#fee391", "#fb9a29", "#ec7014", "#cc4c02", "#662506"], rate = i => U[i][6][10];
   const cuts = () => { const v = U.map((_, i) => rate(i)).filter(x => x != null).sort((a, b) => a - b); return [.2, .4, .6, .8].map(q => v[Math.floor(q * v.length)]); };
   const byRate = () => { const c = cuts(); return map(i => rate(i) == null ? ["#cbd5e1", .5, 2.4] : [STEP[c.filter(x => rate(i) >= x).length], .92], 3.5, i => rate(i) == null ? -1 : rate(i)); };
   function chart(pts, xl, yl, labels = []) { // pts: [x, y, colour, radius, opacity, diamond]
@@ -92,7 +92,7 @@ if (key === "students") document.write('<script src="../../students/cs/data.js">
   function rated(S, j, xl, yl) { const V = S.unis; return chart(V.map(u => [u.m[0], u.m[j], sreg(u.r), 5.4, .86]), xl, yl, V.slice().sort((a, b) => b.m[0] - a.m[0]).filter((u, i) => i % 9 === 0).slice(0, 14).map(u => [u.m[0], u.m[j], u.s])); }
   function two() { const E = new Map(window.DATA.unis.map(u => [u.id, u])), V = window.CS.unis.filter(u => E.has(u.id)); return chart(V.map(u => [u.m[0], E.get(u.id).m[0], sreg(u.r), 5.4, .86]), "Technical brilliance in computer science", "in electrical engineering", V.slice().sort((a, b) => b.m[0] - a.m[0]).filter((u, i) => i % 11 === 0).slice(0, 14).map(u => [u.m[0], E.get(u.id).m[0], u.s])); }
   function research() { const O = window.ORGS.filter(o => o.pubs && o.top10), lx = v => Math.log10(v), T = u => u[6][0] >= 60 && u[6][1] != null; return chart([...U.filter(T).map(u => [lx(u[6][0]), Math.min(u[6][1], 26), "#b9c6d6", 2.6, .75]), ...O.map(o => [lx(o.pubs), Math.min(o.top10, 26), css("--navy"), 8, .95, 1])], "Papers, 2021–2024 (log scale)", "Highly cited share", ["CAS", "CNRS", "Max Planck", "NIH", "Helmholtz", "MRC", "CSIRO", "RIKEN", "INSERM"].map(n => O.find(o => o.short === n)).filter(Boolean).map(o => [lx(o.pubs), Math.min(o.top10, 26), o.short])); }
-  function programmes() { const P = window.COOKED.programmes.filter(p => p.y > 0), LV = { UG: "#2a78d6", PGT: "#eb6834", MRES: "#c23b7d", PGR: "#1baf7a" }, seen = new Set(); return chart(P.map(p => [p.x, Math.log(p.y), LV[p.level] || "#5b7796", 5, .85]), "AI exposure", "Typical pay (log scale)", P.slice().sort((a, b) => a.title.length - b.title.length).filter(p => p.title.length < 26 && !seen.has(p.title) && seen.add(p.title)).filter((p, i) => i % 6 === 0).slice(0, 13).map(p => [p.x, Math.log(p.y), p.title])); }
+  function programmes() { const P = window.COOKED.programmes.filter(p => p.y > 0), LV = { UG: css("--ug"), PGT: css("--pgt"), MRES: css("--mres"), PGR: css("--pgr") }, seen = new Set(); return chart(P.map(p => [p.x, Math.log(p.y), LV[p.level] || css("--g6"), 5, .85]), "AI exposure", "Typical pay (log scale)", P.slice().sort((a, b) => a.title.length - b.title.length).filter(p => p.title.length < 26 && !seen.has(p.title) && seen.add(p.title)).filter((p, i) => i % 6 === 0).slice(0, 13).map(p => [p.x, Math.log(p.y), p.title])); }
   const html = h => { const d = document.createElement("div"); d.innerHTML = h; return d; };
   function model() { // the field's own model. Chrome is asked for less motion, so it stands still; some first run for a few seconds
     const [w, z] = { "mathematical-biology": [842, 1], "cell-immunology": [815, 1], "t-cells": [558, 1.3], "b-cells": [558, 1.3], "nk-cells": [558, 1.26] }[key] || [558, 1], m = document.createElement("div"), L = window.Lab;

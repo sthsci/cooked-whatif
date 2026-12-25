@@ -132,6 +132,10 @@ python3 scripts/make_programme_pages.py
 
 The original charts call high-exposure jobs "cooked". These pages use neutral terms ("AI exposure", "more/less AI exposure") instead. The Microsoft Research score they rely on measures how much of a job's work people already do successfully with an AI chatbot. Its authors stress that it does not measure whether a job will be replaced.
 
+## Colours and accessible mode
+
+All colours come from [Paul Tol's schemes](https://sronpersonalpages.nl/~pault/), which stay distinct for colour-blind readers. They live in `assets/paint.js` (scales) and `assets/brand.css` (names); no page has a palette of its own. The switch at the top right of every page, or `?accessible=1` in the address, turns on accessible mode: a shape for every colour, outlines, larger marks, signed numbers in the heat maps, darker text and underlined links. The choice is remembered on the visitor's device.
+
 ## History
 
 This repository merges two earlier ones: `imperial-cooked-whatif` (renamed to this repository) and `uk-uni-cooked-whatif`. The full history of both is kept. The old Imperial address, sthsci.github.io/imperial-cooked-whatif, forwards here.

@@ -11,7 +11,8 @@ The map changes whenever it is rebuilt, so the logo is frozen: this script was r
 output is committed. Rerunning it on a newer map gives another animal, or none.
 
     python3 scripts/logo.py          # needs numpy, scipy, contourpy, Pillow, and Chrome for the PNG icons
-    python3 scripts/logo.py --mark   # only copies the finished drawing into assets/nav.js
+    python3 scripts/logo.py --mark      # only copies the finished drawing into assets/nav.js
+    python3 scripts/logo.py --colours   # draws every file again from the stored outline, after a change of colours
 
 Writes assets/brand/: dodo.svg, dodo-dark.svg, dodo-mono.svg, favicon.svg, icon-*.png and dodo-map.js (the turned map
 itself, for the home page), and puts the drawing into assets/nav.js.
@@ -112,8 +113,9 @@ HAND = {
     "toes": f"M{pts((.08, -1.08))}L{pts((.36, -1.17))}M{pts((.08, -1.08))}L{pts((.10, -1.21))}M{pts((.08, -1.08))}L{pts((-.16, -1.17))}",
 }
 EYE = (round(x(.43), 1), round(y(.36), 1))
-LIGHT = dict(body="#1d3350", face="#c9d6e4", bill="#e9b44c", hook="#c9780a", toes="#c9780a", tail="#8ea6bf", wing="#5b7796", white="#ffffff", line="#16263d")
-DARK = dict(LIGHT, body="#7f9ab6", face="#dfe8f1", bill="#f2c572", hook="#e08a14", toes="#e08a14", tail="#c4d2e0", wing="#c4d2e0", line="#11161f")
+# Paul Tol's "medium-contrast" and "high-contrast" schemes, the same as --dodo-… in assets/brand.css
+LIGHT = dict(body="#004488", face="#aaccee", bill="#eecc66", hook="#bb5566", toes="#ddaa33", tail="#6699cc", wing="#6699cc", white="#ffffff", line="#0b1f3a")
+DARK = dict(LIGHT, body="#6699cc", face="#cceeff", bill="#eecc66", hook="#ee8866", toes="#eecc66", tail="#aaccee", wing="#cceeff", line="#0e151f")
 
 
 def drawing(d, c, mouth=True):
@@ -169,24 +171,29 @@ def mark(d):
     print("drawing put into", nav.relative_to(ROOT))
 
 
-if __name__ == "__main__":
-    if "--mark" in sys.argv:
-        text = (OUT / "dodo-map.js").read_text()
-        mark(json.loads(text[text.index("window.DODO = ") + 14:text.rindex(";")])["parts"])
-        sys.exit()
-    OUT.mkdir(parents=True, exist_ok=True)
-    rows, p = turned()
-    d = dict(HAND, body=closed_curve(outline(p)))
+def files(d):
+    """Every picture of the bird, from its outlines."""
     (OUT / "dodo.svg").write_text(svg(drawing(d, LIGHT)))
     (OUT / "dodo-dark.svg").write_text(svg(drawing(d, DARK)))
-    (OUT / "dodo-mono.svg").write_text(svg(mono(d, "#1d3350")))
+    (OUT / "dodo-mono.svg").write_text(svg(mono(d, "#004488")))
     (OUT / "favicon.svg").write_text(tile(d))
     for s in (32, 180, 192, 512):
         png(tile(d, 64, 0 if s == 180 else 14), OUT / f"icon-{s}.png", s, s)
+    mark(d)
+
+
+if __name__ == "__main__":
+    if {"--mark", "--colours"} & set(sys.argv):
+        text = (OUT / "dodo-map.js").read_text()
+        d = json.loads(text[text.index("window.DODO = ") + 14:text.rindex(";")])["parts"]
+        sys.exit(files(d) if "--colours" in sys.argv else mark(d))
+    OUT.mkdir(parents=True, exist_ok=True)
+    rows, p = turned()
+    d = dict(HAND, body=closed_curve(outline(p)))
     # the turned map: x and y of each university in the drawing's box, in the order of world/atlas.js, and its profile group
     groups = list(dict.fromkeys(r["km_group_name"] for r in sorted(rows, key=lambda r: int(r["km_group"]))))
     (OUT / "dodo-map.js").write_text("/* The logo's map: the UMAP of edition 2026.12 turned by 120 degrees, in the drawing's 100 x 100 box. Written by scripts/logo.py. */\n"
         "window.DODO = " + json.dumps(dict(turn=TURN, groups=groups, xy=[round(float(v), 1) for u in p for v in (x(u[0]), y(u[1]))],
                                          g="".join(str(groups.index(r["km_group_name"])) for r in rows), parts=d, eye=EYE), separators=(",", ":")) + ";\n")
-    mark(d)
+    files(d)
     print("body path", len(d["body"]), "characters;", {f.name: f.stat().st_size for f in sorted(OUT.iterdir())})

@@ -18,6 +18,8 @@
 .lab .nums3 { display: flex; flex-wrap: wrap; gap: 4px 26px; font-size: 13px; color: var(--ink-2); } .lab .nums3 b { font: 650 24px/1.1 var(--display); color: var(--ink); margin-right: 7px; font-variant-numeric: tabular-nums; }
 .lab .togs { display: grid; gap: 6px; } .lab .togs button { text-align: left; display: flex; align-items: center; gap: 8px; } .lab .togs small { margin-left: auto; color: var(--ink-3); font-weight: 500; font-size: 12px; }
 .lab .togs i { width: 10px; height: 10px; border-radius: 50%; flex: none; opacity: .35; } .lab .togs button[aria-pressed="true"] { border-color: var(--ink-2); color: var(--ink); background: var(--chip); } .lab .togs button[aria-pressed="true"] i { opacity: 1; }
+[data-access="on"] .lab .togs i { width: 18px; height: 18px; border: 1.5px solid var(--ink); opacity: 1; font: 800 15px/14px var(--font); text-align: center; } [data-access="on"] .lab .togs i::after { content: attr(data-sign); }
+[data-access="on"] .lab .togs button[aria-pressed="true"] { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); } [data-access="on"] .lab .togs button[aria-pressed="true"]::after { content: "✓"; content: "✓" / ""; font-weight: 800; }
 .lab[data-m="theoretical-physics"] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .lab .stage .nums3 { margin-top: 12px; } .lab .stage .say { margin: 4px 0 0; } .lab .stage .small { margin-top: 14px; }
 @media (max-width: 860px) { .lab, .lab[data-m] { grid-template-columns: minmax(0, 1fr); padding: 14px; } }
@@ -28,13 +30,13 @@
 #facts td { padding: 5px 0; } #facts .by td { color: var(--ink-3); font-size: 12.5px; padding-top: 12px; } #alike { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); } #alike h3 { font-size: 15px; } #alike .near + h3 { margin-top: 14px; } .near a.btn { text-decoration: none; }
 .firsts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
 .firsts li { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
-.firsts .y { font: 650 20px/1.2 var(--display); color: var(--gold); font-variant-numeric: tabular-nums; }
+.firsts .y { font: 650 20px/1.2 var(--display); color: var(--kicker); font-variant-numeric: tabular-nums; }
 .firsts p { margin: 0; font-size: 14.5px; line-height: 1.45; } .firsts .m { font-size: 12.5px; margin-top: 3px; }
 .firsts button { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; } .firsts button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .duo { display: grid; grid-template-columns: minmax(110px, 36%) minmax(0, 1fr) 40px; gap: 10px; align-items: center; font-size: 13px; padding: 5px 0; }
-.duo .b { display: grid; gap: 3px; } .duo i { height: 9px; border-radius: 0 3px 3px 0; min-width: 1px; } .duo .n { text-align: right; font-variant-numeric: tabular-nums; line-height: 1.25; font-size: 12px; }
+.duo .b { display: grid; gap: 3px; } :is(.duo, #ckey) i { height: 9px; border-radius: 0 3px 3px 0; min-width: 1px; } [data-access="on"] :is(.duo, #ckey) i { height: 13px; } .duo .n { text-align: right; font-variant-numeric: tabular-nums; line-height: 1.25; font-size: 12px; }
 .lab .togs button[aria-pressed="true"] small { color: var(--ink-2); }
-@media (forced-colors: active) { .lab .pick [aria-pressed="true"], .lab .togs [aria-pressed="true"], .seg [aria-pressed="true"] { forced-color-adjust: none; background: Highlight !important; color: HighlightText !important; } .lab .togs [aria-pressed="true"] small { color: HighlightText !important; } .row .t i, .duo i, .key i, .lab .togs i { forced-color-adjust: none; } }
+@media (forced-colors: active) { .lab .pick [aria-pressed="true"], .lab .togs [aria-pressed="true"], .seg [aria-pressed="true"] { forced-color-adjust: none; background: Highlight !important; color: HighlightText !important; } .lab .togs [aria-pressed="true"] small { color: HighlightText !important; } .row .t i, .duo i, .key i, .lab .togs i, .mk { forced-color-adjust: none; } }
 #profile h2:focus { outline: none; }
 @media print { #full { font-size: 8px; } #full th { font-size: 7px; } #full th, #full td { padding: 3px 2px; } #full th.n button { min-width: 0; } #full tr > :first-child { white-space: normal; } }
 #full th.n button { min-width: 72px; text-align: right; } #full td:nth-child(2) { white-space: nowrap; }

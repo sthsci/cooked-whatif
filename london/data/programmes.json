@@ -25,6 +25,12 @@
    "MRES": "Arts & humanities",
    "PGR": "Medicine & health"
   },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
   "source": "DfE LEO graduate outcomes 2022-23: each member institution's subject groups with at least 2% of its graduates",
   "built": "2026-12-06",
   "ukMedianPay": 40911,

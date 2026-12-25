@@ -1,5 +1,6 @@
 /* The small kit behind the interactive models on the research-field pages: canvases, a clock that only runs while the
-   model is on screen, sliders and buttons. Each model registers itself: Lab.models["t-cells"] = (box, L) => { … }. */
+   model is on screen, sliders and buttons. Each model registers itself: Lab.models["t-cells"] = (box, L) => { … }.
+   Colours and shapes come from assets/paint.js. In accessible mode the kinds of cell and molecule differ by shape or sign as well. */
 window.Lab = (function () {
   "use strict";
   if (!CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h) { this.rect(x, y, w, h); }; // Safari before 16, Firefox before 112
@@ -17,7 +18,7 @@ window.Lab = (function () {
     const fit = () => { const w = Math.round(c.parentElement.clientWidth); if (!w || w === S.w) return; S.w = w; S.h = Math.round(typeof ratio === "function" ? ratio(w) : w * ratio);
       c.style.height = S.h + "px"; S.draw(); };
     new ResizeObserver(fit).observe(box); setTimeout(fit);
-    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => S.draw());
+    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => S.draw()); Paint.redraw(() => S.draw());
     // zooming, or moving the window to another screen, changes how many pixels a drawing needs
     const sharp = () => matchMedia(`(resolution: ${devicePixelRatio}dppx)`).addEventListener("change", () => { S.draw(); sharp(); }, { once: true }); sharp();
     return S;

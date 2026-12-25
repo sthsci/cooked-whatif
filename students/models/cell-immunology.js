@@ -5,10 +5,10 @@ Lab.models["cell-immunology"] = (box, L) => {
   let N = 4e6, g0 = Math.LN2 / 87, t = 0, bugs = [], cells = [], path = [], pops = [], due = 0, end = "";
   const stage = L.add(box, "div", "stage"), side = L.add(box, "div", "side"), R = Math.random, short = v => v >= 1e6 ? (v / 1e6).toFixed(v < 1e7 ? 1 : 0).replace(/\.0$/, "") + " million" : L.nf(Math.round(v / 1e3) * 1e3);
   const S = L.canvas(stage, w => Math.max(300, w * .62), "A drop of blood: bacteria as small round pairs, neutrophils as large cells that chase and eat them", (g, w, h) => {
-    const bug = L.css("--link"), cell = L.css("--gold");
-    pops.forEach(p => { g.globalAlpha = p.l; g.strokeStyle = cell; g.lineWidth = 2; g.beginPath(); g.arc(p.x * w, p.y * h, 5 + 12 * (1 - p.l), 0, 7); g.stroke(); }); g.globalAlpha = 1;
-    bugs.forEach(b => { g.save(); g.translate(b.x * w, b.y * h); g.rotate(b.a); g.fillStyle = bug; g.beginPath(); g.arc(-2, 0, 2.4, 0, 7); g.moveTo(4.4, 0); g.arc(2, 0, 2.4, 0, 7); g.fill(); g.restore(); });
-    cells.forEach(c => { const x = c.x * w, y = c.y * h; g.globalAlpha = .2; L.dot(g, x, y, 13, cell); g.globalAlpha = 1; g.strokeStyle = cell; g.lineWidth = 1.6; g.beginPath(); g.arc(x, y, 13, 0, 7); g.stroke(); [[-4, -2], [3, -4], [2, 4]].forEach(([i, j]) => L.dot(g, x + i, y + j, 3.6, cell)); });
+    const bug = L.css("--link"), cell = L.css("--gold"), on = Paint.on, line = on ? L.css("--ink") : cell, z = Paint.size(1);
+    pops.forEach(p => { g.globalAlpha = p.l; g.strokeStyle = line; g.lineWidth = 2; g.beginPath(); g.arc(p.x * w, p.y * h, 5 + 12 * (1 - p.l), 0, 7); g.stroke(); }); g.globalAlpha = 1;
+    bugs.forEach(b => { g.save(); g.translate(b.x * w, b.y * h); g.rotate(b.a); g.scale(z, z); g.fillStyle = bug; g.beginPath(); g.arc(-2, 0, 2.4, 0, 7); g.moveTo(4.4, 0); g.arc(2, 0, 2.4, 0, 7); g.fill(); g.restore(); });
+    cells.forEach(c => { const x = c.x * w, y = c.y * h; g.globalAlpha = on ? .4 : .2; L.dot(g, x, y, 13, cell); g.globalAlpha = 1; g.strokeStyle = line; g.lineWidth = 1.6; g.beginPath(); g.arc(x, y, 13, 0, 7); g.stroke(); [[-4, -2], [3, -4], [2, 4]].forEach(([i, j]) => { L.dot(g, x + i, y + j, 3.6, cell); if (on) { g.lineWidth = 1; g.strokeStyle = line; g.stroke(); } }); });
     if (end) { g.fillStyle = L.css("--card"); g.globalAlpha = .82; g.fillRect(0, h / 2 - 26, w, 52); g.globalAlpha = 1; L.text(g, end, w / 2, h / 2 + 7, { a: "center", s: 21, w: 700, c: L.css("--ink") }); }
   });
   const fresh = () => { bugs = Array.from({ length: DISH }, () => ({ x: R(), y: R(), a: R() * 6.3 })); path = [[0, DISH]]; t = due = 0; end = ""; pops = []; people(); };
@@ -36,7 +36,7 @@ Lab.models["cell-immunology"] = (box, L) => {
     const e = []; for (let q = 0; q <= T; q += T / 80) { const v = Math.log10(DISH) + (g0 - K * N) * q / Math.LN10; if (v >= 0 && v <= top) e.push([X(q), Y(v)]); } L.line(g, e, L.css("--ink-3"), 1.5, [4, 4]);
     L.line(g, path.filter(p => p[1]).map(p => [X(p[0]), Y(Math.log10(p[1]))]), L.css("--link"), 2.2);
   });
-  L.add(side, "p", "fine", `Dashed: the equation. Blue: this drop. Each cell drawn stands for ${L.nf(EACH)} per ml, and one second here is ${FAST} minutes.`);
+  L.add(side, "p", "fine", `Dashed: the equation. Solid: this drop. Each cell drawn stands for ${L.nf(EACH)} per ml, and one second here is ${FAST} minutes.`);
   const row = L.add(side, "div", "acts"), time = L.clock(box, tick); L.play(row, time); L.button(row, "New drop", () => { fresh(); tell(); S.draw(); C.draw(); });
   fresh(); tell(); setTimeout(() => { S.draw(); C.draw(); }, 50);
 };

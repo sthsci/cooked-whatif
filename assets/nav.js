@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-24.3", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.1", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -127,6 +127,7 @@
     cite: I('<path d="M6.5 4.5C4 5 2.5 6.7 2.5 9.2v2.3h4V8h-2M13.5 4.5C11 5 9.5 6.7 9.5 9.2v2.3h4V8h-2"/>'),
     link: I('<path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.4-2.4a3 3 0 0 0-4.2-4.2l-1 1"/><path d="M9.5 6.5a3 3 0 0 0-4.2 0L2.9 8.9a3 3 0 0 0 4.2 4.2l1-1"/>'),
     find: I('<circle cx="7" cy="7" r="4.7"/><path d="m10.7 10.7 3.8 3.8"/>'),
+    access: I('<circle cx="4.3" cy="4.6" r="2.9"/><path d="M9.4 1.9h5.2v5.2H9.4z"/><path d="m8 8.9 3.2 5.4H4.8z"/>'),
   };
   const KINDS = {
     measured: ["Measured", "Counted or published by someone else: statistics offices, paper databases, registers."],
@@ -159,7 +160,7 @@
       const wrap = n.closest(".wrap") || document.body;
       head = document.createElement("div"); head.className = "site-head"; head.setAttribute("role", "banner");
       head.innerHTML = `<div class="site-in"><a class="brand" href="${at("")}" aria-label="High-Dimensional Universities: home page">${MARK}<span><b>High-Dimensional Universities</b><small>An open analysis of 3,304 universities</small></span></a>` +
-        `<button type="button" class="find-btn" aria-haspopup="dialog">${ICON.find}<span>Find a university</span><kbd aria-hidden="true">/</kbd></button>` +
+        `<button type="button" class="find-btn" aria-haspopup="dialog" title="Find a university (press /)">${ICON.find}<span>Find a university</span></button>${accessible("acc-btn", "Accessible")}` +
         `<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>`;
       const room = getComputedStyle(wrap).maxWidth;
       if (/px$/.test(room)) document.documentElement.style.setProperty("--wrap", room);
@@ -188,7 +189,12 @@
       const body = b.two ? b.items.map(col => `<div>${col.map(entry).join("")}</div>`).join("") : b.items.map(entry).join("");
       return `<span class="navmenu${b.right ? " right" : ""}" data-menu="${b.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${b.label}</button><div class="menu${b.two ? " two" : ""}" id="${id}">${body}</div></span>`;
     }).join("");
+    n.insertAdjacentHTML("beforeend", accessible("acc-row", "Accessible mode: shapes as well as colours"));
     n.querySelectorAll(".navmenu").forEach(wire);
+  }
+  // the switch for accessible mode (assets/paint.js): in the header, in the menu on small screens, and in the footer
+  function accessible(cls, label) {
+    return window.Paint ? `<button type="button" class="${cls}" data-access-switch aria-pressed="${window.Paint.on}" title="Accessible mode: a shape for every colour, larger marks, darker text">${ICON.access}<span>${label}</span></button>` : "";
   }
 
   const wide = matchMedia("(min-width: 1121px)");
@@ -372,7 +378,7 @@
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(() => done(true), () => { pick(); done(false); }); else { pick(); done(false); }
     }));
   }
-  document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); });
+  document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); else if (e.target.closest("[data-access-switch]") && window.Paint) window.Paint.toggle(); });
 
   // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
   const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", "mathematical-biology": "Mathematical biology", "theoretical-physics": "Theoretical physics", "cell-immunology": "Cell immunology", "t-cells": "T cell biology", "b-cells": "B cell biology", "nk-cells": "NK cell biology", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
@@ -405,7 +411,7 @@
       `<div><h3>Rankings</h3><ul>${["atlas", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Subjects</h3><ul>${["students", "cs", "eee", "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
+      `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
       `<div class="base"><span>Edition ${EDITION}, updated ${day(UPDATED)}</span>${DOI ? `<a href="https://doi.org/${DOI}">DOI ${DOI}</a>` : ""}<span>Code under the MIT licence; data under each source’s own</span><span>Not affiliated with any university</span></div>`;
     document.body.appendChild(f);
   }

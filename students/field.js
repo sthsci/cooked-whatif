@@ -2,11 +2,11 @@
 (function () {
   "use strict";
   if (!window.FIELD || !window.Kit) { document.querySelector("#try").insertAdjacentHTML("beforebegin", '<p class="notice"><b>The data for this page did not load.</b> Please reload the page.</p>'); return; }
-  const { esc, REG, med, regCol, shape, swatch, ticks } = window.Kit, F = window.FIELD, S = F.stats;
+  const { esc, REG, med, regCol, mark, swatch, pic, ticks } = window.Kit, F = window.FIELD, S = F.stats;
   const $ = s => document.querySelector(s), nf = v => Math.round(v).toLocaleString("en-GB"), pct = v => Math.round(100 * v) + "%";
   const U = F.places.map((r, i) => ({ i, id: r[0], n: r[1], w: r[2], city: r[3], c: r[4], r: r[5], kind: r[6], site: r[7], top: r[8], all: r[9], m: r[10], lo: r[11], hi: r[12], t: r[13], g: r[14], gk: r[15], xy: r[16], near: r[17], why: r[18], also: r[19], s: r[20] }));
   const A = F.aspects, NA = A.length, KNOW = NA, LOW = 30, BY = Object.assign(Object.create(null), Object.fromEntries(U.map(u => [u.id, u.i]))), IX = Object.fromEntries(A.map((a, i) => [a[0], i])), LAB = Object.fromEntries(A.map(a => [a[0], a[1]]));
-  const CK = Object.fromEntries(F.check.map(c => [c[0], { size: c[1], special: c[2], n: c[3], low: c[4], src: c[5] }])), GSH = ["d", "c", "t", "s"];
+  const CK = Object.fromEntries(F.check.map(c => [c[0], { size: c[1], special: c[2], n: c[3], low: c[4], src: c[5] }]));
   const low1 = s => /^(?!A )([A-Z][A-Z0-9]|[A-Z] |Turing)/.test(s) ? s : s[0].toLowerCase() + s.slice(1), where = u => u.n.includes(",") || u.n.includes(u.city) ? u.c : `${u.city}, ${u.c}`;
   const LOOSE = F.stats.loose; // single subjects are counted beyond the field's own papers
   const FACT = { top: "Highly cited papers", all: "Papers", know: "How well Claude knows them" };
@@ -40,15 +40,15 @@
   const OPT = () => `<optgroup label="Claude's opinion">${A.map(a => `<option value="${a[0]}">${a[1]}</option>`).join("")}<option value="know">${FACT.know}</option></optgroup><optgroup label="Counted">${["top", "all"].map(k => `<option value="${k}">${FACT[k]}</option>`).join("")}${F.check.map(c => `<option value="n:${c[0]}">${label("n:" + c[0])}</option>`).join("")}</optgroup>`;
   $("#ax").innerHTML = OPT(); $("#ay").innerHTML = OPT(); $("#ax").value = st.x; $("#ay").value = st.y;
   $("#names").innerHTML = U.map(u => `<option value="${esc(u.n)}">`).join("");
-  $("#regs").innerHTML = `<button type="button" data-r="" aria-pressed="true" style="padding-left:10px">All</button>` + Object.entries(REG).filter(([r]) => U.some(u => u.r === r)).map(([r, [n, s]]) => `<button type="button" data-r="${r}" aria-pressed="false">${swatch(s, regCol(r))}${n}</button>`).join("");
+  $("#regs").innerHTML = `<button type="button" data-r="" aria-pressed="true" style="padding-left:10px">All</button>` + Object.entries(REG).filter(([r]) => U.some(u => u.r === r)).map(([r, [n]]) => `<button type="button" data-r="${r}" aria-pressed="false">${swatch(r, regCol(r))}${n}</button>`).join("");
   const picked = i => i === st.a || i === st.b;
   function draw() {
     const map = st.mode === "map", plot = $("#p1"), svg = plot.querySelector("svg"), W = plot.clientWidth, H = Math.round(Math.min(640, Math.max(420, W * .58))), nar = W < 600, m = map ? { l: 14, r: 14, t: 16, b: 14 } : { l: nar ? 46 : 60, r: nar ? 12 : 22, t: 18, b: 54 };
     document.querySelectorAll("[data-only]").forEach(e => { e.hidden = map; }); $("#mode").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === st.mode));
-    $("#gkey").hidden = !map; let g = "", pts, out = 0;
+    $("#gkey").hidden = !map; $("#regs").classList.toggle("plain", map); let g = "", pts, out = 0; // on the map the shapes are the groups, not the regions
     if (map) {
       pts = U.map(u => ({ i: u.i, x: m.l + 12 + u.xy[0] * (W - m.l - m.r - 24), y: m.t + 12 + (1 - u.xy[1]) * (H - m.t - m.b - 24) }));
-      $("#gkey").innerHTML = F.groups.map((q, i) => `<span>${swatch(GSH[i], `var(--g${i})`)}${esc(q.name)} (${q.n})</span>`).join("");
+      $("#gkey").innerHTML = F.groups.map((q, i) => `<span>${swatch(i, `var(--g${i})`)}${esc(q.name)} (${q.n})</span>`).join("");
     } else {
       const sc = (k, a, b) => { const lg = isLog(k), v = U.map(u => val(u, k)).filter(x => x !== null).map(x => lg ? Math.log10(Math.max(1, x)) : x); let lo = Math.min(...v), hi = Math.max(...v); const p = (hi - lo) * .05 || 1; lo -= p; hi += p; const f = x => a + (x - lo) / (hi - lo) * (b - a);
         const t = lg ? [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000].filter(x => Math.log10(x) >= lo && Math.log10(x) <= hi).filter((x, i, q) => q.length < 7 || /^(1|5)0*$/.test(x)).map(x => [nf(x), f(Math.log10(x))]) : ticks(lo, hi, nar ? 4 : 6).map(x => [x, f(x)]); return { at: x => f(lg ? Math.log10(Math.max(1, x)) : x), t }; };
@@ -60,14 +60,13 @@
       if (s && st.x in IX) g += `<line x1="${X.at(u.lo[IX[st.x]])}" x2="${X.at(u.hi[IX[st.x]])}" y1="${s.y}" y2="${s.y}" stroke="var(--ink)" stroke-width="1.5"/>`;
       if (s && st.y in IX) g += `<line x1="${s.x}" x2="${s.x}" y1="${Y.at(u.lo[IX[st.y]])}" y2="${Y.at(u.hi[IX[st.y]])}" stroke="var(--ink)" stroke-width="1.5"/>`;
     }
-    const seen = p => !st.reg || U[p.i].r === st.reg || picked(p.i), mark = p => { const u = U[p.i], on = picked(p.i), col = map ? `var(--g${u.g})` : regCol(u.r), sh = map ? GSH[u.g] : REG[u.r][1];
-      return shape(sh, p.x, p.y, on ? 7.5 : 5, !seen(p) ? `fill="var(--ink-3)" opacity=".16"` : u.m[KNOW] < LOW ? `fill="var(--card)" stroke="${col}" stroke-width="1.8"` : `fill="${col}" stroke="${on ? "var(--ink)" : "var(--card)"}" stroke-width="${on ? 2 : 1}"`); };
-    const vis = pts.filter(seen); g += pts.filter(p => !seen(p)).map(mark).join("") + vis.filter(p => !picked(p.i)).map(mark).join("") + vis.filter(p => picked(p.i)).map(mark).join("");
+    const seen = p => !st.reg || U[p.i].r === st.reg || picked(p.i), look = u => map ? [u.g, `var(--g${u.g})`] : [u.r, regCol(u.r)], put = p => { const u = U[p.i], [kind, col] = look(u), on = picked(p.i); return mark(kind, p.x, p.y, on ? 7.5 : 5, col, { on, low: u.m[KNOW] < LOW, dim: !seen(p) }); };
+    const vis = pts.filter(seen); g += pts.filter(p => !seen(p)).map(put).join("") + vis.filter(p => !picked(p.i)).map(put).join("") + vis.filter(p => picked(p.i)).map(put).join("");
     g += window.Kit.labels(vis, [m.l + 2, m.t + 2, W - m.r, H - m.b - 2], p => (picked(p.i) ? 1e6 : 0) + U[p.i].m[KNOW] + Math.hypot((p.x - W / 2) / W, (p.y - H / 2) / H) * 60, nar ? 16 : 70, i => U[i].s, picked);
     svg.setAttribute("aria-label", map ? "Map of the places by speciality" : `${label(st.y)} against ${label(st.x)}, ${pts.length} places; the numbers are in the table below`); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.height = H + "px"; svg.innerHTML = g;
     window.Kit.hover(plot, vis, i => { const u = U[i], best = A.slice(1).map((a, j) => [u.m[j + 1], a[1]]).sort((a, b) => b[0] - a[0]).slice(0, 2).map(x => low1(x[1]));
-      return `<b>${esc(u.n)}</b><br><span class="m">${esc(where(u))}</span><br>` + (map ? `Highest for ${esc(best.join(" and "))}` : `${esc(label(st.x))}: <b>${show(st.x, val(u, st.x))}</b><br>${esc(label(st.y))}: <b>${show(st.y, val(u, st.y))}</b>`) + `<br><span class="m">Claude knows them: ${Math.round(u.m[KNOW])}/100</span>`; }, select);
-    $("#csub").textContent = map ? "Places close together are known for the same things, however famous they are. Colours are four groups found by a clustering method, named after what their members share, if anything." : "Each mark is one place. Pick any two of Claude's opinions or our counts for the axes.";
+      return `<b>${esc(u.n)}</b><br>${pic(...look(u))}<span class="m">${esc(where(u))}</span><br>` + (map ? `Highest for ${esc(best.join(" and "))}` : `${esc(label(st.x))}: <b>${show(st.x, val(u, st.x))}</b><br>${esc(label(st.y))}: <b>${show(st.y, val(u, st.y))}</b>`) + `<br><span class="m">Claude knows them: ${Math.round(u.m[KNOW])}/100</span>`; }, select);
+    $("#csub").textContent = map ? "Places close together are known for the same things, however famous they are. Each shape is one of four groups found by a clustering method and named after what its members share, if anything." : "Each mark is one place. Pick any two of Claude's opinions or our counts for the axes.";
     $("#chint").textContent = (S.low ? `Hollow marks: Claude says it knows little about these people (below ${LOW} out of 100), so it is mostly guessing. That covers ${S.low} of ${S.n}. ` : `Claude says it knows something about every place here (${LOW} out of 100 or more). `) + (out ? `${out === 1 ? "One place is" : `${out} places are`} not shown, because ${out === 1 ? "its" : "their"} count is below the last one OpenAlex lists. ` : "") + (map ? "" : "Lines on the selected mark span the lowest and highest of the four runs. ") + "Click a mark to open its profile.";
   }
 
@@ -76,9 +75,9 @@
   $("#ua").innerHTML = [...U].sort((a, b) => a.n.localeCompare(b.n)).map(u => `<option value="${u.i}">${esc(u.n)}</option>`).join(""); $("#ub").innerHTML = `<option value="-1">nobody</option>` + $("#ua").innerHTML;
   const MED = A.map((_, j) => med(U.map(u => u.m[j])));
   function drawProfile() {
-    const a = U[st.a], b = st.b >= 0 ? U[st.b] : null, col = regCol(a.r); $("#ua").value = st.a; $("#ub").value = st.b; $("#profile h2").setAttribute("aria-label", "One place up close: " + a.n);
-    $("#pkey").innerHTML = `<span><i style="width:11px;height:11px;border-radius:50%;background:${col}"></i>${esc(a.n)}</span>` + (b ? `<span><i style="width:11px;height:11px;border-radius:50%;border:2.5px solid var(--ink-2)"></i>${esc(b.n)}</span>` : "") + `<span><i style="width:18px;height:4px;border-radius:2px;opacity:.35;background:${col}"></i>range of four runs</span><span><i style="width:2px;height:12px;background:var(--ink-3)"></i>typical place</span>`;
-    $("#prof").style.setProperty("--a", col);
+    const a = U[st.a], b = st.b >= 0 ? U[st.b] : null; $("#ua").value = st.a; $("#ub").value = st.b; $("#profile h2").setAttribute("aria-label", "One place up close: " + a.n);
+    $("#pkey").innerHTML = `<span><i class="dot"></i>${esc(a.n)}</span>` + (b ? `<span><i class="dot b"></i>${esc(b.n)}</span>` : "") + `<span><i class="rng"></i>range of four runs</span><span><i class="med"></i>typical place</span>`;
+    $("#prof").parentNode.style.setProperty("--a", regCol(a.r));
     $("#prof").innerHTML = A.map(([k, l, t], j) => `<div class="row" title="${esc(t)}"><span>${esc(l)}</span><span class="t"><i class="med" style="left:${MED[j]}%"></i><i class="rng" style="left:${a.lo[j]}%;width:${a.hi[j] - a.lo[j]}%"></i>${b ? `<i class="dot b" style="left:${b.m[j]}%"></i>` : ""}<i class="dot" style="left:${a.m[j]}%"></i></span><span class="n">${Math.round(a.m[j])}${b ? ` <span>/ ${Math.round(b.m[j])}</span>` : ""}</span></div>`).join("");
     $("#alike").innerHTML = `<h3>Known for the same things</h3><div class="near">${a.near.map(link).join("")}</div>${Object.keys(a.also).length ? `<h3>The same place in other fields</h3><div class="near">${Object.entries(a.also).map(([k, id]) => `<a class="btn" href="../${k}/#p=${id}">${F.names[k]}</a>`).join("")}</div>` : ""}`;
     const know = Math.round(a.m[KNOW]), rank = k => a[k] === null ? "" : ` <span class="m">${ord(1 + U.filter(u => u[k] > a[k]).length)} of ${S.n}</span>`, here = F.found.filter(f => f[4] === a.id);
@@ -94,8 +93,11 @@
   $("#tl").innerHTML = F.found.map(f => `<li><b class="y">${f[0]}</b><div><p>${esc(f[2])}</p><p class="m">${f[4] ? f[3].replace(/^[^;]+/, t => `<button type="button" data-u="${BY[f[4]]}">${t}</button>`) : f[3]} · <a href="https://doi.org/${f[5]}">${esc(f[1])}</a></p></div></li>`).join("");
 
   /* ---- opinion against papers */
-  $("#ckey").innerHTML = `<span><i style="width:18px;height:9px;border-radius:0 3px 3px 0;background:var(--pos)"></i>rated higher when it publishes more</span><span><i style="width:18px;height:9px;border-radius:0 3px 3px 0;background:var(--neg)"></i>knows the speciality</span>`;
-  $("#cbars").innerHTML = [...F.check].sort((a, b) => b[1] - a[1]).map(c => `<div class="duo"><span>${esc(LAB[c[0]])}</span><span class="b"><i style="width:${Math.max(0, 100 * c[1])}%;background:var(--pos)"></i><i style="width:${Math.max(0, 100 * c[2])}%;background:var(--neg)"></i></span><span class="n">${c[1].toFixed(2)}<br>${c[2].toFixed(2)}</span></div>`).join("");
+  function drawCheck() {
+    const bar = (j, w) => `<i style="width:${w};background:var(--g${j});${Paint.stripes(j)}"></i>`;
+    $("#ckey").innerHTML = ["rated higher when it publishes more", "knows the speciality"].map((t, j) => `<span>${bar(j, "18px")}${t}</span>`).join("");
+    $("#cbars").innerHTML = [...F.check].sort((a, b) => b[1] - a[1]).map(c => `<div class="duo"><span>${esc(LAB[c[0]])}</span><span class="b">${[1, 2].map(j => bar(j - 1, Math.max(0, 100 * c[j]) + "%")).join("")}</span><span class="n">${c[1].toFixed(2)}<br>${c[2].toFixed(2)}</span></div>`).join("");
+  }
   { const word = v => v >= .75 ? "closely" : v >= .5 ? "fairly well" : v >= .3 ? "loosely" : v >= .15 ? "only faintly" : "hardly at all", best = [...F.check].sort((a, b) => b[2] - a[2]), un = A.slice(1).filter(a => !CK[a[0]]).map(a => `“${a[1]}”`);
     $("#csay").innerHTML = `<h3>What this says</h3><p>The numbers are rank correlations: 1 means the same order, 0 means no link.</p><p>Claude's score for technical brilliance follows the number of highly cited papers <b>${word(S.brilliant)}</b> (${S.brilliant.toFixed(2)}). It follows how well Claude says it knows a place far more closely (${S.halo.toFixed(2)}): the places it knows get the higher marks.</p><p>On single aspects it follows the papers on that subject ${word(S.size)} (${S.size.toFixed(2)} on average).</p><p>To set overall reputation aside, we take each score minus the place's own average and compare it with the share of the place's papers on that subject. The match is ${S.special.toFixed(2)} on average: Claude knows what places specialise in <b>${word(S.special)}</b>. It does best on ${low1(LAB[best[0][0]])} (${best[0][2].toFixed(2)}) and worst on ${low1(LAB[best.at(-1)[0]])} (${best.at(-1)[2].toFixed(2)}). Only places with a count enter here: ${Math.min(...F.check.map(c => c[6]))} to ${Math.max(...F.check.map(c => c[6]))} of ${S.n}, depending on the aspect.</p><p>Single subjects are counted by automatic keywords, which cover some of them only in part. A low match can be the fault of the count, not of Claude.</p>${un.length ? `<p>We found no fair count for ${un.length > 1 ? un.slice(0, -1).join(", ") + " or " + un.at(-1) : un[0]}. There you have only Claude's word.</p>` : ""}`; }
 
@@ -126,5 +128,5 @@
   const hash = () => { const at = k => { const p = new RegExp(`[#&]${k}=([^&]+)`).exec(location.hash); return p ? BY[p[1]] : undefined; }, v = at("v"); if (v !== undefined && v !== at("p")) st.b = v; return at("p"); };
   addEventListener("hashchange", () => { const i = hash(); if (i !== undefined) select(i); });
   { const i = hash(); if (typeof i === "number") { st.a = i; requestAnimationFrame(() => $("#profile").scrollIntoView()); } }
-  drawKnown(); drawProfile(); drawTable(); draw(); let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; draw(); } });
+  drawKnown(); drawProfile(); drawCheck(); drawTable(); draw(); Paint.redraw(() => { window.Kit.renew(); drawCheck(); draw(); }); let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; draw(); } });
 })();

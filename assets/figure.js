@@ -51,6 +51,29 @@
   const dark = () => { const m = css("--bg").match(/^#(..)(..)(..)$/); return !!m && [1, 2, 3].reduce((a, k) => a + parseInt(m[k], 16) * [.3, .59, .11][k - 1], 0) < 110; };
   // a label inside a sentence: small first letter, except for names and abbreviations
   const lower = s => s.replace(/^(?!Erasmus|Bonsai|Wikipedia|Pell|Leiden|Carnegie|World|PCA|UMAP)[A-Z](?=[a-z-])/, m => m.toLowerCase());
+  // The mark of a category by its number in the legend, as an SVG path of the given area: a d3 symbol, in accessible mode one of the nine shapes
+  // of assets/paint.js. There a hollow mark, and a tenth category or later, has a hole in the middle (fill rule "evenodd").
+  const access = () => !!window.Paint && Paint.on;
+  const SYMBOLS = ["circle", "square", "triangle", "diamond", "cross", "star", "wye", "circle"];
+  const glyph = (i, area, hollow) => {
+    if (!access()) { const sym = a => window.d3 ? d3.symbol(d3["symbol" + SYMBOLS[i % 8].replace(/^./, c => c.toUpperCase())], a)() : ""; return sym(area) + (i > 7 ? sym(area * 0.15) : ""); }  // there are eight shapes: from the ninth category on they come back with a hole
+    const r = Math.sqrt(area / Math.PI);
+    return Paint.path(i, r, true) + (hollow || i > 8 ? Paint.path(i, r * 0.5, true) : "");
+  };
+  // the same as a small picture for legends, chips and cards
+  const icon = (i, colour, hollow) => access()
+    ? `<svg class="mk" width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="${glyph(i, 44, hollow)}" fill="${colour}" fill-rule="evenodd" stroke="var(--ink)" stroke-width=".9"/></svg>`
+    : `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${glyph(i, hollow ? 34 : 46)}" fill-rule="evenodd" fill="${hollow ? "none" : colour}"${hollow ? ` stroke="${colour}" stroke-width="1.6"` : ""}/></svg>`;
+  // names on a chart, the most important first: one that runs into an earlier one moves up or down, by the smallest step that frees it
+  const apart = texts => {
+    const boxes = [];
+    texts.forEach(t => {
+      const b = t.getBBox(), y = +t.getAttribute("y"), h = b.height * 0.9;
+      const free = [0, -1, 1, -2, 2, -3, 3, -4, 4].map(k => k * h * 0.55).find(d => !boxes.some(q => b.x < q.x + q.width + 3 && q.x < b.x + b.width + 3 && b.y + d < q.y + h && q.y < b.y + d + h)) || 0;
+      if (free) t.setAttribute("y", y + free);
+      boxes.push({ x: b.x, y: b.y + free, width: b.width });
+    });
+  };
   const aspectRatio = () => ({ auto: null, "4:3": 4 / 3, "3:2": 1.5, "16:9": 16 / 9, "1:1": 1, a4: Math.SQRT2, "4:5": 0.8 })[style.aspect] || null;
 
   // ---------------------------------------------------------------- look switch (in the nav)
@@ -157,7 +180,7 @@
 
   // ---------------------------------------------------------------- export
   // fig = { chart: SVGElement | {svg: string}, width, height, legend: [groups], title, subtitle, source, name }
-  //   legend group: { title, items: [{ shape, color, label }] } or { title, ramp: [colours], min, max }
+  //   legend group: { title, items: [{ shape, color, label, hollow }] }, shape being a number as in glyph() or a name in SYMBOLS, or { title, ramp: [colours], min, max }
   // On a white page the figure needs the light colours, so in dark mode the page turns light while the figure is taken.
   async function take(get, use) {
     const r = document.documentElement, was = r.dataset.theme, flip = style.background === "white" && dark();
@@ -206,7 +229,6 @@
     return clone.innerHTML;
   }
 
-  const SYMBOLS = { circle: "symbolCircle", square: "symbolSquare", triangle: "symbolTriangle", diamond: "symbolDiamond", cross: "symbolCross" };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const measureCtx = document.createElement("canvas").getContext("2d");
   const textW = (t, font) => { measureCtx.font = font; return measureCtx.measureText(t).width; };
@@ -253,7 +275,7 @@
       let x = pad; y += size;
       const nl = () => { x = pad; y += row; };
       fig.legend.forEach(g => {
-        const tw = textW(g.title.toUpperCase(), `${size * 0.85}px ${cf}`) + 10;
+        const tw = textW(g.title.toUpperCase(), `${size * 0.85}px ${cf}`) + g.title.length + 10;
         if (x + tw > W + pad - 60) nl();
         parts.push(`<text x="${x}" y="${y}" font-family='${esc(cf)}' font-size="${size * 0.85}" letter-spacing="1" fill="${ink3}">${esc(g.title.toUpperCase())}</text>`);
         x += tw;
@@ -269,8 +291,8 @@
           g.items.forEach(it => {
             const iw = 16 + textW(it.label, font) + 18;
             if (x + iw > W + pad) nl();
-            const d = window.d3 ? d3.symbol(d3[SYMBOLS[it.shape] || "symbolCircle"], 60 * ts)() : "";
-            parts.push(`<path transform="translate(${x + 6},${y - size * 0.35})" d="${d}" fill="${it.color}"/>`);
+            const no = typeof it.shape === "number" ? it.shape : Math.max(0, SYMBOLS.indexOf(it.shape));
+            parts.push(`<path transform="translate(${x + 6},${y - size * 0.35})" d="${glyph(no, 60 * ts, it.hollow)}" fill="${it.hollow && !access() ? "none" : it.color}" fill-rule="evenodd"${it.hollow && !access() ? ` stroke="${it.color}" stroke-width="1.6"` : access() && it.color !== ink ? ` stroke="${ink}" stroke-width="0.9"` : ""}/>`);
             parts.push(`<text x="${x + 16}" y="${y}" font-family='${esc(cf)}' font-size="${size}" fill="${ink2}">${esc(it.label)}</text>`);
             x += iw;
           });
@@ -371,7 +393,7 @@
   window.FigureKit = {
     get style() { return style; }, get look() { return look; },
     setStyle, setLook, resetStyle, onChange: f => subs.add(f), configure: o => Object.assign(SITE, o),
-    fs, mono, chartFont, titleFont, aspectRatio, css, resolveVars, dark, lower,
+    fs, mono, chartFont, titleFont, aspectRatio, css, resolveVars, dark, lower, glyph, icon, apart,
     mountLookSwitch, mountPanel, exportFigure, composeSVG, renderPNG, renderPDF, panels,
   };
 })();

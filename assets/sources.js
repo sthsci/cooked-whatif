@@ -27,6 +27,7 @@ window.SOURCES = {
   claude: ["Claude Opus 5.6 (Anthropic)", "the ratings: four separate runs, averaged", "", "https://www.anthropic.com", ""],
   umap: ["UMAP", "the map that keeps neighbours together", "10.21105/joss.00861", "https://umap-learn.readthedocs.io", "", "McInnes, Healy, Saul and Großberger", "paper"],
   tsne: ["t-SNE", "a second map that keeps neighbours together", "", "https://www.jmlr.org/papers/v9/vandermaaten08a.html", ""],
+  tol: ["Paul Tol's colour schemes", "the colours of the charts, chosen to stay distinct for colour-blind readers", "", "https://sronpersonalpages.nl/~pault/", ""],
   bonsai: ["Bonsai", "the tree, with error bars taken into account", "10.1038/s41587-026-03220-2", "https://github.com/dhdegroot/Bonsai-data-representation", "", "de Groot, Morillo Leonardo, Pachkov and van Nimwegen", "paper"],
   xd: ["Extreme deconvolution", "the mixture model behind one set of profile groups", "10.1214/10-AOAS439", "", "", "Bovy, Hogg and Roweis", "paper"],
   mfa: ["Multiple factor analysis", "one vote per block of related measures", "10.1002/wics.1246", "", "", "Abdi, Williams and Valentin", "paper"],

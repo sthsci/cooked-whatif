@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>University profiles: 3,304 universities, measure by measure</title>
 <meta name="description" content="Look up any of 3,304 universities in eight regions: research, citations, global profile, AI exposure, subject mix, fees and retractions, each set against the world and its own region, with the universities most like it. Compare two side by side, or sort and filter the whole table.">
-<script src="../assets/nav.js?v=8effd68b"></script>
-<link rel="stylesheet" href="../students/students.css?v=cb085a48">
+<script src="../assets/nav.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../students/students.css?v=f3728fa1">
 <style>
 .who { display: flex; align-items: center; gap: 20px; margin-top: 10px; }
 .who h1 { margin: 0; }
@@ -35,10 +35,19 @@ section h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
 .mr .p { font-size: 13px; color: var(--ink-2); line-height: 1.35; }
 .strip { position: relative; height: 34px; }
 .strip svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.strip path { fill: color-mix(in srgb, var(--ink-3) 28%, var(--card)); }
 .strip i { position: absolute; }
 .strip .med { top: 3px; bottom: 0; width: 2px; margin-left: -1px; background: var(--ink-3); opacity: .8; }
-.strip .dot { bottom: 3px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--c); border: 2.5px solid var(--card); box-shadow: 0 0 0 1px var(--c); }
-.strip .dot.b { border-radius: 3px; transform: rotate(45deg) scale(.86); }
+.dot { --c: var(--link); display: inline-block; box-sizing: border-box; width: 14px; height: 14px; border-radius: 50%; background: var(--c); border: 2.5px solid var(--card); box-shadow: 0 0 0 1px var(--c); }
+.dot.b { --c: var(--gold); border-radius: 3px; transform: rotate(45deg) scale(.86); }
+.strip .dot { bottom: 3px; margin-left: -7px; }
+.mr.h .dot, .sub .dot { margin: 0 4px 0 2px; vertical-align: -2px; }
+/* accessible mode: larger marks with a dark edge, and a darker shape behind them */
+html[data-access="on"] .strip path { fill: color-mix(in srgb, var(--ink) 30%, var(--card)); }
+html[data-access="on"] .strip .med { width: 3px; background: var(--ink); opacity: 1; }
+html[data-access="on"] .dot { width: 16px; height: 16px; border: 2px solid var(--ink); box-shadow: 0 0 0 1.5px var(--card); }
+html[data-access="on"] .strip .dot { bottom: 2px; margin-left: -8px; }
+html[data-access="on"] .strip .dot.b { bottom: 17px; }  /* above the first, so that neither hides the other */
 .est { display: inline-block; font: 600 10.5px/1 var(--font); color: var(--ink-2); background: var(--chip); border-radius: 5px; padding: 3px 5px; margin: 0 6px 0 0; vertical-align: 1px; }
 .note { font-size: 13px; color: var(--ink-2); margin: 10px 0 0; max-width: 860px; }
 @media (max-width: 760px) { .mr, .ms.duo .mr { grid-template-columns: minmax(0, 1fr) auto; } .mr .strip { grid-column: 1 / -1; order: 3; } .mr .p { grid-column: 1 / -1; order: 4; } .ms.duo .mr { grid-template-columns: minmax(0, 1fr) auto auto; } .mr.h .strip, .mr.h .p { display: none; } }
@@ -49,6 +58,7 @@ section h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
 .near { list-style: none; margin: 8px 0 0; padding: 0; }
 .near a { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: 10px; text-decoration: none; color: var(--ink); }
 .near a:hover { background: var(--chip); }
+.near a { text-decoration: none !important; } html[data-access="on"] .near b { text-decoration: underline; text-underline-offset: 3px; }  /* the name only, not the badge's letters */
 .near small { display: block; color: var(--ink-3); font-size: 12.5px; }
 .bars { display: grid; gap: 7px; margin-top: 10px; font-size: 13.5px; }
 .bars div { display: grid; grid-template-columns: minmax(140px, 250px) 1fr 42px; gap: 12px; align-items: center; }
@@ -105,11 +115,12 @@ table.all .na { color: var(--ink-3); }
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="University profiles: 3,304 universities, measure by measure">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"University profiles: 3,304 universities, measure by measure","description":"Look up any of 3,304 universities in eight regions: research, citations, global profile, AI exposure, subject mix, fees and retractions, each set against the world and its own region, with the universities most like it. Compare two side by side, or sort and filter the whole table.","url":"https://sthsci.github.io/cooked-whatif/university/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1002/wics.1246"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"University profiles: 3,304 universities, measure by measure","description":"Look up any of 3,304 universities in eight regions: research, citations, global profile, AI exposure, subject mix, fees and retractions, each set against the world and its own region, with the universities most like it. Compare two side by side, or sort and filter the whole table.","url":"https://sthsci.github.io/cooked-whatif/university/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1002/wics.1246"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -126,6 +137,6 @@ table.all .na { color: var(--ink-3); }
   </footer>
 </div>
 <script src="data.js?v=2f12c61f"></script>
-<script src="page.js?v=332dac13"></script>
+<script src="page.js?v=bbe10e22"></script>
 </body>
 </html>

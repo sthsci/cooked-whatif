@@ -8,53 +8,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
-<script src="../assets/figure.js?v=5c9ed705"></script>
-<script src="../assets/nav.js?v=8effd68b"></script>
+<script src="../assets/figure.js?v=86c174cb"></script>
+<script src="../assets/nav.js?v=d105c2ca"></script>
 <style>
 :root {
   color-scheme: light;
-  --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
-  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --grid-2: rgba(17, 17, 16, .13);
-  --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
-  --shadow: 0 10px 34px rgba(0, 0, 0, .13), 0 1px 3px rgba(0, 0, 0, .08);
-  --accent: #2a78d6; --edge: #8a8882;
-  /* level (4 slots validated all-pairs in both modes; shapes as second cue) */
-  --ug: #2a78d6; --pgt: #eb6834; --pgr: #1baf7a; --mres: #b8327a;
-  /* field (4 hues validated all-pairs + neutral "other"; shapes as second cue) */
-  --f-eng: #2a78d6; --f-sci: #1baf7a; --f-med: #e87ba4; --f-bus: #eda100; --f-com: #6b6a64;
-  --single: #2a78d6;
-  --div-lo: #2a78d6; --div-mid: #b9b8b2; --div-hi: #d03b3b;
-  --fam1: #2a78d6; --fam2: #eb6834; --fam3: #1baf7a; --fam4: #eda100; --fam5: #e87ba4; --fam6: #008300; --fam7: #6250d6; --fam8: #e34948;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root:where(:not([data-theme="light"])) {
-    color-scheme: dark;
-    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
-    --chip: #24241f; --chip-on: #33332e; --card: #22221f;
-    --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-    --accent: #3987e5; --edge: #8f8e86;
-    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
-    --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
-    --single: #3987e5;
-    --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
-    --fam1: #3987e5; --fam2: #d95926; --fam3: #199e70; --fam4: #c98500; --fam5: #d55181; --fam6: #0ca30c; --fam7: #9085e9; --fam8: #e66767;
-  }
+  :root:where(:not([data-theme="light"])) { color-scheme: dark; }
 }
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-  --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
-  --chip: #24241f; --chip-on: #33332e; --card: #22221f;
-  --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-  --accent: #3987e5; --edge: #8f8e86;
-  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
-  --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
-  --single: #3987e5;
-  --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
-  --fam1: #3987e5; --fam2: #d95926; --fam3: #199e70; --fam4: #c98500; --fam5: #d55181; --fam6: #0ca30c; --fam7: #9085e9; --fam8: #e66767;
-}
+:root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -87,6 +51,8 @@ select, input[type="search"] { font: 14px var(--font); color: var(--ink); backgr
 .chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid transparent; background: var(--chip); color: var(--ink-2); border-radius: 999px; padding: 6px 12px 6px 10px; font: 500 13px/1 var(--font); cursor: pointer; user-select: none; }
 .chip[aria-pressed="true"] { background: var(--chip-on); color: var(--ink); border-color: var(--line); }
 .chip[aria-pressed="false"] svg { opacity: .35; }
+html[data-access="on"] .chip[aria-pressed="false"] { text-decoration: line-through; }
+.chips.plain svg { display: none; }  /* the shapes in the chart stand for something else */
 .chip .n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .filters select { width: auto; }
 .filters input[type="search"] { width: 240px; }
@@ -177,6 +143,9 @@ code { font-size: 12.5px; background: var(--chip); padding: 1px 5px; border-radi
 .pcagrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 18px 36px; align-items: start; }
 @media (max-width: 900px) { .pcagrid { grid-template-columns: 1fr; } }
 .pcagrid h3 { font-size: 14px; margin: 0 0 6px; }
+@media (min-width: 901px) { html[data-access="on"] .pcagrid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); } }
+html[data-access="on"] .res:has(#famHeat, #rankHeat) { grid-column: 1 / -1; }
+.res svg.mk { display: inline-block; width: 14px; height: 14px; }
 .pcagrid svg { display: block; width: 100%; height: auto; overflow: visible; }
 .pcagrid svg text { font-family: var(--fig-font, var(--font)); }
 .loadings { width: 100%; border-collapse: collapse; font-size: 12.5px; }
@@ -214,6 +183,7 @@ html[data-look="gazette"] .mh-orn { height: 70px; align-items: center; }
 .res figcaption b, .res h3 { color: var(--ink); }
 .res svg { display: block; width: 100%; height: auto; overflow: visible; }
 .res svg text { font-family: var(--fig-font, var(--font)); }
+@media (max-width: 640px) { .wide { overflow-x: auto; } .wide svg { width: 640px; } }
 .res .note, .famcard .note { font-size: 12px; color: var(--ink-3); margin: 6px 0 0; }
 .linkbtn { all: unset; cursor: pointer; color: var(--accent); font-size: 12.5px; font-weight: 600; }
 .fidelity { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
@@ -261,11 +231,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="How exposed to AI are universities in the Middle East?">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How exposed to AI are universities in the Middle East?","description":"How exposed to AI are universities in the Middle East? 317 universities in Turkey, Iran, Israel, Egypt and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/middle-east/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://istatistik.yok.gov.tr","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/middle-east","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How exposed to AI are universities in the Middle East?","description":"How exposed to AI are universities in the Middle East? 317 universities in Turkey, Iran, Israel, Egypt and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/middle-east/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://istatistik.yok.gov.tr","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/middle-east","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -327,7 +298,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <p class="sub" id="pcaIntro"></p>
     <div class="pcagrid">
       <div><h3>Variance explained by each component</h3><svg id="scree" viewBox="0 0 420 190" role="img" aria-label="Scree plot of PCA variance explained"></svg>
-        <h3 style="margin-top:18px">How the 10 measures correlate</h3><svg id="corr" viewBox="0 0 484 420" role="img" aria-label="Correlation heatmap of the measures used in the PCA"></svg></div>
+        <h3 style="margin-top:18px">How the 10 measures correlate</h3><div class="wide"><svg id="corr" viewBox="0 0 484 420" role="img" aria-label="Correlation heatmap of the measures used in the PCA"></svg></div></div>
       <div><h3>Loadings: what each component is made of</h3><table class="loadings" id="loadings"></table>
         <div class="pcbtns" id="pcbtns"></div></div>
     </div>
@@ -338,7 +309,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     <h2>UMAP and the Bonsai tree: results</h2>
     <p class="sub"><b>UMAP</b> squeezes the 10 standardised measures into two dimensions, keeping each university near its closest neighbours. <b>Bonsai</b> (de Groot, Morillo Leonardo, Pachkov &amp; van Nimwegen) reconstructs the maximum-likelihood tree for the same data, taking each value's error bar into account. <span id="treeStats"></span> Cutting the tree gives the Bonsai families shown in colour throughout.</p>
     <div class="resgrid">
-      <figure class="res"><figcaption><span><b>UMAP map</b> coloured by Bonsai family</span> <button type="button" class="linkbtn" data-open="umap">Open in the main map →</button></figcaption><svg id="miniUmap" viewBox="0 0 440 330" role="img" aria-label="UMAP embedding of universities in the Middle East coloured by Bonsai family"></svg></figure>
+      <figure class="res"><figcaption><span><b>UMAP map</b> coloured by Bonsai family</span> <button type="button" class="linkbtn" data-open="umap">Open in the main map →</button></figcaption><svg id="miniUmap" viewBox="0 0 440 330" role="img" aria-label="UMAP embedding of universities in the Middle East coloured by Bonsai family"></svg><p class="note" id="famKey" hidden></p></figure>
       <figure class="res"><figcaption><span><b>Bonsai tree</b> coloured by family</span> <button type="button" class="linkbtn" data-open="tree">Open the full tree →</button></figcaption><svg id="miniTree" viewBox="0 0 440 440" role="img" aria-label="Bonsai tree of universities in the Middle East coloured by family"></svg></figure>
     </div>
     <div class="resgrid">
@@ -348,8 +319,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         <p class="note">Compared with the true distances between universities across all 10 standardised measures. <i>Distance correlation</i> is Spearman's ρ between true and drawn distances over all <span id="nPairs"></span> pairs: does the overall layout hold? <i>Neighbours kept</i> is the share of each university's 10 true nearest neighbours that are also among its 10 nearest in the picture: are the local neighbourhoods right? Bonsai also weights values by their error bars, so it is not judged on its own terms here.</p>
       </div>
       <div class="res"><h3>What makes each family different</h3>
-        <svg id="famHeat" viewBox="0 0 520 300" role="img" aria-label="Average standardised value of each measure in each Bonsai family"></svg>
-        <p class="note">Average standardised score (z) of each family on each measure: red is above the average university, blue below. Hover a cell for the value.</p>
+        <div class="wide"><svg id="famHeat" viewBox="0 0 520 300" role="img" aria-label="Average standardised value of each measure in each Bonsai family"></svg></div>
+        <p class="note">Average standardised score (z) of each family on each measure: yellow to red (+) is above the average university, blue (−) is below. Hover a cell for the value.</p>
       </div>
     </div>
     <div class="famcards" id="famcards"></div>
@@ -371,14 +342,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     </div>
     <div class="resgrid">
       <figure class="res"><figcaption><b>Ranking position by Bonsai family</b></figcaption><svg id="rankFam" viewBox="0 0 440 300" role="img" aria-label="League-table position of each Bonsai family"></svg>
-        <p class="note">Each dot is a ranked university, placed by its position. The bar spans the middle half of the family and the tick marks its median.</p></figure>
+        <p class="note">Each mark is a ranked university, placed by its position. The bar spans the middle half of the family and the tick marks its median.</p></figure>
       <div class="res"><h3>How much of the ranking does each picture already hold?</h3><table class="fidelity" id="rankKnow"></table>
         <p class="note" id="rankKnowNote"></p></div>
     </div>
     <div class="resgrid">
-      <div class="res"><h3>How each ranking lines up with the measures</h3><svg id="rankHeat" viewBox="0 0 600 300" role="img" aria-label="Correlation between each league table and each measure"></svg>
-        <p class="note">Spearman's ρ between position in each ranking and each measure, over the universities that ranking places. Red: universities placed higher score higher on the measure. Blue: they score lower. Hover a cell for the value.</p></div>
-      <div class="res"><h3>Do the rankings agree with each other?</h3><svg id="rankAgree" viewBox="0 0 420 400" role="img" aria-label="Agreement between league tables"></svg>
+      <div class="res"><h3>How each ranking lines up with the measures</h3><div class="wide"><svg id="rankHeat" viewBox="0 0 600 300" role="img" aria-label="Correlation between each league table and each measure"></svg></div>
+        <p class="note">Spearman's ρ between position in each ranking and each measure, over the universities that ranking places. Yellow to red (+): universities placed higher score higher on the measure. Blue (−): they score lower. Hover a cell for the value.</p></div>
+      <div class="res"><h3>Do the rankings agree with each other?</h3><div class="wide"><svg id="rankAgree" viewBox="0 0 420 400" role="img" aria-label="Agreement between league tables"></svg></div>
         <p class="note">Spearman's ρ between the positions two rankings give the universities they both place.</p></div>
     </div>
     <p class="note" style="color:var(--ink-3);font-size:12px;margin-top:14px">The rankings lean on research, much of it counted from the same kind of bibliometric data used here (papers and highly cited papers), so some agreement is built in. THE World University Rankings 2027 and ARWU 2025 positions come from each ranking's own published table, matched to the universities here via Wikidata identifiers and English names, and by hand for six whose names differ (such as KFUPM and Tekirdağ Namık Kemal). The Leiden Ranking Open Edition 2026 is matched by ROR identifier. Banded world positions are drawn at the middle of the band.</p>
@@ -514,8 +485,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   DIMS.splice(DIMS.findIndex(d => d.key === "umap1"), 0, ...PC_DIMS);
   const DIM = Object.fromEntries(DIMS.map(d => [d.key, d]));
   const NUM = DIMS.filter(d => !d.cat);
-  const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross, d3.symbolStar, d3.symbolWye, d3.symbolCircle];
-  const SHAPE_SIZE = [72, 60, 70, 70, 64, 64, 64, 72];
+  const SHAPE_SIZE = [72, 60, 70, 70, 64, 64, 64, 72];  // the areas at which the marks of FK.glyph look equally large
   const LEVEL_NAME = { G: "Graduate data", P: "Estimated from research" };
   const LEVEL_SHORT = LEVEL_NAME;
   const LEVEL_VAR = { G: "ug", P: "pgt" };
@@ -558,18 +528,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ------------------------------------------------------------------ colour
   let cssCache = {};
   const css = name => cssCache[name] || (cssCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim());
-  const dark = () => FK.dark();
-  const span = (lo, hi, dlo, dhi) => t => dark() ? dlo + t * (dhi - dlo) : lo + t * (hi - lo);
+  // Paul Tol's scales, drawn by assets/paint.js
   const PALETTES = {
-    viridis: { name: "Viridis", f: t => d3.interpolateViridis(span(0.04, 0.9, 0.2, 1)(t)) },
-    cividis: { name: "Cividis (colour-blind safe)", f: t => d3.interpolateCividis(span(0.05, 0.95, 0.22, 1)(t)) },
-    plasma: { name: "Plasma", f: t => d3.interpolatePlasma(span(0.05, 0.9, 0.22, 0.98)(t)) },
-    reds: { name: "Reds", f: t => d3.interpolateReds(span(0.28, 0.98, 0.25, 0.8)(t)) },
-    diverging: { name: "Blue–grey–red (around the median)", div: true },
+    iridescent: { name: "Iridescent" },
+    ylorbr: { name: "Yellow to brown" },
+    incandescent: { name: "Incandescent" },
+    sunset: { name: "Sunset (two sides of the median)", div: true },
   };
+  const OLD_PAL = { viridis: "iridescent", cividis: "iridescent", plasma: "incandescent", reds: "ylorbr", diverging: "sunset" };  // the names in older links
 
   const state = {
-    view: "map", x: "ai", y: "fame", z: null, c: "region", pal: "viridis",
+    view: "map", x: "ai", y: "fame", z: null, c: "region", pal: "iridescent",
     levels: new Set(LEVELS), field: "all", q: "", hl: null, lengths: false,
     pinned: null, hover: null, sort: { k: "ai", dir: -1 },
   };
@@ -580,12 +549,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if ((d.rank || d.partial) && p.missing && p.missing.has(state.c)) return css("--ink-3");
     if (d.cat) { if (FK.mono()) return css("--ink"); const c = d.cats.find(c => c[0] === v); return c ? css(c[1]) : css("--single"); }
     const t = numT(d, v);
-    if (FK.mono()) return d3.interpolateGreys(0.25 + t * 0.7);
-    if (PALETTES[state.pal].div) {
-      const m = numT(d, d.median);
-      return t < m ? d3.interpolateRgb(css("--div-lo"), css("--div-mid"))(t / (m || 1)) : d3.interpolateRgb(css("--div-mid"), css("--div-hi"))((t - m) / ((1 - m) || 1));
-    }
-    return PALETTES[state.pal].f(t);
+    if (FK.mono()) return d3.interpolateGreys(Paint.dark() ? 0.75 - t * 0.7 : 0.25 + t * 0.7);
+    if (PALETTES[state.pal].div) { const m = numT(d, d.median); return Paint.div(t < m ? t / (m || 1) - 1 : (t - m) / ((1 - m) || 1)); }
+    return Paint.seq(t, state.pal);
   }
   function numT(d, v) {
     const [a, b] = d.domain;
@@ -593,9 +559,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     return Math.max(0, Math.min(1, t));
   }
   const LEVEL_SHAPE = { G: 0, P: 0 };  // both circles: estimated ones are hollow
-  const catShape = (d, cat, i) => d.key === "level" ? LEVEL_SHAPE[cat] : i % SHAPES.length;
+  const catShape = (d, cat, i) => d.key === "level" ? LEVEL_SHAPE[cat] : i;
+  // accessible mode: on the two-sided scale the shapes say on which side of the median a university is
+  const sided = () => Paint.on && !!state.c && !DIM[state.c].cat && !!PALETTES[state.pal].div;
+  const SIDES = [[2, "above the median (+)"], [5, "below the median (−)"], [0, "at the median, or no value"]];
+  // the outline of a mark: the page's own surface; in accessible mode dark ink, except round a mark that is ink itself
+  const byNumber = () => !!state.c && !DIM[state.c].cat;  // the low end of a number scale is close to the colour of the page, so those marks get a thin outline
+  const edge = c => css(Paint.on && c !== css("--ink") ? "--ink" : byNumber() ? "--edge" : "--surface"), rim = w => Paint.on ? 0.9 : byNumber() ? 0.8 : ST().outline ? w : 0;
+  // normal mode draws an estimated university faintly, with its outline in its colour; accessible mode with a hole in the middle
+  const faint = p => p.est && !Paint.on;
   function shapeIndex(p) {
     if (state.c && DIM[state.c].cat) { const d = DIM[state.c]; return catShape(d, val(p, state.c), Math.max(0, d.cats.findIndex(c => c[0] === val(p, state.c)))); }
+    if (sided()) { const v = val(p, state.c), m = DIM[state.c].median; return v > m ? 2 : v < m ? 5 : 0; }
     return LEVEL_SHAPE[p.level];
   }
 
@@ -631,11 +606,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
 
   const chipsEl = document.getElementById("levelChips");
-  const symIcon = (idx, colour, hollow) => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(SHAPES[idx], hollow ? 34 : 46)()}" fill="${hollow ? "none" : colour}"${hollow ? ` stroke="${colour}" stroke-width="1.6"` : ""}/></svg>`;
+  const symIcon = FK.icon;
+  const levelIcon = lv => symIcon(LEVEL_SHAPE[lv], "var(--ink-2)", lv === "P");
   LEVELS.forEach(lv => {
     const b = document.createElement("button");
     b.className = "chip"; b.type = "button"; b.dataset.k = lv; b.setAttribute("aria-pressed", "true");
-    b.innerHTML = `${symIcon(LEVEL_SHAPE[lv], "var(--ink-2)", lv === "P")}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
+    b.innerHTML = `${levelIcon(lv)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
     b.onclick = () => {
       if (state.levels.has(lv) && state.levels.size === 1) LEVELS.forEach(x => state.levels.add(x));
       else if (state.levels.has(lv)) state.levels.delete(lv); else state.levels.add(lv);
@@ -674,14 +650,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ["PCA biplot", { view: "map", x: "pc1", y: "pc2", z: null, c: "family" }],
     ["Research output × highly cited", { view: "map", x: "pubs", y: "top10", z: null, c: "region" }],
     ["Health share × AI exposure", { view: "map", x: "health", y: "ai", z: null, c: "region" }],
-    ["Hands-on work × AI exposure", { view: "map", x: "physical", y: "ai", z: null, c: "health", pal: "cividis" }],
-    ["Turkey: women × AI exposure", { view: "map", x: "women", y: "ai", z: null, c: "health", pal: "cividis" }],
+    ["Hands-on work × AI exposure", { view: "map", x: "physical", y: "ai", z: null, c: "health", pal: "iridescent" }],
+    ["Turkey: women × AI exposure", { view: "map", x: "women", y: "ai", z: null, c: "health", pal: "iridescent" }],
     ["AI exposure by region", { view: "map", x: "region", y: "ai", z: null, c: "field" }],
     ["AI exposure by Bonsai family", { view: "map", x: "family", y: "ai", z: null, c: "region" }],
     ["AI exposure distribution", { view: "map", x: "ai", y: null, z: null, c: "field" }],
     ["3D: AI × fame × research", { view: "map", x: "ai", y: "fame", z: "pubs", c: "region" }],
     ["3D: UMAP", { view: "map", x: "umap3d1", y: "umap3d2", z: "umap3d3", c: "family" }],
-    ["3D: PCA 1 × 2 × 3", { view: "map", x: "pc1", y: "pc2", z: "pc3", c: "ai", pal: "viridis" }],
+    ["3D: PCA 1 × 2 × 3", { view: "map", x: "pc1", y: "pc2", z: "pc3", c: "ai", pal: "iridescent" }],
   ];
   const presetsEl = document.getElementById("presets");
   PRESETS.forEach(([name, cfg]) => {
@@ -751,7 +727,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const vis = visible();
     P.forEach(p => { p.ox = 0; p.oy = 0; });
     const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
-    const r = 5.2 * Math.sqrt(markScale) * ST().markScale;
+    const r = 5.2 * Math.sqrt(markScale) * Paint.size(ST().markScale);
     const nodes = vis.map(p => {
       const tx = posX(sx, p), ty = posY(sy, p);
       return { p, tx, ty, x: tx + ((p.i * 0.618) % 1 - .5) * 2, y: ty + ((p.i * 0.382) % 1 - .5) * 2 };
@@ -772,7 +748,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     nodes.forEach(n => { n.p.ox = n.x - n.tx; n.p.oy = n.y - n.ty; });
   }
 
-  const shapePath = (p, s = 1) => d3.symbol(SHAPES[shapeIndex(p)], SHAPE_SIZE[shapeIndex(p)] * markScale * s * ST().markScale * ST().markScale)();
+  const shapePath = (p, s = 1) => FK.glyph(shapeIndex(p), SHAPE_SIZE[shapeIndex(p) % 8] * markScale * s * Paint.size(ST().markScale) ** 2, p.est);
 
   function draw2d() {
     const X = zsx(), Y = zsy();
@@ -817,16 +793,19 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const ox = X(0), oy = Y(0);
       const Lx = PCA.loadings[dx.pc], Ly = PCA.loadings[dy.pc];
       const maxLen = d3.max(PCA.dims, k2 => Math.hypot(Lx[k2], Ly[k2]));
-      const R = 0.4 * Math.min(W - M.l - M.r, H - M.t - M.b) / maxLen;
+      const room = (v, k) => v === 0 ? Infinity : (k ? (v > 0 ? oy - M.t - 18 : H - M.b - 14 - oy) : (v > 0 ? W - M.r - 84 - ox : ox - M.l - 84)) / Math.abs(v);  // every arrow and its name stays inside the plot
+      const R = Math.max(0.12 * Math.min(W, H) / maxLen, Math.min(0.4 * Math.min(W - M.l - M.r, H - M.t - M.b) / maxLen, d3.min(PCA.dims, k2 => Math.min(room(Lx[k2], 0), room(Ly[k2], 1)))));
+      const names = [];
       PCA.dims.forEach(k2 => {
         const ex = ox + Lx[k2] * R, ey = oy - Ly[k2] * R, len = Math.hypot(ex - ox, ey - oy);
         if (len < 14) return;
         const ang = Math.atan2(ey - oy, ex - ox), ah = 6;
         gMed.append("line").attr("x1", ox).attr("y1", oy).attr("x2", ex).attr("y2", ey).attr("stroke", "var(--ink-2)").attr("stroke-width", 1.4).attr("opacity", 0.75);
         gMed.append("path").attr("d", `M${ex},${ey} L${ex - ah * Math.cos(ang - 0.45)},${ey - ah * Math.sin(ang - 0.45)} L${ex - ah * Math.cos(ang + 0.45)},${ey - ah * Math.sin(ang + 0.45)} Z`).attr("fill", "var(--ink-2)").attr("opacity", 0.75);
-        gTop.append("text").attr("x", ex + Math.cos(ang) * 6).attr("y", ey + Math.sin(ang) * 6 + 4).attr("text-anchor", Math.cos(ang) > 0.3 ? "start" : Math.cos(ang) < -0.3 ? "end" : "middle")
-          .attr("font-size", fsz(11)).attr("font-weight", 600).attr("fill", "var(--ink)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text(PCA_LABEL[k2]);
+        names.push([len, gTop.append("text").attr("x", ex + Math.cos(ang) * 6).attr("y", ey + Math.sin(ang) * 6 + 4).attr("text-anchor", Math.cos(ang) > 0.3 ? "start" : Math.cos(ang) < -0.3 ? "end" : "middle")
+          .attr("font-size", fsz(11)).attr("font-weight", 600).attr("fill", "var(--ink)").attr("paint-order", "stroke").attr("stroke", "var(--surface)").attr("stroke-width", 3).text(PCA_LABEL[k2]).node()]);
       });
+      FK.apart(names.sort((a, b) => b[0] - a[0]).map(d => d[1]));  // the longest arrows keep their place
     }
     gGrid.attr("display", ST().grid ? null : "none");
     const vis = visible();
@@ -859,8 +838,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     }
     // marks
     vis.forEach(p => { p.sx = posX(X, p) + p.ox; p.sy = posY(Y, p) + p.oy; });
-    gPts.selectAll("path.pt").data(vis, d => d.id).join(enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)").attr("stroke-width", 1.5))
-      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d)).attr("fill-opacity", d => d.est ? 0.1 : ST().markOpacity).attr("stroke", d => d.est ? colourOf(d) : "var(--surface)").attr("stroke-width", d => d.est ? 1.4 : (ST().outline ? 1.5 : 0))
+    gPts.selectAll("path.pt").data(vis, d => d.id).join(enter => enter.append("path").attr("class", "pt").attr("fill-rule", "evenodd"))
+      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d)).attr("fill-opacity", d => faint(d) ? 0.1 : ST().markOpacity).attr("stroke", d => faint(d) ? colourOf(d) : edge(colourOf(d))).attr("stroke-width", d => faint(d) ? 1.4 : rim(1.5))
       .attr("transform", d => `translate(${d.sx},${d.sy})`)
       .attr("opacity", d => emphasised(d) ? 1 : 0.13);
     visCache = vis;
@@ -909,7 +888,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     gMed.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x, y: b.y, w: b.width, h: b.height }); });
     gTop.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x - 2, y: b.y - 1, w: b.width + 4, h: b.height + 2 }); });
     const hit = b => boxes.some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
-    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
+    const near = Paint.size(3), away = Paint.size(8);
+    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - near && q.sx < b.x + b.w + near && q.sy > b.y - near && q.sy < b.y + b.h + near);
     const LS = fsz(11);
     const font = `500 ${LS}px ${FK.chartFont()}`;
     const focus = new Set([state.pinned && state.pinned.id, state.hover && state.hover.id].filter(Boolean));
@@ -924,7 +904,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       if (!focus.has(p.id) && !state.q && !state.hl && (density === "none" || (density === "few" && placed >= 12))) continue;
       const text = focus.has(p.id) || ST().fullNames ? p.title : p.short;
       const w = textW(text, font), h = LS + 2;
-      const cands = [[p.sx + 8, p.sy - h / 2, "start"], [p.sx - 8 - w, p.sy - h / 2, "end"], [p.sx - w / 2, p.sy - 8 - h, "middle"], [p.sx - w / 2, p.sy + 7, "middle"]];
+      const cands = [[p.sx + away, p.sy - h / 2, "start"], [p.sx - away - w, p.sy - h / 2, "end"], [p.sx - w / 2, p.sy - away - h, "middle"], [p.sx - w / 2, p.sy + away - 1, "middle"]];
       for (const [x, y, a] of cands) {
         const b = { x, y, w, h };
         if (x < L.l || x + w > L.r || y < L.t || y + h > L.b || hit(b) || (!focus.has(p.id) && density !== "many" && ptHit(b, p))) continue;
@@ -943,11 +923,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const items = [state.pinned, state.hover].filter((p, i, a) => p && a.indexOf(p) === i && inFilter(p));
     gFocus.selectAll("g").data(mode === "3d" ? [] : items, d => d.id).join(enter => {
       const g = enter.append("g");
-      g.append("circle").attr("r", 11).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
-      g.append("path").attr("stroke", "var(--surface)").attr("stroke-width", 2);
+      g.append("circle").attr("r", Paint.size(11)).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
+      g.append("path").attr("fill-rule", "evenodd").attr("stroke-width", 2);
       return g;
     }).attr("transform", d => `translate(${d.sx},${d.sy})`)
-      .select("path").attr("d", d => shapePath(d, 1.7)).attr("fill", d => colourOf(d));
+      .select("path").attr("d", d => shapePath(d, 1.7)).attr("fill", d => colourOf(d)).attr("stroke", d => edge(colourOf(d)));
   }
 
   // ---------- 3D (canvas)
@@ -994,7 +974,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       },
       symbol(x, y, d, o) {
         ctx.save(); ctx.translate(x, y); const path = new Path2D(d);
-        ctx.globalAlpha = o.alpha * o.fillOpacity; ctx.fillStyle = o.fill; ctx.fill(path);
+        ctx.globalAlpha = o.alpha * o.fillOpacity; ctx.fillStyle = o.fill; ctx.fill(path, "evenodd");
         ctx.globalAlpha = o.alpha; if (o.sw) { ctx.lineWidth = o.sw; ctx.strokeStyle = o.stroke; ctx.stroke(path); }
         ctx.restore(); ctx.globalAlpha = 1;
       },
@@ -1008,7 +988,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       out,
       line(x1, y1, x2, y2, col, w = 1, a = 1) { out.push(`<line x1="${f(x1)}" y1="${f(y1)}" x2="${f(x2)}" y2="${f(y2)}" stroke="${col}" stroke-width="${w}"${a < 1 ? ` stroke-opacity="${a}"` : ""}/>`); },
       text(x, y, str, o) { out.push(`<text x="${f(x)}" y="${f(y)}" font-family="${fam}" font-size="${o.size}" font-weight="${o.weight || 400}" fill="${o.fill}"${o.halo ? ` stroke="${o.halo}" stroke-width="3" stroke-linejoin="round" paint-order="stroke"` : ""}>${e(str)}</text>`); },
-      symbol(x, y, d, o) { out.push(`<path transform="translate(${f(x)},${f(y)})" d="${d}" fill="${o.fill}" fill-opacity="${o.fillOpacity}"${o.sw ? ` stroke="${o.stroke}" stroke-width="${o.sw}"` : ""}${o.alpha < 1 ? ` opacity="${o.alpha}"` : ""}/>`); },
+      symbol(x, y, d, o) { out.push(`<path transform="translate(${f(x)},${f(y)})" d="${d}" fill="${o.fill}" fill-rule="evenodd" fill-opacity="${o.fillOpacity}"${o.sw ? ` stroke="${o.stroke}" stroke-width="${o.sw}"` : ""}${o.alpha < 1 ? ` opacity="${o.alpha}"` : ""}/>`); },
       ring(x, y, r, col, w) { out.push(`<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="none" stroke="${col}" stroke-width="${w}"/>`); },
     };
   }
@@ -1051,10 +1031,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (view.drops) for (const o of proj) { if (!emphasised(o.p)) continue; const f = project(o.x, -1, o.z); pen.line(o.sx, o.sy, f.x, f.y, colourOf(o.p), 1, 0.28); }
     const focus = new Set([state.pinned, state.hover].filter(Boolean));
     for (const o of proj) {
-      const size = SHAPE_SIZE[shapeIndex(o.p)] * markScale * ST().markScale * ST().markScale * o.s * o.s * (focus.has(o.p) ? 1.8 : 1);
-      pen.symbol(o.sx, o.sy, d3.symbol(SHAPES[shapeIndex(o.p)], size)(),
-        { fill: colourOf(o.p), fillOpacity: o.p.est ? 0.1 : ST().markOpacity, stroke: o.p.est ? colourOf(o.p) : surf, sw: o.p.est ? 1.3 : (ST().outline ? 1.3 : 0), alpha: emphasised(o.p) ? 1 : 0.12 });
-      if (focus.has(o.p)) pen.ring(o.sx, o.sy, 11 * o.s, ink, 1.5);
+      pen.symbol(o.sx, o.sy, shapePath(o.p, o.s * o.s * (focus.has(o.p) ? 1.8 : 1)),
+        { fill: colourOf(o.p), fillOpacity: faint(o.p) ? 0.1 : ST().markOpacity, stroke: faint(o.p) ? colourOf(o.p) : edge(colourOf(o.p)), sw: faint(o.p) ? 1.3 : rim(1.3), alpha: emphasised(o.p) ? 1 : 0.12 });
+      if (focus.has(o.p)) pen.ring(o.sx, o.sy, Paint.size(11) * o.s, ink, 1.5);
     }
     // labels: focus, search matches, and (depending on the label setting) the nearest marks
     const dens = ST().labels;
@@ -1064,7 +1043,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     for (const o of labelled.slice(-48)) {
       if (seen.has(o.p)) continue; seen.add(o.p);
       const t = focus.has(o.p) || ST().fullNames ? o.p.title : o.p.short;
-      pen.text(o.sx + 9, o.sy + 4, t, { size: sm, weight: 500, fill: focus.has(o.p) ? ink : ink2, halo: surf });
+      pen.text(o.sx + Paint.size(9), o.sy + 4, t, { size: sm, weight: 500, fill: focus.has(o.p) ? ink : ink2, halo: surf });
     }
   }
   function draw3d() {
@@ -1078,7 +1057,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     let best = null, bd = Infinity;
     for (let i = proj.length - 1; i >= 0; i--) {
       const o = proj[i]; const d = Math.hypot(o.sx - mx, o.sy - my);
-      if (d < 9 * o.s && d < bd - 2) { best = o.p; bd = d; }
+      if (d < Paint.size(9) * o.s && d < bd - 2) { best = o.p; bd = d; }
     }
     return best;
   }
@@ -1112,7 +1091,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   // ---------- Bonsai tree (SVG, radial)
   const treeSvg = d3.select("#tree");
-  const tRoot = treeSvg.append("g"), tLinks = tRoot.append("g"), tLeaves = tRoot.append("g"), tLabels = tRoot.append("g").style("pointer-events", "none"), tFocus = tRoot.append("g").style("pointer-events", "none");
+  const tRoot = treeSvg.append("g"), tLinks = tRoot.append("g"), tLeaves = tRoot.append("g"), tHeads = tRoot.append("g"), tLabels = tRoot.append("g").style("pointer-events", "none"), tFocus = tRoot.append("g").style("pointer-events", "none");
   let TT = d3.zoomIdentity, treeLeaves = [], treeDel = null;
   const treeZoom = d3.zoom().scaleExtent([0.5, 14])
     .filter(ev => ev.type === "wheel" ? (ev.ctrlKey || ev.metaKey) : ev.type.startsWith("touch") ? true : !ev.button)
@@ -1124,9 +1103,21 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const MAXR = d3.max(HIER.leaves(), l => l.r);
   HIER.leaves().forEach(l => { l.p = BY_ID.get(String(l.data.leaf)); });
   HIER.eachAfter(n => { n.under = n.children ? n.children.flatMap(c => c.under) : (n.p ? [n.p] : []); });
+  // accessible mode: a large branch whose universities (those that keep lets through) share a category carries the mark of the category where it starts,
+  // the largest branches first and no mark on top of another
+  function branchMarks(g, key, keep, at, least, r) {
+    const d = DIM[key], one = n => { const u = n.under.filter(keep); return u.length >= least && u.every(p => val(p, key) === val(u[0], key)); }, out = [];
+    if (Paint.on && d && d.cat) HIER.links().map(l => l.target).filter(n => one(n) && !one(n.parent)).sort((a, b) => b.under.length - a.under.length).forEach(n => {
+      const [x, y] = at(n), i = d.cats.findIndex(c => c[0] === val(n.under.find(keep), key));
+      if (i >= 0 && out.every(o => Math.hypot(o.x - x, o.y - y) > 2.6 * r)) out.push({ x, y, shape: catShape(d, d.cats[i][0], i), cat: d.cats[i][0], fill: css(FK.mono() ? "--ink" : d.cats[i][1]) });
+    });
+    g.selectAll("path.head").data(out).join("path").attr("class", "head").attr("transform", d => `translate(${d.x},${d.y})`).attr("d", d => FK.glyph(d.shape, Math.PI * r * r)).attr("fill-rule", "evenodd")
+      .attr("fill", d => d.fill).attr("stroke", d => edge(d.fill));
+    return out;
+  }
   function drawTree() {
     const narrow = W < 640;
-    const R = Math.max(80, Math.min(W, H) / 2 - (narrow ? 64 : 118));
+    const R = Math.max(80, Math.min(W, H) / 2 - (narrow ? 64 : 128));
     const cx = W / 2, cy = H / 2;
     const rad = n => state.lengths ? (n.r / MAXR) * R : n.y * R;
     const pt = (a, r) => [cx + r * Math.sin(a), cy - r * Math.cos(a)];
@@ -1147,9 +1138,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       .attr("stroke", l => catColour(l.target)).attr("stroke-width", l => l.target.children ? 1.3 : 1)
       .attr("opacity", l => l.target.under.some(inFilter) ? 1 : 0.25);
     treeLeaves = HIER.leaves().filter(l => l.p).map(l => { const [x, y] = pt(l.x, rad(l)); return { l, p: l.p, x, y, a: l.x }; });
-    tLeaves.selectAll("path").data(treeLeaves, d => d.p.id).join("path")
-      .attr("d", d => shapePath(d.p, 0.8)).attr("transform", d => `translate(${d.x},${d.y})`)
-      .attr("fill", d => colourOf(d.p)).attr("fill-opacity", d => d.p.est ? 0.1 : ST().markOpacity).attr("stroke", d => d.p.est ? colourOf(d.p) : "var(--surface)").attr("stroke-width", d => d.p.est ? 1.2 : (ST().outline ? 1.2 : 0))
+    // accessible mode: a leaf takes no more room than it has on the ring, so that its shape shows once the tree is zoomed in
+    const room = 2 * Math.PI * R / treeLeaves.length, ls = Paint.on ? Math.min(0.8, (room / 11) ** 2) : 0.8, lw = Paint.on ? Math.sqrt(ls) : rim(1.2);
+    branchMarks(tHeads, state.c, inFilter, n => pt(n.x, rad(n)), Math.max(4, 26 / room), narrow ? 5.5 : 7);
+    tLeaves.selectAll("path").data(treeLeaves, d => d.p.id).join("path").attr("fill-rule", "evenodd")
+      .attr("d", d => shapePath(d.p, ls)).attr("transform", d => `translate(${d.x},${d.y})`)
+      .attr("fill", d => colourOf(d.p)).attr("fill-opacity", d => faint(d.p) ? 0.1 : ST().markOpacity).attr("stroke", d => faint(d.p) ? colourOf(d.p) : edge(colourOf(d.p))).attr("stroke-width", d => faint(d.p) ? 1.2 : lw)
       .attr("opacity", d => inFilter(d.p) && emphasised(d.p) ? 1 : 0.15);
     const fs = fsz(narrow ? 8.5 : 10), lr = R + 10;
     const dens = ST().labels;
@@ -1295,11 +1289,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     let html = "";
     if (state.c) {
       const d = DIM[state.c];
-      html += `<span class="ttl">Colour: ${esc(d.label)}</span>`;
+      html += `<span class="ttl">${Paint.on && d.cat ? "Shape and colour" : "Colour"}: ${esc(d.label)}</span>`;
       if (d.cat) {
         d.cats.forEach((c, i) => {
           const n = visible().filter(p => val(p, d.key) === c[0]).length;
-          html += `<button type="button" data-cat="${esc(c[0])}" aria-pressed="${state.hl === c[0]}" class="${state.hl && state.hl !== c[0] ? "dim" : ""}">${symIcon(catShape(d, c[0], i), css(c[1]))}${esc(c[2] || c[0])} <span class="n">${n}</span></button>`;
+          html += `<button type="button" data-cat="${esc(c[0])}" aria-pressed="${state.hl === c[0]}" class="${state.hl && state.hl !== c[0] ? "dim" : ""}">${symIcon(catShape(d, c[0], i), css(c[1]), /^(P|Estimated)$/.test(c[0]))}${esc(c[2] || c[0])} <span class="n">${n}</span></button>`;
         });
       } else {
         const stops = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
@@ -1307,7 +1301,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       }
     }
     if (!state.c || !DIM[state.c].cat) {
-      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + LEVELS.map(lv => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(LEVEL_SHAPE[lv], "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
+      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + (sided() ? SIDES.map(([i, t]) => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(i, "var(--ink-3)")}${t}</span>`).join("") : "") + LEVELS.filter(lv => !sided() || lv === "P").map(lv => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(LEVEL_SHAPE[lv], "var(--ink-3)", lv === "P")}${LEVEL_SHORT[lv]}</span>`).join("");
     }
     el.innerHTML = html;
     el.querySelectorAll("button[data-cat]").forEach(b => b.onclick = () => { state.hl = state.hl === b.dataset.cat ? null : b.dataset.cat; refresh(false); });
@@ -1332,7 +1326,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const rows = (mode === "tree" ? [["Colour", state.c]] : [["X", state.x], ["Y", state.y], ["Z", state.z], ["Colour", state.c]]).filter(r => r[1]);
     el.innerHTML = rows.map(([ax, key]) => { const d = DIM[key]; return `<div><span class="axis">${ax}</span><b>${esc(d.long)} <span class="badge">${esc(d.basis)}</span></b>${esc(d.desc)}</div>`; }).join("");
     document.getElementById("howto").textContent = mode === "tree"
-      ? "Bonsai tree: each leaf is a university, and the distance along the branches between two universities tracks how different their whole profiles are. Branches take a colour when every university below them shares a category. Tick “Branch lengths” to draw Bonsai's real distances. Drag to pan, ⌘/Ctrl + scroll or the buttons to zoom; hover or tap a leaf for its profile."
+      ? "Bonsai tree: each leaf is a university, and the distance along the branches between two universities tracks how different their whole profiles are. Branches take a colour when every university below them shares a category. " + (Paint.on ? "A large branch of this kind also carries the shape of the category where it starts, and the shapes of the leaves show when you zoom in. " : "") + "Tick “Branch lengths” to draw Bonsai's real distances. Drag to pan, ⌘/Ctrl + scroll or the buttons to zoom; hover or tap a leaf for its profile."
       : mode === "3d"
       ? "3D view: drag to rotate, ⌘/Ctrl + scroll or the buttons to zoom, Spin to turn it slowly. Faint lines drop each university to the floor to show depth. Hover or tap a mark for its profile; click to pin."
       : mode === "1d" ? "1D view: each mark is a university, spread vertically so none overlap. Hover or tap for its full profile; click to pin. Set a Y axis for a scatter, then a Z axis for 3D."
@@ -1375,6 +1369,9 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
   document.getElementById("tbody").addEventListener("click", e => { const tr = e.target.closest("tr"); if (tr) pin(BY_ID.get(tr.dataset.id), true); });
 
+  // the number in a heatmap's cell: without the leading zero, in accessible mode always with its sign
+  const cellNo = (v, n = 1) => { const s = Math.abs(v).toFixed(n); return +s ? (v < 0 ? "−" : Paint.on ? "+" : "") + s.replace(/^0|\.0+$/g, "") : "0"; };
+
   // ------------------------------------------------------------------ PCA section
   function renderPCA() {
     const ex = PCA.explained, n = PCA.dims.length;
@@ -1396,20 +1393,18 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     // correlation heatmap
     const cv2 = d3.select("#corr"); cv2.selectAll("*").remove();
     const L = 128, Tp = 112, cell = (420 - L) / n;
-    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
-    const col = r => r < 0 ? d3.interpolateRgb(mid, lo)(-r) : d3.interpolateRgb(mid, hi)(r);
     PCA.dims.forEach((a, i) => {
       cv2.append("text").attr("x", L - 6).attr("y", Tp + i * cell + cell / 2 + 4).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
       cv2.append("text").attr("transform", `translate(${L + i * cell + cell / 2 + 3},${Tp - 6}) rotate(-50)`).attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
       PCA.dims.forEach((b, j) => {
         const r = PCA.corr[i][j];
         const g = cv2.append("g");
-        g.append("rect").attr("x", L + j * cell + 1).attr("y", Tp + i * cell + 1).attr("width", cell - 2).attr("height", cell - 2).attr("rx", 3).attr("fill", i === j ? "var(--line)" : col(r));
+        g.append("rect").attr("x", L + j * cell + 1).attr("y", Tp + i * cell + 1).attr("width", cell - 2).attr("height", cell - 2).attr("rx", 3).attr("fill", i === j ? "var(--line)" : Paint.div(r));
         g.append("title").text(`${PCA_LABEL[a]} × ${PCA_LABEL[b]}: r = ${r.toFixed(2)}`);
-        if (i !== j && Math.abs(r) >= 0.3) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", Math.abs(r) > 0.6 ? "#fff" : "var(--ink)").text(r.toFixed(1).replace("0.", ".").replace("-.", "−."));
+        if (i !== j && (Paint.on || Math.abs(r) >= 0.3)) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", Paint.on ? 8 : 9).attr("fill", Paint.ink(Paint.div(r))).text(cellNo(r));
       });
     });
-    ["Blue: move in opposite directions · red: move together", "Numbers are shown where |r| ≥ 0.3"].forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
+    ["Blue (−): move in opposite directions · yellow to red (+): move together", Paint.on ? "" : "Numbers are shown where |r| ≥ 0.3"].forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
     cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 38}`);
     // loadings table
     const order = PCA.dims.slice().sort((a, b) => PCA.loadings[0][b] - PCA.loadings[0][a]);
@@ -1431,7 +1426,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   // ------------------------------------------------------------------ UMAP + Bonsai results section
   function famColour(f) { const c = DIM.family.cats.find(c => c[0] === f); return c ? css(c[1]) : css("--single"); }
+  // a university in the small charts: a dot in the colour of its family, in accessible mode also with the family's shape
+  const famShape = f => Math.max(0, DIM.family.cats.findIndex(c => c[0] === f)), famShort = f => f.replace("Family ", "F").replace("Small branches", "Small");
+  const famMark = (g, f, x, y, r, w = 0) => g.append("path").attr("transform", `translate(${x},${y})`).attr("d", Paint.path(famShape(f), Paint.size(r))).attr("fill", famColour(f))
+    .attr("stroke", Paint.on ? "var(--ink)" : "var(--card)").attr("stroke-width", Paint.on ? 0.7 : w);
+  const famKey = () => famNames.map(f => `<span style="white-space:nowrap">${FK.icon(famShape(f), famColour(f))} ${esc(f)}</span>`).join(", ");
   function renderResults() {
+    const fk = document.getElementById("famKey"); fk.hidden = !Paint.on; fk.innerHTML = `Families: ${famKey()}.`;
     const ts = AN.tree_stats, ver = (AN.bonsai_version || "").match(/commit (\w{7})/);
     document.getElementById("treeStats").innerHTML = `The tree joins all ${ts.leaves} universities through ${ts.internal} inferred branch points; Bonsai${ver ? ` (commit ${ver[1]})` : ""} reached a log-likelihood of ${ts.loglik} in ${ts.seconds} seconds.`;
     // mini UMAP
@@ -1440,13 +1441,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const xs = d3.scaleLinear().domain(d3.extent(P, p => p.dims.umap1)).range([m, W2 - m - 70]);
     const ys = d3.scaleLinear().domain(d3.extent(P, p => p.dims.umap2)).range([H2 - m, m]);
     su.append("rect").attr("width", W2).attr("height", H2).attr("rx", 8).attr("fill", "var(--card)").attr("stroke", "var(--line)");
-    P.forEach(p => su.append("circle").attr("cx", xs(p.dims.umap1)).attr("cy", ys(p.dims.umap2)).attr("r", 3.6)
-      .attr("fill", famColour(p.dims.family)).attr("stroke", "var(--card)").attr("stroke-width", 1).append("title").text(`${p.name} · ${p.dims.family}`));
+    P.forEach(p => famMark(su, p.dims.family, xs(p.dims.umap1), ys(p.dims.umap2), Paint.on && P.length > 300 ? 2.6 : 3.6, 1).append("title").text(`${p.name} · ${p.dims.family}`));
     // label the most famous universities, skipping any label that would overlap one already placed
-    const placed = [];
+    const placed = !Paint.on ? [] : famNames.map(f => P.filter(p => p.dims.family === f)).filter(g => g.length).map(g => ({ x: d3.mean(g, p => xs(p.dims.umap1)) - 10, y: d3.mean(g, p => ys(p.dims.umap2)) - 18, w: 20, h: 12, f: true }));
     P.slice().sort((a, b) => b.dims.fame - a.dims.fame).slice(0, 30).forEach(p => {
-      if (placed.length >= 14) return;
-      const w = textW(p.short, "9.5px " + FK.chartFont()) + 2, x = xs(p.dims.umap1) + 5, y = ys(p.dims.umap2) - 7;
+      if (placed.filter(b => !b.f).length >= 14) return;
+      const w = textW(p.short, "9.5px " + FK.chartFont()) + 2, x = xs(p.dims.umap1) + Paint.size(5), y = ys(p.dims.umap2) - 7;
       for (const [bx, by] of [[x, y], [x - w - 10, y], [x - w / 2 - 5, y - 9], [x - w / 2 - 5, y + 13]]) {
         const box = { x: bx, y: by, w, h: 11 };
         if (bx < 4 || bx + w > W2 - 4 || by < 4 || by + 11 > H2 - 4) continue;
@@ -1460,20 +1460,23 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     famNames.forEach(f => {
       const g = P.filter(p => p.dims.family === f); if (!g.length) return;
       const cx = d3.mean(g, p => xs(p.dims.umap1)), cy = d3.mean(g, p => ys(p.dims.umap2));
-      su.append("text").attr("x", cx).attr("y", cy - 8).attr("text-anchor", "middle").attr("font-size", 10).attr("font-weight", 700).attr("fill", famColour(f))
-        .attr("paint-order", "stroke").attr("stroke", "var(--card)").attr("stroke-width", 3).text(f.replace("Family ", "F").replace("Small branches", "Small"));
+      su.append("text").attr("x", cx).attr("y", cy - 8).attr("text-anchor", "middle").attr("font-size", 10).attr("font-weight", 700).attr("fill", "var(--ink)")
+        .attr("paint-order", "stroke").attr("stroke", "var(--card)").attr("stroke-width", 3).text(famShort(f));
     });
     // mini tree (circular cladogram)
     const st = d3.select("#miniTree"); st.selectAll("*").remove();
     const c = 220, R = 196, pt = (a, r) => [c + r * Math.sin(a), c - r * Math.cos(a)];
     const col = n => { const u = n.under; if (!u.length) return css("--ink-3"); const f = u[0].dims.family; return u.every(p => p.dims.family === f) ? famColour(f) : css("--ink-3"); };
+    const room = 2 * Math.PI * R / HIER.leaves().length;
     st.append("rect").attr("width", 440).attr("height", 440).attr("rx", 8).attr("fill", "var(--card)").attr("stroke", "var(--line)");
     HIER.links().forEach(l => {
       const s2 = l.source, t = l.target, rs = s2.y * R, rt = t.y * R;
       const [x0, y0] = pt(s2.x, rs), [x1, y1] = pt(t.x, rs), [x2, y2] = pt(t.x, rt);
       st.append("path").attr("d", `M${x0},${y0}A${rs},${rs} 0 0 ${t.x > s2.x ? 1 : 0} ${x1},${y1}L${x2},${y2}`).attr("fill", "none").attr("stroke", col(t)).attr("stroke-width", 1.1);
     });
-    HIER.leaves().filter(l => l.p).forEach(l => { const [x, y] = pt(l.x, R); st.append("circle").attr("cx", x).attr("cy", y).attr("r", 1.6).attr("fill", famColour(l.p.dims.family)).append("title").text(l.p.name); });
+    HIER.leaves().filter(l => l.p).forEach(l => { const [x, y] = pt(l.x, R); (Paint.on && room > 6 ? famMark(st, l.p.dims.family, x, y, 1.6) : st.append("circle").attr("cx", x).attr("cy", y).attr("r", 1.6).attr("fill", famColour(l.p.dims.family))).append("title").text(l.p.name); });
+    branchMarks(st, "family", () => true, n => pt(n.x, n.y * R), Math.max(4, 16 / room), 6).forEach(b => st.append("text").attr("x", b.x + 9).attr("y", b.y + 4).attr("font-size", 11).attr("font-weight", 700).attr("fill", "var(--ink)")
+      .attr("paint-order", "stroke").attr("stroke", "var(--card)").attr("stroke-width", 3).text(famShort(b.cat)));
     // fidelity table
     const best = { rho: d3.max(AN.fidelity, f => f.rho), knn: d3.max(AN.fidelity, f => f.knn) };
     document.getElementById("fidelity").innerHTML = `<thead><tr><th>Picture</th><th>Distance correlation</th><th>Neighbours kept</th></tr></thead><tbody>` +
@@ -1486,16 +1489,16 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     // family profile heatmap
     const sh = d3.select("#famHeat"); sh.selectAll("*").remove();
     const feats = AN.features, rows = famNames, L = 118, T = 112, cw = (520 - L) / feats.length, ch = 22;
-    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
-    const colz = z => { const t = Math.max(-1, Math.min(1, z / 1.5)); return t < 0 ? d3.interpolateRgb(mid, lo)(-t) : d3.interpolateRgb(mid, hi)(t); };
     feats.forEach((f, j) => sh.append("text").attr("transform", `translate(${L + j * cw + cw / 2 + 3},${T - 6}) rotate(-55)`).attr("font-size", 9.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[f.key] || f.label));
     rows.forEach((fam, i) => {
       const fz = AN.families[fam];
-      sh.append("rect").attr("x", 0).attr("y", T + i * ch + 6).attr("width", 10).attr("height", 10).attr("rx", 2).attr("fill", famColour(fam));
+      if (Paint.on) famMark(sh, fam, 5, T + i * ch + 11, 3.4);
+      else sh.append("rect").attr("x", 0).attr("y", T + i * ch + 6).attr("width", 10).attr("height", 10).attr("rx", 2).attr("fill", famColour(fam));
       sh.append("text").attr("x", 14).attr("y", T + i * ch + 15).attr("font-size", 10.5).attr("fill", "var(--ink)").text(`${fam} (${fz.n})`);
       fz.profile.forEach((z, j) => {
         const g = sh.append("g");
-        g.append("rect").attr("x", L + j * cw + 0.5).attr("y", T + i * ch + 1).attr("width", cw - 1).attr("height", ch - 2).attr("rx", 2).attr("fill", colz(z));
+        g.append("rect").attr("x", L + j * cw + 0.5).attr("y", T + i * ch + 1).attr("width", cw - 1).attr("height", ch - 2).attr("rx", 2).attr("fill", Paint.div(z / 1.5));
+        if (Paint.on) g.append("text").attr("x", L + j * cw + cw / 2).attr("y", T + i * ch + ch / 2 + 3).attr("text-anchor", "middle").attr("font-size", 8.5).attr("fill", Paint.ink(Paint.div(z / 1.5))).text(cellNo(z));
         g.append("title").text(`${fam} · ${feats[j].label}: z = ${z > 0 ? "+" : ""}${z.toFixed(2)}`);
       });
     });
@@ -1504,7 +1507,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const NAME = id => (BY_ID.get(id) || {}).short || id;
     document.getElementById("famcards").innerHTML = famNames.map(f => {
       const fz = AN.families[f];
-      return `<div class="famcard"><h3><i style="background:${famColour(f)}"></i>${esc(f)} <span style="color:var(--ink-3);font-weight:400">· ${fz.n}</span></h3>
+      return `<div class="famcard"><h3>${Paint.on ? FK.icon(famShape(f), famColour(f)) : `<i style="background:${famColour(f)}"></i>`}${esc(f)} <span style="color:var(--ink-3);font-weight:400">· ${fz.n}</span></h3>
         <div>${esc(fz.desc[0].toUpperCase() + fz.desc.slice(1))}.</div>
         <div class="stat"><span>AI exposure <b>${fz.ai.toFixed(3)}</b></span><span>Mostly <b>${fz.regions.map(([c, n]) => `${esc(D.meta.regions[c] || c)} ${n}`).join(", ")}</b></span></div>
         <div class="members">${fz.members.slice(0, 10).map(id => esc(NAME(id))).join(", ")}${fz.n > 10 ? "…" : ""}</div>
@@ -1526,8 +1529,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const f2 = v => (v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
     const NAME = id => (BY_ID.get(id) || {}).short || id;
     const isUK = rankScope === "rank_me", scopeName = isUK ? "world rankings" : "Leiden Ranking";
-    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
-    const colr = r => r == null ? css("--grid") : r < 0 ? d3.interpolateRgb(mid, lo)(Math.min(1, -r / 0.9)) : d3.interpolateRgb(mid, hi)(Math.min(1, r / 0.9));
+    const colr = r => r == null ? "var(--grid)" : Paint.div(r / 0.9);
     const mlabel = k2 => /^pc\d/.test(k2) ? "PCA " + k2.slice(2) : (PCA_LABEL[k2] || k2);
     const aiUp = C.rank_me.ai > 0;
     document.getElementById("rankIntro").innerHTML = `Three well-known rankings sit beside the analysis here, but are never fed into it: the THE World University Rankings 2027 and ARWU 2025, combined into one world position among the universities here, and the CWTS Leiden Ranking Open Edition 2026, which counts highly cited papers. Together they place ${RL.rank_me.n} of the ${P.length} universities in the world rankings and ${RL.rank_leiden.n} in Leiden (all of them, by construction). <b>PCA 1 tracks the rankings</b>: ρ ${f2(C.rank_me.pc1)} with the world position and ${f2(C.rank_leiden.pc1)} with Leiden. ${(() => { const a = C.rank_me.ai, b = C.rank_leiden.ai, w = r => Math.abs(r) < 0.1 ? "no clear link with AI exposure" : `${r > 0 ? "more" : "less"} AI exposure among higher-placed universities`;
@@ -1555,8 +1557,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     sc.append("text").attr("x", m.l + 6).attr("y", H2 - m.b - 8).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text("Placed lower than predicted");
     sc.append("text").attr("x", (m.l + W2 - m.r) / 2).attr("y", H2 - 8).attr("text-anchor", "middle").attr("font-size", 11).attr("fill", "var(--ink-2)").text("Position predicted from the 10 measures →");
     sc.append("text").attr("transform", `translate(12,${(m.t + H2 - m.b) / 2}) rotate(-90)`).attr("text-anchor", "middle").attr("font-size", 11).attr("fill", "var(--ink-2)").text(`Actual position in the ${scopeName}`);
-    pts.forEach(d => sc.append("circle").attr("cx", xs(d.e)).attr("cy", ys(d.a)).attr("r", 3.4).attr("fill", famColour(d.p.dims.family)).attr("stroke", "var(--card)").attr("stroke-width", 0.8)
-      .append("title").text(`${d.p.name}: #${d.a}, predicted #${Math.round(d.e)}`));
+    pts.forEach(d => famMark(sc, d.p.dims.family, xs(d.e), ys(d.a), 3.4, 0.8).append("title").text(`${d.p.name}: #${d.a}, predicted #${Math.round(d.e)}`));
     const lab = new Set([...R.over[rankScope].slice(0, 5), ...R.under[rankScope].slice(0, 5)].map(o => o.id));
     const placed = [];
     pts.filter(d => lab.has(d.p.id) || d.a <= 3).forEach(d => {
@@ -1571,7 +1572,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       }
     });
     const mm = M[rankScope];
-    document.getElementById("rankScatterNote").innerHTML = `Each dot is a university, coloured by Bonsai family. Its predicted position comes from a ridge regression on the 10 standardised measures, made by a model that never saw that university (20-fold cross-validation). R² ${mm.r2.toFixed(2)}, Spearman ρ ${mm.rho.toFixed(2)}, typical miss ${Math.round(mm.mae)} places, over ${mm.n} universities.`;
+    document.getElementById("rankScatterNote").innerHTML = `Each ${Paint.on ? `mark is a university, with the shape and colour of its Bonsai family (${famKey()})` : "dot is a university, coloured by Bonsai family"}. Its predicted position comes from a ridge regression on the 10 standardised measures, made by a model that never saw that university (20-fold cross-validation). R² ${mm.r2.toFixed(2)}, Spearman ρ ${mm.rho.toFixed(2)}, typical miss ${Math.round(mm.mae)} places, over ${mm.n} universities.`;
 
     // what the tables reward
     const cf = Object.entries(mm.coef).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
@@ -1585,7 +1586,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     cf.forEach(([k2, v], i) => {
       const y = top + i * rh;
       cs.append("text").attr("x", Lc - 8).attr("y", y + 12.5).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink)").text(AN.features.find(f => f.key === k2).label.replace(/ \(.*\)$/, ""));
-      cs.append("rect").attr("x", Math.min(xc(0), xc(v))).attr("y", y + 3).attr("width", Math.abs(xc(v) - xc(0))).attr("height", rh - 6).attr("rx", 2).attr("fill", v > 0 ? hi : lo)
+      cs.append("rect").attr("x", Math.min(xc(0), xc(v))).attr("y", y + 3).attr("width", Math.abs(xc(v) - xc(0))).attr("height", rh - 6).attr("rx", 2).attr("fill", v > 0 ? "var(--div-hi)" : "var(--div-lo)")
         .append("title").text(`${k2}: ${v > 0 ? "+" : "−"}${Math.abs(v).toFixed(1)} places per standard deviation`);
       cs.append("text").attr("x", v > 0 ? xc(v) + 4 : xc(v) - 4).attr("y", y + 12.5).attr("text-anchor", v > 0 ? "start" : "end").attr("font-size", 9.5).attr("fill", "var(--ink-2)").text((v > 0 ? "+" : "−") + Math.abs(v).toFixed(1));
     });
@@ -1614,7 +1615,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const rs = mem.map(d => d.r).sort((a, b) => a - b), q1 = d3.quantile(rs, 0.25), q3 = d3.quantile(rs, 0.75), med = d3.median(rs);
       fs.append("text").attr("x", 0).attr("y", y + 4).attr("font-size", 10.5).attr("fill", "var(--ink)").text(`${f} (${mem.length})`);
       fs.append("rect").attr("x", xf(q1)).attr("y", y - 7).attr("width", Math.max(1, xf(q3) - xf(q1))).attr("height", 14).attr("rx", 3).attr("fill", famColour(f)).attr("opacity", 0.18);
-      mem.forEach((d, j) => fs.append("circle").attr("cx", xf(d.r)).attr("cy", y + ((j % 3) - 1) * 3.5).attr("r", 2.8).attr("fill", famColour(f)).append("title").text(`${d.p.name}: #${Math.round(d.r)}`));
+      mem.forEach((d, j) => famMark(fs, f, xf(d.r), y + ((j % 3) - 1) * Paint.size(3.5), 2.8).append("title").text(`${d.p.name}: #${Math.round(d.r)}`));
       fs.append("line").attr("x1", xf(med)).attr("x2", xf(med)).attr("y1", y - 10).attr("y2", y + 10).attr("stroke", "var(--ink)").attr("stroke-width", 2);
     });
 
@@ -1636,7 +1637,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       hs.append("text").attr("x", Lh - 6).attr("y", yOf(i) + 14).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink)").attr("font-weight", r.key === "rank_me" || r.key === "rank_leiden" ? 700 : 400).text(`${r.short} (${r.n})`);
       ms.forEach((k2, j) => { const v = C[r.key][k2]; const g = hs.append("g");
         g.append("rect").attr("x", Lh + j * cwh + 0.5).attr("y", yOf(i) + 1).attr("width", cwh - 1).attr("height", chh - 2).attr("rx", 2).attr("fill", colr(v));
-        if (v != null && Math.abs(v) >= 0.6) g.append("text").attr("x", Lh + j * cwh + cwh / 2).attr("y", yOf(i) + 13.5).attr("text-anchor", "middle").attr("font-size", 7.5).attr("fill", Math.abs(v) > 0.75 ? "#fff" : "var(--ink)").text(Math.round(Math.abs(v) * 100) / 100 === 1 ? "1" : (v < 0 ? "−" : "") + Math.abs(v).toFixed(2).slice(1));
+        if (v != null && (Paint.on || Math.abs(v) >= 0.6)) g.append("text").attr("x", Lh + j * cwh + cwh / 2).attr("y", yOf(i) + 13.5).attr("text-anchor", "middle").attr("font-size", 7.5).attr("fill", Paint.ink(colr(v))).text(cellNo(v, 2));
         g.append("title").text(`${r.label} × ${mlabel(k2)}: ρ = ${v == null ? "n/a" : f2(v)}`); });
     });
     hs.attr("viewBox", `0 0 600 ${yOf(rowsH.length - 1) + chh + 6}`);
@@ -1649,7 +1650,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       as.append("text").attr("x", La - 6).attr("y", Ta + i * ca + ca / 2 + 4).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink)").text(r.short);
       rowsH.forEach((c, j) => { const v = R.agree[r.key][c.key];
         as.append("rect").attr("x", La + j * ca + 0.5).attr("y", Ta + i * ca + 0.5).attr("width", ca - 1).attr("height", ca - 1).attr("rx", 2).attr("fill", colr(v));
-        as.append("text").attr("x", La + j * ca + ca / 2).attr("y", Ta + i * ca + ca / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", v != null && v > 0.75 ? "#fff" : "var(--ink)").text(v == null ? "" : i === j ? "" : f2(v)); });
+        as.append("text").attr("x", La + j * ca + ca / 2).attr("y", Ta + i * ca + ca / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", Paint.ink(colr(v))).text(v == null ? "" : i === j ? "" : f2(v)); });
     });
     as.attr("viewBox", `0 0 420 ${Ta + rowsH.length * ca + 4}`);
   }
@@ -1671,7 +1672,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (ok(q.get("x"))) state.x = q.get("x");
     if (q.has("x")) { state.y = ok(q.get("y")) ? q.get("y") : null; state.z = ok(q.get("z")) ? q.get("z") : null; }
     if (q.get("c") === "none") state.c = null; else if (ok(q.get("c"))) state.c = q.get("c");
-    if (PALETTES[q.get("pal")]) state.pal = q.get("pal");
+    const pal = OLD_PAL[q.get("pal")] || q.get("pal"); if (PALETTES[pal]) state.pal = pal;
     state.view = q.get("view") === "tree" ? "tree" : "map";
     normalise();
     return q.get("p") ? BY_ID.get(q.get("p")) : null;
@@ -1699,25 +1700,32 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     W = stage.clientWidth; H = stage.clientHeight; markScale = W < 640 ? 0.62 : 1;
     refresh(true);
   }
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { refresh(false); renderPCA(); renderResults(); });
+  // the colours or the mode have changed: draw everything again, the main chart where it is
+  const redraw = () => {
+    cssCache = {}; chipsEl.querySelectorAll(".chip").forEach(b => { b.querySelector("svg").outerHTML = levelIcon(b.dataset.k); });
+    gFocus.selectAll("*").remove(); if (mode === "1d" || mode === "2d") swarm();
+    refresh(false); renderPCA(); renderResults(); renderRankings();
+  };
+  Paint.redraw(redraw);
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", redraw);
   let rT = 0;
   new ResizeObserver(() => { clearTimeout(rT); rT = setTimeout(resize, 80); }).observe(stage);
   // ------------------------------------------------------------------ newspaper furniture, style panel, export
   FK.configure({ brand: "THE QUADRANGLE COURIER", source: "Data: YÖK higher-education statistics 2023–2024 (Turkey); field mix elsewhere estimated from CWTS Leiden Ranking 2026 research output; Microsoft Research, Working with AI (v1.1); Wikidata. Tree: Bonsai (de Groot et al., van Nimwegen lab). After the chart “Is your university going cold?” by @lesliedqbb. sthsci.github.io/cooked-whatif/middle-east" });
-  const SHAPE_NAMES = ["circle", "square", "triangle", "diamond", "cross"];
+  const famLegend = () => [{ title: "Bonsai family", items: famNames.map(f => ({ shape: Paint.on ? famShape(f) : 0, color: famColour(f), label: f })) }];
   function exportLegend() {
     const groups = [];
     if (state.c) {
       const d = DIM[state.c];
       if (d.cat) {
         groups.push({ title: d.label, items: d.cats.map((c, i) => ({ c, i })).filter(({ c }) => visible().some(p => val(p, d.key) === c[0]))
-          .map(({ c, i }) => ({ shape: SHAPE_NAMES[catShape(d, c[0], i)] || "circle", color: FK.mono() ? css("--ink") : css(c[1]), label: c[2] || c[0] })) });
+          .map(({ c, i }) => ({ shape: catShape(d, c[0], i), hollow: /^(P|Estimated)$/.test(c[0]), color: FK.mono() ? css("--ink") : css(c[1]), label: c[2] || c[0] })) });
       } else {
         const ramp = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
         groups.push({ title: d.label, ramp, min: d.tick(SORTED[d.key][0]), max: d.tick(SORTED[d.key][SORTED[d.key].length - 1]) });
       }
     }
-    if (!state.c || !DIM[state.c].cat) groups.push({ title: "Shape", items: LEVELS.filter(l => state.levels.has(l)).map(l => ({ shape: SHAPE_NAMES[LEVEL_SHAPE[l]] || "circle", color: css("--ink-3"), label: LEVEL_NAME[l] + (l === "P" ? " (hollow)" : "") })) });
+    if (!state.c || !DIM[state.c].cat || (Paint.on && state.c !== "level")) groups.push({ title: "Shape", items: sided() ? SIDES.map(([shape, label]) => ({ shape, color: css("--ink-3"), label })).concat({ shape: 0, hollow: true, color: css("--ink-3"), label: LEVEL_NAME.P }) : LEVELS.filter(l => state.levels.has(l)).map(l => ({ shape: LEVEL_SHAPE[l], hollow: l === "P", color: css("--ink-3"), label: LEVEL_NAME[l] + (l === "P" ? " (hollow)" : "") })) });
     return groups;
   }
   const autoTitle = () => {
@@ -1732,14 +1740,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     figures: [
       { label: "Main chart or tree (Fig. 1)", get: () => ({ chart: mode === "3d" ? { svg: svg3d() } : mode === "tree" ? treeSvg.node() : svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: mode === "tree" ? "me-universities-bonsai-tree" : `me-universities-${state.x}-${state.y || "1d"}${state.z ? "-" + state.z : ""}`, kicker: "Fig. 1" }) },
       { label: "PCA: variance explained", get: () => Object.assign({ chart: document.getElementById("scree"), legend: [], title: "How much each principal component explains", subtitle: `PCA of ${PCA.n} universities in the Middle East on ${PCA.dims.length} standardised measures.`, name: "me-universities-pca-scree", kicker: "PCA" }, vb(document.getElementById("scree"))) },
-      { label: "UMAP map by Bonsai family", get: () => Object.assign({ chart: document.getElementById("miniUmap"), legend: [{ title: "Bonsai family", items: famNames.map(f => ({ shape: "circle", color: famColour(f), label: f })) }], title: "universities in the Middle East on a UMAP map, coloured by Bonsai family", subtitle: "Universities close together have similar profiles across 10 measures.", name: "me-universities-umap-families", kicker: "UMAP" }, vb(document.getElementById("miniUmap"))) },
-      { label: "Bonsai family profiles (heatmap)", get: () => Object.assign({ chart: document.getElementById("famHeat"), legend: [], title: "What makes each Bonsai family different", subtitle: "Average standardised score on each measure: red above the average university, blue below.", name: "me-universities-family-profiles", kicker: "Bonsai" }, vb(document.getElementById("famHeat"))) },
-      { label: "Rankings: predicted vs actual position", get: () => Object.assign({ chart: document.getElementById("rankScatter"), legend: [{ title: "Bonsai family", items: famNames.map(f => ({ shape: "circle", color: famColour(f), label: f })) }], title: `Where the measures put each university, and where the ${rankScope === "rank_me" ? "world rankings" : "Leiden Ranking"} do`, subtitle: "Predicted position from a ridge regression on 10 standardised measures (20-fold cross-validation) against the actual position.", name: `me-universities-${rankScope}-predicted`, kicker: "Rankings" }, vb(document.getElementById("rankScatter"))) },
+      { label: "UMAP map by Bonsai family", get: () => Object.assign({ chart: document.getElementById("miniUmap"), legend: famLegend(), title: "universities in the Middle East on a UMAP map, coloured by Bonsai family", subtitle: "Universities close together have similar profiles across 10 measures.", name: "me-universities-umap-families", kicker: "UMAP" }, vb(document.getElementById("miniUmap"))) },
+      { label: "Bonsai family profiles (heatmap)", get: () => Object.assign({ chart: document.getElementById("famHeat"), legend: [], title: "What makes each Bonsai family different", subtitle: "Average standardised score on each measure: yellow to red (+) above the average university, blue (−) below.", name: "me-universities-family-profiles", kicker: "Bonsai" }, vb(document.getElementById("famHeat"))) },
+      { label: "Rankings: predicted vs actual position", get: () => Object.assign({ chart: document.getElementById("rankScatter"), legend: famLegend(), title: `Where the measures put each university, and where the ${rankScope === "rank_me" ? "world rankings" : "Leiden Ranking"} do`, subtitle: "Predicted position from a ridge regression on 10 standardised measures (20-fold cross-validation) against the actual position.", name: `me-universities-${rankScope}-predicted`, kicker: "Rankings" }, vb(document.getElementById("rankScatter"))) },
       { label: "Rankings: what they reward", get: () => Object.assign({ chart: document.getElementById("rankCoef"), legend: [], title: `What the ${rankScope === "rank_me" ? "world rankings" : "Leiden Ranking"} reward`, subtitle: "Places gained per standard deviation of each measure, all else equal (ridge regression).", name: `me-universities-${rankScope}-weights`, kicker: "Rankings" }, vb(document.getElementById("rankCoef"))) },
-      { label: "Rankings: position by Bonsai family", get: () => Object.assign({ chart: document.getElementById("rankFam"), legend: [], title: `${rankScope === "rank_me" ? "World-ranking" : "Leiden"} position by Bonsai family`, subtitle: "Dots are universities; bars span the middle half of each family; ticks mark the median.", name: `me-universities-${rankScope}-families`, kicker: "Rankings" }, vb(document.getElementById("rankFam"))) },
-      { label: "Rankings × measures (heatmap)", get: () => Object.assign({ chart: document.getElementById("rankHeat"), legend: [], title: "How each ranking lines up with the measures", subtitle: "Spearman ρ between position and each measure. Red: higher-placed universities score higher.", name: "me-universities-rankings-heatmap", kicker: "Rankings" }, vb(document.getElementById("rankHeat"))) },
+      { label: "Rankings: position by Bonsai family", get: () => Object.assign({ chart: document.getElementById("rankFam"), legend: [], title: `${rankScope === "rank_me" ? "World-ranking" : "Leiden"} position by Bonsai family`, subtitle: "Marks are universities; bars span the middle half of each family; ticks mark the median.", name: `me-universities-${rankScope}-families`, kicker: "Rankings" }, vb(document.getElementById("rankFam"))) },
+      { label: "Rankings × measures (heatmap)", get: () => Object.assign({ chart: document.getElementById("rankHeat"), legend: [], title: "How each ranking lines up with the measures", subtitle: "Spearman ρ between position and each measure. Yellow to red (+): higher-placed universities score higher. Blue (−): lower.", name: "me-universities-rankings-heatmap", kicker: "Rankings" }, vb(document.getElementById("rankHeat"))) },
       { label: "Rankings: agreement", get: () => Object.assign({ chart: document.getElementById("rankAgree"), legend: [], title: "Do the rankings agree?", subtitle: "Spearman ρ between the positions two rankings give the universities they both place.", name: "me-universities-rankings-agreement", kicker: "Rankings" }, vb(document.getElementById("rankAgree"))) },
-      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the measures move together", subtitle: "Pearson correlation across all universities. Blue: opposite directions; red: together.", name: "me-universities-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
+      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the measures move together", subtitle: "Pearson correlation across all universities. Blue (−): opposite directions; yellow to red (+): together.", name: "me-universities-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
     ],
   });
   window.__refreshFig = panel.refreshPlaceholders;

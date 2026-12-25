@@ -5,7 +5,8 @@ Lab.models["mathematical-biology"] = (box, L) => {
   let u = new Float32Array(n), v = new Float32Array(n), a = new Float32Array(n), b = new Float32Array(n), F = .0367, k = .0649, dead = 0, brush = false, last = null;
   const stage = L.add(box, "div", "stage"), side = L.add(box, "div", "side");
   const small = document.createElement("canvas"); small.width = W; small.height = H; const sg = small.getContext("2d"), img = sg.createImageData(W, H);
-  let ramp; const tint = () => { const p = L.rgb(L.css("--card")), q = L.rgb(L.css("--navy")), r = L.rgb(L.css("--gold")); ramp = Array.from({ length: 256 }, (_, i) => { const t = i / 255, s = t < .62 ? t / .62 : (t - .62) / .38, [x, y] = t < .62 ? [p, q] : [q, r]; return x.map((c, j) => c + (y[j] - c) * s); }); };
+  // the more of the second chemical, the darker (on a dark page: the lighter). The whole scale, so that an empty dish is quiet
+  let ramp; const tint = () => { const night = Paint.dark(); ramp = Array.from({ length: 256 }, (_, i) => Paint.mix("iridescent", night ? 1 - i / 255 : i / 255).match(/\d+/g).map(Number)); };
   tint(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", tint);
   const drop = (x, y, r = 4) => { for (let i = -r; i <= r; i++) for (let j = -r; j <= r; j++) if (i * i + j * j <= r * r) { const c = ((y + i + H) % H) * W + (x + j + W) % W; u[c] = .5; v[c] = .5; } };
   const seed = () => { u.fill(1); v.fill(0); for (let i = 0; i < 12; i++) drop(12 + Math.random() * (W - 24) | 0, 12 + Math.random() * (H - 24) | 0); dead = 0; };
@@ -38,7 +39,7 @@ Lab.models["mathematical-biology"] = (box, L) => {
   let XY; const M = L.canvas(plane, w => Math.min(230, w * .62), "The two settings: how fast the second chemical is removed, and how fast the first is fed. Patterns live near one curve. Use the arrow keys to move the point.", (g, w, h) => {
     XY = L.axes(g, [38, 20, w - 8, h - 38], { x: K, y: FF, xt: [.05, .06, .07].map(t => [t, t.toFixed(2)]), yt: [.02, .04, .06].map(t => [t, t.toFixed(2)]), xl: "removed faster →", yl: "fed faster ↑" });
     const edge = []; for (let f = FF[0]; f <= FF[1]; f += .0005) { const q = Math.sqrt(f) / 2 - f; if (q >= K[0] && q <= K[1]) edge.push([XY.X(q), XY.Y(f)]); } L.line(g, edge, L.css("--ink-3"), 1.5, [4, 4]);
-    SET.forEach(s => L.dot(g, XY.X(s[3]), XY.Y(s[2]), 3.5, L.css("--link"))); L.dot(g, XY.X(k), XY.Y(F), 7, L.css("--gold"), L.css("--card"));
+    SET.forEach(s => L.dot(g, XY.X(s[3]), XY.Y(s[2]), 3.5, L.css("--link"))); Paint.dot(g, 3, XY.X(k), XY.Y(F), 7, L.css("--gold"), { w: 2 });
   });
   let drag = false; const move = e => { const r = M.c.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; k = L.clamp(K[0] + (x - XY.X(K[0])) / (XY.X(K[1]) - XY.X(K[0])) * (K[1] - K[0]), ...K); F = L.clamp(FF[0] + (y - XY.Y(FF[0])) / (XY.Y(FF[1]) - XY.Y(FF[0])) * (FF[1] - FF[0]), ...FF); own(); };
   const own = () => { pick = ""; sets.set(""); M.draw(); S.draw(); };

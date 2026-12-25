@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Visitors: how many people open these pages</title>
 <meta name="description" content="Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.">
-<script src="../assets/nav.js?v=8effd68b"></script>
-<link rel="stylesheet" href="../students/students.css?v=cb085a48">
+<script src="../assets/nav.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../students/students.css?v=f3728fa1">
 <style>
 .nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 22px 0 0; }
 .nums div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
@@ -15,7 +15,7 @@
 @media (max-width: 760px) { .nums { grid-template-columns: 1fr 1fr; } }
 .days { position: relative; }
 .days svg { display: block; width: 100%; height: 240px; overflow: visible; }
-.days rect.hit { fill: transparent; } .days rect.hit:hover + rect, .days g:focus-visible rect.b { filter: brightness(1.15); }
+.days rect.hit { fill: transparent; } .days g:is(:hover, :focus-visible) .b { filter: brightness(1.15); } .days g:focus-visible .b, html[data-access="on"] .days g:hover .b { stroke: var(--ink); stroke-width: 2.5px; }
 .days g:focus { outline: none; }
 table.v { width: 100%; border-collapse: collapse; font-size: 14px; }
 table.v th { text-align: left; font-size: 12.5px; font-weight: 600; color: var(--ink-2); padding: 4px 8px 8px 0; border-bottom: 1px solid var(--line); }
@@ -47,11 +47,12 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Visitors: how many people open these pages">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Visitors: how many people open these pages","description":"Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.","url":"https://sthsci.github.io/cooked-whatif/visitors/","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":[],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Visitors: how many people open these pages","description":"Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.","url":"https://sthsci.github.io/cooked-whatif/visitors/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":[],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -111,11 +112,11 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
     const step = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find(s => top / s <= 4) || 10000, max = Math.ceil(top / step) * step;
     const slot = (W - L) / Math.max(n, 14), w = Math.min(34, slot - 2), x = i => L + slot * i + (slot - w) / 2, y = v => Tp + (H - B - Tp) * (1 - v / max);
     let s = ""; for (let v = 0; v <= max; v += step) s += `<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(${v ? "--grid" : "--line"})"/><text class="ax" x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
-    const peak = dates.reduce((a, d) => (got[d] || 0) > (got[a] || 0) ? d : a, dates[0]), every = Math.ceil(64 / slot);
+    const peak = dates.reduce((a, d) => (got[d] || 0) > (got[a] || 0) ? d : a, dates[0]), every = Math.ceil(64 / slot), room = Paint.on && slot > 8 + 7 * nf(top).length;  // accessible mode writes every number, if it fits
     dates.forEach((d, i) => {
       const v = got[d], h = v ? Math.max(2, H - B - y(v)) : 0, r = Math.min(4, h, w / 2), yy = H - B - h;
       s += `<g tabindex="0" role="img" aria-label="${label(d)}: ${v === undefined ? "loading" : v === null ? "no answer" : `${v} ${v === 1 ? "visit" : "visits"}`}" data-d="${d}"><rect class="hit" x="${L + slot * i}" y="${Tp}" width="${slot}" height="${H - B - Tp}"/>${h ? `<path class="b" d="M${x(i)} ${H - B}V${yy + r}q0 ${-r} ${r} ${-r}h${w - 2 * r}q${r} 0 ${r} ${r}V${H - B}Z" fill="var(--link)"/>` : ""}` +
-        (v && (d === peak || i === n - 1) ? `<text x="${x(i) + w / 2}" y="${yy - 6}" text-anchor="middle" style="font-weight:650;fill:var(--ink)">${nf(v)}</text>` : "") +
+        (v && (d === peak || i === n - 1 || room) ? `<text x="${x(i) + w / 2}" y="${yy - 6}" text-anchor="middle" style="font-weight:650;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3px">${nf(v)}</text>` : "") +
         ((n - 1 - i) % every === 0 ? `<text class="ax" x="${x(i) + w / 2}" y="${H - 6}" text-anchor="middle">${i === n - 1 ? "today" : label(d)}</text>` : "") + `</g>`;
     });
     box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Bar chart of visits per day">${s}</svg><div class="tip" hidden></div>`;
@@ -158,6 +159,7 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
     let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; chart(); } });
   }
   if (document.querySelector(".site-head")) start(); else document.addEventListener("sitenav", start);
+  Paint.redraw(() => { if (dates.length) chart(); });
 })();
 </script>
 </body>

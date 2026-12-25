@@ -8,50 +8,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
-<script src="../assets/figure.js?v=5c9ed705"></script>
-<script src="../assets/nav.js?v=8effd68b"></script>
+<script src="../assets/figure.js?v=86c174cb"></script>
+<script src="../assets/nav.js?v=d105c2ca"></script>
 <style>
 :root {
   color-scheme: light;
-  --bg: #fcfcfb; --surface: #fcfcfb; --ink: #111110; --ink-2: #52514e; --ink-3: #8a8882;
-  --line: #c9c7c1; --grid: rgba(17, 17, 16, .07); --grid-2: rgba(17, 17, 16, .13);
-  --chip: #f0efec; --chip-on: #ffffff; --card: #ffffff;
-  --shadow: 0 10px 34px rgba(0, 0, 0, .13), 0 1px 3px rgba(0, 0, 0, .08);
-  --accent: #2a78d6; --edge: #8a8882;
-  /* level (4 slots validated all-pairs in both modes; shapes as second cue) */
-  --ug: #2a78d6; --pgt: #eb6834; --pgr: #1baf7a; --mres: #b8327a;
-  /* field (4 hues validated all-pairs + neutral "other"; shapes as second cue) */
-  --f-eng: #2a78d6; --f-sci: #1baf7a; --f-med: #e87ba4; --f-bus: #eda100; --f-com: #6b6a64;
-  --single: #2a78d6;
-  --div-lo: #2a78d6; --div-mid: #b9b8b2; --div-hi: #d03b3b;
   --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root:where(:not([data-theme="light"])) {
-    color-scheme: dark;
-    --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-    --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
-    --chip: #24241f; --chip-on: #33332e; --card: #22221f;
-    --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-    --accent: #3987e5; --edge: #8f8e86;
-    --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
-    --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
-    --single: #3987e5;
-    --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
-  }
+  :root:where(:not([data-theme="light"])) { color-scheme: dark; }
 }
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #161615; --surface: #161615; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #8f8e86;
-  --line: #4a4a46; --grid: rgba(240, 239, 236, .07); --grid-2: rgba(240, 239, 236, .14);
-  --chip: #24241f; --chip-on: #33332e; --card: #22221f;
-  --shadow: 0 10px 34px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .4);
-  --accent: #3987e5; --edge: #8f8e86;
-  --ug: #3987e5; --pgt: #d95926; --pgr: #199e70; --mres: #b8327a;
-  --f-eng: #3987e5; --f-sci: #199e70; --f-med: #e87ba4; --f-bus: #c98500; --f-com: #8f8e86;
-  --single: #3987e5;
-  --div-lo: #3987e5; --div-mid: #6b6a64; --div-hi: #e66767;
-}
+:root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font); }
@@ -85,6 +52,9 @@ select, input[type="search"] { font: 14px var(--font); color: var(--ink); backgr
 .chip[aria-pressed="true"] { background: var(--chip-on); color: var(--ink); border-color: var(--line); }
 .chip[aria-pressed="false"] svg { opacity: .35; }
 .chip .n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+/* accessible mode: icons are larger and outlined like the marks, and a level that is switched off is struck through */
+html[data-access="on"] .mk { width: 16px; height: 16px; stroke: var(--ink); stroke-width: .9; }
+html[data-access="on"] .chip[aria-pressed="false"] { text-decoration: line-through; }
 .filters select { width: auto; }
 .filters input[type="search"] { width: 240px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -111,6 +81,7 @@ select, input[type="search"] { font: 14px var(--font); color: var(--ink); backgr
 .legend button.dim { opacity: .4; }
 .legend .ramp { width: 160px; height: 10px; border-radius: 3px; }
 .legend .n { color: var(--ink-3); }
+.legend .pair { display: inline-flex; gap: 5px; align-items: center; }
 .stats { font-size: 12.5px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .stats b { color: var(--ink); }
 .howto { font-size: 12.5px; color: var(--ink-3); padding: 6px 0 0; margin: 0; }
@@ -211,11 +182,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Imperial Programme Explorer">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/24">
+<meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<link rel="stylesheet" href="../assets/brand.css?v=8effd68b">
-<script src="../assets/motion.js?v=8effd68b" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Imperial Programme Explorer","description":"Explore every Imperial College London programme across 15 dimensions plus a PCA: AI exposure, pay, job-market size, career breadth, off-curriculum careers, applied vs basic, maths intensity and more. Plot any one, two or three at once and colour by another. An extension of a recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude.","url":"https://sthsci.github.io/cooked-whatif/imperial/explore.html","version":"2026.12","dateModified":"2026-12-24","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://www.ons.gov.uk","https://explore-education-statistics.service.gov.uk"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/imperial","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=d105c2ca"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d105c2ca">
+<script src="../assets/motion.js?v=d105c2ca" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Imperial Programme Explorer","description":"Explore every Imperial College London programme across 15 dimensions plus a PCA: AI exposure, pay, job-market size, career breadth, off-curriculum careers, applied vs basic, maths intensity and more. Plot any one, two or three at once and colour by another. An extension of a recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude.","url":"https://sthsci.github.io/cooked-whatif/imperial/explore.html","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://www.ons.gov.uk","https://explore-education-statistics.service.gov.uk"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/imperial","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -411,19 +383,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ------------------------------------------------------------------ colour
   let cssCache = {};
   const css = name => cssCache[name] || (cssCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim());
-  // on dark surfaces the darkest end of each ramp is lifted so no mark disappears into the background
-  const dark = () => FK.dark();
-  const span = (lo, hi, dlo, dhi) => t => dark() ? dlo + t * (dhi - dlo) : lo + t * (hi - lo);
+  // Paul Tol's scales, drawn by assets/paint.js: more is darker on a light page and lighter on a dark one
   const PALETTES = {
-    viridis: { name: "Viridis", f: t => d3.interpolateViridis(span(0.04, 0.9, 0.2, 1)(t)) },
-    cividis: { name: "Cividis (colour-blind safe)", f: t => d3.interpolateCividis(span(0.05, 0.95, 0.22, 1)(t)) },
-    plasma: { name: "Plasma", f: t => d3.interpolatePlasma(span(0.05, 0.9, 0.22, 0.98)(t)) },
-    reds: { name: "Reds", f: t => d3.interpolateReds(span(0.28, 0.98, 0.25, 0.8)(t)) },
-    diverging: { name: "Blue–grey–red (around the median)", div: true },
+    iridescent: { name: "Iridescent" },
+    ylorbr: { name: "Yellow to brown" },
+    incandescent: { name: "Incandescent" },
+    sunset: { name: "Sunset (around the median)", div: true },
   };
+  const OLD_PAL = { viridis: "iridescent", cividis: "ylorbr", plasma: "incandescent", reds: "ylorbr", diverging: "sunset" };  // the names in older links
 
   const state = {
-    x: "ai", y: "pay", z: null, c: "field", pal: "viridis",
+    x: "ai", y: "pay", z: null, c: "field", pal: "iridescent",
     levels: new Set(["UG", "PGT", "MRES", "PGR"]), field: "all", q: "", hl: null,
     pinned: null, hover: null, sort: { k: "ai", dir: -1 },
   };
@@ -432,21 +402,25 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (!state.c) return FK.mono() ? css("--ink") : css("--single");
     const d = DIM[state.c], v = val(p, state.c);
     if (d.cat) { if (FK.mono()) return css("--ink"); const c = d.cats.find(c => c[0] === v); return c ? css(c[1]) : css("--single"); }
-    const t = numT(d, v);
-    if (FK.mono()) return d3.interpolateGreys(0.25 + t * 0.7);
-    if (PALETTES[state.pal].div) {
-      const m = numT(d, d.median);
-      return t < m ? d3.interpolateRgb(css("--div-lo"), css("--div-mid"))(t / (m || 1)) : d3.interpolateRgb(css("--div-mid"), css("--div-hi"))((t - m) / ((1 - m) || 1));
-    }
-    return PALETTES[state.pal].f(t);
+    if (FK.mono()) return d3.interpolateGreys(Paint.dark() ? 0.7 - numT(d, v) * 0.65 : 0.25 + numT(d, v) * 0.7);
+    return PALETTES[state.pal].div ? Paint.div(fromMedian(d, v)) : Paint.seq(numT(d, v), state.pal);
   }
   function numT(d, v) {
     const [a, b] = d.domain;
     const t = d.log ? (Math.log(v) - Math.log(a)) / (Math.log(b) - Math.log(a)) : (v - a) / (b - a);
     return Math.max(0, Math.min(1, t));
   }
+  const valueAt = (d, t) => d.log ? d.domain[0] * (d.domain[1] / d.domain[0]) ** t : d.domain[0] + t * (d.domain[1] - d.domain[0]);
+  function fromMedian(d, v) { const t = numT(d, v), m = numT(d, d.median); return t < m ? t / m - 1 : (t - m) / ((1 - m) || 1); }  // -1 to 1, the ends of the axis
+  // Accessible mode: a number shows in the size of its mark as well as in its colour, and with two sides of the median + or − is written on it.
+  const sized = () => Paint.on && byNumber(), twoSided = () => PALETTES[state.pal].div;
+  const cue = () => !Paint.on ? "Colour" : DIM[state.c].cat ? "Shape and colour" : twoSided() ? "Sign, size and colour" : "Size and colour";
+  const growth = p => sized() ? 0.5 + 1.2 * (twoSided() ? Math.abs(fromMedian(DIM[state.c], val(p, state.c))) : numT(DIM[state.c], val(p, state.c))) : 1;
+  function signPath(p, r) { const s = sized() && twoSided() ? fromMedian(DIM[state.c], val(p, state.c)) : 0; return s ? `M${-r},0H${r}${s > 0 ? `M0,${-r}V${r}` : ""}` : ""; }
+  const signMark = (p, r, x = 0, y = 0) => signPath(p, r) && `<path transform="translate(${x},${y})" d="${signPath(p, r)}" fill="none" stroke="${Paint.ink(colourOf(p))}" stroke-width="1.4"/>`;
   const LEVEL_SHAPE = { UG: 0, PGT: 1, MRES: 3, PGR: 2 };  // circle, square, diamond, triangle
   const catShape = (d, cat, i) => d.key === "level" ? LEVEL_SHAPE[cat] : i;
+  const shapesShowLevel = () => !state.c || !DIM[state.c].cat || state.c === "level";
   function shapeIndex(p) {
     if (state.c && DIM[state.c].cat) { const d = DIM[state.c]; return catShape(d, val(p, state.c), Math.max(0, d.cats.findIndex(c => c[0] === val(p, state.c)))); }
     return LEVEL_SHAPE[p.level];
@@ -475,17 +449,19 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
   function syncControls() {
     selX.value = state.x; selY.value = state.y || ""; selZ.value = state.z || ""; selC.value = state.c || ""; selP.value = state.pal;
+    chipsEl.querySelectorAll(".chip").forEach(c => { c.innerHTML = chipHTML(c.dataset.k); });
     selZ.disabled = !state.y;
     selP.disabled = !state.c || DIM[state.c].cat;
     document.getElementById("swap").disabled = !state.y;
   }
 
   const chipsEl = document.getElementById("levelChips");
-  const symIcon = (idx, colour) => `<svg width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(SHAPES[idx], 46)()}" fill="${colour}"/></svg>`;
+  const symIcon = (idx, colour, p) => `<svg class="mk" width="12" height="12" viewBox="-6 -6 12 12" aria-hidden="true"><path d="${d3.symbol(SHAPES[idx], p ? 46 * growth(p) : 46)()}" fill="${colour}"/>${p ? signMark(p, 2) : ""}</svg>`;
+  // in accessible mode a level's button carries the shape and the colour it has on the chart, and none while the shapes show the field
+  const chipHTML = lv => `${!shapesShowLevel() ? "" : symIcon(LEVEL_SHAPE[lv], Paint.on && state.c !== "level" ? "var(--ink-3)" : `var(--${lv.toLowerCase()})`)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
   ["UG", "PGT", "MRES", "PGR"].forEach(lv => {
     const b = document.createElement("button");
     b.className = "chip"; b.type = "button"; b.dataset.k = lv; b.setAttribute("aria-pressed", "true");
-    b.innerHTML = `${symIcon(LEVEL_SHAPE[lv], `var(--${lv.toLowerCase()})`)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
     b.onclick = () => {
       if (state.levels.has(lv) && state.levels.size === 1) ["UG", "PGT", "MRES", "PGR"].forEach(x => state.levels.add(x));
       else if (state.levels.has(lv)) state.levels.delete(lv); else state.levels.add(lv);
@@ -515,13 +491,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ["Hands-on work × AI exposure", { x: "physical", y: "ai", z: null, c: "field" }],
     ["Taught vs research master's", { x: "level", y: "academia", z: null, c: "field" }],
     ["Who feels the City's pull?", { x: "city", y: "upside", z: null, c: "field" }],
-    ["Niche or mass job market?", { x: "market", y: "pay", z: null, c: "pivot", pal: "cividis" }],
+    ["Niche or mass job market?", { x: "market", y: "pay", z: null, c: "pivot", pal: "ylorbr" }],
     ["Pay distribution", { x: "pay", y: null, z: null, c: "field" }],
     ["Gender mix of destination jobs", { x: "women", y: null, z: null, c: "field" }],
     ["3D: AI exposure × pay × breadth", { x: "ai", y: "pay", z: "breadth", c: "field" }],
     ["3D: PCA 1 × 2 × 3", { x: "pc1", y: "pc2", z: "pc3", c: "level" }],
-    ["3D: applied × maths × AI exposure", { x: "applied", y: "maths", z: "ai", c: "pay", pal: "viridis" }],
-    ["3D: field × level × AI exposure", { x: "field", y: "ai", z: "level", c: "pay", pal: "plasma" }],
+    ["3D: applied × maths × AI exposure", { x: "applied", y: "maths", z: "ai", c: "pay", pal: "iridescent" }],
+    ["3D: field × level × AI exposure", { x: "field", y: "ai", z: "level", c: "pay", pal: "incandescent" }],
   ];
   const presetsEl = document.getElementById("presets");
   PRESETS.forEach(([name, cfg]) => {
@@ -591,7 +567,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const vis = visible();
     P.forEach(p => { p.ox = 0; p.oy = 0; });
     const dx = DIM[state.x], dy = state.y ? DIM[state.y] : null;
-    const r = 5.2 * Math.sqrt(markScale) * ST().markScale;
+    const r = 5.2 * Math.sqrt(markScale) * ST().markScale * (Paint.on ? 1.15 : 1);
     const nodes = vis.map(p => {
       const tx = posX(sx, p), ty = posY(sy, p);
       return { p, tx, ty, x: tx + ((p.i * 0.618) % 1 - .5) * 2, y: ty + ((p.i * 0.382) % 1 - .5) * 2 };
@@ -612,7 +588,12 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     nodes.forEach(n => { n.p.ox = n.x - n.tx; n.p.oy = n.y - n.ty; });
   }
 
-  const shapePath = (p, s = 1) => d3.symbol(SHAPES[shapeIndex(p)], SHAPE_SIZE[shapeIndex(p)] * markScale * s * ST().markScale * ST().markScale)();
+  // Accessible mode (assets/paint.js) makes the marks larger and outlines them in dark ink. Marks coloured by a number have a thin
+  // outline in any mode, because the low end of a scale is close to the colour of the page.
+  const byNumber = () => state.c && !DIM[state.c].cat;
+  const markArea = (p, s = 1) => SHAPE_SIZE[shapeIndex(p)] * markScale * s * growth(p) * Paint.size(ST().markScale) ** 2;
+  const shapePath = (p, s) => d3.symbol(SHAPES[shapeIndex(p)], markArea(p, s))(), signSize = area => 0.28 * Math.sqrt(area);
+  const ringName = () => FK.mono() && !byNumber() ? "--surface" : Paint.on ? "--ink" : byNumber() ? "--edge" : "--surface", ringWidth = w => Paint.on ? 1.1 : w && byNumber() ? 0.8 : w;
 
   function draw2d() {
     const X = zsx(), Y = zsy();
@@ -690,10 +671,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     }
     // marks
     vis.forEach(p => { p.sx = posX(X, p) + p.ox; p.sy = posY(Y, p) + p.oy; });
-    gPts.selectAll("path.pt").data(vis, d => d.id).join(enter => enter.append("path").attr("class", "pt").attr("stroke", "var(--surface)").attr("stroke-width", 1.5))
-      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d)).attr("fill-opacity", ST().markOpacity).attr("stroke-width", ST().outline ? 1.5 : 0)
+    gPts.selectAll("path.pt").data(vis, d => d.id).join(enter => enter.append("path").attr("class", "pt"))
+      .attr("d", d => shapePath(d)).attr("fill", d => colourOf(d)).attr("fill-opacity", ST().markOpacity).attr("stroke", `var(${ringName()})`).attr("stroke-width", ringWidth(ST().outline ? 1.5 : 0))
       .attr("transform", d => `translate(${d.sx},${d.sy})`)
       .attr("opacity", d => emphasised(d) ? 1 : 0.13);
+    if (sized() && twoSided()) gTop.append("g").html(vis.filter(emphasised).map(p => signMark(p, signSize(markArea(p)), p.sx, p.sy)).join(""));
     visCache = vis;
     delaunay = d3.Delaunay.from(vis, d => d.sx, d => d.sy);
     drawFocus2d();
@@ -740,7 +722,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     gMed.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x, y: b.y, w: b.width, h: b.height }); });
     gTop.selectAll("text").each(function () { const b = this.getBBox(); boxes.push({ x: b.x - 2, y: b.y - 1, w: b.width + 4, h: b.height + 2 }); });
     const hit = b => boxes.some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
-    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - 3 && q.sx < b.x + b.w + 3 && q.sy > b.y - 3 && q.sy < b.y + b.h + 3);
+    const near = Paint.size(3), away = Paint.size(8);
+    const ptHit = (b, self) => blockers.some(q => q !== self && q.sx > b.x - near && q.sx < b.x + b.w + near && q.sy > b.y - near && q.sy < b.y + b.h + near);
     const LS = fsz(11);
     const font = `500 ${LS}px ${FK.chartFont()}`;
     const focus = new Set([state.pinned && state.pinned.id, state.hover && state.hover.id].filter(Boolean));
@@ -755,7 +738,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       if (!focus.has(p.id) && !state.q && !state.hl && (density === "none" || (density === "few" && placed >= 12))) continue;
       const text = focus.has(p.id) ? p.title : shorten(p.title, maxC);
       const w = textW(text, font), h = LS + 2;
-      const cands = [[p.sx + 8, p.sy - h / 2, "start"], [p.sx - 8 - w, p.sy - h / 2, "end"], [p.sx - w / 2, p.sy - 8 - h, "middle"], [p.sx - w / 2, p.sy + 7, "middle"]];
+      const cands = [[p.sx + away, p.sy - h / 2, "start"], [p.sx - away - w, p.sy - h / 2, "end"], [p.sx - w / 2, p.sy - away - h, "middle"], [p.sx - w / 2, p.sy + away - 1, "middle"]];
       for (const [x, y, a] of cands) {
         const b = { x, y, w, h };
         if (x < L.l || x + w > L.r || y < L.t || y + h > L.b || hit(b) || (!focus.has(p.id) && density !== "many" && ptHit(b, p))) continue;
@@ -772,13 +755,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 
   function drawFocus2d() {
     const items = [state.pinned, state.hover].filter((p, i, a) => p && a.indexOf(p) === i && inFilter(p));
-    gFocus.selectAll("g").data(mode === "3d" ? [] : items, d => d.id).join(enter => {
-      const g = enter.append("g");
-      g.append("circle").attr("r", 11).attr("fill", "none").attr("stroke", "var(--ink)").attr("stroke-width", 1.5);
-      g.append("path").attr("stroke", "var(--surface)").attr("stroke-width", 2);
-      return g;
-    }).attr("transform", d => `translate(${d.sx},${d.sy})`)
-      .select("path").attr("d", d => shapePath(d, 1.7)).attr("fill", d => colourOf(d));
+    gFocus.selectAll("g").data(mode === "3d" ? [] : items, d => d.id).join("g").attr("transform", d => `translate(${d.sx},${d.sy})`)
+      .html(d => `<circle r="${Paint.size(11) * Math.sqrt(growth(d))}" fill="none" stroke="var(--ink)" stroke-width="1.5"/><path d="${shapePath(d, 1.7)}" fill="${colourOf(d)}" stroke="var(${ringName()})" stroke-width="${ringWidth(2)}"/>${signMark(d, signSize(markArea(d, 1.7)))}`);
   }
 
   // ---------- 3D (canvas)
@@ -882,10 +860,11 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (view.drops) for (const o of proj) { if (!emphasised(o.p)) continue; const f = project(o.x, -1, o.z); pen.line(o.sx, o.sy, f.x, f.y, colourOf(o.p), 1, 0.28); }
     const focus = new Set([state.pinned, state.hover].filter(Boolean));
     for (const o of proj) {
-      const size = SHAPE_SIZE[shapeIndex(o.p)] * markScale * ST().markScale * ST().markScale * o.s * o.s * (focus.has(o.p) ? 1.8 : 1);
-      pen.symbol(o.sx, o.sy, d3.symbol(SHAPES[shapeIndex(o.p)], size)(),
-        { fill: colourOf(o.p), fillOpacity: ST().markOpacity, stroke: surf, sw: ST().outline ? 1.3 : 0, alpha: emphasised(o.p) ? 1 : 0.12 });
-      if (focus.has(o.p)) pen.ring(o.sx, o.sy, 11 * o.s, ink, 1.5);
+      const near = sized() ? 1 : o.s, size = (near * near) * (focus.has(o.p) ? 1.8 : 1), alpha = emphasised(o.p) ? 1 : 0.12, sign = signPath(o.p, signSize(markArea(o.p, size)));
+      pen.symbol(o.sx, o.sy, shapePath(o.p, size),
+        { fill: colourOf(o.p), fillOpacity: ST().markOpacity, stroke: css(ringName()), sw: ringWidth(ST().outline ? 1.3 : 0), alpha });
+      if (sign) pen.symbol(o.sx, o.sy, sign, { fill: "none", fillOpacity: 1, stroke: Paint.ink(colourOf(o.p)), sw: 1.4, alpha });
+      if (focus.has(o.p)) pen.ring(o.sx, o.sy, Paint.size(11) * near * Math.sqrt(growth(o.p)), ink, 1.5);
     }
     // labels: focus, search matches, and (depending on the label setting) the nearest marks
     const dens = ST().labels;
@@ -895,7 +874,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     for (const o of labelled.slice(-48)) {
       if (seen.has(o.p)) continue; seen.add(o.p);
       const t = focus.has(o.p) || ST().fullNames ? o.p.title : shorten(o.p.title, 30);
-      pen.text(o.sx + 9, o.sy + 4, t, { size: sm, weight: 500, fill: focus.has(o.p) ? ink : ink2, halo: surf });
+      pen.text(o.sx + Paint.size(9), o.sy + 4, t, { size: sm, weight: 500, fill: focus.has(o.p) ? ink : ink2, halo: surf });
     }
   }
   function draw3d() {
@@ -909,7 +888,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     let best = null, bd = Infinity;
     for (let i = proj.length - 1; i >= 0; i--) {
       const o = proj[i]; const d = Math.hypot(o.sx - mx, o.sy - my);
-      if (d < 9 * o.s && d < bd - 2) { best = o.p; bd = d; }
+      if (d < Paint.size(9) * o.s && d < bd - 2) { best = o.p; bd = d; }
     }
     return best;
   }
@@ -987,7 +966,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const axes = [state.x, state.y, state.z, state.c].filter(Boolean);
     const order = NUM.slice().sort((a, b) => (axes.includes(b.key) - axes.includes(a.key)));
     const top = p.mix.slice(0, 4).map(([k2, w]) => `${esc(OCC[k2].label)} ${Math.round(w * 100)}%`).join(" · ");
-    return `<div class="head">${symIcon(shapeIndex(p), colourOf(p))}<span>${LEVEL_NAME[p.level]}</span><span class="aw">${esc(p.awards.join(" · "))}</span><button class="close" aria-label="Unpin">×</button></div>
+    return `<div class="head">${symIcon(shapeIndex(p), colourOf(p), p)}<span>${Paint.on && !shapesShowLevel() ? esc(p.dims.field) + " · " : ""}${LEVEL_NAME[p.level]}</span><span class="aw">${esc(p.awards.join(" · "))}</span><button class="close" aria-label="Unpin">×</button></div>
       <h3>${esc(p.title)}</h3>
       <div class="dept">${esc(p.dept)} · ${esc(p.dims.field)}</div>
       <div class="dl">${order.map(d => { const v = val(p, d.key); const on = axes.includes(d.key); const r = pctRank(d.key, v);
@@ -1025,19 +1004,21 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     let html = "";
     if (state.c) {
       const d = DIM[state.c];
-      html += `<span class="ttl">Colour: ${esc(d.label)}</span>`;
+      html += `<span class="ttl">${cue()}: ${esc(d.label)}</span>`;
       if (d.cat) {
         d.cats.forEach((c, i) => {
           const n = visible().filter(p => val(p, d.key) === c[0]).length;
           html += `<button type="button" data-cat="${esc(c[0])}" aria-pressed="${state.hl === c[0]}" class="${state.hl && state.hl !== c[0] ? "dim" : ""}">${symIcon(catShape(d, c[0], i), css(c[1]))}${esc(c[2] || c[0])} <span class="n">${n}</span></button>`;
         });
       } else {
-        const stops = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
-        html += `<span>${esc(d.tick(SORTED[d.key][0]))}</span><span class="ramp" style="background:linear-gradient(90deg,${stops.join(",")})"></span><span>${esc(d.tick(SORTED[d.key][SORTED[d.key].length - 1]))}</span>`;
+        // a ramp; in accessible mode five marks with their values, because the size and the sign count as well
+        const lo = SORTED[d.key][0], hi = SORTED[d.key][SORTED[d.key].length - 1], half = (a, b) => valueAt(d, (numT(d, a) + numT(d, b)) / 2), mid = twoSided() ? d.median : half(lo, hi);
+        html += Paint.on ? [lo, half(lo, mid), mid, half(mid, hi), hi].map((v, i) => { const p = { dims: { [d.key]: v } }; return `<span class="pair">${symIcon(0, colourOf(p), p)}${twoSided() && i === 2 ? "median " : ""}${esc(d.tick(+v.toPrecision(3)))}</span>`; }).join("")
+          : `<span>${esc(d.tick(lo))}</span><span class="ramp" style="background:${Paint.gradient(t => colourOf({ dims: { [d.key]: valueAt(d, t) } }))}"></span><span>${esc(d.tick(hi))}</span>`;
       }
     }
     if (!state.c || !DIM[state.c].cat) {
-      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + ["UG", "PGT", "MRES", "PGR"].map(lv => `<span style="display:inline-flex;gap:5px;align-items:center">${symIcon(LEVEL_SHAPE[lv], "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
+      html += `<span class="ttl" style="margin-left:${state.c ? 10 : 0}px">Shape</span>` + ["UG", "PGT", "MRES", "PGR"].map(lv => `<span class="pair">${symIcon(LEVEL_SHAPE[lv], "var(--ink-3)")}${LEVEL_SHORT[lv]}</span>`).join("");
     }
     el.innerHTML = html;
     el.querySelectorAll("button[data-cat]").forEach(b => b.onclick = () => { state.hl = state.hl === b.dataset.cat ? null : b.dataset.cat; refresh(false); });
@@ -1059,7 +1040,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   }
   function renderExplain() {
     const el = document.getElementById("explain");
-    const rows = [["X", state.x], ["Y", state.y], ["Z", state.z], ["Colour", state.c]].filter(r => r[1]);
+    const rows = [["X", state.x], ["Y", state.y], ["Z", state.z], [state.c && cue(), state.c]].filter(r => r[1]);
     el.innerHTML = rows.map(([ax, key]) => { const d = DIM[key]; return `<div><span class="axis">${ax}</span><b>${esc(d.long)} <span class="badge">${esc(d.basis)}</span></b>${esc(d.desc)}</div>`; }).join("");
     document.getElementById("howto").textContent = mode === "3d"
       ? "3D view: drag to rotate, ⌘/Ctrl + scroll or the buttons to zoom, Spin to turn it slowly. Faint lines drop each programme to the floor to show depth. Hover or tap a mark for its profile; click to pin."
@@ -1115,7 +1096,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     sv.append("line").attr("x1", m.l).attr("x2", w - m.r).attr("y1", h - m.b).attr("y2", h - m.b).attr("stroke", "var(--line)");
     ex.forEach((e, i) => {
       const y0 = yb(0), y1 = yb(e / ex[0] * 0.78);
-      sv.append("path").attr("d", `M${xb(i)},${y0} V${y1 + 3} q0,-3 3,-3 h${xb.bandwidth() - 6} q3,0 3,3 V${y0} Z`).attr("fill", i < 3 ? "var(--single)" : "var(--line)");
+      sv.append("path").attr("d", `M${xb(i)},${y0} V${y1 + 3} q0,-3 3,-3 h${xb.bandwidth() - 6} q3,0 3,3 V${y0} Z`).attr("fill", i < 3 ? "var(--single)" : "var(--line)").attr("stroke", Paint.on && i < 3 ? "var(--ink)" : null);
       sv.append("text").attr("x", xb(i) + xb.bandwidth() / 2).attr("y", h - m.b + 14).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(i + 1);
       if (i < 6) sv.append("text").attr("x", xb(i) + xb.bandwidth() / 2).attr("y", y1 - 5).attr("text-anchor", "middle").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(Math.round(e * 100) + "%");
     });
@@ -1123,20 +1104,19 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     // correlation heatmap
     const cv2 = d3.select("#corr"); cv2.selectAll("*").remove();
     const L = 128, Tp = 112, cell = (420 - L) / n;
-    const lo = css("--div-lo"), mid = css("--chip"), hi = css("--div-hi");
-    const col = r => r < 0 ? d3.interpolateRgb(mid, lo)(-r) : d3.interpolateRgb(mid, hi)(r);
+    const num = r => Math.abs(r) < 0.05 ? "0" : (r < 0 ? "−" : Paint.on ? "+" : "") + Math.abs(r).toFixed(1).replace("0.", ".");
     PCA.dims.forEach((a, i) => {
       cv2.append("text").attr("x", L - 6).attr("y", Tp + i * cell + cell / 2 + 4).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
       cv2.append("text").attr("transform", `translate(${L + i * cell + cell / 2 + 3},${Tp - 6}) rotate(-50)`).attr("font-size", 10.5).attr("fill", "var(--ink-2)").text(PCA_LABEL[a]);
       PCA.dims.forEach((b, j) => {
         const r = PCA.corr[i][j];
         const g = cv2.append("g");
-        g.append("rect").attr("x", L + j * cell + 1).attr("y", Tp + i * cell + 1).attr("width", cell - 2).attr("height", cell - 2).attr("rx", 3).attr("fill", i === j ? "var(--line)" : col(r));
+        g.append("rect").attr("x", L + j * cell + 1).attr("y", Tp + i * cell + 1).attr("width", cell - 2).attr("height", cell - 2).attr("rx", 3).attr("fill", i === j ? "var(--line)" : Paint.div(r));
         g.append("title").text(`${PCA_LABEL[a]} × ${PCA_LABEL[b]}: r = ${r.toFixed(2)}`);
-        if (i !== j && Math.abs(r) >= 0.3) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", 9).attr("fill", Math.abs(r) > 0.6 ? "#fff" : "var(--ink)").text(r.toFixed(1).replace("0.", ".").replace("-.", "−."));
+        if (i !== j && (Paint.on || Math.abs(r) >= 0.3)) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", Paint.on ? 12 : 9).attr("fill", Paint.ink(Paint.div(r))).text(num(r));
       });
     });
-    ["Blue: move in opposite directions · red: move together", "Numbers are shown where |r| ≥ 0.3"].forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
+    (Paint.on ? ["−: move in opposite directions · +: move together", "The number is the correlation r"] : ["Blue: move in opposite directions · yellow to orange: move together", "Numbers are shown where |r| ≥ 0.3"]).forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
     cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 38}`);
     // loadings table
     const order = PCA.dims.slice().sort((a, b) => PCA.loadings[0][b] - PCA.loadings[0][a]);
@@ -1170,7 +1150,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     if (ok(q.get("x"))) state.x = q.get("x");
     if (q.has("x")) { state.y = ok(q.get("y")) ? q.get("y") : null; state.z = ok(q.get("z")) ? q.get("z") : null; }
     if (q.get("c") === "none") state.c = null; else if (ok(q.get("c"))) state.c = q.get("c");
-    if (PALETTES[q.get("pal")]) state.pal = q.get("pal");
+    const pal = OLD_PAL[q.get("pal")] || q.get("pal"); if (PALETTES[pal]) state.pal = pal;
     normalise();
     return q.get("p") ? BY_ID.get(q.get("p")) : null;
   }
@@ -1209,7 +1189,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         groups.push({ title: d.label, items: d.cats.map((c, i) => ({ c, i })).filter(({ c }) => visible().some(p => val(p, d.key) === c[0]))
           .map(({ c, i }) => ({ shape: SHAPE_NAMES[catShape(d, c[0], i)], color: FK.mono() ? css("--ink") : css(c[1]), label: c[2] || c[0] })) });
       } else {
-        const ramp = d3.range(0, 1.0001, 0.1).map(t => colourOf({ dims: { [d.key]: d.log ? Math.exp(Math.log(d.domain[0]) + t * (Math.log(d.domain[1]) - Math.log(d.domain[0]))) : d.domain[0] + t * (d.domain[1] - d.domain[0]) } }));
+        const ramp = d3.range(0, 1.0001, 0.05).map(t => colourOf({ dims: { [d.key]: valueAt(d, t) } }));
         groups.push({ title: d.label, ramp, min: d.tick(SORTED[d.key][0]), max: d.tick(SORTED[d.key][SORTED[d.key].length - 1]) });
       }
     }
@@ -1220,19 +1200,20 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     const L = k2 => DIM[k2].label;
     return mode === "3d" ? `${L(state.x)} × ${L(state.y)} × ${L(state.z)}` : mode === "1d" ? `How ${FK.lower(L(state.x))} is spread across Imperial programmes` : `${L(state.y)} against ${FK.lower(L(state.x))}`;
   };
-  const autoSubtitle = () => `${visible().length} Imperial programmes, one mark each${state.c ? `, coloured by ${FK.lower(DIM[state.c].label)}` : ""}.`;
+  const autoSubtitle = () => `${visible().length} Imperial programmes, one mark each${!state.c ? "" : Paint.on ? `. ${cue()}: ${FK.lower(DIM[state.c].label)}${!sized() ? "" : twoSided() ? " (− below the median, + above it)" : " (the larger, the more)"}` : `, coloured by ${FK.lower(DIM[state.c].label)}`}.`;
   const vb = el => { const v = el.getAttribute("viewBox").split(/\s+/).map(Number); return { viewBox: v.join(" "), width: v[2] * 2, height: v[3] * 2 }; };
   const panel = FK.mountPanel(document.getElementById("figpanel"), {
     autoTitle, autoSubtitle,
     figures: [
       { label: "Main chart (Fig. 2)", get: () => ({ chart: mode === "3d" ? { svg: svg3d() } : svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: `imperial-explorer-${state.x}-${state.y || "1d"}${state.z ? "-" + state.z : ""}`, kicker: "Fig. 2" }) },
       { label: "PCA: variance explained", get: () => Object.assign({ chart: document.getElementById("scree"), legend: [], title: "How much each principal component explains", subtitle: `PCA of ${PCA.n} Imperial programmes on ${PCA.dims.length} standardised dimensions.`, name: "imperial-pca-scree", kicker: "PCA" }, vb(document.getElementById("scree"))) },
-      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the dimensions move together", subtitle: "Pearson correlation across all programmes. Blue: opposite directions; red: together.", name: "imperial-pca-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
+      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the dimensions move together", subtitle: "Pearson correlation across all programmes. Minus (blue): opposite directions; plus (yellow to orange): together.", name: "imperial-pca-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
     ],
   });
   window.__refreshFig = panel.refreshPlaceholders;
   document.getElementById("zexport").onclick = () => { const d = document.getElementById("figpanel"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
   FK.onChange(() => { cssCache = {}; resize(); renderPCA(); panel.refreshPlaceholders(); });
+  Paint.redraw(() => { cssCache = {}; if (mode !== "3d") swarm(); refresh(false); renderPCA(); });
   const pinnedFromHash = readHash();
   renderDimCards();
   renderPCA();
