@@ -295,7 +295,7 @@ eu:DE0075,University of Duisburg-Essen,Germany,eu,Essen,4818,3,5728,45561,32,270
 eu:DE0108,University of Erfurt,Germany,eu,Erfurt,0,1,0,11990,47,112,1696381,0
 eu:DE0020,University of Erlangen-Nürnberg,Germany,eu,Erlangen,7473,0,0,7132,2,22,4508700,5
 eu:DE0104,University of Flensburg,Germany,eu,Flensburg,0,0,0,9481,3,14,166085,0
-eu:DE0001,University of Freiburg,Germany,eu,Freiburg im Breisgau,5929,0,0,4148,42,98,56480985,1
+eu:DE0001,University of Freiburg,Germany,eu,Freiburg im Breisgau,5929,0,0,30800,42,98,56480985,1
 eu:DE0055,University of Greifswald,Germany,eu,Greifswald,1789,0,0,2450,4,10,37373,1
 eu:DE0076,University of Hagen,Germany,eu,Hagen,560,4,8563,38459,0,20,31122743,0
 eu:DE0042,University of Hamburg,Germany,eu,Hamburg,8242,3,1433,10151,37,253,16407308,15
@@ -306,7 +306,7 @@ eu:DE0085,University of Kaiserslautern,Germany,eu,Kaiserslautern,0,0,0,34030,3,1
 eu:DE0051,University of Kassel,Germany,eu,Kassel,1550,0,0,9819,41,151,618218,3
 eu:DE0105,University of Kiel,Germany,eu,Kiel,3584,0,0,11470,0,19,14960623,5
 eu:DE0086,University of Koblenz and Landau,Germany,eu,Mainz,0,0,0,39080,3,24,73696819,0
-eu:DE0005,University of Konstanz,Germany,eu,Konstanz,1768,0,0,8639,0,16,36133522,2
+eu:DE0005,University of Konstanz,Germany,eu,Konstanz,1768,0,0,30795,0,37,36133522,2
 eu:DE0106,University of Lübeck,Germany,eu,Lübeck,1795,0,0,16425,4,18,14914301,0
 eu:DE0006,University of Mannheim,Germany,eu,Mannheim,934,1,9463,35156,62,272,63366357,0
 eu:DE0079,University of Münster,Germany,eu,Münster,5304,0,0,24074,2,18,19991567,1
@@ -435,7 +435,7 @@ eu:FR0132,Artois University,France,eu,Arras,476,0,0,7357,1,7,1790135,0
 eu:FR0046,Bordeaux Montaigne University,France,eu,Bordeaux,0,2,5941,5941,11,206,5927021,11
 eu:FR0366,CY Cergy Paris University,France,eu,Cergy-Pontoise,612,4,1616,44018,6,55,109085569,0
 eu:FR0121,Centrale Lille Institut,France,eu,Villeneuve-d'Ascq,605,1,3570,25510,7,131,10448522,0
-eu:FR0809,Comue Université Bourgogne Franche-Comté,France,eu,Besançon,0,1,0,0,16,42,100401,2
+eu:FR0809,Comue Université Bourgogne Franche-Comté,France,eu,Besançon,0,1,0,13844,16,42,100401,2
 eu:FR0193,Conservatoire national des arts et métiers,France,eu,Paris,508,18,40535,41592,352,4316,109085569,141
 eu:FR0364,Côte d'Azur University,France,eu,Nice,2905,0,0,0,22,83,12298915,8
 eu:FR0084,Ecole centrale de Nantes,France,eu,Nantes,0,2,3123,7474,75,986,6454940,6
@@ -474,7 +474,7 @@ eu:FR0288,University of Bordeaux,France,eu,Bordeaux,4927,2,1014,1014,15,232,5927
 eu:FR0018,University of Burgundy,France,eu,Dijon,0,0,0,0,9,41,100401,6
 eu:FR0008,University of Caen Lower Normandy,France,eu,Caen,1148,0,0,256,18,47,387214,5
 eu:FR0281,University of Corsica Pascal Paoli,France,eu,Corte,0,0,0,0,1,5,4405567,0
-eu:FR0022,University of Franche-Comté,France,eu,Besançon,0,1,0,0,15,42,100401,2
+eu:FR0022,University of Franche-Comté,France,eu,Besançon,0,1,0,13844,15,42,100401,2
 eu:FR0327,University of French Guiana,France,eu,Cayenne,0,0,0,0,0,0,488721,0
 eu:FR0014,University of La Rochelle,France,eu,La Rochelle,384,0,0,0,1,10,180993,1
 eu:FR0283,University of La Réunion,France,eu,Saint-Denis,307,0,0,0,7,12,2355998,0
@@ -493,16 +493,16 @@ eu:FR0102,University of Reims Champagne-Ardenne,France,eu,Reims,1070,0,0,445,10,
 eu:FR0625,University of Rennes,France,eu,,2961,1,268,3638,75,593,652159,0
 eu:FR0063,University of Rennes 2 – Upper Brittany,France,eu,Rennes,268,1,2961,6331,87,649,658396,11
 eu:FR0218,University of Rouen,France,eu,Rouen,1197,1,306,2201,0,47,4696841,0
-eu:FR0170,University of Savoy Mont Blanc,France,eu,Chambéry,660,0,0,12430,3,7,28828270,1
+eu:FR0170,University of Savoy Mont Blanc,France,eu,Chambéry,660,0,0,18547,3,7,28828270,1
 eu:FR0108,University of Southern Brittany,France,eu,Lorient,247,0,0,3229,2,4,663403,1
 eu:FR0149,University of Strasbourg,France,eu,Strasbourg,3727,1,0,22125,43,148,3034338,6
 eu:FR0002,University of Technology of Troyes,France,eu,Troyes,0,0,0,0,0,3,66193,1
 eu:FR0234,University of Toulon,France,eu,La Garde,455,0,0,6938,1,20,9596002,0
 eu:FR0039,University of Toulouse II - Jean Jaurès,France,eu,Toulouse,331,4,1468,1468,12,114,7353442,25
 eu:FR0070,University of Tours,France,eu,Tours,1495,0,0,2790,1,44,279336,2
-eu:FR0150,University of Upper Alsace,France,eu,Mulhouse,421,0,0,5929,13,57,54679585,0
+eu:FR0150,University of Upper Alsace,France,eu,Mulhouse,421,0,0,19966,13,57,54679585,0
 eu:FR0026,University of Western Brittany,France,eu,Brest,1271,0,0,0,38,56,823946,7
-eu:FR0243,University of technology of Belfort-Montbéliard,France,eu,Belfort,0,0,0,6350,0,11,21155191,1
+eu:FR0243,University of technology of Belfort-Montbéliard,France,eu,Belfort,0,0,0,21909,0,11,21155191,1
 eu:FR0130,University of technology of compiègne,France,eu,Compiègne,445,0,0,44228,0,9,109089184,4
 eu:FR0282,University of the French West Indies,France,eu,Pointe-à-Pitre,322,0,0,0,0,0,1569807,0
 eu:FR0127,University of the Littoral Opal Coast,France,eu,Dunkirk,345,0,0,19032,1,9,2172907,0
@@ -593,20 +593,20 @@ eu:IT0067,Campus Bio-Medico University,Italy,eu,Rome,1349,14,20579,21602,0,20,55
 eu:IT0091,Ca’ Foscari University of Venice,Italy,eu,Venice,1372,1,0,16824,75,165,16134218,19
 eu:IT0066,Free University Maria SS. Assunta (LUMSA) - Rome,Italy,eu,Rome,0,14,21928,25378,27,255,55294261,107
 eu:IT0010,Free University of Bozen-Bolzano,Italy,eu,Bolzano,1270,0,0,6937,6,30,966544,2
-eu:IT0034,Free University of Languages and Communication,Italy,eu,Milan,0,7,33797,44486,57,516,59455325,98
-eu:IT0248,Humanitas University,Italy,eu,Rozzano,1878,8,35778,42608,8,157,59455325,0
+eu:IT0034,Free University of Languages and Communication,Italy,eu,Milan,0,7,33797,45448,57,516,59455325,98
+eu:IT0248,Humanitas University,Italy,eu,Rozzano,1878,8,35778,43570,8,157,59455325,0
 eu:IT0075,International Online University UNINETTUNO,Italy,eu,Rome,0,14,21928,25378,50,262,55294261,107
 eu:IT0022,Kore University of Enna (UKE),Italy,eu,Enna,0,0,0,4628,0,7,12734220,0
-eu:IT0018,LIUC – Università Cattaneo,Italy,eu,Castellanza,0,2,1429,41649,4,31,59455325,0
+eu:IT0018,LIUC – Università Cattaneo,Italy,eu,Castellanza,0,2,1429,42611,4,31,59455325,0
 eu:IT0065,LUISS Guido Carli,Italy,eu,Rome,0,14,21928,25378,29,259,55294261,107
 eu:IT0016,"LUM ""Giuseppe Degennaro""",Italy,eu,Casamassima,0,2,6725,6725,0,11,11147747,0
 eu:IT0001,Marche Polytechnic University,Italy,eu,Ancona,3157,0,0,1848,2,8,821484,9
 eu:IT0072,Marconi University,Italy,eu,Rome,0,14,21928,25378,28,254,55294261,107
 eu:IT0007,"Online University ""Giustino Fortunato""",Italy,eu,Benevento,0,1,637,20315,1,15,13320494,2
 eu:IT0048,"Online University ""Pegaso""",Italy,eu,Naples,0,5,11594,17993,46,196,13271522,42
-eu:IT0049,"Online University ""e-Campus""",Italy,eu,Novedrate,0,3,6463,44486,1,40,59455325,0
+eu:IT0049,"Online University ""e-Campus""",Italy,eu,Novedrate,0,3,6463,45448,1,40,59455325,0
 eu:IT0041,Online University San Raffaele Rome,Italy,eu,Rome,230,14,21698,25148,4,185,55294261,107
-eu:IT0035,Politecnico di Milano,Italy,eu,Milan,9189,7,24608,35297,59,539,59455325,98
+eu:IT0035,Politecnico di Milano,Italy,eu,Milan,9189,7,24608,36259,59,539,59455325,98
 eu:IT0082,Politecnico di Torino,Italy,eu,Turin,5905,1,7340,8897,83,290,5166358,78
 eu:IT0004,Polytechnic of Bari,Italy,eu,Bari,1622,2,5103,5103,8,48,7978961,12
 eu:IT0063,Roma Tre University,Italy,eu,Rome,1885,14,20043,23493,13,249,55294261,107
@@ -621,7 +621,7 @@ eu:IT0021,University G. d’Annunzío in Chieti-Pescara,Italy,eu,Chieti,2379,0,0
 eu:IT0092,University IUAV of Venice,Italy,eu,Venice,0,1,1372,16119,58,167,14485508,19
 eu:IT0074,University Niccolò Cusano,Italy,eu,Rome,0,14,21928,25378,2,147,55294261,107
 eu:IT0005,University of Bari Aldo Moro,Italy,eu,Bari,5103,2,1622,1622,11,52,7978961,12
-eu:IT0008,University of Bergamo,Italy,eu,Bergamo,1007,0,0,41922,11,58,59455325,0
+eu:IT0008,University of Bergamo,Italy,eu,Bergamo,1007,0,0,42884,11,58,59455325,0
 eu:IT0009,University of Bologna,Italy,eu,Bologna,11210,0,0,18041,17,59,14889731,20
 eu:IT0012,University of Brescia,Italy,eu,Brescia,2837,0,0,49207,7,28,31168520,2
 eu:IT0013,University of Cagliari,Italy,eu,Cagliari,3000,0,0,0,7,26,5254433,17
@@ -634,12 +634,12 @@ eu:IT0023,University of Ferrara,Italy,eu,Ferrara,2790,0,0,31681,1,13,26088482,0
 eu:IT0025,University of Florence,Italy,eu,Florence,8139,0,0,24598,31,74,20717780,52
 eu:IT0027,University of Foggia,Italy,eu,Foggia,1388,0,0,6679,0,5,48972,0
 eu:IT0028,University of Genoa,Italy,eu,Genoa,5715,0,0,3859,36,88,1577159,14
-eu:IT0090,University of Insubria,Italy,eu,Varese,1429,1,0,40220,6,30,59455325,0
+eu:IT0090,University of Insubria,Italy,eu,Varese,1429,2,962,41182,6,31,59455325,0
 eu:IT0029,University of L'Aquila,Italy,eu,L’Aquila,2427,0,0,24608,2,8,4860218,0
 eu:IT0032,University of Macerata,Italy,eu,Macerata,0,0,0,9087,2,7,1139107,0
 eu:IT0033,University of Messina,Italy,eu,Messina,3765,1,1008,5636,16,35,15194406,2
-eu:IT0038,University of Milan,Italy,eu,Milan,10103,7,23694,34383,109,540,59455325,98
-eu:IT0040,University of Milano-Bicocca,Italy,eu,Milan,4361,8,29436,40125,41,529,59455325,98
+eu:IT0038,University of Milan,Italy,eu,Milan,10103,7,23694,35345,109,540,59455325,98
+eu:IT0040,University of Milano-Bicocca,Italy,eu,Milan,4361,8,29436,41087,41,529,59455325,98
 eu:IT0042,University of Modena and Reggio Emilia (UNIMORE),Italy,eu,Modena,3520,0,0,29353,4,23,17753718,5
 eu:IT0015,University of Molise,Italy,eu,Campobasso,803,0,0,18578,3,8,13320494,4
 eu:IT0047,"University of Naples ""Parthenope""",Italy,eu,Naples,1024,4,10570,16969,42,188,13271522,42
@@ -647,9 +647,9 @@ eu:IT0045,University of Naples Federico II,Italy,eu,Naples,10570,4,1024,7423,53,
 eu:IT0050,University of Padova,Italy,eu,Padua,11957,0,0,11114,12,38,17467568,8
 eu:IT0051,University of Palermo,Italy,eu,Palermo,5148,0,0,0,14,80,7988739,15
 eu:IT0052,University of Parma,Italy,eu,Parma,3592,0,0,21189,1,5,14236793,2
-eu:IT0054,University of Pavia,Italy,eu,Pavia,3859,1,1878,46342,3,9,61149204,5
+eu:IT0054,University of Pavia,Italy,eu,Pavia,3859,1,1878,47304,3,9,61149204,5
 eu:IT0055,University of Perugia,Italy,eu,Perugia,3502,0,0,4358,10,22,1139107,3
-eu:IT0093,"University of Piemonte Orientale ""Amedeo Avogadro""",Italy,eu,Vercelli,1557,0,0,52330,1,7,47523518,0
+eu:IT0093,"University of Piemonte Orientale ""Amedeo Avogadro""",Italy,eu,Vercelli,1557,0,0,53292,1,7,47523518,0
 eu:IT0059,University of Pisa,Italy,eu,Pisa,7311,0,0,10696,3,12,9461694,19
 eu:IT0069,"University of Rome ""Foro Italico""",Italy,eu,Rome,0,14,21928,25378,13,236,55294261,107
 eu:IT0070,University of Rome Tor Vergata,Italy,eu,Rome,4981,14,16947,20397,3,113,55294261,107
@@ -667,10 +667,10 @@ eu:IT0088,University of Udine,Italy,eu,Udine,2077,0,0,10609,0,8,17104370,1
 eu:IT0089,University of Urbino Carlo Bo,Italy,eu,Urbino,778,0,0,6659,1,5,1472031,1
 eu:IT0094,University of Verona,Italy,eu,Verona,3622,0,0,28026,3,12,5733952,5
 eu:IT0060,University of the Basilicata,Italy,eu,Potenza,934,0,0,5693,9,16,8026853,0
-eu:IT0037,Università Bocconi,Italy,eu,Milan,825,7,32972,43661,89,530,59455325,98
-eu:IT0036,Università Cattolica del Sacro Cuore,Italy,eu,Milan,5339,7,28458,39147,110,545,59455325,98
+eu:IT0037,Università Bocconi,Italy,eu,Milan,825,7,32972,44623,89,530,59455325,98
+eu:IT0036,Università Cattolica del Sacro Cuore,Italy,eu,Milan,5339,7,28458,40109,110,545,59455325,98
 eu:IT0061,Università Mediterranea of Reggio Calabria,Italy,eu,Reggio Calabria,1008,1,3765,8393,4,14,12571871,1
-eu:IT0039,Vita-Salute San Raffaele University,Italy,eu,Milan,2102,8,31695,42384,8,454,59455325,98
+eu:IT0039,Vita-Salute San Raffaele University,Italy,eu,Milan,2102,8,31695,43346,8,454,59455325,98
 eu:LT0018,"ISM University of Management and Economics, JSC",Lithuania,eu,Vilnius,0,3,3954,6719,2,10,5075144,16
 eu:LT0008,Kaunas University of Technology,Lithuania,eu,Kaunas,1515,1,1250,5204,12,33,5075144,4
 eu:LT0014,Klaipeda University,Lithuania,eu,Klaipėda,0,0,0,0,12,37,5274879,1
@@ -3292,3 +3292,120 @@ me:TR-04qvdf239,Yozgat Bozok University,Turkey,me,Yozgat,673,0,0,1181,0,1,0,0
 me:TR-041jyzp61,Yüzüncü Yıl University,Turkey,me,Van,1515,0,0,0,0,5,1296467,0
 me:EG-053g6we49,Zagazig University,Egypt,me,Zagazig,3870,0,0,39914,0,0,30940000,0
 me:IR-03r42d171,Zahedan University of Medical Sciences,Iran,me,Zahedan,648,0,0,0,0,5,0,1
+ch:CH-00kgrkn83,University of Lucerne,Switzerland,ch,Lucerne,427,0,0,38318,8,36,53746681,3
+ch:CH-00vasag41,University of Neuchâtel,Switzerland,ch,Neuchâtel,738,0,0,26826,4,35,21184557,2
+ch:CH-019whta54,University of Lausanne,Switzerland,ch,Lausanne,5505,1,6079,21945,29,100,17828175,17
+ch:CH-01swzsf04,University of Geneva,Switzerland,ch,Geneva,6117,0,0,12244,41,126,28659028,6
+ch:CH-022fs9h90,University of Fribourg,Switzerland,ch,Fribourg,1522,0,0,26048,2,15,21184557,3
+ch:CH-02crff812,University of Zurich,Switzerland,ch,Zurich,10330,1,10512,32822,94,313,54086237,18
+ch:CH-02k7v4d05,University of Bern,Switzerland,ch,Bern,7489,0,0,41344,34,129,21184557,6
+ch:CH-02s376052,École Polytechnique Fédérale de Lausanne,Switzerland,ch,Lausanne,6079,1,5505,21371,18,101,17828175,17
+ch:CH-02s6k3f65,University of Basel,Switzerland,ch,Basel,5810,0,0,37368,32,117,53749157,2
+ch:CH-03c4atk17,Università della Svizzera italiana,Switzerland,ch,Lugano,962,1,1429,41649,9,33,59455325,8
+ch:CH-0561a3s31,University of St.Gallen,Switzerland,ch,Saint Gallen,887,0,0,23037,11,51,36133522,0
+ch:CH-05a28rw58,ETH Zurich,Switzerland,ch,Zurich,10512,1,10330,32640,94,314,54086237,18
+jp:JP-001xjdh50,Kansai Medical University,Japan,jp,Osaka,822,6,16918,42469,7,104,49332273,42
+jp:JP-001yc7927,Hyogo Medical University,Japan,jp,Nishinomiya,400,5,17895,41274,8,143,50376866,0
+jp:JP-005qv5373,Wakayama Medical University,Japan,jp,Wakayama,786,0,0,25115,5,86,50603796,0
+jp:JP-00965ax52,Kyoto Institute of Technology,Japan,jp,Kyoto,837,5,16852,43506,10,210,59948462,77
+jp:JP-00bx6dj65,Hosei University,Japan,jp,Tokyo,616,24,60682,78943,78,1342,126468691,110
+jp:JP-00d8gp927,Shiga University of Medical Science,Japan,jp,Ōtsu,639,5,17050,54865,0,75,60843416,1
+jp:JP-00f2txz25,Kitasato University,Japan,jp,Tokyo,1658,24,59965,77901,65,1125,126468691,110
+jp:JP-00k5j5c86,Tokyo Medical University,Japan,jp,Tokyo,1163,24,60135,78396,100,1303,126468691,110
+jp:JP-00krab219,Nippon Medical School,Japan,jp,Tokyo,1141,23,58387,78987,94,1183,126468691,110
+jp:JP-00msqp585,University of Fukui,Japan,jp,Fukui-shi,984,0,0,6093,23,116,1458720,0
+jp:JP-00ndx3g44,Hamamatsu University School of Medicine,Japan,jp,Hamamatsu,872,0,0,13844,9,147,12094515,6
+jp:JP-00ntfnx83,Waseda University,Japan,jp,Tokyo,3619,24,57679,75940,51,1319,126468691,110
+jp:JP-00p4k0j84,Kyushu University,Japan,jp,Fukuoka,8277,1,1085,9627,0,34,31575679,22
+jp:JP-00qg0kr10,Tokyo University of Agriculture and Technology,Japan,jp,Tokyo,1770,19,37284,80399,29,432,125708268,110
+jp:JP-00sjd5653,Ibaraki University,Japan,jp,Mito,569,0,0,37701,0,90,40829577,0
+jp:JP-00ws30h19,Tokyo Metropolitan University,Japan,jp,Tokyo,1882,4,4947,79542,6,281,125732727,110
+jp:JP-00xy44n04,Yamagata University,Japan,jp,Yamagata,1327,0,0,11579,6,66,4443266,3
+jp:JP-00ys1hz88,Nagaoka University of Technology,Japan,jp,Nagaoka,619,0,0,2044,3,79,1121775,0
+jp:JP-010hz0g26,Jichi Medical University,Japan,jp,Shimotsuke,1662,1,745,77630,6,42,126468691,0
+jp:JP-012eh0r35,Fukushima Medical University,Japan,jp,Fukushima,1323,0,0,12464,5,45,4345373,0
+jp:JP-0135d1r83,Yokohama City University,Japan,jp,Yokohama,1954,1,1355,75198,20,211,125732727,19
+jp:JP-0151bmh98,University of Hyogo,Japan,jp,Kobe,797,1,4188,42793,3,105,50410824,20
+jp:JP-01529vy56,Mie University,Japan,jp,Tsu,1617,0,0,49372,12,50,26668644,2
+jp:JP-01692sz90,Juntendo University,Japan,jp,Tokyo,2319,23,57209,77809,124,1271,126468691,110
+jp:JP-017hkng22,Ehime University,Japan,jp,Matsuyama,1449,0,0,6327,34,95,7938890,3
+jp:JP-0197nmd03,Ritsumeikan University,Japan,jp,Kyoto,1760,7,17724,40745,19,192,49332273,77
+jp:JP-01cdrde68,United Nations University,Japan,jp,Tokyo,439,25,62214,79120,47,1204,126468691,110
+jp:JP-01dq60k83,Tohoku University,Japan,jp,Sendai,10256,0,0,2650,50,185,4083870,16
+jp:JP-01fxdkm29,Doshisha University,Japan,jp,Kyoto,892,6,17770,41613,7,228,59948462,77
+jp:JP-01gaw2478,Teikyo University,Japan,jp,Tokyo,937,24,60361,80783,35,933,126468691,110
+jp:JP-01h7cca57,Sapporo Medical University,Japan,jp,Sapporo,1072,1,7743,7743,24,100,24521668,19
+jp:JP-01hjzeq58,Chiba University,Japan,jp,Chiba,3835,0,0,76293,28,252,126468691,5
+jp:JP-01jaaym28,Shimane University,Japan,jp,Matsue,1142,0,0,1374,0,32,2156722,14
+jp:JP-01nyv7k26,Oita University,Japan,jp,Ōita,766,0,0,2320,7,54,7501929,2
+jp:JP-01p7qe739,Tokai University,Japan,jp,Tokyo,1307,25,61346,78252,61,1140,126468691,110
+jp:JP-01w6wtk13,Shizuoka University,Japan,jp,Shizuoka,1201,0,0,2571,0,62,607831,0
+jp:JP-01xxp6985,Kōchi University,Japan,jp,Kochi,689,0,0,1449,19,103,6616980,0
+jp:JP-01y2kdt21,Osaka Medical and Pharmaceutical University,Japan,jp,Takatsuki,973,9,31220,42318,7,93,49332273,0
+jp:JP-020p3h829,University of Occupational and Environmental Health Japan,Japan,jp,Kitakyushu,989,1,1056,13902,4,92,29467588,12
+jp:JP-020wjcq07,Shibaura Institute of Technology,Japan,jp,Tokyo,732,22,57766,78827,25,1053,126468691,110
+jp:JP-02278tr80,Kyushu Institute of Technology,Japan,jp,Kitakyushu,1056,1,989,13835,8,139,31344567,12
+jp:JP-0244rem06,Shinshu University,Japan,jp,Matsumoto,2137,0,0,4345,1,100,646233,0
+jp:JP-024exxj48,Gifu University,Japan,jp,Gifu,1838,0,0,28308,0,124,11511143,0
+jp:JP-024yc3q36,Tottori University,Japan,jp,Tottori-shi,1374,0,0,5158,11,37,2417633,0
+jp:JP-028vxwa22,Kyoto Prefectural University of Medicine,Japan,jp,Kyoto,1292,6,17370,41213,12,235,59948462,77
+jp:JP-02956yf07,University of Tsukuba,Japan,jp,Tsukuba,5804,0,0,75205,0,52,126468691,6
+jp:JP-02cgss904,Kumamoto University,Japan,jp,Kumamoto,2320,0,0,14305,29,168,33922940,9
+jp:JP-02e16g702,Hokkaido University,Japan,jp,Sapporo,7743,1,1072,1072,17,105,24521668,19
+jp:JP-02evnh647,Saitama University,Japan,jp,Saitama,1030,16,40015,81708,0,228,126468691,0
+jp:JP-02h6cs343,Aichi Medical University,Japan,jp,Nagakute,801,4,11161,16169,0,153,11511143,0
+jp:JP-02hcx7n63,Toho University,Japan,jp,Tokyo,1299,23,58554,77515,31,711,126493150,110
+jp:JP-02hwp6a56,Kanazawa University,Japan,jp,Kanazawa,2851,2,1404,4123,0,66,1907910,14
+jp:JP-02kn6nx58,Keio University,Japan,jp,Tokyo,5298,24,56325,74261,59,1131,126468691,110
+jp:JP-02kpeqv85,Kyoto University,Japan,jp,Kyoto,12269,6,6393,32074,7,242,59948462,77
+jp:JP-02pc6pc55,Okayama University,Japan,jp,Okayama,3490,2,1058,5277,12,117,7670354,4
+jp:JP-02qf2tx24,Kwansei Gakuin University,Japan,jp,Nishinomiya,612,4,15674,41062,4,114,50410824,0
+jp:JP-02qg15b79,Okinawa Institute of Science and Technology Graduate University,Japan,jp,Onna,830,1,1008,1008,0,1,21213295,0
+jp:JP-02rqvrp93,Meiji University,Japan,jp,Tokyo,848,23,58680,79280,132,1260,126468691,110
+jp:JP-02syg0q74,Hirosaki University,Japan,jp,Hirosaki,1247,0,0,892,24,112,1758401,1
+jp:JP-02x73b849,University of Electro-Communications,Japan,jp,Tokyo,1158,26,63377,81011,20,444,126493150,110
+jp:JP-02z1n9q24,University of the Ryukyus,Japan,jp,Okinawa,1008,1,830,830,1,26,21121685,18
+jp:JP-035t8zc32,The University of Osaka,Japan,jp,Osaka,10312,7,6680,32979,13,150,49332273,42
+jp:JP-039ygjf22,Jikei University School of Medicine,Japan,jp,Tokyo,1537,23,58731,78022,96,1245,126468691,110
+jp:JP-03cxys317,Yamaguchi University,Japan,jp,Yamaguchi,1534,0,0,7683,4,63,4612636,1
+jp:JP-03frj4r98,Japan Advanced Institute of Science and Technology,Japan,jp,Nomi Shi,870,2,3385,6104,5,71,1907910,0
+jp:JP-03hv1ad10,Akita University,Japan,jp,Akita,892,0,0,1911,8,57,1927408,0
+jp:JP-03kjjhe36,Tokyo Women's Medical University,Japan,jp,Tokyo,1182,24,60116,78377,60,1345,126468691,110
+jp:JP-03qvqb743,Chuo University,Japan,jp,Hachiōji,712,24,60586,79416,73,1273,126468691,2
+jp:JP-03ss88z23,Kagoshima University,Japan,jp,Kagoshima,1727,0,0,1009,36,79,8796606,1
+jp:JP-03t78wx29,Hiroshima University,Japan,jp,Hiroshima,5638,0,0,2983,44,246,6502084,14
+jp:JP-03tgsfw79,Kobe University,Japan,jp,Kobe,4188,3,1809,39402,10,205,50410824,20
+jp:JP-03xg1f311,Kansai University,Japan,jp,Suita,774,7,16218,42517,10,277,49332273,2
+jp:JP-03zyp6p76,Yokohama National University,Japan,jp,Yokohama,1355,11,24724,76815,22,454,125732727,19
+jp:JP-043axf581,St. Marianna University School of Medicine,Japan,jp,Kawasaki,664,25,62841,79168,3,359,125732727,2
+jp:JP-0445phv87,University of Toyama,Japan,jp,Toyama,1735,0,0,6392,14,170,2157770,13
+jp:JP-0447kww10,University of Miyazaki,Japan,jp,Miyazaki,1009,0,0,1727,3,48,8796606,7
+jp:JP-044vy1d05,Tokushima University,Japan,jp,Tokushima,1916,0,0,11248,8,63,37488995,3
+jp:JP-045ysha14,Nara Medical University,Japan,jp,Kashihara-shi,1222,0,0,42069,7,80,49332273,0
+jp:JP-046f6cx68,Fujita Health University,Japan,jp,Toyoake,1015,4,10947,16594,0,126,11511143,0
+jp:JP-046fm7598,Gunma University,Japan,jp,Maebashi,1592,0,0,13363,5,82,0,0
+jp:JP-04chrp450,Nagoya University,Japan,jp,Nagoya,7624,4,4338,9985,12,339,11511143,29
+jp:JP-04cybtr86,Iwate Medical University,Japan,jp,Morioka,664,0,0,892,15,46,1927408,1
+jp:JP-04ezg6d83,Toyohashi University of Technology,Japan,jp,Toyohashi,681,0,0,15652,0,75,12094515,1
+jp:JP-04f4wg107,Saga University,Japan,jp,Saga,1123,1,827,16781,0,39,35163847,0
+jp:JP-04j7mzp05,Kagawa University,Japan,jp,Takamatsu,929,0,0,6464,27,93,5998353,5
+jp:JP-04mzk4q39,SHOWA Medical University,Japan,jp,Tokyo,1101,24,60522,78458,48,931,126493150,110
+jp:JP-04nt8b154,Fukuoka University,Japan,jp,Fukuoka,1085,1,8277,16819,6,117,35993531,22
+jp:JP-04wn7wc95,Nagoya City University,Japan,jp,Nagoya,1280,4,10682,16329,7,375,11511143,29
+jp:JP-04ww21r56,Niigata University,Japan,jp,Niigata,2044,0,0,619,11,75,1121775,6
+jp:JP-04zb31v77,Saitama Medical University,Japan,jp,Morohongō,1024,0,0,81145,12,78,125708268,0
+jp:JP-0535cbe18,Kanazawa Medical University,Japan,jp,Kanazawa,534,2,3721,6440,0,100,1907910,14
+jp:JP-053d3tv41,International University of Health and Welfare,Japan,jp,Ōtawara,881,0,0,10103,0,18,1021926,0
+jp:JP-055yf1005,Nagoya Institute of Technology,Japan,jp,Nagoya,1242,4,10720,16367,22,387,11511143,29
+jp:JP-057xtrt18,Kurume University,Japan,jp,Kurume,827,1,1123,17077,6,88,36037656,0
+jp:JP-057zh3y96,The University of Tokyo,Japan,jp,Tokyo,17787,23,41741,62341,127,1233,126468691,110
+jp:JP-058h74p94,Nagasaki University,Japan,jp,Nagasaki,2227,0,0,13632,16,74,7346947,4
+jp:JP-059x21724,University of Yamanashi,Japan,jp,Kofu,1018,0,0,13813,17,106,249860,1
+jp:JP-059z11218,Kawasaki Medical School,Japan,jp,Kurashiki,532,2,4016,6861,5,107,7271341,0
+jp:JP-05aevyc10,Okayama University of Science,Japan,jp,Okayama,526,2,4022,8241,7,115,7670354,4
+jp:JP-05bhada84,Nara Institute of Science and Technology,Japan,jp,Ikoma,1090,5,14890,42201,4,78,59948462,1
+jp:JP-05dqf9946,Institute of Science Tokyo,Japan,jp,Tokyo,7964,24,53659,71595,45,846,126493150,110
+jp:JP-05jk51a88,Nihon University,Japan,jp,Tokyo,2394,24,58904,77165,80,1347,126468691,110
+jp:JP-05k27ay38,Dokkyo Medical University,Japan,jp,Mibu,745,1,1662,74702,6,62,40829577,0
+jp:JP-05kt9ap64,Kindai University,Japan,jp,Osaka,2009,6,14371,41282,12,340,49332273,42
+jp:JP-05sj3n476,Tokyo University of Science,Japan,jp,Tokyo,2623,24,58675,76936,78,1323,126468691,110

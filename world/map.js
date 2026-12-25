@@ -9,8 +9,9 @@
   const cv = $("map"), g = cv.getContext("2d"), wrap = $("mapwrap");
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const nf = n => n == null ? "–" : n.toLocaleString("en-GB");
-  const REGIONS = { uk: "United Kingdom", eu: "European Union", us: "United States", ca: "Canada", anz: "Australia & NZ", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East" };
-  const EDS = ["uk", "eu", "us", "ca", "sa", "ea", "anz", "me"];              // the order Paint gives shapes in
+  const REGIONS = { uk: "United Kingdom", eu: "European Union", ch: "Switzerland", us: "United States", ca: "Canada", anz: "Australia & NZ",
+    ea: "East Asia", jp: "Japan", sa: "South & Southeast Asia", me: "Middle East" };
+  const EDS = ["uk", "eu", "ch", "us", "ca", "sa", "ea", "jp", "anz", "me"];   // the order of the key; the shape of each is Paint's
 
   // ---------------------------------------------------------------- the measures that can be coloured
   const MEAS = {
@@ -57,7 +58,7 @@
   const state = { by: "ed", size: "papers", country: "", q: "", sort: "papers", off: new Set(), pick: null };
   const has = u => u[I.lat] != null;
   function keys() {                                                            // the groups of the colour, in order
-    if (state.by === "ed") return EDS.map((e, i) => ({ id: e, name: REGIONS[e], shape: i }));
+    if (state.by === "ed") return EDS.map(e => ({ id: e, name: REGIONS[e], shape: Paint.REGION[e] }));
     if (state.by === "group") return M.groups.map((n, i) => ({ id: i, name: n, shape: i }));
     return [];
   }
@@ -89,7 +90,7 @@
     const v = u[I[k]]; if (v == null) return "";
     return k === "ai" ? Paint.div((norm(v) - .5) * 2, "sunset") : Paint.seq(norm(v), RAMP[k] || "iridescent");
   }
-  const shapeOf = u => MEAS[state.by].kind !== "cat" ? 0 : state.by === "ed" ? EDS.indexOf(u[I.ed]) : u[I.group] % 9;
+  const shapeOf = u => MEAS[state.by].kind !== "cat" ? 0 : state.by === "ed" ? (Paint.REGION[u[I.ed]] ?? 8) : u[I.group] % 9;
 
   // ---------------------------------------------------------------- how big each dot is
   function radius(u) {
@@ -269,8 +270,11 @@
   window.addEventListener("resize", () => { clearTimeout(window._mz); window._mz = setTimeout(size, 150); });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
   if (window.Paint && Paint.redraw) Paint.redraw(() => { drawKeys(); draw(); });
+  const hash = new URLSearchParams(location.hash.slice(1));
+  const wantCountry = hash.get("country");   // world/map.html#country=Japan opens on one country
+  if (wantCountry && U.some(u => u[I.country] === wantCountry)) { state.country = wantCountry; $("country").value = wantCountry; }
   range(); drawKeys(); size(); places(); stats(); if ($("sort")) $("sort").onchange = e => { state.sort = e.target.value; places(); };
-  const want = new URLSearchParams(location.hash.slice(1)).get("u");
+  const want = hash.get("u");
   const first = want && U.find(u => u[I.id] === want);
   if (first && has(first)) { const q = project(first[I.lat], first[I.lng]); view.x = q[0]; view.y = q[1]; view.k = 18; pick(first); }
 })();

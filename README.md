@@ -1,4 +1,4 @@
-<p align="center"><a href="https://sthsci.github.io/cooked-whatif/"><img src="assets/og/home.png" width="840" alt="High-Dimensional Universities: an open analysis of 3,304 universities. The map of all of them, turned by 120 degrees, is a dodo."></a></p>
+<p align="center"><a href="https://sthsci.github.io/cooked-whatif/"><img src="assets/og/home.png" width="840" alt="High-Dimensional Universities: an open analysis of 3,424 universities. The map of all of them, turned by 120 degrees, is a dodo."></a></p>
 
 <p align="center">
   <a href="https://sthsci.github.io/cooked-whatif/"><img src="https://img.shields.io/badge/site-live-0040c2" alt="Live site"></a>
@@ -10,7 +10,7 @@
 
 # High-Dimensional Universities
 
-**How exposed to AI is your degree?** An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees, retractions and more, on one map, with no single winner. **Live: [sthsci.github.io/cooked-whatif](https://sthsci.github.io/cooked-whatif/)**
+**How exposed to AI is your degree?** An open analysis of 3,424 universities in ten regions: research, AI exposure, pay, fees, retractions and more, on one map, with no single winner. **Live: [sthsci.github.io/cooked-whatif](https://sthsci.github.io/cooked-whatif/)**
 
 Every figure is tagged by how it was made:
 
@@ -27,7 +27,7 @@ Every figure is tagged by how it was made:
 
 | Page | What it shows | Folder |
 |---|---|---|
-| [Every university on one map](https://sthsci.github.io/cooked-whatif/world/atlas.html) | 3,304 universities placed by eleven measures with PCA, UMAP, t-SNE and a Bonsai tree; coloured by region, by profile group (k-means or a mixture model) or by any measure; a Research view with national research organisations, and a view of fame against fees | [`world/`](world/README.md) |
+| [Every university on one map](https://sthsci.github.io/cooked-whatif/world/atlas.html) | 3,424 universities placed by eleven measures with PCA, UMAP, t-SNE and a Bonsai tree; coloured by region, by profile group (k-means or a mixture model) or by any measure; a Research view with national research organisations, and a view of fame against fees | [`world/`](world/README.md) |
 | [University profiles](https://sthsci.github.io/cooked-whatif/university/) | A page for each university: every measure against the world and its own region, its closest matches, any two side by side, and the whole table to sort and filter | [`university/`](university/) |
 | [Design your own ranking](https://sthsci.github.io/cooked-whatif/world/) | Set your own weights on ten measures, see which university comes top, download its card | [`world/`](world/README.md) |
 | [Make any university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | The smallest change to a real league table's recipe that puts a university on top, with a fudge meter and a believability score | [`universities/`](universities/README.md), [`world/`](world/README.md#make-your-university-1-world-edition) |
@@ -43,9 +43,16 @@ Every figure is tagged by how it was made:
 | [United States](https://sthsci.github.io/cooked-whatif/us/) | 698 | Graduates by field, from IPEDS; pay from the College Scorecard | [`us/`](us/README.md) |
 | [Canada](https://sthsci.github.io/cooked-whatif/canada/) | 71 | Graduates by field, from Statistics Canada | [`canada/`](canada/README.md) |
 | [Australia and New Zealand](https://sthsci.github.io/cooked-whatif/anz/) | 42 and 8 | Award completions, from the Department of Education, TEQSA, Education Counts and the TEC | [`anz/`](anz/README.md) |
-| [East Asia](https://sthsci.github.io/cooked-whatif/east-asia/) | 689 | Graduates by field for Taiwan, South Korea and Hong Kong; estimated from research output for mainland China and Macau. Japan has no open data by university and field | [`east-asia/`](east-asia/README.md) |
+| [East Asia](https://sthsci.github.io/cooked-whatif/east-asia/) | 689 | Graduates by field for Taiwan, South Korea and Hong Kong; estimated from research output for mainland China and Macau | [`east-asia/`](east-asia/README.md) |
 | [South and Southeast Asia](https://sthsci.github.io/cooked-whatif/south-asia/) | 564 in 13 countries | Estimated from research output: no country here publishes graduates by university and field | [`south-asia/`](south-asia/README.md) |
 | [Middle East](https://sthsci.github.io/cooked-whatif/middle-east/) | 317 | Graduates by faculty for Turkey, from YÖK; estimated from research output elsewhere | [`middle-east/`](middle-east/README.md) |
+
+Two more regions are in the world pages (the map, the atlas, profiles, the rankings) but have no edition page of their own, because neither country publishes graduates by university and field in a form this site can use. Both are built from research output alone, as mainland China is.
+
+| Region | Universities | Where the mix of subjects comes from | Folder |
+|---|---|---|---|
+| [Switzerland](https://sthsci.github.io/cooked-whatif/world/map.html#country=Switzerland) | 12 | Estimated from research output; every Swiss university the Leiden Ranking covers | [`switzerland/`](switzerland/README.md) |
+| [Japan](https://sthsci.github.io/cooked-whatif/world/map.html#country=Japan) | 108 | Estimated from research output; every Japanese institution the Leiden Ranking covers | [`japan/`](japan/README.md) |
 
 **Students, research fields, careers and UK programmes**
 
@@ -68,12 +75,12 @@ Use the [project DOI](https://doi.org/10.5281/zenodo.25598877) to cite the proje
 
 For the December 2026 edition, cite the archived version below.
 
-> Marsian, J. (2026). *High-Dimensional Universities: an open analysis of 3,304 universities* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25598878
+> Marsian, J. (2026). *High-Dimensional Universities: an open analysis of 3,424 universities* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25598878
 
 ```bibtex
 @misc{hdu2026,
   author    = {Marsian, Jiggle},
-  title     = {High-Dimensional Universities: an open analysis of 3,304 universities},
+  title     = {High-Dimensional Universities: an open analysis of 3,424 universities},
   year      = {2026},
   version   = {2026.12},
   publisher = {Zenodo},

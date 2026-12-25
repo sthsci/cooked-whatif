@@ -1,0 +1,109 @@
+leiden_id,name,country,p,p_top10,pp_top10,p_ssh,p_bmh,p_pse,p_les,p_mcs,ror
+1114,The University of Tokyo,JP,17787.0,1436.0,8.1,1329.0,6030.0,6183.0,1936.0,2309.0,057zh3y96
+1100,Kyoto University,JP,12269.0,876.0,7.1,816.0,4366.0,4361.0,1392.0,1334.0,02kpeqv85
+1106,Osaka University,JP,10312.0,743.0,7.2,380.0,4459.0,4012.0,268.0,1193.0,035t8zc32
+1108,Tohoku University,JP,10256.0,675.0,6.6,479.0,3456.0,4381.0,947.0,994.0,01dq60k83
+1092,Kyushu University,JP,8277.0,534.0,6.5,473.0,3111.0,2995.0,839.0,859.0,00p4k0j84
+55920,Institute of Science Tokyo,JP,7964.0,490.0,6.1,350.0,2911.0,3203.0,335.0,1165.0,05dqf9946
+1107,Hokkaido University,JP,7743.0,451.0,5.8,299.0,3016.0,2550.0,1320.0,558.0,02e16g702
+1102,Nagoya University,JP,7624.0,505.0,6.6,383.0,2956.0,2891.0,594.0,801.0,04chrp450
+1118,University of Tsukuba,JP,5804.0,272.0,4.7,587.0,2429.0,1375.0,614.0,799.0,02956yf07
+1095,Hiroshima University,JP,5638.0,289.0,5.1,497.0,2756.0,1339.0,508.0,538.0,03t78wx29
+1111,Keio University,JP,5298.0,343.0,6.5,467.0,2950.0,1036.0,139.0,706.0,02kn6nx58
+1098,Kobe University,JP,4188.0,229.0,5.5,420.0,2042.0,929.0,414.0,383.0,03tgsfw79
+1091,Chiba University,JP,3835.0,220.0,5.7,233.0,2082.0,843.0,310.0,368.0,01hjzeq58
+1115,Waseda University,JP,3619.0,215.0,5.9,739.0,656.0,1132.0,166.0,926.0,00ntfnx83
+1104,Okayama University,JP,3490.0,184.0,5.3,142.0,2219.0,589.0,274.0,266.0,02pc6pc55
+70017,Osaka Metropolitan University,JP,3374.0,147.0,4.3,137.0,1498.0,1198.0,212.0,330.0,01hvx5h04
+1097,Kanazawa University,JP,2851.0,140.0,4.9,119.0,1599.0,705.0,188.0,240.0,02hwp6a56
+3638,Tokyo University of Science,JP,2623.0,121.0,4.6,171.0,517.0,1317.0,108.0,510.0,05sj3n476
+1443,Nihon University,JP,2394.0,70.0,2.9,122.0,1480.0,472.0,155.0,166.0,05jk51a88
+1099,Kumamoto University,JP,2320.0,143.0,6.1,56.0,1423.0,540.0,130.0,171.0,02cgss904
+1444,Juntendo University,JP,2319.0,146.0,6.3,75.0,2141.0,40.0,21.0,43.0,01692sz90
+1101,Nagasaki University,JP,2227.0,108.0,4.8,92.0,1497.0,338.0,232.0,68.0,058h74p94
+1545,Shinshu University,JP,2137.0,82.0,3.8,52.0,1116.0,639.0,154.0,176.0,0244rem06
+1103,Niigata University,JP,2044.0,98.0,4.8,83.0,1340.0,337.0,161.0,122.0,04ww21r56
+1543,Kindai University,JP,2009.0,111.0,5.5,90.0,1188.0,422.0,187.0,123.0,05kt9ap64
+1442,Yokohama City University,JP,1954.0,115.0,5.9,83.0,1645.0,152.0,40.0,34.0,0135d1r83
+1110,Tokushima University,JP,1916.0,87.0,4.5,69.0,1315.0,339.0,69.0,124.0,044vy1d05
+3656,Tokyo Metropolitan University,JP,1882.0,67.0,3.5,176.0,448.0,703.0,220.0,336.0,00ws30h19
+1093,Gifu University,JP,1838.0,80.0,4.4,44.0,1103.0,389.0,204.0,97.0,024exxj48
+1547,Tokyo University of Agriculture and Technology,JP,1770.0,62.0,3.5,52.0,469.0,719.0,318.0,212.0,00qg0kr10
+9530,Ritsumeikan University,JP,1760.0,81.0,4.6,321.0,392.0,487.0,109.0,450.0,0197nmd03
+3634,University of Toyama,JP,1735.0,72.0,4.2,64.0,1039.0,409.0,95.0,128.0,0445phv87
+1096,Kagoshima University,JP,1727.0,61.0,3.6,44.0,1142.0,191.0,282.0,68.0,03ss88z23
+3645,Jichi Medical University,JP,1662.0,94.0,5.6,42.0,1573.0,17.0,12.0,18.0,010hz0g26
+1544,Kitasato University,JP,1658.0,65.0,3.9,42.0,1337.0,149.0,95.0,34.0,00f2txz25
+1117,Mie University,JP,1617.0,73.0,4.5,48.0,1047.0,307.0,146.0,70.0,01529vy56
+1530,Gunma University,JP,1592.0,57.0,3.6,33.0,1079.0,343.0,31.0,106.0,046fm7598
+3646,Jikei University School of Medicine,JP,1537.0,71.0,4.6,36.0,1458.0,18.0,12.0,13.0,039ygjf22
+1550,Yamaguchi University,JP,1534.0,52.0,3.4,73.0,831.0,328.0,128.0,174.0,03cxys317
+1542,Ehime University,JP,1449.0,53.0,3.6,48.0,791.0,315.0,222.0,74.0,017hkng22
+1548,Tottori University,JP,1374.0,46.0,3.3,84.0,806.0,220.0,193.0,71.0,024yc3q36
+594,Yokohama National University,JP,1355.0,53.0,3.9,80.0,80.0,807.0,107.0,282.0,03zyp6p76
+1549,Yamagata University,JP,1327.0,45.0,3.4,27.0,556.0,497.0,144.0,102.0,00xy44n04
+9506,Fukushima Medical University,JP,1323.0,51.0,3.8,66.0,1135.0,56.0,54.0,13.0,012eh0r35
+1546,Tokai University,JP,1307.0,62.0,4.7,87.0,774.0,233.0,87.0,126.0,01p7qe739
+9515,Toho University,JP,1299.0,50.0,3.9,32.0,1027.0,130.0,52.0,58.0,02hcx7n63
+3637,Kyoto Prefectural University of Medicine,JP,1292.0,79.0,6.1,20.0,1200.0,40.0,19.0,13.0,028vxwa22
+3636,Nagoya City University,JP,1280.0,60.0,4.7,53.0,1092.0,74.0,25.0,36.0,04wn7wc95
+3650,Hirosaki University,JP,1247.0,51.0,4.1,41.0,763.0,254.0,130.0,59.0,02syg0q74
+592,Nagoya Institute of Technology,JP,1242.0,33.0,2.7,43.0,130.0,794.0,38.0,237.0,055yf1005
+18061,Nara Medical University,JP,1222.0,64.0,5.3,22.0,1164.0,15.0,9.0,12.0,045ysha14
+9501,Shizuoka University,JP,1201.0,32.0,2.7,57.0,195.0,572.0,193.0,184.0,01w6wtk13
+3635,Tokyo Women's Medical University,JP,1182.0,42.0,3.6,17.0,1126.0,22.0,9.0,8.0,03kjjhe36
+3648,Tokyo Medical University,JP,1163.0,69.0,5.9,37.0,1078.0,28.0,6.0,14.0,00k5j5c86
+9538,University of Electro-Communications,JP,1158.0,71.0,6.1,70.0,101.0,408.0,28.0,551.0,02x73b849
+9508,Shimane University,JP,1142.0,48.0,4.2,59.0,671.0,206.0,126.0,80.0,01jaaym28
+3643,Nippon Medical School,JP,1141.0,68.0,6.0,15.0,1107.0,8.0,5.0,6.0,00krab219
+3639,Saga University,JP,1123.0,45.0,4.0,42.0,614.0,270.0,112.0,85.0,04f4wg107
+3652,Showa University,JP,1101.0,55.0,5.0,32.0,1011.0,33.0,13.0,11.0,04mzk4q39
+9532,Nara Institute of Science and Technology,JP,1090.0,52.0,4.7,42.0,234.0,464.0,55.0,295.0,05bhada84
+3640,Fukuoka University,JP,1085.0,38.0,3.5,56.0,750.0,165.0,39.0,75.0,04nt8b154
+3647,Sapporo Medical University,JP,1072.0,43.0,4.0,19.0,1032.0,9.0,5.0,8.0,01h7cca57
+18063,Kyushu Institute of Technology,JP,1056.0,48.0,4.5,25.0,116.0,533.0,49.0,334.0,02278tr80
+3653,Saitama University,JP,1030.0,36.0,3.5,87.0,139.0,469.0,155.0,179.0,02evnh647
+53168,Saitama Medical University,JP,1024.0,43.0,4.2,17.0,980.0,14.0,7.0,6.0,04zb31v77
+16441,University of Yamanashi,JP,1018.0,32.0,3.1,29.0,561.0,267.0,72.0,89.0,059x21724
+18062,Fujita Health University,JP,1015.0,59.0,5.8,24.0,944.0,15.0,11.0,21.0,046f6cx68
+3654,University of Miyazaki,JP,1009.0,44.0,4.3,28.0,616.0,142.0,165.0,59.0,0447kww10
+9522,University of the Ryukyus,JP,1008.0,48.0,4.7,56.0,437.0,155.0,279.0,80.0,02z1n9q24
+3659,University of Occupational & Environmental Health,JP,989.0,52.0,5.3,86.0,846.0,19.0,20.0,17.0,020p3h829
+3655,University of Fukui,JP,984.0,31.0,3.1,36.0,529.0,271.0,20.0,128.0,00msqp585
+18572,Osaka Medical and Pharmaceutical University,JP,973.0,53.0,5.5,16.0,864.0,77.0,13.0,3.0,01y2kdt21
+9510,Teikyo University,JP,937.0,52.0,5.5,58.0,760.0,51.0,33.0,35.0,01gaw2478
+9539,Kagawa University,JP,929.0,54.0,5.8,46.0,592.0,111.0,109.0,71.0,04j7mzp05
+9504,Akita University,JP,892.0,29.0,3.3,42.0,531.0,186.0,62.0,72.0,03hv1ad10
+18568,Doshisha University,JP,892.0,18.0,2.0,224.0,179.0,288.0,41.0,161.0,01fxdkm29
+55526,"International University of Health and Welfare, Japan",JP,881.0,44.0,5.0,43.0,802.0,12.0,6.0,19.0,053d3tv41
+9499,Hamamatsu University School of Medicine,JP,872.0,50.0,5.8,31.0,789.0,35.0,7.0,10.0,00ndx3g44
+591,Japan Advanced Institute of Science and Technology,JP,870.0,34.0,3.9,112.0,72.0,327.0,32.0,327.0,03frj4r98
+18566,Meiji University,JP,848.0,24.0,2.9,148.0,145.0,213.0,115.0,227.0,02rqvrp93
+3657,Kyoto Institute of Technology,JP,837.0,24.0,2.9,18.0,143.0,534.0,42.0,101.0,00965ax52
+54823,Okinawa Institute of Science and Technology Graduate University,JP,830.0,109.0,13.1,44.0,202.0,376.0,131.0,78.0,02qg15b79
+9492,Kurume University,JP,827.0,38.0,4.6,20.0,763.0,10.0,8.0,25.0,057xtrt18
+33421,Kansai Medical University,JP,822.0,40.0,4.9,19.0,779.0,11.0,5.0,9.0,001xjdh50
+18570,Aichi Medical University,JP,801.0,40.0,4.9,12.0,771.0,8.0,4.0,6.0,02h6cs343
+18573,University of Hyogo,JP,797.0,19.0,2.4,58.0,109.0,423.0,75.0,131.0,0151bmh98
+3660,Wakayama Medical University,JP,786.0,39.0,5.0,11.0,754.0,11.0,4.0,6.0,005qv5373
+10249,Kansai University,JP,774.0,20.0,2.5,147.0,89.0,358.0,25.0,155.0,03xg1f311
+9527,Oita University,JP,766.0,33.0,4.3,27.0,593.0,80.0,16.0,50.0,01nyv7k26
+53016,Dokkyo Medical University,JP,745.0,35.0,4.7,33.0,689.0,6.0,7.0,10.0,05k27ay38
+53140,Shibaura Institute of Technology,JP,732.0,37.0,5.0,59.0,86.0,296.0,46.0,245.0,020wjcq07
+18064,Chuo University,JP,712.0,26.0,3.7,163.0,82.0,233.0,52.0,182.0,03qvqb743
+9525,Kochi University,JP,689.0,20.0,2.9,22.0,428.0,75.0,149.0,15.0,01xxp6985
+9535,Toyohashi University of Technology,JP,681.0,23.0,3.4,41.0,49.0,379.0,44.0,168.0,04ezg6d83
+18567,St. Marianna University School of Medicine,JP,664.0,38.0,5.7,14.0,636.0,7.0,4.0,4.0,043axf581
+9533,Iwate Medical University,JP,664.0,26.0,4.0,9.0,616.0,24.0,10.0,6.0,04cybtr86
+9520,Shiga University of Medical Science,JP,639.0,34.0,5.3,8.0,607.0,15.0,3.0,6.0,00d8gp927
+593,Nagaoka University of Technology,JP,619.0,20.0,3.3,15.0,64.0,405.0,38.0,96.0,00ys1hz88
+70060,Hosei University,JP,616.0,31.0,5.0,148.0,58.0,146.0,31.0,233.0,00bx6dj65
+16383,Kwansei Gakuin University,JP,612.0,22.0,3.6,153.0,100.0,223.0,44.0,91.0,02qf2tx24
+55548,"The Graduate University for Advanced Studies, SOKENDAI",JP,570.0,44.0,7.7,33.0,124.0,257.0,85.0,71.0,0516ah480
+53136,Ibaraki University,JP,569.0,15.0,2.7,23.0,67.0,248.0,110.0,121.0,00sjd5653
+53137,Kanazawa Medical University,JP,534.0,23.0,4.2,10.0,504.0,9.0,7.0,4.0,0535cbe18
+53164,Kawasaki Medical School,JP,532.0,31.0,5.7,7.0,514.0,3.0,7.0,2.0,059z11218
+53139,Kyorin University,JP,528.0,31.0,6.0,14.0,490.0,8.0,4.0,13.0,0188yz413
+53167,Okayama University of Science,JP,526.0,23.0,4.4,28.0,152.0,159.0,69.0,118.0,05aevyc10
+9957,United Nations University,JP,439.0,65.0,14.7,267.0,40.0,11.0,104.0,16.0,01cdrde68
+3658,Hyogo Medical University,JP,400.0,20.0,5.0,5.0,381.0,5.0,3.0,6.0,001yc7927

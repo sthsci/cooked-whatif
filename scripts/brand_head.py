@@ -79,7 +79,7 @@ def preview(key, title, desc, url):
         return []
     e, pic = html.escape, f"{SITE}assets/og/{key}.png"
     og = {"type": "website", "site_name": "High-Dimensional Universities", "title": title, "description": short(desc), "url": url, "image": pic, "image:width": 1200, "image:height": 630,
-          "image:alt": ALT.get(key, "The map of 3,304 universities, with those of this edition in colour")}
+          "image:alt": ALT.get(key, "The map of 3,424 universities, with those of this edition in colour")}
     return [f'<link rel="canonical" href="{url}">', *[f'<meta property="og:{k}" content="{e(str(v))}">' for k, v in og.items()], '<meta name="twitter:card" content="summary_large_image">']
 
 
@@ -128,7 +128,7 @@ def sitemap(reg):
 
 def cite(reg):
     """CITATION.cff (GitHub's "Cite this repository") and .zenodo.json (what Zenodo writes on the record when a release is archived)."""
-    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,304 universities in eight regions, put on one scale and drawn "
+    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,424 universities in ten regions, put on one scale and drawn "
              "with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. "
              "Every figure is tagged as measured, modelled or AI-rated.")
     words = ["higher education", "universities", "bibliometrics", "dimensionality reduction", "UMAP", "AI exposure", "retractions", "open data"]

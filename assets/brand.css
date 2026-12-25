@@ -17,9 +17,9 @@ html:root {
      Profile groups: "bright", with the grey of "dark". Regions: "muted" without sand; the smallest difference between two
      (CIEDE2000) is 15 in normal, green-blind and red-blind sight. --on-…: the ink that can be read on it. */
   --g0: #4477aa; --g1: #ee6677; --g2: #228833; --g3: #ccbb44; --g4: #66ccee; --g5: #aa3377; --g6: #444444; --g7: #332288; --g8: #44aa99; --g9: #999933; --g10: #882255; --g11: #ddcc77;
-  --uk: #332288; --eu: #882255; --us: #117733; --ca: #cc6677; --anz: #aa4499; --ea: #999933; --sa: #88ccee; --me: #44aa99; --other: #666666;
-  --r-uk: #332288; --r-eu: #882255; --r-us: #117733; --r-ca: #cc6677; --r-anz: #aa4499; --r-ea: #999933; --r-sa: #88ccee; --r-me: #44aa99;
-  --on-uk: #ffffff; --on-eu: #ffffff; --on-us: #ffffff; --on-ca: #000000; --on-anz: #ffffff; --on-ea: #000000; --on-sa: #000000; --on-me: #000000; --on-other: #ffffff;
+  --uk: #332288; --eu: #882255; --us: #117733; --ca: #cc6677; --anz: #aa4499; --ea: #999933; --sa: #88ccee; --me: #44aa99; --ch: #bbcc33; --jp: #0077bb; --other: #666666;
+  --r-uk: #332288; --r-eu: #882255; --r-us: #117733; --r-ca: #cc6677; --r-anz: #aa4499; --r-ea: #999933; --r-sa: #88ccee; --r-me: #44aa99; --r-ch: #bbcc33; --r-jp: #0077bb;
+  --on-uk: #ffffff; --on-eu: #ffffff; --on-us: #ffffff; --on-ca: #000000; --on-anz: #ffffff; --on-ea: #000000; --on-sa: #000000; --on-me: #000000; --on-ch: #000000; --on-jp: #ffffff; --on-other: #ffffff;
   /* families of similar universities, degree levels, kinds of university (regional and course pages) */
   --fam1: #332288; --fam2: #cc6677; --fam3: #117733; --fam4: #999933; --fam5: #aa4499; --fam6: #44aa99; --fam7: #88ccee; --fam8: #882255;
   --ug: #4477aa; --pgt: #ee6677; --pgr: #228833; --mres: #aa3377; --f-eng: #4477aa; --f-sci: #228833; --f-med: #ee6677; --f-bus: #ccbb44; --f-com: #444444; --single: #4477aa;
@@ -42,9 +42,9 @@ html:root {
     --dodo-tail: #aaccee; --dodo-wing: #cceeff; --dodo-line: #0e151f;
     /* on a dark page the same schemes, but only colours with a contrast of 3 or more; the smallest difference between two regions is 14 */
     --g0: #4477aa; --g1: #ee6677; --g2: #228833; --g3: #ccbb44; --g4: #66ccee; --g5: #aa3377; --g6: #dddddd; --g7: #6699cc; --g8: #44aa99; --g9: #999933; --g10: #ffaabb; --g11: #ddcc77;
-    --uk: #6699cc; --eu: #ee6677; --us: #228833; --ca: #ffaabb; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --other: #aaaaaa;
-    --r-uk: #6699cc; --r-eu: #ee6677; --r-us: #228833; --r-ca: #ffaabb; --r-anz: #eedd88; --r-ea: #aaaa00; --r-sa: #99ddff; --r-me: #117788;
-    --on-uk: #000000; --on-eu: #000000; --on-us: #ffffff; --on-ca: #000000; --on-anz: #000000; --on-ea: #000000; --on-sa: #000000; --on-me: #ffffff; --on-other: #000000;
+    --uk: #6699cc; --eu: #ee6677; --us: #228833; --ca: #ffaabb; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --ch: #bbcc33; --jp: #44bb99; --other: #aaaaaa;
+    --r-uk: #6699cc; --r-eu: #ee6677; --r-us: #228833; --r-ca: #ffaabb; --r-anz: #eedd88; --r-ea: #aaaa00; --r-sa: #99ddff; --r-me: #117788; --r-ch: #bbcc33; --r-jp: #44bb99;
+    --on-uk: #000000; --on-eu: #000000; --on-us: #ffffff; --on-ca: #000000; --on-anz: #000000; --on-ea: #000000; --on-sa: #000000; --on-me: #ffffff; --on-ch: #000000; --on-jp: #000000; --on-other: #000000;
     --fam1: #6699cc; --fam2: #ee6677; --fam3: #228833; --fam4: #aaaa00; --fam5: #ffaabb; --fam6: #117788; --fam7: #99ddff; --fam8: #eedd88;
     --ug: #4477aa; --pgt: #ee6677; --pgr: #228833; --mres: #ffaabb; --f-eng: #4477aa; --f-sci: #228833; --f-med: #ee6677; --f-bus: #ccbb44; --f-com: #dddddd; --single: #6699cc;
     --div-lo: #4a7bb7; --div-mid: #8893a3; --div-hi: #f67e4b; --div-neg: #4a7bb7; --div-pos: #f67e4b; --pos: #6699cc; --neg: #f67e4b; --up: #92c5de; --down: #f4a582;
@@ -64,9 +64,9 @@ html:root[data-theme="dark"] {
   --dodo-tail: #aaccee; --dodo-wing: #cceeff; --dodo-line: #0e151f;
   /* on a dark page the same schemes, but only colours with a contrast of 3 or more; the smallest difference between two regions is 14 */
   --g0: #4477aa; --g1: #ee6677; --g2: #228833; --g3: #ccbb44; --g4: #66ccee; --g5: #aa3377; --g6: #dddddd; --g7: #6699cc; --g8: #44aa99; --g9: #999933; --g10: #ffaabb; --g11: #ddcc77;
-  --uk: #6699cc; --eu: #ee6677; --us: #228833; --ca: #ffaabb; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --other: #aaaaaa;
-  --r-uk: #6699cc; --r-eu: #ee6677; --r-us: #228833; --r-ca: #ffaabb; --r-anz: #eedd88; --r-ea: #aaaa00; --r-sa: #99ddff; --r-me: #117788;
-  --on-uk: #000000; --on-eu: #000000; --on-us: #ffffff; --on-ca: #000000; --on-anz: #000000; --on-ea: #000000; --on-sa: #000000; --on-me: #ffffff; --on-other: #000000;
+  --uk: #6699cc; --eu: #ee6677; --us: #228833; --ca: #ffaabb; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --ch: #bbcc33; --jp: #44bb99; --other: #aaaaaa;
+  --r-uk: #6699cc; --r-eu: #ee6677; --r-us: #228833; --r-ca: #ffaabb; --r-anz: #eedd88; --r-ea: #aaaa00; --r-sa: #99ddff; --r-me: #117788; --r-ch: #bbcc33; --r-jp: #44bb99;
+  --on-uk: #000000; --on-eu: #000000; --on-us: #ffffff; --on-ca: #000000; --on-anz: #000000; --on-ea: #000000; --on-sa: #000000; --on-me: #ffffff; --on-ch: #000000; --on-jp: #000000; --on-other: #000000;
   --fam1: #6699cc; --fam2: #ee6677; --fam3: #228833; --fam4: #aaaa00; --fam5: #ffaabb; --fam6: #117788; --fam7: #99ddff; --fam8: #eedd88;
   --ug: #4477aa; --pgt: #ee6677; --pgr: #228833; --mres: #ffaabb; --f-eng: #4477aa; --f-sci: #228833; --f-med: #ee6677; --f-bus: #ccbb44; --f-com: #dddddd; --single: #6699cc;
   --div-lo: #4a7bb7; --div-mid: #8893a3; --div-hi: #f67e4b; --div-neg: #4a7bb7; --div-pos: #f67e4b; --pos: #6699cc; --neg: #f67e4b; --up: #92c5de; --down: #f4a582;

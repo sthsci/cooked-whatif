@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MIN_PAPERS = 500
 spec = importlib.util.spec_from_file_location("retractions", Path(__file__).resolve().parent / "retractions.py"); R0 = importlib.util.module_from_spec(spec); spec.loader.exec_module(R0)
 WORLD = [54372, 56610139]      # articles and reviews of 2015-2024 in OpenAlex, December 2026: marked as retracted, all
-EDS = ["uk", "eu", "us", "ca", "anz", "ea", "sa", "me"]
+EDS = ["uk", "eu", "us", "ca", "anz", "ea", "sa", "me", "ch", "jp"]
 T = np.linspace(-6, 6, 121)
 
 
@@ -61,8 +61,13 @@ def main():
     for x in csv.DictReader(open(ROOT / "data" / "sources" / "openalex_papers.csv")):
         papers[x["counts_for"]] = papers.get(x["counts_for"], 0) + int(x["papers_2015_2024"]); marked[x["counts_for"]] = marked.get(x["counts_for"], 0) + int(x["marked_retracted"])
     n = np.array([papers.get(u["ror"], 0) if u["ror"] else 0 for u in U], float); oa = np.array([marked.get(u["ror"], 0) if u["ror"] else 0 for u in U], float); ok = n >= MIN_PAPERS
-    X = {k: np.array([float(R[u["id"]][k]) for u in U]) for k in keys + [k + "_h" for k in keys]}; pri = {}
-    known = X["retracted"].copy(); X["retracted"] = np.maximum(oa - np.array([float(R[u["id"]]["forged"]) for u in U]), known)
+    # a university the retraction tables do not reach yet (a new edition, before its papers are counted) counts zero
+    get = lambda u, k: float(R.get(u["id"], {}).get(k, 0) or 0)
+    X = {k: np.array([get(u, k) for u in U]) for k in keys + [k + "_h" for k in keys]}; pri = {}
+    known = X["retracted"].copy(); X["retracted"] = np.maximum(oa - np.array([get(u, "forged") for u in U]), known)
+    missing = [u["id"] for u in U if u["id"] not in R]
+    if missing:
+        print(f"{len(missing)} universities are not in data/retractions.csv yet (no papers counted): {missing[:3]}...")
     for k in keys:
         pri[k] = []
         for c in (X[k], X[k] - X[k + "_h"]):

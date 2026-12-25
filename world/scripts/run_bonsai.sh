@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reconstruct the Bonsai tree of all 3,304 universities in the world pool with the official Bonsai code, then lay it
+# Reconstruct the Bonsai tree of all 3,424 universities in the world pool with the official Bonsai code, then lay it
 # out for the atlas with Bonsai-scout's layout.
 #
 #   BONSAI_DIR=/path/to/Bonsai-data-representation PYTHON=/path/to/venv/bin/python [NP=4] scripts/run_bonsai.sh
@@ -11,7 +11,7 @@
 # NP > 1 runs it on NP cores through MPI (needs mpi4py and an MPI installation); NP=1 (default) uses one core.
 #
 # Input (written by `python3 -I scripts/bonsai_world.py prep`): data/bonsai_input/
-#   features.txt             the 11 space measures x 3,304 universities, z-scored, capped at +-3, weighted by block
+#   features.txt             the 11 space measures x 3,424 universities, z-scored, capped at +-3, weighted by block
 #   standard_deviations.txt  matching error bars (0.1 measured, 0.5 estimated, 5.0 missing, 0.1 to 1 for retraction rates; times the same weights)
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"

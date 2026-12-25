@@ -2,7 +2,7 @@
 cff-version: 1.2.0
 message: "If you use this site or its data, please cite it as below, and the sources behind the figures you use."
 type: dataset
-title: "High-Dimensional Universities: an open analysis of 3,304 universities"
+title: "High-Dimensional Universities: an open analysis of 3,424 universities"
 version: "2026.12"
 date-released: 2026-12-24
 authors:
@@ -19,7 +19,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25598877
     description: All editions; leads to the newest
-abstract: "Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,304 universities in eight regions, put on one scale and drawn with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. Every figure is tagged as measured, modelled or AI-rated."
+abstract: "Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,424 universities in ten regions, put on one scale and drawn with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. Every figure is tagged as measured, modelled or AI-rated."
 keywords:
   - higher education
   - universities

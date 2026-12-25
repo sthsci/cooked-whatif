@@ -2,7 +2,7 @@
 
 Live: [sthsci.github.io/cooked-whatif/retractions](https://sthsci.github.io/cooked-whatif/retractions/)
 
-How many of each university's papers were retracted, and why, for 3,046 of the 3,304 universities on the [atlas](../world/README.md#every-university-on-one-map). **A retraction names a paper, not a guilty university**: papers have authors at several places, and notices often do not say who was at fault.
+How many of each university's papers were retracted, and why, for 3,046 of the 3,424 universities on the [atlas](../world/README.md#every-university-on-one-map). **A retraction names a paper, not a guilty university**: papers have authors at several places, and notices often do not say who was at fault.
 
 ## What is counted
 

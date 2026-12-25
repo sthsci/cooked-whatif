@@ -1,0 +1,13 @@
+leiden_id,name,country,p,p_top10,pp_top10,p_ssh,p_bmh,p_pse,p_les,p_mcs,ror
+703,ETH Zürich,CH,10512.0,1966.0,18.7,982.0,1772.0,3768.0,1813.0,2178.0,05a28rw58
+704,University of Zurich,CH,10330.0,1524.0,14.8,1815.0,6170.0,901.0,715.0,729.0,02crff812
+693,University of Bern,CH,7489.0,1032.0,13.8,1104.0,4524.0,673.0,789.0,399.0,02k7v4d05
+696,University of Geneva,CH,6117.0,853.0,14.0,1129.0,3061.0,1105.0,403.0,419.0,01swzsf04
+697,Ecole Polytechnique Fédérale de Lausanne,CH,6079.0,992.0,16.3,349.0,914.0,2944.0,367.0,1505.0,02s376052
+690,University of Basel,CH,5810.0,838.0,14.4,753.0,3611.0,739.0,398.0,308.0,02s6k3f65
+698,University of Lausanne,CH,5505.0,779.0,14.2,1157.0,3309.0,186.0,579.0,274.0,019whta54
+695,University of Fribourg,CH,1522.0,184.0,12.1,401.0,485.0,310.0,174.0,151.0,022fs9h90
+699,Università della Svizzera italiana,CH,962.0,130.0,13.5,208.0,428.0,42.0,11.0,273.0,03c4atk17
+702,University of St Gallen,CH,887.0,125.0,14.1,501.0,212.0,20.0,20.0,134.0,0561a3s31
+701,University of Neuchâtel,CH,738.0,85.0,11.5,329.0,70.0,58.0,189.0,92.0,00vasag41
+700,University of Lucerne,CH,427.0,40.0,9.4,132.0,276.0,3.0,4.0,13.0,00kgrkn83

@@ -104,6 +104,8 @@ NEW_EDITIONS = [
     ("ea", "east-asia", lambda r: _place(r)),
     ("sa", "south-asia", lambda r: _place(r)),
     ("me", "middle-east", lambda r: _place(r)),
+    ("ch", "switzerland", lambda r: f"{r.where}, Switzerland" if isinstance(r.where, str) and r.where else "Switzerland"),
+    ("jp", "japan", lambda r: f"{r.where}, Japan" if isinstance(r.where, str) and r.where else "Japan"),
 ]
 
 

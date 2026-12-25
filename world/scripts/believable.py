@@ -1,6 +1,6 @@
 """
 How believable is a league table? World edition of the Bayesian model in ../../universities/scripts/believable.py,
-over all 3,304 universities of the regional editions (number_one.py).
+over all 3,424 universities of the regional editions (number_one.py).
 
 Each university u has a latent standing theta_u, explained partly by our measures:
     theta_u = Z_u . beta + tau * eta_u,           beta ~ N(0, 0.5), tau ~ HalfNormal(0.5), eta_u ~ N(0, 1)
@@ -103,7 +103,7 @@ def main():
         rebuilt[t[0]] = dict(believability=round(bel, 3), rho=round(rho, 3))
         print(f"  rebuilt {t[3]:7} rho {rho:.2f}  believability {bel:.0%}")
     lead = np.argsort(-first)[:8]
-    print("honest chance of #1 (all 3,304):", ", ".join(f"{U[i]['short']} {first[i]:.1%}" for i in lead))
+    print("honest chance of #1 (all 3,424):", ", ".join(f"{U[i]['short']} {first[i]:.1%}" for i in lead))
 
     labels = {m[0]: m[4] for m in no.MEASURES}
     blob = dict(

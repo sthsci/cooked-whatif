@@ -1,6 +1,6 @@
 """
 "Make your university #1", world edition: the smallest change to a real league table's recipe that puts a university
-top among all 3,304 universities of the regional editions (the World #1 pool, data/world.csv).
+top among all 3,424 universities of the regional editions (the World #1 pool, data/world.csv).
 
 Same method and solver as the UK, EU and US editions (../../universities/scripts/number_one.py):
 1. Rebuild each table (THE World University Rankings 2027, ARWU 2025, Leiden Ranking Open Edition 2026) as a recipe:
@@ -15,7 +15,7 @@ THE and ARWU positions are their world positions, the same editions for every re
 and ARWU 2025 lists (data/sources/*_uk.csv), matched by name, as the other regions' were. Leiden publishes no single
 ranking, so its position is by number of highly cited papers among the universities here, as in the other editions.
 
-Measures are z-scored across all 3,304 universities and capped at 4 standard deviations; a missing value counts as
+Measures are z-scored across all 3,424 universities and capped at 4 standard deviations; a missing value counts as
 average (the UK edition has no business share; 22 universities have no research figures).
 
     python3 -I scripts/number_one.py      # writes number-one-data.js (about four minutes on 12 cores)
@@ -36,9 +36,9 @@ ROOT = Path(__file__).resolve().parent.parent
 TOP = ROOT.parent
 UK_SCRIPT = TOP / "universities" / "scripts" / "number_one.py"
 Z_CAP = 4.0
-EDDIR = {"uk": "universities", "eu": "eu", "us": "us", "ca": "canada", "anz": "anz", "ea": "east-asia", "sa": "south-asia", "me": "middle-east"}
+EDDIR = {"uk": "universities", "eu": "eu", "us": "us", "ca": "canada", "anz": "anz", "ea": "east-asia", "ch": "switzerland", "jp": "japan", "sa": "south-asia", "me": "middle-east"}
 REGION = {"uk": "the UK", "eu": "the EU", "us": "the US", "ca": "Canada", "anz": "Australia and New Zealand",
-          "ea": "East Asia", "sa": "South and Southeast Asia", "me": "the Middle East"}
+          "ea": "East Asia", "sa": "South and Southeast Asia", "me": "the Middle East", "ch": "Switzerland", "jp": "Japan"}
 THE_COUNTRIES = {"Netherlands", "United States", "United Kingdom", "United Arab Emirates", "Philippines"}
 
 # key, dims field, transform, sign, label, word for the ranking's name, kind
@@ -113,7 +113,12 @@ def rank_value(r):
 
 
 def edition(ed):
-    t = (TOP / EDDIR[ed] / "data.js").read_text(encoding="utf-8")
+    """The edition's own table of universities. Switzerland and Japan are regions of the world pool with no
+    edition page of their own, so they have no data.js and contribute nothing extra here."""
+    f = TOP / EDDIR[ed] / "data.js"
+    if not f.exists():
+        return {}
+    t = f.read_text(encoding="utf-8")
     return {u["id"]: u for u in json.loads(t[t.index("{"): t.rindex("}") + 1])["universities"]}
 
 
@@ -124,7 +129,10 @@ def printed_ranks(ed, ids):
         arwu = {norm(r["name"]): r["rank"] for r in csv.DictReader(open(ROOT / "data" / "sources" / "arwu_2025_uk.csv", encoding="utf-8"))}
         look = lambda table, name: table.get(norm(UK_ALIAS.get(name, name))) or table.get(norm(name))  # the alias, else the name
         return {i: (look(the, name), look(arwu, name)) for i, name in ids.items()}
-    rows = {r["id"]: r for r in csv.DictReader(open(TOP / EDDIR[ed] / "data" / "universities.csv", encoding="utf-8"))}
+    f = TOP / EDDIR[ed] / "data" / "universities.csv"
+    if not f.exists():
+        return {i: (None, None) for i in ids}
+    rows = {r["id"]: r for r in csv.DictReader(open(f, encoding="utf-8"))}
     return {i: ((rows[i].get("rank_the") or None) if i in rows else None, (rows[i].get("rank_arwu") or None) if i in rows else None) for i in ids}
 
 

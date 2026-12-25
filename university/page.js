@@ -8,8 +8,10 @@
   const BY = new Map(U.map(u => [u.id, u]));
   const K = Object.fromEntries(M.map((m, j) => [m[0], j]));
   const LOG = new Set(["research", "profile", "age", "retract"]), RANKED = new Set(["research", "impact", "profile", "age"]);
-  const PAGE = { uk: "../universities/", eu: "../eu/", us: "../us/", ca: "../canada/", anz: "../anz/", ea: "../east-asia/", sa: "../south-asia/", me: "../middle-east/" };
-  const THE = { uk: "the UK", eu: "the EU", us: "the US", ca: "Canada", anz: "Australia and New Zealand", ea: "East Asia", sa: "South and Southeast Asia", me: "the Middle East" };
+  /* Switzerland and Japan are regions of the world pool with no edition page of their own: their link opens the world map on that country. */
+  const PAGE = { uk: "../universities/", eu: "../eu/", us: "../us/", ca: "../canada/", anz: "../anz/", ea: "../east-asia/", sa: "../south-asia/", me: "../middle-east/",
+    ch: "../world/map.html#country=Switzerland", jp: "../world/map.html#country=Japan" };
+  const THE = { uk: "the UK", eu: "the EU", us: "the US", ca: "Canada", anz: "Australia and New Zealand", ea: "East Asia", sa: "South and Southeast Asia", me: "the Middle East", ch: "Switzerland", jp: "Japan" };
   const BOX = [0, 1].flatMap(k => { const a = U.map(u => u.xy[k]); return [Math.min(...a), Math.max(...a)]; });  // the map's extent
   let S = null;  // window.SiteNav, once the shell is up
   const nf = (v, d = 0) => v.toLocaleString("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -162,12 +164,12 @@
   const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const text = U.map(u => fold(`${u.name} ${u.short} ${u.where} ${u.country}`));
   function table(keep) {
-    document.title = "University profiles: 3,304 universities, measure by measure";
+    document.title = "University profiles: 3,424 universities, measure by measure";
     if (!keep) {
       head.className = ""; head.innerHTML = plain;
-      const lede = head.querySelector(".lede"); lede.insertAdjacentHTML("afterend", `<div class="tags">${S.kindTag("measured")}${S.kindTag("modelled")}<span class="tag">${S.ICON.place}3,304 universities, eight regions</span><span class="tag">${S.ICON.edition}Edition ${S.EDITION}</span><a class="tag" href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/world.csv">${S.ICON.data}Open data (CSV)</a><button type="button" class="tag" data-cite>${S.ICON.cite}Cite and sources</button></div>`);
+      const lede = head.querySelector(".lede"); lede.insertAdjacentHTML("afterend", `<div class="tags">${S.kindTag("measured")}${S.kindTag("modelled")}<span class="tag">${S.ICON.place}3,424 universities, eight regions</span><span class="tag">${S.ICON.edition}Edition ${S.EDITION}</span><a class="tag" href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/world.csv">${S.ICON.data}Open data (CSV)</a><button type="button" class="tag" data-cite>${S.ICON.cite}Cite and sources</button></div>`);
       view.innerHTML = `<div class="ctl"><label>Search<input type="search" id="q" placeholder="Name or place" value=""></label>
-        <label>Region<select id="r"><option value="">All eight regions</option>${Object.entries(S.REGIONS).map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
+        <label>Region<select id="r"><option value="">All ten regions</option>${Object.entries(S.REGIONS).map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
         <label>Country<select id="c"></select></label>
         <label>Profile group<select id="g"><option value="">All seven groups</option>${D.groups.map((g, i) => `<option value="${i}">${g[0]}</option>`).join("")}</select></label>
         <label>Sort by<select id="s">${M.map(m => `<option value="${m[0]}">${m[1]}</option>`).join("")}</select></label></div>
