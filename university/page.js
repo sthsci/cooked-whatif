@@ -61,7 +61,7 @@
     head.className = "one";
     head.innerHTML = v ? `<div class="kicker"><a href="#" style="color:inherit">University profiles</a> · side by side</div><h1>${S.esc(u.name)} and ${S.esc(v.name)}</h1>`
       : `<div class="kicker"><a href="#" style="color:inherit">University profiles</a> · ${S.REGIONS[u.ed]}</div><div class="who">${S.badge(u, true)}<h1>${S.esc(u.name)}</h1></div>
-        <p class="lede">${S.esc(place(u))}${u.founded ? ` · founded in ${u.founded < 0 ? `${-u.founded} BC` : u.founded}` : ""}. Its profile fits the group “${g[0]}” (${g[1]}), with ${nf(g[2] - 1)} others.</p>`;
+        <p class="lede">${S.esc(place(u))}${u.founded ? ` · founded in ${u.founded < 0 ? `${-u.founded} BC` : u.founded}` : ""}. Its profile fits the group “${g[0]}” (${g[1]}), with ${nf(g[2] - 1)} others.</p>${u.id === "uk:10003270" ? `<p class="notice"><b>This is Imperial's old logo, and only the old one. On purpose.</b> The new one, from 2024, is ugly in our opinion. <a href="../imperial/new-logo.html">What 350 survey answers, 8,140 signatures and seven models say about it</a>.</p>` : ""}`;
     head.insertAdjacentHTML("beforeend", `<div class="tags">${["measured", "modelled"].concat(us.some(x => x.rated.some(Boolean)) ? ["rated"] : []).map(k => S.kindTag(k)).join("")}<span class="tag">${S.ICON.edition}Edition ${S.EDITION}</span><button type="button" class="tag" data-cite>${S.ICON.cite}Cite and sources</button></div>
       <div class="acts"><button type="button" class="btn go" id="cmp">${v ? "Compare with another" : "Compare with…"}</button>${v ? `<a class="btn" href="${link(u)}">Only ${S.esc(u.short || u.name)}</a><a class="btn" href="${link(v)}">Only ${S.esc(v.short || v.name)}</a>` : `<a class="btn" href="../world/atlas.html#m=umap&c=group&u=${encodeURIComponent(u.id)}">Show on the map</a>`}<button type="button" class="btn" data-find>Find another</button><a class="btn" href="#">All universities</a></div>`);
     const tile = (j, unit) => `<div class="t"><b>${val(j, u.raw[j])}${unit && u.raw[j] != null ? ` <small>${unit}</small>` : ""}${est(u, j) ? `<span class="est" style="margin-left:8px" title="${est(u, j)}">est.</span>` : ""}</b><span>${M[j][1]}</span><span>${say(j, u)}</span>${u.raw[j] == null || !RANKED.has(M[j][0]) ? "" : `<span>${sayIn(j, u)}</span>`}</div>`;
@@ -76,7 +76,7 @@
         <div class="panel ms${v ? " duo" : ""}">${v ? `<div class="mr h"><span></span><span class="strip" style="height:auto"></span><span class="v"><i class="dot"></i>${S.esc(u.short || u.name)}</span><span class="v"><i class="dot b"></i>${S.esc(v.short || v.name)}</span></div>` : ""}${M.map((_, j) => row(j)).join("")}</div>
         ${any ? `<p class="note"><span class="est">est.</span> marks an estimate; hold the pointer over it to see from what. <a href="../methods/#gaps">How gaps are filled</a></p>` : ""}</section>` +
       where(us) + (v ? "" : retracted(u)) + rated(us) + (v ? "" : further(u));
-    drawMini(us);
+    drawMini(us); credit(us);
     document.getElementById("cmp").onclick = () => pickOther(u);
   }
 
@@ -87,6 +87,15 @@
     return `<section><h2>${us.length > 1 ? "Where they sit" : "Where it sits, and its nearest matches"}</h2><div class="place"><div class="panel"><canvas id="mini" role="img" aria-label="Map of all universities with ${us.map(x => S.esc(x.name)).join(" and ")} marked"></canvas></div>
       <div class="panel"><p class="sub" style="margin:0">${us.length > 1 ? "On the map of all universities, near means alike in eleven measures." : `The universities closest to ${S.esc(u.short || u.name)} in all eleven measures${list.length > 3 ? ", the last one from another region" : ""}.`}</p><ul class="near">${list.map(x => `<li>${mini(x)}</li>`).join("")}</ul>${us.length > 1 ? "" : fame}</div></div></section>`;
   }
+  // where the logos come from, under the page
+  async function credit(us) {
+    const box = document.getElementById("logocredit"); if (!box) return; box.textContent = "";
+    if (!us.some(u => S.logo(u.id) || S.logo(u.id, "w"))) return;
+    credit.rows = credit.rows || fetch(S.at("assets/logos/credits.csv")).then(r => r.text()).then(t => t.split(/\r?\n/).slice(1).map(l => [...l.matchAll(/("(?:[^"]|"")*"|[^,]*)(?:,|$)/g)].map(m => m[1].replace(/^"|"$/g, "").replace(/""/g, '"'))));
+    const rows = await credit.rows.catch(() => []), mine = us.flatMap(u => rows.filter(r => r[0].split(" ").includes(u.id)));
+    box.innerHTML = mine.map(r => `<b>Logo${us.length > 1 ? ` of ${S.esc(r[1])}` : ""}.</b> <a href="${S.esc(r[4])}">${S.esc(r[3])}</a>${r[5] ? ` by ${S.esc(r[5])}` : ""}, ${r[7] ? `<a href="${S.esc(r[7])}">${S.esc(r[6])}</a>` : S.esc(r[6])}, from Wikimedia Commons${r[8] ? `; ${S.esc(r[8])}` : ""}.`).join(" ") + (mine.length ? ` It ${mine.length > 1 ? "and the other belong to their universities" : "belongs to the university"} and is shown only to tell universities apart. No university has any part in this site.` : "");
+  }
+
   function drawMini(us) {
     const cv = document.getElementById("mini");
     if (!cv) return;

@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.2", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.3", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -308,14 +308,25 @@
     if (!w.length) return name.slice(0, 2).toUpperCase();
     return w.length === 1 ? w[0][0].toUpperCase() + (w[0][1] || "").toLowerCase() : w.slice(0, 3).map(x => x[0].toUpperCase()).join("");
   }
-  const badge = (u, big = "") => { const t = u.b || initials(u.name, u.short); return `<span class="ubadge${big ? " big" : ""}" style="--c:var(--${u.ed});--t:var(--on-${u.ed})${t.length === 3 ? "" : `;font-size:${((big ? 25 : 13) * [0, 1.5, 1.22, 1, .82, .68][t.length]).toFixed(1)}px`}" aria-hidden="true">${esc(t)}</span>`; };
+  // A university's own logo where a free one exists (assets/logos/), otherwise a tile with its letters. For Imperial it is the old logo, on purpose.
+  let logos = null;
+  const logo = (id, kind = "s") => {
+    if (!window.LOGOS || !id) return "";
+    if (!logos) { logos = { s: new Map(), w: new Map(), long: new Map() }; for (const k in logos) for (const e of LOGOS[k].split(" ")) { const a = e.split("="); a.forEach(x => logos[k].set(x, a[0].replace(":", "-"))); } }
+    const f = logos[kind].get(id.replace(/^s:/, "st:")); return f ? at(`assets/logos/${kind === "w" ? "wide/" : ""}${f}.webp`) : "";
+  };
+  const badge = (u, big = "") => {
+    const small = logo(u.id), wide = (big || !small && !logo(u.id, "long")) && logo(u.id, "w"), pic = wide || small; if (pic) return `<span class="ubadge pic${big ? " big" : ""}${wide ? (big ? " wide" : " strip") : ""}" aria-hidden="true"${u.id === "uk:10003270" ? ` title="Imperial's old logo, on purpose"` : ""}><img src="${pic}" alt="" decoding="async"></span>`;
+    const t = u.b || initials(u.name, u.short); return `<span class="ubadge${big ? " big" : ""}" style="--c:var(--${u.ed});--t:var(--on-${u.ed})${t.length === 3 ? "" : `;font-size:${((big ? 25 : 13) * [0, 1.5, 1.22, 1, .82, .68][t.length]).toFixed(1)}px`}" aria-hidden="true">${esc(t)}</span>`;
+  };
   function withList(then) {
     if (list) return then();
     const ready = () => {
       list = (window.FIND || []).map(([id, name, short, where, more, b]) => ({ id, name, short, where, b, more: more ? more.split(" | ").map(fold) : [], ed: id.split(":")[0], fn: fold(name), fs: fold(short || name), ws: fold(name + " " + short + " " + where + " " + (REGIONS[id.split(":")[0]] || "")).split(" ") }));
       then();
     };
-    if (window.FIND) ready(); else script(at("assets/find.js"), ready);  // ids that start with "s:" are universities on the subject pages only
+    const names = () => { if (window.FIND) ready(); else script(at("assets/find.js"), ready); };
+    if (window.LOGOS) names(); else script(at("assets/logos/list.js"), names);  // ids that start with "s:" are universities on the subject pages only
   }
   function find(start = "", then = null) {  // then: what to do with the chosen id, instead of opening its profile
     const d = dialog("find-dlg", `<div class="dhead">${ICON.find.replace("<svg", '<svg width="20" height="20"')}<input type="search" placeholder="Name, short name or place: UCL, Kyoto, 清华" aria-label="Find a university" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="find-list"><button type="button" class="x" aria-label="Close">×</button></div>` +
@@ -439,7 +450,7 @@
   }
 
   window.SiteNav = { render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, ARCHIVE, KINDS, ICON, REGIONS, INFO, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
-    find, cite, citation, badge, initials, withList, lookup, sourceList, withSources, wireCopy, kindTag, at, esc, list: () => list };
+    find, cite, citation, badge, logo, initials, withList, lookup, sourceList, withSources, wireCopy, kindTag, at, esc, list: () => list };
   // ---- heatmaps on the regional pages: the names of the measures can be longer than the room left for them, so the
   // drawing's box is widened until every name is inside it, on screen and in an exported figure
   const fits = [], fitLabels = () => fits.forEach(f => f());

@@ -6,7 +6,7 @@
 <title>High-Dimensional Universities</title>
 <meta name="description" content="How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
 <script src="assets/figure.js?v=86c174cb"></script>
-<script src="assets/nav.js?v=2486216d"></script>
+<script src="assets/nav.js?v=b9292c5c"></script>
 <style>
 :root {
   color-scheme: light;
@@ -111,17 +111,20 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 .board .tabs { margin: 12px 12px 0; }
 .board .what { margin: 10px 18px 6px; color: var(--ink-2); font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
 .board ol { list-style: none; margin: 0; padding: 4px 8px 10px; display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, auto); gap: 0 20px; }
-.board li a { display: grid; grid-template-columns: 26px 38px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 8px 10px; border-radius: 10px; text-decoration: none; color: var(--ink); }
+.board li a { display: grid; grid-template-columns: 26px 64px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 8px 10px; border-radius: 10px; text-decoration: none; color: var(--ink); }
 .board li a:hover { background: var(--chip); }
-.board .r { font: 650 17px/1 var(--display); color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
+.board .r { white-space: nowrap; font: 650 17px/1 var(--display); color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
 .board .n { font-weight: 620; line-height: 1.25; }
 .board .n small { display: block; font-weight: 400; font-size: 12.5px; color: var(--ink-3); }
 .board .v { font-variant-numeric: tabular-nums; font-weight: 650; }
+.board .ubadge { justify-self: center; } .board .ubadge.strip { width: 64px; }
+.board > .notice { margin: 4px 18px 14px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 10px; background: var(--chip); font-size: 14px; color: var(--ink-2); } .board > .notice b { color: var(--ink); } .board > .notice a { color: var(--link); }
 .board .b { grid-column: 3 / -1; height: 4px; border-radius: 2px; background: var(--grid); overflow: hidden; }
 .board .b i { display: block; height: 100%; border-radius: 2px; background: var(--c); transition: width .5s cubic-bezier(.2, .8, .2, 1); }
 .board .more { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; padding: 11px 18px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); }
 .board .more a { color: var(--link); font-weight: 600; }
 @media (max-width: 760px) { .board ol { grid-template-columns: 1fr; grid-auto-flow: row; grid-template-rows: none; } .board .tabs { display: flex; } }
+@media (max-width: 480px) { .board li a { grid-template-columns: 22px 48px minmax(0, 1fr) auto; column-gap: 10px; } .board .ubadge.strip { width: 48px; } }
 /* how the numbers are made */
 .kinds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; padding: 14px 0 6px; }
 @media (max-width: 900px) { .kinds { grid-template-columns: 1fr 1fr; } } @media (max-width: 520px) { .kinds { grid-template-columns: 1fr; } }
@@ -155,9 +158,9 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="citation_publication_date" content="2026/12/25">
 <meta name="citation_doi" content="10.5281/zenodo.25598877">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="assets/paint.js?v=2486216d"></script>
-<link rel="stylesheet" href="assets/brand.css?v=2486216d">
-<script src="assets/motion.js?v=2486216d" defer></script>
+<script src="assets/paint.js?v=b9292c5c"></script>
+<link rel="stylesheet" href="assets/brand.css?v=b9292c5c">
+<script src="assets/motion.js?v=b9292c5c" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,304 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
 <!-- /brand -->
 </head>
@@ -196,6 +199,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       </div>
       <p class="what" id="boardWhat"></p>
       <ol id="boardList"></ol>
+      <p class="notice" id="boardNote"><b>Imperial has its old logo here, and only the old one. On purpose.</b> The new one, from 2024, is ugly in our opinion. <a href="imperial/new-logo.html">See what the numbers say</a>. All logos belong to their universities; <a href="methods/#logos">where they come from</a>.</p>
       <div class="more"><span>Japan, Switzerland, Norway, Russia, Latin America and Africa outside Egypt are not in the regional editions yet.</span><a id="boardMore" href="university/">See all 3,304 →</a></div>
     </div>
   </section>
@@ -387,6 +391,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <section class="group" id="news">
     <div class="ghead"><h2>What's new</h2></div>
     <ul class="news">
+      <li><time datetime="2026-12-25">25 December 2026</time><span>Universities now have <a href="methods/#logos">their own logos</a>, wherever a free one exists. Imperial has its old one, on purpose.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="imperial/new-logo.html">They never put the picture in the email</a>: seven what-if models about Imperial's new logo. This site keeps the old one.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>New colours that are easier to tell apart, by <a href="https://sronpersonalpages.nl/~pault/">Paul Tol</a>, and an <a href="methods/#colours">accessible mode</a> with a shape for every colour. The switch is at the top right.</span></li>
       <li><time datetime="2026-12-24">24 December 2026</time><span>Six research fields: <a href="students/mathematical-biology/">mathematical biology</a>, <a href="students/theoretical-physics/">theoretical physics</a>, <a href="students/cell-immunology/">cell immunology</a>, <a href="students/t-cells/">T cells</a>, <a href="students/b-cells/">B cells</a> and <a href="students/nk-cells/">NK cells</a>, each with a model you can play with.</span></li>
@@ -424,6 +429,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script src="anz/preview.js?v=045e80c8"></script>
 <script src="world/atlas-preview.js?v=4575513e"></script>
 <script src="assets/brand/dodo-map.js?v=9c45d384"></script>
+<script src="assets/logos/list.js?v=e26bba0b"></script>
 <script src="assets/home.js?v=b90a50ea"></script>
 <script src="east-asia/preview.js?v=a7e38b79"></script>
 <script src="south-asia/preview.js?v=2ff1a9e5"></script>
@@ -590,7 +596,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     const show = key => {
       const [kind, text, f, all, from] = T[key], rows = L[key], top = rows[0][5];
       what.innerHTML = `${S.kindTag(kind)}<span>${text}</span>`;
-      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, var(--other))"><span class="r">${i + 1}</span>${S.badge({ name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
+      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, var(--other))"><span class="r">${i + 1}</span>${S.badge({ id: /:/.test(id) ? id : "st:" + id, name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
       setTimeout(() => list.querySelectorAll("[data-w]").forEach(b => { b.style.width = b.dataset.w + "%"; }), 30);
       more.href = all; more.textContent = /^students/.test(all) ? "See all 285 →" : "See all 3,304 →";
     };

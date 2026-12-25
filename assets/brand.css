@@ -202,6 +202,11 @@ button.tag { cursor: pointer; }
 /* a university's lettered badge: this site's own mark, not its crest */
 .ubadge { display: inline-grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 9px 9px 14px 14px; background: var(--c, #004488); color: var(--t, #fff); font: 700 13px/1 var(--display); letter-spacing: .01em; }
 .ubadge.big { width: 76px; height: 82px; border-radius: 14px 14px 30px 30px; font-size: 25px; }
+/* a real logo: on white in both themes, as it was drawn for paper */
+.ubadge.pic { background: #ffffff; border-radius: 9px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); } .ubadge.pic img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.ubadge.pic.big { width: 82px; height: 82px; border-radius: 14px; } .ubadge.pic.wide { display: inline-block; padding: 3px 6px; width: auto; height: auto; max-width: min(300px, 100%); line-height: 0; } .ubadge.pic.wide img { width: auto; height: auto; max-width: 100%; max-height: 82px; }
+.ubadge.strip { width: 52px; border-radius: 6px; } .ubadge.strip img { padding: 0 1px; }   /* only a wide logo: small in a list, whole on its page */
+@media (forced-colors: active) { .ubadge.pic { forced-color-adjust: none; } }
 
 /* ------------------------------------------------------------------ cards and buttons */
 .editions > .ed, .tile, .cards > * { border-radius: 14px; }
@@ -239,6 +244,7 @@ dialog.dlg::backdrop { background: rgba(10, 17, 30, .45); }
 .dlg input[type="search"]::-webkit-search-cancel-button { display: none; }
 .found { list-style: none; margin: 0; padding: 6px; overflow: auto; }
 .found a { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 10px; text-decoration: none; color: var(--ink); }
+.found .ubadge { margin: 0 7px; } .found .ubadge.strip { margin: 0; }
 .found a.on, .found a:hover { background: var(--chip); }
 .found small { display: block; color: var(--ink-3); font-size: 12.5px; }
 .found .none { padding: 14px; color: var(--ink-2); }

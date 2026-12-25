@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>University profiles: 3,304 universities, measure by measure</title>
 <meta name="description" content="Look up any of 3,304 universities in eight regions: research, citations, global profile, AI exposure, subject mix, fees and retractions, each set against the world and its own region, with the universities most like it. Compare two side by side, or sort and filter the whole table.">
-<script src="../assets/nav.js?v=2486216d"></script>
+<script src="../assets/nav.js?v=b9292c5c"></script>
 <link rel="stylesheet" href="../students/students.css?v=f3728fa1">
 <style>
 .who { display: flex; align-items: center; gap: 20px; margin-top: 10px; }
@@ -23,7 +23,7 @@ section h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
 .four .t > b small { font: 500 14px/1 var(--font); color: var(--ink-2); }
 .four .t > span { display: block; font-size: 13px; color: var(--ink-2); margin-top: 3px; line-height: 1.4; }
 @media (max-width: 900px) { .four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 480px) { .who { gap: 14px; align-items: flex-start; } .who .ubadge.big { width: 54px; height: 60px; } .four { gap: 8px; } .four .t { padding: 11px 12px; } .four .t > b { font-size: 23px; } }
+@media (max-width: 480px) { .who { gap: 14px; align-items: flex-start; } .who { flex-wrap: wrap; } .who h1 { flex: 1 1 200px; } .who .ubadge.big { width: 54px; height: 60px; } .who .ubadge.pic.big { height: 54px; } .who .ubadge.pic.big.wide { width: auto; height: auto; } .who .ubadge.wide img { max-height: 58px; } .four { gap: 8px; } .four .t { padding: 11px 12px; } .four .t > b { font-size: 23px; } }
 /* measure rows */
 .ms { display: grid; gap: 0; }
 .mr { display: grid; grid-template-columns: 170px minmax(120px, 1fr) 112px 150px; gap: 4px 18px; align-items: center; padding: 9px 0; border-top: 1px solid var(--grid); font-size: 14px; }
@@ -88,12 +88,13 @@ table.all td.rk { font: 650 15px/1 var(--display); color: var(--ink-3); width: 1
 table.all td .u { display: flex; align-items: center; gap: 12px; min-width: 230px; color: var(--ink); text-decoration: none; font-weight: 620; }
 table.all td .u:hover span:last-child > span { text-decoration: underline; text-underline-offset: 3px; }
 table.all td .u small { display: block; font-weight: 400; color: var(--ink-3); font-size: 12.5px; }
-table.all td .u .ubadge { width: 34px; height: 34px; }
+table.all td .u .ubadge { width: 34px; height: 34px; margin: 0 9px; } .near .ubadge { margin: 0 7px; } table.all td .u .ubadge.strip, .near .ubadge.strip { width: 52px; margin: 0; }
 table.all td.on { font-weight: 650; }
 table.all .na { color: var(--ink-3); }
 .pager { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0 0; font-size: 14px; color: var(--ink-2); }
 .pager button:disabled { opacity: .45; cursor: default; }
-@media (max-width: 760px) { .ctl label { flex: 1 1 140px; } .ctl select, .ctl input { width: 100%; min-width: 0; } table.all th:not(.l):not([aria-sort]), table.all td:not(.l):not(.rk):not(.on) { display: none; } table.all td .u { min-width: 0; } }
+@media (max-width: 760px) { .ctl label { flex: 1 1 140px; } .ctl select, .ctl input { width: 100%; min-width: 0; } table.all th:not(.l):not([aria-sort]), table.all td:not(.l):not(.rk):not(.on) { display: none; } table.all td .u { min-width: 0; gap: 10px; } }
+@media (max-width: 480px) { table.all th, table.all td { padding-left: 8px !important; padding-right: 8px !important; } table.all th[aria-sort] { white-space: normal; min-width: 74px; } table.all td .u .ubadge { margin: 0 5px; } table.all td .u .ubadge.strip { width: 44px; } }
 </style>
 <!-- brand -->
 <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
@@ -117,9 +118,9 @@ table.all .na { color: var(--ink-3); }
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=2486216d"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=2486216d">
-<script src="../assets/motion.js?v=2486216d" defer></script>
+<script src="../assets/paint.js?v=b9292c5c"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=b9292c5c">
+<script src="../assets/motion.js?v=b9292c5c" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"University profiles: 3,304 universities, measure by measure","description":"Look up any of 3,304 universities in eight regions: research, citations, global profile, AI exposure, subject mix, fees and retractions, each set against the world and its own region, with the universities most like it. Compare two side by side, or sort and filter the whole table.","url":"https://sthsci.github.io/cooked-whatif/university/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1002/wics.1246"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
@@ -132,11 +133,13 @@ table.all .na { color: var(--ink-3); }
     <p class="lede">Sort the table by any measure, or open a university to see how it compares with the world, with its own region and with any other.</p>
   </header>
   <main id="view"><div class="mload" role="status"><i aria-hidden="true"></i>Loading 3,304 universities…</div></main>
+  <p class="note" id="logocredit"></p>
   <footer>
-    <b>Data.</b> Papers and citations: CWTS Leiden Ranking Open Edition 2026 and OpenAlex (CC0). Subjects: each region's official graduate statistics, or an estimate from research where none are open. AI exposure: Microsoft Research, <i>Working with AI</i> (CC BY 4.0). Retractions: OpenAlex and the Retraction Watch database, through Crossref. The full list is on <a href="../methods/#sources">the methods page</a>. <b>Badges</b> are this site's own lettering, not the universities' crests. <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Not affiliated with or endorsed by any university.
+    <b>Data.</b> Papers and citations: CWTS Leiden Ranking Open Edition 2026 and OpenAlex (CC0). Subjects: each region's official graduate statistics, or an estimate from research where none are open. AI exposure: Microsoft Research, <i>Working with AI</i> (CC BY 4.0). Retractions: OpenAlex and the Retraction Watch database, through Crossref. The full list is on <a href="../methods/#sources">the methods page</a>. <b>Logos</b> are from <a href="../methods/#logos">Wikimedia Commons</a> and belong to the universities; badges with letters are this site's own. <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Not affiliated with or endorsed by any university.
   </footer>
 </div>
+<script src="../assets/logos/list.js?v=e26bba0b"></script>
 <script src="data.js?v=2f12c61f"></script>
-<script src="page.js?v=bbe10e22"></script>
+<script src="page.js?v=555b0b88"></script>
 </body>
 </html>

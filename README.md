@@ -143,7 +143,7 @@ This repository merges two earlier ones: `imperial-cooked-whatif` (renamed to th
 
 ## Licences
 
-Code: MIT (see [`LICENSE`](LICENSE)). Data: each source's own licence, listed in each edition's README and on the methods page. The coloured badges with letters are drawn by this site; they are not the universities' logos.
+Code: MIT (see [`LICENSE`](LICENSE)). Data: each source's own licence, listed in each edition's README and on the methods page. University logos come from Wikimedia Commons under free licences, each listed in [`assets/logos/credits.csv`](assets/logos/credits.csv); they are trademarks of their universities, shown only to tell them apart, and not covered by the MIT licence. Imperial College London appears with its old logo on purpose. Badges with letters are drawn by this site.
 
 ## Acknowledgement
 
