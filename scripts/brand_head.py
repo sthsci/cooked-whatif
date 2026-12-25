@@ -109,6 +109,20 @@ def ld(key, title, desc, url, reg):
     return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
+def sitemap(reg):
+    """sitemap.xml and robots.txt, so search engines see every page and the pages that are only data are left alone."""
+    urls = []
+    for f, rel in pages():
+        if rel == "404.html":
+            continue
+        loc = SITE + ("" if rel == "index.html" else rel[:-len("index.html")] if rel.endswith("/index.html") else rel)
+        urls.append(f"  <url><loc>{loc}</loc><lastmod>{reg['updated']}</lastmod></url>")
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(sorted(urls)) + "\n</urlset>\n")
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
+    print(len(urls), "pages in sitemap.xml")
+
+
 def cite(reg):
     """CITATION.cff (GitHub's "Cite this repository") and .zenodo.json (what Zenodo writes on the record when a release is archived)."""
     about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,304 universities in eight regions, put on one scale and drawn "
@@ -186,6 +200,7 @@ def main():
         if s != f.read_text():
             f.write_text(s); n += 1
     cite(reg)
+    sitemap(reg)
     print(len(pages()), "pages,", n, "changed; shared files", v)
 
 

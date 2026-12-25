@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sthsci.github.io/cooked-whatif/sitemap.xml
