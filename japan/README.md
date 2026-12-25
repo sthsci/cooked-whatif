@@ -1,12 +1,17 @@
 # Japan
 
-108 universities and institutes in Japan, as a region of the world pages: the
+108 universities and institutes in Japan, in the **East Asia** region of the world pages: the
 [world map](https://sthsci.github.io/cooked-whatif/world/map.html#country=Japan),
 [the atlas](https://sthsci.github.io/cooked-whatif/world/atlas.html),
 [university profiles](https://sthsci.github.io/cooked-whatif/university/) and
-[your own ranking](https://sthsci.github.io/cooked-whatif/world/). There is no edition page of its own.
+[your own ranking](https://sthsci.github.io/cooked-whatif/world/). They carry the East Asia colour and shape everywhere.
 
-## Why there is no edition page
+The [East Asia edition page](https://sthsci.github.io/cooked-whatif/east-asia/) itself still covers only mainland China,
+Taiwan, South Korea, Hong Kong and Macau: its tree, its groups and its charts come from one run over those 689 universities,
+and taking these 108 in means reconstructing that tree. Until then this folder holds the Japanese table and the world pages
+read it.
+
+## Why the mix of subjects is estimated
 
 Every other edition starts from a national table of graduates by university and field, which is what the AI exposure of a
 university's subject mix is built on. Japan publishes no such table in a form this site can use, so these universities are

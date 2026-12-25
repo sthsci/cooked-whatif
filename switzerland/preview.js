@@ -1,1 +1,0 @@
-window.ED_CH = {"n":12,"fame":"Wikipedia language editions","pts":[[0.2227,19,"ch","Lucerne"],[0.2364,30,"ch","Neuchâtel"],[0.2215,49,"ch","UNIL"],[0.2236,76,"ch","UNIGE"],[0.229,33,"ch","Fribourg"],[0.2217,65,"ch","UZH"],[0.2203,45,"ch","Bern"],[0.2302,43,"ch","EPFL"],[0.2199,55,"ch","Basel"],[0.2313,22,"ch","USI"],[0.2383,29,"ch","HSG"],[0.2309,73,"ch","ETH"]]};

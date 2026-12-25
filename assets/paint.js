@@ -49,12 +49,11 @@ window.Paint = (function () {
   const P = (r, L) => "M" + L.map(([x, y]) => `${+(x * r).toFixed(2)},${+(y * r).toFixed(2)}`).join("L") + "Z";
   const star = Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? .78 : 1.78; return [q * Math.cos(a), q * Math.sin(a)]; });
   const plus = [[-.42, -1.28], [.42, -1.28], [.42, -.42], [1.28, -.42], [1.28, .42], [.42, .42], [.42, 1.28], [-.42, 1.28], [-.42, .42], [-1.28, .42], [-1.28, -.42], [-.42, -.42]];
-  const ngon = n => { const R = Math.sqrt(2 * Math.PI / (n * Math.sin(2 * Math.PI / n))); return Array.from({ length: n }, (_, k) => { const a = -Math.PI / 2 + 2 * Math.PI * k / n; return [+(R * Math.cos(a)).toFixed(2), +(R * Math.sin(a)).toFixed(2)]; }); };
   const C = Math.SQRT1_2, POLY = [null, [[-.89, -.89], [.89, -.89], [.89, .89], [-.89, .89]], [[0, -1.5], [1.35, .84], [-1.35, .84]], [[0, -1.5], [1.08, 0], [0, 1.5], [-1.08, 0]], plus,
-    [[0, 1.5], [1.35, -.84], [-1.35, -.84]], star, plus.map(([x, y]) => [(x - y) * C, (x + y) * C]), [[-1.4, -.56], [1.4, -.56], [1.4, .56], [-1.4, .56]], ngon(6), ngon(5)];
-  const NAMES = ["circle", "square", "triangle", "diamond", "plus", "triangle pointing down", "star", "cross", "bar", "hexagon", "pentagon"];
+    [[0, 1.5], [1.35, -.84], [-1.35, -.84]], star, plus.map(([x, y]) => [(x - y) * C, (x + y) * C]), [[-1.4, -.56], [1.4, -.56], [1.4, .56], [-1.4, .56]]];
+  const NAMES = ["circle", "square", "triangle", "diamond", "plus", "triangle pointing down", "star", "cross", "bar"];
   /* Which shape a region has. Regions whose colours are closest for a colour-blind reader have shapes that differ most. */
-  const REGION = { uk: 0, eu: 1, us: 2, ca: 3, sa: 4, ea: 5, anz: 6, me: 7, other: 8, ch: 9, jp: 10 };
+  const REGION = { uk: 0, eu: 1, us: 2, ca: 3, sa: 4, ea: 5, anz: 6, me: 7, other: 8 };
   const which = i => typeof i === "string" ? REGION[i] ?? 0 : i % POLY.length, shaped = (i, force) => (on || force) && POLY[which(i)];
   const size = r => on ? r * 1.3 : r;
   /* The outline of a mark around 0,0 for an SVG path. A plain circle unless accessible mode is on. */

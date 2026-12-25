@@ -19,7 +19,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25598877
     description: All editions; leads to the newest
-abstract: "Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,424 universities in ten regions, put on one scale and drawn with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. Every figure is tagged as measured, modelled or AI-rated."
+abstract: "Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,424 universities in eight regions, put on one scale and drawn with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. Every figure is tagged as measured, modelled or AI-rated."
 keywords:
   - higher education
   - universities

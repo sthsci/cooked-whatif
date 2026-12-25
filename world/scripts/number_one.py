@@ -36,9 +36,9 @@ ROOT = Path(__file__).resolve().parent.parent
 TOP = ROOT.parent
 UK_SCRIPT = TOP / "universities" / "scripts" / "number_one.py"
 Z_CAP = 4.0
-EDDIR = {"uk": "universities", "eu": "eu", "us": "us", "ca": "canada", "anz": "anz", "ea": "east-asia", "ch": "switzerland", "jp": "japan", "sa": "south-asia", "me": "middle-east"}
-REGION = {"uk": "the UK", "eu": "the EU", "us": "the US", "ca": "Canada", "anz": "Australia and New Zealand",
-          "ea": "East Asia", "sa": "South and Southeast Asia", "me": "the Middle East", "ch": "Switzerland", "jp": "Japan"}
+EDDIR = {"uk": "universities", "eu": "eu", "us": "us", "ca": "canada", "anz": "anz", "ea": "east-asia", "sa": "south-asia", "me": "middle-east"}
+REGION = {"uk": "the UK", "eu": "continental Europe", "us": "the US", "ca": "Canada", "anz": "Australia and New Zealand",
+          "ea": "East Asia", "sa": "South and Southeast Asia", "me": "the Middle East", }
 THE_COUNTRIES = {"Netherlands", "United States", "United Kingdom", "United Arab Emirates", "Philippines"}
 
 # key, dims field, transform, sign, label, word for the ranking's name, kind

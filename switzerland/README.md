@@ -1,12 +1,16 @@
 # Switzerland
 
-12 universities in Switzerland, as a region of the world pages: the
+12 universities in Switzerland, in the **continental Europe** region of the world pages: the
 [world map](https://sthsci.github.io/cooked-whatif/world/map.html#country=Switzerland),
 [the atlas](https://sthsci.github.io/cooked-whatif/world/atlas.html),
 [university profiles](https://sthsci.github.io/cooked-whatif/university/) and
-[your own ranking](https://sthsci.github.io/cooked-whatif/world/). There is no edition page of its own.
+[your own ranking](https://sthsci.github.io/cooked-whatif/world/). They carry that region's colour and shape everywhere.
 
-## Why there is no edition page
+The [European Union edition page](https://sthsci.github.io/cooked-whatif/eu/) itself still covers only the EU-27 universities
+ETER records: its tree, its groups and its charts come from one run over those 766, and taking these 12 in means
+reconstructing that tree. Until then this folder holds the Swiss table and the world pages read it.
+
+## Why the mix of subjects is estimated
 
 Every other edition starts from a national table of graduates by university and field, which is what the AI exposure of a
 university's subject mix is built on. Switzerland publishes no such table in a form this site can use, so these universities are

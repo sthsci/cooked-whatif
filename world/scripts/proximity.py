@@ -34,9 +34,9 @@ NEAR = 25.0          # kilometres: universities this close count as one place
 RINGS = [25, 100]    # kilometres: how far "within reach" reaches
 K = 8                # neighbours in the graph the statistics use
 
-REGIONS = {"uk": "United Kingdom", "eu": "European Union", "us": "United States", "ca": "Canada",
+REGIONS = {"uk": "United Kingdom", "eu": "Continental Europe", "us": "United States", "ca": "Canada",
            "anz": "Australia & New Zealand", "ea": "East Asia", "sa": "South & Southeast Asia", "me": "Middle East",
-           "ch": "Switzerland", "jp": "Japan"}
+           }
 
 
 def km(a, b):

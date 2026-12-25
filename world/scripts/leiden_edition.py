@@ -10,6 +10,9 @@ their universities are placed the way mainland China's are: every university Lei
 in 2021-2024), with AI exposure, hands-on work and the field mix estimated by scripts/research_proxy.py and marked
 field_source = "research proxy". Women's share, size and fees are not available and are left empty.
 
+The region each edition joins in the world pages is set in scripts/build_world.py: Switzerland goes with
+continental Europe and Japan with East Asia, so neither carries a region of its own.
+
 Sources: Leiden Ranking Open Edition 2026 (CC0) for papers, highly cited papers and the field split; ROR (CC0) for
 the city, the canton or prefecture and the founding year; Wikidata (CC0) for the local name, coordinates, Wikipedia
 editions (fame), founding year and what kind of university it is; THE World University Rankings 2027 and ARWU 2025
@@ -255,7 +258,6 @@ def control_of(name, types, cc=""):
 
 def main():
     cc, folder, country = sys.argv[1], sys.argv[2], sys.argv[3]
-    ed_key = {"CH": "ch", "JP": "jp"}[cc]
     cached = "--cached" in sys.argv
     ed = TOP / folder
     src = ed / "data" / "sources"
@@ -349,10 +351,6 @@ def main():
     u.to_csv(ed / "data" / "universities.csv", index=False)
     pd.DataFrame(fields_out).to_csv(ed / "data" / "fields.csv", index=False)
     (ed / "data" / "ror_list.txt").write_text("\n".join(sorted(u.ror)) + "\n")
-    # the small file the home page draws its preview from, as every edition has
-    pv = [[round(float(r.ai), 4), int(r.fame), ed_key, r.short] for r in u.itertuples() if pd.notna(r.fame)]
-    (ed / "preview.js").write_text(f"window.ED_{cc} = " + json.dumps(dict(n=len(u), fame="Wikipedia language editions", pts=pv),
-                                                                    separators=(",", ":"), ensure_ascii=False) + ";\n", encoding="utf-8")
     print(f"{country}: {len(u)} universities written; AI exposure {u.ai.min():.3f} to {u.ai.max():.3f}, "
           f"fame for {int(u.fame.notna().sum())}, founding year for {int(u.founded.notna().sum())}, "
           f"THE {int((u.rank_the != '').sum())}, ARWU {int((u.rank_arwu != '').sum())}")

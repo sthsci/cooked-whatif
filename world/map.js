@@ -9,9 +9,9 @@
   const cv = $("map"), g = cv.getContext("2d"), wrap = $("mapwrap");
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const nf = n => n == null ? "–" : n.toLocaleString("en-GB");
-  const REGIONS = { uk: "United Kingdom", eu: "European Union", ch: "Switzerland", us: "United States", ca: "Canada", anz: "Australia & NZ",
-    ea: "East Asia", jp: "Japan", sa: "South & Southeast Asia", me: "Middle East" };
-  const EDS = ["uk", "eu", "ch", "us", "ca", "sa", "ea", "jp", "anz", "me"];   // the order of the key; the shape of each is Paint's
+  const REGIONS = { uk: "United Kingdom", eu: "Continental Europe", us: "United States", ca: "Canada", anz: "Australia & NZ",
+    ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East" };
+  const EDS = ["uk", "eu", "us", "ca", "sa", "ea", "anz", "me"];   // the order of the key; the shape of each is Paint's
 
   // ---------------------------------------------------------------- the measures that can be coloured
   const MEAS = {

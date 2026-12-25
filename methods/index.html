@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=8669e067"></script>
+<script src="../assets/nav.js?v=0f3ef0fa"></script>
 <link rel="stylesheet" href="../students/students.css?v=b649e83a">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
@@ -75,10 +75,10 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=8669e067"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=8669e067">
-<script src="../assets/motion.js?v=8669e067" defer></script>
-<script src="../assets/savechart.js?v=8669e067" defer></script>
+<script src="../assets/paint.js?v=0f3ef0fa"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=0f3ef0fa">
+<script src="../assets/motion.js?v=0f3ef0fa" defer></script>
+<script src="../assets/savechart.js?v=0f3ef0fa" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -150,7 +150,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       <h2>Limits</h2>
       <ul>
         <li><b>This is not an official ranking.</b> It is one person's independent project. No university, ranking company or government has reviewed, paid for or approved it.</li>
-        <li><b>Places are missing.</b> Japan, Switzerland, Norway, Russia, Northern Ireland, Latin America and Africa outside Egypt are not in the regional editions yet. Some of their universities are on the subject pages.</li>
+        <li><b>Places are missing.</b> Norway, Russia, Northern Ireland, Latin America and Africa outside Egypt are not in the regional editions yet. Some of their universities are on the subject pages. Switzerland and Japan are in the world pages but have no edition page of their own.</li>
         <li><b>Regions count differently.</b> Each has its own statistics on graduates, with its own subject classes. Comparisons within a region are safer than across.</li>
         <li><b>AI exposure is not job loss.</b> It says how much of a job's work people already do successfully with an AI chatbot. The authors of that measure stress that it does not predict which jobs will go.</li>
         <li><b>A retraction names a paper, not a guilty university.</b> Papers have authors at several places, and a university that checks its own work can end up with more.</li>
@@ -206,11 +206,9 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
         <div class="swrows" id="swrows"></div>
         <p class="note" id="swnote" aria-live="polite"></p>
       </div>
-      <p>Ten regions need ten colours, which is more than any one of Tol's schemes holds, so Switzerland takes his pear and Japan his
-      vibrant blue (mint on a dark page). Every pair of region colours was measured as the three kinds of colour-blind reader see them, in
-      OKLab, before they were chosen: the two closest pairs are Canada and East Asia, and Switzerland and East Asia on a dark page. That is
-      why the marks carry shapes as well.</p>
-      <p>No ten colours stay apart in grey, on a poor print or in strong sunlight. The <b>accessible mode</b> therefore does not rely on colour:</p>
+      <p>Every pair of region colours was measured as the three kinds of colour-blind reader see them, in OKLab, before they were
+      chosen: the closest pair is Canada and East Asia. That is why the marks carry shapes as well.</p>
+      <p>No eight colours stay apart in grey, on a poor print or in strong sunlight. The <b>accessible mode</b> therefore does not rely on colour:</p>
       <ul>
         <li>Every region, group and level has a shape of its own, with a dark outline, in charts, legends and filters.</li>
         <li>Bars carry stripes, heat tables show their numbers, and two-sided scales show a plus or a minus.</li>
@@ -246,8 +244,8 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Code: MIT licence. Data: each source's own licence, listed above. Not affiliated with or endorsed by any university or data provider.
   </footer>
 </div>
-<script src="../assets/logos/list.js?v=e26bba0b"></script>
-<script src="data.js?v=e2032786"></script>
+<script src="../assets/logos/list.js?v=2b4384eb"></script>
+<script src="data.js?v=deeccd25"></script>
 <script src="../assets/brand/dodo-map.js?v=9c45d384"></script>
 <script>
 (function () {
@@ -261,7 +259,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
   function table() {
     const D = window.METHODS, R = SiteNav.REGIONS, total = D.sizes.reduce((a, b) => a + b, 0);
     const cell = (m, e, n) => `<td class="c" title="${nf(m)} measured, ${nf(e)} estimated, ${nf(n - m - e)} without a figure">${Math.round(100 * (m + e) / n)}%<i style="--a:${100 * m / n}%;--b:${100 * (m + e) / n}%"></i></td>`;
-    $("cover").tHead.innerHTML = `<tr><th>Measure</th><th>Weight</th><th>All</th>${D.eds.map(e => `<th>${R[e].replace("United Kingdom", "UK").replace("European Union", "EU").replace("United States", "US").replace("Australia & New Zealand", "Australia, NZ").replace("South & Southeast Asia", "South, SE Asia")}</th>`).join("")}</tr>`;
+    $("cover").tHead.innerHTML = `<tr><th>Measure</th><th>Weight</th><th>All</th>${D.eds.map(e => `<th>${R[e].replace("United Kingdom", "UK").replace("Continental Europe", "Europe").replace("United States", "US").replace("Australia & New Zealand", "Australia, NZ").replace("South & Southeast Asia", "South, SE Asia")}</th>`).join("")}</tr>`;
     $("cover").tBodies[0].innerHTML = D.measures.map(([key, label, what, w, by]) => `<tr><td><b>${label}</b><small>${SiteNav.esc(what)}</small></td><td>${w ? w.toFixed(2) : "–"}</td>${cell(by.reduce((s, c) => s + c[0], 0), by.reduce((s, c) => s + c[1], 0), total)}${by.map((c, i) => cell(c[0], c[1], D.sizes[i])).join("")}</tr>`).join("");
     const f = D.fidelity, pc = v => Math.round(100 * v) + "%";
     $("keep").innerHTML = [["t-SNE", pc(f.tsne.knn), f.tsne.trust.toFixed(2), "0.62"], ["Bonsai tree, along its branches", "41%", "0.91", "0.67"], ["UMAP", pc(f.umap.knn), f.umap.trust.toFixed(2), "0.60"], ["PCA, first two components", pc(f.pca.knn), f.pca.trust.toFixed(2), "0.71"]]

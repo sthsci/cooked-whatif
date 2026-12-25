@@ -17,9 +17,9 @@ read = lambda p: list(csv.DictReader(open(p, encoding="utf-8")))
 num = lambda s: float(s) if s not in ("", None) else None
 med = lambda a: (lambda b, n: b[n // 2] if n % 2 else (b[n // 2 - 1] + b[n // 2]) / 2)(sorted(a), len(a))
 
-REG = {"uk": "United Kingdom", "eu": "European Union", "us": "United States", "ca": "Canada",
+REG = {"uk": "United Kingdom", "eu": "Continental Europe", "us": "United States", "ca": "Canada",
        "anz": "Australia & New Zealand", "ea": "East Asia", "sa": "South & Southeast Asia", "me": "Middle East",
-           "ch": "Switzerland", "jp": "Japan"}
+           }
 
 
 def main():

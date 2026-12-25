@@ -32,7 +32,7 @@ const S=window.SiteNav; console.log(JSON.stringify({name:S.NAME,pages:S.PAGES,in
 
 # what the preview picture shows, for people who cannot see it
 ALT = {"home": "A dodo drawn with 3,304 coloured dots, one for each university", "visitors": "A dodo drawn with 3,304 coloured dots, one for each university",
-       "atlas": "A map of 3,304 dots, one for each university, coloured by region", "map": "The world map with a dot at each university, thickest over Europe, the east of China and the United States", "world": "Sliders for the weights of ten measures",
+       "atlas": "A map of 3,424 dots, one for each university, coloured by region", "map": "The world map with a dot at each university, thickest over Europe, the east of China and the United States", "world": "Sliders for the weights of ten measures",
        "number-one": "Four example press releases, from Harvard as the world's #1 to Arts University Bournemouth with anything goes",
        "research": "A chart of papers against highly cited share: research organisations as diamonds among universities as dots",
        "university": "Forty-two lettered badges in the colours of their regions", "retractions": "The map of universities, darker where more papers were retracted",
@@ -128,7 +128,7 @@ def sitemap(reg):
 
 def cite(reg):
     """CITATION.cff (GitHub's "Cite this repository") and .zenodo.json (what Zenodo writes on the record when a release is archived)."""
-    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,424 universities in ten regions, put on one scale and drawn "
+    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,424 universities in eight regions, put on one scale and drawn "
              "with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. "
              "Every figure is tagged as measured, modelled or AI-rated.")
     words = ["higher education", "universities", "bibliometrics", "dimensionality reduction", "UMAP", "AI exposure", "retractions", "open data"]
