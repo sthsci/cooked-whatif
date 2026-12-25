@@ -6,7 +6,8 @@ The logos in assets/logos/: small square marks (96 x 96) and, where a university
 
 How the list was made (December 2026): the logo, seal and coat of arms that Wikidata names for each university (properties P154, P158
 and P94), kept only if Wikimedia Commons gives a free licence (public domain, CC0, CC BY, CC BY-SA). Every picture was then
-looked at: photographs, faculty logos, outdated names and single letters cut out of a word were left out. Imperial's is its old logo, on purpose.
+looked at: photographs, faculty logos, outdated names and single letters cut out of a word were left out. Imperial's is its old logo, on purpose; it
+is not from Commons but traced from a picture (scripts/trace_logo.py), so this script leaves it alone.
 Needs Pillow and numpy. Commons asks for few requests, so this waits between two of them.
 """
 import csv
@@ -66,6 +67,7 @@ def tile(rgb, ground, w, h, pad):
 
 if __name__ == "__main__":
     for r in csv.DictReader(open(OUT / "credits.csv", encoding="utf-8")):
+        if r["file"] == "imperial-old.svg": continue
         name = r["ids"].split()[0].replace(":", "-") + ".webp"; small, wide = OUT / name, OUT / "wide" / name; first = small if r["shows"] == "mark" else wide
         if first.exists() and "--all" not in sys.argv: continue
         rgb, m, ground = trim(fetch(r["file"])); k = rgb.shape[1] / rgb.shape[0]
