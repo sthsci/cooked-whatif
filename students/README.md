@@ -6,13 +6,13 @@ Research fields: [mathematical biology](https://sthsci.github.io/cooked-whatif/s
 
 Claude Opus 5.6's impressions of the students at 345 universities in 60 countries and territories, in nine subjects, one at a time, set against measured facts. **The ratings are a language model's opinions about reputations. They are not measurements of students and say nothing about any person.**
 
-Computer science and EEE came first, with 285 universities. Their 60 added universities are rated and linked to the first scale; their pages follow once the papers are counted.
+Computer science and EEE came first, with 285 universities; their 60 added universities were rated and linked to the first scale, and joined the pages once the papers were counted (25 December 2026).
 
 <!-- subjects -->
 | Subject | Universities | Aspects | Measured facts | Companies | Universities Claude barely knows (below 30 of 100) | Single-rater reliability (ICC), lowest to highest aspect | Single scores within five points of the mean |
 |---|---|---|---|---|---|---|---|
-| [Computer science](https://sthsci.github.io/cooked-whatif/students/cs/) (`cs/`) | 285 | 15 | 12 | 88 | 28 | 0.87 (teamwork) to 0.98 | 96% |
-| [Electrical and electronic engineering](https://sthsci.github.io/cooked-whatif/students/eee/) (`eee/`) | 285 | 16 | 11 | 113 | 77 | 0.83 (insufferable) to 0.97 | 93% |
+| [Computer science](https://sthsci.github.io/cooked-whatif/students/cs/) (`cs/`) | 345 | 15 | 12 | 88 | 34 | 0.87 (teamwork) to 0.98 | 96% |
+| [Electrical and electronic engineering](https://sthsci.github.io/cooked-whatif/students/eee/) (`eee/`) | 345 | 16 | 11 | 113 | 114 | 0.83 (insufferable) to 0.97 | 94% |
 | [Biology](https://sthsci.github.io/cooked-whatif/students/biology/) (`biology/`) | 345 | 16 | 12 | 83 | 88 | 0.86 (teamwork) to 0.98 | 88% |
 | [Biochemistry](https://sthsci.github.io/cooked-whatif/students/biochemistry/) (`biochemistry/`) | 345 | 16 | 12 | 62 | 129 | 0.88 (teamwork) to 0.96 | 86% |
 | [Chemistry](https://sthsci.github.io/cooked-whatif/students/chemistry/) (`chemistry/`) | 345 | 16 | 12 | 111 | 138 | 0.82 (insufferable) to 0.95 | 86% |

@@ -56,7 +56,7 @@ ALT |= {"cell-immunology": "A drop of blood in which large cells, neutrophils, h
         "mathematical-biology": "Spots that grew from two chemicals reacting and spreading in a dish",
         "scientific-ml": "A swing's angle over time: a few points, the true curve and a network's forecast",
         "ai-research": "A wild curve that hits every one of twenty points and misses almost everything between them"}
-ALT |= {k: "A chart of 285 universities by two of Claude's ratings" for k in ("cs", "eee")}
+ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("cs", "eee")}
 ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths")}
 ALT |= {k: "A chart of programmes: AI exposure against typical pay" for k in ("imperial", "imperial-explore", "oxford", "cambridge", "london")}
 
