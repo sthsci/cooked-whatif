@@ -1,5 +1,5 @@
 {
-    "pathToOrigData": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/canada/data/bonsai_input",
+    "pathToOrigData": "<repo>/canada/data/bonsai_input",
     "dataset": "ca_universities",
     "nCells": 71,
     "nGenes": 16,
@@ -115,6 +115,6 @@
         0.9975000353387318
     ],
     "geneDiffusionScaling": 0.9159139156357483,
-    "processedDatafolder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/canada/data/bonsai_output/zscorefiltered_-1.000_and_processed",
-    "results_folder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/canada/data/bonsai_output"
+    "processedDatafolder": "<repo>/canada/data/bonsai_output/zscorefiltered_-1.000_and_processed",
+    "results_folder": "<repo>/canada/data/bonsai_output"
 }

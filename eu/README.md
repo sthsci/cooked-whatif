@@ -1,6 +1,6 @@
-# How exposed to AI are EU universities?
+# How exposed to AI are EU and Swiss universities?
 
-An interactive map of 766 universities across the 27 EU countries, each treated as the sum of its graduates' fields of study. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 18 more measures of students, research, internationalisation and field mix. PCA, UMAP and a **Bonsai** tree then show which universities really resemble each other, across borders. THE, ARWU and the Leiden Ranking sit beside the analysis.
+An interactive map of 778 universities across the 27 EU countries and Switzerland, each treated as the sum of its graduates' fields of study. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 18 more measures of students, research, internationalisation and field mix. PCA, UMAP and a **Bonsai** tree then show which universities really resemble each other, across borders. THE, ARWU and the Leiden Ranking sit beside the analysis.
 
 **Live: [sthsci.github.io/cooked-whatif/eu](https://sthsci.github.io/cooked-whatif/eu/)** · part of [cooked-whatif](../README.md), after the [UK universities edition](../universities/README.md); see also the [US edition](../us/README.md)
 
@@ -23,6 +23,8 @@ The universities come from **ETER**, the European Tertiary Education Register. T
 - it is placed by THE, ARWU or the Leiden Ranking.
 
 That gives 766 institutions, from Germany (101) to Luxembourg (1). Institutions in overseas countries and territories outside the EU, such as New Caledonia, are left out. Those in the EU's outermost regions are kept.
+
+**Switzerland (12).** ETER was downloaded for the EU-27 only, so Switzerland's universities are built in [`../switzerland/`](../switzerland/README.md) from the CWTS Leiden Ranking Open Edition 2026 with `../world/scripts/leiden_edition.py`, and copied onto this page by `scripts/add_switzerland.py`: 778 in all. Their field mix is a research proxy rather than graduate data, and nine of the twenty measures below -- women and international graduates, Erasmus, doctorate rate, international and industry co-authorship, EU projects, students per academic staff, and size -- are empty for them. The analysis treats an empty value as unknown (error bar 5 in the tree, imputed to the mean in PCA and UMAP), not as average.
 
 ## AI exposure for EU fields of study
 
@@ -53,7 +55,7 @@ Where ETER has no graduates by field it uses students by field (four institution
 
 ## Analysis
 
-The method is the UK edition's (`scripts/analyse.py`, which reuses its tree helpers), adapted for 766 universities:
+The method is the UK edition's (`scripts/analyse.py`, which reuses its tree helpers), adapted for 778 universities:
 
 - **Standardising.** Each measure is trimmed at its 1st and 99th percentiles, so a few extreme ETER values do not dominate. Research output, EU projects, students per staff, fame, size and age are logged. Values are then z-scored.
 - **Missing values.** They are filled with the median for PCA and UMAP, and given a 5 SD error bar for Bonsai. Most are students per staff (172 institutions) and doctoral graduates (100).
@@ -138,16 +140,16 @@ The [Make it #1 page](https://sthsci.github.io/cooked-whatif/universities/number
   - ARWU, which counts prizes, highly cited researchers and papers, gets profile, papers and highly cited share;
   - Leiden gets papers, highly cited share and the two co-authorship measures.
 
-  Non-negative weights, none above 50%, are fitted to each table's order of the EU universities it ranks (THE 450, ARWU 250, Leiden 521). Banded positions count as the middle of the band. Each measure is centred on the universities the table ranks, because the world tables rank only the research-heavy part of the 766. The rebuilt recipes follow the real tables at Spearman ρ:
-  - THE 0.92: papers 25%, highly cited share 19%, industry co-authorship 11%, profile 11%, the rest under 10% each;
-  - ARWU 0.83: papers 50%, profile 30%, highly cited share 20%;
-  - Leiden 0.91: papers 50%, highly cited share 30%, industry co-authorship 14%, international co-authorship 6%.
+  Non-negative weights, none above 50%, are fitted to each table's order of the universities on this page that it ranks (THE 459, ARWU 258, Leiden 533). Banded positions count as the middle of the band. Each measure is centred on the universities the table ranks, because the world tables rank only the research-heavy part of the 766. The rebuilt recipes follow the real tables at Spearman ρ:
+  - THE 0.92: papers 28%, highly cited share 20%, profile 13%, industry co-authorship 11%, the rest under 10% each;
+  - ARWU 0.84: papers 50%, profile 30%, highly cited share 20%;
+  - Leiden 0.83: papers 50%, highly cited share 20%, industry co-authorship 19%, international co-authorship 10%.
 - **23 measures.**
   - The nine above.
   - Fourteen creative ones a table might add: Erasmus exchange, low AI exposure, hands-on work, small size or scale, field breadth or specialist focus, gender balance, STEM, arts and humanities, health or business and law share, age or youth.
 
-  They are standardised across the 766 and capped at 4 standard deviations, so one extreme value (a doctoral school's doctorates per graduate, say) cannot carry a ranking alone. A missing value counts as average.
-- **288 peer groups**, for when no recipe works across the whole EU:
+  They are standardised across the 778 and capped at 4 standard deviations, so one extreme value (a doctoral school's doctorates per graduate, say) cannot carry a ranking alone. A missing value counts as average.
+- **232 peer groups**, for when no recipe works across the whole page:
   - country and region;
   - membership of a European Universities alliance, and each alliance with at least five members here;
   - size band (thirds by graduates);
@@ -167,12 +169,12 @@ The [Make it #1 page](https://sthsci.github.io/cooked-whatif/universities/number
 `scripts/believable.py` fits the UK edition's model to the three EU tables: a hidden standing per university, partly explained by 20 of the measures (one of each opposite pair), seen by each table as a noisy, stretched copy, with the tables' noise levels sharing a log-normal prior.
 
 - **Fit.** NUTS in PyMC, 4 chains × 2,000 draws after 3,000 tuning steps, compiled with Numba. Largest R-hat 1.008, smallest bulk ESS about 330 (the scale of the university-level deviations, which is close to zero), no divergences.
-- **What it finds.** Table noise relative to the spread of standings: Leiden 0.08, ARWU 0.29, THE 0.77. Leiden is close to a count of highly cited papers, which our measures capture almost exactly, so the model trusts it most. The shared standing therefore leans on research volume (+0.67 SD) and highly cited share (+0.13); every other measure is within ±0.03.
+- **What it finds.** Table noise relative to the spread of standings: Leiden 0.08, ARWU 0.29, THE 0.81. Leiden is close to a count of highly cited papers, which our measures capture almost exactly, so the model trusts it most. The shared standing therefore leans on research volume (+0.67 SD) and highly cited share (+0.13); every other measure is within ±0.03.
 - **Believability.**
-  - With only three tables, the noise of a new table is loosely pinned down, so believable tables vary widely: they follow the shared standing at ρ 0.94 (90% between 0.44 and 1.00).
-  - The rebuilt real recipes score 34% (THE), 62% (ARWU) and 50% (Leiden).
-  - Across the 766 least-fudge recipes, the four grades (as for the UK) get 98, 407, 169 and 92 universities.
-- **Honest odds** of #1 among all EU universities: Copenhagen 23%, KU Leuven 10%, Utrecht 10%, Karolinska 7%.
+  - With only three tables, the noise of a new table is loosely pinned down, so believable tables vary widely: they follow the shared standing at ρ 0.91 (90% between 0.47 and 1.00).
+  - The rebuilt real recipes score 36% (THE), 61% (ARWU) and 50% (Leiden).
+  - Across the 778 least-fudge recipes, the four grades (as for the UK) get 41, 420, 314 and 3 universities.
+- **Honest odds** of #1 among all 778: Copenhagen 22%, KU Leuven 9%, Sapienza 4%, Ghent 4%.
 
 Rebuild with `python3 scripts/number_one.py` (writes `number-one-data.js`) and then `python3 scripts/believable.py` (writes `believable-data.js`; needs PyMC and Numba, about 4 minutes).
 

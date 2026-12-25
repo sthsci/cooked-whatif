@@ -1,5 +1,5 @@
 {
-    "pathToOrigData": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/us/data/bonsai_input",
+    "pathToOrigData": "<repo>/us/data/bonsai_input",
     "dataset": "us_universities",
     "nCells": 698,
     "nGenes": 21,
@@ -752,6 +752,6 @@
         1.0091075624944856
     ],
     "geneDiffusionScaling": 0.9664766310761134,
-    "processedDatafolder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/us/data/bonsai_output/zscorefiltered_-1.000_and_processed",
-    "results_folder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/us/data/bonsai_output"
+    "processedDatafolder": "<repo>/us/data/bonsai_output/zscorefiltered_-1.000_and_processed",
+    "results_folder": "<repo>/us/data/bonsai_output"
 }

@@ -1,5 +1,5 @@
 {
-    "pathToOrigData": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/south-asia/data/bonsai_input",
+    "pathToOrigData": "<repo>/south-asia/data/bonsai_input",
     "dataset": "south_southeast_asia_universities",
     "nCells": 564,
     "nGenes": 11,
@@ -598,6 +598,6 @@
         1.009005016191791
     ],
     "geneDiffusionScaling": 0.6389812653445394,
-    "processedDatafolder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/south-asia/data/bonsai_output/zscorefiltered_-1.000_and_processed",
-    "results_folder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/south-asia/data/bonsai_output"
+    "processedDatafolder": "<repo>/south-asia/data/bonsai_output/zscorefiltered_-1.000_and_processed",
+    "results_folder": "<repo>/south-asia/data/bonsai_output"
 }

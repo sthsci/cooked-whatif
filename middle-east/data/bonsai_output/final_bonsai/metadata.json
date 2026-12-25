@@ -1,5 +1,5 @@
 {
-    "pathToOrigData": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/middle-east/data/bonsai_input",
+    "pathToOrigData": "<repo>/middle-east/data/bonsai_input",
     "dataset": "me_universities",
     "nCells": 317,
     "nGenes": 10,
@@ -349,6 +349,6 @@
         1.0036020555252336
     ],
     "geneDiffusionScaling": 0.8490253342157976,
-    "processedDatafolder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/middle-east/data/bonsai_output/zscorefiltered_-1.000_and_processed",
-    "results_folder": "/Users/marsian/PhD_LifeSciRes/whatif/cooked/middle-east/data/bonsai_output"
+    "processedDatafolder": "<repo>/middle-east/data/bonsai_output/zscorefiltered_-1.000_and_processed",
+    "results_folder": "<repo>/middle-east/data/bonsai_output"
 }

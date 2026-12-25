@@ -6,9 +6,10 @@
 [university profiles](https://sthsci.github.io/cooked-whatif/university/) and
 [your own ranking](https://sthsci.github.io/cooked-whatif/world/). They carry that region's colour and shape everywhere.
 
-The [European Union edition page](https://sthsci.github.io/cooked-whatif/eu/) itself still covers only the EU-27 universities
-ETER records: its tree, its groups and its charts come from one run over those 766, and taking these 12 in means
-reconstructing that tree. Until then this folder holds the Swiss table and the world pages read it.
+They are also on the [EU + Switzerland page](https://sthsci.github.io/cooked-whatif/eu/) itself, which `../eu/scripts/add_switzerland.py`
+copies them into: its Bonsai tree, its groups and its charts were rebuilt over all 778. Nine of that page's twenty measures come from
+ETER, which was downloaded for the EU-27 only, so they are empty for these 12; the analysis treats an empty value as unknown rather
+than average. This folder stays the source of record for how the rows were built.
 
 ## Why the mix of subjects is estimated
 

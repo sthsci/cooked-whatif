@@ -71,7 +71,7 @@ FLOOR_SD = 0.05
 TRIM = (1, 99)      # percentiles
 
 REGION = {**{c: "N" for c in ["DK", "EE", "FI", "IE", "LV", "LT", "SE"]},
-          **{c: "W" for c in ["AT", "BE", "FR", "DE", "LU", "NL"]},
+          **{c: "W" for c in ["AT", "BE", "CH", "FR", "DE", "LU", "NL"]},   # Switzerland sits with western Europe
           **{c: "S" for c in ["CY", "GR", "HR", "IT", "MT", "PT", "SI", "ES"]},
           **{c: "E" for c in ["BG", "CZ", "HU", "PL", "RO", "SK"]}}
 
@@ -411,7 +411,7 @@ def write_data_js(u, emb, analysis):
                          wiki=wiki, wikidata=r.wikidata if isinstance(r.wikidata, str) else "",
                          field_source=r.field_source, dims=d, fields=flds))
     countries = {c: eter.COUNTRY[c] for c in sorted(u.country.unique(), key=lambda c: eter.COUNTRY[c])}
-    meta = dict(built="2026-12-07", n=len(unis), countries=countries, regions=REGION,
+    meta = dict(built="2026-12-25", n=len(unis), countries=countries, regions=REGION,
                 fields={b: fd.BROAD[b] for b in sorted(fd.BROAD)},
                 country_fields={c: {r.broad: [round(float(r.ai), 4), round(float(r.physical), 1)] for r in fl[fl.country == c].itertuples()} for c in list(countries) + ["EU27_2020"]},
                 fame_source=analysis["fame_source"])

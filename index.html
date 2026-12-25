@@ -6,7 +6,7 @@
 <title>High-Dimensional Universities</title>
 <meta name="description" content="How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
 <script src="assets/figure.js?v=86c174cb"></script>
-<script src="assets/nav.js?v=c131fad7"></script>
+<script src="assets/nav.js?v=7dfe9f1b"></script>
 <style>
 :root {
   color-scheme: light;
@@ -158,10 +158,10 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="citation_publication_date" content="2026/12/25">
 <meta name="citation_doi" content="10.5281/zenodo.25598877">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="assets/paint.js?v=c131fad7"></script>
-<link rel="stylesheet" href="assets/brand.css?v=c131fad7">
-<script src="assets/motion.js?v=c131fad7" defer></script>
-<script src="assets/savechart.js?v=c131fad7" defer></script>
+<script src="assets/paint.js?v=7dfe9f1b"></script>
+<link rel="stylesheet" href="assets/brand.css?v=7dfe9f1b">
+<script src="assets/motion.js?v=7dfe9f1b" defer></script>
+<script src="assets/savechart.js?v=7dfe9f1b" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
 <!-- /brand -->
 </head>
@@ -206,7 +206,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   </section>
 
   <section class="group" id="regions">
-    <div class="ghead"><h2>Eight regions</h2><p>Each university as the sum of its graduates' fields of study, with fame, research and about 20 more measures: PCA, UMAP, a Bonsai tree and the world rankings. Switzerland's 12 universities and Japan's 108 are in the world pages too, with continental Europe and East Asia; neither is on its region's own map yet.</p></div>
+    <div class="ghead"><h2>Eight regions</h2><p>Each university as the sum of its graduates' fields of study, with fame, research and about 20 more measures: PCA, UMAP, a Bonsai tree and the world rankings. Switzerland's 12 universities sit with the EU-27, and Japan's 108 with East Asia, on their region's own map as well as the world pages.</p></div>
     <div class="editions">
       <article class="ed">
         <span class="kick">149 universities</span>
@@ -216,10 +216,10 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         <div class="links"><a class="go" href="universities/">Open the map</a><a href="universities/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kEU">27 countries</span>
-        <h3>Continental Europe</h3>
-        <svg id="pvEU" viewBox="0 0 420 220" role="img" aria-label="Preview: EU universities by AI exposure and fame"></svg>
-        <p>From ETER, the European Tertiary Education Register: graduates by field, research and internationalisation. Switzerland's 12 are in the region on the world pages, with their own table.</p>
+        <span class="kick" id="kEU">28 countries</span>
+        <h3>EU + Switzerland</h3>
+        <svg id="pvEU" viewBox="0 0 420 220" role="img" aria-label="Preview: EU and Swiss universities by AI exposure and fame"></svg>
+        <p>From ETER, the European Tertiary Education Register: graduates by field, research and internationalisation. Switzerland's 12 come from the Leiden list instead, so nine of the twenty measures are empty for them.</p>
         <div class="links"><a class="go" href="eu/">Open the map</a><a href="eu/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
@@ -246,8 +246,8 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       <article class="ed">
         <span class="kick" id="kEA">Universities</span>
         <h3>East Asia</h3>
-        <svg id="pvEA" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in mainland China, Taiwan, South Korea, Hong Kong and Macau by AI exposure and fame"></svg>
-        <p>Mainland China, Taiwan, South Korea, Hong Kong and Macau; graduates by field where published, estimated from research elsewhere. Japan's 108 are in the region on the world pages, with their own table.</p>
+        <svg id="pvEA" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in mainland China, Japan, Taiwan, South Korea, Hong Kong and Macau by AI exposure and fame"></svg>
+        <p>Mainland China, Japan, Taiwan, South Korea, Hong Kong and Macau; graduates by field where published, estimated from research elsewhere, as for Japan and mainland China.</p>
         <div class="links"><a class="go" href="east-asia/">Open the map</a><a href="east-asia/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
@@ -393,7 +393,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     <div class="ghead"><h2>What's new</h2></div>
     <ul class="news">
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="students/cs/">Computer science</a> and <a href="students/eee/">electrical and electronic engineering</a> now cover all <b>345</b> universities, as the seven sciences do, and the eleven newer research fields have fresh paper counts.</span></li>
-      <li><time datetime="2026-12-25">25 December 2026</time><span>Two countries join the world pages: <b>Switzerland</b> (12 universities) with continental Europe, and <b>Japan</b> (108) with East Asia, on the <a href="world/map.html#country=Switzerland">world map</a>, in the atlas and in the profiles. Neither country publishes graduates by university and field, so their subject mix is estimated from their research, as mainland China's is.</span></li>
+      <li><time datetime="2026-12-25">25 December 2026</time><span>Two countries join their regions: <b>Switzerland</b> (12 universities) is now on the <a href="eu/">EU + Switzerland</a> page, and <b>Japan</b> (108) on the <a href="east-asia/">East Asia</a> page, each with its own Bonsai tree rebuilt around it, as well as on the world map, in the atlas and in the profiles. Neither country publishes graduates by university and field, so their subject mix is estimated from their research, as mainland China's is.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="careers/">Where a PhD leads</a> now covers five fields, not one: mathematics, computing, theoretical and experimental physics and the life sciences, 4,770 people in all, from public ORCID records.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Three more research fields from biology: <a href="students/nanomedicine/">nanomedicine</a>, where you try to get a dose past the liver and into a tumour; <a href="students/cell-cycle/">the cell cycle</a>, where one chromosome that is not ready holds up the whole cell; and <a href="students/developmental-biology/">developmental biology</a>, where one gradient has to put three stripes in the right place twice over.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>A new page on <a href="money/">what a year costs</a>: tuition at 2,506 universities, where study is free, and whether paying more buys more research. It barely does.</span></li>
@@ -435,15 +435,15 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script>window.ED_CAM = window.COOKED; window.COOKED = null;</script>
 <script src="london/data.js?v=fbada1fd"></script>
 <script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
-<script src="eu/preview.js?v=0e2ca653"></script>
+<script src="eu/preview.js?v=32623f5d"></script>
 <script src="us/preview.js?v=c7193b31"></script>
 <script src="canada/preview.js?v=6f8867b5"></script>
 <script src="anz/preview.js?v=045e80c8"></script>
-<script src="world/atlas-preview.js?v=612b924e"></script>
+<script src="world/atlas-preview.js?v=2018fd4a"></script>
 <script src="assets/brand/dodo-map.js?v=9c45d384"></script>
 <script src="assets/logos/list.js?v=2b4384eb"></script>
 <script src="assets/home.js?v=bd0ae4aa"></script>
-<script src="east-asia/preview.js?v=a7e38b79"></script>
+<script src="east-asia/preview.js?v=21bd5de4"></script>
 <script src="south-asia/preview.js?v=2ff1a9e5"></script>
 <script src="middle-east/preview.js?v=c3bec005"></script>
 <script src="research/preview.js?v=7729918b"></script>
@@ -630,7 +630,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       const pts = ED_EU.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
       const lab = pts.slice().sort((a, b) => b.y - a.y).slice(ED_EU.fame === "pageviews" ? 0 : 1, 5);  // with sitelinks, the very top is an outlier (see the EU notes)
       preview("#pvEU", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: ED_EU.fame === "pageviews" ? "↑ fame (Wikipedia views)" : "↑ fame (Wikipedia languages)", labels: lab });
-      document.querySelector("#kEU").textContent = `${ED_EU.n} universities · 27 countries`;
+      document.querySelector("#kEU").textContent = `${ED_EU.n} universities · 28 countries`;
     }
     if (window.ED_US) {
       const rc = { NE: "--ug", MW: "--pgt", S: "--mres", W: "--pgr" };
@@ -653,10 +653,10 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       document.querySelector("#kANZ").textContent = `${ED_ANZ.n - nz} + ${nz} universities`;
     }
     if (window.ED_EA) {
-      const rc = { TW: "--ug", KR: "--pgt", HK: "--pgr", CN: "--mres", MO: "--f-bus" };
+      const rc = { TW: "--ug", KR: "--pgt", HK: "--pgr", CN: "--mres", JP: "--g4", MO: "--f-bus" };
       const pts = ED_EA.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
       preview("#pvEA", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
-      document.querySelector("#kEA").textContent = `${ED_EA.n} universities · five systems`;
+      document.querySelector("#kEA").textContent = `${ED_EA.n} universities · six systems`;
     }
     if (window.ED_SA) {
       const rc = { IN: "--ug", PK: "--pgt", SAO: "--mres", SGMY: "--pgr", ID: "--f-bus", SEO: "--g4" };

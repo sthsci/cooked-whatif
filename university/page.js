@@ -8,7 +8,6 @@
   const BY = new Map(U.map(u => [u.id, u]));
   const K = Object.fromEntries(M.map((m, j) => [m[0], j]));
   const LOG = new Set(["research", "profile", "age", "retract"]), RANKED = new Set(["research", "impact", "profile", "age"]);
-  /* Switzerland and Japan are regions of the world pool with no edition page of their own: their link opens the world map on that country. */
   const PAGE = { uk: "../universities/", eu: "../eu/", us: "../us/", ca: "../canada/", anz: "../anz/", ea: "../east-asia/", sa: "../south-asia/", me: "../middle-east/" };
   const THE = { uk: "the UK", eu: "continental Europe", us: "the US", ca: "Canada", anz: "Australia and New Zealand", ea: "East Asia", sa: "South and Southeast Asia", me: "the Middle East" };
   const BOX = [0, 1].flatMap(k => { const a = U.map(u => u.xy[k]); return [Math.min(...a), Math.max(...a)]; });  // the map's extent

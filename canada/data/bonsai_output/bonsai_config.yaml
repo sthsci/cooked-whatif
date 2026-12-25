@@ -13,7 +13,7 @@ dataset: ca_universities
 # should contain a file with means and standard-deviations in files "delta.txt" and "d_delta.txt" unless filenames_data
 # changes this behaviour.
 data_folder: 
-  /Users/marsian/PhD_LifeSciRes/whatif/cooked/canada/data/bonsai_input
+  <repo>/canada/data/bonsai_input
 
 # filenames_data [str, default=features.txt,standard_deviations.txt]:
 # Filenames of input-files for means and standard deviations separated by a comma. These files
@@ -23,7 +23,7 @@ filenames_data: features.txt,standard_deviations.txt
 # results_folder [str, default='']:
 # Path (absolute or relative to "bonsai-development") to folder where results will be stored.'
 results_folder: 
-  /Users/marsian/PhD_LifeSciRes/whatif/cooked/canada/data/bonsai_output
+  <repo>/canada/data/bonsai_output
 
 # verbose [bool, default=true]: False only shows essential print messages
 verbose: true

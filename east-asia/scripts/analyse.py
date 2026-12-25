@@ -65,7 +65,7 @@ PROXY_SD = {"ai": 0.56, "physical": 0.70, "stem": 0.64, "health": 0.57, "busines
 KNN_COLS = ("women", "size")  # imputed from similar universities (PCA and UMAP only)
 FLOOR_SD = 0.05
 TRIM = (1, 99)      # percentiles
-REGION_NAME = {"CN": "Mainland China", "TW": "Taiwan", "KR": "South Korea", "HK": "Hong Kong", "MO": "Macau"}
+REGION_NAME = {"CN": "Mainland China", "JP": "Japan", "TW": "Taiwan", "KR": "South Korea", "HK": "Hong Kong", "MO": "Macau"}
 
 # rankings, compared with the analysis but never fed into it: key, label, short label, scope
 RANKINGS = [
@@ -421,7 +421,7 @@ def write_data_js(u, emb, analysis):
                          rank_the=r.rank_the_printed, rank_arwu=r.rank_arwu_printed,
                          wiki=[r.enwiki, "en"] if isinstance(r.enwiki, str) and r.enwiki else None,
                          wikidata=r.wikidata if isinstance(r.wikidata, str) else "", dims=d, fields=flds))
-    meta = dict(built="2026-12-09", proxy_sd=PROXY_SD, n=len(unis), regions=REGION_NAME, fields={n: I.narrow_name(n) for n in sorted(fl.narrow.unique())},
+    meta = dict(built="2026-12-25", proxy_sd=PROXY_SD, n=len(unis), regions=REGION_NAME, fields={n: I.narrow_name(n) for n in sorted(fl.narrow.unique())},
                 fame_source=analysis["fame_source"],
                 field_ai={c: round(float(v), 4) for c, v in fl.groupby("narrow").apply(lambda x: (x.share * x.ai).sum() / x.share.sum(), include_groups=False).items()})
     blob = dict(meta=meta, analysis=analysis, universities=unis)

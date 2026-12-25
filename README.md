@@ -39,20 +39,20 @@ Every figure is tagged by how it was made:
 | Page | Universities | Where the mix of subjects comes from | Folder |
 |---|---|---|---|
 | [United Kingdom](https://sthsci.github.io/cooked-whatif/universities/) | 149 | Graduate outcomes by course and subject; also how six league tables compare with the analysis | [`universities/`](universities/README.md) |
-| [Continental Europe](https://sthsci.github.io/cooked-whatif/eu/) | 766 in 27 EU countries, plus Switzerland's 12 in the world pages | Graduates by field, from ETER | [`eu/`](eu/README.md) |
+| [EU + Switzerland](https://sthsci.github.io/cooked-whatif/eu/) (continental Europe on the world pages) | 778 in the 27 EU countries and Switzerland | Graduates by field, from ETER; from research output for the Swiss 12 | [`eu/`](eu/README.md) |
 | [United States](https://sthsci.github.io/cooked-whatif/us/) | 698 | Graduates by field, from IPEDS; pay from the College Scorecard | [`us/`](us/README.md) |
 | [Canada](https://sthsci.github.io/cooked-whatif/canada/) | 71 | Graduates by field, from Statistics Canada | [`canada/`](canada/README.md) |
 | [Australia and New Zealand](https://sthsci.github.io/cooked-whatif/anz/) | 42 and 8 | Award completions, from the Department of Education, TEQSA, Education Counts and the TEC | [`anz/`](anz/README.md) |
-| [East Asia](https://sthsci.github.io/cooked-whatif/east-asia/) | 689, plus Japan's 108 in the world pages | Graduates by field for Taiwan, South Korea and Hong Kong; estimated from research output for mainland China and Macau | [`east-asia/`](east-asia/README.md) |
+| [East Asia](https://sthsci.github.io/cooked-whatif/east-asia/) | 797 | Graduates by field for Taiwan, South Korea and Hong Kong; estimated from research output for mainland China and Macau | [`east-asia/`](east-asia/README.md) |
 | [South and Southeast Asia](https://sthsci.github.io/cooked-whatif/south-asia/) | 564 in 13 countries | Estimated from research output: no country here publishes graduates by university and field | [`south-asia/`](south-asia/README.md) |
 | [Middle East](https://sthsci.github.io/cooked-whatif/middle-east/) | 317 | Graduates by faculty for Turkey, from YÖK; estimated from research output elsewhere | [`middle-east/`](middle-east/README.md) |
 
-Two more sets of universities are in the world pages (the map, the atlas, profiles, the rankings) but on no edition page of their own, because neither country publishes graduates by university and field in a form this site can use. Both are built from research output alone, as mainland China is. Switzerland belongs to the continental Europe region and Japan to East Asia; neither region's own page covers them yet, because each page's tree and groups come from one run over the universities it had.
+Two countries are built apart from their region's own sources, because neither publishes graduates by university and field in a form this site can use, and then join their region's edition page in full. Both are built from research output alone, as mainland China is. Switzerland belongs to the continental Europe region and Japan to East Asia; neither region's own page covers them yet, because each page's tree and groups come from one run over the universities it had.
 
 | Country | Universities | Where the mix of subjects comes from | Folder |
 |---|---|---|---|
-| [Switzerland](https://sthsci.github.io/cooked-whatif/world/map.html#country=Switzerland), in continental Europe | 12 | Estimated from research output; every Swiss university the Leiden Ranking covers | [`switzerland/`](switzerland/README.md) |
-| [Japan](https://sthsci.github.io/cooked-whatif/world/map.html#country=Japan), in the East Asia region | 108 | Estimated from research output; every Japanese institution the Leiden Ranking covers | [`japan/`](japan/README.md) |
+| [Switzerland](https://sthsci.github.io/cooked-whatif/eu/), on the EU + Switzerland page | 12 | Estimated from research output; every Swiss university the Leiden Ranking covers | [`switzerland/`](switzerland/README.md) |
+| [Japan](https://sthsci.github.io/cooked-whatif/east-asia/), on the East Asia page | 108 | Estimated from research output; every Japanese institution the Leiden Ranking covers | [`japan/`](japan/README.md) |
 
 **Students, research fields, careers and UK programmes**
 

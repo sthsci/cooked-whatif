@@ -260,7 +260,7 @@ def main():
     Ps = P / np.percentile(np.abs(P[:, :2]), 99)
     wt = dict(zip(SPACE_KEYS, sp["wt"]))
     blob = dict(
-        built="2026-12-23", n=n, ids=w.id.tolist(),
+        built="2026-12-25", n=n, ids=w.id.tolist(),
         features=[dict(key=k, label=l, space=bool(b), block=b, weight=round(float(wt[k]), 3) if b else 0)
                   for k, _, _, l, b in FEATURES],
         blocks={b: dict(name=BLOCK_NAMES[b], eig=round(v, 2)) for b, v in sp["lam"].items()},

@@ -113,8 +113,8 @@ def rank_value(r):
 
 
 def edition(ed):
-    """The edition's own table of universities. Switzerland and Japan are regions of the world pool with no
-    edition page of their own, so they have no data.js and contribute nothing extra here."""
+    """The edition's own table of universities. Switzerland is part of the EU edition and Japan of the East Asia
+    one, so their universities come through those two files."""
     f = TOP / EDDIR[ed] / "data.js"
     if not f.exists():
         return {}

@@ -152,7 +152,7 @@ def post(results=OUT):
     # how many branch points (inner nodes with three or more branches) and how many universities sit on an inner node
     deg = np.bincount(E.ravel(), minlength=nn)
     blob = dict(
-        built="2026-12-23", n=n, nodes=nn, xy=[round(float(v), 4) for v in allxy.ravel()],
+        built="2026-12-25", n=n, nodes=nn, xy=[round(float(v), 4) for v in allxy.ravel()],
         edges=[int(v) for v in E.ravel()], len=[round(float(v), 4) for v in L],
         fidelity=fid, k_nn=K_NN, leaves=int((deg[:n] == 1).sum()),
         sd=dict(measured=SD_MEASURED, estimated=SD_ESTIMATED, missing=SD_MISSING), weighted=True,

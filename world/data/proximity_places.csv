@@ -765,8 +765,8 @@ Xi'an,China,ea,32.259,108.992,1,1539,8.7,0,479406,189,Xi'an Polytechnic Universi
 Yamaguchi,Japan,ea,34.147,131.469,1,1534,3.4,4,4612636,1,Yamaguchi University,0.188
 Hamilton,New Zealand,anz,-37.787,175.314,1,1528,9.1,0,1341605,2,University of Waikato,-0.051
 Las Palmas de Gran Canaria,Spain,eu,28.073,-15.454,2,1527,6.9,1,21392796,2,University of Las Palmas de Gran Canaria,0.164
-Fredericton,Canada,ca,45.946,-66.641,2,1522,9.6,2,393687,4,University of New Brunswick,0.174
 Fribourg,Switzerland,eu,46.806,7.152,1,1522,12.1,2,21184557,3,University of Fribourg,0.281
+Fredericton,Canada,ca,45.946,-66.641,2,1522,9.6,2,393687,4,University of New Brunswick,0.174
 Kingston,United States,us,41.481,-71.526,1,1518,8.9,0,3515549,0,University of Rhode Island,-0.208
 Malatya,Turkey,me,38.333,38.439,1,1516,5.5,0,1515043,2,İnönü University,-0.047
 Van,Turkey,me,38.566,43.288,1,1515,5.9,0,1296467,0,Yüzüncü Yıl University,-0.245
@@ -828,8 +828,8 @@ Augsburg,Germany,eu,48.334,10.898,1,1338,11.6,22,44768000,3,University of Augsbu
 Oxford,United States,us,39.512,-84.735,1,1336,8.0,2,8971128,0,Miami University,-0.004
 Shillong,India,sa,25.61,91.901,2,1335,5.23,0,271536,10,North Eastern Hill University,0.109
 Yamagata,Japan,ea,38.246,140.349,1,1327,3.4,6,4443266,3,Yamagata University,0.352
-Gaziantep,Turkey,me,37.035,37.312,1,1323,6.1,5,3470063,1,Gaziantep University,0.196
 Fukushima,Japan,ea,37.689,140.47,1,1323,3.8,5,4345373,0,Fukushima Medical University,0.083
+Gaziantep,Turkey,me,37.035,37.312,1,1323,6.1,5,3470063,1,Gaziantep University,0.196
 Siegen,Germany,eu,50.906,8.028,1,1322,9.3,2,29221247,2,University of Siegen,0.232
 Merced,United States,us,37.366,-120.424,1,1321,11.3,0,2672881,1,"University of California, Merced",-0.107
 Hempstead,United States,us,40.715,-73.6,3,1320,9.3,4,146343902,36,Hofstra University,0.815
@@ -935,8 +935,8 @@ Kolhāpur,India,sa,16.678,74.255,1,1028,6.7,0,25270,1,Shivaji University,-0.297
 Amiens,France,eu,49.877,2.265,1,1027,8.0,0,78420600,0,Université de Picardie Jules Verne,-0.124
 Statesboro,United States,us,32.419,-81.777,1,1027,6.1,0,3533294,0,Georgia Southern University,-0.237
 Sambalpur,India,sa,21.497,83.904,1,1027,7.1,1,15776,0,Veer Surendra Sai University of Technology,-0.322
-Agartala,India,sa,23.842,91.421,1,1024,7.7,1,75419,1,National Institute of Technology Agartala,-0.143
 Morohongō,Japan,ea,35.939,139.305,1,1024,4.2,12,125708268,0,Saitama Medical University,0.314
+Agartala,India,sa,23.842,91.421,1,1024,7.7,1,75419,1,National Institute of Technology Agartala,-0.143
 Viterbo,Italy,eu,42.413,12.113,1,1023,9.9,3,55832246,0,University of Tuscia,0.091
 Częstochowa,Poland,eu,50.821,19.112,2,1019,5.5,25,16378077,1,Czestochowa University of Technology,0.474
 Kofu,Japan,ea,35.678,138.573,1,1018,3.1,17,249860,1,University of Yamanashi,0.261
@@ -1102,9 +1102,9 @@ Suncheon,South Korea,ea,34.969,127.48,1,666,6.2,1,3218615,0,Sunchon National Uni
 Kuala Lumpur,Malaysia,sa,3.685,101.525,1,666,7.1,1,0,143,University Pendidikan Sultan Idris,0.164
 Adıyaman,Turkey,me,37.744,38.232,1,666,5.8,0,1489089,0,Adıyaman University,-0.301
 Karaman,Turkey,me,37.178,33.255,1,666,8.9,0,0,0,Karamanoğlu Mehmetbey University,-0.822
+Morioka,Japan,ea,39.705,141.151,1,664,4.0,15,1927408,1,Iwate Medical University,0.284
 Imphal,India,sa,24.813,93.89,1,664,6.3,0,100761,2,Central Agricultural University,-0.207
 Ordu,Turkey,me,40.976,37.97,1,664,5.6,0,809571,0,Ordu University,-0.324
-Morioka,Japan,ea,39.705,141.151,1,664,4.0,15,1927408,1,Iwate Medical University,0.284
 Melbourne,United States,us,28.066,-80.624,1,662,8.5,0,60841990,1,Florida Institute of Technology,-0.044
 Chambéry,France,eu,45.559,5.913,1,660,9.4,3,28828270,1,University of Savoy Mont Blanc,0.155
 Vermillion,United States,us,42.786,-96.925,1,660,7.6,0,0,0,University of South Dakota,-0.822
@@ -1125,8 +1125,8 @@ Namur,Belgium,eu,50.466,4.86,1,630,8.4,6,9773920,0,University of Namur,0.082
 Karak,Jordan,me,31.094,35.717,1,627,8.8,0,7837501,1,Mutah University,-0.123
 Jacksonville,United States,us,30.262,-81.51,1,626,7.9,0,7446084,5,University of North Florida,0.067
 Gunsan,South Korea,ea,35.945,126.682,1,623,8.4,0,2478363,0,Kunsan National University,-0.288
-Thái Nguyên,Vietnam,sa,21.594,105.848,1,619,4.9,0,0,0,Thai Nguyen University,-0.827
 Nagaoka,Japan,ea,37.425,138.778,1,619,3.3,3,1121775,0,Nagaoka University of Technology,-0.09
+Thái Nguyên,Vietnam,sa,21.594,105.848,1,619,4.9,0,0,0,Thai Nguyen University,-0.827
 Phayao,Thailand,sa,19.029,99.896,1,618,8.8,0,0,0,University of Phayao,-0.827
 Suez,Egypt,me,29.998,32.498,1,618,13.7,0,0,1,Suez University,-0.706
 Lhasa,China,ea,29.645,91.179,1,617,6.9,0,2583646,1,Tibet University,-0.165

@@ -6,10 +6,10 @@
 [university profiles](https://sthsci.github.io/cooked-whatif/university/) and
 [your own ranking](https://sthsci.github.io/cooked-whatif/world/). They carry the East Asia colour and shape everywhere.
 
-The [East Asia edition page](https://sthsci.github.io/cooked-whatif/east-asia/) itself still covers only mainland China,
-Taiwan, South Korea, Hong Kong and Macau: its tree, its groups and its charts come from one run over those 689 universities,
-and taking these 108 in means reconstructing that tree. Until then this folder holds the Japanese table and the world pages
-read it.
+They are also on the [East Asia page](https://sthsci.github.io/cooked-whatif/east-asia/) itself, which `../east-asia/scripts/add_japan.py`
+copies them into: its Bonsai tree, its groups and its charts were rebuilt over all 797, and Japan is one of the six places in its
+filter. Two of that page's thirteen measures, women students and size, are empty for these rows, as they are for most of the edition.
+This folder stays the source of record for how the rows were built.
 
 ## Why the mix of subjects is estimated
 

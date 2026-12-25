@@ -81,7 +81,8 @@ def eu_rows():
         out.append(dict(id="eu:" + r.id, ed="eu", src_id=r.id, name=r.name, short=r.short, where=r.country_name, country=r.country_name,
                         ai=r.ai, physical=r.physical, women=r.women, stem=r.stem, health=r.health, arts_hums=r.arts_hums,
                         fame=r.sitelinks, founded=None if pd.isna(r.founded) else int(r.founded),
-                        ror=(r.ror if isinstance(r.ror, str) else "").rsplit("/", 1)[-1], leiden_p=r.leiden_p, leiden_pp10=r.leiden_pp10))
+                        ror=(r.ror if isinstance(r.ror, str) else "").rsplit("/", 1)[-1], leiden_p=r.leiden_p, leiden_pp10=r.leiden_pp10,
+                        field_source=getattr(r, "field_source", None) if isinstance(getattr(r, "field_source", None), str) else "graduates"))
     return out
 
 
@@ -101,11 +102,9 @@ def us_rows():
 NEW_EDITIONS = [
     ("ca", "canada", lambda r: f"{r.province_name}, Canada"),
     ("anz", "anz", lambda r: r.where if r.country == "New Zealand" else f"{r.where}, Australia"),
-    ("ea", "east-asia", lambda r: _place(r)),
+    ("ea", "east-asia", lambda r: _place(r)),   # Japan is part of this edition (east-asia/scripts/add_japan.py)
     ("sa", "south-asia", lambda r: _place(r)),
     ("me", "middle-east", lambda r: _place(r)),
-    ("eu", "switzerland", lambda r: f"{r.where}, Switzerland" if isinstance(r.where, str) and r.where else "Switzerland"),   # Switzerland belongs to the continental Europe region; its table is built on its own
-    ("ea", "japan", lambda r: f"{r.where}, Japan" if isinstance(r.where, str) and r.where else "Japan"),   # Japan belongs to the East Asia region; its table is built on its own
 ]
 
 

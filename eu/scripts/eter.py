@@ -16,12 +16,14 @@ COUNTRY = {"AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CY": "Cyprus", "
            "DK": "Denmark", "EE": "Estonia", "ES": "Spain", "FI": "Finland", "FR": "France", "GR": "Greece",
            "HR": "Croatia", "HU": "Hungary", "IE": "Ireland", "IT": "Italy", "LT": "Lithuania", "LU": "Luxembourg",
            "LV": "Latvia", "MT": "Malta", "NL": "Netherlands", "PL": "Poland", "PT": "Portugal", "RO": "Romania",
-           "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia"}
+           "SE": "Sweden", "SI": "Slovenia", "SK": "Slovakia",
+           "CH": "Switzerland"}   # on this page, though outside the ETER download
 # Wikipedia editions read for fame: English plus each country's official languages
 LANGS = {"AT": ["de"], "BE": ["nl", "fr"], "BG": ["bg"], "CY": ["el"], "CZ": ["cs"], "DE": ["de"], "DK": ["da"],
          "EE": ["et"], "ES": ["es", "ca"], "FI": ["fi"], "FR": ["fr"], "GR": ["el"], "HR": ["hr"], "HU": ["hu"],
          "IE": [], "IT": ["it"], "LT": ["lt"], "LU": ["fr", "de"], "LV": ["lv"], "MT": ["mt"], "NL": ["nl"],
-         "PL": ["pl"], "PT": ["pt"], "RO": ["ro"], "SE": ["sv"], "SI": ["sl"], "SK": ["sk"]}
+         "PL": ["pl"], "PT": ["pt"], "RO": ["ro"], "SE": ["sv"], "SI": ["sl"], "SK": ["sk"],
+         "CH": ["de", "fr", "it"]}   # Switzerland is on this page too, though ETER was downloaded for the EU-27
 
 
 def _year(y):
