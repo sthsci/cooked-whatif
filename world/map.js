@@ -1,0 +1,250 @@
+/* The world map of every university (world/map.html): draws the land from world/data/land.js and a dot for each university
+   from world/data/map.js, on the Equal Earth projection, and lets you drag, zoom, colour, filter and pick one.
+   Colours and shapes come from assets/paint.js, so the accessible mode works here too. */
+(function () {
+  "use strict";
+  const M = window.MAP, LAND = window.LAND, F = M.fields, U = M.unis;
+  const I = {}; F.forEach((k, i) => I[k] = i);
+  const $ = id => document.getElementById(id);
+  const cv = $("map"), g = cv.getContext("2d"), wrap = $("mapwrap");
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const nf = n => n == null ? "–" : n.toLocaleString("en-GB");
+  const REGIONS = { uk: "United Kingdom", eu: "European Union", us: "United States", ca: "Canada", anz: "Australia & NZ", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East" };
+  const EDS = ["uk", "eu", "us", "ca", "sa", "ea", "anz", "me"];              // the order Paint gives shapes in
+
+  // ---------------------------------------------------------------- the measures that can be coloured
+  const MEAS = {
+    ed: { label: "Region", kind: "cat" },
+    group: { label: "Profile group", kind: "cat" },
+    papers: { label: "Papers 2021–2024", kind: "num", log: true, fmt: nf },
+    top10: { label: "Highly cited papers", kind: "num", fmt: v => v.toFixed(1) + "%" },
+    profile: { label: "Wikipedia languages", kind: "num", log: true, fmt: nf },
+    ai: { label: "AI exposure", kind: "num", fmt: v => v.toFixed(3) },
+    retractions: { label: "Retractions per 10,000", kind: "num", log: true, fmt: v => v.toFixed(1) },
+    tuition: { label: "Tuition a year", kind: "num", log: true, fmt: v => "$" + nf(v) },
+    age: { label: "Years since founded", kind: "num", fmt: nf },
+  };
+
+  // ---------------------------------------------------------------- Equal Earth (Šavrič, Patterson & Jenny 2018): equal areas, so a crowd is a real crowd
+  const A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, R3 = Math.sqrt(3);
+  function project(lat, lng) {
+    const p = lat * Math.PI / 180, l = lng * Math.PI / 180, t = Math.asin(R3 / 2 * Math.sin(p)), t2 = t * t;
+    return [2 * R3 * l * Math.cos(t) / (3 * (9 * A4 * t2 * t2 * t2 * t2 + 7 * A3 * t2 * t2 * t2 + 3 * A2 * t2 + A1)),
+            -(A1 * t + A2 * t2 * t + A3 * t2 * t2 * t2 * t2 * t + A4 * t2 * t2 * t2 * t2 * t2 * t)];
+  }
+  const X0 = project(0, 180)[0], Y0 = -project(90, 0)[1];                      // half the width and height of the whole world
+  const EDGE = [];                                                             // the outline of the whole world: the two meridians at 180 degrees
+  for (let lat = 90; lat >= -90; lat -= 1.5) EDGE.push(project(lat, -180));
+  for (let lat = -90; lat <= 90; lat += 1.5) EDGE.push(project(lat, 180));
+
+  // ---------------------------------------------------------------- what is on screen
+  const view = { k: 1, x: 0, y: 0 };                                           // k: how far in; x, y: the middle, in projected units
+  let W = 900, H = 500, dpr = 1, scale = 1;
+  const sx = p => W / 2 + (p[0] - view.x) * scale * view.k;
+  const sy = p => H / 2 + (p[1] - view.y) * scale * view.k;
+
+  function size() {
+    const box = wrap.getBoundingClientRect(); W = Math.max(320, Math.round(box.width)); H = Math.round(Math.min(620, Math.max(360, W * .52)));
+    dpr = Math.min(2, window.devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; cv.style.height = H + "px";
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); scale = Math.min(W / (2 * X0), H / (2 * Y0)) * .98; draw();
+  }
+
+  // ---------------------------------------------------------------- which universities are drawn
+  const state = { by: "ed", size: "papers", country: "", q: "", off: new Set(), pick: null };
+  const has = u => u[I.lat] != null;
+  function keys() {                                                            // the groups of the colour, in order
+    if (state.by === "ed") return EDS.map((e, i) => ({ id: e, name: REGIONS[e], shape: i }));
+    if (state.by === "group") return M.groups.map((n, i) => ({ id: i, name: n, shape: i }));
+    return [];
+  }
+  const keyOf = u => state.by === "ed" ? u[I.ed] : u[I.group];
+  function shown(u) {
+    if (!has(u)) return false;
+    if (state.country && u[I.country] !== state.country) return false;
+    if (MEAS[state.by].kind === "cat" && state.off.has(String(keyOf(u)))) return false;
+    if (state.q) { const s = (u[I.name] + " " + u[I.short] + " " + u[I.where] + " " + u[I.country]).toLowerCase(); if (!s.includes(state.q)) return false; }
+    return true;
+  }
+
+  // ---------------------------------------------------------------- colours
+  const CAT = i => css("--" + (state.by === "ed" ? EDS[i] : ["uk", "ea", "eu", "us", "sa", "me", "anz"][i % 7]));
+  let lo = 0, hi = 1, logged = false;
+  function range() {
+    const k = state.by; if (MEAS[k].kind !== "num") return;
+    const v = U.filter(u => has(u) && u[I[k]] != null).map(u => u[I[k]]).sort((a, b) => a - b);
+    if (!v.length) { lo = 0; hi = 1; return; }
+    logged = !!MEAS[k].log && v[0] > 0;
+    const q = p => v[Math.min(v.length - 1, Math.floor(p * (v.length - 1)))];
+    lo = q(.02); hi = q(.98); if (hi <= lo) hi = lo + 1;
+  }
+  const norm = v => { const f = logged ? Math.log : (x => x); return Math.max(0, Math.min(1, (f(Math.max(v, 1e-9)) - f(Math.max(lo, 1e-9))) / (f(Math.max(hi, 1e-9)) - f(Math.max(lo, 1e-9))))); };
+  const RAMP = { retractions: "incandescent", tuition: "ylorbr", ai: "sunset" };
+  function colour(u) {
+    const k = state.by;
+    if (MEAS[k].kind === "cat") { const i = k === "ed" ? EDS.indexOf(u[I.ed]) : u[I.group]; return i < 0 ? css("--ink-3") : CAT(i); }
+    const v = u[I[k]]; if (v == null) return "";
+    return k === "ai" ? Paint.div((norm(v) - .5) * 2, "sunset") : Paint.seq(norm(v), RAMP[k] || "iridescent");
+  }
+  const shapeOf = u => MEAS[state.by].kind !== "cat" ? 0 : state.by === "ed" ? EDS.indexOf(u[I.ed]) : u[I.group] % 9;
+
+  // ---------------------------------------------------------------- how big each dot is
+  function radius(u) {
+    const z = Math.min(2.2, .75 + .45 * Math.sqrt(view.k));
+    if (state.size === "same") return 2.6 * z;
+    const v = u[I[state.size === "papers" ? "papers" : "profile"]];
+    if (v == null) return 2.1 * z;
+    const m = state.size === "papers" ? 40000 : 320;
+    return z * (1.8 + 5.2 * Math.sqrt(Math.min(1, v / m)));
+  }
+
+  // ---------------------------------------------------------------- drawing
+  let order = [];
+  function draw() {
+    const ink = css("--ink"), line = css("--line"), card = css("--card");
+    g.clearRect(0, 0, W, H);
+    g.beginPath();                                                             // the world is an oval, not a rectangle: the sea stops at its edge
+    EDGE.forEach((q, i) => { const x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath();
+    g.save(); g.clip(); g.fillStyle = css("--chip"); g.fillRect(0, 0, W, H);
+    // land
+    g.beginPath();
+    for (const ring of LAND.land) { for (let i = 0; i < ring.length; i++) { const p = [ring[i][0] / 1000, ring[i][1] / 1000], q = project(p[1], p[0]), x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.closePath(); }
+    g.fillStyle = css("--card"); g.fill("evenodd");
+    g.strokeStyle = line; g.lineWidth = 1; g.beginPath();
+    for (const ring of LAND.lines) { for (let i = 0; i < ring.length; i++) { const p = [ring[i][0] / 1000, ring[i][1] / 1000], q = project(p[1], p[0]), x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); } }
+    g.stroke();
+    g.restore();
+    g.beginPath(); EDGE.forEach((q, i) => { const x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath();
+    g.strokeStyle = line; g.lineWidth = 1; g.stroke();
+    // the universities, the biggest last so they sit on top
+    order = U.filter(shown); order.sort((a, b) => radius(a) - radius(b));
+    let seen = 0;
+    for (const u of order) {
+      const q = project(u[I.lat], u[I.lng]), x = sx(q), y = sy(q); if (x < -20 || x > W + 20 || y < -20 || y > H + 20) continue;
+      seen++; const c = colour(u), r = radius(u);
+      if (!c) { g.beginPath(); g.arc(x, y, r, 0, 7); g.strokeStyle = css("--ink-3"); g.lineWidth = 1.2; g.stroke(); continue; }
+      Paint.dot(g, shapeOf(u), x, y, r, c, { w: r > 3 ? .8 : 0, ring: card });
+    }
+    if (state.pick && shown(state.pick)) {                                     // the one that is picked: a ring around it
+      const q = project(state.pick[I.lat], state.pick[I.lng]), x = sx(q), y = sy(q);
+      g.beginPath(); g.arc(x, y, radius(state.pick) + 6, 0, 7); g.strokeStyle = ink; g.lineWidth = 2; g.stroke();
+    }
+    $("shown").textContent = `${nf(seen)} of ${nf(M.n)} universities on the map${state.country ? ` in ${state.country}` : ""}${state.q ? `, matching “${state.q}”` : ""}. ${M.no_place} have no campus to place: they teach only online.`;
+  }
+
+  // ---------------------------------------------------------------- the key under the controls
+  function drawKeys() {
+    const box = $("keys"), k = state.by, m = MEAS[k]; box.innerHTML = "";
+    const add = (h) => box.insertAdjacentHTML("beforeend", h);
+    add(`<span class="lt">${m.label}</span>`);
+    if (m.kind === "cat") {
+      const count = {}; U.forEach(u => { if (has(u) && (!state.country || u[I.country] === state.country)) { const key = String(keyOf(u)); count[key] = (count[key] || 0) + 1; } });
+      keys().forEach((key, i) => {
+        const on = !state.off.has(String(key.id));
+        add(`<button type="button" data-key="${key.id}" aria-pressed="${on}">${Paint.icon(key.shape, CAT(i), 12)} ${key.name} <small>${nf(count[String(key.id)] || 0)}</small></button>`);
+      });
+      box.querySelectorAll("button").forEach(b => b.onclick = () => { const id = b.dataset.key; state.off.has(id) ? state.off.delete(id) : state.off.add(id); drawKeys(); draw(); });
+    } else {
+      range();
+      const f = v => k === "ai" ? Paint.div((norm(v) - .5) * 2, "sunset") : Paint.seq(norm(v), RAMP[k] || "iridescent");
+      add(`<span class="ramp">${m.fmt(lo)} <i style="background:${Paint.gradient(t => f(lo + (hi - lo) * t))}"></i> ${m.fmt(hi)}${hi < Math.max(...U.map(u => u[I[k]] ?? 0)) ? " and more" : ""}</span>`);
+      add(`<span class="ramp"><svg class="mk" width="12" height="12" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="5" fill="none" stroke="${css("--ink-3")}" stroke-width="1.6"/></svg> no figure</span>`);
+    }
+  }
+
+  // ---------------------------------------------------------------- what the tooltip and the card say
+  function near(ex, ey, most = 16) {
+    let best = null, bd = most * most;
+    for (const u of order) { const q = project(u[I.lat], u[I.lng]), dx = sx(q) - ex, dy = sy(q) - ey, d = dx * dx + dy * dy; if (d < bd) { bd = d; best = u; } }
+    return best;
+  }
+  const place = u => [...new Set([u[I.town], u[I.where], u[I.country]].filter(Boolean))].join(", ");
+  let tip = null;
+  function show(u, ex, ey) {
+    if (!u) { if (tip) { tip.remove(); tip = null; } return; }
+    if (!tip) { tip = document.createElement("div"); tip.className = "tip"; wrap.appendChild(tip); }
+    const k = state.by, v = MEAS[k].kind === "num" ? u[I[k]] : null;
+    tip.innerHTML = `<b>${u[I.name]}</b><span class="m">${place(u)}</span>` +
+      (MEAS[k].kind === "num" ? `<span class="m">${MEAS[k].label}: ${v == null ? "no figure" : MEAS[k].fmt(v)}</span>` : "");
+    tip.style.left = Math.min(W - 280, Math.max(6, ex + 14)) + "px"; tip.style.top = Math.max(6, ey - 10) + "px";
+  }
+  function card(u) {
+    const box = $("one"); if (!u) return;
+    const row = (name, v) => v == null ? "" : `<dt>${name}</dt><dd>${v}</dd>`;
+    const site = u[I.site] ? `<a class="main" href="${u[I.site]}" rel="noopener">Its own website</a>` : "";
+    box.innerHTML = `<h3>${u[I.name]}</h3><p class="m">${place(u)}${u[I.age] ? ` · founded ${new Date().getFullYear() - u[I.age]}` : ""}${u[I.group] >= 0 ? ` · ${M.groups[u[I.group]]}` : ""}</p>` +
+      `<dl>${row("Papers 2021–2024", u[I.papers] == null ? null : nf(u[I.papers]))}${row("Highly cited", u[I.top10] == null ? null : u[I.top10].toFixed(1) + "%")}` +
+      `${row("Wikipedia languages", u[I.profile] == null ? null : nf(u[I.profile]))}${row("AI exposure", u[I.ai] == null ? null : u[I.ai].toFixed(3))}` +
+      `${row("Retractions per 10,000", u[I.retractions] == null ? null : u[I.retractions].toFixed(1))}${row("Tuition a year", u[I.tuition] == null ? null : "$" + nf(u[I.tuition]))}</dl>` +
+      `<div class="go">${site}<a href="../university/?u=${encodeURIComponent(u[I.id])}">Its profile here</a></div>`;
+  }
+  function pick(u) { state.pick = u; card(u); draw(); if (u) location.replace("#u=" + encodeURIComponent(u[I.id])); }
+
+  // ---------------------------------------------------------------- the cities table
+  function cities() {
+    const pts = U.filter(has).map(u => ({ u, lat: u[I.lat], lng: u[I.lng], done: false })), out = [];
+    const km = (a, b) => { const p = a.lat * Math.PI / 180, q = b.lat * Math.PI / 180; return 12742 * Math.asin(Math.sqrt(Math.sin((p - q) / 2) ** 2 + Math.cos(p) * Math.cos(q) * Math.sin((a.lng - b.lng) * Math.PI / 360) ** 2)); };
+    pts.sort((a, b) => (b.u[I.papers] || 0) - (a.u[I.papers] || 0));
+    for (const p of pts) {                                                     // a place is everything within 25 km of the biggest member
+      if (p.done) continue; p.done = true; const set = [p];
+      for (const q of pts) if (!q.done && Math.abs(q.lat - p.lat) < .3 && km(p, q) <= 25) { q.done = true; set.push(q); }
+      const papers = set.reduce((s, x) => s + (x.u[I.papers] || 0), 0);
+      const top = set.reduce((s, x) => s + (x.u[I.papers] || 0) * (x.u[I.top10] || 0), 0) / (papers || 1);
+      out.push({ name: p.u[I.town] || p.u[I.where] || p.u[I.name], country: p.u[I.country], n: set.length, papers, top, lat: p.lat, lng: p.lng, members: set.map(x => x.u) });
+    }
+    out.sort((a, b) => b.papers - a.papers);
+    const body = $("cities").tBodies[0];
+    body.innerHTML = out.slice(0, 14).map(c => `<tr><td><button type="button" data-lat="${c.lat}" data-lng="${c.lng}">${c.name}</button><span class="m">, ${c.country}</span></td><td>${nf(c.n)}</td><td>${nf(Math.round(c.papers))}</td><td>${c.top.toFixed(1)}%</td></tr>`).join("");
+    body.querySelectorAll("button").forEach(b => b.onclick = () => { const q = project(+b.dataset.lat, +b.dataset.lng); view.x = q[0]; view.y = q[1]; view.k = 14; draw(); });
+    return out;
+  }
+
+  // ---------------------------------------------------------------- moving about
+  let drag = null;
+  cv.addEventListener("pointerdown", e => { cv.setPointerCapture(e.pointerId); drag = { x: e.offsetX, y: e.offsetY, moved: 0 }; });
+  cv.addEventListener("pointermove", e => {
+    if (drag) { const dx = e.offsetX - drag.x, dy = e.offsetY - drag.y; drag.moved += Math.abs(dx) + Math.abs(dy); view.x -= dx / (scale * view.k); view.y -= dy / (scale * view.k); drag.x = e.offsetX; drag.y = e.offsetY; clamp(); draw(); show(null); return; }
+    const u = near(e.offsetX, e.offsetY); show(u, e.offsetX, e.offsetY);
+  });
+  cv.addEventListener("pointerup", e => { const d = drag; drag = null; if (d && d.moved < 5) { const u = near(e.offsetX, e.offsetY); if (u) pick(u); } });
+  cv.addEventListener("pointerleave", () => show(null));
+  cv.addEventListener("wheel", e => { e.preventDefault(); zoom(Math.exp(-e.deltaY * .002), e.offsetX, e.offsetY); }, { passive: false });
+  cv.addEventListener("dblclick", e => zoom(2, e.offsetX, e.offsetY));
+  cv.addEventListener("keydown", e => {
+    const step = 40 / (scale * view.k), K = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (K) { view.x += K[0] * step; view.y += K[1] * step; clamp(); draw(); e.preventDefault(); }
+    else if (e.key === "+" || e.key === "=") { zoom(1.4); e.preventDefault(); }
+    else if (e.key === "-") { zoom(1 / 1.4); e.preventDefault(); }
+  });
+  function zoom(f, ex = W / 2, ey = H / 2) {
+    const k0 = view.k; view.k = Math.max(1, Math.min(60, view.k * f));
+    const r = 1 / (scale * k0) - 1 / (scale * view.k);
+    view.x += (ex - W / 2) * r; view.y += (ey - H / 2) * r; clamp(); draw();
+  }
+  function clamp() {
+    const halfW = W / (2 * scale * view.k), halfH = H / (2 * scale * view.k);
+    view.x = Math.max(-X0 + Math.min(halfW, X0), Math.min(X0 - Math.min(halfW, X0), view.x));
+    view.y = Math.max(-Y0 + Math.min(halfH, Y0), Math.min(Y0 - Math.min(halfH, Y0), view.y));
+  }
+  $("zin").onclick = () => zoom(1.5); $("zout").onclick = () => zoom(1 / 1.5);
+  $("zhome").onclick = () => { view.k = 1; view.x = 0; view.y = 0; draw(); };
+
+  // ---------------------------------------------------------------- the controls
+  $("by").onchange = e => { state.by = e.target.value; state.off.clear(); range(); drawKeys(); draw(); };
+  $("size").onchange = e => { state.size = e.target.value; draw(); };
+  $("country").onchange = e => { state.country = e.target.value; drawKeys(); draw(); };
+  let typing = 0;
+  $("q").oninput = e => { clearTimeout(typing); typing = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); draw(); if (state.q) { const hit = U.filter(shown); if (hit.length === 1) { const q = project(hit[0][I.lat], hit[0][I.lng]); view.x = q[0]; view.y = q[1]; view.k = Math.max(view.k, 20); pick(hit[0]); } } }, 180); };
+
+  const C = [...new Set(U.map(u => u[I.country]))].sort();
+  $("country").insertAdjacentHTML("beforeend", C.map(c => `<option value="${c}">${c}</option>`).join(""));
+  $("country").options[0].textContent = `All ${C.length} countries`;
+
+  // ---------------------------------------------------------------- start
+  window.addEventListener("resize", () => { clearTimeout(window._mz); window._mz = setTimeout(size, 150); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+  if (window.Paint && Paint.redraw) Paint.redraw(() => { drawKeys(); draw(); });
+  range(); drawKeys(); size(); cities();
+  const want = new URLSearchParams(location.hash.slice(1)).get("u");
+  const first = want && U.find(u => u[I.id] === want);
+  if (first && has(first)) { const q = project(first[I.lat], first[I.lng]); view.x = q[0]; view.y = q[1]; view.k = 18; pick(first); }
+})();

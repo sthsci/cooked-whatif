@@ -32,7 +32,7 @@ const S=window.SiteNav; console.log(JSON.stringify({name:S.NAME,pages:S.PAGES,in
 
 # what the preview picture shows, for people who cannot see it
 ALT = {"home": "A dodo drawn with 3,304 coloured dots, one for each university", "visitors": "A dodo drawn with 3,304 coloured dots, one for each university",
-       "atlas": "A map of 3,304 dots, one for each university, coloured by region", "world": "Sliders for the weights of ten measures",
+       "atlas": "A map of 3,304 dots, one for each university, coloured by region", "map": "The world map with a dot at each university, thickest over Europe, the east of China and the United States", "world": "Sliders for the weights of ten measures",
        "number-one": "Four example press releases, from Harvard as the world's #1 to Arts University Bournemouth with anything goes",
        "research": "A chart of papers against highly cited share: research organisations as diamonds among universities as dots",
        "university": "Forty-two lettered badges in the colours of their regions", "retractions": "The map of universities, darker where more papers were retracted",

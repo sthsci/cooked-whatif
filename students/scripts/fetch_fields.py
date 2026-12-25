@@ -3,7 +3,7 @@
 
     python3 -I scripts/fetch_fields.py CACHE_DIR [openalex|inspire] [field ...]
 
-The queries are in ../data/fields_queries.json: which journals or keywords make a paper count for a field, and which
+The queries are in ../data/fields_queries.json: which journals, topics or keywords make a paper count for a field, and which
 keywords make it count for one of the field's topics. Papers of 2016-2025, articles and reviews. One request at a
 time; answers are kept in CACHE_DIR, and the script stops when OpenAlex says the day's free allowance is used up.
 
@@ -56,8 +56,8 @@ kw = lambda k: "keywords.id:" + "|".join(k)
 
 def base(p):
     "the filter that makes a paper count for the field"
-    b = kw(p["keywords"]) if "keywords" in p else "primary_location.source.id:" + "|".join(p["journals"].values())
-    return b + (",authors_count:<11" if "max_authors" in p else "")
+    b = kw(p["keywords"]) if "keywords" in p else "primary_topic.id:" + "|".join(p["topic_ids"]) if "topic_ids" in p else "primary_location.source.id:" + "|".join(p["journals"].values())
+    return b + (",primary_topic.field.id:" + "|".join(p["field_ids"]) if "field_ids" in p else "") + (",authors_count:<11" if "max_authors" in p else "")
 
 
 def openalex(q, rows, C):

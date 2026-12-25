@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the universities are: all 3,304 on the world map</title>
+<meta name="description" content="All 3,304 universities of this site on an interactive world map, with each one's own website: pan, zoom, colour by region, profile group, research volume, AI exposure, retractions or fees, and see which cities hold the most research. Built with Claude as a test.">
+<script src="../assets/nav.js?v=214e8c95"></script>
+<link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
+<style>
+.mapwrap { position: relative; margin: 10px 0 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--card); }
+.mapwrap canvas { display: block; width: 100%; height: auto; touch-action: none; cursor: grab; }
+.mapwrap canvas:active { cursor: grabbing; }
+.mapwrap.busy canvas { cursor: progress; }
+.zoomer { position: absolute; right: 10px; bottom: 10px; display: flex; flex-direction: column; gap: 4px; }
+.zoomer button { width: 34px; height: 34px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 9px; font: 650 17px/1 var(--font); cursor: pointer; }
+.zoomer button:hover { border-color: var(--ink-3); }
+.zoomer .home { font-size: 12.5px; font-weight: 600; }
+.tip { position: absolute; z-index: 5; pointer-events: none; max-width: 270px; padding: 8px 11px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); box-shadow: 0 6px 20px rgba(20, 33, 58, .16); font-size: 13px; line-height: 1.4; }
+.tip b { display: block; font-size: 13.5px; } .tip .m { color: var(--ink-3); font-size: 12.5px; }
+.pick { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: flex-end; margin: 0 0 10px; }
+.pick label { display: grid; gap: 3px; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.pick select, .pick input { font: 13.5px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; text-transform: none; letter-spacing: 0; }
+.pick input[type="search"] { width: min(260px, 60vw); }
+.keys { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; min-height: 28px; margin: 10px 0 0; font-size: 13px; }
+.keys .lt { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.keys button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 3px 11px 3px 8px; font: 13px var(--font); cursor: pointer; }
+.keys button[aria-pressed="false"] { opacity: .45; }
+html[data-access="on"] .keys button[aria-pressed="false"] { opacity: 1; border-style: dashed; text-decoration: line-through; color: var(--ink-2); }
+.keys small { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.ramp { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.ramp i { display: inline-block; width: 170px; height: 10px; border-radius: 5px; }
+html[data-access="on"] .ramp i { height: 20px; border-radius: 0; clip-path: polygon(0 75%, 100% 0, 100% 100%, 0 100%); }
+.two { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.card { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 16px 18px; }
+.card h3 { margin: 0 0 2px; font-size: 17px; } .card .m { color: var(--ink-3); font-size: 13px; }
+.card dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 12px 0 0; font-size: 13.5px; }
+.card dt { color: var(--ink-2); } .card dd { margin: 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+.card .go { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.card .go a { text-decoration: none; border: 1px solid var(--line); border-radius: 9px; padding: 7px 12px; font-size: 13.5px; font-weight: 600; }
+.card .go a:hover { border-color: var(--ink-3); }
+.card .go a.main { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+table.cities { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 6px; }
+table.cities th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); font-weight: 600; padding: 4px 8px 4px 0; }
+table.cities td { padding: 5px 8px 5px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+table.cities td:first-child { font-variant-numeric: normal; }
+table.cities button { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.note { font-size: 13px; color: var(--ink-3); margin: 10px 0 0; }
+</style>
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/world/map.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="Where the universities are: all 3,304 on the world map">
+<meta property="og:description" content="All 3,304 universities of this site on an interactive world map, with each one&#x27;s own website: pan, zoom, colour by region, profile group, research volume, AI exposure, retractions or fees…">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/world/map.html">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/map.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The world map with a dot at each university, thickest over Europe, the east of China and the United States">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Where the universities are: all 3,304 on the world map">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/25">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
+<script src="../assets/paint.js?v=214e8c95"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=214e8c95">
+<script src="../assets/motion.js?v=214e8c95" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Where the universities are: all 3,304 on the world map","description":"All 3,304 universities of this site on an interactive world map, with each one's own website: pan, zoom, colour by region, profile group, research volume, AI exposure, retractions or fees, and see which cities hold the most research. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/map.html","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.naturalearthdata.com/"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
+<!-- /brand -->
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="map"></nav>
+  <header>
+    <span class="kicker">Every university · where it is</span>
+    <h1>Where the universities are</h1>
+    <p class="lede">All <b>3,304</b> universities of the eight regional editions, each at its own coordinates, with a link to its own website. Drag the map, zoom in, and colour the dots by whatever you want to see spread across the world.</p>
+  </header>
+
+  <section>
+    <div class="pick">
+      <label>Colour by
+        <select id="by">
+          <option value="ed">Region</option>
+          <option value="group">Profile group</option>
+          <option value="papers">Research volume</option>
+          <option value="top10">Highly cited papers</option>
+          <option value="profile">Global profile</option>
+          <option value="ai">AI exposure</option>
+          <option value="retractions">Retraction rate</option>
+          <option value="tuition">Tuition</option>
+          <option value="age">Age</option>
+        </select>
+      </label>
+      <label>Size by
+        <select id="size">
+          <option value="papers">Research volume</option>
+          <option value="same">All the same</option>
+          <option value="profile">Global profile</option>
+        </select>
+      </label>
+      <label>Country
+        <select id="country"><option value="">All 66 countries</option></select>
+      </label>
+      <label>Find
+        <input type="search" id="q" placeholder="Name or place" autocomplete="off">
+      </label>
+    </div>
+    <div class="keys" id="keys"></div>
+    <div class="mapwrap" id="mapwrap">
+      <canvas id="map" role="img" aria-label="A world map with a dot for each of the 3,304 universities" tabindex="0"></canvas>
+      <div class="zoomer">
+        <button type="button" id="zin" aria-label="Zoom in">+</button>
+        <button type="button" id="zout" aria-label="Zoom out">−</button>
+        <button type="button" class="home" id="zhome" aria-label="Show the whole world">All</button>
+      </div>
+    </div>
+    <p class="note" id="shown"></p>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>The cities with the most research</h2>
+      <p class="sub">Universities within 25 km of each other are counted as one place. Sorted by papers from 2021 to 2024.</p>
+      <table class="cities" id="cities"><thead><tr><th>Place</th><th>Universities</th><th>Papers</th><th>Highly cited</th></tr></thead><tbody></tbody></table>
+      <p class="note">A city's share of highly cited papers is the share over all its universities' papers together.</p>
+    </div>
+    <div class="card" id="one">
+      <h3>Pick a university</h3>
+      <p class="m">Click a dot, or search above. The card shows where it is, its own website and how it compares with the world.</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <h2>How it was made</h2>
+    <p><b>Where each one is.</b> The coordinates come from Wikidata: the university's own coordinates (P625), else the coordinates of its headquarters, else of its main campus. Where Wikidata has none, the town comes from the <a href="https://ror.org/">Research Organization Registry</a>. 3,293 of the 3,304 have a place; the other 11 are online or distance universities with no campus of their own.</p>
+    <p><b>Its own website.</b> From Wikidata (P856), else the website ROR records. 3,290 have one. These are links to the universities themselves; nothing on this site is endorsed by any of them.</p>
+    <p><b>The map.</b> Coastlines and borders are <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m, which is public domain, thinned out so the file stays small. The projection is Equal Earth (Šavrič, Patterson and Jenny, 2018): areas are true to size, so a crowd of dots means a real crowd, not a trick of the projection. Borders follow the data as published and are not a statement about any dispute.</p>
+    <p><b>The measures</b> are the same ones the rest of the site uses; the <a href="../methods/">methods page</a> defines each. A dot with no value for the chosen measure is drawn hollow.</p>
+  </section>
+
+  <footer>
+    <b>Data.</b> <a href="https://www.wikidata.org/">Wikidata</a> (CC0) for coordinates and websites; <a href="https://ror.org/">ROR</a> (CC0) for the rest; <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain) for the outlines; the measures as listed on the <a href="../methods/">methods page</a>.
+  </footer>
+</div>
+<script src="data/land.js?v=2ae8f5fc"></script>
+<script src="data/map.js?v=8c960b90"></script>
+<script src="map.js?v=5b19e342"></script>
+</body>
+</html>

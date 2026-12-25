@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.6", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.8", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -26,6 +26,7 @@
   const PAGES = [
     ["home", "", "Home"],
     ["atlas", "world/atlas.html", "All universities on one map", "3,304 universities in eleven dimensions"],
+    ["map", "world/map.html", "Where they are in the world", "Every university on the world map, with its own website"],
     ["world", "world/", "Design your own ranking", "Set the weights, see who comes first"],
     ["number-one", "universities/number-one.html", "Make any university #1", "The smallest change that puts it on top"],
     ["research", "research/", "Research powerhouses", "CAS, CNRS, Max Planck, NIH and 103 more"],
@@ -83,7 +84,7 @@
   const FIELDS = [["Life sciences", "cell-immunology", "t-cells", "b-cells", "nk-cells"], ["Physics & materials", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries"], ["Maths & computing", "mathematical-biology", "scientific-ml"]];
   const STUDENTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"];
   const BAR = [
-    { key: "rankings", label: "Rankings", items: ["atlas", "world", "number-one", "research"] },
+    { key: "rankings", label: "Rankings", items: ["atlas", "map", "world", "number-one", "research"] },
     { key: "regions", label: "Regions", two: true, items: [
       ["One region", "universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"],
       ["UK programmes, course by course", "imperial", "imperial-explore", "new-logo", "oxford", "cambridge",
@@ -98,6 +99,7 @@
   const INFO = {
     home: ["measured modelled rated", "3,304 universities", "", `${RANK} retractionwatch ror claude ${MAPS} mfa`],
     atlas: ["measured modelled", "3,304 universities, eight regions", "world", `${RANK} retractionwatch ror ${MAPS} tsne xd mfa`],
+    map: ["measured", "3,304 universities, 3,290 websites", "world", `${RANK} retractionwatch ror naturalearth`],
     world: ["measured", "3,304 universities, ten measures", "world", RANK],
     "number-one": ["measured modelled", "3,304 universities", "universities", `${RANK} leo nss ref`],
     research: ["measured", "107 organisations, 3,304 universities", "research", "openalex leiden wikidata"],
@@ -448,7 +450,7 @@
     f.className = "site-foot"; f.setAttribute("role", "contentinfo");
     f.innerHTML = `<div class="in"><div class="me">${MARK}<b>High-Dimensional Universities</b>An independent, open analysis. No university pays for, sees or approves its numbers.` +
       `<blockquote>“Everybody has won, and all must have prizes.”<cite>The Dodo, asked who won the race, in <i>Alice’s Adventures in Wonderland</i> (1865)</cite></blockquote></div>` +
-      `<div><h3>Rankings</h3><ul>${["atlas", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Rankings</h3><ul>${["atlas", "map", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Students</h3><ul>${["students", ...STUDENTS].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Research fields</h3><ul>${FIELDS.flatMap(g => g.slice(1)).map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
