@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sthsci.github.io/cooked-whatif/"
-SHARED = ["nav.js", "brand.css", "paint.js", "motion.js", "sources.js", "find.js"]
+SHARED = ["nav.js", "brand.css", "paint.js", "motion.js", "sources.js", "find.js", "savechart.js"]
 SKIP = {"cs/index.html"}                         # an old address that only redirects
 LIVE = "/cooked-whatif/"                         # where the site sits on its host; only 404.html needs it, since any address can lead there
 
@@ -175,6 +175,7 @@ def main():
             f'<script src="{a}paint.js?v={v}"></script>',
             f'<link rel="stylesheet" href="{a}brand.css?v={v}">',
             f'<script src="{a}motion.js?v={v}" defer></script>',
+            f'<script src="{a}savechart.js?v={v}" defer></script>',
             f'<script type="application/ld+json">{data}</script>' if data else "",
             "<!-- /brand -->"] if x)
         s = re.sub(r"<!-- brand -->.*?<!-- /brand -->\n?", "", s, flags=re.S)
