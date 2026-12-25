@@ -6,7 +6,7 @@
 <title>High-Dimensional Universities</title>
 <meta name="description" content="How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
 <script src="assets/figure.js?v=86c174cb"></script>
-<script src="assets/nav.js?v=7dfe9f1b"></script>
+<script src="assets/nav.js?v=307e13ce"></script>
 <style>
 :root {
   color-scheme: light;
@@ -158,10 +158,10 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="citation_publication_date" content="2026/12/25">
 <meta name="citation_doi" content="10.5281/zenodo.25598877">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="assets/paint.js?v=7dfe9f1b"></script>
-<link rel="stylesheet" href="assets/brand.css?v=7dfe9f1b">
-<script src="assets/motion.js?v=7dfe9f1b" defer></script>
-<script src="assets/savechart.js?v=7dfe9f1b" defer></script>
+<script src="assets/paint.js?v=307e13ce"></script>
+<link rel="stylesheet" href="assets/brand.css?v=307e13ce">
+<script src="assets/motion.js?v=307e13ce" defer></script>
+<script src="assets/savechart.js?v=307e13ce" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
 <!-- /brand -->
 </head>
@@ -196,7 +196,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     <div class="ghead"><h2>Who comes first?</h2><p>It depends on what you count. The first three lists are measured; the others are an AI's opinion.</p></div>
     <div class="board" id="board">
       <div class="tabs" role="tablist" aria-label="Measure">
-        <button type="button" role="tab" data-k="research" aria-selected="true">Research volume</button><button type="button" role="tab" data-k="impact" aria-selected="false" tabindex="-1">Highly cited papers</button><button type="button" role="tab" data-k="retract" aria-selected="false" tabindex="-1">Clean record</button><button type="button" role="tab" data-k="cs" aria-selected="false" tabindex="-1">CS students</button><button type="button" role="tab" data-k="eee" aria-selected="false" tabindex="-1">EEE students</button>
+        <button type="button" role="tab" data-k="research" aria-selected="true">Research volume</button><button type="button" role="tab" data-k="impact" aria-selected="false" tabindex="-1">Highly cited papers</button><button type="button" role="tab" data-k="retract" aria-selected="false" tabindex="-1">Retractions</button><button type="button" role="tab" data-k="cs" aria-selected="false" tabindex="-1">CS students</button><button type="button" role="tab" data-k="eee" aria-selected="false" tabindex="-1">EEE students</button>
       </div>
       <p class="what" id="boardWhat"></p>
       <ol id="boardList"></ol>
@@ -219,7 +219,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         <span class="kick" id="kEU">28 countries</span>
         <h3>EU + Switzerland</h3>
         <svg id="pvEU" viewBox="0 0 420 220" role="img" aria-label="Preview: EU and Swiss universities by AI exposure and fame"></svg>
-        <p>From ETER, the European Tertiary Education Register: graduates by field, research and internationalisation. Switzerland's 12 come from the Leiden list instead, so nine of the twenty measures are empty for them.</p>
+        <p>From ETER, the European Tertiary Education Register: graduates by field, research and internationalisation, for the 27 EU countries and Switzerland alike.</p>
         <div class="links"><a class="go" href="eu/">Open the map</a><a href="eu/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
@@ -393,7 +393,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     <div class="ghead"><h2>What's new</h2></div>
     <ul class="news">
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="students/cs/">Computer science</a> and <a href="students/eee/">electrical and electronic engineering</a> now cover all <b>345</b> universities, as the seven sciences do, and the eleven newer research fields have fresh paper counts.</span></li>
-      <li><time datetime="2026-12-25">25 December 2026</time><span>Two countries join their regions: <b>Switzerland</b> (12 universities) is now on the <a href="eu/">EU + Switzerland</a> page, and <b>Japan</b> (108) on the <a href="east-asia/">East Asia</a> page, each with its own Bonsai tree rebuilt around it, as well as on the world map, in the atlas and in the profiles. Neither country publishes graduates by university and field, so their subject mix is estimated from their research, as mainland China's is.</span></li>
+      <li><time datetime="2026-12-25">25 December 2026</time><span>Two countries join their regions: <b>Switzerland</b> (12 universities) is now on the <a href="eu/">EU + Switzerland</a> page, built from ETER like the EU-27, and <b>Japan</b> (108) on the <a href="east-asia/">East Asia</a> page, where its subject mix is estimated from research as mainland China's is. Both trees were rebuilt around them, and both countries are on the world map, in the atlas and in the profiles. Neither country publishes graduates by university and field, so their subject mix is estimated from their research, as mainland China's is.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="careers/">Where a PhD leads</a> now covers five fields, not one: mathematics, computing, theoretical and experimental physics and the life sciences, 4,770 people in all, from public ORCID records.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Three more research fields from biology: <a href="students/nanomedicine/">nanomedicine</a>, where you try to get a dose past the liver and into a tumour; <a href="students/cell-cycle/">the cell cycle</a>, where one chromosome that is not ready holds up the whole cell; and <a href="students/developmental-biology/">developmental biology</a>, where one gradient has to put three stripes in the right place twice over.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>A new page on <a href="money/">what a year costs</a>: tuition at 2,506 universities, where study is free, and whether paying more buys more research. It barely does.</span></li>
@@ -435,14 +435,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script>window.ED_CAM = window.COOKED; window.COOKED = null;</script>
 <script src="london/data.js?v=fbada1fd"></script>
 <script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
-<script src="eu/preview.js?v=32623f5d"></script>
+<script src="eu/preview.js?v=58f23b0a"></script>
 <script src="us/preview.js?v=c7193b31"></script>
 <script src="canada/preview.js?v=6f8867b5"></script>
 <script src="anz/preview.js?v=045e80c8"></script>
-<script src="world/atlas-preview.js?v=2018fd4a"></script>
+<script src="world/atlas-preview.js?v=d682745d"></script>
 <script src="assets/brand/dodo-map.js?v=9c45d384"></script>
 <script src="assets/logos/list.js?v=2b4384eb"></script>
-<script src="assets/home.js?v=bd0ae4aa"></script>
+<script src="assets/home.js?v=789b4f1f"></script>
 <script src="east-asia/preview.js?v=21bd5de4"></script>
 <script src="south-asia/preview.js?v=2ff1a9e5"></script>
 <script src="middle-east/preview.js?v=c3bec005"></script>
@@ -602,14 +602,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     const T = {
       research: ["measured", "Papers from 2021–2024, as the Leiden Ranking counts them.", v => fmt(v), "university/#sort=research", 0],
       impact: ["measured", "Share of a university's papers among the 10% most cited in the world in their field; at least 1,000 papers.", v => v.toFixed(1) + "%", "university/#sort=impact", 0],
-      retract: ["measured", "Papers from 2015–2024 later retracted, per 10,000, fewest first; at least 1,000 papers. The rate allows for chance in small universities, and a retraction is not by itself misconduct.", v => v.toFixed(1), "retractions/", 0, true],
+      retract: ["measured", "Papers from 2015–2024 later retracted, per 10,000, highest first; at least 1,000 papers. The rate allows for chance in small universities, and a retraction is not by itself misconduct: a paper can be withdrawn for an honest error, and a university that checks its own work finds more.", v => v.toFixed(1), "retractions/", 0],
       cs: ["rated", "Technical brilliance of computer science students, out of 100: Claude's impression, not a measurement.", v => v.toFixed(0), "students/cs/", 60],
       eee: ["rated", "Technical brilliance of electrical and electronic engineering students, out of 100: Claude's impression, not a measurement.", v => v.toFixed(0), "students/eee/", 60],
     };
     const show = key => {
-      const [kind, text, f, all, from, inv] = T[key], rows = L[key], top = rows[0][5];   // inv: fewest first, so the bar grows as the number falls
+      const [kind, text, f, all, from] = T[key], rows = L[key], top = rows[0][5];
       what.innerHTML = `${S.kindTag(kind)}<span>${text}</span>`;
-      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, var(--other))"><span class="r">${i + 1}</span>${S.badge({ id: /:/.test(id) ? id : "st:" + id, name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${inv ? 100 * top / v : 100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
+      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, var(--other))"><span class="r">${i + 1}</span>${S.badge({ id: /:/.test(id) ? id : "st:" + id, name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
       setTimeout(() => list.querySelectorAll("[data-w]").forEach(b => { b.style.width = b.dataset.w + "%"; }), 30);
       more.href = all; more.textContent = /^students/.test(all) ? "See all 345 →" : key === "retract" ? "Every retraction rate →" : "See all 3,424 →";
     };

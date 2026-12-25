@@ -307,3 +307,14 @@ SK,07,"Engineering, manufacturing and construction",0.222,19.6,"Mechanics and me
 SK,08,"Agriculture, forestry, fisheries and veterinary",0.1642,44.6,"Crop and livestock production 45%; Veterinary 33%; Forestry 20%; Inter-disciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary 2%"
 SK,09,Health and welfare,0.1346,35.7,Nursing and midwifery 52%; Medicine 16%; Therapy and rehabilitation 13%; Pharmacy 5%
 SK,10,Services,0.1724,40.1,"Protection of persons and property 40%; Transport services 19%; Sports 18%; Travel, tourism and leisure 14%"
+CH,00,Generic programmes,0.2572,25.6,Basic programmes and qualifications 50%; Personal skills and development 47%; Literacy and numeracy 4%
+CH,01,Education,0.1877,32.5,Teacher training without subject specialisation 62%; Teacher training with subject specialisation 33%; Education science 5%
+CH,02,Arts and humanities,0.257,25.8,"Music and performing arts 21%; Literature and linguistics 17%; Fashion, interior and industrial design 13%; Philosophy and ethics 11%"
+CH,03,"Social sciences, journalism and information",0.2547,21.5,Psychology 41%; Sociology and cultural studies 22%; Political sciences and civics 15%; Economics 11%
+CH,04,"Business, administration and law",0.2483,14.3,"Management and administration 58%; Law 20%; Wholesale and retail sales 8%; Finance, banking and insurance 6%"
+CH,05,"Natural sciences, mathematics and statistics",0.241,21.0,Biology 31%; Earth sciences 19%; Environmental sciences 15%; Mathematics 13%
+CH,06,ICT,0.2855,6.2,Information and communication technologies not further defined 62%; Software and applications development and analysis 34%; Database and network design and administration 2%; Computer use 1%
+CH,07,"Engineering, manufacturing and construction",0.2136,19.0,Electronics and automation 20%; Building and civil engineering 17%; Architecture and town planning 16%; Mechanics and metal trades 14%
+CH,08,"Agriculture, forestry, fisheries and veterinary",0.1793,41.0,Crop and livestock production 65%; Veterinary 21%; Horticulture 10%; Forestry 4%
+CH,09,Health and welfare,0.1669,31.2,Nursing and midwifery 30%; Social work and counselling 22%; Medicine 19%; Child care and youth services 8%
+CH,10,Services,0.1824,40.2,"Hotel, restaurants and catering 34%; Protection of persons and property 28%; Domestic services 10%; Travel, tourism and leisure 10%"

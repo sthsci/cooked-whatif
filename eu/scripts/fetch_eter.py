@@ -1,7 +1,7 @@
 """
-Download institution-level data for the EU-27 from ETER / EHESO (European Tertiary Education Register).
+Download institution-level data for the EU-27 and Switzerland from ETER / EHESO (European Tertiary Education Register).
 
-    python3 scripts/fetch_eter.py [years...]      # default 2021 2022 2023
+    python3 scripts/fetch_eter.py [years...] [countries...]   # default 2021 2022 2023, the EU-27 and Switzerland
 
 Uses the same JSON query the ETER database web app (eter-project.com/heidb) sends: one request per
 country and year, a few seconds apart. Writes data/sources/eter/<year>_<country>.json.
@@ -50,10 +50,12 @@ def fetch(year, country):
 
 
 def main():
-    years = [int(y) for y in sys.argv[1:]] or [2021, 2022, 2023]
+    args = sys.argv[1:]
+    countries = [a for a in args if not a.isdigit()] or EU27 + ["CH"]   # Switzerland is on this page too
+    years = [int(a) for a in args if a.isdigit()] or [2021, 2022, 2023]
     OUT.mkdir(parents=True, exist_ok=True)
     for year in years:
-        for c in EU27:
+        for c in countries:
             p = OUT / f"{year}_{c}.json"
             if p.exists():
                 continue

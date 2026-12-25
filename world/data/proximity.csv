@@ -195,6 +195,18 @@ eu:BG0022,University of Agribusiness and Rural Development,Bulgaria,eu,Plovdiv,0
 eu:BG0006,University of Economics - Varna,Bulgaria,eu,Varna,0,3,0,0,3,6,3673619,30
 eu:BG0027,University of National and World Economy,Bulgaria,eu,Sofia,0,5,2409,2409,5,201,7992702,38
 eu:BG0008,"Varna Medical University ""prof. dr. Paraskev Stoyanov""",Bulgaria,eu,Varna,0,3,0,0,4,6,3673619,30
+eu:CH-02s376052,École Polytechnique Fédérale de Lausanne,Switzerland,eu,Lausanne,6079,1,5505,21371,18,101,17828175,17
+eu:CH-05a28rw58,ETH Zurich,Switzerland,eu,Zurich,10512,1,10330,32640,94,314,54086237,18
+eu:CH-02s6k3f65,University of Basel,Switzerland,eu,Basel,5810,0,0,37368,32,117,53749157,2
+eu:CH-02k7v4d05,University of Bern,Switzerland,eu,Bern,7489,0,0,41344,34,129,21184557,6
+eu:CH-022fs9h90,University of Fribourg,Switzerland,eu,Fribourg,1522,0,0,26048,2,15,21184557,3
+eu:CH-01swzsf04,University of Geneva,Switzerland,eu,Geneva,6117,0,0,12244,41,126,28659028,6
+eu:CH-019whta54,University of Lausanne,Switzerland,eu,Lausanne,5505,1,6079,21945,29,100,17828175,17
+eu:CH-00kgrkn83,University of Lucerne,Switzerland,eu,Lucerne,427,0,0,38318,8,36,53746681,3
+eu:CH-00vasag41,University of Neuchâtel,Switzerland,eu,Neuchâtel,738,0,0,26826,4,35,21184557,2
+eu:CH-0561a3s31,University of St.Gallen,Switzerland,eu,Saint Gallen,887,0,0,23037,11,51,36133522,0
+eu:CH-02crff812,University of Zurich,Switzerland,eu,Zurich,10330,1,10512,32822,94,313,54086237,18
+eu:CH-03c4atk17,Università della Svizzera italiana,Switzerland,eu,Lugano,962,1,1429,41649,9,33,59455325,8
 eu:CY0003,Cyprus University of Technology,Cyprus,eu,Limassol,755,0,0,2825,0,0,14058949,26
 eu:CY0006,European University - Cyprus,Cyprus,eu,Nicosia,457,3,2368,3123,0,0,14058949,5
 eu:CY0005,Frederick University,Cyprus,eu,Nicosia,0,3,2825,3580,0,0,14058949,5
@@ -910,18 +922,6 @@ eu:SK0004,University of Ss. Cyril and Methodius in Trnava,Slovakia,eu,Trnava,0,1
 eu:SK0027,University of Technology in Zvolen,Slovakia,eu,Zvolen,0,1,0,2221,2,10,0,0
 eu:SK0015,University of Trnava in Trnava,Slovakia,eu,Trnava,0,1,0,23757,2,9,33965399,0
 eu:SK0019,University of Žilina in Žilina,Slovakia,eu,Žilina,1500,0,0,3255,2,14,0,5
-eu:CH-00kgrkn83,University of Lucerne,Switzerland,eu,Lucerne,427,0,0,38318,8,36,53746681,3
-eu:CH-00vasag41,University of Neuchâtel,Switzerland,eu,Neuchâtel,738,0,0,26826,4,35,21184557,2
-eu:CH-019whta54,University of Lausanne,Switzerland,eu,Lausanne,5505,1,6079,21945,29,100,17828175,17
-eu:CH-01swzsf04,University of Geneva,Switzerland,eu,Geneva,6117,0,0,12244,41,126,28659028,6
-eu:CH-022fs9h90,University of Fribourg,Switzerland,eu,Fribourg,1522,0,0,26048,2,15,21184557,3
-eu:CH-02crff812,University of Zurich,Switzerland,eu,Zurich,10330,1,10512,32822,94,313,54086237,18
-eu:CH-02k7v4d05,University of Bern,Switzerland,eu,Bern,7489,0,0,41344,34,129,21184557,6
-eu:CH-02s376052,École Polytechnique Fédérale de Lausanne,Switzerland,eu,Lausanne,6079,1,5505,21371,18,101,17828175,17
-eu:CH-02s6k3f65,University of Basel,Switzerland,eu,Basel,5810,0,0,37368,32,117,53749157,2
-eu:CH-03c4atk17,Università della Svizzera italiana,Switzerland,eu,Lugano,962,1,1429,41649,9,33,59455325,8
-eu:CH-0561a3s31,University of St.Gallen,Switzerland,eu,Saint Gallen,887,0,0,23037,11,51,36133522,0
-eu:CH-05a28rw58,ETH Zurich,Switzerland,eu,Zurich,10512,1,10330,32640,94,314,54086237,18
 us:100663,University of Alabama at Birmingham,United States,us,Birmingham,6901,1,0,3475,2,3,0,1
 us:100706,University of Alabama in Huntsville,United States,us,Huntsville,751,0,0,0,0,2,1201105,5
 us:100724,Alabama State University,United States,us,Montgomery,0,0,0,4356,1,3,0,0

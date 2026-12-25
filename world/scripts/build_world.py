@@ -183,7 +183,7 @@ def main():
                          est=[int(bool(r.pubs_est)), int(bool(r.top10_est))],
                          **({"px": 1} if r.field_source == "research proxy" else {})))
     counts = w.ed.value_counts().to_dict()
-    blob = dict(built="2026-12-08", n=len(unis), counts=counts, z_cap=Z_CAP,
+    blob = dict(built="2026-12-25", n=len(unis), counts=counts, z_cap=Z_CAP,
                 measures=[dict(key=m[0], label=m[4], word=m[5], fmt=m[6]) for m in MEASURES],
                 research=dict(ratio=round(ratio, 3), fit=[round(float(x), 3) for x in b], r=round(r_fit, 2),
                               leiden=int(w.leiden_p.notna().sum()), est=int(w.pubs_est.sum())),

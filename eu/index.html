@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
 <script src="../assets/figure.js?v=86c174cb"></script>
-<script src="../assets/nav.js?v=7dfe9f1b"></script>
+<script src="../assets/nav.js?v=307e13ce"></script>
 <style>
 :root {
   color-scheme: light;
@@ -233,10 +233,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=7dfe9f1b"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=7dfe9f1b">
-<script src="../assets/motion.js?v=7dfe9f1b" defer></script>
-<script src="../assets/savechart.js?v=7dfe9f1b" defer></script>
+<script src="../assets/paint.js?v=307e13ce"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=307e13ce">
+<script src="../assets/motion.js?v=307e13ce" defer></script>
+<script src="../assets/savechart.js?v=307e13ce" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Exposure of EU and Swiss Universities","description":"How exposed to AI is your university? 778 universities across the 27 EU countries and Switzerland, placed by the AI exposure of their graduates' fields of study, fame, research, internationalisation and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/eu/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://doi.org/10.5281/zenodo.8081160","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,424 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/eu","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
@@ -246,7 +246,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <div>
       <h1>How exposed to AI is <br>your university?</h1>
-      <p class="lede">778 universities across the 27 EU countries and Switzerland, each the sum of its graduates' fields of study. Switzerland's 12 are built from the Leiden list rather than from ETER, so nine of the twenty measures are empty for them; the analysis treats an empty value as unknown, not as average.</p>
+      <p class="lede">778 universities across the 27 EU countries and Switzerland, each the sum of its graduates' fields of study, from ETER, the European Tertiary Education Register. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 18 more measures.</p>
     </div>
   </header>
 
@@ -370,7 +370,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <section class="method">
     <h2>Notes</h2>
     <ul>
-      <li><b>Universities.</b> Higher-education institutions in the 27 EU countries from ETER, the European Tertiary Education Register, reference year 2022 (2023 or 2021 where 2022 is missing). Included: every university or doctorate-awarding institution with at least 500 bachelor's and master's graduates a year or 1,500 papers, plus every institution placed by THE, ARWU or the Leiden Ranking: 766 in all. Switzerland's 12 come from the Leiden Ranking's own list instead, built in the same way as the world pages' other new editions, since ETER was downloaded for the EU-27 only: 778 together. Institutions in overseas countries and territories outside the EU are left out; those in the EU's outermost regions (such as Réunion or the Canaries) are kept.</li>
+      <li><b>Universities.</b> Higher-education institutions in the 27 EU countries from ETER, the European Tertiary Education Register, reference year 2022 (2023 or 2021 where 2022 is missing). Included: every university or doctorate-awarding institution with at least 500 bachelor's and master's graduates a year or 1,500 papers, plus every institution placed by THE, ARWU or the Leiden Ranking: 778 in all, Switzerland's 12 included. ETER covers Switzerland as well as the EU-27, and the same rule keeps its twelve universities and leaves out its universities of applied sciences and teacher-education colleges. Switzerland does not take part in Erasmus+ (it runs its own mobility programme), so the two Erasmus measures are left unknown for it rather than counted as zero; its THE and ARWU positions come from the world-wide tables. Institutions in overseas countries and territories outside the EU are left out; those in the EU's outermost regions (such as Réunion or the Canaries) are kept.</li>
       <li><b>Field mix.</b> Each university's mix is the share of its bachelor's and master's graduates in each of the 11 broad ISCED-F 2013 fields of education. Where ETER has no graduates by field it uses students by field (four institutions). For five French-speaking Belgian universities and IMT Atlantique, which have neither, it uses papers by field, converted to a graduate mix. These estimates are marked in each university's card.</li>
       <li><b>AI exposure</b> is built in three steps. First, each detailed ISCED-F field Eurostat reports (148 codes, counting “not further defined” ones) gets an assumed mix of typical jobs for its graduates, scored with Microsoft Research's AI applicability score, as in the UK edition. Second, each country's broad fields are scored as the average of their detailed fields, weighted by that country's own graduates (Eurostat, 2022), so “engineering” in one country can differ from another. Third, a university's score is the share-weighted average over its broad fields. Its authors stress that the score measures how much of a job's work AI chatbots already do, not whether the job will be replaced. Neither score uses pay, which is not available for EU graduates by university.</li>
       <li><b>Students and research</b> come from ETER: graduates, women, international (foreign) graduates, Erasmus students sent abroad, doctoral graduates, academic staff (full-time equivalent), EU Framework Programme projects, and ETER's bibliometric indicators (papers, international and industry co-authorship). Highly cited papers is the Leiden Ranking's share of papers in the world's top 10% most cited, or, for institutions Leiden does not cover, ETER's own top-10% count calibrated to it. <b>Fame</b> is <span id="fameNote">Wikipedia page views</span>. It is crude: machine-translated stubs can inflate a count, as for University Niccolò Cusano, an online university with articles in more languages than Bologna. <b>Age</b> is years since the founding year ETER records, so merged universities count from their newest founding.</li>
@@ -399,7 +399,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="data.js?v=1dd88bd6"></script>
+<script src="data.js?v=f1e962bf"></script>
 <script>
 (function () {
   "use strict";

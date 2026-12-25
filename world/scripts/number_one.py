@@ -303,7 +303,7 @@ def main():
 
     printed = {"the": [u["the"] for u in U], "arwu": [u["arwu"] for u in U]}
     blob = dict(
-        built="2026-12-09", edition="world", cap=CAP, margin=MARGIN, z_cap=Z_CAP, levels=LEVELS,
+        built="2026-12-25", edition="world", cap=CAP, margin=MARGIN, z_cap=Z_CAP, levels=LEVELS,
         measures=[dict(key=m[0], label=m[4], word=m[5], kind=m[6]) for m in MEASURES],
         unis=[dict(id=u["id"], ed=u["ed"], name=u["name"], short=u["short"], country=u["country"]) for u in U],
         z=[[round(float(x), 3) for x in row] for row in Z],
