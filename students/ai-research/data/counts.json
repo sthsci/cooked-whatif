@@ -1,0 +1,16 @@
+{
+ "rule": {
+  "country": 20,
+  "top": 90,
+  "cut": 53
+ },
+ "highly_cited": {
+  "n": 15960,
+  "smallest": 44
+ },
+ "papers": {
+  "n": 142864
+ },
+ "topics": {},
+ "counted": "2026-12-24"
+}

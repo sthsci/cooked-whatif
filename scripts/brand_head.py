@@ -43,6 +43,7 @@ ALT |= {"cell-immunology": "A drop of blood in which large cells, neutrophils, h
         "t-cells": "Twelve T cell receptors: six meet the body's own peptides, six hold on to a foreign one",
         "b-cells": "240 B cells as coloured dots, spread out by how tightly their antibody holds a virus",
         "nk-cells": "A natural killer cell touching another cell, above a balance of leave-it and go signals",
+        "cancer-plasticity": "A magnifier over a small tumour: large cells that are awake among small dark ones that sleep, above the count of cells over 100 days",
         "theoretical-physics": "A square of 236,196 tiny magnets, dark or light, with patches of every size",
         "particle-physics": "A falling count of photon pairs with a small bump at one mass",
         "polymers": "Many small star-shaped molecules in a box, joined into one large network",
@@ -50,7 +51,8 @@ ALT |= {"cell-immunology": "A drop of blood in which large cells, neutrophils, h
         "nanocatalysis": "A metal surface almost covered by carbon monoxide, with a few atoms of oxygen",
         "batteries": "Branches of metal growing from the bottom of a cell towards the top",
         "mathematical-biology": "Spots that grew from two chemicals reacting and spreading in a dish",
-        "scientific-ml": "A swing's angle over time: a few points, the true curve and a network's forecast"}
+        "scientific-ml": "A swing's angle over time: a few points, the true curve and a network's forecast",
+        "ai-research": "A wild curve that hits every one of twenty points and misses almost everything between them"}
 ALT |= {k: "A chart of 285 universities by two of Claude's ratings" for k in ("cs", "eee")}
 ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths")}
 ALT |= {k: "A chart of programmes: AI exposure against typical pay" for k in ("imperial", "imperial-explore", "oxford", "cambridge", "london")}

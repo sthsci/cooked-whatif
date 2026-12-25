@@ -28,6 +28,8 @@ CARD = {
     "nanocatalysis": ("Carbon monoxide and oxygen share a metal surface", "A metal surface almost covered by carbon monoxide, with a few atoms of oxygen"),
     "batteries": ("Lithium needles growing where it was charged too fast", "Branches of metal growing from the bottom of a cell towards the top"),
     "scientific-ml": ("A network that learns a swing, with and without the law", "A swing's angle over time: a few points, the true curve and a network's forecast"),
+    "cancer-plasticity": ("Tumour cells that sleep through the drug", "A magnifier over a small tumour: large cells that are awake among small dark ones that sleep, above the count of cells over 100 days"),
+    "ai-research": ("Bigger was supposed to be worse", "A wild curve that hits every one of twenty points and misses almost everything between them"),
 }
 have = [k for k in FIELDS if (HERE / k / "index.html").exists() and k in TEXT]
 groups = [[g, *[k for k in ks if k in have]] for g, ks in GROUPS]; order = [k for g in groups for k in g[1:]]

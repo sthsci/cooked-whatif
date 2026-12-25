@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.8", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.9", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -53,6 +53,7 @@
     ["t-cells", "students/t-cells/", "T cell biology"],
     ["b-cells", "students/b-cells/", "B cell biology"],
     ["nk-cells", "students/nk-cells/", "NK cell biology"],
+    ["cancer-plasticity", "students/cancer-plasticity/", "Cancer cell plasticity"],
     ["theoretical-physics", "students/theoretical-physics/", "Theoretical physics"],
     ["particle-physics", "students/particle-physics/", "Particle physics"],
     ["polymers", "students/polymers/", "Polymer science"],
@@ -61,6 +62,7 @@
     ["batteries", "students/batteries/", "Batteries"],
     ["mathematical-biology", "students/mathematical-biology/", "Mathematical biology"],
     ["scientific-ml", "students/scientific-ml/", "Machine learning for science"],
+    ["ai-research", "students/ai-research/", "AI & machine learning"],
     ["retractions", "retractions/", "Retractions"],
     ["careers", "careers/", "Careers"],
     ["imperial", "imperial/", "Imperial"],
@@ -81,7 +83,7 @@
   // The bar, in order: a page key, or a menu of page keys. In a menu, a string that is not a page is a small heading, an
   // object opens into its own list, and [address, name, line] is any other link.
   // research fields, in the groups of the menu (written by scripts/register_fields.py)
-  const FIELDS = [["Life sciences", "cell-immunology", "t-cells", "b-cells", "nk-cells"], ["Physics & materials", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries"], ["Maths & computing", "mathematical-biology", "scientific-ml"]];
+  const FIELDS = [["Life sciences", "cell-immunology", "t-cells", "b-cells", "nk-cells", "cancer-plasticity"], ["Physics & materials", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries"], ["Maths & computing", "mathematical-biology", "scientific-ml", "ai-research"]];
   const STUDENTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"];
   const BAR = [
     { key: "rankings", label: "Rankings", items: ["atlas", "map", "world", "number-one", "research"] },
@@ -112,7 +114,7 @@
     "east-asia": ["measured modelled", "689 universities", "east-asia", `ai onet eastasia leiden openalex ror wikidata ${MAPS}`],
     "south-asia": ["measured modelled", "564 universities, 13 countries", "south-asia", `ai onet mysg leiden wikidata ${MAPS}`],
     "middle-east": ["measured modelled", "317 universities", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
-    students: ["rated measured", "Nine student subjects, twelve research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
+    students: ["rated measured", "Nine student subjects, fourteen research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
     cs: ["rated measured", "285 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
     eee: ["rated measured", "285 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
     "biology": ["rated measured", "345 universities, 83 companies", "students/biology", "claude openalex ror wikidata orcid umap leiden"],
@@ -126,6 +128,7 @@
     "t-cells": ["rated measured", "96 places", "students/t-cells", "claude openalex ror pubmed umap"],
     "b-cells": ["rated measured", "95 places", "students/b-cells", "claude openalex ror pubmed umap"],
     "nk-cells": ["rated measured", "92 places", "students/nk-cells", "claude openalex ror pubmed umap"],
+    "cancer-plasticity": ["rated measured", "96 places", "students/cancer-plasticity", "claude openalex ror pubmed umap"],
     "theoretical-physics": ["rated measured", "96 places", "students/theoretical-physics", "claude openalex inspire ror umap"],
     "particle-physics": ["rated measured", "100 places", "students/particle-physics", "claude openalex inspire ror umap"],
     "polymers": ["rated measured", "99 places", "students/polymers", "claude openalex ror pubmed umap"],
@@ -134,6 +137,7 @@
     "batteries": ["rated measured", "95 places", "students/batteries", "claude openalex ror pubmed umap"],
     "mathematical-biology": ["rated measured", "93 places", "students/mathematical-biology", "claude openalex ror umap"],
     "scientific-ml": ["rated measured", "100 places", "students/scientific-ml", "claude openalex ror pubmed umap"],
+    "ai-research": ["rated measured", "99 places", "students/ai-research", "claude openalex ror pubmed umap"],
     "new-logo": ["measured modelled", "69 disputed rebrands", "imperial", "felix petition ucas"],
     retractions: ["measured modelled", "3,046 universities, 54,372 retracted papers", "retractions", "openalex retractionwatch ror leiden"],
     careers: ["pilot modelled", "833 researchers", "careers", "openalex orcid ror"],
@@ -423,7 +427,7 @@
   document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); else if (e.target.closest("[data-access-switch]") && window.Paint) window.Paint.toggle(); });
 
   // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
-  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", biology: "Biology students", biochemistry: "Biochemistry students", chemistry: "Chemistry students", physics: "Physics students", materials: "Materials science students", "pure-maths": "Pure mathematics students", "applied-maths": "Applied mathematics students", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "theoretical-physics": "Theoretical physics", "particle-physics": "Particle physics", "polymers": "Polymer science", "optoelectronics": "Optoelectronic nanomaterials", "nanocatalysis": "Nanocatalysis", "batteries": "Batteries", "mathematical-biology": "Mathematical biology", "scientific-ml": "Machine learning for science", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
+  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", biology: "Biology students", biochemistry: "Biochemistry students", chemistry: "Chemistry students", physics: "Physics students", materials: "Materials science students", "pure-maths": "Pure mathematics students", "applied-maths": "Applied mathematics students", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "cancer-plasticity": "Cancer cell plasticity", "theoretical-physics": "Theoretical physics", "particle-physics": "Particle physics", "polymers": "Polymer science", "optoelectronics": "Optoelectronic nanomaterials", "nanocatalysis": "Nanocatalysis", "batteries": "Batteries", "mathematical-biology": "Mathematical biology", "scientific-ml": "Machine learning for science", "ai-research": "AI & machine learning", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
   function talk() {
     const n = nav(), term = n && TALK[n.dataset.current], foot = document.querySelector(".wrap > footer");
     if (!term || !foot || document.querySelector(".giscus, #comments")) return;

@@ -144,7 +144,7 @@
         return `${us.length > 1 ? `<p class="note" style="margin-top:12px"><b>${S.esc(x.short || x.name)}</b></p>` : ""}<div class="bars" style="--c:var(--k-rated)"><div><span>${s.aspects[0]}</span><i style="width:${br}%"></i><b>${Math.round(br)}</b></div>${top.map(([j, m]) => `<div><span>${s.aspects[j]}</span><i style="width:${m}%"></i><b>${Math.round(m)}</b></div>`).join("")}</div>`; }).join("")}
         <p class="note"><a href="../students/${s.key}/#${s.field ? "p" : "u"}=${xs[0].rated[k][0]}${xs[1] ? `&v=${xs[1].rated[k][0]}` : ""}">All aspects, checked against ${s.field ? "papers" : "facts"} →</a></p></div>`;
     }).join("");
-    return cards && `<section><h2>How Claude rates its people ${S.kindTag("rated")}</h2><p class="sub">Nine student subjects and twelve research fields, where we have them. These are a language model's impressions, not measurements.</p><div class="rated two">${one(false)}${one(true)}</div><details class="more-rated"><summary>The three strongest aspects in each subject</summary><div class="rated">${cards}</div></details></section>`;
+    return cards && `<section><h2>How Claude rates its people ${S.kindTag("rated")}</h2><p class="sub">Nine student subjects and fourteen research fields, where we have them. These are a language model's impressions, not measurements.</p><div class="rated two">${one(false)}${one(true)}</div><details class="more-rated"><summary>The three strongest aspects in each subject</summary><div class="rated">${cards}</div></details></section>`;
   }
 
   function further(u) {
