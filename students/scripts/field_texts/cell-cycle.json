@@ -1,0 +1,23 @@
+{
+  "model": "The spindle checkpoint: what waiting buys, and what it misses",
+  "lede": "Copy everything once, split it evenly, and do it in that order. We asked Claude Opus 5.6 what it thinks of the people who study how a cell divides at <b>{n}</b> places: who times a mitosis to the minute, who works on replication stress, who still keeps yeast, and who turned any of it into a drug.",
+  "lab_h": "Wait for everyone",
+  "lab_sub": "A cell will not split until every chromosome is held by both poles of the spindle. One that is not ready keeps the whole cell waiting, which costs minutes. But a chromosome held by both poles from one side is a mistake the checkpoint cannot see, and that costs a daughter cell its right number of chromosomes. Set the rules and watch what the waiting buys.",
+  "lab_src": "The wait is the spindle assembly checkpoint. <a href=\"https://doi.org/10.1083/jcb.130.4.941\">Rieder and colleagues (1995)</a> showed that a single chromosome attached to one pole holds the whole cell back, and that destroying that one kinetochore with a laser lets the cell go ahead. The genes behind the wait are <a href=\"https://doi.org/10.1016/0092-8674(81)90015-5\">Li and Murray's (1991)</a> MAD genes. The mistake the checkpoint misses, one kinetochore pulled by both poles, is <a href=\"https://doi.org/10.1083/jcb.153.3.517\">Cimini and colleagues' (2001)</a>; Aurora B is what undoes it. Attachments here happen at random, one chromosome at a time, at rates you set. The shapes are right, the numbers are ours.",
+  "checked": "According to PubMed, the mistake the checkpoint cannot see was described in the biology department at the University of North Carolina at Chapel Hill (<a href=\"https://doi.org/10.1083/jcb.153.3.517\">DOI</a>), and the proteins that hold sister chromatids together were found at the Research Institute of Molecular Pathology in Vienna (<a href=\"https://doi.org/10.1016/s0092-8674(01)80007-6\">DOI</a>).",
+  "found": [
+    [1970, "Johnson and Rao", "Fuse a cell in mitosis to one that is not, and the second cell's chromosomes condense at once: something in the cytoplasm drives division.", "Colorado", null, "10.1038/226717a0"],
+    [1971, "Masui and Markert", "Cytoplasm from a ripe frog egg makes another egg mature. Whatever does it is named maturation promoting factor.", "Yale", "yale-university", "10.1002/jez.1401770202"],
+    [1974, "Hartwell and colleagues", "Yeast mutants that each stop at one step: the cycle gets a genetic map, and its steps get numbers.", "Seattle", "university-of-washington", "10.1126/science.183.4120.46"],
+    [1976, "Nurse, Thuriaux and Nasmyth", "In fission yeast one gene, cdc2, controls both the start of the cycle and the start of mitosis.", "Edinburgh", "university-of-edinburgh", "10.1007/BF00268085"],
+    [1983, "Evans, Hunt and colleagues", "A protein in sea urchin eggs that is built up and then destroyed at every division: cyclin.", "Woods Hole, with Cambridge", "university-of-cambridge", "10.1016/0092-8674(83)90420-8"],
+    [1988, "Gautier and colleagues", "The factor that drives mitosis in a frog egg turns out to be the frog's copy of the yeast gene.", "Colorado, with London", null, "10.1016/0092-8674(88)90206-1"],
+    [1989, "Murray and Kirschner", "Making cyclin and nothing else is enough to drive the cycle in a frog egg extract.", "UC San Francisco", "uc-san-francisco", "10.1038/339275a0"],
+    [1991, "Li and Murray", "Yeast missing the MAD genes divide even with a broken spindle: the wait has genes of its own.", "UC San Francisco", "uc-san-francisco", "10.1016/0092-8674(81)90015-5"],
+    [1995, "Rieder and colleagues", "One chromosome held by a single pole keeps the whole cell in mitosis. Destroy that kinetochore and the cell goes ahead within minutes.", "Wadsworth Center, Albany", null, "10.1083/jcb.130.4.941"],
+    [1995, "Sudakin and colleagues", "The machine that destroys cyclin at the right moment, and so lets anaphase start.", "Technion, Haifa", null, "10.1091/mbc.6.2.185"],
+    [1997, "Michaelis, Ciosk and Nasmyth", "What holds the two copies of a chromosome together until the moment they part: cohesin.", "IMP, Vienna", "imp", "10.1016/s0092-8674(01)80007-6"],
+    [2001, "Cimini and colleagues", "One kinetochore can be pulled by both poles at once. The checkpoint does not see it, the chromosome lags, and the count goes wrong.", "UNC Chapel Hill", "unc-chapel-hill", "10.1083/jcb.153.3.517"],
+    [2015, "Finn and colleagues", "Blocking CDK4 and CDK6 holds breast cancer cells before the start of the cycle, and doubles the time before the disease moves on.", "UCLA", null, "10.1016/S1470-2045(14)71159-3"]
+  ]
+}

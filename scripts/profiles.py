@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SUBJECTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"]
-FIELDS = ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cancer-plasticity", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries", "mathematical-biology", "scientific-ml", "ai-research"]
+FIELDS = ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries", "mathematical-biology", "scientific-ml", "ai-research"]
 MEASURES = [  # key, name, unit in the table, decimals, what it is
     ("research", "Research volume", "papers", 0, "Papers from 2021–2024, as the Leiden Ranking counts them"),
     ("impact", "Highly cited papers", "%", 1, "Share of its papers among the 10% most cited in the world in their field and year"),

@@ -1,0 +1,114 @@
+{
+  "model": "The French flag: one gradient, three stripes, and whether they stay put",
+  "lede": "One cell becomes a body, with everything in its place and almost nothing left to chance. We asked Claude Opus 5.6 what it thinks of the people who study that at <b>{n}</b> places: who works on embryos, who grows organoids, who counts cells one at a time, and who still keeps flies.",
+  "lab_h": "The French flag",
+  "lab_sub": "One chemical is made at the left end of a row of cells, spreads along it, and is destroyed as it goes. Each cell looks at how much it can see and takes one of three fates, which is the problem Wolpert set in 1969. Then double what is made, as a warm day or an extra copy of a gene might, and see whether the stripes stay where they were.",
+  "lab_src": "Spreading and destruction on 150 points of a row, with a steady source at one end, drawn as the pattern settles. Reading a place from how much of one chemical a cell sees is <a href=\"https://doi.org/10.1016/S0022-5193(69)80016-0\">Wolpert's (1969)</a>; the first gradient anyone could see is <a href=\"https://doi.org/10.1016/0092-8674(88)90182-1\">Driever and N&uuml;sslein-Volhard's (1988)</a> Bicoid; flies read it to within about a tenth, as <a href=\"https://doi.org/10.1016/j.cell.2007.05.026\">Gregor and colleagues (2007)</a> measured. The second rule, in which the signal speeds up its own destruction and the pattern stops caring how much is made, is <a href=\"https://doi.org/10.1016/s1534-5807(03)00292-2\">Eldar and colleagues' (2003)</a>. The thresholds and the noise are ours.",
+  "checked": "According to PubMed, the Bicoid gradient was measured at Princeton (<a href=\"https://doi.org/10.1016/j.cell.2007.05.026\">DOI</a>), the four genes that turn a skin cell back into a stem cell came from Kyoto University (<a href=\"https://doi.org/10.1016/j.cell.2006.07.024\">DOI</a>), the first cerebral organoids were grown at the Institute of Molecular Biotechnology in Vienna (<a href=\"https://doi.org/10.1038/nature12517\">DOI</a>).",
+  "found": [
+    [
+      1924,
+      "Spemann and Mangold",
+      "A small piece of one newt embryo, grafted into another, makes it build a second body around it.",
+      "Freiburg",
+      null,
+      "10.1007/BF02108133"
+    ],
+    [
+      1952,
+      "Turing",
+      "Two chemicals that react and spread can make a pattern with nobody drawing it.",
+      "Manchester",
+      "university-of-manchester",
+      "10.1098/rstb.1952.0012"
+    ],
+    [
+      1969,
+      "Wolpert",
+      "Cells could read where they are from how much of one chemical they can see: the French flag above.",
+      "London",
+      null,
+      "10.1016/S0022-5193(69)80016-0"
+    ],
+    [
+      1980,
+      "Nüsslein-Volhard and Wieschaus",
+      "A screen through fly mutants names the genes that lay out a body, segment by segment.",
+      "EMBL, Heidelberg",
+      "embl",
+      "10.1038/287795a0"
+    ],
+    [
+      1984,
+      "McGinnis and colleagues",
+      "The same short stretch of DNA turns up in fly body-plan genes and in ours: the homeobox.",
+      "Basel",
+      null,
+      "10.1016/0092-8674(84)90370-2"
+    ],
+    [
+      1988,
+      "Driever and Nüsslein-Volhard",
+      "A gradient anyone can see: Bicoid protein falls away from the front of a fly egg, and the cells read it.",
+      "Tübingen",
+      null,
+      "10.1016/0092-8674(88)90182-1"
+    ],
+    [
+      1993,
+      "Riddle, Johnson, Laufer and Tabin",
+      "What tells a limb which side the thumb goes on: Sonic hedgehog.",
+      "Harvard Medical School",
+      "harvard-university",
+      "10.1016/0092-8674(93)90626-2"
+    ],
+    [
+      1997,
+      "Palmeirim and colleagues",
+      "A gene switches on and off in waves running down a chick embryo: the clock that cuts it into blocks is real.",
+      "Nogent-sur-Marne, near Paris",
+      null,
+      "10.1016/S0092-8674(00)80451-1"
+    ],
+    [
+      1997,
+      "Wilmut and colleagues",
+      "A lamb is built from the nucleus of an adult cell: development can be run backwards.",
+      "the Roslin Institute, Edinburgh",
+      "university-of-edinburgh",
+      "10.1038/385810a0"
+    ],
+    [
+      2003,
+      "Eldar and colleagues",
+      "If a signal speeds up its own destruction, the pattern it sets hardly moves when the source changes.",
+      "Weizmann",
+      "weizmann-institute-of-science",
+      "10.1016/s1534-5807(03)00292-2"
+    ],
+    [
+      2006,
+      "Takahashi and Yamanaka",
+      "Four genes turn a skin cell back into one that can become anything.",
+      "Kyoto",
+      "kyoto-university",
+      "10.1016/j.cell.2006.07.024"
+    ],
+    [
+      2007,
+      "Gregor and colleagues",
+      "Cells read the Bicoid gradient to within about a tenth, which is close to what the noise allows.",
+      "Princeton",
+      "princeton-university",
+      "10.1016/j.cell.2007.05.026"
+    ],
+    [
+      2013,
+      "Lancaster and colleagues",
+      "Human stem cells left to themselves in a drop of gel build something with the layers of a tiny brain.",
+      "IMBA, Vienna",
+      "imba",
+      "10.1038/nature12517"
+    ]
+  ]
+}

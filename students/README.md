@@ -100,7 +100,7 @@ python3 scripts/build.py hub                           # -> hub.js
 
 ## Research fields
 
-Fourteen fields, each with its own list of places, twelve aspects of its own and a small model of something it is known for. The people rated are the **researchers of a place as a group**: universities, hospitals and research institutes. **These are a language model's opinions too, and say nothing about any person.**
+Seventeen fields, each with its own list of places, twelve aspects of its own and a small model of something it is known for. The people rated are the **researchers of a place as a group**: universities, hospitals and research institutes. **These are a language model's opinions too, and say nothing about any person.**
 
 <!-- fields -->
 | | Places (countries) | Papers 2016–2025 | Highly cited | Counted in | The model |

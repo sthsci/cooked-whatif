@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=d0a98976"></script>
+<script src="../assets/nav.js?v=2f552023"></script>
 <link rel="stylesheet" href="../students/students.css?v=b649e83a">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
@@ -75,10 +75,10 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=d0a98976"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=d0a98976">
-<script src="../assets/motion.js?v=d0a98976" defer></script>
-<script src="../assets/savechart.js?v=d0a98976" defer></script>
+<script src="../assets/paint.js?v=2f552023"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=2f552023">
+<script src="../assets/motion.js?v=2f552023" defer></script>
+<script src="../assets/savechart.js?v=2f552023" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -142,7 +142,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     <section id="ratings">
       <h2>What Claude's ratings are</h2>
       <p>On the subject pages, a language model (Claude Opus 5.6) says how it sees the students of each university. It rated every university in four separate runs, each in a different order and without looking anything up; the average is shown. The runs agree closely, but that shows the opinion is steady, not that it is right.</p>
-      <p>The fourteen research fields work the same way, but the places are those with the most highly cited papers in the field, institutes and hospitals included, and each field has twelve aspects of its own.</p>
+      <p>The seventeen research fields work the same way, but the places are those with the most highly cited papers in the field, institutes and hospitals included, and each field has twelve aspects of its own.</p>
       <p>Each subject page checks the ratings against measured facts and shows where they follow reputation or region instead. They describe reputations. They say nothing about any person.</p>
     </section>
 
@@ -250,7 +250,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
   "use strict";
   const $ = id => document.getElementById(id), css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim(), nf = v => v.toLocaleString("en-GB");
   const USED = { measured: "Papers, citations, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
-    rated: "How Claude sees students in nine subjects and researchers in fourteen fields.", pilot: "Career paths of 833 life scientists." };
+    rated: "How Claude sees students in nine subjects and researchers in seventeen fields.", pilot: "Career paths of 833 life scientists." };
   const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror inspire pubmed wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
     ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods and design", "umap tsne bonsai xd mfa tol"]];
 

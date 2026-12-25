@@ -1,0 +1,114 @@
+{
+  "model": "Where an injected dose goes, and how little of it arrives",
+  "lede": "Lipids, polymers and metal cores, built to carry a drug to one place and nowhere else. We asked Claude Opus 5.6 what it thinks of the people who make them at <b>{n}</b> places: who designs the chemistry, who gets past the liver, who counts what really arrives, and who has something in patients.",
+  "lab_h": "Where the dose goes",
+  "lab_sub": "Inject a dose of particles into a vein. The liver and spleen pull most of them out within hours, the kidneys take the very small ones in minutes, and what is left seeps slowly into a tumour through gaps in its vessels. Only part of that ever gets inside a cell. Choose a size, a coat and a ligand, and watch the dose divide.",
+  "lab_src": "Five compartments with first-order rates: blood, liver and spleen, urine, the space between tumour cells, and inside them. Clearance falls with a polyethylene glycol coat, as in <a href=\"https://doi.org/10.1016/0014-5793(90)81016-h\">Klibanov and colleagues (1990)</a> and <a href=\"https://doi.org/10.1126/science.8128245\">Gref and colleagues (1994)</a>; particles under about 6 nm leave in the urine, as in <a href=\"https://doi.org/10.1038/nbt1340\">Choi and colleagues (2007)</a>; leaky vessels and poor drainage let large molecules into a tumour and keep them there, the effect <a href=\"https://doi.org/10.1016/s0168-3659(99)00248-5\">Maeda and colleagues</a> named. The rates are set so that a plain 100 nm particle leaves about 0.7 per cent of the dose in the tumour, the median of the 232 papers <a href=\"https://doi.org/10.1038/natrevmats.2016.14\">Wilhelm and colleagues (2016)</a> added up. It is a teaching sketch, not a calibrated model: the shapes are right, the numbers are ours.",
+  "checked": "According to PubMed, the coat that made liposomes last was tried in biochemistry at the University of Tennessee in Knoxville (<a href=\"https://doi.org/10.1016/0014-5793(90)81016-h\">DOI</a>), the long-circulating particles of 1994 were made in chemical engineering at MIT (<a href=\"https://doi.org/10.1126/science.8128245\">DOI</a>), the size at which particles leave in the urine was measured at Beth Israel Deaconess Medical Center in Boston (<a href=\"https://doi.org/10.1038/nbt1340\">DOI</a>), and the first targeted siRNA particles given to patients came from chemical engineering at Caltech (<a href=\"https://doi.org/10.1038/nature08956\">DOI</a>).",
+  "found": [
+    [
+      1965,
+      "Bangham, Standish and Watkins",
+      "Phospholipids shaken in water close into bubbles with a skin like a cell's: the liposome.",
+      "Babraham, near Cambridge",
+      null,
+      "10.1016/s0022-2836(65)80093-6"
+    ],
+    [
+      1971,
+      "Gregoriadis and Ryman",
+      "Those bubbles can be filled with an enzyme or a drug and put into the blood.",
+      "Royal Free Hospital, London",
+      null,
+      "10.1042/bj1240058p"
+    ],
+    [
+      1976,
+      "Langer and Folkman",
+      "A solid polymer can let a large molecule out slowly, for a hundred days.",
+      "Boston",
+      null,
+      "10.1038/263797a0"
+    ],
+    [
+      1990,
+      "Klibanov and colleagues",
+      "A brush of polyethylene glycol hides a liposome from the blood's scavengers: half the dose is still circulating after five hours, instead of half an hour.",
+      "Knoxville, Tennessee",
+      null,
+      "10.1016/0014-5793(90)81016-h"
+    ],
+    [
+      1994,
+      "Gref and colleagues",
+      "A biodegradable particle with the same coat: the drug sits in the core, the coat keeps it in the blood.",
+      "MIT",
+      "mit",
+      "10.1126/science.8128245"
+    ],
+    [
+      1995,
+      "Barenholz and colleagues",
+      "Doxorubicin inside a coated liposome is approved, the first nanomedicine. Its maker wrote up the lessons later.",
+      "Jerusalem",
+      null,
+      "10.1016/j.jconrel.2012.03.020"
+    ],
+    [
+      2000,
+      "Maeda and colleagues",
+      "Why large molecules collect in tumours: leaky vessels let them in, poor drainage keeps them there.",
+      "Kumamoto",
+      null,
+      "10.1016/s0168-3659(99)00248-5"
+    ],
+    [
+      2007,
+      "Choi and colleagues",
+      "Particles smaller than about 5.5 nm leave in the urine. Above that they stay in the body.",
+      "Beth Israel Deaconess Medical Center, Boston, with MIT",
+      null,
+      "10.1038/nbt1340"
+    ],
+    [
+      2010,
+      "Semple and colleagues",
+      "A lipid that carries a charge only inside a cell, designed rather than found: RNA delivery becomes practical.",
+      "Burnaby, with Cambridge, Massachusetts",
+      null,
+      "10.1038/nbt.1602"
+    ],
+    [
+      2010,
+      "Davis and colleagues",
+      "A targeted particle switches off a gene in a patient's tumour, and the cut messenger is found to prove it.",
+      "Caltech",
+      null,
+      "10.1038/nature08956"
+    ],
+    [
+      2016,
+      "Wilhelm and colleagues",
+      "Ten years of papers added up: a median of 0.7 per cent of an injected dose reaches the tumour.",
+      "Toronto",
+      "university-of-toronto",
+      "10.1038/natrevmats.2016.14"
+    ],
+    [
+      2018,
+      "Adams and colleagues",
+      "Patisiran: a lipid particle carrying siRNA becomes a licensed medicine for a nerve disease.",
+      "a trial of 225 patients",
+      null,
+      "10.1056/NEJMoa1716153"
+    ],
+    [
+      2020,
+      "Polack and colleagues",
+      "Lipid particles carry mRNA to half of 43,548 people, and the vaccine works.",
+      "a trial in six countries",
+      null,
+      "10.1056/NEJMoa2034577"
+    ]
+  ]
+}

@@ -30,6 +30,9 @@ CARD = {
     "scientific-ml": ("A network that learns a swing, with and without the law", "A swing's angle over time: a few points, the true curve and a network's forecast"),
     "cancer-plasticity": ("Tumour cells that sleep through the drug", "A magnifier over a small tumour: large cells that are awake among small dark ones that sleep, above the count of cells over 100 days"),
     "ai-research": ("Bigger was supposed to be worse", "A wild curve that hits every one of twenty points and misses almost everything between them"),
+    "nanomedicine": ("Where an injected dose goes, and how little arrives", "Dots leaving the blood for the liver and spleen, with a few of them reaching a tumour"),
+    "cell-cycle": ("One chromosome that is not ready holds up the whole cell", "A cell in mitosis: chromosomes at the middle, most attached to both poles, one still waiting"),
+    "developmental-biology": ("One gradient, three stripes, and whether they stay put", "A falling curve of one chemical over a row of cells, which take three colours from it"),
 }
 have = [k for k in FIELDS if (HERE / k / "index.html").exists() and k in TEXT]
 groups = [[g, *[k for k in ks if k in have]] for g, ks in GROUPS]; order = [k for g in groups for k in g[1:]]
