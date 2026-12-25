@@ -37,7 +37,7 @@ ALT = {"home": "A dodo drawn with 3,304 coloured dots, one for each university",
        "research": "A chart of papers against highly cited share: research organisations as diamonds among universities as dots",
        "university": "Forty-two lettered badges in the colours of their regions", "retractions": "The map of universities, darker where more papers were retracted",
        "new-logo": "The old logo of Imperial College London, in dark blue and light blue letters",
-       "careers": "833 dots, one for each researcher, with the 343 who went on to lead a group in gold", "methods": "The four kinds of evidence: measured, modelled, AI-rated and pilot",
+       "careers": "833 dots, one for each life scientist, with the 343 who went on to lead a group in gold", "methods": "The four kinds of evidence: measured, modelled, AI-rated and pilot",
        "students": "A chart of universities: ratings in computer science against ratings in electrical engineering"}
 ALT |= {"cell-immunology": "A drop of blood in which large cells, neutrophils, hunt small round bacteria",
         "t-cells": "Twelve T cell receptors: six meet the body's own peptides, six hold on to a foreign one",

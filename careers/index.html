@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Career paths: where life-science PhDs go (pilot)</title>
-<meta name="description" content="A pilot map of academic careers: researchers whose first life-science paper came out 1999–2008, traced through OpenAlex from PhD to postdoc to running their own lab, by region and for eight universities. Built with Claude as a test.">
-<script src="../assets/nav.js?v=2c551634"></script>
+<title>Career paths: where a PhD leads, in five fields (pilot)</title>
+<meta name="description" content="Where PhDs in mathematics, computing, theoretical physics, experimental physics and the life sciences were ten years on: who has a faculty or group-leader post, how long it took, and who works for a company. Counts over groups from public ORCID and INSPIRE records. Built with Claude as a test.">
+<script src="../assets/nav.js?v=e343be36"></script>
 <style>
 :root {
   color-scheme: light;
@@ -73,7 +73,7 @@ table.t td { border-bottom: 1px solid var(--grid); padding: 6px 8px; vertical-al
 table.t td.n, table.t th.n { text-align: right; }
 table.t td .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; }
 .scroll { overflow-x: auto; }
-.method { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 4px 36px; }
+.method { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 4px 36px; }
 .method p, .method li { color: var(--ink-2); margin: 0 0 10px; font-size: 14px; }
 .method ul { padding-left: 18px; margin: 0 0 10px; }
 .callout { font-size: 15px; color: var(--ink-2); max-width: 860px; margin: 14px 0 0; }
@@ -85,7 +85,7 @@ table.t td .sw { display: inline-block; width: 9px; height: 9px; border-radius: 
 svg .land { fill: var(--land); stroke: var(--card); stroke-width: .6; }
 svg .mlab { font-size: 11.5px; fill: var(--ink); paint-order: stroke; stroke: var(--card); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
 .bar2 { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 12px 0 10px; }
-.xpl { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px 36px; margin-top: 12px; max-width: 900px; }
+.xpl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 14px 36px; margin-top: 12px; max-width: 900px; }
 .xpl h3 { margin: 0 0 6px; }
 .xrow { display: grid; grid-template-columns: minmax(110px, 46%) 1fr 64px; gap: 8px; align-items: center; font-size: 12.5px; padding: 2px 0; }
 .xrow .l { color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -108,6 +108,56 @@ html[data-access="on"] .legend .grad { width: 130px; }
 html[data-access="on"] .plotwrap { overflow-x: auto; }
 .swipe { margin: 0 2px 8px; }
 @media (min-width: 641px) { .swipe { display: none; } }
+/* five fields: the chooser, cards with one kind of drawing each, stacked bars */
+.pick { display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 0; }
+.pick a { text-decoration: none; color: var(--ink-2); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; font-weight: 600; font-size: 14.5px; line-height: 1.2; }
+.pick a:hover { border-color: var(--ink-3); color: var(--ink); }
+.pick a[aria-current] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: start; }
+.cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.fig.wide { grid-column: 1 / -1; } .halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 32px; align-items: start; } @media (max-width: 720px) { .halves { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1020px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .cards, .cards.two { grid-template-columns: minmax(0, 1fr); } }
+.fig { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 15px 17px 13px; min-width: 0; }
+.fig h3 { margin: 0 0 2px; font-size: 16px; }
+.fs { font-size: 13px; color: var(--ink-2); margin: 0 0 10px; }
+.fig > .fs:last-child, .fig > .bl + .fs { margin: 10px 0 0; }
+.fs.ax { margin: 6px 0 0 34px; color: var(--ink-3); font-size: 12px; }
+.dots { font-size: 13px; }
+.dr { display: grid; grid-template-columns: minmax(0, 40%) minmax(0, 1fr) 62px; gap: 10px; align-items: center; min-height: 34px; }
+.dn { color: var(--ink); line-height: 1.25; } .dn a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.dr.on .dn, .dr.on .dv { font-weight: 700; }
+.dt { position: relative; height: 24px; }
+.dt u { position: absolute; top: -5px; bottom: -5px; width: 1px; background: var(--grid-2); }
+.dt i { position: absolute; top: 8px; height: 8px; border-radius: 4px; opacity: .34; }
+.dt b { position: absolute; top: 50%; transform: translate(-50%, -50%); line-height: 0; } .dt b svg { margin: 0; vertical-align: 0; display: block; }
+.dt em { position: absolute; left: 6px; top: 3px; font-style: normal; font-size: 12px; color: var(--ink-3); background: var(--card); padding: 0 4px; }
+.dt s { position: absolute; top: 2px; transform: translateX(-50%); text-decoration: none; font-size: 11px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.dv { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.15; } .dv small { display: block; font-weight: 400; font-size: 11px; color: var(--ink-3); }
+.dr.ax { min-height: 20px; } .dr.ax .dt { height: 18px; }
+html[data-access="on"] .dt i { opacity: .55; box-shadow: 0 0 0 1px var(--ink); }
+.tenrows { display: grid; gap: 9px; margin-top: 4px; }
+.tr { display: grid; grid-template-columns: 178px minmax(0, 1fr) 84px; gap: 12px; align-items: center; font-size: 14px; }
+.tr a { color: var(--ink); font-weight: 600; text-decoration-color: var(--line); text-underline-offset: 3px; display: flex; gap: 7px; align-items: center; } .tr > span { font-size: 12px; color: var(--ink-3); text-align: right; }
+@media (max-width: 720px) { .tr { grid-template-columns: minmax(0, 1fr) auto; gap: 3px 8px; } .tr .stk { grid-column: 1 / -1; grid-row: 2; } .tenrows { gap: 13px; } }
+.stk { display: flex; gap: 2px; height: 30px; } .stk div { border-radius: 4px; min-width: 2px; display: flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 650; overflow: hidden; }
+html[data-access="on"] .stk span { background: var(--card); color: var(--ink); border-radius: 3px; padding: 0 3px; }
+.yrs { display: grid; grid-template-columns: 34px minmax(0, 1fr); }
+.yy { display: flex; flex-direction: column; justify-content: space-between; font-size: 11px; color: var(--ink-3); margin: -7px 0 -7px; }
+.ys { display: flex; gap: 3px; } .yc { flex: 1 1 0; display: flex; flex-direction: column; gap: 1px; min-width: 0; } .yc i { min-height: 1px; border-radius: 2px; }
+.yx { grid-column: 2; display: flex; gap: 3px; font-size: 11.5px; color: var(--ink-3); margin-top: 5px; } .yx span { flex: 1 1 0; text-align: center; }
+.nums { margin-top: 10px; font-size: 13px; } .nums summary { cursor: pointer; color: var(--link); width: max-content; } .nums small { color: var(--ink-3); } .nums .scroll { margin-top: 6px; }
+.cv svg { display: block; max-width: 100%; height: auto; } .cv .gl { stroke: var(--grid-2); fill: none; } .cv .at { font-size: 11.5px; fill: var(--ink-3); }
+.bl { display: grid; gap: 5px; font-size: 13px; } .br { display: grid; grid-template-columns: minmax(0, 46%) minmax(0, 1fr) 40px; gap: 10px; align-items: center; }
+.br i { height: 14px; background: var(--chip); border-radius: 0 4px 4px 0; } .br b { display: block; height: 100%; background: var(--navy-2); border-radius: 0 4px 4px 0; min-width: 2px; } .br em { font-style: normal; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+table.off { margin-bottom: 9px; } table.off tr.on td { font-weight: 700; background: var(--chip); } table.off th { letter-spacing: .03em; }
+@media (max-width: 480px) { table.off { font-size: 12.5px; } table.off th, table.off td { padding: 6px 4px; } table.off th { font-size: 10.5px; letter-spacing: 0; text-transform: none; } }
+.fhead .tiles { margin-top: 14px; }
+.part { border-top: 3px solid var(--line); margin-top: 40px; padding-top: 6px; }
+.more { border-top: 1px solid var(--line); } .more > summary { cursor: pointer; font: 650 20px/1.3 var(--display); padding: 13px 0 13px 26px; list-style: none; position: relative; }
+.more > summary::-webkit-details-marker { display: none; } .more > summary::before { content: ""; position: absolute; left: 4px; top: 21px; border: 6px solid transparent; border-left: 8px solid var(--ink-3); border-right: 0; transition: transform .15s; } .more[open] > summary::before { transform: rotate(90deg); }
+.more > summary small { display: block; font: 400 13.5px/1.4 var(--font); color: var(--ink-2); margin-top: 1px; } .more > summary:hover small { color: var(--ink); } .more[open] { padding-bottom: 22px; }
+@media (prefers-reduced-motion: reduce) { .more > summary::before { transition: none; } }
 [hidden] { display: none !important; }
 </style>
 <link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
@@ -121,22 +171,23 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
 <link rel="canonical" href="https://sthsci.github.io/cooked-whatif/careers/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
-<meta property="og:title" content="Career paths: where life-science PhDs go (pilot)">
-<meta property="og:description" content="A pilot map of academic careers: researchers whose first life-science paper came out 1999–2008, traced through OpenAlex from PhD to postdoc to running their own lab…">
+<meta property="og:title" content="Career paths: where a PhD leads, in five fields (pilot)">
+<meta property="og:description" content="Where PhDs in mathematics, computing, theoretical physics, experimental physics and the life sciences were ten years on: who has a faculty or group-leader post, how long it took…">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/careers/">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/careers.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="833 dots, one for each researcher, with the 343 who went on to lead a group in gold">
+<meta property="og:image:alt" content="833 dots, one for each life scientist, with the 343 who went on to lead a group in gold">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="citation_title" content="Career paths: where life-science PhDs go (pilot)">
+<meta name="citation_title" content="Career paths: where a PhD leads, in five fields (pilot)">
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=2c551634"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=2c551634">
-<script src="../assets/motion.js?v=2c551634" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Career paths: where life-science PhDs go (pilot)","description":"A pilot map of academic careers: researchers whose first life-science paper came out 1999–2008, traced through OpenAlex from PhD to postdoc to running their own lab, by region and for eight universities. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/careers/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2205.01833","https://orcid.org","https://doi.org/10.5281/zenodo.6347574"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/careers","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=e343be36"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=e343be36">
+<script src="../assets/motion.js?v=e343be36" defer></script>
+<script src="../assets/savechart.js?v=e343be36" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Career paths: where a PhD leads, in five fields (pilot)","description":"Where PhDs in mathematics, computing, theoretical physics, experimental physics and the life sciences were ten years on: who has a faculty or group-leader post, how long it took, and who works for a company. Counts over groups from public ORCID and INSPIRE records. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/careers/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2205.01833","https://orcid.org","https://doi.org/10.5281/zenodo.6347574","https://inspirehep.net"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/careers","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -144,12 +195,21 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
   <nav class="top" id="nav" data-base="../" data-current="careers"></nav>
   <header>
     <span class="kicker">Careers · pilot</span>
-    <h1>Where life-science PhDs go</h1>
-    <p class="lede">Which university do PhD students move to for a postdoc, and where do the ones who get a lab of their own end up? A pilot answer from publications alone: <b class="nGlobal">…</b> researchers whose first life-science paper came out between <span class="y0">1999</span> and <span class="y1">2008</span>, followed through OpenAlex to <span class="now">2026</span>.</p>
-    <p class="notice"><b>A pilot.</b> Nobody's job title is read here: the PhD, postdoc and PI stages are guessed from where people published and where their name sits in the author list. The guesses are checked against the job titles that some of the same people list in ORCID, under <a href="#check">How good are the guesses</a>. Everything is shown as counts over groups; no individual is identified.</p>
+    <h1>Where a PhD leads</h1>
+    <p class="lede">Who gets a faculty post or a group of their own, how long it takes, and how many leave for a company: the same questions for mathematics, computing, theoretical and experimental physics, and the life sciences.</p>
+    <p class="notice"><b>A pilot.</b> The jobs are the ones people state in their public ORCID records. Sorting the job titles into kinds is done by rule, and people without a filled-in record are missing. Everything is counted over groups; no individual is identified. <a href="#good">How good is this?</a></p>
   </header>
 
-  <div class="tiles" id="tiles"></div>
+  <nav class="pick" id="fieldSeg" aria-label="Field"></nav>
+  <div id="all"></div>
+  <div id="one" hidden></div>
+
+  <div id="deep" class="part" hidden>
+  <section>
+    <h2>A closer look: 833 life scientists followed through their papers</h2>
+    <p class="sub">This part uses another source and another method. It takes <b class="nGlobal">…</b> researchers whose first life-science paper came out between <span class="y0">1999</span> and <span class="y1">2008</span>, and follows them through OpenAlex to <span class="now">2026</span>. Nobody's job title is read: the PhD, postdoc and PI (principal investigator, the head of a group) stages are inferred from where people published and where their name sits in the author list. That works in the life sciences, where the last author usually heads the lab. It does not work in mathematics, theory or big experiments, so those fields have no such part. The guesses are checked under <a href="#check">How good are the guesses</a>.</p>
+    <div class="tiles" id="tiles"></div>
+  </section>
 
   <section>
     <h2>From PhD to postdoc to a lab of their own</h2>
@@ -157,11 +217,11 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
     <p class="hint in-acc swipe">Swipe the chart sideways to see all of it.</p>
     <div class="plotwrap" id="skWrap"><svg id="sankey" role="img" aria-label="Flows of researchers from PhD region to postdoc region to PI region"></svg><div class="tip" id="skTip" hidden></div></div>
     <p class="hint">Hollow blocks are outcomes, not places. “Stopped publishing” means no journal paper since <span class="activeFrom">2022</span> and no PI stage: industry, teaching, other careers, or out of reach of OpenAlex. “No postdoc seen” means no papers between the end of the PhD and the first papers as a PI, or none in the six years after the PhD. Regions follow the site's editions; Elsewhere includes Switzerland, Norway, Latin America and Africa.</p>
-    <div class="scroll"><table class="t" id="regTable"></table></div>
+    <div class="cards" id="lifeMoves" style="margin:16px 0"></div>
+    <details class="nums"><summary>All numbers by region</summary><div class="scroll"><table class="t" id="regTable"></table></div></details>
   </section>
 
-  <section id="flows">
-    <h2>From which university to which</h2>
+  <details class="more" id="flows"><summary>From which university to which<small>A map of moves between countries and institutions, and one university at a time</small></summary>
     <p class="sub">All <b class="nAll">…</b> people in the pilot, the eight universities' samples included. <span class="in-std">Grey arcs join countries, coloured arcs join institutions (in the colour of the region they leave)</span><span class="in-acc">Dashed arcs join countries, solid arcs join institutions (with the shape of the region they leave)</span>, wherever at least <span class="minNamed">3</span> people made the same move; arcs bend clockwise from where people left. In a sample this size most moves between two universities are made by one person, so few institution pairs reach that bar: this map is a sketch of what the full OpenAlex data would fill in. Hover for numbers, scroll or pinch to zoom, click a university to see its breakdown below.</p>
     <div class="bar2">
       <div class="seg" id="mapSeg" role="group" aria-label="Step"></div>
@@ -173,40 +233,35 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
     <p class="sub">The institutions with at least 10 PhDs in the pilot: where their PhDs went. Other institutions are named where at least <span class="minNamed">3</span> people share the move; the rest are grouped by region. Who each institution hires is not shown: the pilot samples people early in their careers, mostly at the eight universities, so it sees few PIs arriving from elsewhere.</p>
     <select id="xSel" aria-label="University"></select>
     <div class="xpl" id="xPanel"></div>
-  </section>
+  </details>
 
-  <section>
-    <h2>Does the PhD region still matter after a postdoc abroad?</h2>
+  <details class="more" id="home-region"><summary>Does the PhD region still matter after a postdoc abroad?<small>PhD region against PI region, compared with chance</small></summary>
     <p class="sub">Rows are where people did their PhD, columns where they became PIs. Each cell shows the number of people. <span class="in-std">Its colour compares</span><span class="in-acc">Its colour and the small figure under it compare</span> that number with what it would be if the PI region did not depend on the PhD region at all (each row spread like the column totals).</p>
     <div class="legend" id="oeKey"></div>
     <p class="hint in-acc swipe">Swipe the chart sideways to see all of it.</p>
     <div class="plotwrap" id="oeWrap"><svg id="oe" role="img" aria-label="PhD region against PI region, observed counts compared with chance"></svg><div class="tip" id="oeTip" hidden></div></div>
     <p class="callout" id="home"></p>
-  </section>
+  </details>
 
-  <section>
-    <h2>How long to a lab of one's own</h2>
+  <details class="more" id="lab-time"><summary>How long to a lab of one's own<small>Years from the first paper to the first papers as head of a group, by region</small></summary>
     <p class="sub">The share of each group with first papers as PIs, by years since their first paper. Leaving science counts against it, so a line flattens where people stop publishing. Regions with fewer than 40 people in the sample are left out.</p>
     <div class="legend" id="cifKey"></div>
     <p class="hint in-acc swipe">Swipe the chart sideways to see all of it.</p>
     <div class="plotwrap" id="cifWrap"><svg id="cif" role="img" aria-label="Cumulative share who became PIs by years since first paper, by PhD region"></svg><div class="tip" id="cifTip" hidden></div></div>
-  </section>
+  </details>
 
-  <section>
-    <h2>Eight universities</h2>
+  <details class="more" id="eight"><summary>Eight universities<small>Imperial, Harvard, Karolinska, Peking, NUS, Toronto, Melbourne and the Hebrew University of Jerusalem</small></summary>
     <p class="sub">For one university per region, everyone in the sample whose PhD the method places there: where they went for a postdoc, and where they ran a group. These come from extra samples of each university's papers, so they are not part of the regional figures above. Institutions are named only where at least <span class="minNamed">5</span> people went.</p>
     <div class="seg" id="fSeg" role="group" aria-label="University"></div>
     <div class="fpanel" id="fPanel"></div>
-  </section>
+  </details>
 
-  <section id="check">
-    <h2>How good are the guesses</h2>
+  <details class="more" id="check"><summary>How good are the guesses<small>The stages inferred from papers against the job titles in ORCID</small></summary>
     <p class="sub">About <span id="vOrcidShare">…</span> of the people in the pilot have an ORCID iD, and <span id="vTitles">…</span> of them list jobs with titles there. Their titles (“PhD student”, “Postdoctoral fellow”, “Group leader”, “Professor”) were sorted into stages by keyword and compared with the stages inferred from their papers. ORCID records are self-reported and often incomplete, so some disagreement is ORCID's.</p>
     <div class="scroll"><table class="t" id="valTable"></table></div>
-  </section>
+  </details>
 
-  <section>
-    <h2>How it was made</h2>
+  <details class="more" id="pilot-method"><summary>How this part was made<small>Sample, stages, statistics and what can go wrong</small></summary>
     <div class="method">
       <div>
         <p><b>Who is in it.</b> <span id="mSeeds">…</span> life-science journal articles from 2002–2007 with 2–15 authors were sampled at random from OpenAlex (Life Sciences is its domain covering molecular biology, genetics, immunology, microbiology, neuroscience, pharmacology and agricultural and biological sciences), plus 400 from each of the eight universities. Their first authors were kept if their first affiliated paper came at most three years before the sampled one, so most were PhD students or new postdocs at the time; their first paper falls between <span class="y0">1999</span> and <span class="y1">2008</span>. The regional figures use the random sample only.</p>
@@ -227,14 +282,46 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
         <p><b>Next steps.</b> The whole of OpenAlex can be downloaded for free and processed offline, which would allow every life scientist rather than a sample; a model of the stages fitted to ORCID job titles, rather than fixed rules; and institution-level flows with a gravity model (distance, language, field) and a prestige ranking of who trains whom.</p>
       </div>
     </div>
+  </details>
+  </div>
+
+  <section id="good">
+    <h2>How good is this?</h2>
+    <div class="method">
+      <div>
+        <p><b>Who is missing.</b> People without an ORCID record, or with one that names no PhD. ORCID began in 2012 and is asked for by journals and funders, so people who stayed in research are much better covered than people who left. Shares in companies, schools and government are therefore too low, and shares in faculty posts too high. The search used phrases in English, Spanish, Portuguese, French, Italian and German, so PhDs named in other languages, such as Chinese, Japanese and Russian, are under-represented.</p>
+        <p><b>What is stated and what is inferred.</b> The PhD, its field and year, the employers, the job titles and the dates are stated by the people themselves. The kind of job is inferred from the title and the employer. So is theory or experiment, where the PhD does not say it.</p>
+        <p><b>How well the titles are sorted.</b> <span id="mCheck"></span></p>
+      </div>
+      <div>
+        <p><b>Theory or experiment.</b> <span id="mSplit"></span></p>
+        <p><b>What can go wrong.</b> A post with no end date counts as still held, though some people never close an old entry. A title such as “lecturer” is a permanent post in one country and a yearly contract in another. In mathematics and theory, few people head a group; there the measure is a faculty post. Years are whole calendar years. Differences of a few percentage points may be chance.</p>
+      </div>
+    </div>
   </section>
 
-  <footer><b>Acknowledgement.</b> The site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired its AI exposure scoring. This page is a separate pilot built with Claude (Opus 5.5) as a test; neither author has any connection to it. The method follows work on academic hiring networks by Clauset, Larremore and colleagues. <b>Data.</b> OpenAlex (CC0), ORCID public records (CC0), ROR (CC0), and the universities and research organisations of this site. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>. Built <span id="built"></span>.</footer>
+  <details class="more" id="made" style="margin-top:26px"><summary>How it was made<small>People, jobs, statistics, INSPIRE and next steps</small></summary>
+    <div class="method">
+      <div>
+        <p><b>People.</b> ORCID's public search was asked for records with phrases such as “PhD in Mathematics”, in six languages and with the same patterns for every field. The records found were read in random order, education first; a person was kept if a PhD entry names the field in its title or, failing that, its department, and ended between 2001 and 2021. Records read: <span id="mReads"></span>. People kept: <span id="mKept"></span>. Joint degrees (“Mathematics and Computer Science”), education and engineering degrees were left out. Statistics counts only where the degree also names mathematics.</p>
+        <p><b>Jobs.</b> Only the education and employment sections were asked for. Names, emails and ORCID iDs are not kept with the jobs. The employer's kind comes from the Research Organization Registry (ROR) where possible, else from words in its name. A <i>faculty or group-leader post</i> is a professor of any rank, lecturer, reader, maître de conférences, chargé de recherche, group or laboratory head, or principal investigator at a university, institute or hospital. A <i>postdoc</i> includes research fellows and research associates. Visiting, adjunct and honorary posts count only if a person lists nothing else. Student posts are ignored.</p>
+        <p><b>A year.</b> For each year after the PhD, the job that covers it; with several, the one that started last, except that a side post does not displace a faculty post.</p>
+      </div>
+      <div>
+        <p><b>Statistics.</b> Shares have 95% Wilson intervals. The curves are one minus the Kaplan–Meier estimate; people are followed until their listed jobs stop, and the band is a bootstrap over people. Where the text sets the largest share against the smallest, the gap is tested as one of the ten possible pairs of fields. A group of fewer than 30 people gets no share, and a company is named only where at least 3 people list it. Counts only are published; the records stay on the computer that read them.</p>
+        <p><b>INSPIRE.</b> The author records of the INSPIRE database were asked for positions, ranks, years and arXiv categories only. The page uses <span id="mInspire"></span> whose PhD ended between 2001 and 2016. People in both groups or neither are left out. Categories come from papers, so people who published nothing after the PhD are partly missing here too.</p>
+        <p><b>Next steps.</b> The yearly ORCID public data file would allow everyone rather than a sample, and a comparison with national registers would show how large the missing part is.</p>
+      </div>
+    </div>
+  </details>
+
+  <footer><b>Acknowledgement.</b> The site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired its AI exposure scoring. This page is a separate pilot built with Claude as a test; neither author has any connection to it. The method follows work on academic hiring networks by Clauset, Larremore and colleagues. <b>Data.</b> ORCID public records (CC0), INSPIRE-HEP (CC0), OpenAlex (CC0), ROR (CC0), the US Survey of Earned Doctorates, and the universities and research organisations of this site. Not affiliated with or endorsed by any university or data provider. Code: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>. Built <span id="built"></span>.</footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-<script src="paths.js?v=813e9d0c"></script>
+<script src="fields.js?v=8d19869b"></script>
+<script src="paths.js?v=9a72c157"></script>
 <script>
 (function () {
   "use strict";
@@ -451,7 +538,7 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
     const seg = document.getElementById("fSeg");
     seg.innerHTML = C.focus.map(f => `<button type="button" data-k="${f.key}" aria-pressed="${f.key === current}">${f.name}</button>`).join("");
     seg.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-      current = b.dataset.k; history.replaceState(null, "", "#u=" + current);
+      current = b.dataset.k; history.replaceState(null, "", "#f=life&u=" + current);
       seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); focusPanel();
     }));
   }
@@ -504,7 +591,7 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
   // ---- ORCID check ----------------------------------------------------------------------------------------------------
   function validation() {
     const v = C.validation;
-    if (v.pi_year.median_diff > 0) document.getElementById("lagNote").textContent = `in the ORCID check below, the job titles start a median of ${v.pi_year.median_diff} years before the first last-author papers`;
+    if (v.pi_year.median_diff > 0) document.getElementById("lagNote").textContent = `in the ORCID check, the job titles start a median of ${v.pi_year.median_diff} years before the first last-author papers`;
     document.getElementById("vOrcidShare").textContent = pct(v.n_orcid, S.n_people);
     document.getElementById("vTitles").textContent = nf(v.with_titles);
     const f = x => x == null ? "–" : x + "%";
@@ -651,12 +738,25 @@ html[data-access="on"] .plotwrap { overflow-x: auto; }
     const k = (location.hash.match(/u=([a-z]+)/) || [])[1];
     if (k && k !== current && C.focus.some(f => f.key === k)) { current = k; focusSeg(); focusPanel(); }
   });
-  tiles(); regTable(); focusSeg(); focusPanel(); validation(); startMap(); draw();
-  const again = () => { regTable(); focusPanel(); xPanel(); draw(); };
-  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { draw(); focusPanel(); }, 150); });
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", again);
-  Paint.redraw(again);
+  // who moves country and who comes back; outcomes by region. The drawing is the page's own (view.js)
+  function moves() {
+    const M = C.moves, name = k => label(k), rows = (get, min, own) => ORDER.map(k => ({ k, s: get(k) })).filter(r => r.s && r.s[4] >= min).map(r => ({ name: `${name(r.k)} (${nf(r.s[4])})`, s: r.s, mark: r.k, col: `var(--${r.k})` }));
+    const reg = Object.fromEntries(C.by_region.map(r => [r.key, r])), sh = (k, n, c) => [100 * k / n, c[0], c[1], k, n];
+    const box = (t, sub, body, foot) => `<article class="fig"><h3>${t}</h3><p class="fs">${sub}</p>${body}${foot ? `<p class="fs">${foot}</p>` : ""}</article>`;
+    document.getElementById("lifeMoves").innerHTML =
+      box("Became a PI", "By region of the PhD, regions with 40 people or more.", CareerDots(rows(k => reg[k] && sh(reg[k].pi, reg[k].n, reg[k].pi_ci), 40), { max: 100 })) +
+      box("Stopped publishing", `No paper since ${C.active_from} and no PI stage.`, CareerDots(rows(k => reg[k] && sh(reg[k].left, reg[k].n, reg[k].left_ci), 40), { max: 100 })) +
+      box("Went abroad for the postdoc", "Postdoc in another country than the PhD, of those with a postdoc stage; regions with 25 or more.", CareerDots(rows(k => M.regions[k].away, 25), { max: 100 }),
+        `Everywhere together ${Math.round(M.all.away[0])}% went abroad. Of the ${nf(M.all.back[4])} who did and later became PIs, ${nf(M.all.back[3])} (${Math.round(M.all.back[0])}%, interval ${Math.round(M.all.back[1])}–${Math.round(M.all.back[2])}%) did so back in the country of their PhD. ${Math.round(M.all.pi_away[0])}% of those who went abroad became PIs, and ${Math.round(M.all.pi_stay[0])}% of those who stayed; the intervals overlap.`);
+  }
+  // drawn when the life sciences are first chosen, so the other fields load no map
+  let drawn = false;
+  const again = () => { regTable(); moves(); focusPanel(); xPanel(); draw(); };
+  window.LifePilot = { draw() { if (drawn) return again(); drawn = true; tiles(); regTable(); moves(); focusSeg(); focusPanel(); validation(); startMap(); draw(); } };
+  document.querySelectorAll("#deep details.more").forEach(d => d.addEventListener("toggle", () => { if (d.open && drawn) { draw(); focusPanel(); } }));   // a closed fold has no width to draw in
+  let rt; window.addEventListener("resize", () => { if (!drawn || document.getElementById("deep").hidden) return; clearTimeout(rt); rt = setTimeout(() => { draw(); focusPanel(); }, 150); });
 })();
 </script>
+<script src="view.js?v=0b3933bf"></script>
 </body>
 </html>

@@ -438,6 +438,21 @@ def return_home(people, rng, reps=2000):
             "n_pis": len(pis)}
 
 
+def moves(G):
+    """Countries: of the people with a postdoc stage, how many did it outside the country of their PhD, and of those who
+    became PIs after a postdoc abroad, how many did so back in that country. For everyone and by PhD region."""
+    def one(g):
+        w = [r for r in g if r["post"] and node_cc(r["phd"]) and node_cc(r["post"])]
+        away = [r for r in w if node_cc(r["post"]) != node_cc(r["phd"])]
+        pis = [r for r in away if r["pi_year"] and node_cc(r["pi"])]
+        back = [r for r in pis if node_cc(r["pi"]) == node_cc(r["phd"])]
+        stay = [r for r in w if r not in away]
+        s = lambda k, n: [round(100 * k / n, 1), *wilson(k, n), k, n] if n else [None, None, None, 0, 0]
+        return {"away": s(len(away), len(w)), "back": s(len(back), len(pis)),
+                "pi_away": s(len([r for r in away if r["pi_year"]]), len(away)), "pi_stay": s(len([r for r in stay if r["pi_year"]]), len(stay))}
+    return {"all": one(G), "regions": {k: one([r for r in G if node_region(r["phd"]) == k]) for k in REG_LABEL}}
+
+
 def institutions(people):
     """University to university: every person in the pilot (global and focus samples), each stage pair counted once
     per person. Institution pairs are named where at least MIN_NAMED people share them; country pairs likewise.
@@ -575,6 +590,7 @@ def main():
         by_reg.append({
             "key": k, "n": len(g), "pi": len(p), "pi_ci": wilson(len(p), len(g)),
             "left": sum(1 for r in g if not r["pi_year"] and not r["active"]),
+            "left_ci": wilson(sum(1 for r in g if not r["pi_year"] and not r["active"]), len(g)),
             "nopi": sum(1 for r in g if not r["pi_year"] and r["active"]),
             "pi_same_region": sum(1 for r in p if node_region(r["pi"]) == k),
             "pi_same_inst": sum(1 for r in p if r["pi"] == r["phd"]),
@@ -635,7 +651,7 @@ def main():
         "cohort": list(COHORT), "active_from": ACTIVE_FROM, "min_named": MIN_NAMED,
         "summary": summary, "links": [[s, a, b, n] for (s, a, b), n in sorted(links.items())],
         "oe": oe, "by_region": by_reg, "cif_all": cif(G), "focus": fx, "validation": val, "return_home": rh,
-        "inst": inst,
+        "inst": inst, "moves": moves(G),
     }
     (CAR / "paths.js").write_text("window.CAREERS = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     with open(OUT / "region_flows.csv", "w", newline="") as f:

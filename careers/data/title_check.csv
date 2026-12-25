@@ -1,0 +1,17 @@
+read_as,sorted_as,jobs
+acad,acad,39
+acad,company,1
+acad,postdoc,1
+acad,public,1
+company,acad,1
+company,company,10
+company,public,2
+lead,acad,2
+lead,company,1
+lead,lead,56
+lead,postdoc,2
+postdoc,acad,2
+postdoc,postdoc,73
+public,public,2
+second,acad,1
+second,second,6
