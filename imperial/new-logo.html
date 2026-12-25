@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imperial's new logo: a what-if in seven models</title>
+<meta name="description" content="Imperial College London changed its logo in February 2024. Seven small models ask what 350 survey answers were worth, when petitions stop a logo, whether applications suffered, and what one picture in an email would have changed. Built with Claude as a test.">
+<script src="../assets/nav.js?v=2486216d"></script>
+<link rel="stylesheet" href="../students/students.css?v=f3728fa1">
+<link rel="stylesheet" href="../students/field.css?v=92a25f98">
+<link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
+<style>
+.oldlogo { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 0; margin: 24px 0 0; border: 2px solid #003e74; border-radius: 16px; overflow: hidden; background: var(--card); }
+.oldlogo .pic { background: #ffffff; display: grid; place-items: center; padding: 34px 30px; } .oldlogo img { display: block; width: 100%; max-width: 480px; height: auto; }
+.oldlogo .why { padding: 22px 26px; align-self: center; } .oldlogo h2 { margin: 0 0 8px; font-size: 25px; line-height: 1.2; } .oldlogo p { margin: 0 0 8px; color: var(--ink-2); font-size: 15px; } .oldlogo p:last-child { margin: 0; font-size: 12.5px; color: var(--ink-3); }
+html[data-theme="dark"] .oldlogo, .oldlogo { border-color: var(--link); }
+.wrap > header { max-width: none; } .oldlogo { max-width: none; } .models h2 { margin-bottom: 6px; }
+#story .firsts li { grid-template-columns: 62px minmax(0, 1fr); } #story .y { font-size: 17px; line-height: 1.3; }
+.fair { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0 34px; list-style: none; margin: 0; padding: 0; }
+.fair li { border-top: 1px solid var(--line); padding: 12px 0; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); } .fair b { color: var(--ink); }
+.opinion { margin-top: 40px !important; border: 1px solid var(--line); border-left: 6px solid var(--gold); border-radius: 14px; background: var(--card); padding: 18px 22px; max-width: 880px; } .opinion h2 { margin: 0 0 8px; } .opinion p { margin: 0 0 10px; font-size: 15.5px; line-height: 1.55; } .opinion p:last-child { margin: 0; }
+#sum td { vertical-align: top; padding: 9px 12px; line-height: 1.45; } #sum td:first-child { font-weight: 650; min-width: 170px; } #sum td:last-child { color: var(--ink-2); min-width: 150px; }
+#cases td { vertical-align: top; } #cases small { color: var(--ink-3); }
+@media (max-width: 760px) { .oldlogo { grid-template-columns: minmax(0, 1fr); } .oldlogo .pic { padding: 26px 22px; } .oldlogo .why { padding: 18px 18px 20px; } }
+</style>
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/imperial/new-logo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="Imperial&#x27;s new logo: a what-if in seven models">
+<meta property="og:description" content="Imperial College London changed its logo in February 2024. Seven small models ask what 350 survey answers were worth, when petitions stop a logo, whether applications suffered…">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/imperial/new-logo.html">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/new-logo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The old logo of Imperial College London, in two lines of blue letters">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Imperial&#x27;s new logo: a what-if in seven models">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/25">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
+<script src="../assets/paint.js?v=2486216d"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=2486216d">
+<script src="../assets/motion.js?v=2486216d" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Imperial's new logo: a what-if in seven models","description":"Imperial College London changed its logo in February 2024. Seven small models ask what 350 survey answers were worth, when petitions stop a logo, whether applications suffered, and what one picture in an email would have changed. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/imperial/new-logo.html","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://felixonline.co.uk","https://www.change.org/p/stop-the-new-imperial-logo","https://www.ucas.com/data-and-analysis"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/imperial","encodingFormat":"text/csv"}}</script>
+<!-- /brand -->
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="new-logo"></nav>
+  <header>
+    <span class="kicker">Imperial College London · a what-if with statistics</span>
+    <h1>They never put the picture in the email</h1>
+    <p class="lede">In February 2024 Imperial College London replaced its logo with the single word “Imperial” in capitals. 350 people had answered the survey about it. Within six weeks 8,055 had signed a petition against it. <b>What was the survey worth, what did the new logo do, and what would have happened if people had simply been shown it?</b> Seven small models; move the sliders and see.</p>
+    <div class="oldlogo" id="old">
+      <div class="pic"><img src="../assets/logos/imperial-old.svg" width="800" height="220" alt="Imperial College London, in two lines of blue letters: the logo used until February 2024"></div>
+      <div class="why"><h2>This site shows Imperial’s old logo, and only the old one. On purpose.</h2>
+        <p>Wherever Imperial appears on these pages, this is its logo. It was replaced in 2024, so it is out of date, and we know that. We think the new one is ugly. If you must, <a href="https://www.pentagram.com/work/imperial" rel="noopener">its designers show it here</a>.</p>
+        <p>In use from 2003 to February 2024. A trademark of Imperial College London, shown to identify the university and to discuss the change. This site has no connection with Imperial.</p></div>
+    </div>
+    <div class="tiles">
+      <div class="tile"><div class="v">£434,801</div><div class="k">paid for the brand project, <a href="https://felixonline.co.uk/articles/imperial-spent-nearly-half-a-million-pounds-on-brand-refresh-and-logo/">by the university’s own answer</a></div></div>
+      <div class="tile"><div class="v">350</div><div class="k">answers to the survey about the design, at a place with 31,812 students and staff</div></div>
+      <div class="tile"><div class="v">8,140</div><div class="k">signatures <a href="https://www.change.org/p/stop-the-new-imperial-logo">against the logo</a> by 24 December 2026</div></div>
+      <div class="tile"><div class="v">None</div><div class="k">of the effects <a href="https://www.pentagram.com/work/imperial">its designers promised to measure</a> has been published, as far as we could find</div></div>
+    </div>
+  </header>
+
+  <section id="story">
+    <h2>What happened</h2>
+    <ul class="firsts">
+      <li><span class="y">2003</span><div><p>The old logo arrives, and “Imperial” becomes the official short name. Students call the logo embarrassing.</p><p class="m"><a href="https://issues.felixonline.co.uk/felix_1407.pdf">Felix, 2008</a> · <a href="https://www.timeshighereducation.com/node/37377">Times Higher Education, 2002</a></p></div></li>
+      <li><span class="y">Sep 2023</span><div><p>A video and a survey show the first designs, from 22 September to 13 October. Everyone gets an invitation. According to the student newspaper, none of the emails contains a picture of the logo.</p><p class="m"><a href="https://felixonline.co.uk/articles/calls-for-new-imperial-logo-to-be-replaced-as-petition-exceeds-2-700-signatures/">Felix</a> · <a href="https://rcsa.org.uk/2023/09/contribute-to-the-success-of-the-imperial-brand-project/">alumni association</a></p></div></li>
+      <li><span class="y">18 Feb 2024</span><div><p>Signs change on campus before the launch. A student starts a petition. Its first goal is 350 signatures, one for each survey answer. It takes a day.</p><p class="m"><a href="https://felixonline.co.uk/articles/calls-for-new-imperial-logo-to-be-replaced-as-petition-exceeds-2-700-signatures/">Felix</a></p></div></li>
+      <li><span class="y">27 Feb 2024</span><div><p>The official launch. An Instagram post that showed the logo had been deleted after a day; more than 700 people had pressed a comment offered as a dislike button.</p><p class="m"><a href="https://felixonline.co.uk/articles/students-demand-referendum-as-calls-to-scrap-new-logo-gain-momentum/">Felix</a> · <a href="https://eactivities.union.ic.ac.uk/upfiles/committeemeetingpaper/7370">union paper</a></p></div></li>
+      <li><span class="y">19 Mar 2024</span><div><p>The students’ union council votes 13 to 10 to ask the brand team for an explanation, and 17 to 7 <i>against</i> asking for a different logo.</p><p class="m"><a href="https://eactivities.union.ic.ac.uk/upfiles/committeemeetingpaper/7377">Draft minutes</a></p></div></li>
+      <li><span class="y">30 Apr 2024</span><div><p>The student newspaper reports the bill: £434,801.47. The university will not say how much each firm got.</p><p class="m"><a href="https://felixonline.co.uk/articles/imperial-spent-nearly-half-a-million-pounds-on-brand-refresh-and-logo/">Felix</a> · <a href="https://www.whatdotheyknow.com/request/cost_of_re_design_for_new_imperi">information request</a></p></div></li>
+      <li><span class="y">30 Apr 2025</span><div><p>The Business School loses the word “College” too.</p><p class="m"><a href="https://felixonline.co.uk/articles/business-school-rebrands-aligning-more-closely-with-the-wider-university/">Felix</a></p></div></li>
+      <li><span class="y">Today</span><div><p>The new logo stays. The coat of arms and the legal name never changed: on contracts it is still the Imperial College of Science, Technology and Medicine.</p><p class="m"><a href="https://felixonline.co.uk/articles/op-ed-strengthening-imperial-s-brand/">The president in Felix</a></p></div></li>
+    </ul>
+  </section>
+
+  <div class="models" id="lab">
+    <section id="email"><h2>What if the email had shown the picture?</h2><p class="sub">The survey had 350 answers and the petition 8,140 signatures. The difference may be less about anger than about seeing: nobody can object to a logo they have not seen.</p><div class="lab" id="m-email"></div></section>
+    <section id="poll"><h2>Who answers a poll?</h2><p class="sub">People who are cross answer more often. Bayes’ rule says how much that matters.</p><div class="lab" id="m-poll"></div></section>
+    <section id="petition"><h2>When does a petition stop a logo?</h2><p class="sub">Universities give up new logos surprisingly often. The curve learns from 44 cases how the odds rise with the number of signatures; the band shows how unsure it is. Point at a mark to see whose it is. <a href="#list">All the cases</a></p><div class="lab" id="m-petition"></div></section>
+    <section id="apps"><h2>Did the logo put applicants off?</h2><p class="sub">Imperial against a forecast made from eight similar universities, none of which had a new logo yet, as far as we could find.</p><div class="lab" id="m-apps"></div></section>
+    <section id="rank"><h2>Did it bring second place in the world?</h2><p class="sub">The logo came in February 2024. Second place in the QS ranking came in June.</p><div class="lab" id="m-rank"></div></section>
+    <section id="money"><h2>Can it ever earn its money back?</h2><p class="sub">Easily, or never, and nobody will be able to tell which.</p><div class="lab" id="m-money"></div></section>
+    <section id="ask"><h2>Your turn: show it first, or launch?</h2><p class="sub">The decision that mattered, with your own numbers in it.</p><div class="lab" id="m-ask"></div></section>
+  </div>
+
+  <section id="fair">
+    <h2>What speaks for the change</h2>
+    <ul class="fair">
+      <li><b>The short name is not new.</b> “Imperial” has been the official short form <a href="https://www.timeshighereducation.com/node/37377">since 2003</a>.</li>
+      <li><b>Everyone was asked.</b> All staff, students and alumni were invited to a survey. It was the picture that was missing, not the invitation.</li>
+      <li><b>It was cheap for a university.</b> £434,801 is about 0.03% of <a href="https://www.imperial.ac.uk/finance/annual-report/archive/annual-report-and-accounts-2023-24/financial-summary/income/">one year’s income</a>, £1,329 million.</li>
+      <li><b>The old logo was mocked as well,</b> and then lasted 21 years. People get used to things.</li>
+      <li><b>The union council did not ask for the old one back.</b> It voted 17 to 7 against that.</li>
+      <li><b>Applications still rose</b> in 2025, by <a href="https://en.wikipedia.org/wiki/Imperial_College_London">1.1%</a>. They rose more elsewhere.</li>
+      <li><b>The rest of the design has friends.</b> <a href="https://www.thebrandsurgeon.design/post/a-closer-look-at-the-imperial-rebrand-the-good-and-the-bad">One alumnus who writes about design</a> liked the typeface and the colours, and found only the logo itself disappointing.</li>
+      <li><b>Its accessibility was checked</b> by <a href="https://www.pentagram.com/work/imperial">a specialist firm</a>.</li>
+    </ul>
+  </section>
+
+  <section id="sumup">
+    <h2>What the numbers can and cannot say</h2>
+    <div class="scroll" style="max-height:none"><table id="sum">
+      <thead><tr><th>Question</th><th>Answer</th><th>How sure</th></tr></thead>
+      <tbody>
+        <tr><td>Did most people want a vote?</td><td>Very likely among those who follow the student newspaper: 247 of 289. The unhappy would have to be six times as keen to answer before the majority is in doubt.</td><td>Fairly. It asked about a vote, not about taste.</td></tr>
+        <tr><td>Was the petition big?</td><td>Yes. In our list, no university turned down a larger one.</td><td>Fairly. Quiet failures are missing from any such list.</td></tr>
+        <tr><td>Would showing it have helped?</td><td>Yes, if people had reacted to a picture in their email even 7% as strongly as they did to the signs.</td><td>It is a thought experiment.</td></tr>
+        <tr><td>Did the logo cost applicants?</td><td>Applications came in about 7% below the forecast in 2025. New entrance tests started in the same year.</td><td>Not at all sure. The tests may explain all of it.</td></tr>
+        <tr><td>Did it lift the ranking?</td><td>No. The surveys behind the ranking are mostly older than the logo.</td><td>Very.</td></tr>
+        <tr><td>Did it pay for itself?</td><td>Nobody can know. The effect needed is hundreds of times smaller than what anyone could measure.</td><td>Very.</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="opinion" id="opinion">
+    <h2>Our opinion, marked as one</h2>
+    <p><b>The new logo is ugly, and the way it arrived was foolish.</b> Ugly is a matter of taste, and no model above proves it. Foolish is not. A university that teaches its students to test before they conclude announced a design, let most of its 31,812 people find out from the signs, and took its own post down a day after they had said what they thought.</p>
+    <p>The remedy would have cost nothing: one picture, in an email that was sent anyway. If people had liked it, there would have been a crowd to say so. If not, there were 148 days left to listen.</p>
+    <p>So this site keeps the old logo. One day the new one will be replaced too, and somebody will start a petition to save it.</p>
+  </section>
+
+  <section id="list">
+    <h2>69 disputed names and logos</h2>
+    <p class="sub">Collected from news, petitions and university pages, 2000 to 2026, looking on purpose for campaigns that failed. The 44 with a known number and a known end are in the model. Help us find more: <a href="https://github.com/sthsci/cooked-whatif/issues">tell us</a>.</p>
+    <div class="scroll"><table id="cases"></table></div>
+    <p class="hint">Download: <a href="data/rebrand/rebrands.csv" download>the cases</a> · <a href="data/rebrand/applications.csv" download>applications</a> · <a href="data/rebrand/petition.csv" download>the petition by date</a> · <a href="data/rebrand/ranks.csv" download>rankings</a></p>
+  </section>
+
+  <section id="method">
+    <h2>How it was made</h2>
+    <div class="method">
+      <div><p><b>Poll.</b> Every possible share of people who want a vote starts equally likely. Bayes’ rule then weighs each by how well it explains 247 yes among 289 answers, when those who want a vote are <i>k</i> times as likely to answer.</p>
+      <p><b>Petitions.</b> Bayesian logistic regression on the logarithm of the signatures, with wide priors. Every new visit to the page works out the whole answer again; <a href="scripts/rebrand.py">a separate program</a> with random draws gives the same numbers.</p>
+      <p><b>Email.</b> The petition’s recorded counts, joined by straight lines, played again from another day and scaled down.</p></div>
+      <div><p><b>Applications.</b> UCAS main-scheme applications 2014–2025, or Imperial’s own count. One person can make up to five. Imperial’s yearly growth is regressed on the average growth of eight others up to 2024, then forecast for 2025 with a 90% range. Each of the eight gets the same test as a control. We found no new logo at any of them before those applications were in; <a href="https://warwick.ac.uk/news/pressreleases/re-imagining_a_brand/">Warwick</a> followed in June 2025 and <a href="https://cheesegratermagazine.org/article/2025-11-27-ucl-unveils-rebrand-ahead-of-200th-anniversary/">UCL</a> in November 2025.</p>
+      <p><b>Money and decision.</b> Plain arithmetic, with the assumptions on the sliders. Where a number is ours and not a fact, the text beside it says so.</p>
+      <p><b>Limits.</b> We know the counts of the petition on eight days only. The list of cases is what we could find, mostly in English, and success makes more news than failure. We could not open some of the university’s own documents and read them through search results or newspapers. Found a mistake? <a href="https://github.com/sthsci/cooked-whatif/issues">Please say so</a>.</p></div>
+    </div>
+  </section>
+  <footer>
+    <b>Sources.</b> <a href="https://felixonline.co.uk">Felix</a>, the student newspaper; <a href="https://www.change.org/p/stop-the-new-imperial-logo">the petition</a>; <a href="https://eactivities.union.ic.ac.uk/upfiles/committeemeetingpaper/7377">union council minutes</a>; <a href="https://www.pentagram.com/work/imperial">the designers</a>; <a href="https://en.wikipedia.org/wiki/Imperial_College_London">UCAS figures as listed on Wikipedia</a>; <a href="https://www.uniadmissions.co.uk/application-guides/imperial-acceptance-rates/">Imperial’s own counts</a>; <a href="https://support.qs.com/hc/en-gb/articles/4405952675346-Academic-Reputation-Indicator">QS on its surveys</a>. Old logo: <a href="https://commons.wikimedia.org/wiki/File:Imperial_logo.svg">Wikimedia Commons</a>, public domain as plain lettering, still a trademark. No student, designer or member of staff is named here. <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Not affiliated with Imperial College London, Pentagram, Felix or UCAS.
+  </footer>
+</div>
+<script src="../students/models/lab.js?v=14be9217"></script>
+<script src="new-logo-data.js?v=99475488"></script>
+<script src="new-logo.js?v=d86013a9"></script>
+</body>
+</html>

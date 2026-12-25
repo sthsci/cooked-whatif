@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.1", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.2", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -51,6 +51,7 @@
     ["careers", "careers/", "Careers"],
     ["imperial", "imperial/", "Imperial"],
     ["imperial-explore", "imperial/explore.html", "Imperial explorer"],
+    ["new-logo", "imperial/new-logo.html", "Imperial's new logo", "Seven what-ifs about a rebrand"],
     ["oxford", "oxford/", "Oxford"],
     ["cambridge", "cambridge/", "Cambridge"],
     ["london", "london/", "University of London"],
@@ -69,7 +70,7 @@
     { key: "rankings", label: "Rankings", items: ["atlas", "world", "number-one", "research"] },
     { key: "regions", label: "Regions", two: true, items: [
       ["One region", "universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"],
-      ["UK programmes, course by course", "imperial", "imperial-explore", "oxford", "cambridge",
+      ["UK programmes, course by course", "imperial", "imperial-explore", "new-logo", "oxford", "cambridge",
         { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }]] },
     { key: "by-subject", label: "Subjects", two: true, items: [
       ["students", "Students", "cs", "eee"],
@@ -104,6 +105,7 @@
     "t-cells": ["rated measured", "96 places", "students/t-cells", "claude openalex ror pubmed umap"],
     "b-cells": ["rated measured", "95 places", "students/b-cells", "claude openalex ror pubmed umap"],
     "nk-cells": ["rated measured", "92 places", "students/nk-cells", "claude openalex ror pubmed umap"],
+    "new-logo": ["measured modelled", "69 disputed rebrands", "imperial", "felix petition ucas"],
     retractions: ["measured modelled", "3,046 universities, 54,372 retracted papers", "retractions", "openalex retractionwatch ror leiden"],
     careers: ["pilot modelled", "833 researchers", "careers", "openalex orcid ror"],
     imperial: ["measured modelled", "265 programmes", "imperial", "ai onet ashe"],
