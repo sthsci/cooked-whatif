@@ -78,7 +78,7 @@
 
   <section id="check">
     <h2>Does Claude's opinion follow the papers?</h2>
-    <p class="sub">For the aspects we can count, two questions. Does Claude rate a place higher when it publishes more on the subject? And does Claude know what a place specialises in, once its overall reputation is set aside? For the first, a place below the last one listed counts as half that number; the second leaves such places out.</p>
+    <p class="sub" id="cksub">For the aspects we can count, two questions. Does Claude rate a place higher when it publishes more on the subject? And does Claude know what a place specialises in, once its overall reputation is set aside? For the first, a place below the last one listed counts as half that number; the second leaves such places out.</p>
     <div class="two">
       <div class="panel"><div class="key" id="ckey"></div><div id="cbars"></div></div>
       <div class="panel" id="csay"></div>
@@ -96,12 +96,12 @@
   <section id="how">
     <h2>How this was made</h2>
     <div class="method">
-      <p><b>Which places.</b> Universities, hospitals and institutes with the most highly cited papers in the field, 2016–2025: at most {{us}} in the United States and {{other}} in any other country, {{first}} in all (each has {{cut}} or more). We added {{added}} by hand, because a discovery was made there or they lead a niche; each profile says why. Companies, funders and umbrella bodies such as the CNRS are left out. A hospital is rated together with its university unless it is well known by its own name. The counts follow OpenAlex, which files many university hospitals on their own, so papers that name only the hospital can be missing.</p>
-      <p><b>The papers.</b> {{npapers}} {{papers}}; {{ntop}} of them are among the most cited tenth for their year and subject (<a href="https://openalex.org">OpenAlex</a>). A paper counts for every place among its authors.{{extra}}{{loose}} We asked OpenAlex for the 200 institutions with the most papers on each question, so smaller counts show as “under” the last one listed. Counted in December 2026.</p>
+      <p><b>Which places.</b> {{rule}} A hospital is rated together with its university unless it is well known by its own name. The counts follow OpenAlex, which files many university hospitals on their own, so papers that name only the hospital can be missing.</p>
+      <p><b>The papers.</b> {{npapers}} {{papers}}; {{ntop}} of them are among the most cited tenth for their year and subject (<a href="https://openalex.org">OpenAlex</a>). A paper counts for every place among its authors.{{extra}}{{loose}} {{counted}}</p>
       <p><b>The discoveries.</b> Our choice, and one of many possible. The places are the authors' addresses in OpenAlex; where it has none, we looked them up.{{checked}}</p>
       <p><b>The ratings.</b> Four separate runs of Claude Opus 5.6 rated all {{n}} places, each in a different shuffled order, told not to search the web or look at each other's answers. The brief asked for impressions of everyone at a place who works on {{about}}, from PhD students to group leaders, as one group. <a href="https://github.com/sthsci/cooked-whatif/blob/main/students/{{key}}/data/rater_prompt.md">Read the brief</a>.</p>
       <p><b>Agreement is not accuracy.</b> <span data-s="within5" data-f="pct"></span> of single scores fall within five points of the average of the four runs. That shows Claude is consistent. Four runs of one model share the same blind spots.</p>
-      <p><b>What to be careful with.</b> Claude knows famous places in rich, English-speaking countries best. With the same number of highly cited papers, it rates places in East Asia about 9 to 19 points lower than places in the United States, depending on the field. People move, and a reputation can outlive the group that earned it. Papers are a poor measure of clinical work, teaching and tools. At some places the field is one or two small groups: read their scores as the reputation of a name, not as a judgement of the people there.</p>
+      <p><b>What to be careful with.</b> Claude knows famous places in rich, English-speaking countries best. {{care}} People move, and a reputation can outlive the group that earned it. Papers are a poor measure of clinical work, teaching and tools. At some places the field is one or two small groups: read their scores as the reputation of a name, not as a judgement of the people there.</p>
       <p><b>The map.</b> We subtract each place's average, so what is left is what it is known for. UMAP then puts places with similar profiles close together; distances between far-apart clusters mean little. The four shapes are k-means groups, named after the one or two aspects on which a group clearly stands out, if there are any. A group with no shared speciality can still hold specialists. In repeated refits a place stays in its group <span data-s="keep" data-f="pct"></span> of the time.</p>
     </div>
   </section>

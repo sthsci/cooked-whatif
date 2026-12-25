@@ -112,6 +112,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 .subs a:hover { color: var(--ink); }
 .subs a[aria-current] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .cards.big { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.grp { margin: 22px 0 10px; font-size: 15px; font-weight: 650; color: var(--ink-2); }
 .cards.big .panel { padding: 18px 20px; text-decoration: none; display: block; }
 .cards.big a.panel:hover { border-color: var(--ink-3); }
 .cards.big h3 { font-size: 19px; margin-bottom: 8px; }

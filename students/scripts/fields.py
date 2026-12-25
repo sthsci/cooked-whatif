@@ -304,6 +304,15 @@ FIELDS = {
 
 
 # short names, where the full one would read oddly on a button
+# how the menu and the overview group them; then a short name and a very short one for the table's headings
+GROUPS = [
+    ("Life sciences", ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine"]),
+    ("Physics & materials", ["theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries"]),
+    ("Maths & computing", ["mathematical-biology", "scientific-ml", "ai-research"])]
+SHORT = {"mathematical-biology": ("Maths biology", "Maths"), "theoretical-physics": ("Theory", "Theory"), "cell-immunology": ("Cell immunology", "Imm."), "t-cells": ("T cells", "T"), "b-cells": ("B cells", "B"), "nk-cells": ("NK cells", "NK"),
+         "particle-physics": ("Particles", "Part."), "polymers": ("Polymers", "Poly."), "optoelectronics": ("Light & devices", "Light"), "nanocatalysis": ("Nanocatalysis", "Cat."), "batteries": ("Batteries", "Batt."), "nanomedicine": ("Nanomedicine", "Med."),
+         "cell-cycle": ("Cell cycle", "Cycle"), "developmental-biology": ("Development", "Dev."), "cancer-plasticity": ("Cancer plasticity", "Cancer"), "scientific-ml": ("ML for science", "SciML"), "ai-research": ("AI research", "AI")}
+assert sorted(k for _, g in GROUPS for k in g) == sorted(FIELDS) == sorted(SHORT)
 NAMES = {**{k: d["name"] for k, d in FIELDS.items()}, "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "cs": "Computer science students", "eee": "Electrical engineering students"}
 
 

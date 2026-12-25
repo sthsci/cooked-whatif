@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.4", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.5", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -48,12 +48,18 @@
     ["materials", "students/materials/", "Materials science"],
     ["pure-maths", "students/pure-maths/", "Pure mathematics"],
     ["applied-maths", "students/applied-maths/", "Applied mathematics"],
-    ["mathematical-biology", "students/mathematical-biology/", "Mathematical biology"],
-    ["theoretical-physics", "students/theoretical-physics/", "Theoretical physics"],
     ["cell-immunology", "students/cell-immunology/", "Cell immunology"],
     ["t-cells", "students/t-cells/", "T cell biology"],
     ["b-cells", "students/b-cells/", "B cell biology"],
     ["nk-cells", "students/nk-cells/", "NK cell biology"],
+    ["theoretical-physics", "students/theoretical-physics/", "Theoretical physics"],
+    ["particle-physics", "students/particle-physics/", "Particle physics"],
+    ["polymers", "students/polymers/", "Polymer science"],
+    ["optoelectronics", "students/optoelectronics/", "Optoelectronic nanomaterials"],
+    ["nanocatalysis", "students/nanocatalysis/", "Nanocatalysis"],
+    ["batteries", "students/batteries/", "Batteries"],
+    ["mathematical-biology", "students/mathematical-biology/", "Mathematical biology"],
+    ["scientific-ml", "students/scientific-ml/", "Machine learning for science"],
     ["retractions", "retractions/", "Retractions"],
     ["careers", "careers/", "Careers"],
     ["imperial", "imperial/", "Imperial"],
@@ -73,6 +79,8 @@
     ["central", "Royal Central School of Speech and Drama"]];
   // The bar, in order: a page key, or a menu of page keys. In a menu, a string that is not a page is a small heading, an
   // object opens into its own list, and [address, name, line] is any other link.
+  // research fields, in the groups of the menu (written by scripts/register_fields.py)
+  const FIELDS = [["Life sciences", "cell-immunology", "t-cells", "b-cells", "nk-cells"], ["Physics & materials", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries"], ["Maths & computing", "mathematical-biology", "scientific-ml"]];
   const STUDENTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"];
   const BAR = [
     { key: "rankings", label: "Rankings", items: ["atlas", "world", "number-one", "research"] },
@@ -80,9 +88,7 @@
       ["One region", "universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"],
       ["UK programmes, course by course", "imperial", "imperial-explore", "new-logo", "oxford", "cambridge",
         { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }]] },
-    { key: "by-subject", label: "Subjects", two: true, items: [
-      ["students", "Students", ...STUDENTS],
-      ["Research fields", "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"]] },
+    { key: "by-subject", label: "Subjects", two: true, three: true, items: [["students", "Students", ...STUDENTS], [...FIELDS[0]], FIELDS.slice(1).flat()] },
     "retractions", "careers",
     { key: "about", label: "Methods", right: true, items: ["methods", ["methods/#sources", "Sources and DOIs", "Every dataset and method, with its reference"],
       ["methods/#cite", "How to cite"], ["methods/#corrections", "Corrections"], "visitors", [REPO, "Code and data", "Everything on GitHub"]] },
@@ -104,7 +110,7 @@
     "east-asia": ["measured modelled", "689 universities", "east-asia", `ai onet eastasia leiden openalex ror wikidata ${MAPS}`],
     "south-asia": ["measured modelled", "564 universities, 13 countries", "south-asia", `ai onet mysg leiden wikidata ${MAPS}`],
     "middle-east": ["measured modelled", "317 universities", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
-    students: ["rated measured", "Nine student subjects, six research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
+    students: ["rated measured", "Nine student subjects, twelve research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
     cs: ["rated measured", "285 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
     eee: ["rated measured", "285 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
     "biology": ["rated measured", "345 universities, 83 companies", "students/biology", "claude openalex ror wikidata orcid umap leiden"],
@@ -114,12 +120,18 @@
     "materials": ["rated measured", "345 universities, 108 companies", "students/materials", "claude openalex ror wikidata orcid umap leiden"],
     "pure-maths": ["rated measured", "345 universities, 64 companies", "students/pure-maths", "claude openalex ror wikidata orcid umap leiden"],
     "applied-maths": ["rated measured", "345 universities, 72 companies", "students/applied-maths", "claude openalex ror wikidata orcid umap leiden"],
-    "mathematical-biology": ["rated measured", "93 places", "students/mathematical-biology", "claude openalex ror umap"],
-    "theoretical-physics": ["rated measured", "96 places", "students/theoretical-physics", "claude openalex inspire ror umap"],
     "cell-immunology": ["rated measured", "95 places", "students/cell-immunology", "claude openalex ror pubmed umap"],
     "t-cells": ["rated measured", "96 places", "students/t-cells", "claude openalex ror pubmed umap"],
     "b-cells": ["rated measured", "95 places", "students/b-cells", "claude openalex ror pubmed umap"],
     "nk-cells": ["rated measured", "92 places", "students/nk-cells", "claude openalex ror pubmed umap"],
+    "theoretical-physics": ["rated measured", "96 places", "students/theoretical-physics", "claude openalex inspire ror umap"],
+    "particle-physics": ["rated measured", "100 places", "students/particle-physics", "claude openalex inspire ror umap"],
+    "polymers": ["rated measured", "99 places", "students/polymers", "claude openalex ror pubmed umap"],
+    "optoelectronics": ["rated measured", "100 places", "students/optoelectronics", "claude openalex ror pubmed umap"],
+    "nanocatalysis": ["rated measured", "93 places", "students/nanocatalysis", "claude openalex ror pubmed umap"],
+    "batteries": ["rated measured", "95 places", "students/batteries", "claude openalex ror pubmed umap"],
+    "mathematical-biology": ["rated measured", "93 places", "students/mathematical-biology", "claude openalex ror umap"],
+    "scientific-ml": ["rated measured", "100 places", "students/scientific-ml", "claude openalex ror pubmed umap"],
     "new-logo": ["measured modelled", "69 disputed rebrands", "imperial", "felix petition ucas"],
     retractions: ["measured modelled", "3,046 universities, 54,372 retracted papers", "retractions", "openalex retractionwatch ror leiden"],
     careers: ["pilot modelled", "833 researchers", "careers", "openalex orcid ror"],
@@ -204,7 +216,7 @@
       if (typeof b === "string") return have.includes(b) ? link(b) : "";
       const id = `navmenu-${b.key}`, here = keys(b.items).includes(cur);
       const body = b.two ? b.items.map(col => `<div>${col.map(entry).join("")}</div>`).join("") : b.items.map(entry).join("");
-      return `<span class="navmenu${b.right ? " right" : ""}" data-menu="${b.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${b.label}</button><div class="menu${b.two ? " two" : ""}" id="${id}">${body}</div></span>`;
+      return `<span class="navmenu${b.right ? " right" : ""}" data-menu="${b.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${b.label}</button><div class="menu${b.two ? " two" : ""}${b.three ? " three" : ""}" id="${id}">${body}</div></span>`;
     }).join("");
     n.insertAdjacentHTML("beforeend", accessible("acc-row", "Accessible mode: shapes as well as colours"));
     n.querySelectorAll(".navmenu").forEach(wire);
@@ -409,7 +421,7 @@
   document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); else if (e.target.closest("[data-access-switch]") && window.Paint) window.Paint.toggle(); });
 
   // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
-  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", biology: "Biology students", biochemistry: "Biochemistry students", chemistry: "Chemistry students", physics: "Physics students", materials: "Materials science students", "pure-maths": "Pure mathematics students", "applied-maths": "Applied mathematics students", "mathematical-biology": "Mathematical biology", "theoretical-physics": "Theoretical physics", "cell-immunology": "Cell immunology", "t-cells": "T cell biology", "b-cells": "B cell biology", "nk-cells": "NK cell biology", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
+  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", biology: "Biology students", biochemistry: "Biochemistry students", chemistry: "Chemistry students", physics: "Physics students", materials: "Materials science students", "pure-maths": "Pure mathematics students", "applied-maths": "Applied mathematics students", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "theoretical-physics": "Theoretical physics", "particle-physics": "Particle physics", "polymers": "Polymer science", "optoelectronics": "Optoelectronic nanomaterials", "nanocatalysis": "Nanocatalysis", "batteries": "Batteries", "mathematical-biology": "Mathematical biology", "scientific-ml": "Machine learning for science", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
   function talk() {
     const n = nav(), term = n && TALK[n.dataset.current], foot = document.querySelector(".wrap > footer");
     if (!term || !foot || document.querySelector(".giscus, #comments")) return;
@@ -436,9 +448,9 @@
     f.className = "site-foot"; f.setAttribute("role", "contentinfo");
     f.innerHTML = `<div class="in"><div class="me">${MARK}<b>High-Dimensional Universities</b>An independent, open analysis. No university pays for, sees or approves its numbers.` +
       `<blockquote>“Everybody has won, and all must have prizes.”<cite>The Dodo, asked who won the race, in <i>Alice’s Adventures in Wonderland</i> (1865)</cite></blockquote></div>` +
-      `<div><h3>Rankings</h3><ul>${["atlas", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>Subjects</h3><ul>${["students", ...STUDENTS, "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Rankings</h3><ul>${["atlas", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Students</h3><ul>${["students", ...STUDENTS].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Research fields</h3><ul>${FIELDS.flatMap(g => g.slice(1)).map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
       `<div class="base"><span>Edition ${EDITION}, updated ${day(UPDATED)}</span>${DOI ? `<a href="https://doi.org/${DOI}">DOI ${DOI}</a>` : ""}<span>Code under the MIT licence; data under each source’s own</span><span>Not affiliated with any university</span></div>`;
     document.body.appendChild(f);

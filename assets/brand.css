@@ -113,6 +113,8 @@ body { overflow-wrap: break-word; }
 .site-head .navmenu.open .menu { display: block; animation: drop .16s ease-out; }
 .site-head .menu.two { min-width: 560px; }
 .site-head .navmenu.open .menu.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 10px; align-items: start; }
+.site-head .menu.three { min-width: min(760px, calc(100vw - 40px)); left: -230px; }
+.site-head .navmenu.open .menu.three { grid-template-columns: repeat(3, 1fr); }
 .site-head .navmenu.right .menu { left: auto; right: 0; }
 @keyframes drop { from { opacity: 0; transform: translateY(-6px); } }
 .site-head .menu a, .site-head .menu .subtoggle { display: flex; align-items: center; gap: 9px; width: 100%; padding: 7px 10px; border: 0; border-radius: 8px; background: none; font: 14px/1.3 var(--font); color: var(--ink-2); text-decoration: none; text-align: left; cursor: pointer; }

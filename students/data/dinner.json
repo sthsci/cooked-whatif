@@ -46,5 +46,113 @@
   "low": 44.8,
   "high": 49.4,
   "n": 285
+ },
+ "particle-physics": {
+  "mean": 50.6,
+  "low": 49.7,
+  "high": 51.5,
+  "n": 100
+ },
+ "polymers": {
+  "mean": 49.8,
+  "low": 48.4,
+  "high": 51.0,
+  "n": 99
+ },
+ "optoelectronics": {
+  "mean": 51.0,
+  "low": 49.8,
+  "high": 52.0,
+  "n": 100
+ },
+ "nanocatalysis": {
+  "mean": 51.2,
+  "low": 49.7,
+  "high": 52.3,
+  "n": 93
+ },
+ "batteries": {
+  "mean": 49.8,
+  "low": 48.9,
+  "high": 50.8,
+  "n": 95
+ },
+ "nanomedicine": {
+  "mean": 51.1,
+  "low": 50.0,
+  "high": 53.1,
+  "n": 92
+ },
+ "cell-cycle": {
+  "mean": 52.0,
+  "low": 50.2,
+  "high": 54.2,
+  "n": 99
+ },
+ "developmental-biology": {
+  "mean": 51.7,
+  "low": 49.8,
+  "high": 54.8,
+  "n": 100
+ },
+ "cancer-plasticity": {
+  "mean": 52.3,
+  "low": 50.8,
+  "high": 54.8,
+  "n": 96
+ },
+ "scientific-ml": {
+  "mean": 52.5,
+  "low": 51.9,
+  "high": 53.5,
+  "n": 100
+ },
+ "ai-research": {
+  "mean": 53.5,
+  "low": 52.0,
+  "high": 56.2,
+  "n": 99
+ },
+ "biology": {
+  "mean": 48.2,
+  "low": 47.6,
+  "high": 49.4,
+  "n": 345
+ },
+ "biochemistry": {
+  "mean": 49.3,
+  "low": 48.4,
+  "high": 50.6,
+  "n": 345
+ },
+ "chemistry": {
+  "mean": 49.3,
+  "low": 46.4,
+  "high": 52.0,
+  "n": 345
+ },
+ "physics": {
+  "mean": 48.5,
+  "low": 46.1,
+  "high": 51.0,
+  "n": 345
+ },
+ "materials": {
+  "mean": 48.0,
+  "low": 45.0,
+  "high": 50.2,
+  "n": 345
+ },
+ "pure-maths": {
+  "mean": 49.6,
+  "low": 48.6,
+  "high": 50.2,
+  "n": 345
+ },
+ "applied-maths": {
+  "mean": 49.3,
+  "low": 47.2,
+  "high": 50.5,
+  "n": 345
  }
 }

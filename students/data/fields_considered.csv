@@ -1108,3 +1108,2154 @@ nk-cells,I217937681,QIMR Berghofer Medical Research Institute,AU,13,rated
 nk-cells,I2800231306,Universitair Ziekenhuis Leuven,BE,13,rated with KU Leuven
 nk-cells,I27483092,University of Perugia,IT,,rated: added by hand
 nk-cells,I197251160,Hebrew University of Jerusalem,IL,,rated: added by hand
+particle-physics,I1330989302,United States Department of Energy,US,4439,left out: government body or funder
+particle-physics,I39565521,Office of Science,US,4141,left out: government body or funder
+particle-physics,I160013858,Istituto Nazionale di Fisica Nucleare,IT,3952,left out: government body or funder
+particle-physics,I1294671590,Centre National de la Recherche Scientifique,FR,3403,left out: government body or funder
+particle-physics,I1305996414,Helmholtz Association of German Research Centres,DE,3396,left out: government body or funder
+particle-physics,I67311998,European Organization for Nuclear Research,CH,2808,rated
+particle-physics,I19820366,Chinese Academy of Sciences,CN,2805,left out: government body or funder
+particle-physics,I4210133362,Institut National de Physique Nucléaire et de Physique des Particules,FR,2727,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I277688954,Université Paris-Saclay,FR,2534,rated
+particle-physics,I134820265,Consejo Superior de Investigaciones Científicas,ES,2258,left out: government body or funder
+particle-physics,I2801876189,Deutsches Elektronen-Synchrotron DESY,DE,2225,rated
+particle-physics,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,2011,left out: government body or funder
+particle-physics,I4210142660,"Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali di Frascati",IT,1985,rated
+particle-physics,I149899117,Max Planck Society,DE,1945,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I4210157426,"Istituto Nazionale di Fisica Nucleare, Sezione di Roma I",IT,1926,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I1313323035,Russian Academy of Sciences,RU,1880,left out: government body or funder
+particle-physics,I4210113668,Direction de la Recherche Fondamentale,FR,1878,left out: government body or funder
+particle-physics,I4210148700,"Istituto Nazionale di Fisica Nucleare, Sezione di Bologna",IT,1868,rated with University of Bologna
+particle-physics,I4210096333,Physical Sciences Division,RU,1846,left out: government body or funder
+particle-physics,I124357947,University of London,GB,1807,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I4210137180,Institute of High Energy Physics,CN,1785,rated
+particle-physics,I4210087105,UK Research and Innovation,GB,1776,left out: government body or funder
+particle-physics,I162524378,Science and Technology Facilities Council,GB,1767,left out: government body or funder
+particle-physics,I4210108560,"Istituto Nazionale di Fisica Nucleare, Sezione di Napoli",IT,1759,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I4210160382,"Istituto Nazionale di Fisica Nucleare, Sezione di Pisa",IT,1757,rated with University of Pisa
+particle-physics,I4210165232,Institut de Recherche sur les Lois Fondamentales de l'Univers,FR,1745,rated
+particle-physics,I52357470,The Ohio State University,US,1742,rated
+particle-physics,I99065089,Tsinghua University,CN,1699,rated
+particle-physics,I148283060,Lawrence Berkeley National Laboratory,US,1696,"rated with University of California, Berkeley"
+particle-physics,I204730241,Université Paris Cité,FR,1696,rated
+particle-physics,I9360294,University of Bologna,IT,1687,rated
+particle-physics,I4210151851,"Istituto Nazionale di Fisica Nucleare, Sezione di Trieste",IT,1671,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I4210125647,"Istituto Nazionale di Fisica Nucleare, Sezione di Genova",IT,1652,rated with University of Genoa
+particle-physics,I861853513,Sapienza University of Rome,IT,1648,rated
+particle-physics,I63966007,Massachusetts Institute of Technology,US,1603,rated
+particle-physics,I1286704778,Rutherford Appleton Laboratory,GB,1578,rated
+particle-physics,I63634437,Universidad Autónoma de Madrid,ES,1553,rated
+particle-physics,I135310074,University of Wisconsin–Madison,US,1531,rated
+particle-physics,I99542240,Polish Academy of Sciences,PL,1513,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I32699454,Joint Institute for Nuclear Research,RU,1510,rated
+particle-physics,I20231570,Peking University,CN,1505,rated
+particle-physics,I40347166,University of Chicago,US,1504,rated
+particle-physics,I74801974,The University of Tokyo,JP,1502,rated
+particle-physics,I200870766,Brookhaven National Laboratory,US,1474,rated
+particle-physics,I4210142672,Brookhaven Science Associates,US,1474,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I108290504,University of Pisa,IT,1468,rated
+particle-physics,I2800991832,Dutch Research Council,NL,1468,left out: government body or funder
+particle-physics,I4405262988,NWO-I,NL,1462,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I223822909,Heidelberg University,DE,1461,rated
+particle-physics,I21250087,Charles University,CZ,1452,rated
+particle-physics,I40120149,University of Oxford,GB,1452,rated
+particle-physics,I4210093566,National Institute for Subatomic Physics,NL,1445,rated
+particle-physics,I4210165038,University of Chinese Academy of Sciences,CN,1441,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I200777214,National and Kapodistrian University of Athens,GR,1426,rated
+particle-physics,I16097986,Universitat de València,ES,1418,rated
+particle-physics,I4210106918,"Institute of Nuclear Physics, Polish Academy of Sciences",PL,1405,rated
+particle-physics,I95457486,"University of California, Berkeley",US,1402,rated
+particle-physics,I4210109533,"Istituto Nazionale di Fisica Nucleare, Sezione di Pavia",IT,1399,rated with University of Pavia
+particle-physics,I2800204708,LIP - Laboratory of Instrumentation and Experimental Particle Physics,PT,1394,rated
+particle-physics,I4210099850,"Istituto Nazionale di Fisica Nucleare, Sezione di Torino",IT,1389,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I4210105455,"Istituto Nazionale di Fisica Nucleare, Sezione di Padova",IT,1389,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I197323543,Johannes Gutenberg University Mainz,DE,1385,rated
+particle-physics,I3129407955,Institute for High Energy Physics,RU,1380,rated
+particle-physics,I66946132,"University of Maryland, College Park",US,1363,rated
+particle-physics,I111088046,Boston University,US,1355,rated
+particle-physics,I39804081,Sorbonne Université,FR,1352,rated
+particle-physics,I83816512,University of Genoa,IT,1352,rated
+particle-physics,I71267560,University of Naples Federico II,IT,1344,rated
+particle-physics,I25217355,University of Pavia,IT,1340,rated
+particle-physics,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,1335,left out: government body or funder
+particle-physics,I126520041,University of Science and Technology of China,CN,1318,rated
+particle-physics,I887846188,National Research Nuclear University MEPhI,RU,1318,rated
+particle-physics,I4210130434,Petersburg Nuclear Physics Institute,RU,1316,rated with Kurchatov Institute
+particle-physics,I1314696892,Fermi National Accelerator Laboratory,US,1315,rated
+particle-physics,I4210114836,Fermi Research Alliance,US,1315,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I146655781,University of Liverpool,GB,1294,rated
+particle-physics,I126307644,University of Iowa,US,1293,rated
+particle-physics,I686019,AGH University of Krakow,PL,1292,rated
+particle-physics,I4210116088,Institute for Theoretical and Experimental Physics,RU,1290,rated with Kurchatov Institute
+particle-physics,I19880235,Lomonosov Moscow State University,RU,1288,rated
+particle-physics,I202697423,University of Zurich,CH,1284,rated
+particle-physics,I138689650,University of Padua,IT,1278,rated
+particle-physics,I132091411,A. Alikhanyan National Laboratory,AM,1277,rated
+particle-physics,I97018004,Stanford University,US,1275,rated
+particle-physics,I198811213,National Nuclear Security Administration,US,1271,left out: government body or funder
+particle-physics,I135140700,University of Bonn,DE,1266,rated
+particle-physics,I2800235667,Kurchatov Institute,RU,1264,rated
+particle-physics,I887968799,RWTH Aachen University,DE,1263,rated
+particle-physics,I70900168,Université Savoie Mont Blanc,FR,1262,rated
+particle-physics,I4068193,University of Belgrade,RS,1247,rated
+particle-physics,I4210097150,National Centre for Nuclear Research,PL,1247,rated
+particle-physics,I4210101901,Instituto de Física Corpuscular,ES,1247,rated with Universitat de València
+particle-physics,I899635006,Université Grenoble Alpes,FR,1215,rated
+particle-physics,I4210112283,"Istituto Nazionale di Fisica Nucleare, Sezione di Bari",IT,1213,rated with University of Bari Aldo Moro
+particle-physics,I4405392,Boğaziçi University,TR,1213,rated
+particle-physics,I32971472,Yale University,US,1202,rated
+particle-physics,I102335020,Karlsruhe Institute of Technology,DE,1201,rated
+particle-physics,I55143463,University of Turin,IT,1197,rated
+particle-physics,I59553526,Stony Brook University,US,1168,rated
+particle-physics,I4210089019,Max Planck Institute for Physics,DE,1166,rated
+particle-physics,I4210148025,Institut National des Sciences de l'Univers,FR,1164,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I159176309,Universität Hamburg,DE,1162,rated
+particle-physics,I2801935854,SLAC National Accelerator Laboratory,US,1155,rated
+particle-physics,I28407311,University of Manchester,GB,1139,rated
+particle-physics,I241749,University of Cambridge,GB,1124,rated
+particle-physics,I4210092312,Horia Hulubei National Institute for R and D in Physics and Nuclear Engineering,RO,1122,rated
+particle-physics,I98677209,University of Edinburgh,GB,1121,rated
+particle-physics,I4210127387,Siberian Branch of the Russian Academy of Sciences,RU,1116,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I198244214,Université Clermont Auvergne,FR,1112,rated
+particle-physics,I21491767,Aix-Marseille Université,FR,1108,rated
+particle-physics,I4843557,Budker Institute of Nuclear Physics,RU,1107,rated
+particle-physics,I79619799,University of Birmingham,GB,1103,rated
+particle-physics,I87216513,Michigan State University,US,1102,rated
+particle-physics,I4210113126,"Istituto Nazionale di Fisica Nucleare, Roma Tor Vergata",IT,1085,rated with University of Rome Tor Vergata
+particle-physics,I174458059,National Technical University of Athens,GR,1082,rated
+particle-physics,I118517470,P.N. Lebedev Physical Institute of the Russian Academy of Sciences,RU,1078,rated
+particle-physics,I2800498218,Astro Space Center,RU,1078,rated with P.N. Lebedev Physical Institute of the Russian Academy of Sciences
+particle-physics,I124055696,University of Copenhagen,DK,1076,rated
+particle-physics,I4210136779,"Istituto Nazionale di Fisica Nucleare, Sezione di Milano",IT,1076,rated with University of Milan
+particle-physics,I102808428,Tbilisi State University,GE,1072,rated
+particle-physics,I4210105151,Laboratoire de Physique Nucléaire et de Hautes Énergies,FR,1072,rated with Sorbonne Université
+particle-physics,I202391551,Czech Academy of Sciences,CZ,1071,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I1319490839,"Ministry of Education, Culture, Sports, Science and Technology",JP,1070,left out: government body or funder
+particle-physics,I17974374,Universidade de São Paulo,BR,1069,rated
+particle-physics,I1282105669,Argonne National Laboratory,US,1063,rated
+particle-physics,I4405279538,"Skobeltsyn Institute of Nuclear Physics, Lomonosov Moscow State University",RU,1061,rated with Lomonosov Moscow State University
+particle-physics,I4210102222,Laboratoire de Physique de Clermont Auvergne,FR,1057,rated with Université Clermont Auvergne
+particle-physics,I136199984,Harvard University,US,1047,rated
+particle-physics,I27837315,University of Michigan,US,1044,rated
+particle-physics,I2799351866,Government of India,IN,1038,left out: government body or funder
+particle-physics,I149851306,National Academy of Sciences of Ukraine,UA,1037,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I183067930,Shanghai Jiao Tong University,CN,1035,rated
+particle-physics,I94722563,University of Jyväskylä,FI,1033,rated
+particle-physics,I3149292468,Department of Atomic Energy,IN,1032,left out: government body or funder
+particle-physics,I47508984,Imperial College London,GB,1031,rated
+particle-physics,I200332995,TU Dortmund University,DE,1028,rated
+particle-physics,I4210140564,"Istituto Nazionale di Fisica Nucleare, Sezione di Milano Bicocca",IT,1025,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I138728355,High Energy Accelerator Research Organization,JP,1024,rated
+particle-physics,I4210093936,Centre de physique des particules de Marseille,FR,1022,rated with Aix-Marseille Université
+particle-physics,I4210102177,Institute for Nuclear Research,RU,1020,rated
+particle-physics,I4387152226,Hungarian Research Network,HU,1020,"left out: network, umbrella body, wrong or doubled record"
+particle-physics,I44504214,Czech Technical University in Prague,CZ,1016,rated
+particle-physics,I7882870,University of Glasgow,GB,1015,rated
+particle-physics,I106785703,Institut polytechnique de Grenoble,FR,1010,rated with Université Grenoble Alpes
+particle-physics,I592451,Indiana University,US,1006,rated
+particle-physics,I2800738734,"Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali del Gran Sasso",IT,,rated: added by hand
+particle-physics,I4210155342,Snolab,CA,,rated: added by hand
+particle-physics,I1304378839,TRIUMF,CA,,rated: added by hand
+particle-physics,I2802229908,Paul Scherrer Institute,CH,,rated: added by hand
+particle-physics,I20089843,Princeton University,US,,rated: added by hand
+particle-physics,I122411786,California Institute of Technology,US,,rated: added by hand
+particle-physics,I78577930,Columbia University,US,980,rated: added by hand
+particle-physics,I11947397,Tata Institute of Fundamental Research,IN,,rated: added by hand
+particle-physics,I29801172,Thomas Jefferson National Accelerator Facility,US,,rated: added by hand
+particle-physics,I35440088,ETH Zurich,CH,,rated: added by hand
+polymers,I19820366,Chinese Academy of Sciences,CN,1244,left out: government body or funder
+polymers,I1294671590,Centre National de la Recherche Scientifique,FR,799,left out: government body or funder
+polymers,I24185976,Sichuan University,CN,636,rated
+polymers,I4210128300,Institut de Chimie,FR,615,"left out: network, umbrella body, wrong or doubled record"
+polymers,I90610280,South China University of Technology,CN,495,rated
+polymers,I4210165038,University of Chinese Academy of Sciences,CN,485,"left out: network, umbrella body, wrong or doubled record"
+polymers,I4405255216,State Key Laboratory of Polymer Materials Engineering,CN,401,rated with Sichuan University
+polymers,I76130692,Zhejiang University,CN,386,rated
+polymers,I126520041,University of Science and Technology of China,CN,334,rated
+polymers,I183067930,Shanghai Jiao Tong University,CN,311,rated
+polymers,I75390827,Beijing University of Chemical Technology,CN,305,rated
+polymers,I1330989302,United States Department of Energy,US,272,left out: government body or funder
+polymers,I99065089,Tsinghua University,CN,246,rated
+polymers,I4210092888,Changchun Institute of Applied Chemistry,CN,237,rated
+polymers,I4210155088,Institute of Chemistry,CN,221,rated
+polymers,I24943067,Fudan University,CN,219,rated
+polymers,I181326427,Donghua University,CN,216,rated
+polymers,I39565521,Office of Science,US,211,left out: government body or funder
+polymers,I162868743,Tianjin University,CN,208,rated
+polymers,I194450716,Jilin University,CN,204,rated
+polymers,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,196,left out: government body or funder
+polymers,I169108374,University of the Basque Country,ES,190,rated
+polymers,I31746571,UNSW Sydney,AU,189,rated
+polymers,I87445476,Xi'an Jiaotong University,CN,189,rated
+polymers,I4210165339,Ningbo Institute of Industrial Technology,CN,177,rated
+polymers,I63966007,Massachusetts Institute of Technology,US,177,rated
+polymers,I111979921,Northwestern University,US,173,rated
+polymers,I1305996414,Helmholtz Association of German Research Centres,DE,172,left out: government body or funder
+polymers,I17145004,Northwestern Polytechnical University,CN,172,rated
+polymers,I157773358,Sun Yat-sen University,CN,169,rated
+polymers,I167027274,Nanjing Forestry University,CN,166,rated
+polymers,I97018004,Stanford University,US,164,rated
+polymers,I143593769,East China University of Science and Technology,CN,161,rated
+polymers,I2801339556,Government of the Republic of Korea,KR,160,left out: government body or funder
+polymers,I32597200,Ghent University,BE,160,rated
+polymers,I136199984,Harvard University,US,159,rated
+polymers,I315704651,Leibniz Association,DE,154,left out: government body or funder
+polymers,I185261750,University of Toronto,CA,151,rated
+polymers,I68947357,Université de Strasbourg,FR,149,rated
+polymers,I3923682,Soochow University,CN,148,rated
+polymers,I165932596,National University of Singapore,SG,147,rated
+polymers,I20231570,Peking University,CN,145,over the limit for its country
+polymers,I4210116048,Beijing National Laboratory for Molecular Sciences,CN,145,rated with Institute of Chemistry
+polymers,I4210127390,State Council of the People's Republic of China,CN,145,left out: government body or funder
+polymers,I4387152098,Ministry of Science and ICT,KR,142,left out: government body or funder
+polymers,I74973139,Carnegie Mellon University,US,142,rated
+polymers,I4210098496,Polymat,ES,139,rated
+polymers,I881766915,Nanjing University,CN,139,over the limit for its country
+polymers,I35440088,ETH Zurich,CH,138,rated
+polymers,I38877650,Zhengzhou University,CN,136,over the limit for its country
+polymers,I71920554,King Abdullah University of Science and Technology,SA,136,rated
+polymers,I154570441,"University of California, Santa Barbara",US,135,rated
+polymers,I21491767,Aix-Marseille Université,FR,135,rated
+polymers,I2800745255,Université de Haute-Alsace,FR,135,rated
+polymers,I111599522,Jiangnan University,CN,134,over the limit for its country
+polymers,I4391768123,State Key Laboratory of Supramolecular Structure and Materials,CN,132,over the limit for its country
+polymers,I4391768076,State Key Laboratory for Modification of Chemical Fibers and Polymer Materials,CN,131,over the limit for its country
+polymers,I172675005,Nanyang Technological University,SG,130,rated
+polymers,I204983213,Harbin Institute of Technology,CN,129,over the limit for its country
+polymers,I4391768155,State Key Laboratory of Organic-Inorganic Composite Materials,CN,128,over the limit for its country
+polymers,I205783295,Cornell University,US,125,rated
+polymers,I4210100912,Institut de Sciences des Matériaux de Mulhouse,FR,125,rated with Université de Haute-Alsace
+polymers,I116953780,Tongji University,CN,124,over the limit for its country
+polymers,I27357992,Dalian University of Technology,CN,123,over the limit for its country
+polymers,I4210156066,State Key Laboratory of Chemical Engineering,CN,123,over the limit for its country
+polymers,I188538660,University of Colorado Boulder,US,122,rated
+polymers,I130701444,Georgia Institute of Technology,US,121,rated
+polymers,I115228651,"Agency for Science, Technology and Research",SG,120,left out: government body or funder
+polymers,I154099455,Shandong University,CN,120,over the limit for its country
+polymers,I47508984,Imperial College London,GB,120,rated
+polymers,I39555362,University of Warwick,GB,119,rated
+polymers,I4210152478,State Key Laboratory of Polymer Physics and Chemistry,CN,118,over the limit for its country
+polymers,I149899117,Max Planck Society,DE,117,"left out: network, umbrella body, wrong or doubled record"
+polymers,I180726961,Shenzhen University,CN,117,over the limit for its country
+polymers,I4210134523,State Forestry and Grassland Administration,CN,117,over the limit for its country
+polymers,I139264467,Seoul National University,KR,116,rated
+polymers,I4210128615,Chinese Academy of Forestry,CN,116,over the limit for its country
+polymers,I143413998,Qingdao University of Science and Technology,CN,115,over the limit for its country
+polymers,I4210091534,Institut de Chimie Radicalaire,FR,115,rated with Aix-Marseille Université
+polymers,I4210095849,CNRS Ingénierie,FR,115,left out: government body or funder
+polymers,I4210155236,National Research Council,IT,113,"left out: network, umbrella body, wrong or doubled record"
+polymers,I56590836,Monash University,AU,113,rated
+polymers,I40120149,University of Oxford,GB,112,rated
+polymers,I190752583,ParisTech,FR,111,"left out: network, umbrella body, wrong or doubled record"
+polymers,I4210111829,Institute of Chemical Industry of Forest Products,CN,111,over the limit for its country
+polymers,I130238516,University of Minnesota,US,108,rated
+polymers,I91275662,Science and Engineering Research Council,SG,108,left out: government body or funder
+polymers,I23946033,University of Tehran,IR,106,rated
+polymers,I157725225,University of Illinois Urbana-Champaign,US,105,rated
+polymers,I75027704,University of Tennessee at Knoxville,US,105,rated
+polymers,I110594554,Ikerbasque,ES,104,left out: government body or funder
+polymers,I83019370,Eindhoven University of Technology,NL,103,rated
+polymers,I3045169105,Southern University of Science and Technology,CN,101,over the limit for its country
+polymers,I134820265,Consejo Superior de Investigaciones Científicas,ES,100,left out: government body or funder
+polymers,I110525433,Islamic Azad University,IR,99,rated
+polymers,I1327237609,Ministry of Education of the People's Republic of China,CN,97,over the limit for its country
+polymers,I102134673,Linköping University,SE,95,rated
+polymers,I277688954,Université Paris-Saclay,FR,95,rated
+polymers,I4210123095,Institute of Materials Research and Engineering,SG,94,rated
+polymers,I2746051580,Université Paris Sciences et Lettres,FR,93,rated with École Normale Supérieure - PSL
+polymers,I33213144,University of Florida,US,93,rated
+polymers,I79576946,University of Pennsylvania,US,93,rated
+polymers,I4210144908,National Research Council of Science and Technology,KR,92,left out: government body or funder
+polymers,I102335020,Karlsruhe Institute of Technology,DE,91,rated
+polymers,I2799351866,Government of India,IN,91,left out: government body or funder
+polymers,I124357947,University of London,GB,89,"left out: network, umbrella body, wrong or doubled record"
+polymers,I161318765,"University of California, Los Angeles",US,89,rated
+polymers,I74801974,The University of Tokyo,JP,88,rated
+polymers,I19894307,Université de Montpellier,FR,86,rated
+polymers,I203339264,Université de Lyon,FR,86,"left out: network, umbrella body, wrong or doubled record"
+polymers,I241749,University of Cambridge,GB,86,rated
+polymers,I110152177,University of Akron,US,85,rated
+polymers,I134687103,Nanjing Tech University,CN,85,over the limit for its country
+polymers,I205237279,Nankai University,CN,84,over the limit for its country
+polymers,I4391767660,State Key Laboratory of Fine Chemicals,CN,84,over the limit for its country
+polymers,I48912391,Istanbul Technical University,TR,84,rated
+polymers,I92446798,Colorado State University,US,84,rated
+polymers,I139024713,Guangdong University of Technology,CN,83,over the limit for its country
+polymers,I4400009020,Institute of Science Tokyo,JP,83,rated
+polymers,I177725633,Chinese University of Hong Kong,HK,80,rated
+polymers,I4210111834,Leibniz Institute of Polymer Research,DE,79,rated
+polymers,I4210155898,National Interuniversity Consortium of Materials Science and Technology,IT,79,"left out: network, umbrella body, wrong or doubled record"
+polymers,I47720641,Huazhong University of Science and Technology,CN,79,over the limit for its country
+polymers,I157485424,Korea Advanced Institute of Science and Technology,KR,78,rated
+polymers,I165143802,The University of Queensland,AU,78,rated
+polymers,I205349734,Hokkaido University,JP,78,rated
+polymers,I158248296,Amirkabir University of Technology,IR,77,rated
+polymers,I36399199,Nanjing University of Science and Technology,CN,76,over the limit for its country
+polymers,I86987016,KTH Royal Institute of Technology,SE,76,rated
+polymers,I201448701,University of Washington,US,75,rated
+polymers,I28407311,University of Manchester,GB,75,rated
+polymers,I37461747,Wuhan University,CN,75,over the limit for its country
+polymers,I4210145678,Institute for Color Science and Technology,IR,75,rated
+polymers,I91136226,University of Sheffield,GB,75,rated
+polymers,I160993911,Queensland University of Technology,AU,74,rated
+polymers,I79619799,University of Birmingham,GB,74,rated
+polymers,I14243506,Hong Kong Polytechnic University,HK,73,rated
+polymers,I40347166,University of Chicago,US,73,rated
+polymers,I4391767745,State Key Laboratory of Metal Matrix Composites,CN,73,over the limit for its country
+polymers,I4923324,Fraunhofer-Gesellschaft,DE,73,"left out: network, umbrella body, wrong or doubled record"
+polymers,I890469752,Ministry of Industry and Information Technology,CN,73,left out: government body or funder
+polymers,I1289243028,Oak Ridge National Laboratory,US,72,rated
+polymers,I150229711,University of Electronic Science and Technology of China,CN,72,over the limit for its country
+polymers,I4210089761,West China Hospital of Sichuan University,CN,72,rated with Sichuan University
+polymers,I4210159294,UT-Battelle,US,72,"left out: network, umbrella body, wrong or doubled record"
+polymers,I115592961,Jiangsu University,CN,71,over the limit for its country
+polymers,I91045830,Texas A&M University,US,71,over the limit for its country
+polymers,I100532134,Lyon 1 Université,FR,70,rated
+polymers,I114531698,Tokyo Institute of Technology,JP,70,rated with Institute of Science Tokyo
+polymers,I2801453606,Australian Government,AU,70,left out: government body or funder
+polymers,I4210095245,Max Planck Institute for Polymer Research,DE,70,rated
+polymers,I4210134808,Ministry of Science and Technology,IN,70,left out: government body or funder
+polymers,I4405258862,Université de Toulouse,FR,70,rated
+polymers,I170897317,Duke University,US,69,over the limit for its country
+polymers,I193775966,Yonsei University,KR,69,rated
+polymers,I109935558,Ningbo University,CN,68,over the limit for its country
+polymers,I11935315,École Nationale Supérieure de Chimie de Montpellier,FR,68,rated with Université de Montpellier
+polymers,I150807315,Guangxi University,CN,68,over the limit for its country
+polymers,I55712492,Zhejiang University of Technology,CN,68,over the limit for its country
+polymers,I887968799,RWTH Aachen University,DE,67,rated
+polymers,I16733864,National Taiwan University,TW,66,rated
+polymers,I4210089297,Lanzhou Institute of Chemical Physics,CN,66,over the limit for its country
+polymers,I51622183,Shaanxi University of Science and Technology,CN,66,over the limit for its country
+polymers,I125839683,Beijing Institute of Technology,CN,65,"tied at the cut, not taken"
+polymers,I1330347796,United States Department of Defense,US,65,left out: government body or funder
+polymers,I15057530,Université de Bordeaux,FR,65,rated
+polymers,I169381384,University of Groningen,NL,65,rated
+polymers,I177477856,Politecnico di Torino,IT,65,"tied at the cut, not taken"
+polymers,I4210103810,Iran Polymer and Petrochemical Institute,IR,65,"tied at the cut, not taken"
+polymers,I4391767939,State Key Laboratory of Luminescent Materials and Devices,CN,65,rated with South China University of Technology
+polymers,I24603500,University of Massachusetts Amherst,US,,rated: added by hand
+polymers,I859038795,Virginia Tech,US,,rated: added by hand
+polymers,I58956616,Case Western Reserve University,US,,rated: added by hand
+polymers,I22299242,Kyoto University,JP,63,rated: added by hand
+polymers,I54009628,University of Bayreuth,DE,,rated: added by hand
+polymers,I114027177,University of North Carolina at Chapel Hill,US,,rated: added by hand
+polymers,I86519309,The University of Texas at Austin,US,63,rated: added by hand
+polymers,I98910050,ESPCI Paris,FR,,rated: added by hand
+polymers,I44854399,University of Southern Mississippi,US,,rated: added by hand
+optoelectronics,I19820366,Chinese Academy of Sciences,CN,5773,left out: government body or funder
+optoelectronics,I4210165038,University of Chinese Academy of Sciences,CN,1840,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I4210155088,Institute of Chemistry,CN,1557,rated
+optoelectronics,I1330989302,United States Department of Energy,US,1372,left out: government body or funder
+optoelectronics,I90610280,South China University of Technology,CN,1345,rated
+optoelectronics,I4210116048,Beijing National Laboratory for Molecular Sciences,CN,1222,rated with Institute of Chemistry
+optoelectronics,I99065089,Tsinghua University,CN,1220,rated
+optoelectronics,I3923682,Soochow University,CN,1174,rated
+optoelectronics,I4391767939,State Key Laboratory of Luminescent Materials and Devices,CN,1174,rated with South China University of Technology
+optoelectronics,I76130692,Zhejiang University,CN,1151,rated
+optoelectronics,I194450716,Jilin University,CN,988,rated
+optoelectronics,I200769079,Hong Kong University of Science and Technology,HK,910,rated
+optoelectronics,I39565521,Office of Science,US,910,left out: government body or funder
+optoelectronics,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,903,left out: government body or funder
+optoelectronics,I1294671590,Centre National de la Recherche Scientifique,FR,873,left out: government body or funder
+optoelectronics,I180726961,Shenzhen University,CN,867,rated
+optoelectronics,I177725633,Chinese University of Hong Kong,HK,865,rated
+optoelectronics,I126520041,University of Science and Technology of China,CN,848,rated
+optoelectronics,I168719708,City University of Hong Kong,HK,846,rated
+optoelectronics,I20231570,Peking University,CN,839,rated
+optoelectronics,I183067930,Shanghai Jiao Tong University,CN,838,rated
+optoelectronics,I205237279,Nankai University,CN,809,rated
+optoelectronics,I47720641,Huazhong University of Science and Technology,CN,809,rated
+optoelectronics,I38877650,Zhengzhou University,CN,768,rated
+optoelectronics,I37461747,Wuhan University,CN,765,rated
+optoelectronics,I1305996414,Helmholtz Association of German Research Centres,DE,729,left out: government body or funder
+optoelectronics,I3045169105,Southern University of Science and Technology,CN,714,rated
+optoelectronics,I2801339556,Government of the Republic of Korea,KR,699,left out: government body or funder
+optoelectronics,I4387152098,Ministry of Science and ICT,KR,672,left out: government body or funder
+optoelectronics,I162868743,Tianjin University,CN,662,rated
+optoelectronics,I4210141483,National Center for Nanoscience and Technology,CN,637,rated
+optoelectronics,I5124864,École Polytechnique Fédérale de Lausanne,CH,632,rated
+optoelectronics,I24943067,Fudan University,CN,622,rated
+optoelectronics,I4210138186,Wuhan National Laboratory for Optoelectronics,CN,615,rated with Huazhong University of Science and Technology
+optoelectronics,I881766915,Nanjing University,CN,605,rated
+optoelectronics,I87445476,Xi'an Jiaotong University,CN,595,rated
+optoelectronics,I134687103,Nanjing Tech University,CN,575,over the limit for its country
+optoelectronics,I71920554,King Abdullah University of Science and Technology,SA,550,rated
+optoelectronics,I17145004,Northwestern Polytechnical University,CN,531,over the limit for its country
+optoelectronics,I180585399,Dalian Institute of Chemical Physics,CN,524,over the limit for its country
+optoelectronics,I4210092888,Changchun Institute of Applied Chemistry,CN,518,over the limit for its country
+optoelectronics,I172675005,Nanyang Technological University,SG,516,rated
+optoelectronics,I165932596,National University of Singapore,SG,513,rated
+optoelectronics,I241749,University of Cambridge,GB,509,rated
+optoelectronics,I890469752,Ministry of Industry and Information Technology,CN,508,left out: government body or funder
+optoelectronics,I41198531,Nanjing University of Posts and Telecommunications,CN,498,over the limit for its country
+optoelectronics,I47508984,Imperial College London,GB,480,rated
+optoelectronics,I14243506,Hong Kong Polytechnic University,HK,463,rated
+optoelectronics,I848706,Sungkyunkwan University,KR,440,rated
+optoelectronics,I157773358,Sun Yat-sen University,CN,431,over the limit for its country
+optoelectronics,I4210128300,Institut de Chimie,FR,427,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I125839683,Beijing Institute of Technology,CN,426,over the limit for its country
+optoelectronics,I4210149211,Institute of Semiconductors,CN,424,over the limit for its country
+optoelectronics,I154099455,Shandong University,CN,420,over the limit for its country
+optoelectronics,I4210152478,State Key Laboratory of Polymer Physics and Chemistry,CN,419,over the limit for its country
+optoelectronics,I197347611,Korea University,KR,414,rated
+optoelectronics,I88830068,Shaanxi Normal University,CN,414,over the limit for its country
+optoelectronics,I40120149,University of Oxford,GB,404,rated
+optoelectronics,I24185976,Sichuan University,CN,392,over the limit for its country
+optoelectronics,I150229711,University of Electronic Science and Technology of China,CN,388,over the limit for its country
+optoelectronics,I111979921,Northwestern University,US,386,rated
+optoelectronics,I889458895,University of Hong Kong,HK,376,rated
+optoelectronics,I4391768123,State Key Laboratory of Supramolecular Structure and Materials,CN,371,over the limit for its country
+optoelectronics,I139660479,Central South University,CN,361,over the limit for its country
+optoelectronics,I1297288678,National Laboratory of the Rockies,US,360,rated
+optoelectronics,I2800842121,Office of Critical Minerals and Energy Innovation,US,360,left out: government body or funder
+optoelectronics,I4210155236,National Research Council,IT,356,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I102134673,Linköping University,SE,353,rated
+optoelectronics,I201448701,University of Washington,US,351,rated
+optoelectronics,I196699116,Wuhan University of Technology,CN,345,over the limit for its country
+optoelectronics,I75390827,Beijing University of Chemical Technology,CN,344,over the limit for its country
+optoelectronics,I30771326,Italian Institute of Technology,IT,341,rated
+optoelectronics,I148283060,Lawrence Berkeley National Laboratory,US,340,"rated with University of California, Berkeley"
+optoelectronics,I97018004,Stanford University,US,339,rated
+optoelectronics,I141649914,Nanchang University,CN,334,over the limit for its country
+optoelectronics,I82880672,Beihang University,CN,327,over the limit for its country
+optoelectronics,I2800795503,Helmholtz-Zentrum Berlin für Materialien und Energie,DE,324,rated
+optoelectronics,I4210091786,State Key Laboratory on Integrated Optoelectronics,CN,324,over the limit for its country
+optoelectronics,I191208505,Xiamen University,CN,323,over the limit for its country
+optoelectronics,I4210119098,Fujian Institute of Research on the Structure of Matter,CN,323,over the limit for its country
+optoelectronics,I25254941,Beijing Normal University,CN,319,over the limit for its country
+optoelectronics,I82952536,King Khalid University,SA,317,rated
+optoelectronics,I139264467,Seoul National University,KR,316,rated
+optoelectronics,I4391767789,State Key Laboratory of Silicon Materials,CN,316,over the limit for its country
+optoelectronics,I2802624667,Hefei Institutes of Physical Science,CN,314,over the limit for its country
+optoelectronics,I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,314,over the limit for its country
+optoelectronics,I48566637,Ulsan National Institute of Science and Technology,KR,313,rated
+optoelectronics,I4210151209,Collaborative Innovation Center of Chemical Science and Engineering Tianjin,CN,305,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I28022161,King Saud University,SA,304,rated
+optoelectronics,I123900574,Pohang University of Science and Technology,KR,301,rated
+optoelectronics,I181369854,Friedrich-Alexander-Universität Erlangen-Nürnberg,DE,297,rated
+optoelectronics,I149899117,Max Planck Society,DE,293,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I185261750,University of Toronto,CA,289,rated
+optoelectronics,I16733864,National Taiwan University,TW,288,rated
+optoelectronics,I173899330,Henan University,CN,287,over the limit for its country
+optoelectronics,I66867065,East China Normal University,CN,287,over the limit for its country
+optoelectronics,I40347166,University of Chicago,US,286,rated
+optoelectronics,I31746571,UNSW Sydney,AU,284,rated
+optoelectronics,I181326427,Donghua University,CN,279,over the limit for its country
+optoelectronics,I76569877,Southeast University,CN,275,over the limit for its country
+optoelectronics,I92403157,University of Science and Technology Beijing,CN,272,over the limit for its country
+optoelectronics,I4391768149,Shanghai Synchrotron Radiation Facility,CN,270,over the limit for its country
+optoelectronics,I158842170,Chongqing University,CN,269,over the limit for its country
+optoelectronics,I4210144908,National Research Council of Science and Technology,KR,268,left out: government body or funder
+optoelectronics,I4210165339,Ningbo Institute of Industrial Technology,CN,265,over the limit for its country
+optoelectronics,I4210156571,Collaborative Innovation Center of Chemistry for Energy Materials,CN,264,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I124357947,University of London,GB,263,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I4391768004,National Laboratory of Solid State Microstructures,CN,262,over the limit for its country
+optoelectronics,I157485424,Korea Advanced Institute of Science and Technology,KR,258,rated
+optoelectronics,I4210137700,Dalian National Laboratory for Clean Energy,CN,258,over the limit for its country
+optoelectronics,I4210159340,The Synergetic Innovation Center for Advanced Materials,CN,257,over the limit for its country
+optoelectronics,I56590836,Monash University,AU,255,rated
+optoelectronics,I1282105669,Argonne National Laboratory,US,253,rated
+optoelectronics,I137902535,North Carolina State University,US,253,rated
+optoelectronics,I171892758,Forschungszentrum Jülich,DE,253,rated
+optoelectronics,I36399199,Nanjing University of Science and Technology,CN,250,over the limit for its country
+optoelectronics,I63966007,Massachusetts Institute of Technology,US,250,rated
+optoelectronics,I143593769,East China University of Science and Technology,CN,249,over the limit for its country
+optoelectronics,I141568987,Hong Kong Baptist University,HK,248,rated
+optoelectronics,I154570441,"University of California, Santa Barbara",US,248,rated
+optoelectronics,I159948400,Jinan University,CN,248,over the limit for its country
+optoelectronics,I4391767757,State Key Laboratory of Structural Chemistry,CN,244,over the limit for its country
+optoelectronics,I2799351866,Government of India,IN,241,left out: government body or funder
+optoelectronics,I135598925,Kyushu University,JP,239,rated
+optoelectronics,I181877577,Shanxi University,CN,239,over the limit for its country
+optoelectronics,I1313323035,Russian Academy of Sciences,RU,232,left out: government body or funder
+optoelectronics,I4210095849,CNRS Ingénierie,FR,225,left out: government body or funder
+optoelectronics,I21193070,Beijing Jiaotong University,CN,223,over the limit for its country
+optoelectronics,I35440088,ETH Zurich,CH,220,rated
+optoelectronics,I4391768157,State Key Laboratory of Crystal Materials,CN,219,over the limit for its country
+optoelectronics,I71824836,Empa,CH,218,rated
+optoelectronics,I4210098836,Institut de Physique,FR,217,left out: government body or funder
+optoelectronics,I4210096887,HKUST Shenzhen Research Institute,CN,216,over the limit for its country
+optoelectronics,I4387153040,CERCA Institution,ES,216,left out: government body or funder
+optoelectronics,I115228651,"Agency for Science, Technology and Research",SG,215,left out: government body or funder
+optoelectronics,I204512498,University of Macau,MO,213,rated
+optoelectronics,I130701444,Georgia Institute of Technology,US,210,rated
+optoelectronics,I204983213,Harbin Institute of Technology,CN,209,over the limit for its country
+optoelectronics,I74801974,The University of Tokyo,JP,207,rated
+optoelectronics,I1319490839,"Ministry of Education, Culture, Sports, Science and Technology",JP,206,left out: government body or funder
+optoelectronics,I16609230,Hunan University,CN,206,over the limit for its country
+optoelectronics,I4210111959,Shanghai Advanced Research Institute,CN,206,over the limit for its country
+optoelectronics,I4391767798,State Key Laboratory of Advanced Technology For Materials Synthesis and Processing,CN,205,over the limit for its country
+optoelectronics,I150807315,Guangxi University,CN,204,over the limit for its country
+optoelectronics,I4210103894,Hefei National Center for Physical Sciences at Nanoscale,CN,204,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I4391767853,State Key Laboratory of Molecular Reaction Dynamics,CN,204,over the limit for its country
+optoelectronics,I134820265,Consejo Superior de Investigaciones Científicas,ES,202,left out: government body or funder
+optoelectronics,I27357992,Dalian University of Technology,CN,202,over the limit for its country
+optoelectronics,I4210127390,State Council of the People's Republic of China,CN,202,left out: government body or funder
+optoelectronics,I4391768076,State Key Laboratory for Modification of Chemical Fibers and Polymer Materials,CN,200,over the limit for its country
+optoelectronics,I4210140493,Collaborative Innovation Center of Advanced Microstructures,CN,199,over the limit for its country
+optoelectronics,I4210134808,Ministry of Science and Technology,IN,196,left out: government body or funder
+optoelectronics,I91275662,Science and Engineering Research Council,SG,196,left out: government body or funder
+optoelectronics,I108688024,Qingdao University,CN,193,over the limit for its country
+optoelectronics,I22299242,Kyoto University,JP,192,rated
+optoelectronics,I78650965,Technische Universität Dresden,DE,191,rated
+optoelectronics,I161318765,"University of California, Los Angeles",US,187,rated
+optoelectronics,I193775966,Yonsei University,KR,186,rated
+optoelectronics,I198811213,National Nuclear Security Administration,US,184,left out: government body or funder
+optoelectronics,I95457486,"University of California, Berkeley",US,183,rated
+optoelectronics,I123387679,Uppsala University,SE,182,rated
+optoelectronics,I4210132884,Barcelona Institute of Science and Technology,ES,182,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I111753288,Fujian Normal University,CN,178,over the limit for its country
+optoelectronics,I153473198,North China Electric Power University,CN,178,over the limit for its country
+optoelectronics,I39586589,Swansea University,GB,178,rated
+optoelectronics,I56067802,Université de Rennes,FR,178,rated
+optoelectronics,I28221208,Institut National des Sciences Appliquées de Rennes,FR,177,rated with Université de Rennes
+optoelectronics,I4210153482,Changzhou University,CN,176,over the limit for its country
+optoelectronics,I2801453606,Australian Government,AU,173,left out: government body or funder
+optoelectronics,I53592917,Jiangxi Normal University,CN,173,over the limit for its country
+optoelectronics,I187400657,South China Normal University,CN,171,over the limit for its country
+optoelectronics,I113940042,Shanghai University,CN,169,over the limit for its country
+optoelectronics,I4210137180,Institute of High Energy Physics,CN,169,over the limit for its country
+optoelectronics,I4210159876,Institute of Physics,CN,169,over the limit for its country
+optoelectronics,I76214153,Lanzhou University,CN,167,over the limit for its country
+optoelectronics,I188538660,University of Colorado Boulder,US,165,rated
+optoelectronics,I205401836,National Institute for Materials Science,JP,165,rated
+optoelectronics,I4210086780,Japan Science and Technology Agency,JP,165,left out: government body or funder
+optoelectronics,I83019370,Eindhoven University of Technology,NL,165,rated
+optoelectronics,I148366613,National Yang Ming Chiao Tung University,TW,164,rated
+optoelectronics,I4210140689,Technical Institute of Physics and Chemistry,CN,163,over the limit for its country
+optoelectronics,I1343871089,Los Alamos National Laboratory,US,162,rated
+optoelectronics,I4210120050,Triad National Security (United States),US,162,left out: company
+optoelectronics,I4387156119,"Department of Industry, Science and Resources",AU,162,left out: government body or funder
+optoelectronics,I62916508,Technical University of Munich,DE,162,rated
+optoelectronics,I114027177,University of North Carolina at Chapel Hill,US,161,rated
+optoelectronics,I142108993,Southwest University,CN,161,over the limit for its country
+optoelectronics,I4391767867,State Key Laboratory of Optoelectronic Materials and Technology,CN,160,over the limit for its country
+optoelectronics,I90871651,University of Toledo,US,158,rated
+optoelectronics,I1327237609,Ministry of Education of the People's Republic of China,CN,157,over the limit for its country
+optoelectronics,I4391768279,State Key Laboratory of High Pressure and Superhard Materials,CN,155,over the limit for its country
+optoelectronics,I11932220,Institució Catalana de Recerca i Estudis Avançats,ES,152,"left out: network, umbrella body, wrong or doubled record"
+optoelectronics,I30809798,ShanghaiTech University,CN,152,over the limit for its country
+optoelectronics,I4405255216,State Key Laboratory of Polymer Materials Engineering,CN,152,rated with Sichuan University
+optoelectronics,I110594554,Ikerbasque,ES,151,left out: government body or funder
+optoelectronics,I4405271766,State Key Laboratory of Chemical Resource Engineering,CN,150,over the limit for its country
+optoelectronics,I80947539,Fuzhou University,CN,150,over the limit for its country
+optoelectronics,I4391767668,State Key Laboratory of Modern Optical Instruments,CN,149,"tied at the cut, not taken"
+optoelectronics,I8204097,Ludwig-Maximilians-Universität München,DE,149,rated
+optoelectronics,I20089843,Princeton University,US,,rated: added by hand
+optoelectronics,I27837315,University of Michigan,US,,rated: added by hand
+optoelectronics,I1174212,University of Southern California,US,,rated: added by hand
+optoelectronics,I32597200,Ghent University,BE,,rated: added by hand
+optoelectronics,I16835326,University of St Andrews,GB,,rated: added by hand
+optoelectronics,I190082696,Durham University,GB,,rated: added by hand
+optoelectronics,I4210095245,Max Planck Institute for Polymer Research,DE,,rated: added by hand
+optoelectronics,I179630473,Institute of Photonic Sciences,ES,,rated: added by hand
+optoelectronics,I78577930,Columbia University,US,,rated: added by hand
+optoelectronics,I205783295,Cornell University,US,,rated: added by hand
+optoelectronics,I91136226,University of Sheffield,GB,,rated: added by hand
+optoelectronics,I169381384,University of Groningen,NL,,rated: added by hand
+optoelectronics,I176453806,University of Potsdam,DE,,rated: added by hand
+optoelectronics,I16097986,Universitat de València,ES,,rated: added by hand
+optoelectronics,I53964585,Weizmann Institute of Science,IL,,rated: added by hand
+optoelectronics,I130769515,Pennsylvania State University,US,,rated: added by hand
+optoelectronics,I5388228,University of Rochester,US,,rated: added by hand
+optoelectronics,I4210114974,IMEC,BE,,rated: added by hand
+nanocatalysis,I19820366,Chinese Academy of Sciences,CN,7778,left out: government body or funder
+nanocatalysis,I126520041,University of Science and Technology of China,CN,2237,rated
+nanocatalysis,I4210165038,University of Chinese Academy of Sciences,CN,2079,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I99065089,Tsinghua University,CN,1864,rated
+nanocatalysis,I1330989302,United States Department of Energy,US,1618,left out: government body or funder
+nanocatalysis,I39565521,Office of Science,US,1493,left out: government body or funder
+nanocatalysis,I162868743,Tianjin University,CN,1353,rated
+nanocatalysis,I205237279,Nankai University,CN,1098,rated
+nanocatalysis,I76130692,Zhejiang University,CN,1081,rated
+nanocatalysis,I180585399,Dalian Institute of Chemical Physics,CN,1018,rated
+nanocatalysis,I75390827,Beijing University of Chemical Technology,CN,953,rated
+nanocatalysis,I3923682,Soochow University,CN,932,rated
+nanocatalysis,I38877650,Zhengzhou University,CN,929,rated
+nanocatalysis,I172675005,Nanyang Technological University,SG,922,rated
+nanocatalysis,I16609230,Hunan University,CN,898,rated
+nanocatalysis,I196699116,Wuhan University of Technology,CN,890,rated
+nanocatalysis,I80947539,Fuzhou University,CN,843,rated
+nanocatalysis,I150229711,University of Electronic Science and Technology of China,CN,839,rated
+nanocatalysis,I4210103894,Hefei National Center for Physical Sciences at Nanoscale,CN,827,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I20231570,Peking University,CN,821,rated
+nanocatalysis,I24943067,Fudan University,CN,816,rated
+nanocatalysis,I183067930,Shanghai Jiao Tong University,CN,815,rated
+nanocatalysis,I4210156571,Collaborative Innovation Center of Chemistry for Energy Materials,CN,793,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I115592961,Jiangsu University,CN,789,rated
+nanocatalysis,I1294671590,Centre National de la Recherche Scientifique,FR,756,left out: government body or funder
+nanocatalysis,I881766915,Nanjing University,CN,746,rated
+nanocatalysis,I87445476,Xi'an Jiaotong University,CN,734,rated
+nanocatalysis,I2801339556,Government of the Republic of Korea,KR,731,left out: government body or funder
+nanocatalysis,I168719708,City University of Hong Kong,HK,718,rated
+nanocatalysis,I4210149848,National Synchrotron Radiation Laboratory,CN,713,rated with University of Science and Technology of China
+nanocatalysis,I191208505,Xiamen University,CN,712,rated
+nanocatalysis,I4387152098,Ministry of Science and ICT,KR,708,left out: government body or funder
+nanocatalysis,I194450716,Jilin University,CN,705,over the limit for its country
+nanocatalysis,I157773358,Sun Yat-sen University,CN,673,over the limit for its country
+nanocatalysis,I47720641,Huazhong University of Science and Technology,CN,671,over the limit for its country
+nanocatalysis,I165932596,National University of Singapore,SG,658,rated
+nanocatalysis,I90610280,South China University of Technology,CN,648,over the limit for its country
+nanocatalysis,I204983213,Harbin Institute of Technology,CN,647,over the limit for its country
+nanocatalysis,I4210137180,Institute of High Energy Physics,CN,641,over the limit for its country
+nanocatalysis,I4391767904,State Key Laboratory of Catalysis,CN,634,over the limit for its country
+nanocatalysis,I143593769,East China University of Science and Technology,CN,633,over the limit for its country
+nanocatalysis,I4391767798,State Key Laboratory of Advanced Technology For Materials Synthesis and Processing,CN,628,over the limit for its country
+nanocatalysis,I180726961,Shenzhen University,CN,620,over the limit for its country
+nanocatalysis,I4210162190,"China University of Petroleum, East China",CN,612,over the limit for its country
+nanocatalysis,I149899117,Max Planck Society,DE,605,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I27357992,Dalian University of Technology,CN,595,over the limit for its country
+nanocatalysis,I139660479,Central South University,CN,570,over the limit for its country
+nanocatalysis,I4210128300,Institut de Chimie,FR,563,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I154099455,Shandong University,CN,559,over the limit for its country
+nanocatalysis,I4210116048,Beijing National Laboratory for Molecular Sciences,CN,544,rated with Institute of Chemistry
+nanocatalysis,I24185976,Sichuan University,CN,527,over the limit for its country
+nanocatalysis,I4391768149,Shanghai Synchrotron Radiation Facility,CN,508,over the limit for its country
+nanocatalysis,I4405271766,State Key Laboratory of Chemical Resource Engineering,CN,507,over the limit for its country
+nanocatalysis,I204553293,"China University of Petroleum, Beijing",CN,501,over the limit for its country
+nanocatalysis,I4210137700,Dalian National Laboratory for Clean Energy,CN,490,over the limit for its country
+nanocatalysis,I28022161,King Saud University,SA,486,rated
+nanocatalysis,I4210155088,Institute of Chemistry,CN,486,over the limit for its country
+nanocatalysis,I4391768235,State Key Laboratory of Heavy Oil,CN,486,over the limit for its country
+nanocatalysis,I143413998,Qingdao University of Science and Technology,CN,484,over the limit for its country
+nanocatalysis,I185163786,King Abdulaziz University,SA,482,rated
+nanocatalysis,I4210151209,Collaborative Innovation Center of Chemical Science and Engineering Tianjin,CN,478,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,470,left out: government body or funder
+nanocatalysis,I14243506,Hong Kong Polytechnic University,HK,469,rated
+nanocatalysis,I2799351866,Government of India,IN,461,left out: government body or funder
+nanocatalysis,I4210159876,Institute of Physics,CN,448,over the limit for its country
+nanocatalysis,I158842170,Chongqing University,CN,447,over the limit for its country
+nanocatalysis,I78978612,Yangzhou University,CN,445,over the limit for its country
+nanocatalysis,I1305996414,Helmholtz Association of German Research Centres,DE,443,left out: government body or funder
+nanocatalysis,I3045169105,Southern University of Science and Technology,CN,428,over the limit for its country
+nanocatalysis,I92403157,University of Science and Technology Beijing,CN,428,over the limit for its country
+nanocatalysis,I890469752,Ministry of Industry and Information Technology,CN,423,left out: government body or funder
+nanocatalysis,I4210119098,Fujian Institute of Research on the Structure of Matter,CN,421,over the limit for its country
+nanocatalysis,I113940042,Shanghai University,CN,411,over the limit for its country
+nanocatalysis,I116953780,Tongji University,CN,410,over the limit for its country
+nanocatalysis,I4210123885,Shanghai Institute of Applied Physics,CN,409,over the limit for its country
+nanocatalysis,I4210111959,Shanghai Advanced Research Institute,CN,407,over the limit for its country
+nanocatalysis,I4210134808,Ministry of Science and Technology,IN,402,left out: government body or funder
+nanocatalysis,I3124059619,China University of Geosciences,CN,401,over the limit for its country
+nanocatalysis,I55712492,Zhejiang University of Technology,CN,399,over the limit for its country
+nanocatalysis,I115228651,"Agency for Science, Technology and Research",SG,398,left out: government body or funder
+nanocatalysis,I2802624667,Hefei Institutes of Physical Science,CN,398,over the limit for its country
+nanocatalysis,I152031979,Nanjing Normal University,CN,390,over the limit for its country
+nanocatalysis,I31746571,UNSW Sydney,AU,388,rated
+nanocatalysis,I4405272478,Beijing Synchrotron Radiation Facility,CN,385,over the limit for its country
+nanocatalysis,I4391767660,State Key Laboratory of Fine Chemicals,CN,381,over the limit for its country
+nanocatalysis,I17145004,Northwestern Polytechnical University,CN,380,over the limit for its country
+nanocatalysis,I37461747,Wuhan University,CN,379,over the limit for its country
+nanocatalysis,I4210127390,State Council of the People's Republic of China,CN,377,left out: government body or funder
+nanocatalysis,I134687103,Nanjing Tech University,CN,375,over the limit for its country
+nanocatalysis,I97018004,Stanford University,US,375,rated
+nanocatalysis,I150807315,Guangxi University,CN,373,over the limit for its country
+nanocatalysis,I125839683,Beijing Institute of Technology,CN,369,over the limit for its country
+nanocatalysis,I4210128167,National Science and Technology Council,TW,363,left out: government body or funder
+nanocatalysis,I4405259444,Adelaide University,AU,361,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I4210094216,National Synchrotron Radiation Research Center,TW,359,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I148283060,Lawrence Berkeley National Laboratory,US,353,"rated with University of California, Berkeley"
+nanocatalysis,I40347166,University of Chicago,US,350,rated
+nanocatalysis,I5681781,The University of Adelaide,AU,350,rated
+nanocatalysis,I135237710,Zhejiang Normal University,CN,344,over the limit for its country
+nanocatalysis,I4210144908,National Research Council of Science and Technology,KR,343,left out: government body or funder
+nanocatalysis,I76569877,Southeast University,CN,340,over the limit for its country
+nanocatalysis,I36399199,Nanjing University of Science and Technology,CN,337,over the limit for its country
+nanocatalysis,I165143802,The University of Queensland,AU,336,rated
+nanocatalysis,I82880672,Beihang University,CN,336,over the limit for its country
+nanocatalysis,I66760702,Council of Scientific and Industrial Research,IN,334,left out: government body or funder
+nanocatalysis,I88830068,Shaanxi Normal University,CN,334,over the limit for its country
+nanocatalysis,I91275662,Science and Engineering Research Council,SG,334,left out: government body or funder
+nanocatalysis,I1282105669,Argonne National Laboratory,US,331,rated
+nanocatalysis,I136765683,Tianjin University of Technology,CN,323,over the limit for its country
+nanocatalysis,I37796252,Beijing University of Technology,CN,323,over the limit for its country
+nanocatalysis,I76214153,Lanzhou University,CN,323,over the limit for its country
+nanocatalysis,I108688024,Qingdao University,CN,320,over the limit for its country
+nanocatalysis,I200870766,Brookhaven National Laboratory,US,320,rated
+nanocatalysis,I4210142672,Brookhaven Science Associates,US,320,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I139024713,Guangdong University of Technology,CN,319,over the limit for its country
+nanocatalysis,I55022517,Heilongjiang University,CN,317,over the limit for its country
+nanocatalysis,I4210092888,Changchun Institute of Applied Chemistry,CN,312,over the limit for its country
+nanocatalysis,I4210096899,Jiangsu University of Science and Technology,CN,312,over the limit for its country
+nanocatalysis,I205401836,National Institute for Materials Science,JP,308,rated
+nanocatalysis,I123900574,Pohang University of Science and Technology,KR,305,rated
+nanocatalysis,I4210128533,State Key Joint Laboratory of Environment Simulation and Pollution Control,CN,300,over the limit for its country
+nanocatalysis,I157485424,Korea Advanced Institute of Science and Technology,KR,289,rated
+nanocatalysis,I4391767757,State Key Laboratory of Structural Chemistry,CN,289,over the limit for its country
+nanocatalysis,I4210140689,Technical Institute of Physics and Chemistry,CN,285,over the limit for its country
+nanocatalysis,I4391768096,State Key Laboratory of Inorganic Synthesis and Preparative Chemistry,CN,280,over the limit for its country
+nanocatalysis,I200769079,Hong Kong University of Science and Technology,HK,278,rated
+nanocatalysis,I204824540,University of Wollongong,AU,276,rated
+nanocatalysis,I124357947,University of London,GB,275,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I4391768155,State Key Laboratory of Organic-Inorganic Composite Materials,CN,273,over the limit for its country
+nanocatalysis,I185261750,University of Toronto,CA,271,rated
+nanocatalysis,I66867065,East China Normal University,CN,271,over the limit for its country
+nanocatalysis,I37987034,Guangzhou University,CN,269,over the limit for its country
+nanocatalysis,I71920554,King Abdullah University of Science and Technology,SA,269,rated
+nanocatalysis,I1289243028,Oak Ridge National Laboratory,US,268,rated
+nanocatalysis,I4210159294,UT-Battelle,US,268,"left out: network, umbrella body, wrong or doubled record"
+nanocatalysis,I148128674,University of Shanghai for Science and Technology,CN,266,over the limit for its country
+nanocatalysis,I197347611,Korea University,KR,265,rated
+nanocatalysis,I28006308,Shandong Normal University,CN,264,over the limit for its country
+nanocatalysis,I34949971,University of Jinan,CN,264,over the limit for its country
+nanocatalysis,I181326427,Donghua University,CN,263,over the limit for its country
+nanocatalysis,I134820265,Consejo Superior de Investigaciones Científicas,ES,261,left out: government body or funder
+nanocatalysis,I4391767752,State Key Laboratory of Chemobiosensing and Chemometrics,CN,260,over the limit for its country
+nanocatalysis,I95457486,"University of California, Berkeley",US,260,rated
+nanocatalysis,I1327237609,Ministry of Education of the People's Republic of China,CN,259,over the limit for its country
+nanocatalysis,I4210163874,Shanghai Institute of Ceramics,CN,259,over the limit for its country
+nanocatalysis,I139264467,Seoul National University,KR,258,rated
+nanocatalysis,I143868143,Anhui University,CN,257,over the limit for its country
+nanocatalysis,I177725633,Chinese University of Hong Kong,HK,257,rated
+nanocatalysis,I75955062,Henan Normal University,CN,257,over the limit for its country
+nanocatalysis,I9086337,Taiyuan University of Technology,CN,256,over the limit for its country
+nanocatalysis,I48566637,Ulsan National Institute of Science and Technology,KR,255,rated
+nanocatalysis,I160993911,Queensland University of Technology,AU,250,rated
+nanocatalysis,I4210156066,State Key Laboratory of Chemical Engineering,CN,250,over the limit for its country
+nanocatalysis,I205640436,Curtin University,AU,247,rated
+nanocatalysis,I5124864,École Polytechnique Fédérale de Lausanne,CH,247,rated
+nanocatalysis,I4405273327,Shenyang National Laboratory for Materials Science,CN,245,over the limit for its country
+nanocatalysis,I241749,University of Cambridge,GB,243,rated
+nanocatalysis,I2801935854,SLAC National Accelerator Laboratory,US,243,rated
+nanocatalysis,I4210126304,Institute of Metal Research,CN,243,over the limit for its country
+nanocatalysis,I167027274,Nanjing Forestry University,CN,242,over the limit for its country
+nanocatalysis,I4210159903,Institute of Coal Chemistry,CN,241,over the limit for its country
+nanocatalysis,I4405286814,Research Center for Materials Nanoarchitectonics,JP,241,rated with National Institute for Materials Science
+nanocatalysis,I4210125143,Chengdu University,CN,237,over the limit for its country
+nanocatalysis,I55240360,Yeungnam University,KR,237,rated
+nanocatalysis,I4405278907,Jiangsu Collaborative Innovation Center of Biomedical Functional Materials,CN,235,over the limit for its country
+nanocatalysis,I2801453606,Australian Government,AU,234,left out: government body or funder
+nanocatalysis,I91125648,Wuhan Institute of Technology,CN,233,over the limit for its country
+nanocatalysis,I4210119653,Institute of Urban Environment,CN,232,over the limit for its country
+nanocatalysis,I4391768157,State Key Laboratory of Crystal Materials,CN,232,over the limit for its country
+nanocatalysis,I45129253,University College London,GB,232,rated
+nanocatalysis,I130701444,Georgia Institute of Technology,US,231,rated
+nanocatalysis,I4405290272,Australian Institute for Bioengineering and Nanotechnology,AU,231,rated with The University of Queensland
+nanocatalysis,I3125743391,China University of Geosciences (Beijing),CN,230,over the limit for its country
+nanocatalysis,I889458895,University of Hong Kong,HK,230,rated
+nanocatalysis,I111599522,Jiangnan University,CN,229,over the limit for its country
+nanocatalysis,I122411786,California Institute of Technology,US,229,rated
+nanocatalysis,I4210144289,Research Center for Eco-Environmental Sciences,CN,229,over the limit for its country
+nanocatalysis,I4391767999,State Key Laboratory of Multiphase Flow in Power Engineering,CN,229,over the limit for its country
+nanocatalysis,I4577782,Technische Universität Berlin,DE,227,rated
+nanocatalysis,I10660446,Kunming University of Science and Technology,CN,225,over the limit for its country
+nanocatalysis,I1328775524,Zhejiang Sci-Tech University,CN,225,over the limit for its country
+nanocatalysis,I308837,Suzhou University of Science and Technology,CN,224,over the limit for its country
+nanocatalysis,I4210133325,Institute of Process Engineering,CN,224,over the limit for its country
+nanocatalysis,I4391768004,National Laboratory of Solid State Microstructures,CN,224,over the limit for its country
+nanocatalysis,I51622183,Shaanxi University of Science and Technology,CN,224,over the limit for its country
+nanocatalysis,I96673099,Technical University of Denmark,DK,223,rated
+nanocatalysis,I20942203,Hainan University,CN,222,over the limit for its country
+nanocatalysis,I4391767827,State Key Laboratory of Silicate Materials for Architecture,CN,219,over the limit for its country
+nanocatalysis,I11701301,Griffith University,AU,215,rated
+nanocatalysis,I40963666,Central China Normal University,CN,215,over the limit for its country
+nanocatalysis,I193775966,Yonsei University,KR,214,rated
+nanocatalysis,I41198531,Nanjing University of Posts and Telecommunications,CN,211,over the limit for its country
+nanocatalysis,I4391768020,State Key Laboratory of High Performance Ceramics and Superfine Microstructure,CN,209,over the limit for its country
+nanocatalysis,I86519309,The University of Texas at Austin,US,209,rated
+nanocatalysis,I4391768258,State Key Laboratory of Coal Conversion,CN,207,over the limit for its country
+nanocatalysis,I4391768205,State Key Laboratory of Powder Metallurgy,CN,204,over the limit for its country
+nanocatalysis,I848706,Sungkyunkwan University,KR,204,rated
+nanocatalysis,I4210153482,Changzhou University,CN,203,over the limit for its country
+nanocatalysis,I129604602,The University of Sydney,AU,202,rated
+nanocatalysis,I4210090489,State Key Laboratory of Pollution Control and Resource Reuse,CN,202,"tied at the cut, not taken"
+nanocatalysis,I2800875726,Fritz Haber Institute of the Max Planck Society,DE,,rated: added by hand
+nanocatalysis,I4210090782,Max-Planck-Institut für Kohlenforschung,DE,,rated: added by hand
+nanocatalysis,I4210110444,Max Planck Institute for Chemical Energy Conversion,DE,,rated: added by hand
+nanocatalysis,I79510175,Cardiff University,GB,,rated: added by hand
+nanocatalysis,I111979921,Northwestern University,US,,rated: added by hand
+nanocatalysis,I63966007,Massachusetts Institute of Technology,US,,rated: added by hand
+nanocatalysis,I86501945,University of Delaware,US,,rated: added by hand
+nanocatalysis,I135310074,University of Wisconsin–Madison,US,,rated: added by hand
+nanocatalysis,I32971472,Yale University,US,,rated: added by hand
+nanocatalysis,I136199984,Harvard University,US,,rated: added by hand
+nanocatalysis,I205783295,Cornell University,US,,rated: added by hand
+nanocatalysis,I219193219,Purdue University West Lafayette,US,,rated: added by hand
+nanocatalysis,I142606810,Pacific Northwest National Laboratory,US,,rated: added by hand
+nanocatalysis,I130769515,Pennsylvania State University,US,,rated: added by hand
+nanocatalysis,I35440088,ETH Zurich,CH,,rated: added by hand
+nanocatalysis,I193662353,Utrecht University,NL,,rated: added by hand
+nanocatalysis,I83019370,Eindhoven University of Technology,NL,,rated: added by hand
+nanocatalysis,I99464096,KU Leuven,BE,,rated: added by hand
+nanocatalysis,I4210135619,Instituto de Tecnología Química,ES,,rated: added by hand
+nanocatalysis,I4210088955,Institut Català d'Investigació Química,ES,,rated: added by hand
+nanocatalysis,I40120149,University of Oxford,GB,,rated: added by hand
+nanocatalysis,I47508984,Imperial College London,GB,,rated: added by hand
+nanocatalysis,I74801974,The University of Tokyo,JP,,rated: added by hand
+nanocatalysis,I205349734,Hokkaido University,JP,,rated: added by hand
+nanocatalysis,I22299242,Kyoto University,JP,,rated: added by hand
+nanocatalysis,I161593684,Stockholm University,SE,,rated: added by hand
+nanocatalysis,I887968799,RWTH Aachen University,DE,,rated: added by hand
+nanocatalysis,I2802229908,Paul Scherrer Institute,CH,,rated: added by hand
+nanocatalysis,I59270414,Indian Institute of Science Bangalore,IN,,rated: added by hand
+nanocatalysis,I100532134,Lyon 1 Université,FR,,rated: added by hand
+batteries,I19820366,Chinese Academy of Sciences,CN,4959,left out: government body or funder
+batteries,I1330989302,United States Department of Energy,US,2459,left out: government body or funder
+batteries,I39565521,Office of Science,US,2244,left out: government body or funder
+batteries,I99065089,Tsinghua University,CN,2035,rated
+batteries,I126520041,University of Science and Technology of China,CN,1585,rated
+batteries,I4210165038,University of Chinese Academy of Sciences,CN,1518,"left out: network, umbrella body, wrong or doubled record"
+batteries,I890469752,Ministry of Industry and Information Technology,CN,1329,left out: government body or funder
+batteries,I125839683,Beijing Institute of Technology,CN,1298,rated
+batteries,I139660479,Central South University,CN,1133,rated
+batteries,I1305996414,Helmholtz Association of German Research Centres,DE,1103,left out: government body or funder
+batteries,I76130692,Zhejiang University,CN,1103,rated
+batteries,I183067930,Shanghai Jiao Tong University,CN,916,rated
+batteries,I40347166,University of Chicago,US,883,rated
+batteries,I205237279,Nankai University,CN,875,rated
+batteries,I2801339556,Government of the Republic of Korea,KR,860,left out: government body or funder
+batteries,I47720641,Huazhong University of Science and Technology,CN,831,rated
+batteries,I1282105669,Argonne National Laboratory,US,829,rated
+batteries,I4387152098,Ministry of Science and ICT,KR,781,left out: government body or funder
+batteries,I4210159876,Institute of Physics,CN,757,rated
+batteries,I204983213,Harbin Institute of Technology,CN,745,rated
+batteries,I24943067,Fudan University,CN,739,rated
+batteries,I191208505,Xiamen University,CN,729,rated
+batteries,I38877650,Zhengzhou University,CN,720,rated
+batteries,I162868743,Tianjin University,CN,698,rated
+batteries,I87445476,Xi'an Jiaotong University,CN,686,rated
+batteries,I20231570,Peking University,CN,666,rated
+batteries,I90610280,South China University of Technology,CN,656,rated
+batteries,I154099455,Shandong University,CN,637,rated
+batteries,I204824540,University of Wollongong,AU,630,rated
+batteries,I86519309,The University of Texas at Austin,US,581,rated
+batteries,I139024713,Guangdong University of Technology,CN,576,rated
+batteries,I102335020,Karlsruhe Institute of Technology,DE,575,rated
+batteries,I4405263052,Tsinghua Shenzhen International Graduate School,CN,575,rated with Tsinghua University
+batteries,I1294671590,Centre National de la Recherche Scientifique,FR,562,left out: government body or funder
+batteries,I97018004,Stanford University,US,561,rated
+batteries,I196699116,Wuhan University of Technology,CN,557,rated
+batteries,I113940042,Shanghai University,CN,556,over the limit for its country
+batteries,I16609230,Hunan University,CN,528,over the limit for its country
+batteries,I3923682,Soochow University,CN,528,over the limit for its country
+batteries,I168719708,City University of Hong Kong,HK,517,rated
+batteries,I95457486,"University of California, Berkeley",US,504,rated
+batteries,I148283060,Lawrence Berkeley National Laboratory,US,499,"rated with University of California, Berkeley"
+batteries,I24185976,Sichuan University,CN,485,over the limit for its country
+batteries,I4210156571,Collaborative Innovation Center of Chemistry for Energy Materials,CN,480,"left out: network, umbrella body, wrong or doubled record"
+batteries,I150229711,University of Electronic Science and Technology of China,CN,477,over the limit for its country
+batteries,I75390827,Beijing University of Chemical Technology,CN,463,over the limit for its country
+batteries,I82880672,Beihang University,CN,453,over the limit for its country
+batteries,I92403157,University of Science and Technology Beijing,CN,442,over the limit for its country
+batteries,I4210103894,Hefei National Center for Physical Sciences at Nanoscale,CN,438,"left out: network, umbrella body, wrong or doubled record"
+batteries,I171892758,Forschungszentrum Jülich,DE,436,rated
+batteries,I881766915,Nanjing University,CN,429,over the limit for its country
+batteries,I172675005,Nanyang Technological University,SG,426,rated
+batteries,I194450716,Jilin University,CN,419,over the limit for its country
+batteries,I4391767798,State Key Laboratory of Advanced Technology For Materials Synthesis and Processing,CN,419,over the limit for its country
+batteries,I4405271599,Texas Materials Institute,US,417,rated with The University of Texas at Austin
+batteries,I3045169105,Southern University of Science and Technology,CN,403,over the limit for its country
+batteries,I66946132,"University of Maryland, College Park",US,397,rated
+batteries,I134687103,Nanjing Tech University,CN,392,over the limit for its country
+batteries,I180726961,Shenzhen University,CN,391,over the limit for its country
+batteries,I158842170,Chongqing University,CN,387,over the limit for its country
+batteries,I1289243028,Oak Ridge National Laboratory,US,386,rated
+batteries,I4210159294,UT-Battelle,US,386,"left out: network, umbrella body, wrong or doubled record"
+batteries,I63966007,Massachusetts Institute of Technology,US,386,rated
+batteries,I116953780,Tongji University,CN,381,over the limit for its country
+batteries,I4210144908,National Research Council of Science and Technology,KR,376,left out: government body or funder
+batteries,I4575257,Hanyang University,KR,369,rated
+batteries,I108688024,Qingdao University,CN,365,over the limit for its country
+batteries,I4391767882,State Key Laboratory of Materials Processing and Die & Mould Technology,CN,365,over the limit for its country
+batteries,I187400657,South China Normal University,CN,362,over the limit for its country
+batteries,I200870766,Brookhaven National Laboratory,US,362,rated
+batteries,I4210128300,Institut de Chimie,FR,362,"left out: network, umbrella body, wrong or doubled record"
+batteries,I4210142672,Brookhaven Science Associates,US,362,"left out: network, umbrella body, wrong or doubled record"
+batteries,I17145004,Northwestern Polytechnical University,CN,361,over the limit for its country
+batteries,I4210155088,Institute of Chemistry,CN,358,over the limit for its country
+batteries,I1325736334,Battelle,US,353,"left out: network, umbrella body, wrong or doubled record"
+batteries,I165932596,National University of Singapore,SG,353,rated
+batteries,I4391768148,State Key Laboratory of Fire Science,CN,347,over the limit for its country
+batteries,I151746483,University of Waterloo,CA,345,rated
+batteries,I2801935854,SLAC National Accelerator Laboratory,US,343,rated
+batteries,I157773358,Sun Yat-sen University,CN,338,over the limit for its country
+batteries,I148128674,University of Shanghai for Science and Technology,CN,335,over the limit for its country
+batteries,I115592961,Jiangsu University,CN,330,over the limit for its country
+batteries,I180585399,Dalian Institute of Chemical Physics,CN,328,over the limit for its country
+batteries,I14243506,Hong Kong Polytechnic University,HK,327,rated
+batteries,I4391767789,State Key Laboratory of Silicon Materials,CN,324,over the limit for its country
+batteries,I139264467,Seoul National University,KR,319,rated
+batteries,I4210129763,Helmholtz-Institute Ulm,DE,313,rated with Karlsruhe Institute of Technology
+batteries,I142606810,Pacific Northwest National Laboratory,US,311,rated
+batteries,I2802624667,Hefei Institutes of Physical Science,CN,309,over the limit for its country
+batteries,I146620803,Wenzhou University,CN,302,over the limit for its country
+batteries,I62916508,Technical University of Munich,DE,301,rated
+batteries,I125749732,Western University,CA,300,rated
+batteries,I4210133623,Helmholtz-Institute Münster,DE,289,rated with University of Münster
+batteries,I4210163874,Shanghai Institute of Ceramics,CN,286,over the limit for its country
+batteries,I80947539,Fuzhou University,CN,284,over the limit for its country
+batteries,I4210116048,Beijing National Laboratory for Molecular Sciences,CN,282,rated with Institute of Chemistry
+batteries,I37461747,Wuhan University,CN,281,over the limit for its country
+batteries,I4210156703,The Faraday Institution,GB,281,"left out: network, umbrella body, wrong or doubled record"
+batteries,I36258959,University of California San Diego,US,275,rated
+batteries,I241749,University of Cambridge,GB,270,rated
+batteries,I4210151209,Collaborative Innovation Center of Chemical Science and Engineering Tianjin,CN,270,"left out: network, umbrella body, wrong or doubled record"
+batteries,I4391768004,National Laboratory of Solid State Microstructures,CN,270,over the limit for its country
+batteries,I4210092888,Changchun Institute of Applied Chemistry,CN,262,over the limit for its country
+batteries,I130701444,Georgia Institute of Technology,US,261,rated
+batteries,I197347611,Korea University,KR,261,rated
+batteries,I200769079,Hong Kong University of Science and Technology,HK,261,rated
+batteries,I4610292,Xiangtan University,CN,256,over the limit for its country
+batteries,I4210156066,State Key Laboratory of Chemical Engineering,CN,255,over the limit for its country
+batteries,I55712492,Zhejiang University of Technology,CN,254,over the limit for its country
+batteries,I4210140493,Collaborative Innovation Center of Advanced Microstructures,CN,253,over the limit for its country
+batteries,I114017466,University of Technology Sydney,AU,252,rated
+batteries,I48566637,Ulsan National Institute of Science and Technology,KR,248,rated
+batteries,I2801453606,Australian Government,AU,247,left out: government body or funder
+batteries,I4210137180,Institute of High Energy Physics,CN,247,over the limit for its country
+batteries,I9842412,Nanjing University of Aeronautics and Astronautics,CN,246,over the limit for its country
+batteries,I22465464,University of Münster,DE,240,rated
+batteries,I27357992,Dalian University of Technology,CN,238,over the limit for its country
+batteries,I40120149,University of Oxford,GB,238,rated
+batteries,I9224756,Northeastern University,CN,233,over the limit for its country
+batteries,I4210086955,Réseau sur le Stockage Electrochimique de l'énergie,FR,232,"left out: network, umbrella body, wrong or doubled record"
+batteries,I4210165339,Ningbo Institute of Industrial Technology,CN,232,over the limit for its country
+batteries,I4391768205,State Key Laboratory of Powder Metallurgy,CN,232,over the limit for its country
+batteries,I184983240,Northeast Normal University,CN,230,over the limit for its country
+batteries,I200763008,Justus-Liebig-Universität Gießen,DE,230,rated
+batteries,I124357947,University of London,GB,229,"left out: network, umbrella body, wrong or doubled record"
+batteries,I4210158139,Qingdao Institute of Bioenergy and Bioprocess Technology,CN,229,over the limit for its country
+batteries,I47508984,Imperial College London,GB,229,rated
+batteries,I16365422,Hefei University of Technology,CN,228,over the limit for its country
+batteries,I1330347796,United States Department of Defense,US,220,left out: government body or funder
+batteries,I39555362,University of Warwick,GB,220,rated
+batteries,I76569877,Southeast University,CN,220,over the limit for its country
+batteries,I184843921,Hebei University of Technology,CN,217,over the limit for its country
+batteries,I27837315,University of Michigan,US,217,rated
+batteries,I4210162190,"China University of Petroleum, East China",CN,217,over the limit for its country
+batteries,I157485424,Korea Advanced Institute of Science and Technology,KR,215,rated
+batteries,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,213,left out: government body or funder
+batteries,I58716616,Korea Institute of Science and Technology,KR,211,rated
+batteries,I39333907,Yanshan University,CN,203,over the limit for its country
+batteries,I36399199,Nanjing University of Science and Technology,CN,200,over the limit for its country
+batteries,I4405271766,State Key Laboratory of Chemical Resource Engineering,CN,199,over the limit for its country
+batteries,I4647051,Université de Picardie Jules Verne,FR,198,rated
+batteries,I143593769,East China University of Science and Technology,CN,192,over the limit for its country
+batteries,I4387156119,"Department of Industry, Science and Resources",AU,191,left out: government body or funder
+batteries,I37796252,Beijing University of Technology,CN,190,over the limit for its country
+batteries,I4391768020,State Key Laboratory of High Performance Ceramics and Superfine Microstructure,CN,190,over the limit for its country
+batteries,I4210114105,Tsinghua–Berkeley Shenzhen Institute,CN,189,over the limit for its country
+batteries,I123387679,Uppsala University,SE,186,rated
+batteries,I887968799,RWTH Aachen University,DE,184,rated
+batteries,I78978612,Yangzhou University,CN,182,over the limit for its country
+batteries,I10660446,Kunming University of Science and Technology,CN,181,over the limit for its country
+batteries,I219193219,Purdue University West Lafayette,US,181,rated
+batteries,I4210119088,Laboratoire de Réactivité et Chimie des Solides,FR,180,rated with Université de Picardie Jules Verne
+batteries,I1304082316,United States Department of the Army,US,179,left out: government body or funder
+batteries,I2802705668,United States Army Combat Capabilities Development Command,US,179,left out: government body or funder
+batteries,I4210154437,United States Army Futures Command,US,179,left out: government body or funder
+batteries,I4391768097,State Key Laboratory of Rare Earth Resources Utilization,CN,178,over the limit for its country
+batteries,I4210139623,CIC energiGUNE,ES,176,rated
+batteries,I4210145761,Shenzhen Institutes of Advanced Technology,CN,176,over the limit for its country
+batteries,I4387156069,Advanced Photon Source,US,176,rated with Argonne National Laboratory
+batteries,I4210137700,Dalian National Laboratory for Clean Energy,CN,173,over the limit for its country
+batteries,I848706,Sungkyunkwan University,KR,172,rated
+batteries,I31746571,UNSW Sydney,AU,170,rated
+batteries,I4210092495,Suzhou Institute of Nano-tech and Nano-bionics,CN,169,over the limit for its country
+batteries,I166416128,DEVCOM Army Research Laboratory,US,168,left out: government body or funder
+batteries,I143413998,Qingdao University of Science and Technology,CN,167,over the limit for its country
+batteries,I4210133325,Institute of Process Engineering,CN,167,over the limit for its country
+batteries,I4391768155,State Key Laboratory of Organic-Inorganic Composite Materials,CN,167,over the limit for its country
+batteries,I111753288,Fujian Normal University,CN,164,over the limit for its country
+batteries,I1334950195,Australian Nuclear Science and Technology Organisation,AU,163,left out: government body or funder
+batteries,I4210131919,Xi'an University of Technology,CN,163,over the limit for its country
+batteries,I45129253,University College London,GB,163,rated
+batteries,I2801280572,Environmental Molecular Sciences Laboratory,US,162,rated with Pacific Northwest National Laboratory
+batteries,I891191580,Aalborg University,DK,162,rated
+batteries,I181326427,Donghua University,CN,161,over the limit for its country
+batteries,I123900574,Pohang University of Science and Technology,KR,160,rated
+batteries,I198811213,National Nuclear Security Administration,US,160,left out: government body or funder
+batteries,I4405259444,Adelaide University,AU,158,"left out: network, umbrella body, wrong or doubled record"
+batteries,I9086337,Taiyuan University of Technology,CN,158,over the limit for its country
+batteries,I115228651,"Agency for Science, Technology and Research",SG,157,left out: government body or funder
+batteries,I1297991670,Southwest University of Science and Technology,CN,157,over the limit for its country
+batteries,I4210119098,Fujian Institute of Research on the Structure of Matter,CN,157,over the limit for its country
+batteries,I4387152530,Advanced Light Source,US,157,rated with Lawrence Berkeley National Laboratory
+batteries,I130769515,Pennsylvania State University,US,155,rated
+batteries,I2250650973,Samsung (South Korea),KR,154,left out: company
+batteries,I4391767976,State Key Laboratory of Advanced Electromagnetic Engineering and Technology,CN,154,over the limit for its country
+batteries,I5681781,The University of Adelaide,AU,154,rated
+batteries,I143868143,Anhui University,CN,153,over the limit for its country
+batteries,I193775966,Yonsei University,KR,152,rated
+batteries,I4210126304,Institute of Metal Research,CN,151,over the limit for its country
+batteries,I4391767811,State Key Laboratory of Metastable Materials Science and Technology,CN,151,over the limit for its country
+batteries,I73613424,National Institute of Advanced Industrial Science and Technology,JP,151,rated
+batteries,I136765683,Tianjin University of Technology,CN,149,"tied at the cut, not taken"
+batteries,I4391767660,State Key Laboratory of Fine Chemicals,CN,149,"tied at the cut, not taken"
+batteries,I66862912,Chalmers University of Technology,SE,149,rated
+batteries,I71920554,King Abdullah University of Science and Technology,SA,149,rated
+batteries,I129902397,Dalhousie University,CA,,rated: added by hand
+batteries,I123946342,Binghamton University,US,,rated: added by hand
+batteries,I22299242,Kyoto University,JP,,rated: added by hand
+batteries,I161296585,Tokyo University of Science,JP,,rated: added by hand
+batteries,I74801974,The University of Tokyo,JP,,rated: added by hand
+batteries,I4400009020,Institute of Science Tokyo,JP,,rated: added by hand
+batteries,I187986737,Collège de France,FR,,rated: added by hand
+batteries,I35440088,ETH Zurich,CH,,rated: added by hand
+batteries,I2802229908,Paul Scherrer Institute,CH,,rated: added by hand
+batteries,I98358874,Delft University of Technology,NL,,rated: added by hand
+batteries,I177477856,Politecnico di Torino,IT,,rated: added by hand
+batteries,I72816309,Drexel University,US,,rated: added by hand
+batteries,I205783295,Cornell University,US,,rated: added by hand
+batteries,I2800102766,Idaho National Laboratory,US,,rated: added by hand
+batteries,I70931966,Université de Montréal,CA,,rated: added by hand
+batteries,I205401836,National Institute for Materials Science,JP,,rated: added by hand
+batteries,I899635006,Université Grenoble Alpes,FR,,rated: added by hand
+batteries,I71824836,Empa,CH,,rated: added by hand
+batteries,I16835326,University of St Andrews,GB,,rated: added by hand
+batteries,I160993911,Queensland University of Technology,AU,,rated: added by hand
+batteries,I59270414,Indian Institute of Science Bangalore,IN,,rated: added by hand
+nanomedicine,I19820366,Chinese Academy of Sciences,CN,2276,left out: government body or funder
+nanomedicine,I4210165038,University of Chinese Academy of Sciences,CN,791,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I183067930,Shanghai Jiao Tong University,CN,701,rated
+nanomedicine,I76130692,Zhejiang University,CN,622,rated
+nanomedicine,I24943067,Fudan University,CN,564,rated
+nanomedicine,I24185976,Sichuan University,CN,548,rated
+nanomedicine,I3923682,Soochow University,CN,503,rated
+nanomedicine,I180726961,Shenzhen University,CN,473,rated
+nanomedicine,I4210092888,Changchun Institute of Applied Chemistry,CN,465,rated
+nanomedicine,I136199984,Harvard University,US,459,rated
+nanomedicine,I157773358,Sun Yat-sen University,CN,435,rated
+nanomedicine,I126520041,University of Science and Technology of China,CN,431,rated
+nanomedicine,I116953780,Tongji University,CN,334,rated
+nanomedicine,I47720641,Huazhong University of Science and Technology,CN,333,rated
+nanomedicine,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,332,rated
+nanomedicine,I37461747,Wuhan University,CN,324,rated
+nanomedicine,I165932596,National University of Singapore,SG,321,rated
+nanomedicine,I4210141483,National Center for Nanoscience and Technology,CN,320,rated
+nanomedicine,I881766915,Nanjing University,CN,318,rated
+nanomedicine,I48633490,Mass General Brigham,US,316,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I99065089,Tsinghua University,CN,314,rated
+nanomedicine,I194450716,Jilin University,CN,293,rated
+nanomedicine,I172675005,Nanyang Technological University,SG,284,rated
+nanomedicine,I58200834,Southern Medical University,CN,282,rated
+nanomedicine,I20231570,Peking University,CN,281,rated
+nanomedicine,I161716053,China Pharmaceutical University,CN,261,rated
+nanomedicine,I205237279,Nankai University,CN,261,over the limit for its country
+nanomedicine,I162868743,Tianjin University,CN,258,over the limit for its country
+nanomedicine,I4210089761,West China Hospital of Sichuan University,CN,258,rated with Sichuan University
+nanomedicine,I1294671590,Centre National de la Recherche Scientifique,FR,257,left out: government body or funder
+nanomedicine,I134687103,Nanjing Tech University,CN,252,over the limit for its country
+nanomedicine,I90610280,South China University of Technology,CN,246,over the limit for its country
+nanomedicine,I159948400,Jinan University,CN,240,over the limit for its country
+nanomedicine,I1299022934,United States Department of Health and Human Services,US,237,left out: government body or funder
+nanomedicine,I63966007,Massachusetts Institute of Technology,US,232,rated
+nanomedicine,I139660479,Central South University,CN,228,over the limit for its country
+nanomedicine,I121934306,Tufts University,US,226,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I103890011,Shenyang Pharmaceutical University,CN,224,over the limit for its country
+nanomedicine,I191208505,Xiamen University,CN,224,over the limit for its country
+nanomedicine,I4210155088,Institute of Chemistry,CN,224,over the limit for its country
+nanomedicine,I76569877,Southeast University,CN,217,over the limit for its country
+nanomedicine,I177725633,Chinese University of Hong Kong,HK,214,rated
+nanomedicine,I4391768097,State Key Laboratory of Rare Earth Resources Utilization,CN,210,over the limit for its country
+nanomedicine,I1299303238,National Institutes of Health,US,209,rated
+nanomedicine,I75390827,Beijing University of Chemical Technology,CN,209,over the limit for its country
+nanomedicine,I4210163874,Shanghai Institute of Ceramics,CN,207,over the limit for its country
+nanomedicine,I1283280774,Brigham and Women's Hospital,US,197,rated
+nanomedicine,I154099455,Shandong University,CN,195,over the limit for its country
+nanomedicine,I4391768020,State Key Laboratory of High Performance Ceramics and Superfine Microstructure,CN,192,over the limit for its country
+nanomedicine,I27357992,Dalian University of Technology,CN,189,over the limit for its country
+nanomedicine,I204512498,University of Macau,MO,186,rated
+nanomedicine,I113940042,Shanghai University,CN,180,over the limit for its country
+nanomedicine,I38877650,Zhengzhou University,CN,179,over the limit for its country
+nanomedicine,I80947539,Fuzhou University,CN,169,over the limit for its country
+nanomedicine,I4210116048,Beijing National Laboratory for Molecular Sciences,CN,167,rated with Institute of Chemistry
+nanomedicine,I4391767660,State Key Laboratory of Fine Chemicals,CN,167,over the limit for its country
+nanomedicine,I41198531,Nanjing University of Posts and Telecommunications,CN,165,over the limit for its country
+nanomedicine,I124357947,University of London,GB,162,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I115228651,"Agency for Science, Technology and Research",SG,161,left out: government body or funder
+nanomedicine,I4391768003,State Key Laboratory of Biotherapy,CN,160,over the limit for its country
+nanomedicine,I4210112820,Shanghai Institute of Materia Medica,CN,156,over the limit for its country
+nanomedicine,I4210145761,Shenzhen Institutes of Advanced Technology,CN,155,over the limit for its country
+nanomedicine,I4391767646,State Key Laboratory of Medicinal Chemical Biology,CN,155,over the limit for its country
+nanomedicine,I4391767909,State Key Laboratory of Natural Medicine,CN,155,over the limit for its country
+nanomedicine,I87445476,Xi'an Jiaotong University,CN,155,over the limit for its country
+nanomedicine,I2801339556,Government of the Republic of Korea,KR,154,left out: government body or funder
+nanomedicine,I4210132741,Shanghai Tenth People's Hospital,CN,154,over the limit for its country
+nanomedicine,I28022161,King Saud University,SA,153,rated
+nanomedicine,I145487455,Cairo University,EG,152,rated
+nanomedicine,I197347611,Korea University,KR,150,rated
+nanomedicine,I27781120,Wenzhou Medical University,CN,149,over the limit for its country
+nanomedicine,I79576946,University of Pennsylvania,US,148,rated
+nanomedicine,I4210088243,National Institute of Biomedical Imaging and Bioengineering,US,147,rated with National Institutes of Health
+nanomedicine,I4390039253,Koch Institute for Integrative Cancer Research At MIT,US,146,rated with Massachusetts Institute of Technology
+nanomedicine,I182534213,Universidade do Porto,PT,144,rated
+nanomedicine,I4405271954,"Key Laboratory of Smart Drug Delivery, Ministry of Education",CN,144,over the limit for its country
+nanomedicine,I168719708,City University of Hong Kong,HK,142,rated
+nanomedicine,I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,141,over the limit for its country
+nanomedicine,I70640408,Tehran University of Medical Sciences,IR,140,rated
+nanomedicine,I163205636,Tabriz University of Medical Sciences,IR,138,rated
+nanomedicine,I4210128300,Institut de Chimie,FR,138,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I4387152098,Ministry of Science and ICT,KR,137,left out: government body or funder
+nanomedicine,I92039509,Guangzhou Medical University,CN,136,over the limit for its country
+nanomedicine,I151727225,Harbin Engineering University,CN,135,over the limit for its country
+nanomedicine,I165143802,The University of Queensland,AU,135,rated
+nanomedicine,I181326427,Donghua University,CN,134,over the limit for its country
+nanomedicine,I4210087915,Massachusetts General Hospital,US,133,rated
+nanomedicine,I4210158318,Second Affiliated Hospital of Zhejiang University,CN,132,over the limit for its country
+nanomedicine,I16609230,Hunan University,CN,130,over the limit for its country
+nanomedicine,I110525433,Islamic Azad University,IR,128,rated
+nanomedicine,I143593769,East China University of Science and Technology,CN,128,over the limit for its country
+nanomedicine,I200769079,Hong Kong University of Science and Technology,HK,126,rated
+nanomedicine,I83519826,Nanjing Medical University,CN,124,over the limit for its country
+nanomedicine,I2799351866,Government of India,IN,121,left out: government body or funder
+nanomedicine,I66867065,East China Normal University,CN,121,over the limit for its country
+nanomedicine,I114027177,University of North Carolina at Chapel Hill,US,120,rated
+nanomedicine,I185261750,University of Toronto,CA,120,rated
+nanomedicine,I4210129222,Wuhan Union Hospital,CN,120,rated with Huazhong University of Science and Technology
+nanomedicine,I4210152478,State Key Laboratory of Polymer Physics and Chemistry,CN,118,over the limit for its country
+nanomedicine,I3045169105,Southern University of Science and Technology,CN,117,over the limit for its country
+nanomedicine,I97018004,Stanford University,US,115,rated
+nanomedicine,I2800570007,Renji Hospital,CN,114,rated with Shanghai Jiao Tong University
+nanomedicine,I889458895,University of Hong Kong,HK,114,rated
+nanomedicine,I890469752,Ministry of Industry and Information Technology,CN,114,left out: government body or funder
+nanomedicine,I23946033,University of Tehran,IR,113,rated
+nanomedicine,I4210097066,Shanghai Ninth People's Hospital,CN,111,over the limit for its country
+nanomedicine,I4210145292,Shenzhen University Health Science Center,CN,110,over the limit for its country
+nanomedicine,I4391767758,State Key Laboratory of Drug Research,CN,110,over the limit for its country
+nanomedicine,I154526488,Inserm,FR,108,left out: government body or funder
+nanomedicine,I17145004,Northwestern Polytechnical University,CN,108,over the limit for its country
+nanomedicine,I4210092658,Harvard–MIT Division of Health Sciences and Technology,US,106,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I4405271368,State Key Laboratory of Radiation Medicine and Protection,CN,106,over the limit for its country
+nanomedicine,I4405272336,State Key Laboratory of Molecular Vaccinology and Molecular Diagnostics,CN,105,over the limit for its country
+nanomedicine,I45129253,University College London,GB,105,rated
+nanomedicine,I145311948,Johns Hopkins University,US,104,rated
+nanomedicine,I4405271766,State Key Laboratory of Chemical Resource Engineering,CN,104,over the limit for its country
+nanomedicine,I4210155236,National Research Council,IT,103,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I142108993,Southwest University,CN,100,over the limit for its country
+nanomedicine,I204983213,Harbin Institute of Technology,CN,100,over the limit for its country
+nanomedicine,I125839683,Beijing Institute of Technology,CN,99,over the limit for its country
+nanomedicine,I4387154005,State Key Laboratory of Digital Medical Engineering,CN,99,over the limit for its country
+nanomedicine,I4391768173,State Key Laboratory of Analytical Chemistry for Life Science,CN,99,over the limit for its country
+nanomedicine,I129708740,Fujian Medical University,CN,98,over the limit for its country
+nanomedicine,I4210135742,Shanghai First People's Hospital,CN,97,over the limit for its country
+nanomedicine,I4210159340,The Synergetic Innovation Center for Advanced Materials,CN,97,over the limit for its country
+nanomedicine,I4210111013,Nanjing Drum Tower Hospital,CN,95,over the limit for its country
+nanomedicine,I4210144908,National Research Council of Science and Technology,KR,95,left out: government body or funder
+nanomedicine,I4391768076,State Key Laboratory for Modification of Chemical Fibers and Polymer Materials,CN,95,over the limit for its country
+nanomedicine,I4210098460,Shanghai University of Traditional Chinese Medicine,CN,94,over the limit for its country
+nanomedicine,I4391767752,State Key Laboratory of Chemobiosensing and Chemometrics,CN,94,over the limit for its country
+nanomedicine,I56590836,Monash University,AU,94,rated
+nanomedicine,I173899330,Henan University,CN,93,over the limit for its country
+nanomedicine,I177933477,Second Military Medical University,CN,93,over the limit for its country
+nanomedicine,I2801752549,Biomedical Research Council,SG,93,left out: government body or funder
+nanomedicine,I4210120234,Zhongnan Hospital of Wuhan University,CN,93,over the limit for its country
+nanomedicine,I4210140689,Technical Institute of Physics and Chemistry,CN,93,over the limit for its country
+nanomedicine,I4405290272,Australian Institute for Bioengineering and Nanotechnology,AU,93,rated with The University of Queensland
+nanomedicine,I4210159865,Xiangya Hospital Central South University,CN,92,rated with Central South University
+nanomedicine,I158842170,Chongqing University,CN,91,over the limit for its country
+nanomedicine,I4210144482,Shanghai Sixth People's Hospital,CN,91,over the limit for its country
+nanomedicine,I4210127074,Zhongshan Hospital,CN,90,rated with Fudan University
+nanomedicine,I36258959,University of California San Diego,US,89,rated
+nanomedicine,I52357470,The Ohio State University,US,89,rated
+nanomedicine,I151075929,Army Medical University,CN,88,over the limit for its country
+nanomedicine,I4405277203,"Institute of Biomedical Engineering, Chinese Academy of Medical Sciences",CN,88,over the limit for its country
+nanomedicine,I2801357902,Instituto de Salud Carlos III,ES,87,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I4210103346,Nanfang Hospital,CN,87,rated with Southern Medical University
+nanomedicine,I4387152914,"Ministerio de Ciencia, Innovación y Universidades",ES,87,left out: government body or funder
+nanomedicine,I134820265,Consejo Superior de Investigaciones Científicas,ES,86,left out: government body or funder
+nanomedicine,I27837315,University of Michigan,US,86,rated
+nanomedicine,I74801974,The University of Tokyo,JP,86,rated
+nanomedicine,I139264467,Seoul National University,KR,85,rated
+nanomedicine,I4210127390,State Council of the People's Republic of China,CN,85,left out: government body or funder
+nanomedicine,I138925566,Ewha Womans University,KR,84,rated
+nanomedicine,I185163786,King Abdulaziz University,SA,84,rated
+nanomedicine,I75900474,Hubei University,CN,84,over the limit for its country
+nanomedicine,I848706,Sungkyunkwan University,KR,84,rated
+nanomedicine,I17974374,Universidade de São Paulo,BR,83,rated
+nanomedicine,I161318765,"University of California, Los Angeles",US,82,rated
+nanomedicine,I4210125137,First Hospital of Jilin University,CN,82,over the limit for its country
+nanomedicine,I130701444,Georgia Institute of Technology,US,81,rated
+nanomedicine,I183519381,Capital Medical University,CN,80,over the limit for its country
+nanomedicine,I4210105608,ShenZhen People’s Hospital,CN,80,over the limit for its country
+nanomedicine,I4210134808,Ministry of Science and Technology,IN,80,left out: government body or funder
+nanomedicine,I1313323035,Russian Academy of Sciences,RU,79,left out: government body or funder
+nanomedicine,I19716509,Jamia Hamdard,IN,79,rated
+nanomedicine,I87780372,Chongqing Medical University,CN,79,over the limit for its country
+nanomedicine,I108688024,Qingdao University,CN,78,over the limit for its country
+nanomedicine,I133731052,University of Helsinki,FI,77,rated
+nanomedicine,I150468666,Emory University,US,77,rated
+nanomedicine,I160354086,Guangxi Medical University,CN,77,over the limit for its country
+nanomedicine,I4210133325,Institute of Process Engineering,CN,77,over the limit for its country
+nanomedicine,I4391768043,State Key Laboratory of Oral Diseases,CN,77,over the limit for its country
+nanomedicine,I4405270142,"Wenzhou Institute, University of Chinese Academy of Sciences",CN,77,over the limit for its country
+nanomedicine,I53411278,Chengdu University of Traditional Chinese Medicine,CN,77,over the limit for its country
+nanomedicine,I150229711,University of Electronic Science and Technology of China,CN,76,over the limit for its country
+nanomedicine,I154570441,"University of California, Santa Barbara",US,76,rated
+nanomedicine,I4210097509,Second Affiliated Hospital of Chongqing Medical University,CN,76,over the limit for its country
+nanomedicine,I4210166576,First Affiliated Hospital Zhejiang University,CN,76,rated with Zhejiang University
+nanomedicine,I83558840,Universidade Nova de Lisboa,PT,76,rated
+nanomedicine,I199305430,Nantong University,CN,75,over the limit for its country
+nanomedicine,I4405255871,Collaborative Innovation Center of Suzhou Nano Science and Technology,CN,75,over the limit for its country
+nanomedicine,I131434179,Nanjing University of Chinese Medicine,CN,74,over the limit for its country
+nanomedicine,I149899117,Max Planck Society,DE,74,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I165560825,Mashhad University of Medical Sciences,IR,74,rated
+nanomedicine,I76903346,University of Coimbra,PT,74,rated
+nanomedicine,I111599522,Jiangnan University,CN,73,over the limit for its country
+nanomedicine,I2802390878,Sir Run Run Shaw Hospital,CN,73,over the limit for its country
+nanomedicine,I30771326,Italian Institute of Technology,IT,73,rated
+nanomedicine,I133868755,Shanghai Medical College of Fudan University,CN,72,rated with Fudan University
+nanomedicine,I141649914,Nanchang University,CN,72,"tied at the cut, not taken"
+nanomedicine,I141945490,University of British Columbia,CA,72,rated
+nanomedicine,I142608572,Prince Sattam Bin Abdulaziz University,SA,72,rated
+nanomedicine,I197869895,Anhui Medical University,CN,72,"tied at the cut, not taken"
+nanomedicine,I2801556517,Ruijin Hospital,CN,72,"tied at the cut, not taken"
+nanomedicine,I31746571,UNSW Sydney,AU,72,rated
+nanomedicine,I4210115082,Centro de Investigación Biomédica en Red,ES,72,"left out: network, umbrella body, wrong or doubled record"
+nanomedicine,I4210163399,Shandong First Medical University,CN,72,"tied at the cut, not taken"
+nanomedicine,I75573869,Institute of Molecular and Cell Biology,SG,72,rated
+nanomedicine,I12912129,Northeastern University,US,,rated: added by hand
+nanomedicine,I86519309,The University of Texas at Austin,US,,rated: added by hand
+nanomedicine,I111979921,Northwestern University,US,,rated: added by hand
+nanomedicine,I32971472,Yale University,US,,rated: added by hand
+nanomedicine,I193662353,Utrecht University,NL,,rated: added by hand
+nanomedicine,I121797337,Leiden University,NL,,rated: added by hand
+nanomedicine,I197323543,Johannes Gutenberg University Mainz,DE,,rated: added by hand
+nanomedicine,I200284239,Universidade de Santiago de Compostela,ES,,rated: added by hand
+nanomedicine,I277688954,Université Paris-Saclay,FR,,rated: added by hand
+nanomedicine,I35440088,ETH Zurich,CH,,rated: added by hand
+nanomedicine,I1850255,University of Basel,CH,,rated: added by hand
+nanomedicine,I142263535,University of Nottingham,GB,,rated: added by hand
+nanomedicine,I126231945,Queen's University Belfast,GB,,rated: added by hand
+nanomedicine,I16391192,Tel Aviv University,IL,,rated: added by hand
+nanomedicine,I174306211,Technion – Israel Institute of Technology,IL,,rated: added by hand
+nanomedicine,I205349734,Hokkaido University,JP,,rated: added by hand
+nanomedicine,I22299242,Kyoto University,JP,,rated: added by hand
+nanomedicine,I8204097,Ludwig-Maximilians-Universität München,DE,,rated: added by hand
+nanomedicine,I887968799,RWTH Aachen University,DE,,rated: added by hand
+nanomedicine,I124055696,University of Copenhagen,DK,,rated: added by hand
+nanomedicine,I28407311,University of Manchester,GB,,rated: added by hand
+cell-cycle,I1294671590,Centre National de la Recherche Scientifique,FR,320,left out: government body or funder
+cell-cycle,I136199984,Harvard University,US,253,rated
+cell-cycle,I4210096427,Institut des Sciences Biologiques,FR,219,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I19820366,Chinese Academy of Sciences,CN,214,left out: government body or funder
+cell-cycle,I1344073410,Howard Hughes Medical Institute,US,212,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I4210087105,UK Research and Innovation,GB,185,left out: government body or funder
+cell-cycle,I154526488,Inserm,FR,183,left out: government body or funder
+cell-cycle,I149899117,Max Planck Society,DE,181,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I124357947,University of London,GB,162,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I90344618,Medical Research Council,GB,147,left out: government body or funder
+cell-cycle,I1299022934,United States Department of Health and Human Services,US,140,left out: government body or funder
+cell-cycle,I1299303238,National Institutes of Health,US,139,rated
+cell-cycle,I97018004,Stanford University,US,129,rated
+cell-cycle,I40120149,University of Oxford,GB,110,rated
+cell-cycle,I241749,University of Cambridge,GB,106,rated
+cell-cycle,I2746051580,Université Paris Sciences et Lettres,FR,102,rated with École Normale Supérieure - PSL
+cell-cycle,I87048295,Wellcome Trust,GB,101,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I1305996414,Helmholtz Association of German Research Centres,DE,100,left out: government body or funder
+cell-cycle,I39804081,Sorbonne Université,FR,100,rated
+cell-cycle,I204730241,Université Paris Cité,FR,98,rated
+cell-cycle,I48633490,Mass General Brigham,US,97,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I145311948,Johns Hopkins University,US,95,rated
+cell-cycle,I24943067,Fudan University,CN,94,rated
+cell-cycle,I4210165038,University of Chinese Academy of Sciences,CN,94,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I180670191,"University of California, San Francisco",US,91,rated
+cell-cycle,I4210117453,Dana-Farber Cancer Institute,US,86,rated
+cell-cycle,I183067930,Shanghai Jiao Tong University,CN,85,rated
+cell-cycle,I4210140884,National Cancer Institute,US,84,rated with National Institutes of Health
+cell-cycle,I277688954,Université Paris-Saclay,FR,83,rated
+cell-cycle,I124055696,University of Copenhagen,DK,81,rated
+cell-cycle,I79576946,University of Pennsylvania,US,81,rated
+cell-cycle,I98677209,University of Edinburgh,GB,80,rated
+cell-cycle,I36258959,University of California San Diego,US,78,rated
+cell-cycle,I134820265,Consejo Superior de Investigaciones Científicas,ES,76,left out: government body or funder
+cell-cycle,I107606265,Broad Institute,US,73,rated
+cell-cycle,I45129253,University College London,GB,73,rated
+cell-cycle,I63966007,Massachusetts Institute of Technology,US,73,rated
+cell-cycle,I1343551460,The University of Texas MD Anderson Cancer Center,US,72,rated
+cell-cycle,I4210088668,"Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",FR,72,left out: government body or funder
+cell-cycle,I76130692,Zhejiang University,CN,72,rated
+cell-cycle,I205783295,Cornell University,US,71,rated
+cell-cycle,I2801081054,The Francis Crick Institute,GB,70,rated
+cell-cycle,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,69,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I114027177,University of North Carolina at Chapel Hill,US,68,rated
+cell-cycle,I80043,Institut Curie,FR,68,rated
+cell-cycle,I20231570,Peking University,CN,67,rated
+cell-cycle,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,67,left out: government body or funder
+cell-cycle,I4210127390,State Council of the People's Republic of China,CN,66,left out: government body or funder
+cell-cycle,I1334819555,Memorial Sloan Kettering Cancer Center,US,65,rated
+cell-cycle,I83519826,Nanjing Medical University,CN,65,rated
+cell-cycle,I4210138560,European Molecular Biology Laboratory,DE,64,rated
+cell-cycle,I121934306,Tufts University,US,62,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I201448701,University of Washington,US,62,rated
+cell-cycle,I8204097,Ludwig-Maximilians-Universität München,DE,62,rated
+cell-cycle,I867280407,The University of Texas Southwestern Medical Center,US,61,rated
+cell-cycle,I169381384,University of Groningen,NL,59,rated
+cell-cycle,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,59,left out: government body or funder
+cell-cycle,I4210087915,Massachusetts General Hospital,US,59,rated
+cell-cycle,I4210137306,Stanford Medicine,US,59,rated with Stanford University
+cell-cycle,I185261750,University of Toronto,CA,57,rated
+cell-cycle,I223822909,Heidelberg University,DE,54,rated
+cell-cycle,I157536573,Institut Pasteur,FR,53,rated
+cell-cycle,I204465549,Washington University in St. Louis,US,53,rated
+cell-cycle,I157773358,Sun Yat-sen University,CN,52,rated
+cell-cycle,I19894307,Université de Montpellier,FR,52,rated
+cell-cycle,I3018483916,University Medical Center Utrecht,NL,52,rated
+cell-cycle,I4210151987,Ministry of Agriculture and Rural Affairs,CN,52,left out: government body or funder
+cell-cycle,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,51,rated
+cell-cycle,I4210149717,Center for Cancer Research,US,51,rated with National Institutes of Health
+cell-cycle,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,50,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I47508984,Imperial College London,GB,50,rated
+cell-cycle,I47720641,Huazhong University of Science and Technology,CN,49,rated
+cell-cycle,I17937529,German Cancer Research Center,DE,48,rated
+cell-cycle,I32971472,Yale University,US,48,rated
+cell-cycle,I4210113668,Direction de la Recherche Fondamentale,FR,48,left out: government body or funder
+cell-cycle,I592451,Indiana University,US,48,rated with Indiana University Bloomington
+cell-cycle,I99065089,Tsinghua University,CN,48,rated
+cell-cycle,I27837315,University of Michigan,US,47,rated
+cell-cycle,I2801316944,Cancer Research UK,GB,47,left out: government body or funder
+cell-cycle,I95457486,"University of California, Berkeley",US,46,rated: added by hand
+cell-cycle,I1283280774,Brigham and Women's Hospital,US,45,over the limit for its country
+cell-cycle,I193662353,Utrecht University,NL,45,rated
+cell-cycle,I2802476451,Wellcome Sanger Institute,GB,45,rated
+cell-cycle,I28166907,Karolinska Institutet,SE,45,rated
+cell-cycle,I4210111138,Oncode Institute,NL,45,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I4387153040,CERCA Institution,ES,45,left out: government body or funder
+cell-cycle,I1330342723,Mayo Clinic,US,44,over the limit for its country
+cell-cycle,I57206974,New York University,US,44,over the limit for its country
+cell-cycle,I58200834,Southern Medical University,CN,44,rated
+cell-cycle,I181547552,Baylor College of Medicine,US,43,over the limit for its country
+cell-cycle,I2801539370,Harris Health System,US,43,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I4210110652,RIKEN,JP,43,rated
+cell-cycle,I4210150093,Max Planck Institute of Biochemistry,DE,43,rated
+cell-cycle,I116953780,Tongji University,CN,42,rated
+cell-cycle,I139660479,Central South University,CN,42,rated
+cell-cycle,I154099455,Shandong University,CN,42,rated
+cell-cycle,I170203145,MRC Laboratory of Molecular Biology,GB,42,rated
+cell-cycle,I2799693246,Biotechnology and Biological Sciences Research Council,GB,42,left out: government body or funder
+cell-cycle,I4387153466,Weill Cornell Medicine,US,42,rated with Cornell University
+cell-cycle,I1288882113,Boston Children's Hospital,US,41,over the limit for its country
+cell-cycle,I165932596,National University of Singapore,SG,41,rated
+cell-cycle,I83399316,Rockefeller University,US,41,rated: added by hand
+cell-cycle,I99464096,KU Leuven,BE,41,rated
+cell-cycle,I1319490839,"Ministry of Education, Culture, Sports, Science and Technology",JP,40,left out: government body or funder
+cell-cycle,I16391192,Tel Aviv University,IL,40,rated
+cell-cycle,I2799503643,Columbia University Irving Medical Center,US,40,rated with Columbia University
+cell-cycle,I114457229,University of Geneva,CH,39,rated
+cell-cycle,I1330989302,United States Department of Energy,US,39,left out: government body or funder
+cell-cycle,I170201317,University of Pittsburgh,US,39,over the limit for its country
+cell-cycle,I183519381,Capital Medical University,CN,39,rated
+cell-cycle,I2800139495,Science for Life Laboratory,SE,39,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I1334415907,University Medical Center Groningen,NL,38,rated
+cell-cycle,I141945490,University of British Columbia,CA,38,rated
+cell-cycle,I35440088,ETH Zurich,CH,38,rated
+cell-cycle,I115228651,"Agency for Science, Technology and Research",SG,37,left out: government body or funder
+cell-cycle,I40347166,University of Chicago,US,37,over the limit for its country
+cell-cycle,I78650965,Technische Universität Dresden,DE,37,rated
+cell-cycle,I161318765,"University of California, Los Angeles",US,36,over the limit for its country
+cell-cycle,I183935753,King's College London,GB,36,rated
+cell-cycle,I202391551,Czech Academy of Sciences,CZ,36,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I202697423,University of Zurich,CH,36,rated
+cell-cycle,I37461747,Wuhan University,CN,36,rated
+cell-cycle,I4210138501,Chinese Academy of Agricultural Sciences,CN,36,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I62916508,Technical University of Munich,DE,36,rated
+cell-cycle,I102197404,Université Paris-Sud,FR,35,rated with Université Paris-Saclay
+cell-cycle,I150468666,Emory University,US,35,over the limit for its country
+cell-cycle,I177639307,University of Dundee,GB,35,rated
+cell-cycle,I24185976,Sichuan University,CN,35,rated
+cell-cycle,I315704651,Leibniz Association,DE,35,left out: government body or funder
+cell-cycle,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,35,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I4390039329,UNC Lineberger Comprehensive Cancer Center,US,35,rated with University of North Carolina at Chapel Hill
+cell-cycle,I111979921,Northwestern University,US,34,over the limit for its country
+cell-cycle,I203339264,Université de Lyon,FR,34,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I4210152119,Jiangsu Province Hospital,CN,34,rated with Nanjing Medical University
+cell-cycle,I74801974,The University of Tokyo,JP,34,rated
+cell-cycle,I84884186,Newcastle University,GB,34,rated
+cell-cycle,I100532134,Lyon 1 Université,FR,33,rated
+cell-cycle,I130238516,University of Minnesota,US,33,over the limit for its country
+cell-cycle,I1322597698,Royal Netherlands Academy of Arts and Sciences,NL,33,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I170897317,Duke University,US,33,over the limit for its country
+cell-cycle,I189158943,University of Milan,IT,33,rated
+cell-cycle,I4210142901,Vienna Biocenter,AT,33,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I4391768242,State Key Laboratory of Genetic Engineering,CN,33,rated with Fudan University
+cell-cycle,I84218800,"University of California, Davis",US,33,over the limit for its country
+cell-cycle,I165779595,The University of Melbourne,AU,32,rated
+cell-cycle,I4210160507,Center for Life Sciences,CN,32,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I126520041,University of Science and Technology of China,CN,31,rated
+cell-cycle,I142947616,Institute of Cancer Research,GB,31,rated
+cell-cycle,I185103710,"University of California, Santa Cruz",US,31,over the limit for its country
+cell-cycle,I39565521,Office of Science,US,31,left out: government body or funder
+cell-cycle,I4210100286,Biohub,US,31,over the limit for its country
+cell-cycle,I4210121800,Chan Zuckerberg Initiative (United States),US,31,left out: government body or funder
+cell-cycle,I4210150094,Ludwig Cancer Research,US,31,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I52158045,China Agricultural University,CN,31,rated
+cell-cycle,I123387679,Uppsala University,SE,30,rated
+cell-cycle,I135310074,University of Wisconsin–Madison,US,30,over the limit for its country
+cell-cycle,I2801134892,Novo Nordisk Foundation,DK,30,left out: government body or funder
+cell-cycle,I2801752549,Biomedical Research Council,SG,30,left out: government body or funder
+cell-cycle,I2801952686,Erasmus MC,NL,30,rated
+cell-cycle,I4210089486,Fred Hutch Cancer Center,US,30,over the limit for its country
+cell-cycle,I4210155236,National Research Council,IT,30,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I76134821,Medical University of Vienna,AT,30,rated
+cell-cycle,I78577930,Columbia University,US,30,over the limit for its country
+cell-cycle,I130769515,Pennsylvania State University,US,29,over the limit for its country
+cell-cycle,I20089843,Princeton University,US,29,over the limit for its country
+cell-cycle,I2898336195,The Netherlands Cancer Institute,NL,29,rated
+cell-cycle,I4210086933,NYU Langone Health,US,29,rated with New York University
+cell-cycle,I4387154366,Université Paris Diderot,FR,29,rated with Université Paris Cité
+cell-cycle,I4390039253,Koch Institute for Integrative Cancer Research At MIT,US,29,rated with Massachusetts Institute of Technology
+cell-cycle,I79619799,University of Birmingham,GB,29,rated
+cell-cycle,I899635006,Université Grenoble Alpes,FR,29,rated
+cell-cycle,I98285908,The University of Osaka,JP,29,rated
+cell-cycle,I102322142,"Rutgers, The State University of New Jersey",US,28,"tied at the cut, not taken"
+cell-cycle,I1320796813,Mount Sinai Health System,US,28,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I166722992,University of Massachusetts Chan Medical School,US,28,"tied at the cut, not taken"
+cell-cycle,I1850255,University of Basel,CH,28,rated
+cell-cycle,I21491767,Aix-Marseille Université,FR,28,"tied at the cut, not taken"
+cell-cycle,I32389192,University of Alabama at Birmingham,US,28,"tied at the cut, not taken"
+cell-cycle,I4210120234,Zhongnan Hospital of Wuhan University,CN,28,"tied at the cut, not taken"
+cell-cycle,I4210132884,Barcelona Institute of Science and Technology,ES,28,"left out: network, umbrella body, wrong or doubled record"
+cell-cycle,I2750212522,Cold Spring Harbor Laboratory,US,,rated: added by hand
+cell-cycle,I195525897,Research Institute of Molecular Pathology,AT,,rated: added by hand
+cell-cycle,I4210130622,Max Planck Institute of Molecular Physiology,DE,,rated: added by hand
+cell-cycle,I4387154714,Max Planck Institute for Multidisciplinary Sciences,DE,,rated: added by hand
+cell-cycle,I4210089594,Spanish National Cancer Research Centre,ES,,rated: added by hand
+cell-cycle,I162608824,University of Sussex,GB,,rated: added by hand
+cell-cycle,I39555362,University of Warwick,GB,,rated: added by hand
+developmental-biology,I136199984,Harvard University,US,255,rated
+developmental-biology,I241749,University of Cambridge,GB,189,rated
+developmental-biology,I4210087105,UK Research and Innovation,GB,181,left out: government body or funder
+developmental-biology,I97018004,Stanford University,US,170,rated
+developmental-biology,I90344618,Medical Research Council,GB,166,left out: government body or funder
+developmental-biology,I1344073410,Howard Hughes Medical Institute,US,148,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I1294671590,Centre National de la Recherche Scientifique,FR,147,left out: government body or funder
+developmental-biology,I19820366,Chinese Academy of Sciences,CN,147,left out: government body or funder
+developmental-biology,I149899117,Max Planck Society,DE,132,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I154526488,Inserm,FR,132,left out: government body or funder
+developmental-biology,I4210137306,Stanford Medicine,US,127,rated with Stanford University
+developmental-biology,I87048295,Wellcome Trust,GB,124,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I22299242,Kyoto University,JP,109,rated
+developmental-biology,I4210096427,Institut des Sciences Biologiques,FR,104,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I1305996414,Helmholtz Association of German Research Centres,DE,103,left out: government body or funder
+developmental-biology,I124357947,University of London,GB,102,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I48633490,Mass General Brigham,US,102,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I180670191,"University of California, San Francisco",US,93,rated
+developmental-biology,I4210157861,Harvard Stem Cell Institute,US,86,rated with Harvard University
+developmental-biology,I21196054,Wellcome/MRC Cambridge Stem Cell Institute,GB,81,rated with University of Cambridge
+developmental-biology,I4405264757,"Center for iPS Cell Research and Application, Kyoto University",JP,78,rated with Kyoto University
+developmental-biology,I1288882113,Boston Children's Hospital,US,74,rated
+developmental-biology,I1299022934,United States Department of Health and Human Services,US,74,left out: government body or funder
+developmental-biology,I28166907,Karolinska Institutet,SE,72,rated
+developmental-biology,I1299303238,National Institutes of Health,US,71,rated
+developmental-biology,I2801081054,The Francis Crick Institute,GB,71,rated
+developmental-biology,I4210165038,University of Chinese Academy of Sciences,CN,68,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I4394709089,Institute for Stem Cell Biology and Regenerative Medicine,US,67,rated with Stanford University
+developmental-biology,I36258959,University of California San Diego,US,66,rated
+developmental-biology,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,65,left out: government body or funder
+developmental-biology,I4210138560,European Molecular Biology Laboratory,DE,65,rated
+developmental-biology,I45129253,University College London,GB,65,rated
+developmental-biology,I27837315,University of Michigan,US,64,rated
+developmental-biology,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,64,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I79576946,University of Pennsylvania,US,63,rated
+developmental-biology,I20231570,Peking University,CN,61,rated
+developmental-biology,I3018483916,University Medical Center Utrecht,NL,60,rated
+developmental-biology,I121934306,Tufts University,US,59,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I201448701,University of Washington,US,59,rated
+developmental-biology,I99065089,Tsinghua University,CN,58,rated
+developmental-biology,I1319490839,"Ministry of Education, Culture, Sports, Science and Technology",JP,57,left out: government body or funder
+developmental-biology,I170897317,Duke University,US,57,rated
+developmental-biology,I185261750,University of Toronto,CA,57,rated
+developmental-biology,I205783295,Cornell University,US,57,rated
+developmental-biology,I4210110652,RIKEN,JP,57,rated
+developmental-biology,I107606265,Broad Institute,US,56,rated
+developmental-biology,I165932596,National University of Singapore,SG,56,rated
+developmental-biology,I4210087915,Massachusetts General Hospital,US,56,rated
+developmental-biology,I2801316944,Cancer Research UK,GB,55,left out: government body or funder
+developmental-biology,I39804081,Sorbonne Université,FR,55,rated
+developmental-biology,I40120149,University of Oxford,GB,55,rated
+developmental-biology,I1322597698,Royal Netherlands Academy of Arts and Sciences,NL,54,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I1285204247,Cincinnati Children's Hospital Medical Center,US,53,rated
+developmental-biology,I63966007,Massachusetts Institute of Technology,US,53,rated
+developmental-biology,I161318765,"University of California, Los Angeles",US,52,rated
+developmental-biology,I4210117453,Dana-Farber Cancer Institute,US,52,rated
+developmental-biology,I1283280774,Brigham and Women's Hospital,US,51,rated
+developmental-biology,I204465549,Washington University in St. Louis,US,51,rated
+developmental-biology,I867280407,The University of Texas Southwestern Medical Center,US,51,rated
+developmental-biology,I2802476451,Wellcome Sanger Institute,GB,49,rated
+developmental-biology,I4210115206,Hubrecht Institute for Developmental Biology and Stem Cell Research,NL,48,rated
+developmental-biology,I145311948,Johns Hopkins University,US,47,over the limit for its country
+developmental-biology,I32971472,Yale University,US,46,over the limit for its country
+developmental-biology,I4210160507,Center for Life Sciences,CN,46,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I135310074,University of Wisconsin–Madison,US,44,over the limit for its country
+developmental-biology,I5124864,École Polytechnique Fédérale de Lausanne,CH,44,rated
+developmental-biology,I1334819555,Memorial Sloan Kettering Cancer Center,US,43,over the limit for its country
+developmental-biology,I2800006345,Leiden University Medical Center,NL,42,rated
+developmental-biology,I4210167311,Institute of Zoology,CN,42,rated
+developmental-biology,I74801974,The University of Tokyo,JP,42,rated
+developmental-biology,I7877124,Charité – Universitätsmedizin Berlin,DE,42,rated
+developmental-biology,I98677209,University of Edinburgh,GB,42,rated
+developmental-biology,I204730241,Université Paris Cité,FR,41,rated
+developmental-biology,I115228651,"Agency for Science, Technology and Research",SG,40,left out: government body or funder
+developmental-biology,I1321430492,Gladstone Institutes,US,40,over the limit for its country
+developmental-biology,I183067930,Shanghai Jiao Tong University,CN,40,rated
+developmental-biology,I223822909,Heidelberg University,DE,40,rated
+developmental-biology,I2802148028,Guangzhou Institutes of Biomedicine and Health,CN,40,rated
+developmental-biology,I4387153040,CERCA Institution,ES,40,left out: government body or funder
+developmental-biology,I78577930,Columbia University,US,40,rated: added by hand
+developmental-biology,I78650965,Technische Universität Dresden,DE,40,rated
+developmental-biology,I98285908,The University of Osaka,JP,40,rated
+developmental-biology,I122411786,California Institute of Technology,US,39,rated: added by hand
+developmental-biology,I124055696,University of Copenhagen,DK,39,rated
+developmental-biology,I63135867,University of Cincinnati,US,38,over the limit for its country
+developmental-biology,I83399316,Rockefeller University,US,38,rated: added by hand
+developmental-biology,I2746051580,Université Paris Sciences et Lettres,FR,37,rated with École Normale Supérieure - PSL
+developmental-biology,I2801752549,Biomedical Research Council,SG,37,left out: government body or funder
+developmental-biology,I57206974,New York University,US,37,over the limit for its country
+developmental-biology,I95457486,"University of California, Berkeley",US,37,rated: added by hand
+developmental-biology,I118019719,F. Hoffmann-La Roche AG,CH,36,left out: company
+developmental-biology,I183935753,King's College London,GB,36,rated
+developmental-biology,I56590836,Monash University,AU,36,rated
+developmental-biology,I1320796813,Mount Sinai Health System,US,35,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I138211613,Austrian Academy of Sciences,AT,35,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I187531555,Lund University,SE,35,rated
+developmental-biology,I205582932,Max Delbrück Center,DE,35,rated
+developmental-biology,I4405269264,Stanford Cardiovascular Institute,US,35,rated with Stanford University
+developmental-biology,I165779595,The University of Melbourne,AU,34,rated
+developmental-biology,I2801339556,Government of the Republic of Korea,KR,34,left out: government body or funder
+developmental-biology,I4210159854,Max Planck Institute of Molecular Cell Biology and Genetics,DE,34,rated
+developmental-biology,I4387153466,Weill Cornell Medicine,US,34,rated with Cornell University
+developmental-biology,I76130692,Zhejiang University,CN,34,rated
+developmental-biology,I98704320,Icahn School of Medicine at Mount Sinai,US,34,over the limit for its country
+developmental-biology,I114027177,University of North Carolina at Chapel Hill,US,33,over the limit for its country
+developmental-biology,I203951103,Keio University,JP,33,rated
+developmental-biology,I2799693246,Biotechnology and Biological Sciences Research Council,GB,33,left out: government body or funder
+developmental-biology,I2801782436,The Gurdon Institute,GB,33,rated with University of Cambridge
+developmental-biology,I4210127591,German Centre for Cardiovascular Research,DE,33,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I76134821,Medical University of Vienna,AT,33,rated
+developmental-biology,I125523173,Institute of Molecular Biotechnology,AT,32,rated
+developmental-biology,I24943067,Fudan University,CN,32,rated
+developmental-biology,I116953780,Tongji University,CN,30,rated
+developmental-biology,I1302113299,Babraham Institute,GB,30,rated
+developmental-biology,I40347166,University of Chicago,US,30,over the limit for its country
+developmental-biology,I4387152098,Ministry of Science and ICT,KR,30,left out: government body or funder
+developmental-biology,I92039509,Guangzhou Medical University,CN,30,rated
+developmental-biology,I99464096,KU Leuven,BE,30,rated
+developmental-biology,I1307098950,Salk Institute for Biological Studies,US,29,over the limit for its country
+developmental-biology,I34809795,Medizinische Hochschule Hannover,DE,29,rated
+developmental-biology,I4210106477,Shanghai Institutes for Biological Sciences,CN,29,rated with Center for Excellence in Molecular Cell Science
+developmental-biology,I4210142901,Vienna Biocenter,AT,29,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I53964585,Weizmann Institute of Science,IL,29,rated
+developmental-biology,I157773358,Sun Yat-sen University,CN,28,rated
+developmental-biology,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,28,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I1330342723,Mayo Clinic,US,27,over the limit for its country
+developmental-biology,I20089843,Princeton University,US,27,rated: added by hand
+developmental-biology,I2799503643,Columbia University Irving Medical Center,US,27,rated with Columbia University
+developmental-biology,I32389192,University of Alabama at Birmingham,US,27,over the limit for its country
+developmental-biology,I111088046,Boston University,US,26,over the limit for its country
+developmental-biology,I1174212,University of Southern California,US,26,over the limit for its country
+developmental-biology,I134820265,Consejo Superior de Investigaciones Científicas,ES,26,left out: government body or funder
+developmental-biology,I4210111138,Oncode Institute,NL,26,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I4210126319,Duke-NUS Medical School,SG,26,rated
+developmental-biology,I4400009020,Institute of Science Tokyo,JP,26,rated
+developmental-biology,I1303153112,European Bioinformatics Institute,GB,25,rated with European Molecular Biology Laboratory
+developmental-biology,I157536573,Institut Pasteur,FR,25,rated
+developmental-biology,I17937529,German Cancer Research Center,DE,25,rated
+developmental-biology,I202697423,University of Zurich,CH,25,rated
+developmental-biology,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,25,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I47508984,Imperial College London,GB,25,rated
+developmental-biology,I58200834,Southern Medical University,CN,25,rated
+developmental-biology,I1322918889,United States Department of Veterans Affairs,US,24,left out: government body or funder
+developmental-biology,I1343551460,The University of Texas MD Anderson Cancer Center,US,24,over the limit for its country
+developmental-biology,I170203145,MRC Laboratory of Molecular Biology,GB,24,rated
+developmental-biology,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,24,rated
+developmental-biology,I2799886695,Veterans Health Administration,US,24,left out: government body or funder
+developmental-biology,I2801317318,The Hospital for Sick Children,CA,24,rated
+developmental-biology,I2801357902,Instituto de Salud Carlos III,ES,24,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I3018134672,Helmholtz Munich,DE,24,rated
+developmental-biology,I4210086780,Japan Science and Technology Agency,JP,24,left out: government body or funder
+developmental-biology,I4387152914,"Ministerio de Ciencia, Innovación y Universidades",ES,24,left out: government body or funder
+developmental-biology,I44142251,Wyss Institute for Biologically Inspired Engineering,US,24,rated with Harvard University
+developmental-biology,I1325899441,University Health Network,CA,23,rated
+developmental-biology,I150468666,Emory University,US,23,over the limit for its country
+developmental-biology,I180923762,University of Cologne,DE,23,rated
+developmental-biology,I28407311,University of Manchester,GB,23,rated
+developmental-biology,I35440088,ETH Zurich,CH,23,rated
+developmental-biology,I4210151833,Amsterdam UMC,NL,23,rated
+developmental-biology,I51713134,University of Colorado Anschutz,US,23,over the limit for its country
+developmental-biology,I11932220,Institució Catalana de Recerca i Estudis Avançats,ES,22,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I129604602,The University of Sydney,AU,22,rated
+developmental-biology,I130238516,University of Minnesota,US,22,over the limit for its country
+developmental-biology,I165143802,The University of Queensland,AU,22,rated
+developmental-biology,I277688954,Université Paris-Saclay,FR,22,rated
+developmental-biology,I2801037857,Government of Victoria,AU,22,left out: government body or funder
+developmental-biology,I2801134892,Novo Nordisk Foundation,DK,22,left out: government body or funder
+developmental-biology,I2801239119,Australian Regenerative Medicine Institute,AU,22,rated with Monash University
+developmental-biology,I4210121447,Center for Excellence in Molecular Cell Science,CN,22,rated
+developmental-biology,I4405286343,"Institute for the Advanced Study of Human Biology, Kyoto University",JP,22,rated with Kyoto University
+developmental-biology,I8204097,Ludwig-Maximilians-Universität München,DE,22,rated
+developmental-biology,I1335113835,Karolinska University Hospital,SE,21,rated with Karolinska Institutet
+developmental-biology,I133731052,University of Helsinki,FI,21,rated
+developmental-biology,I135598925,Kyushu University,JP,21,rated
+developmental-biology,I145872427,Radboud University Nijmegen,NL,21,"tied at the cut, not taken"
+developmental-biology,I1850255,University of Basel,CH,21,"tied at the cut, not taken"
+developmental-biology,I199525922,National Institutes of Natural Sciences,JP,21,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I21491767,Aix-Marseille Université,FR,21,"tied at the cut, not taken"
+developmental-biology,I223532165,University of Utah,US,21,"tied at the cut, not taken"
+developmental-biology,I4210107668,Guangzhou Regenerative Medicine and Health Guangdong Laboratory,CN,21,rated with Guangzhou Institutes of Biomedicine and Health
+developmental-biology,I4210132884,Barcelona Institute of Science and Technology,ES,21,"left out: network, umbrella body, wrong or doubled record"
+developmental-biology,I4387154366,Université Paris Diderot,FR,21,rated with Université Paris Cité
+developmental-biology,I62916508,Technical University of Munich,DE,21,"tied at the cut, not taken"
+developmental-biology,I75573869,Institute of Molecular and Cell Biology,SG,21,"tied at the cut, not taken"
+developmental-biology,I80043,Institut Curie,FR,21,"tied at the cut, not taken"
+developmental-biology,I114131015,Stowers Institute for Medical Research,US,,rated: added by hand
+developmental-biology,I4210165766,Max Planck Institute for Biology,DE,,rated: added by hand
+developmental-biology,I100288624,John Innes Centre,GB,,rated: added by hand
+developmental-biology,I68947357,Université de Strasbourg,FR,,rated: added by hand
+developmental-biology,I4210137962,Centre for Genomic Regulation,ES,,rated: added by hand
+cancer-plasticity,I136199984,Harvard University,US,427,rated
+cancer-plasticity,I24943067,Fudan University,CN,400,rated
+cancer-plasticity,I157773358,Sun Yat-sen University,CN,398,rated
+cancer-plasticity,I183067930,Shanghai Jiao Tong University,CN,384,rated
+cancer-plasticity,I154526488,Inserm,FR,357,left out: government body or funder
+cancer-plasticity,I1343551460,The University of Texas MD Anderson Cancer Center,US,352,rated
+cancer-plasticity,I19820366,Chinese Academy of Sciences,CN,347,left out: government body or funder
+cancer-plasticity,I1294671590,Centre National de la Recherche Scientifique,FR,318,left out: government body or funder
+cancer-plasticity,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,293,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I48633490,Mass General Brigham,US,291,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I1305996414,Helmholtz Association of German Research Centres,DE,279,left out: government body or funder
+cancer-plasticity,I47720641,Huazhong University of Science and Technology,CN,260,rated
+cancer-plasticity,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,247,rated
+cancer-plasticity,I4210117453,Dana-Farber Cancer Institute,US,243,rated
+cancer-plasticity,I76130692,Zhejiang University,CN,242,rated
+cancer-plasticity,I124357947,University of London,GB,235,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I139660479,Central South University,CN,235,rated
+cancer-plasticity,I58200834,Southern Medical University,CN,235,rated
+cancer-plasticity,I4210146711,Sun Yat-sen University Cancer Center,CN,230,rated with Sun Yat-sen University
+cancer-plasticity,I1299022934,United States Department of Health and Human Services,US,221,left out: government body or funder
+cancer-plasticity,I1299303238,National Institutes of Health,US,216,rated
+cancer-plasticity,I1334819555,Memorial Sloan Kettering Cancer Center,US,215,rated
+cancer-plasticity,I17937529,German Cancer Research Center,DE,210,rated
+cancer-plasticity,I4391768007,State Key Laboratory of Oncology in South China,CN,208,rated with Sun Yat-sen University
+cancer-plasticity,I83519826,Nanjing Medical University,CN,207,rated
+cancer-plasticity,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,203,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I4210096427,Institut des Sciences Biologiques,FR,194,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I24185976,Sichuan University,CN,190,rated
+cancer-plasticity,I4210087915,Massachusetts General Hospital,US,186,rated
+cancer-plasticity,I4210140884,National Cancer Institute,US,177,rated with National Institutes of Health
+cancer-plasticity,I116953780,Tongji University,CN,175,rated
+cancer-plasticity,I145311948,Johns Hopkins University,US,175,rated
+cancer-plasticity,I181547552,Baylor College of Medicine,US,172,rated
+cancer-plasticity,I2801539370,Harris Health System,US,172,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I4391767962,Deutsches Konsortium für Translationale Krebsforschung,DE,171,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I183519381,Capital Medical University,CN,169,rated
+cancer-plasticity,I180670191,"University of California, San Francisco",US,166,rated
+cancer-plasticity,I4387153040,CERCA Institution,ES,166,left out: government body or funder
+cancer-plasticity,I205783295,Cornell University,US,164,rated
+cancer-plasticity,I4210093194,Fudan University Shanghai Cancer Center,CN,162,rated with Fudan University
+cancer-plasticity,I4210159865,Xiangya Hospital Central South University,CN,162,rated with Central South University
+cancer-plasticity,I97018004,Stanford University,US,160,rated
+cancer-plasticity,I121934306,Tufts University,US,158,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I133868755,Shanghai Medical College of Fudan University,CN,156,rated with Fudan University
+cancer-plasticity,I4210089761,West China Hospital of Sichuan University,CN,154,rated with Sichuan University
+cancer-plasticity,I4210127074,Zhongshan Hospital,CN,148,rated with Fudan University
+cancer-plasticity,I1283280774,Brigham and Women's Hospital,US,147,rated
+cancer-plasticity,I1322918889,United States Department of Veterans Affairs,US,147,left out: government body or funder
+cancer-plasticity,I165932596,National University of Singapore,SG,147,rated
+cancer-plasticity,I2799886695,Veterans Health Administration,US,146,left out: government body or funder
+cancer-plasticity,I79576946,University of Pennsylvania,US,140,rated
+cancer-plasticity,I27837315,University of Michigan,US,137,rated
+cancer-plasticity,I4210156804,First Affiliated Hospital of Zhengzhou University,CN,137,rated with Zhengzhou University
+cancer-plasticity,I4387153466,Weill Cornell Medicine,US,137,rated with Cornell University
+cancer-plasticity,I185261750,University of Toronto,CA,136,rated
+cancer-plasticity,I107606265,Broad Institute,US,135,rated
+cancer-plasticity,I161318765,"University of California, Los Angeles",US,135,rated
+cancer-plasticity,I36258959,University of California San Diego,US,133,rated
+cancer-plasticity,I154099455,Shandong University,CN,131,rated
+cancer-plasticity,I4210128921,"The First Affiliated Hospital, Sun Yat-sen University",CN,125,rated with Sun Yat-sen University
+cancer-plasticity,I20231570,Peking University,CN,122,rated
+cancer-plasticity,I4210160344,Tongji Hospital,CN,122,rated with Huazhong University of Science and Technology
+cancer-plasticity,I4210165038,University of Chinese Academy of Sciences,CN,122,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I1344073410,Howard Hughes Medical Institute,US,121,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I223822909,Heidelberg University,DE,113,rated
+cancer-plasticity,I2801316944,Cancer Research UK,GB,113,left out: government body or funder
+cancer-plasticity,I4210103346,Nanfang Hospital,CN,112,rated with Southern Medical University
+cancer-plasticity,I170897317,Duke University,US,111,rated
+cancer-plasticity,I204730241,Université Paris Cité,FR,110,rated
+cancer-plasticity,I4210152119,Jiangsu Province Hospital,CN,110,rated with Nanjing Medical University
+cancer-plasticity,I4210087105,UK Research and Innovation,GB,109,left out: government body or funder
+cancer-plasticity,I2746051580,Université Paris Sciences et Lettres,FR,108,rated with École Normale Supérieure - PSL
+cancer-plasticity,I32971472,Yale University,US,106,rated
+cancer-plasticity,I2800570007,Renji Hospital,CN,105,rated with Shanghai Jiao Tong University
+cancer-plasticity,I4210129222,Wuhan Union Hospital,CN,103,rated with Huazhong University of Science and Technology
+cancer-plasticity,I4210149717,Center for Cancer Research,US,103,rated with National Institutes of Health
+cancer-plasticity,I134820265,Consejo Superior de Investigaciones Científicas,ES,102,left out: government body or funder
+cancer-plasticity,I141945490,University of British Columbia,CA,102,rated
+cancer-plasticity,I1330342723,Mayo Clinic,US,101,rated
+cancer-plasticity,I139264467,Seoul National University,KR,101,rated
+cancer-plasticity,I277688954,Université Paris-Saclay,FR,101,rated
+cancer-plasticity,I28166907,Karolinska Institutet,SE,101,rated
+cancer-plasticity,I4210121771,First Affiliated Hospital of Xi'an Jiaotong University,CN,101,rated with Xi'an Jiaotong University
+cancer-plasticity,I4210166576,First Affiliated Hospital Zhejiang University,CN,101,rated with Zhejiang University
+cancer-plasticity,I45129253,University College London,GB,101,rated
+cancer-plasticity,I881766915,Nanjing University,CN,101,rated
+cancer-plasticity,I92039509,Guangzhou Medical University,CN,101,rated
+cancer-plasticity,I111979921,Northwestern University,US,100,over the limit for its country
+cancer-plasticity,I241749,University of Cambridge,GB,100,rated
+cancer-plasticity,I4210141458,Cancer Hospital of Chinese Academy of Medical Sciences,CN,100,rated with Chinese Academy of Medical Sciences & Peking Union Medical College
+cancer-plasticity,I90344618,Medical Research Council,GB,100,left out: government body or funder
+cancer-plasticity,I2801339556,Government of the Republic of Korea,KR,99,left out: government body or funder
+cancer-plasticity,I2802164966,University Hospital Heidelberg,DE,99,rated with Heidelberg University
+cancer-plasticity,I8204097,Ludwig-Maximilians-Universität München,DE,99,rated
+cancer-plasticity,I201448701,University of Washington,US,96,over the limit for its country
+cancer-plasticity,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,96,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I4210137306,Stanford Medicine,US,95,rated with Stanford University
+cancer-plasticity,I151075929,Army Medical University,CN,94,rated
+cancer-plasticity,I63966007,Massachusetts Institute of Technology,US,94,rated: added by hand
+cancer-plasticity,I4210097354,Sun Yat-sen Memorial Hospital,CN,93,rated with Sun Yat-sen University
+cancer-plasticity,I4210158561,Centro de Investigación Biomédica en Red de Cáncer,ES,93,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I177933477,Second Military Medical University,CN,92,rated
+cancer-plasticity,I2799853436,Johns Hopkins Medicine,US,90,rated with Johns Hopkins University
+cancer-plasticity,I4210161528,Qilu Hospital of Shandong University,CN,90,rated with Shandong University
+cancer-plasticity,I867280407,The University of Texas Southwestern Medical Center,US,90,over the limit for its country
+cancer-plasticity,I184693016,China Medical University,TW,89,rated
+cancer-plasticity,I2801357902,Instituto de Salud Carlos III,ES,88,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I4387152914,"Ministerio de Ciencia, Innovación y Universidades",ES,88,left out: government body or funder
+cancer-plasticity,I5740404,Tianjin Medical University,CN,88,rated
+cancer-plasticity,I80043,Institut Curie,FR,88,rated
+cancer-plasticity,I889458895,University of Hong Kong,HK,87,rated
+cancer-plasticity,I1325899441,University Health Network,CA,86,rated
+cancer-plasticity,I2802573037,Tianjin Medical University Cancer Institute and Hospital,CN,86,rated
+cancer-plasticity,I40120149,University of Oxford,GB,86,rated
+cancer-plasticity,I47519274,Taipei Medical University,TW,86,rated
+cancer-plasticity,I159948400,Jinan University,CN,85,over the limit for its country
+cancer-plasticity,I193775966,Yonsei University,KR,85,rated
+cancer-plasticity,I1320796813,Mount Sinai Health System,US,84,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I2799351866,Government of India,IN,84,left out: government body or funder
+cancer-plasticity,I2801843802,Institut Gustave Roussy,FR,84,rated
+cancer-plasticity,I4210111138,Oncode Institute,NL,84,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I4210151833,Amsterdam UMC,NL,84,rated
+cancer-plasticity,I170201317,University of Pittsburgh,US,83,over the limit for its country
+cancer-plasticity,I98704320,Icahn School of Medicine at Mount Sinai,US,83,over the limit for its country
+cancer-plasticity,I204465549,Washington University in St. Louis,US,82,over the limit for its country
+cancer-plasticity,I3923682,Soochow University,CN,82,over the limit for its country
+cancer-plasticity,I4210120234,Zhongnan Hospital of Wuhan University,CN,82,over the limit for its country
+cancer-plasticity,I58956616,Case Western Reserve University,US,82,over the limit for its country
+cancer-plasticity,I39804081,Sorbonne Université,FR,81,rated
+cancer-plasticity,I4391768003,State Key Laboratory of Biotherapy,CN,81,over the limit for its country
+cancer-plasticity,I7877124,Charité – Universitätsmedizin Berlin,DE,81,rated
+cancer-plasticity,I99065089,Tsinghua University,CN,81,over the limit for its country
+cancer-plasticity,I114027177,University of North Carolina at Chapel Hill,US,80,over the limit for its country
+cancer-plasticity,I47508984,Imperial College London,GB,80,rated
+cancer-plasticity,I1316902750,Cleveland Clinic,US,79,over the limit for its country
+cancer-plasticity,I177725633,Chinese University of Hong Kong,HK,79,rated
+cancer-plasticity,I76134821,Medical University of Vienna,AT,79,rated
+cancer-plasticity,I38877650,Zhengzhou University,CN,77,over the limit for its country
+cancer-plasticity,I4210089486,Fred Hutch Cancer Center,US,75,over the limit for its country
+cancer-plasticity,I87780372,Chongqing Medical University,CN,75,over the limit for its country
+cancer-plasticity,I2802654988,Princess Margaret Cancer Centre,CA,74,rated with University Health Network
+cancer-plasticity,I4387152098,Ministry of Science and ICT,KR,74,left out: government body or funder
+cancer-plasticity,I129708740,Fujian Medical University,CN,73,over the limit for its country
+cancer-plasticity,I189158943,University of Milan,IT,73,rated
+cancer-plasticity,I4210135742,Shanghai First People's Hospital,CN,73,over the limit for its country
+cancer-plasticity,I4210163399,Shandong First Medical University,CN,72,over the limit for its country
+cancer-plasticity,I99464096,KU Leuven,BE,72,rated
+cancer-plasticity,I4210158318,Second Affiliated Hospital of Zhejiang University,CN,71,over the limit for its country
+cancer-plasticity,I87048295,Wellcome Trust,GB,70,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I2799503643,Columbia University Irving Medical Center,US,69,rated with Columbia University
+cancer-plasticity,I157913058,Generalitat de Catalunya,ES,68,left out: government body or funder
+cancer-plasticity,I165779595,The University of Melbourne,AU,68,rated
+cancer-plasticity,I180726961,Shenzhen University,CN,68,over the limit for its country
+cancer-plasticity,I28407311,University of Manchester,GB,68,rated
+cancer-plasticity,I4210140515,First Hospital of China Medical University,CN,68,over the limit for its country
+cancer-plasticity,I4210153292,Institut Català de la Salut,ES,68,rated with Hospital Clínic de Barcelona
+cancer-plasticity,I4210153856,Second Xiangya Hospital of Central South University,CN,68,over the limit for its country
+cancer-plasticity,I4210110664,University of California San Francisco Medical Center,US,67,"rated with University of California, San Francisco"
+cancer-plasticity,I62916508,Technical University of Munich,DE,67,rated
+cancer-plasticity,I197869895,Anhui Medical University,CN,66,over the limit for its country
+cancer-plasticity,I4210155236,National Research Council,IT,66,"left out: network, umbrella body, wrong or doubled record"
+cancer-plasticity,I74801974,The University of Tokyo,JP,66,rated
+cancer-plasticity,I9916479,Air Force Medical University,CN,66,over the limit for its country
+cancer-plasticity,I2801556517,Ruijin Hospital,CN,65,over the limit for its country
+cancer-plasticity,I2802939634,Chinese PLA General Hospital,CN,65,over the limit for its country
+cancer-plasticity,I4210167126,UCSF Helen Diller Family Comprehensive Cancer Center,US,65,"rated with University of California, San Francisco"
+cancer-plasticity,I51713134,University of Colorado Anschutz,US,65,over the limit for its country
+cancer-plasticity,I55143463,University of Turin,IT,65,rated
+cancer-plasticity,I166337079,Queen Mary University of London,GB,64,rated
+cancer-plasticity,I71999127,Universitat de Barcelona,ES,64,rated
+cancer-plasticity,I4210140357,Renmin Hospital of Wuhan University,CN,63,over the limit for its country
+cancer-plasticity,I4210153519,First Affiliated Hospital of Soochow University,CN,63,over the limit for its country
+cancer-plasticity,I4405277804,Cancer Science Institute of Singapore,SG,63,rated with National University of Singapore
+cancer-plasticity,I78577930,Columbia University,US,63,over the limit for its country
+cancer-plasticity,I194450716,Jilin University,CN,62,over the limit for its country
+cancer-plasticity,I2800370534,Sheng Jing Hospital,CN,62,over the limit for its country
+cancer-plasticity,I5023651,McGill University,CA,62,rated
+cancer-plasticity,I1289530486,BC Cancer Agency,CA,61,rated
+cancer-plasticity,I129604602,The University of Sydney,AU,61,rated
+cancer-plasticity,I2800006345,Leiden University Medical Center,NL,61,rated
+cancer-plasticity,I31746571,UNSW Sydney,AU,61,rated
+cancer-plasticity,I4210093964,Peking University Cancer Hospital,CN,61,over the limit for its country
+cancer-plasticity,I4210129459,The Affiliated Yongchuan Hospital of Chongqing Medical University,CN,61,over the limit for its country
+cancer-plasticity,I56590836,Monash University,AU,61,rated
+cancer-plasticity,I861853513,Sapienza University of Rome,IT,61,rated
+cancer-plasticity,I145608581,University of Miami,US,60,over the limit for its country
+cancer-plasticity,I4210097066,Shanghai Ninth People's Hospital,CN,60,over the limit for its country
+cancer-plasticity,I4210134808,Ministry of Science and Technology,IN,60,left out: government body or funder
+cancer-plasticity,I919571938,The University of Texas Health Science Center at Houston,US,60,over the limit for its country
+cancer-plasticity,I117532281,Guangzhou University of Chinese Medicine,CN,59,"tied at the cut, not taken"
+cancer-plasticity,I131434179,Nanjing University of Chinese Medicine,CN,59,"tied at the cut, not taken"
+cancer-plasticity,I142947616,Institute of Cancer Research,GB,59,rated
+cancer-plasticity,I148366613,National Yang Ming Chiao Tung University,TW,59,rated
+cancer-plasticity,I165143802,The University of Queensland,AU,59,rated
+cancer-plasticity,I27781120,Wenzhou Medical University,CN,59,"tied at the cut, not taken"
+cancer-plasticity,I3018483916,University Medical Center Utrecht,NL,59,rated
+cancer-plasticity,I4210098460,Shanghai University of Traditional Chinese Medicine,CN,59,"tied at the cut, not taken"
+cancer-plasticity,I4210103956,Third Affiliated Hospital of Harbin Medical University,CN,59,"tied at the cut, not taken"
+cancer-plasticity,I4210114445,Michigan Medicine,US,59,rated with University of Michigan–Ann Arbor
+cancer-plasticity,I4210116869,Affiliated Hospital of Qingdao University,CN,59,"tied at the cut, not taken"
+cancer-plasticity,I83399316,Rockefeller University,US,,rated: added by hand
+cancer-plasticity,I2898336195,The Netherlands Cancer Institute,NL,,rated: added by hand
+cancer-plasticity,I12912129,Northeastern University,US,,rated: added by hand
+cancer-plasticity,I74775410,Rice University,US,,rated: added by hand
+cancer-plasticity,I59270414,Indian Institute of Science Bangalore,IN,,rated: added by hand
+cancer-plasticity,I32597200,Ghent University,BE,,rated: added by hand
+cancer-plasticity,I181369854,Friedrich-Alexander-Universität Erlangen-Nürnberg,DE,,rated: added by hand
+cancer-plasticity,I2801081054,The Francis Crick Institute,GB,,rated: added by hand
+cancer-plasticity,I4210122345,Institute for Research in Biomedicine,ES,,rated: added by hand
+scientific-ml,I19820366,Chinese Academy of Sciences,CN,569,left out: government body or funder
+scientific-ml,I1330989302,United States Department of Energy,US,380,left out: government body or funder
+scientific-ml,I1294671590,Centre National de la Recherche Scientifique,FR,379,left out: government body or funder
+scientific-ml,I39565521,Office of Science,US,299,left out: government body or funder
+scientific-ml,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,275,left out: government body or funder
+scientific-ml,I136199984,Harvard University,US,261,rated
+scientific-ml,I1305996414,Helmholtz Association of German Research Centres,DE,255,left out: government body or funder
+scientific-ml,I124357947,University of London,GB,250,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I63966007,Massachusetts Institute of Technology,US,248,rated
+scientific-ml,I4210165038,University of Chinese Academy of Sciences,CN,239,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I76130692,Zhejiang University,CN,224,rated
+scientific-ml,I4210127390,State Council of the People's Republic of China,CN,213,left out: government body or funder
+scientific-ml,I99065089,Tsinghua University,CN,213,rated
+scientific-ml,I97018004,Stanford University,US,212,rated
+scientific-ml,I149899117,Max Planck Society,DE,211,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I40120149,University of Oxford,GB,185,rated
+scientific-ml,I35440088,ETH Zurich,CH,165,rated
+scientific-ml,I241749,University of Cambridge,GB,151,rated
+scientific-ml,I45129253,University College London,GB,151,rated
+scientific-ml,I4210151987,Ministry of Agriculture and Rural Affairs,CN,144,left out: government body or funder
+scientific-ml,I95457486,"University of California, Berkeley",US,139,rated
+scientific-ml,I183067930,Shanghai Jiao Tong University,CN,137,rated
+scientific-ml,I185261750,University of Toronto,CA,128,rated
+scientific-ml,I20231570,Peking University,CN,128,rated
+scientific-ml,I277688954,Université Paris-Saclay,FR,126,rated
+scientific-ml,I40347166,University of Chicago,US,118,rated
+scientific-ml,I78577930,Columbia University,US,117,rated
+scientific-ml,I4210087105,UK Research and Innovation,GB,114,left out: government body or funder
+scientific-ml,I148283060,Lawrence Berkeley National Laboratory,US,109,"rated with University of California, Berkeley"
+scientific-ml,I20089843,Princeton University,US,109,rated
+scientific-ml,I201448701,University of Washington,US,108,rated
+scientific-ml,I5124864,École Polytechnique Fédérale de Lausanne,CH,107,rated
+scientific-ml,I161318765,"University of California, Los Angeles",US,106,rated
+scientific-ml,I36258959,University of California San Diego,US,105,rated
+scientific-ml,I157725225,University of Illinois Urbana-Champaign,US,104,rated
+scientific-ml,I157773358,Sun Yat-sen University,CN,104,rated
+scientific-ml,I79576946,University of Pennsylvania,US,103,rated
+scientific-ml,I47508984,Imperial College London,GB,102,rated
+scientific-ml,I122411786,California Institute of Technology,US,101,rated
+scientific-ml,I37461747,Wuhan University,CN,101,rated
+scientific-ml,I1343035065,United States Department of Commerce,US,100,left out: government body or funder
+scientific-ml,I165932596,National University of Singapore,SG,100,rated
+scientific-ml,I134820265,Consejo Superior de Investigaciones Científicas,ES,99,left out: government body or funder
+scientific-ml,I24943067,Fudan University,CN,99,rated
+scientific-ml,I135310074,University of Wisconsin–Madison,US,98,rated
+scientific-ml,I4210088668,"Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",FR,98,left out: government body or funder
+scientific-ml,I52158045,China Agricultural University,CN,96,rated
+scientific-ml,I62916508,Technical University of Munich,DE,96,rated
+scientific-ml,I66946132,"University of Maryland, College Park",US,95,rated
+scientific-ml,I126520041,University of Science and Technology of China,CN,94,rated
+scientific-ml,I74801974,The University of Tokyo,JP,94,rated
+scientific-ml,I145311948,Johns Hopkins University,US,93,rated
+scientific-ml,I198811213,National Nuclear Security Administration,US,93,left out: government body or funder
+scientific-ml,I205783295,Cornell University,US,93,rated
+scientific-ml,I124055696,University of Copenhagen,DK,91,rated
+scientific-ml,I139660479,Central South University,CN,91,rated
+scientific-ml,I27837315,University of Michigan,US,90,rated
+scientific-ml,I39804081,Sorbonne Université,FR,90,rated
+scientific-ml,I4210148025,Institut National des Sciences de l'Univers,FR,88,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I48633490,Mass General Brigham,US,87,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I57206974,New York University,US,87,rated
+scientific-ml,I74973139,Carnegie Mellon University,US,87,rated
+scientific-ml,I2801339556,Government of the Republic of Korea,KR,86,left out: government body or funder
+scientific-ml,I219193219,Purdue University West Lafayette,US,85,over the limit for its country
+scientific-ml,I33213144,University of Florida,US,85,over the limit for its country
+scientific-ml,I172675005,Nanyang Technological University,SG,84,rated
+scientific-ml,I2802818602,Gouvernement de la République française,FR,84,left out: government body or funder
+scientific-ml,I116953780,Tongji University,CN,83,rated
+scientific-ml,I2801453606,Australian Government,AU,83,left out: government body or funder
+scientific-ml,I111979921,Northwestern University,US,80,over the limit for its country
+scientific-ml,I4210155236,National Research Council,IT,79,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I130701444,Georgia Institute of Technology,US,78,over the limit for its country
+scientific-ml,I32971472,Yale University,US,77,over the limit for its country
+scientific-ml,I913481162,Wageningen University & Research,NL,77,rated
+scientific-ml,I204983213,Harbin Institute of Technology,CN,75,rated
+scientific-ml,I4210090127,Ministère de l'Europe et des Affaires étrangères,FR,75,left out: government body or funder
+scientific-ml,I4210131494,"Ministère de l'Enseignement Supérieur, de la Recherche et de l'Espace",FR,75,left out: government body or funder
+scientific-ml,I4210166444,Institut de Recherche pour le Développement,FR,75,left out: government body or funder
+scientific-ml,I162868743,Tianjin University,CN,74,rated
+scientific-ml,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,74,left out: government body or funder
+scientific-ml,I130769515,Pennsylvania State University,US,73,over the limit for its country
+scientific-ml,I4210124779,National Aeronautics and Space Administration,US,73,over the limit for its country
+scientific-ml,I4210138501,Chinese Academy of Agricultural Sciences,CN,73,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I52357470,The Ohio State University,US,73,over the limit for its country
+scientific-ml,I133731052,University of Helsinki,FI,72,rated
+scientific-ml,I2746051580,Université Paris Sciences et Lettres,FR,72,rated
+scientific-ml,I91045830,Texas A&M University,US,72,over the limit for its country
+scientific-ml,I129604602,The University of Sydney,AU,71,rated
+scientific-ml,I4387153040,CERCA Institution,ES,71,left out: government body or funder
+scientific-ml,I154526488,Inserm,FR,70,left out: government body or funder
+scientific-ml,I315704651,Leibniz Association,DE,70,left out: government body or funder
+scientific-ml,I56590836,Monash University,AU,70,rated
+scientific-ml,I107606265,Broad Institute,US,69,over the limit for its country
+scientific-ml,I121934306,Tufts University,US,68,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I139264467,Seoul National University,KR,68,rated
+scientific-ml,I204250578,"University of California, Irvine",US,68,over the limit for its country
+scientific-ml,I204730241,Université Paris Cité,FR,68,rated
+scientific-ml,I4210128969,Alphabet (United States),US,68,rated: added by hand
+scientific-ml,I4387156119,"Department of Industry, Science and Resources",AU,68,left out: government body or funder
+scientific-ml,I47720641,Huazhong University of Science and Technology,CN,68,rated
+scientific-ml,I86519309,The University of Texas at Austin,US,68,over the limit for its country
+scientific-ml,I1282105669,Argonne National Laboratory,US,67,rated: added by hand
+scientific-ml,I1336096307,United States Department of Agriculture,US,67,left out: government body or funder
+scientific-ml,I141945490,University of British Columbia,CA,67,rated
+scientific-ml,I165779595,The University of Melbourne,AU,67,rated
+scientific-ml,I881766915,Nanjing University,CN,67,rated
+scientific-ml,I1299022934,United States Department of Health and Human Services,US,66,left out: government body or funder
+scientific-ml,I32597200,Ghent University,BE,66,rated
+scientific-ml,I4387152098,Ministry of Science and ICT,KR,66,left out: government body or funder
+scientific-ml,I84218800,"University of California, Davis",US,66,over the limit for its country
+scientific-ml,I102322142,"Rutgers, The State University of New Jersey",US,65,over the limit for its country
+scientific-ml,I160013858,Istituto Nazionale di Fisica Nucleare,IT,65,left out: government body or funder
+scientific-ml,I170897317,Duke University,US,65,over the limit for its country
+scientific-ml,I191208505,Xiamen University,CN,65,rated
+scientific-ml,I3124059619,China University of Geosciences,CN,65,rated
+scientific-ml,I31746571,UNSW Sydney,AU,64,rated
+scientific-ml,I1292875679,Commonwealth Scientific and Industrial Research Organisation,AU,63,rated
+scientific-ml,I130238516,University of Minnesota,US,62,over the limit for its country
+scientific-ml,I150229711,University of Electronic Science and Technology of China,CN,61,rated
+scientific-ml,I177725633,Chinese University of Hong Kong,HK,61,rated
+scientific-ml,I223822909,Heidelberg University,DE,61,rated
+scientific-ml,I98358874,Delft University of Technology,NL,61,rated
+scientific-ml,I180726961,Shenzhen University,CN,60,rated
+scientific-ml,I87445476,Xi'an Jiaotong University,CN,60,rated
+scientific-ml,I1289243028,Oak Ridge National Laboratory,US,59,over the limit for its country
+scientific-ml,I154425047,University of Alberta,CA,59,rated
+scientific-ml,I4210159294,UT-Battelle,US,59,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I8204097,Ludwig-Maximilians-Universität München,DE,59,rated
+scientific-ml,I1313323035,Russian Academy of Sciences,RU,58,left out: government body or funder
+scientific-ml,I14243506,Hong Kong Polytechnic University,HK,58,rated
+scientific-ml,I4210087915,Massachusetts General Hospital,US,58,over the limit for its country
+scientific-ml,I98677209,University of Edinburgh,GB,58,rated
+scientific-ml,I138689650,University of Padua,IT,57,rated
+scientific-ml,I205237279,Nankai University,CN,57,over the limit for its country
+scientific-ml,I154099455,Shandong University,CN,56,over the limit for its country
+scientific-ml,I197347611,Korea University,KR,56,rated
+scientific-ml,I25254941,Beijing Normal University,CN,56,over the limit for its country
+scientific-ml,I1299303238,National Institutes of Health,US,55,over the limit for its country
+scientific-ml,I202697423,University of Zurich,CH,55,rated
+scientific-ml,I27804330,Brown University,US,55,rated: added by hand
+scientific-ml,I96673099,Technical University of Denmark,DK,55,rated
+scientific-ml,I102335020,Karlsruhe Institute of Technology,DE,54,rated
+scientific-ml,I170201317,University of Pittsburgh,US,54,over the limit for its country
+scientific-ml,I204337017,Aarhus University,DK,54,rated
+scientific-ml,I99464096,KU Leuven,BE,54,rated
+scientific-ml,I1312222531,Agricultural Research Service,US,53,left out: government body or funder
+scientific-ml,I142263535,University of Nottingham,GB,53,rated
+scientific-ml,I87216513,Michigan State University,US,53,over the limit for its country
+scientific-ml,I887968799,RWTH Aachen University,DE,53,rated
+scientific-ml,I12912129,Northeastern University,US,52,over the limit for its country
+scientific-ml,I154570441,"University of California, Santa Barbara",US,52,over the limit for its country
+scientific-ml,I157485424,Korea Advanced Institute of Science and Technology,KR,52,rated
+scientific-ml,I200769079,Hong Kong University of Science and Technology,HK,52,rated
+scientific-ml,I28407311,University of Manchester,GB,52,rated
+scientific-ml,I71920554,King Abdullah University of Science and Technology,SA,52,rated
+scientific-ml,I82880672,Beihang University,CN,52,over the limit for its country
+scientific-ml,I89652312,Northwest A&F University,CN,52,over the limit for its country
+scientific-ml,I115592961,Jiangsu University,CN,51,"tied at the cut, not taken"
+scientific-ml,I1325736334,Battelle,US,51,"left out: network, umbrella body, wrong or doubled record"
+scientific-ml,I1343871089,Los Alamos National Laboratory,US,51,"tied at the cut, not taken"
+scientific-ml,I17974374,Universidade de São Paulo,BR,51,rated
+scientific-ml,I180670191,"University of California, San Francisco",US,51,"tied at the cut, not taken"
+scientific-ml,I188538660,University of Colorado Boulder,US,51,"tied at the cut, not taken"
+scientific-ml,I28022161,King Saud University,SA,51,rated
+scientific-ml,I4210120050,Triad National Security (United States),US,51,left out: company
+scientific-ml,I899635006,Université Grenoble Alpes,FR,51,rated
+scientific-ml,I9360294,University of Bologna,IT,51,rated
+scientific-ml,I4387153999,Flatiron Institute,US,,rated: added by hand
+scientific-ml,I75951250,Freie Universität Berlin,DE,,rated: added by hand
+scientific-ml,I4577782,Technische Universität Berlin,DE,,rated: added by hand
+scientific-ml,I4210138560,European Molecular Biology Laboratory,DE,,rated: added by hand
+scientific-ml,I1290206253,Microsoft (United States),US,45,rated: added by hand
+scientific-ml,I70931966,Université de Montréal,CA,,rated: added by hand
+scientific-ml,I1850255,University of Basel,CH,,rated: added by hand
+ai-research,I19820366,Chinese Academy of Sciences,CN,845,left out: government body or funder
+ai-research,I99065089,Tsinghua University,CN,472,rated
+ai-research,I4210165038,University of Chinese Academy of Sciences,CN,372,"left out: network, umbrella body, wrong or doubled record"
+ai-research,I172675005,Nanyang Technological University,SG,357,rated
+ai-research,I1294671590,Centre National de la Recherche Scientifique,FR,297,left out: government body or funder
+ai-research,I124357947,University of London,GB,292,"left out: network, umbrella body, wrong or doubled record"
+ai-research,I76130692,Zhejiang University,CN,291,rated
+ai-research,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,286,left out: government body or funder
+ai-research,I4210128969,Alphabet (United States),US,283,rated
+ai-research,I63966007,Massachusetts Institute of Technology,US,270,rated
+ai-research,I20231570,Peking University,CN,266,rated
+ai-research,I183067930,Shanghai Jiao Tong University,CN,247,rated
+ai-research,I17145004,Northwestern Polytechnical University,CN,240,rated
+ai-research,I97018004,Stanford University,US,232,rated
+ai-research,I150229711,University of Electronic Science and Technology of China,CN,230,rated
+ai-research,I177725633,Chinese University of Hong Kong,HK,229,rated
+ai-research,I157773358,Sun Yat-sen University,CN,226,rated
+ai-research,I82880672,Beihang University,CN,220,rated
+ai-research,I1291425158,Google (United States),US,216,rated with Alphabet (United States)
+ai-research,I126520041,University of Science and Technology of China,CN,208,rated
+ai-research,I204983213,Harbin Institute of Technology,CN,205,rated
+ai-research,I74973139,Carnegie Mellon University,US,205,rated
+ai-research,I165932596,National University of Singapore,SG,202,rated
+ai-research,I1290206253,Microsoft (United States),US,201,rated
+ai-research,I95457486,"University of California, Berkeley",US,200,rated
+ai-research,I40120149,University of Oxford,GB,198,rated
+ai-research,I35440088,ETH Zurich,CH,191,rated
+ai-research,I4210112150,Institute of Automation,CN,191,rated
+ai-research,I136199984,Harvard University,US,190,rated
+ai-research,I14243506,Hong Kong Polytechnic University,HK,188,rated
+ai-research,I114017466,University of Technology Sydney,AU,185,rated
+ai-research,I37461747,Wuhan University,CN,182,rated
+ai-research,I170215575,National University of Defense Technology,CN,177,rated
+ai-research,I1326498283,Institut national de recherche en sciences et technologies du numérique,FR,165,rated
+ai-research,I129604602,The University of Sydney,AU,162,rated
+ai-research,I149594827,Xidian University,CN,161,rated
+ai-research,I200769079,Hong Kong University of Science and Technology,HK,161,rated
+ai-research,I4210136793,Peng Cheng Laboratory,CN,158,rated
+ai-research,I57206974,New York University,US,157,rated
+ai-research,I180726961,Shenzhen University,CN,155,rated
+ai-research,I168719708,City University of Hong Kong,HK,154,rated
+ai-research,I45129253,University College London,GB,154,rated
+ai-research,I890469752,Ministry of Industry and Information Technology,CN,141,left out: government body or funder
+ai-research,I2250653659,Tencent (China),CN,140,rated
+ai-research,I90610280,South China University of Technology,CN,137,rated
+ai-research,I241749,University of Cambridge,GB,136,rated
+ai-research,I47508984,Imperial College London,GB,133,rated
+ai-research,I125839683,Beijing Institute of Technology,CN,132,rated
+ai-research,I162868743,Tianjin University,CN,132,rated
+ai-research,I201448701,University of Washington,US,132,rated
+ai-research,I881766915,Nanjing University,CN,132,over the limit for its country
+ai-research,I62916508,Technical University of Munich,DE,130,rated
+ai-research,I116953780,Tongji University,CN,128,over the limit for its country
+ai-research,I139759216,Beijing University of Posts and Telecommunications,CN,128,over the limit for its country
+ai-research,I24943067,Fudan University,CN,127,over the limit for its country
+ai-research,I79576946,University of Pennsylvania,US,126,rated
+ai-research,I47720641,Huazhong University of Science and Technology,CN,122,over the limit for its country
+ai-research,I4210159245,Institut des Sciences de l'Information et de leurs Interactions,FR,118,left out: government body or funder
+ai-research,I157725225,University of Illinois Urbana-Champaign,US,117,rated
+ai-research,I87445476,Xi'an Jiaotong University,CN,116,over the limit for its country
+ai-research,I149899117,Max Planck Society,DE,110,"left out: network, umbrella body, wrong or doubled record"
+ai-research,I78577930,Columbia University,US,110,rated
+ai-research,I1174212,University of Southern California,US,109,rated
+ai-research,I130701444,Georgia Institute of Technology,US,109,rated
+ai-research,I161318765,"University of California, Los Angeles",US,109,rated
+ai-research,I20089843,Princeton University,US,107,rated
+ai-research,I5124864,École Polytechnique Fédérale de Lausanne,CH,107,rated
+ai-research,I2250955327,Huawei Technologies (China),CN,105,left out: company
+ai-research,I36399199,Nanjing University of Science and Technology,CN,104,over the limit for its country
+ai-research,I4210114444,Meta (United States),US,104,rated
+ai-research,I4391012619,Shanghai Artificial Intelligence Laboratory,CN,104,rated: added by hand
+ai-research,I1305996414,Helmholtz Association of German Research Centres,DE,102,left out: government body or funder
+ai-research,I56590836,Monash University,AU,102,rated
+ai-research,I1341412227,IBM (United States),US,101,rated
+ai-research,I145311948,Johns Hopkins University,US,100,rated
+ai-research,I98677209,University of Edinburgh,GB,100,rated
+ai-research,I16365422,Hefei University of Technology,CN,98,over the limit for its country
+ai-research,I76569877,Southeast University,CN,96,over the limit for its country
+ai-research,I889458895,University of Hong Kong,HK,92,rated
+ai-research,I4210090176,Institute of Computing Technology,CN,91,over the limit for its country
+ai-research,I9224756,Northeastern University,CN,90,over the limit for its country
+ai-research,I24185976,Sichuan University,CN,88,over the limit for its country
+ai-research,I4210090411,Google DeepMind (United Kingdom),GB,88,rated with Alphabet (United States)
+ai-research,I115228651,"Agency for Science, Technology and Research",SG,87,left out: government body or funder
+ai-research,I277688954,Université Paris-Saclay,FR,87,rated
+ai-research,I205783295,Cornell University,US,86,rated
+ai-research,I4210145102,Institut Polytechnique de Paris,FR,85,rated
+ai-research,I98358874,Delft University of Technology,NL,84,rated
+ai-research,I4405259444,Adelaide University,AU,81,"left out: network, umbrella body, wrong or doubled record"
+ai-research,I45928872,Alibaba Group (China),CN,81,left out: company
+ai-research,I170897317,Duke University,US,78,over the limit for its country
+ai-research,I31746571,UNSW Sydney,AU,78,rated
+ai-research,I4210145761,Shenzhen Institutes of Advanced Technology,CN,78,over the limit for its country
+ai-research,I4923324,Fraunhofer-Gesellschaft,DE,78,"left out: network, umbrella body, wrong or doubled record"
+ai-research,I86519309,The University of Texas at Austin,US,76,rated: added by hand
+ai-research,I185261750,University of Toronto,CA,75,rated
+ai-research,I4577782,Technische Universität Berlin,DE,75,rated
+ai-research,I91275662,Science and Engineering Research Council,SG,74,left out: government body or funder
+ai-research,I4210116924,"Chinese University of Hong Kong, Shenzhen",CN,72,over the limit for its country
+ai-research,I27837315,University of Michigan,US,70,over the limit for its country
+ai-research,I4405263052,Tsinghua Shenzhen International Graduate School,CN,70,rated with Tsinghua University
+ai-research,I139660479,Central South University,CN,69,over the limit for its country
+ai-research,I36258959,University of California San Diego,US,68,over the limit for its country
+ai-research,I4210114115,IBM Research - Thomas J. Watson Research Center,US,68,rated with IBM (United States)
+ai-research,I55732556,Arizona State University,US,68,over the limit for its country
+ai-research,I74801974,The University of Tokyo,JP,68,rated
+ai-research,I141945490,University of British Columbia,CA,67,rated
+ai-research,I149704539,Deakin University,AU,67,rated
+ai-research,I151746483,University of Waterloo,CA,67,rated
+ai-research,I154099455,Shandong University,CN,67,over the limit for its country
+ai-research,I219193219,Purdue University West Lafayette,US,67,over the limit for its country
+ai-research,I2801453606,Australian Government,AU,67,left out: government body or funder
+ai-research,I50760025,Hangzhou Dianzi University,CN,67,over the limit for its country
+ai-research,I202697423,University of Zurich,CH,66,rated
+ai-research,I27357992,Dalian University of Technology,CN,66,over the limit for its country
+ai-research,I197347611,Korea University,KR,65,rated
+ai-research,I4210155236,National Research Council,IT,65,"left out: network, umbrella body, wrong or doubled record"
+ai-research,I21193070,Beijing Jiaotong University,CN,64,over the limit for its country
+ai-research,I28290843,University of Surrey,GB,64,rated
+ai-research,I16609230,Hunan University,CN,63,over the limit for its country
+ai-research,I2746051580,Université Paris Sciences et Lettres,FR,63,rated with École Normale Supérieure - PSL
+ai-research,I887064364,University of Amsterdam,NL,63,rated
+ai-research,I91045830,Texas A&M University,US,63,over the limit for its country
+ai-research,I9842412,Nanjing University of Aeronautics and Astronautics,CN,63,over the limit for its country
+ai-research,I1292875679,Commonwealth Scientific and Industrial Research Organisation,AU,62,rated
+ai-research,I204512498,University of Macau,MO,62,rated
+ai-research,I4387156119,"Department of Industry, Science and Resources",AU,62,left out: government body or funder
+ai-research,I78988378,Renmin University of China,CN,62,over the limit for its country
+ai-research,I8204097,Ludwig-Maximilians-Universität München,DE,62,rated
+ai-research,I12912129,Northeastern University,US,61,over the limit for its country
+ai-research,I194450716,Jilin University,CN,61,over the limit for its country
+ai-research,I37796252,Beijing University of Technology,CN,61,over the limit for its country
+ai-research,I154425047,University of Alberta,CA,60,rated
+ai-research,I165779595,The University of Melbourne,AU,60,rated
+ai-research,I31512782,Technische Universität Darmstadt,DE,60,rated
+ai-research,I39422238,University of Illinois Chicago,US,60,over the limit for its country
+ai-research,I861853513,Sapienza University of Rome,IT,60,rated
+ai-research,I158842170,Chongqing University,CN,59,over the limit for its country
+ai-research,I191208505,Xiamen University,CN,59,over the limit for its country
+ai-research,I205703379,Institut Mines-Télécom,FR,59,"left out: network, umbrella body, wrong or doubled record"
+ai-research,I859038795,Virginia Tech,US,59,over the limit for its country
+ai-research,I130769515,Pennsylvania State University,US,58,over the limit for its country
+ai-research,I135310074,University of Wisconsin–Madison,US,58,over the limit for its country
+ai-research,I3045169105,Southern University of Science and Technology,CN,58,over the limit for its country
+ai-research,I4210127390,State Council of the People's Republic of China,CN,58,left out: government body or funder
+ai-research,I4210164802,Mila - Quebec Artificial Intelligence Institute,CA,58,rated with University of Montreal
+ai-research,I5681781,The University of Adelaide,AU,58,rated
+ai-research,I66867065,East China Normal University,CN,58,over the limit for its country
+ai-research,I70931966,Université de Montréal,CA,58,rated
+ai-research,I113940042,Shanghai University,CN,57,over the limit for its country
+ai-research,I1330989302,United States Department of Energy,US,57,left out: government body or funder
+ai-research,I193223587,University of Trento,IT,57,rated
+ai-research,I200845125,Nanjing University of Information Science and Technology,CN,57,over the limit for its country
+ai-research,I157485424,Korea Advanced Institute of Science and Technology,KR,56,rated
+ai-research,I39804081,Sorbonne Université,FR,56,rated
+ai-research,I1311688040,Amazon (United States),US,55,left out: company
+ai-research,I32971472,Yale University,US,55,over the limit for its country
+ai-research,I4210113369,Microsoft Research Asia (China),CN,55,left out: company
+ai-research,I4210113480,Mohamed bin Zayed University of Artificial Intelligence,AE,55,rated
+ai-research,I4405258931,MIT Computer Science and Artificial Intelligence Laboratory,US,55,rated with Massachusetts Institute of Technology
+ai-research,I16391192,Tel Aviv University,IL,54,rated
+ai-research,I183935753,King's College London,GB,54,rated
+ai-research,I102322142,"Rutgers, The State University of New Jersey",US,53,"tied at the cut, not taken"
+ai-research,I165143802,The University of Queensland,AU,53,rated
+ai-research,I66946132,"University of Maryland, College Park",US,53,"tied at the cut, not taken"
+ai-research,I71920554,King Abdullah University of Science and Technology,SA,53,rated
+ai-research,I7877124,Charité – Universitätsmedizin Berlin,DE,53,rated with Humboldt-Universität zu Berlin
+ai-research,I4210161460,OpenAI (United States),US,,rated: added by hand
+ai-research,I4210156221,Allen Institute for Artificial Intelligence,US,,rated: added by hand
+ai-research,I4210127875,Nvidia (United States),US,,rated: added by hand
+ai-research,I4210135521,Max Planck Institute for Intelligent Systems,DE,,rated: added by hand
+ai-research,I8087733,University of Tübingen,DE,46,rated: added by hand
+ai-research,I174306211,Technion – Israel Institute of Technology,IL,45,rated: added by hand
+ai-research,I162827531,Indian Institute of Technology Bombay,IN,,rated: added by hand

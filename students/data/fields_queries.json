@@ -1452,5 +1452,1580 @@
    }
   },
   "topics_within": "anything"
+ },
+ "particle-physics": {
+  "papers": {
+   "topic_ids": [
+    "T10048",
+    "T10224",
+    "T11044",
+    "T10527",
+    "T10921",
+    "T11090",
+    "T10818",
+    "T11367"
+   ]
+  },
+  "topics": {
+   "higgs": {
+    "any": [
+     "higgs-boson",
+     "beyond-the-standard-model",
+     "supersymmetry",
+     "top-quark",
+     "two-higgs-doublet-model",
+     "higgs-boson-mass",
+     "top-quark-pair-production",
+     "electroweak-symmetry-breaking",
+     "missing-transverse-momentum",
+     "z-boson",
+     "gluon-fusion",
+     "minimal-supersymmetric-standard-model"
+    ]
+   },
+   "flavour": {
+    "any": [
+     "cp-violation",
+     "b-meson-decays",
+     "flavor-changing-neutral-currents",
+     "lhcb",
+     "belle-ii",
+     "branching-ratios",
+     "d-meson",
+     "charmonium",
+     "exotic-hadrons",
+     "lepton-flavor-violation"
+    ]
+   },
+   "qcd": {
+    "any": [
+     "quark-gluon-plasma",
+     "heavy-ion-collisions",
+     "quantum-chromodynamics",
+     "parton-distribution-functions",
+     "deep-inelastic-scattering",
+     "jet-quenching",
+     "perturbative-qcd",
+     "pb-pb-collisions",
+     "au-au-collisions",
+     "electron-ion-collider",
+     "lattice-qcd",
+     "hadronization",
+     "jet-substructure"
+    ]
+   },
+   "neutrinos": {
+    "any": [
+     "neutrino-oscillations",
+     "neutrino-mass",
+     "sterile-neutrinos",
+     "neutrinoless-double-beta-decay",
+     "neutrino-mass-hierarchy",
+     "reactor-antineutrinos"
+    ]
+   },
+   "dark": {
+    "any": [
+     "dark-matter-direct-detection",
+     "axion-dark-matter",
+     "axion-like-particles",
+     "axions",
+     "weakly-interacting-massive-particles",
+     "light-dark-matter",
+     "dark-photon",
+     "dark-matter-detection",
+     "hidden-sector"
+    ]
+   },
+   "precision": {
+    "any": [
+     "muon-anomalous-magnetic-moment",
+     "electric-dipole-moment",
+     "lepton-flavor-violation",
+     "ultracold-neutrons",
+     "neutron-lifetime"
+    ]
+   },
+   "sky": {
+    "any": [
+     "cosmic-rays",
+     "extensive-air-showers",
+     "ultra-high-energy-cosmic-rays",
+     "icecube-neutrino-observatory",
+     "fermi-lat",
+     "very-high-energy-gamma-rays",
+     "gamma-ray-emission",
+     "cosmic-ray-acceleration",
+     "blazars",
+     "supernova-remnants"
+    ]
+   },
+   "detectors": {
+    "any": [
+     "silicon-detectors",
+     "silicon-photomultipliers",
+     "energy-resolution",
+     "radiation-hardness",
+     "photomultiplier-tube",
+     "temporal-resolution",
+     "high-luminosity-lhc",
+     "hl-lhc",
+     "particle-identification",
+     "scintillators"
+    ]
+   },
+   "data": {
+    "any": [
+     "machine-learning",
+     "deep-learning",
+     "trigger-system",
+     "data-acquisition-system",
+     "graph-neural-networks"
+    ]
+   },
+   "accelerators": {
+    "any": [
+     "particle-accelerators",
+     "synchrotron-radiation",
+     "beam-emittance",
+     "beam-dynamics",
+     "superconducting-magnets",
+     "storage-ring",
+     "laser-wakefield-acceleration"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "polymers": {
+  "papers": {
+   "topic_ids": [
+    "T10389",
+    "T10660",
+    "T10501",
+    "T12084",
+    "T10810",
+    "T14303",
+    "T10405",
+    "T11471",
+    "T11145",
+    "T10661",
+    "T10343",
+    "T12628",
+    "T11686",
+    "T12570",
+    "T14454"
+   ]
+  },
+  "topics": {
+   "synthesis": {
+    "any": [
+     "raft-polymerization",
+     "atom-transfer-radical-polymerization",
+     "ring-opening-polymerization",
+     "free-radical-polymerization",
+     "controlled-radical-polymerization",
+     "polymer-synthesis",
+     "copolymerization",
+     "polymerization-kinetics",
+     "click-chemistry"
+    ]
+   },
+   "physics": {
+    "any": [
+     "glass-transition-temperature",
+     "crystallization-kinetics",
+     "molecular-dynamics-simulation",
+     "chain-entanglement",
+     "polymer-chains",
+     "viscoelasticity",
+     "crystallization",
+     "molecular-weight-distribution"
+    ]
+   },
+   "blocks": {
+    "any": [
+     "block-copolymers",
+     "self-assembly",
+     "microphase-separation",
+     "polymeric-micelles",
+     "phase-separation",
+     "polymerization-induced-self-assembly"
+    ]
+   },
+   "gels": {
+    "any": [
+     "hydrogels",
+     "self-healing-hydrogels",
+     "injectable-hydrogel",
+     "self-healing-materials",
+     "self-healing-polymers",
+     "dynamic-covalent-bonds",
+     "vitrimers",
+     "elastomers",
+     "swelling-behavior",
+     "natural-rubber"
+    ]
+   },
+   "strength": {
+    "any": [
+     "rheological-properties",
+     "tensile-strength",
+     "toughening",
+     "fracture-toughness",
+     "polymer-nanocomposites",
+     "polymer-composites",
+     "flexural-strength",
+     "impact-strength",
+     "3d-printing",
+     "injection-molding",
+     "rheology"
+    ]
+   },
+   "conducting": {
+    "any": [
+     "conducting-polymers",
+     "polyaniline",
+     "pedot-pss",
+     "polypyrrole",
+     "electrical-conductivity",
+     "conjugated-polymers",
+     "electropolymerization"
+    ]
+   },
+   "bio": {
+    "any": [
+     "drug-delivery",
+     "tissue-engineering",
+     "biocompatibility",
+     "wound-healing",
+     "tissue-engineering-scaffolds",
+     "controlled-drug-release",
+     "biomaterials",
+     "thermosensitive-hydrogel",
+     "wound-dressings"
+    ]
+   },
+   "membranes": {
+    "any": [
+     "gas-separation",
+     "ion-exchange-membranes",
+     "proton-conductivity",
+     "proton-exchange-membranes",
+     "membranes",
+     "gas-permeability"
+    ]
+   },
+   "recycling": {
+    "any": [
+     "chemical-recycling",
+     "plastic-recycling",
+     "biodegradable-polymers",
+     "biodegradable-plastics",
+     "polylactic-acid",
+     "polyhydroxyalkanoates",
+     "plastic-waste",
+     "circular-economy",
+     "bio-based-polymers",
+     "bioplastics"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "optoelectronics": {
+  "papers": {
+   "topic_ids": [
+    "T10611",
+    "T10247",
+    "T10045",
+    "T10321",
+    "T11342",
+    "T10590",
+    "T11240",
+    "T10295"
+   ]
+  },
+  "topics": {
+   "oled": {
+    "any": [
+     "organic-light-emitting-diodes",
+     "thermally-activated-delayed-fluorescence",
+     "electroluminescence",
+     "room-temperature-phosphorescence",
+     "roll-off",
+     "phosphorescent-oleds"
+    ]
+   },
+   "dots": {
+    "any": [
+     "quantum-dots",
+     "colloidal-quantum-dots",
+     "carbon-dots",
+     "carbon-quantum-dots",
+     "graphene-quantum-dots",
+     "perovskite-nanocrystals",
+     "quantum-confinement"
+    ]
+   },
+   "perovskites": {
+    "any": [
+     "perovskite-solar-cells",
+     "halide-perovskites",
+     "methylammonium-lead-iodide",
+     "lead-free-perovskites",
+     "perovskite-light-emitting-diodes",
+     "lead-halide-perovskites",
+     "organic-inorganic-hybrid-perovskites",
+     "perovskite-stability",
+     "inverted-perovskite-solar-cells"
+    ]
+   },
+   "plastic": {
+    "any": [
+     "organic-solar-cells",
+     "polymer-solar-cells",
+     "bulk-heterojunction",
+     "non-fullerene-acceptors",
+     "organic-field-effect-transistors"
+    ]
+   },
+   "flat": {
+    "any": [
+     "graphene",
+     "mos2",
+     "transition-metal-dichalcogenides",
+     "black-phosphorus",
+     "van-der-waals-heterostructures"
+    ]
+   },
+   "nitrides": {
+    "any": [
+     "gallium-nitride",
+     "nanowires",
+     "light-emitting-diodes",
+     "gan",
+     "iii-v-semiconductors",
+     "micro-leds"
+    ]
+   },
+   "detectors": {
+    "any": [
+     "photodetectors",
+     "specific-detectivity",
+     "x-ray-detection",
+     "image-sensors",
+     "responsivity"
+    ]
+   },
+   "nanophotonics": {
+    "any": [
+     "surface-plasmon-polaritons",
+     "plasmonics",
+     "metasurfaces",
+     "surface-plasmon-resonance",
+     "localized-surface-plasmon-resonance",
+     "photonic-crystals",
+     "refractive-index-sensing",
+     "metamaterials"
+    ]
+   },
+   "spectroscopy": {
+    "any": [
+     "exciton-dissociation",
+     "ultrafast-spectroscopy",
+     "charge-transfer",
+     "transient-absorption-spectroscopy",
+     "energy-transfer",
+     "nonradiative-recombination",
+     "carrier-lifetime"
+    ]
+   },
+   "chemistry": {
+    "any": [
+     "molecular-design",
+     "hole-transport-materials",
+     "organic-semiconductors",
+     "conjugated-polymers",
+     "aggregation-induced-emission",
+     "solution-processing",
+     "structure-property-relationships"
+    ]
+   },
+   "devices": {
+    "any": [
+     "device-stability",
+     "power-conversion-efficiency",
+     "operational-stability",
+     "external-quantum-efficiency",
+     "fill-factor",
+     "flexible-electronics"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "nanocatalysis": {
+  "papers": {
+   "topic_ids": [
+    "T10030",
+    "T10078",
+    "T10024",
+    "T10192",
+    "T12240",
+    "T11784",
+    "T12112",
+    "T11825",
+    "T10735"
+   ]
+  },
+  "topics": {
+   "particles": {
+    "any": [
+     "gold-nanoparticles",
+     "platinum-nanoparticles",
+     "palladium-nanoparticles",
+     "silver-nanoparticles",
+     "bimetallic-nanoparticles",
+     "core-shell-nanoparticles",
+     "nanosheets",
+     "bimetallic-catalysts"
+    ]
+   },
+   "single": {
+    "any": [
+     "single-atom-catalysts",
+     "atomic-dispersion",
+     "atomically-dispersed-catalysts",
+     "single-atom-catalysis"
+    ]
+   },
+   "oxygen": {
+    "any": [
+     "oxygen-reduction-reaction",
+     "fuel-cells",
+     "zinc-air-batteries",
+     "proton-exchange-membrane-fuel-cells",
+     "methanol-oxidation",
+     "platinum-group-metal-free-catalysts"
+    ]
+   },
+   "water": {
+    "any": [
+     "oxygen-evolution-reaction",
+     "hydrogen-evolution-reaction",
+     "water-splitting",
+     "water-electrolysis",
+     "overall-water-splitting",
+     "alkaline-water-electrolysis"
+    ]
+   },
+   "carbon": {
+    "any": [
+     "electrochemical-co2-reduction",
+     "photocatalytic-co2-reduction",
+     "co2-reduction",
+     "co2-hydrogenation",
+     "carbon-dioxide"
+    ]
+   },
+   "nitrogen": {
+    "any": [
+     "ammonia-synthesis",
+     "nitrogen-reduction-reaction",
+     "nitrate-reduction",
+     "nitrogen-fixation"
+    ]
+   },
+   "light": {
+    "any": [
+     "visible-light-photocatalysis",
+     "photocatalysis",
+     "photocatalytic-degradation",
+     "photocatalytic-hydrogen-production",
+     "titanium-dioxide",
+     "graphitic-carbon-nitride",
+     "photocatalysts",
+     "z-scheme-heterojunction"
+    ]
+   },
+   "pores": {
+    "any": [
+     "metal-organic-frameworks",
+     "zeolites",
+     "covalent-organic-frameworks",
+     "mesoporous-materials"
+    ]
+   },
+   "thermal": {
+    "any": [
+     "co-oxidation",
+     "selective-catalytic-reduction",
+     "heterogeneous-catalysis",
+     "metal-support-interaction",
+     "catalyst-deactivation",
+     "cerium-oxide",
+     "methane-oxidation",
+     "selective-hydrogenation"
+    ]
+   },
+   "theory": {
+    "any": [
+     "density-functional-theory",
+     "d-band-center",
+     "electronic-structure",
+     "reaction-mechanism",
+     "first-principles-calculations",
+     "machine-learning"
+    ]
+   },
+   "operando": {
+    "any": [
+     "x-ray-absorption-spectroscopy",
+     "operando-spectroscopy",
+     "in-situ-characterization",
+     "transmission-electron-microscopy",
+     "in-situ-spectroscopy"
+    ]
+   },
+   "reactor": {
+    "any": [
+     "catalyst-stability",
+     "membrane-electrode-assembly",
+     "photoelectrochemical-water-splitting",
+     "electrolyzer",
+     "catalyst-reusability"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "batteries": {
+  "papers": {
+   "topic_ids": [
+    "T10018",
+    "T10281",
+    "T10663"
+   ]
+  },
+  "topics": {
+   "cathodes": {
+    "any": [
+     "cathode-materials",
+     "lithium-ion-battery-cathodes",
+     "lifepo4-cathode",
+     "ni-rich-cathodes",
+     "high-voltage-cathodes",
+     "ncm811-cathode",
+     "layered-oxide-cathodes",
+     "ncm-cathode",
+     "licoo2-cathode"
+    ]
+   },
+   "anodes": {
+    "any": [
+     "anode-materials",
+     "lithium-ion-battery-anodes",
+     "silicon-anodes",
+     "lithium-metal-anode",
+     "graphite-anode",
+     "lithium-dendrite-suppression",
+     "hard-carbon-anode",
+     "lithium-metal-batteries",
+     "lithium-plating",
+     "dendrite-suppression"
+    ]
+   },
+   "electrolytes": {
+    "any": [
+     "solid-electrolyte-interphase",
+     "electrolyte-additives",
+     "electrolyte-decomposition",
+     "electrode-electrolyte-interface",
+     "litfsi",
+     "electrochemical-stability-window",
+     "ionic-liquids"
+    ]
+   },
+   "solid": {
+    "any": [
+     "solid-electrolytes",
+     "solid-polymer-electrolytes",
+     "all-solid-state-batteries",
+     "solid-state-batteries",
+     "all-solid-state-lithium-ion-batteries",
+     "sulfide-solid-electrolytes",
+     "ionic-conductivity",
+     "polymer-electrolytes"
+    ]
+   },
+   "sodium": {
+    "any": [
+     "sodium-ion-batteries",
+     "potassium-ion-batteries",
+     "zinc-ion-batteries",
+     "aqueous-zinc-ion-batteries",
+     "magnesium-batteries",
+     "sodium-ion-battery-anodes",
+     "sodium-ion-storage",
+     "aluminum-ion-batteries"
+    ]
+   },
+   "sulfur": {
+    "any": [
+     "lithium-sulfur-batteries",
+     "lithium-oxygen-batteries",
+     "polysulfide-shuttle-effect",
+     "sulfur-cathode",
+     "polysulfide-adsorption",
+     "zinc-air-batteries"
+    ]
+   },
+   "grid": {
+    "any": [
+     "energy-storage",
+     "redox-flow-batteries",
+     "supercapacitors",
+     "pseudocapacitance",
+     "energy-storage-systems"
+    ]
+   },
+   "inside": {
+    "any": [
+     "x-ray-diffraction",
+     "nuclear-magnetic-resonance",
+     "x-ray-absorption-spectroscopy",
+     "in-situ-characterization",
+     "neutron-diffraction",
+     "operando-characterization",
+     "transmission-electron-microscopy"
+    ]
+   },
+   "modelling": {
+    "any": [
+     "density-functional-theory",
+     "machine-learning",
+     "battery-modeling",
+     "equivalent-circuit-model",
+     "electrochemical-modeling",
+     "molecular-dynamics-simulation",
+     "deep-learning",
+     "kalman-filter"
+    ]
+   },
+   "ageing": {
+    "any": [
+     "battery-degradation",
+     "battery-safety",
+     "thermal-runaway",
+     "state-of-health-estimation",
+     "capacity-fade",
+     "fast-charging",
+     "battery-thermal-management",
+     "remaining-useful-life-prediction",
+     "cycle-life",
+     "battery-management-systems"
+    ]
+   },
+   "recycling": {
+    "any": [
+     "battery-recycling",
+     "lithium-recovery",
+     "circular-economy",
+     "life-cycle-assessment",
+     "spent-lithium-ion-batteries",
+     "lithium-ion-battery-recycling",
+     "cobalt"
+    ]
+   },
+   "cells": {
+    "any": [
+     "pouch-cells",
+     "high-sulfur-loading",
+     "energy-density",
+     "lifepo4-full-cell",
+     "high-energy-density",
+     "areal-capacity"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "nanomedicine": {
+  "papers": {
+   "topic_ids": [
+    "T10063",
+    "T10782",
+    "T10920",
+    "T10725",
+    "T10957"
+   ]
+  },
+  "topics": {
+   "rna": {
+    "any": [
+     "sirna-delivery",
+     "lipid-nanoparticles",
+     "mrna-delivery",
+     "sirna",
+     "mrna-vaccines",
+     "rna-interference",
+     "gene-silencing"
+    ]
+   },
+   "carriers": {
+    "any": [
+     "liposomes",
+     "polymeric-micelles",
+     "polymeric-nanoparticles",
+     "nanocarriers",
+     "plga-nanoparticles",
+     "liposomal-drug-delivery",
+     "solid-lipid-nanoparticles",
+     "pegylation",
+     "micelles"
+    ]
+   },
+   "tumour": {
+    "any": [
+     "tumor-targeting",
+     "enhanced-permeability-and-retention-effect",
+     "targeted-drug-delivery",
+     "tumor-microenvironment",
+     "cancer-nanomedicine",
+     "anticancer-drug-delivery",
+     "tumor-hypoxia",
+     "tumor-accumulation"
+    ]
+   },
+   "genes": {
+    "any": [
+     "gene-delivery",
+     "gene-therapy",
+     "crispr-cas9-genome-editing",
+     "transfection-efficiency",
+     "polyethylenimine"
+    ]
+   },
+   "immune": {
+    "any": [
+     "cancer-immunotherapy",
+     "immunogenic-cell-death",
+     "antitumor-immunity",
+     "vaccine-delivery",
+     "adjuvants",
+     "cancer-vaccines"
+    ]
+   },
+   "barriers": {
+    "any": [
+     "blood-brain-barrier",
+     "intranasal-drug-delivery",
+     "oral-drug-delivery",
+     "ocular-drug-delivery",
+     "mucoadhesion",
+     "transdermal-drug-delivery",
+     "drug-delivery-to-the-brain",
+     "microneedles",
+     "pulmonary-drug-delivery"
+    ]
+   },
+   "release": {
+    "any": [
+     "sustained-release",
+     "controlled-drug-release",
+     "controlled-release",
+     "in-vitro-drug-release",
+     "drug-release-kinetics",
+     "hydrogels",
+     "drug-release",
+     "long-acting-injectables"
+    ]
+   },
+   "nature": {
+    "any": [
+     "exosomes",
+     "extracellular-vesicles",
+     "cell-penetrating-peptides",
+     "cell-membrane-coating",
+     "biomimetic-nanoparticles",
+     "dna-nanotechnology"
+    ]
+   },
+   "imaging": {
+    "any": [
+     "photothermal-therapy",
+     "photodynamic-therapy",
+     "theranostics",
+     "photoacoustic-imaging",
+     "magnetic-nanoparticles",
+     "sonodynamic-therapy",
+     "fluorescence-imaging",
+     "magnetic-resonance-imaging",
+     "hyperthermia"
+    ]
+   },
+   "fate": {
+    "any": [
+     "tissue-distribution",
+     "pharmacokinetics",
+     "protein-corona",
+     "nanoparticle-toxicity",
+     "cellular-uptake",
+     "endosomal-escape",
+     "nanoparticle-uptake"
+    ]
+   },
+   "making": {
+    "any": [
+     "encapsulation-efficiency",
+     "drug-encapsulation",
+     "microfluidics",
+     "particle-size",
+     "drug-loading",
+     "ionic-gelation",
+     "quality-by-design",
+     "box-behnken-design"
+    ]
+   },
+   "clinic": {
+    "any": [
+     "clinical-translation",
+     "clinical-trials",
+     "paclitaxel"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "cell-cycle": {
+  "papers": {
+   "keywords": [
+    "cell-cycle",
+    "mitosis",
+    "cell-cycle-checkpoint",
+    "cell-cycle-progression",
+    "cyclin-dependent-kinase",
+    "cytokinesis",
+    "spindle-apparatus",
+    "kinetochore",
+    "dna-replication",
+    "meiosis",
+    "chromosome-segregation",
+    "g2-m-dna-damage-checkpoint",
+    "spindle-checkpoint",
+    "centrosome",
+    "cell-division",
+    "aneuploidy",
+    "anaphase",
+    "metaphase",
+    "prophase",
+    "anaphase-promoting-complex",
+    "origin-of-replication"
+   ]
+  },
+  "topics": {
+   "engine": {
+    "any": [
+     "cdk1",
+     "cyclin-b1",
+     "cyclin-d1",
+     "cell-cycle-regulation",
+     "cyclin-dependent-kinases",
+     "cdk2",
+     "aurora-a-kinase",
+     "plk1"
+    ]
+   },
+   "start": {
+    "any": [
+     "g1-s-transition",
+     "retinoblastoma-protein",
+     "quiescence",
+     "cell-size",
+     "g1-phase",
+     "cellular-senescence",
+     "p21"
+    ]
+   },
+   "replication": {
+    "any": [
+     "dna-replication",
+     "replication-stress",
+     "s-phase",
+     "replication-fork",
+     "pcna",
+     "mcm-proteins"
+    ]
+   },
+   "damage": {
+    "any": [
+     "dna-damage-response",
+     "dna-repair",
+     "p53",
+     "homologous-recombination",
+     "dna-damage",
+     "atm",
+     "genomic-instability",
+     "genomic-stability"
+    ]
+   },
+   "spindle": {
+    "any": [
+     "mitotic-spindle",
+     "centrosome",
+     "microtubules",
+     "microtubule-dynamics",
+     "centrioles",
+     "kinesin",
+     "dynein"
+    ]
+   },
+   "kinetochore": {
+    "any": [
+     "kinetochore",
+     "spindle-assembly-checkpoint",
+     "centromere",
+     "kinetochore-microtubule-attachment",
+     "aurora-b-kinase"
+    ]
+   },
+   "chromosomes": {
+    "any": [
+     "cohesin",
+     "condensin",
+     "chromosome-segregation",
+     "chromatin",
+     "separase",
+     "chromosome-condensation"
+    ]
+   },
+   "destruction": {
+    "any": [
+     "anaphase-promoting-complex",
+     "ubiquitination",
+     "e3-ubiquitin-ligase",
+     "protein-degradation",
+     "ubiquitin"
+    ]
+   },
+   "cytokinesis": {
+    "any": [
+     "cytokinesis",
+     "contractile-ring",
+     "cell-division",
+     "septins",
+     "actomyosin"
+    ]
+   },
+   "meiosis": {
+    "any": [
+     "meiosis",
+     "meiotic-recombination",
+     "spermatogenesis",
+     "oocytes",
+     "synaptonemal-complex",
+     "oocyte-maturation",
+     "preimplantation-genetic-testing-for-aneuploidy"
+    ]
+   },
+   "cancer": {
+    "any": [
+     "chromosomal-instability",
+     "palbociclib",
+     "cdk4-6-inhibitors",
+     "cancer-therapy",
+     "drug-resistance",
+     "chemoresistance"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "developmental-biology": {
+  "papers": {
+   "topic_ids": [
+    "T10268",
+    "T10505",
+    "T11685",
+    "T12009",
+    "T10929"
+   ]
+  },
+  "topics": {
+   "axes": {
+    "any": [
+     "gastrulation",
+     "morphogens",
+     "bmp-signaling",
+     "epiblast",
+     "primitive-streak",
+     "embryonic-development",
+     "wnt-signaling",
+     "axis-formation",
+     "germ-layer-differentiation"
+    ]
+   },
+   "segments": {
+    "any": [
+     "hox-genes",
+     "somitogenesis",
+     "notch-signaling",
+     "segmentation-clock",
+     "somites"
+    ]
+   },
+   "stem": {
+    "any": [
+     "pluripotency",
+     "embryonic-stem-cells",
+     "mouse-embryonic-stem-cells",
+     "naive-pluripotency",
+     "cellular-reprogramming",
+     "somatic-cell-reprogramming",
+     "cell-fate-specification",
+     "cell-fate-determination",
+     "self-renewal",
+     "lineage-commitment"
+    ]
+   },
+   "dish": {
+    "any": [
+     "organoids",
+     "brain-organoids",
+     "embryoid-bodies",
+     "gastruloids",
+     "3d-cell-culture",
+     "blastoids"
+    ]
+   },
+   "brain": {
+    "any": [
+     "neurogenesis",
+     "brain-development",
+     "neural-crest",
+     "neural-tube",
+     "neural-progenitor-cells",
+     "neuronal-differentiation",
+     "neural-stem-cells",
+     "neural-tube-defects"
+    ]
+   },
+   "organs": {
+    "any": [
+     "heart-development",
+     "organogenesis",
+     "cardiac-regeneration",
+     "limb-development",
+     "kidney-development",
+     "angiogenesis",
+     "cardiomyocyte-differentiation",
+     "intestinal-stem-cells"
+    ]
+   },
+   "mechanics": {
+    "any": [
+     "morphogenesis",
+     "tissue-mechanics",
+     "mechanotransduction",
+     "planar-cell-polarity",
+     "cell-migration",
+     "collective-cell-migration",
+     "cell-adhesion",
+     "live-imaging"
+    ]
+   },
+   "genomics": {
+    "any": [
+     "gene-regulatory-networks",
+     "single-cell-transcriptomics",
+     "lineage-tracing",
+     "enhancers",
+     "transcriptional-regulation",
+     "single-cell-rna-sequencing",
+     "epigenetic-regulation",
+     "chromatin-accessibility"
+    ]
+   },
+   "regeneration": {
+    "any": [
+     "tissue-regeneration",
+     "regeneration",
+     "blastema",
+     "fin-regeneration",
+     "wound-healing"
+    ]
+   },
+   "evodevo": {
+    "any": [
+     "evolution",
+     "phylogenetics",
+     "evolutionary-developmental-biology",
+     "comparative-genomics",
+     "gene-duplication"
+    ]
+   },
+   "zoo": {
+    "any": [
+     "zebrafish",
+     "drosophila",
+     "xenopus",
+     "caenorhabditis-elegans",
+     "chick-embryo",
+     "drosophila-melanogaster",
+     "zebrafish-embryos"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "cancer-plasticity": {
+  "papers": {
+   "keywords": [
+    "epithelial-mesenchymal-transition",
+    "cancer-stem-cells",
+    "tumor-heterogeneity",
+    "lineage-plasticity",
+    "phenotypic-plasticity",
+    "cellular-plasticity",
+    "cell-plasticity",
+    "tumor-plasticity",
+    "drug-tolerant-persister-cells",
+    "cancer-cell-plasticity",
+    "stemness",
+    "transdifferentiation"
+   ],
+   "field_ids": [
+    "13",
+    "27"
+   ]
+  },
+  "topics": {
+   "emt": {
+    "any": [
+     "epithelial-mesenchymal-transition",
+     "zeb1",
+     "e-cadherin",
+     "snails",
+     "twist1",
+     "slug",
+     "vimentin",
+     "mesenchymal-epithelial-transition",
+     "snail1"
+    ]
+   },
+   "stemness": {
+    "any": [
+     "cancer-stem-cells",
+     "cancer-stemness",
+     "stemness",
+     "cd44",
+     "cd133",
+     "tumor-dormancy",
+     "sox2",
+     "self-renewal"
+    ]
+   },
+   "persisters": {
+    "any": [
+     "drug-tolerant-persister-cells",
+     "drug-tolerance",
+     "acquired-resistance",
+     "treatment-resistance",
+     "drug-resistance"
+    ]
+   },
+   "lineage": {
+    "any": [
+     "lineage-plasticity",
+     "transdifferentiation",
+     "neuroendocrine-differentiation",
+     "neuroendocrine-prostate-cancer",
+     "small-cell-lung-cancer"
+    ]
+   },
+   "chromatin": {
+    "any": [
+     "epigenetic-regulation",
+     "dna-methylation",
+     "chromatin-remodeling",
+     "ezh2",
+     "histone-methylation",
+     "histone-deacetylase-inhibitors",
+     "enhancers"
+    ]
+   },
+   "metastasis": {
+    "any": [
+     "metastasis",
+     "circulating-tumor-cells",
+     "lung-metastasis",
+     "lymph-node-metastasis"
+    ]
+   },
+   "surroundings": {
+    "any": [
+     "tumor-microenvironment",
+     "cancer-associated-fibroblasts",
+     "tumor-associated-macrophages",
+     "hypoxia",
+     "tgf-beta-signaling",
+     "transforming-growth-factor-beta",
+     "extracellular-matrix"
+    ]
+   },
+   "skinbrain": {
+    "any": [
+     "glioblastoma",
+     "melanoma",
+     "glioma",
+     "glioma-stem-cells"
+    ]
+   },
+   "singlecell": {
+    "any": [
+     "single-cell-rna-sequencing",
+     "single-cell-transcriptomics",
+     "intratumor-heterogeneity",
+     "spatial-transcriptomics",
+     "lineage-tracing",
+     "clonal-evolution"
+    ]
+   },
+   "models": {
+    "any": [
+     "mathematical-modeling",
+     "evolutionary-dynamics",
+     "adaptive-therapy",
+     "computational-modeling"
+    ]
+   },
+   "immune": {
+    "any": [
+     "immune-evasion",
+     "immunotherapy",
+     "immune-checkpoint-inhibitors",
+     "tumor-immune-microenvironment",
+     "immune-infiltration",
+     "t-cell-exhaustion"
+    ]
+   },
+   "treatment": {
+    "any": [
+     "combination-therapy",
+     "targeted-therapy",
+     "precision-oncology",
+     "clinical-trials"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "scientific-ml": {
+  "papers": {
+   "keywords": [
+    "machine-learning",
+    "deep-learning",
+    "artificial-neural-network",
+    "convolutional-neural-network",
+    "reinforcement-learning",
+    "generative-model",
+    "graph-neural-networks",
+    "transfer-learning"
+   ],
+   "field_ids": [
+    "11",
+    "13",
+    "15",
+    "16",
+    "19",
+    "23",
+    "24",
+    "25",
+    "26",
+    "28",
+    "30",
+    "31"
+   ]
+  },
+  "topics": {
+   "proteins": {
+    "any": [
+     "protein-structure-prediction",
+     "alphafold",
+     "protein-design",
+     "protein-language-models",
+     "protein-engineering",
+     "protein-ligand-binding-affinity",
+     "protein-function-prediction"
+    ]
+   },
+   "genomes": {
+    "any": [
+     "single-cell-rna-sequencing",
+     "multi-omics-integration",
+     "genomics",
+     "gene-expression",
+     "transcriptomics",
+     "bioinformatics",
+     "gene-regulatory-networks"
+    ]
+   },
+   "molecules": {
+    "any": [
+     "drug-discovery",
+     "virtual-screening",
+     "molecular-property-prediction",
+     "molecular-docking",
+     "qsar",
+     "molecular-descriptors",
+     "artificial-intelligence-in-drug-discovery",
+     "drug-repurposing",
+     "retrosynthesis"
+    ]
+   },
+   "materials": {
+    "any": [
+     "materials-discovery",
+     "materials-design",
+     "inverse-design",
+     "density-functional-theory",
+     "materials-informatics",
+     "property-prediction",
+     "interatomic-potentials",
+     "high-throughput-screening",
+     "molecular-dynamics-simulation"
+    ]
+   },
+   "physics": {
+    "any": [
+     "particle-physics",
+     "large-hadron-collider",
+     "gravitational-waves",
+     "galaxies",
+     "astronomy",
+     "quantum-many-body-systems",
+     "cosmology",
+     "phase-transitions"
+    ]
+   },
+   "climate": {
+    "any": [
+     "remote-sensing",
+     "climate-change",
+     "weather-forecasting",
+     "satellite-imagery",
+     "precipitation",
+     "air-quality-forecasting",
+     "numerical-weather-prediction",
+     "climate-models"
+    ]
+   },
+   "solvers": {
+    "any": [
+     "physics-informed-neural-networks",
+     "surrogate-modeling",
+     "partial-differential-equations",
+     "computational-fluid-dynamics",
+     "turbulence",
+     "neural-operators",
+     "dynamical-systems"
+    ]
+   },
+   "inference": {
+    "any": [
+     "uncertainty-quantification",
+     "bayesian-inference",
+     "gaussian-process-regression",
+     "bayesian-optimization",
+     "inverse-problems",
+     "bayesian-neural-networks"
+    ]
+   },
+   "labs": {
+    "any": [
+     "active-learning-machine-learning",
+     "automation",
+     "high-throughput-experimentation",
+     "autonomous-experimentation",
+     "self-driving-laboratories",
+     "laboratory-automation",
+     "robotics",
+     "bayesian-optimization"
+    ]
+   },
+   "open": {
+    "any": [
+     "benchmarking",
+     "open-source-software",
+     "data-sharing",
+     "reproducibility",
+     "databases"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "ai-research": {
+  "papers": {
+   "topic_ids": [
+    "T10028",
+    "T10181",
+    "T10462",
+    "T11307",
+    "T11689",
+    "T12026",
+    "T11273",
+    "T10775",
+    "T11612",
+    "T11303",
+    "T11714",
+    "T10531",
+    "T10320",
+    "T12072",
+    "T11901",
+    "T11975"
+   ]
+  },
+  "topics": {
+   "language": {
+    "any": [
+     "large-language-models",
+     "natural-language-processing",
+     "machine-translation",
+     "bert",
+     "transformer",
+     "pre-trained-language-models",
+     "named-entity-recognition",
+     "question-answering",
+     "neural-machine-translation",
+     "word-embeddings",
+     "retrieval-augmented-generation"
+    ]
+   },
+   "reasoning": {
+    "any": [
+     "prompt-engineering",
+     "chain-of-thought",
+     "reasoning",
+     "commonsense-reasoning",
+     "automated-planning",
+     "knowledge-graphs",
+     "multi-agent-systems",
+     "autonomous-agents"
+    ]
+   },
+   "vision": {
+    "any": [
+     "image-classification",
+     "object-detection",
+     "3d-reconstruction",
+     "semantic-segmentation",
+     "depth-estimation",
+     "stereo-matching",
+     "vision-language-models",
+     "image-captioning",
+     "visual-question-answering",
+     "monocular-depth-estimation"
+    ]
+   },
+   "generative": {
+    "any": [
+     "generative-adversarial-networks",
+     "diffusion-models",
+     "image-generation",
+     "variational-autoencoder",
+     "text-to-image-generation",
+     "generative-models",
+     "image-to-image-translation",
+     "image-inpainting"
+    ]
+   },
+   "rl": {
+    "any": [
+     "reinforcement-learning",
+     "deep-reinforcement-learning",
+     "multi-agent-reinforcement-learning",
+     "sample-efficiency",
+     "markov-decision-process",
+     "multi-armed-bandits",
+     "offline-reinforcement-learning"
+    ]
+   },
+   "robots": {
+    "any": [
+     "robotics",
+     "autonomous-driving",
+     "robotic-manipulation",
+     "imitation-learning",
+     "obstacle-avoidance",
+     "motion-planning",
+     "autonomous-navigation"
+    ]
+   },
+   "theory": {
+    "any": [
+     "convergence-rate",
+     "generalization",
+     "stochastic-gradient-descent",
+     "convergence-analysis",
+     "overfitting",
+     "convex-optimization",
+     "regret-bounds",
+     "sample-complexity"
+    ]
+   },
+   "causal": {
+    "any": [
+     "causal-inference",
+     "bayesian-networks",
+     "causal-discovery",
+     "mixture-models",
+     "bayesian-inference",
+     "expectation-maximization-algorithm"
+    ]
+   },
+   "graphs": {
+    "any": [
+     "graph-neural-networks",
+     "graph-convolutional-networks",
+     "link-prediction",
+     "node-classification",
+     "network-embedding",
+     "graph-representation-learning",
+     "time-series-forecasting",
+     "recommender-systems"
+    ]
+   },
+   "safety": {
+    "any": [
+     "explainable-ai",
+     "adversarial-attacks",
+     "interpretability",
+     "adversarial-robustness",
+     "adversarial-examples",
+     "algorithmic-fairness",
+     "trust-in-ai",
+     "model-interpretability",
+     "differential-privacy",
+     "ai-ethics",
+     "backdoor-attacks"
+    ]
+   },
+   "systems": {
+    "any": [
+     "computational-efficiency",
+     "knowledge-distillation",
+     "model-compression",
+     "hardware-acceleration",
+     "network-pruning",
+     "neural-architecture-search",
+     "distributed-training",
+     "quantization",
+     "federated-learning"
+    ]
+   }
+  },
+  "topics_within": "field"
  }
 }

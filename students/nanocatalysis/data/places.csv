@@ -1,0 +1,94 @@
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,2237,,
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,1864,,
+tianjin-university,Tianjin University,Tianjin,,Tianjin,China,ea,39.142,117.177,012tb2g32,I162868743,university,1353,,
+nankai-university,Nankai University,Nankai,,Tianjin,China,ea,39.142,117.177,01y1kjr75,I205237279,university,1098,,
+zhejiang-university,Zhejiang University,Zhejiang,,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,1081,,
+dalian-institute-of-chemical-physics,Dalian Institute of Chemical Physics,Dalian,,Dalian,China,ea,38.912,121.602,00prkya54,I180585399,institute,1018,,
+beijing-university-of-chemical-technology,Beijing University of Chemical Technology,BUCT,,Beijing,China,ea,39.907,116.397,00df5yc52,I75390827,university,953,,
+soochow-university,"Soochow University, Suzhou",Soochow,,Suzhou,China,ea,31.304,120.595,05t8y2r12,I3923682,university,932,,
+zhengzhou-university,Zhengzhou University,Zhengzhou,,Zhengzhou,China,ea,34.758,113.649,04ypx8c21,I38877650,university,929,,
+nanyang-technological-university,Nanyang Technological University,NTU,,Singapore,Singapore,sa,1.29,103.85,02e7b5302,I172675005,university,922,,
+hunan-university,Hunan University,Hunan,,Changsha,China,ea,28.199,112.971,05htk5m33,I16609230,university,898,,
+wuhan-university-of-technology,Wuhan University of Technology,Wuhan Tech,,Wuhan,China,ea,30.583,114.267,03fe7t173,I196699116,university,890,,
+fuzhou-university,Fuzhou University,Fuzhou,,Fuzhou,China,ea,26.061,119.306,011xvna82,I80947539,university,843,,
+uestc,"UESTC, Chengdu",UESTC,,Chengdu,China,ea,30.667,104.067,04qr3zq92,I150229711,university,839,,
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,821,,
+fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,816,,
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,815,,
+jiangsu-university,Jiangsu University,Jiangsu,,Zhenjiang,China,ea,32.211,119.455,03jc41j30,I115592961,university,789,,
+nanjing-university,Nanjing University,Nanjing,,Nanjing,China,ea,32.062,118.778,01rxvg760,I881766915,university,746,,
+xian-jiaotong-university,Xi'an Jiaotong University,Xi'an Jiaotong,,Xi'an,China,ea,34.258,108.929,017zhmm22,I87445476,university,734,,
+city-university-of-hong-kong,City University of Hong Kong,CityU,,Hong Kong,Hong Kong,ea,22.278,114.175,03q8dnn23,I168719708,university,718,,
+xiamen-university,Xiamen University,Xiamen,,Xiamen,China,ea,24.48,118.082,00mcjh785,I191208505,university,712,,
+national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,658,,
+king-saud-university,"King Saud University, Riyadh",King Saud,,Riyadh,Saudi Arabia,me,24.688,46.722,02f81g417,I28022161,university,486,,
+king-abdulaziz-university,King Abdulaziz University,King Abdulaziz,,Jeddah,Saudi Arabia,me,21.49,39.186,02ma4wv74,I185163786,university,482,,
+hong-kong-polytechnic-university,Hong Kong Polytechnic University,HK Polytechnic,,Hong Kong,Hong Kong,ea,22.278,114.175,0030zas98,I14243506,university,469,,
+unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,388,,
+stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,375,,
+university-of-chicago,University of Chicago,Chicago,"its count includes the Argonne laboratory, which it runs",Chicago,United States,us,41.85,-87.65,024mw5h28,I40347166,university,350,,
+adelaide-university,Adelaide University,Adelaide,,Adelaide,Australia,anz,-34.929,138.599,00892tw58,I5681781,university,350,,
+university-of-queensland,University of Queensland,Queensland,,Brisbane,Australia,anz,-27.468,153.028,00rqy9422,I165143802,university,336,,
+argonne-national-laboratory,Argonne National Laboratory,Argonne,,Lemont,United States,us,41.674,-88.002,05gvnxz63,I1282105669,institute,331,,
+brookhaven-national-laboratory,Brookhaven National Laboratory,Brookhaven,,Upton,United States,us,40.87,-72.887,02ex6cf31,I200870766,institute,320,,
+nims,"NIMS, Tsukuba",NIMS,with MANA,Tsukuba,Japan,ea,36.083,140.117,026v1ze26,I205401836,institute,308,,
+postech,"POSTECH, Pohang",POSTECH,,Pohang,South Korea,ea,36.029,129.365,04xysgw12,I123900574,university,305,,
+kaist,"KAIST, Daejeon",KAIST,,Daejeon,South Korea,ea,36.349,127.385,05apxxy63,I157485424,university,289,,
+hong-kong-university-of-science-and-technology,Hong Kong University of Science and Technology,HKUST,,Hong Kong,Hong Kong,ea,22.278,114.175,00q4vv597,I200769079,university,278,,
+university-of-wollongong,University of Wollongong,Wollongong,,Wollongong,Australia,anz,-34.424,150.893,00jtmb277,I204824540,university,276,,
+university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,ca,43.706,-79.399,03dbr7087,I185261750,university,271,,
+kaust,"KAUST, Thuwal",KAUST,,Jeddah,Saudi Arabia,me,21.49,39.186,01q3tbs38,I71920554,university,269,,
+oak-ridge-national-laboratory,Oak Ridge National Laboratory,Oak Ridge,,Oak Ridge,United States,us,36.01,-84.27,01qz5mb56,I1289243028,institute,268,,
+korea-university,Korea University,Korea,,Seoul,South Korea,ea,37.566,126.978,047dqcg40,I197347611,university,265,,
+uc-berkeley,UC Berkeley,UC Berkeley,with the Berkeley Lab,Berkeley,United States,us,37.872,-122.273,01an7q238,I95457486,university,260,,
+seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,258,,
+chinese-university-of-hong-kong,Chinese University of Hong Kong,CUHK,,Hong Kong,Hong Kong,ea,22.278,114.175,00t33hh48,I177725633,university,257,,
+unist,"UNIST, Ulsan",UNIST,,Ulsan,South Korea,ea,35.537,129.317,017cjz748,I48566637,university,255,,
+queensland-university-of-technology,Queensland University of Technology,QUT,,Brisbane,Australia,anz,-27.468,153.028,03pnv4752,I160993911,university,250,,
+curtin-university,Curtin University,Curtin,,Perth,Australia,anz,-31.952,115.861,02n415q13,I205640436,university,247,,
+epfl,"EPFL, Lausanne",EPFL,,Lausanne,Switzerland,eu,46.516,6.633,02s376052,I5124864,university,247,,
+university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,uk,52.2,0.117,013meh722,I241749,university,243,,
+slac,SLAC,SLAC,,Menlo Park,United States,us,37.454,-122.182,05gzmn429,I2801935854,institute,243,,
+yeungnam-university,Yeungnam University,Yeungnam,,Daegu,South Korea,ea,35.87,128.591,05yc6p159,I55240360,university,237,,
+university-college-london,University College London,UCL,,London,United Kingdom,uk,51.509,-0.126,02jx3x895,I45129253,university,232,,
+georgia-tech,Georgia Tech,Georgia Tech,,Atlanta,United States,us,33.749,-84.388,01zkghx44,I130701444,university,231,,
+university-of-hong-kong,University of Hong Kong,Hong Kong,,Pok Fu Lam,Hong Kong,ea,22.269,114.129,02zhqgq86,I889458895,university,230,,
+caltech,Caltech,Caltech,,Pasadena,United States,us,34.148,-118.145,05dxps055,I122411786,university,229,,
+tu-berlin,TU Berlin,TU Berlin,,Berlin,Germany,eu,52.524,13.411,03v4gjf40,I4577782,university,227,,
+technical-university-of-denmark,Technical University of Denmark,DTU,,Kongens Lyngby,Denmark,eu,55.77,12.504,04qtj9h94,I96673099,university,223,,
+griffith-university,Griffith University,Griffith,,Brisbane,Australia,anz,-27.468,153.028,02sc3r913,I11701301,university,215,,
+yonsei-university,Yonsei University,Yonsei,,Seoul,South Korea,ea,37.566,126.978,01wjejq96,I193775966,university,214,,
+university-of-texas-at-austin,University of Texas at Austin,UT Austin,,Austin,United States,us,30.267,-97.743,00hj54h04,I86519309,university,209,,
+sungkyunkwan-university,Sungkyunkwan University,Sungkyunkwan,,Seoul,South Korea,ea,37.566,126.978,04q78tk20,I848706,university,204,,
+university-of-sydney,University of Sydney,Sydney,,Sydney,Australia,anz,-33.868,151.207,0384j8v12,I129604602,university,202,,
+fritz-haber-institute,"Fritz Haber Institute, Berlin",Fritz Haber,,Berlin,Germany,eu,52.449,13.284,03k9qs827,I2800875726,institute,,,surfaces at work: Ertl’s Nobel Prize (2007)
+mpi-fur-kohlenforschung,"MPI für Kohlenforschung, Mülheim",Kohlenforschung,,Mülheim,Germany,eu,51.432,6.88,00a7vgh58,I4210090782,institute,,,where Ziegler found his catalyst; supported metal catalysts
+mpi-for-chemical-energy-conversion,"MPI for Chemical Energy Conversion, Mülheim",MPI CEC,,Mülheim,Germany,eu,51.432,6.88,01y9arx16,I4210110444,institute,,,"catalysts for storing energy, studied by spectroscopy"
+cardiff-university,Cardiff University,Cardiff,,Cardiff,United Kingdom,uk,51.48,-3.18,03kk7td41,I79510175,university,,,gold as a catalyst
+northwestern-university,Northwestern University,Northwestern,,Evanston,United States,us,42.041,-87.69,000e0be47,I111979921,university,,,metal-organic frameworks and nanoparticle libraries
+mit,MIT,MIT,,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,,,electrochemistry of oxygen and CO2
+university-of-delaware,University of Delaware,Delaware,,Newark,United States,us,39.684,-75.75,01sbq1a82,I86501945,university,,,kinetics by computer; fuel cells without platinum
+university-of-wisconsin-madison,University of Wisconsin–Madison,Wisconsin,,Madison,United States,us,43.073,-89.401,01y2jtd41,I135310074,university,,,"theory of surfaces, biomass"
+yale-university,Yale University,Yale,,New Haven,United States,us,41.308,-72.928,03v76x132,I32971472,university,,,molecules on electrodes
+harvard-university,Harvard University,Harvard,,Cambridge,United States,us,42.375,-71.106,03vek6s52,I136199984,university,,,"nanoporous gold, CO2 reactors"
+cornell-university,Cornell University,Cornell,,Ithaca,United States,us,42.441,-76.497,05bnh6r87,I205783295,university,,,"fuel cells in alkali, catalysts under the microscope"
+purdue-university,Purdue University,Purdue,,West Lafayette,United States,us,40.426,-86.908,02dqehb95,I219193219,university,,,zeolites and shale gas
+pacific-northwest-national-laboratory,Pacific Northwest National Laboratory,PNNL,,Richland,United States,us,46.286,-119.284,05h992307,I142606810,institute,,,"single atoms and zeolites, seen at atomic resolution"
+pennsylvania-state-university,Pennsylvania State University,Penn State,,State College,United States,us,40.793,-77.86,04p491231,I130769515,university,,,computed catalysts
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,,,single-atom catalysts and surface chemistry
+utrecht-university,Utrecht University,Utrecht,,Utrecht,Netherlands,eu,52.091,5.122,04pp8hn57,I193662353,university,,,spectroscopy of a working catalyst grain
+eindhoven-university-of-technology,Eindhoven University of Technology,Eindhoven,,Eindhoven,Netherlands,eu,51.441,5.478,02c2kyt77,I83019370,university,,,Fischer–Tropsch and syngas
+ku-leuven,KU Leuven,KU Leuven,,Leuven,Belgium,eu,50.88,4.701,05f950310,I99464096,university,,,zeolites
+itq,"ITQ, Valencia",ITQ Valencia,,Valencia,Spain,eu,39.474,-0.38,038792a28,I4210135619,institute,,,zeolites made to design
+iciq,"ICIQ, Tarragona",ICIQ,,Tarragona,Spain,eu,41.119,1.245,013j2zh96,I4210088955,institute,,,computed mechanisms and water splitting
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,uk,51.752,-1.256,052gg0110,I40120149,university,,,"electrochemistry, ammonia, zeolites"
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,uk,51.509,-0.126,041kmwe10,I47508984,university,,,"nitrogen reduction done carefully, plasmonic catalysts"
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,,,photocatalysis
+hokkaido-university,Hokkaido University,Hokkaido,,Sapporo,Japan,ea,43.067,141.35,02e16g702,I205349734,university,,,its Institute for Catalysis
+kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,,,photocatalysts for CO2; metal alloys
+stockholm-university,Stockholm University,Stockholm,,Stockholm,Sweden,eu,59.329,18.069,05f0yaq80,I161593684,university,,,X-rays on working surfaces
+rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,,,electrocatalysis and reactor engineering
+paul-scherrer-institute,"Paul Scherrer Institute, Villigen",PSI,,Villigen,Switzerland,eu,47.527,8.215,03eh3y714,I2802229908,institute,,,fuel-cell catalysts under X-rays
+indian-institute-of-science,"Indian Institute of Science, Bangalore",IISc,,Bengaluru,India,sa,12.972,77.594,04dese585,I59270414,university,,,India's centre for materials chemistry
+university-of-lyon-1,University of Lyon 1,Lyon 1,,Villeurbanne,France,eu,45.766,4.88,029brtt94,I100532134,university,,,"IRCELYON, one of the largest catalysis institutes in Europe"

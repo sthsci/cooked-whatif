@@ -1,0 +1,101 @@
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because
+institute-of-chemistry,"Institute of Chemistry, CAS Beijing",CAS Chemistry,,Beijing,China,ea,39.907,116.397,048y1rc66,I4210155088,institute,1557,,
+south-china-university-of-technology,South China University of Technology,SCUT,with its luminescent-materials state laboratory,Guangzhou,China,ea,23.117,113.25,0530pts50,I90610280,university,1345,,
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,1220,,
+soochow-university,"Soochow University, Suzhou",Soochow,,Suzhou,China,ea,31.304,120.595,05t8y2r12,I3923682,university,1174,,
+zhejiang-university,Zhejiang University,Zhejiang,,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,1151,,
+jilin-university,Jilin University,Jilin,,Changchun,China,ea,43.88,125.323,00js3aw79,I194450716,university,988,,
+hong-kong-university-of-science-and-technology,Hong Kong University of Science and Technology,HKUST,,Hong Kong,Hong Kong,ea,22.278,114.175,00q4vv597,I200769079,university,910,,
+shenzhen-university,Shenzhen University,Shenzhen,,Shenzhen,China,ea,22.546,114.068,01vy4gh70,I180726961,university,867,,
+chinese-university-of-hong-kong,Chinese University of Hong Kong,CUHK,,Hong Kong,Hong Kong,ea,22.278,114.175,00t33hh48,I177725633,university,865,,
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,848,,
+city-university-of-hong-kong,City University of Hong Kong,CityU,,Hong Kong,Hong Kong,ea,22.278,114.175,03q8dnn23,I168719708,university,846,,
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,839,,
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,838,,
+nankai-university,Nankai University,Nankai,,Tianjin,China,ea,39.142,117.177,01y1kjr75,I205237279,university,809,,
+huazhong-university-of-science-and-technology,Huazhong University of Science and Technology,HUST Wuhan,with the Wuhan National Laboratory for Optoelectronics,Wuhan,China,ea,30.583,114.267,00p991c53,I47720641,university,809,,
+zhengzhou-university,Zhengzhou University,Zhengzhou,,Zhengzhou,China,ea,34.758,113.649,04ypx8c21,I38877650,university,768,,
+wuhan-university,Wuhan University,Wuhan,,Wuhan,China,ea,30.583,114.267,033vjfk17,I37461747,university,765,,
+sustech,"SUSTech, Shenzhen",SUSTech,,Shenzhen,China,ea,22.546,114.068,049tv2d57,I3045169105,university,714,,
+tianjin-university,Tianjin University,Tianjin,,Tianjin,China,ea,39.142,117.177,012tb2g32,I162868743,university,662,,
+national-center-for-nanoscience,"National Center for Nanoscience, Beijing",NCNST,,Beijing,China,ea,39.907,116.397,04f49ff35,I4210141483,institute,637,,
+epfl,"EPFL, Lausanne",EPFL,,Lausanne,Switzerland,eu,46.516,6.633,02s376052,I5124864,university,632,,
+fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,622,,
+nanjing-university,Nanjing University,Nanjing,,Nanjing,China,ea,32.062,118.778,01rxvg760,I881766915,university,605,,
+xian-jiaotong-university,Xi'an Jiaotong University,Xi'an Jiaotong,,Xi'an,China,ea,34.258,108.929,017zhmm22,I87445476,university,595,,
+kaust,"KAUST, Thuwal",KAUST,,Jeddah,Saudi Arabia,me,21.49,39.186,01q3tbs38,I71920554,university,550,,
+nanyang-technological-university,Nanyang Technological University,NTU,,Singapore,Singapore,sa,1.29,103.85,02e7b5302,I172675005,university,516,,
+national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,513,,
+university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,uk,52.2,0.117,013meh722,I241749,university,509,,
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,uk,51.509,-0.126,041kmwe10,I47508984,university,480,,
+hong-kong-polytechnic-university,Hong Kong Polytechnic University,HK Polytechnic,,Hong Kong,Hong Kong,ea,22.278,114.175,0030zas98,I14243506,university,463,,
+sungkyunkwan-university,Sungkyunkwan University,Sungkyunkwan,,Seoul,South Korea,ea,37.566,126.978,04q78tk20,I848706,university,440,,
+korea-university,Korea University,Korea,,Seoul,South Korea,ea,37.566,126.978,047dqcg40,I197347611,university,414,,
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,uk,51.752,-1.256,052gg0110,I40120149,university,404,,
+northwestern-university,Northwestern University,Northwestern,,Evanston,United States,us,42.041,-87.69,000e0be47,I111979921,university,386,,
+university-of-hong-kong,University of Hong Kong,Hong Kong,,Pok Fu Lam,Hong Kong,ea,22.269,114.129,02zhqgq86,I889458895,university,376,,
+national-laboratory-of-the-rockies,National Laboratory of the Rockies,NLR (NREL),,Golden,United States,us,39.756,-105.221,036266993,I1297288678,institute,360,,
+linkoping-university,Linköping University,Linköping,,Linköping,Sweden,eu,58.411,15.622,05ynxx418,I102134673,university,353,,
+university-of-washington,University of Washington,Washington,,Seattle,United States,us,47.606,-122.332,00cvxb145,I201448701,university,351,,
+italian-institute-of-technology,"Italian Institute of Technology, Genoa",IIT Genoa,,Genoa,Italy,eu,44.405,8.944,042t93s57,I30771326,institute,341,,
+stanford-university,Stanford University,Stanford,,Stanford,United States,us,37.424,-122.166,00f54p054,I97018004,university,339,,
+helmholtz-zentrum-berlin,Helmholtz-Zentrum Berlin,HZB Berlin,,Berlin,Germany,eu,52.524,13.411,02aj13c28,I2800795503,institute,324,,
+king-khalid-university,"King Khalid University, Abha",King Khalid,,Abhā,Saudi Arabia,me,18.216,42.505,052kwzs30,I82952536,university,317,,
+seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,316,,
+unist,"UNIST, Ulsan",UNIST,,Ulsan,South Korea,ea,35.537,129.317,017cjz748,I48566637,university,313,,
+king-saud-university,"King Saud University, Riyadh",King Saud,,Riyadh,Saudi Arabia,me,24.688,46.722,02f81g417,I28022161,university,304,,
+postech,"POSTECH, Pohang",POSTECH,,Pohang,South Korea,ea,36.029,129.365,04xysgw12,I123900574,university,301,,
+university-of-erlangen-nuremberg,University of Erlangen–Nuremberg,Erlangen–Nuremberg,,Erlangen,Germany,eu,49.591,11.008,00f7hpc57,I181369854,university,297,,
+university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,ca,43.706,-79.399,03dbr7087,I185261750,university,289,,
+national-taiwan-university,National Taiwan University,NTU Taiwan,,Taipei,Taiwan,ea,25.053,121.526,05bqach95,I16733864,university,288,,
+university-of-chicago,University of Chicago,Chicago,,Chicago,United States,us,41.85,-87.65,024mw5h28,I40347166,university,286,,
+unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,284,,
+kaist,"KAIST, Daejeon",KAIST,,Daejeon,South Korea,ea,36.349,127.385,05apxxy63,I157485424,university,258,,
+monash-university,Monash University,Monash,,Melbourne,Australia,anz,-37.814,144.963,02bfwt286,I56590836,university,255,,
+argonne-national-laboratory,Argonne National Laboratory,Argonne,,Lemont,United States,us,41.674,-88.002,05gvnxz63,I1282105669,institute,253,,
+north-carolina-state-university,North Carolina State University,NC State,,Raleigh,United States,us,35.772,-78.639,04tj63d06,I137902535,university,253,,
+forschungszentrum-julich,Forschungszentrum Jülich,Jülich,,Jülich,Germany,eu,50.921,6.363,02nv7yv05,I171892758,institute,253,,
+mit,MIT,MIT,,Cambridge,United States,us,42.375,-71.106,042nb2s44,I63966007,university,250,,
+hong-kong-baptist-university,Hong Kong Baptist University,Baptist HK,,Hong Kong,Hong Kong,ea,22.278,114.175,0145fw131,I141568987,university,248,,
+uc-santa-barbara,UC Santa Barbara,UC Santa Barbara,,Santa Barbara,United States,us,34.421,-119.698,02t274463,I154570441,university,248,,
+kyushu-university,Kyushu University,Kyushu,,Fukuoka,Japan,ea,33.6,130.417,00p4k0j84,I135598925,university,239,,
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,220,,
+empa,"Empa, Dübendorf",Empa,,Dübendorf,Switzerland,eu,47.397,8.619,02x681a42,I71824836,institute,218,,
+university-of-macau,University of Macau,Macau,,Macao,Macau,ea,22.201,113.546,01r4q9n85,I204512498,university,213,,
+georgia-tech,Georgia Tech,Georgia Tech,,Atlanta,United States,us,33.749,-84.388,01zkghx44,I130701444,university,210,,
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,207,,
+kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,192,,
+tu-dresden,TU Dresden,TU Dresden,,Dresden,Germany,eu,51.051,13.738,042aqky30,I78650965,university,191,,
+ucla,UCLA,UCLA,,Los Angeles,United States,us,34.052,-118.244,046rm7j60,I161318765,university,187,,
+yonsei-university,Yonsei University,Yonsei,,Seoul,South Korea,ea,37.566,126.978,01wjejq96,I193775966,university,186,,
+uc-berkeley,UC Berkeley,UC Berkeley,with the Berkeley Lab,Berkeley,United States,us,37.872,-122.273,01an7q238,I95457486,university,183,,
+uppsala-university,Uppsala University,Uppsala,,Uppsala,Sweden,eu,59.859,17.639,048a87296,I123387679,university,182,,
+swansea-university,Swansea University,Swansea,,Swansea,United Kingdom,uk,51.621,-3.943,053fq8t95,I39586589,university,178,,
+university-of-rennes,University of Rennes,Rennes,,Rennes,France,eu,48.111,-1.674,015m7wh34,I56067802,university,178,,
+university-of-colorado-boulder,University of Colorado Boulder,Colorado,,Boulder,United States,us,40.015,-105.271,02ttsq026,I188538660,university,165,,
+nims,"NIMS, Tsukuba",NIMS,,Tsukuba,Japan,ea,36.083,140.117,026v1ze26,I205401836,institute,165,,
+eindhoven-university-of-technology,Eindhoven University of Technology,Eindhoven,,Eindhoven,Netherlands,eu,51.441,5.478,02c2kyt77,I83019370,university,165,,
+national-yang-ming-chiao-tung-university,National Yang Ming Chiao Tung University,NYCU,,Hsinchu,Taiwan,ea,24.804,120.969,00se2k293,I148366613,university,164,,
+los-alamos-national-laboratory,Los Alamos National Laboratory,Los Alamos,,Los Alamos,United States,us,35.888,-106.307,01e41cf67,I1343871089,institute,162,,
+technical-university-of-munich,Technical University of Munich,TU Munich,,Munich,Germany,eu,48.137,11.575,02kkvpp62,I62916508,university,162,,
+unc-chapel-hill,UNC Chapel Hill,UNC,,Chapel Hill,United States,us,35.913,-79.056,0130frc33,I114027177,university,161,,
+university-of-toledo,University of Toledo,Toledo,,Toledo,United States,us,41.664,-83.555,01pbdzh19,I90871651,university,158,,
+lmu-munich,LMU Munich,LMU Munich,,Munich,Germany,eu,48.137,11.575,05591te55,I8204097,university,149,,
+princeton-university,Princeton University,Princeton,,Princeton,United States,us,40.349,-74.659,00hx57361,I20089843,university,,,where phosphorescent OLEDs were made to work (1998)
+university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,us,42.278,-83.741,00jmfr291,I27837315,university,,,OLEDs and organic solar cells
+university-of-southern-california,University of Southern California,USC,,Los Angeles,United States,us,34.052,-118.244,03taz7m60,I1174212,university,,,the chemistry of phosphorescent emitters
+ghent-university,Ghent University,Ghent,,Ghent,Belgium,eu,51.05,3.717,00cv9y106,I32597200,university,,,quantum dots made to order
+university-of-st-andrews,University of St Andrews,St Andrews,,St Andrews,United Kingdom,uk,56.339,-2.799,02wn5qz54,I16835326,university,,,organic lasers and OLEDs
+durham-university,Durham University,Durham,,Durham,United Kingdom,uk,54.777,-1.576,01v29qb04,I190082696,university,,,the photophysics of delayed fluorescence
+mpi-for-polymer-research,"MPI for Polymer Research, Mainz",MPI Mainz,,Mainz,Germany,eu,49.984,8.279,00sb7hc59,I4210095245,institute,,,how charge moves through organic films
+icfo,"ICFO, Barcelona",ICFO,,Barcelona,Spain,eu,41.389,2.159,03g5ew477,I179630473,institute,,,quantum-dot detectors and graphene light
+columbia-university,Columbia University,Columbia,,New York,United States,us,40.714,-74.006,00hj8s172,I78577930,university,,,"flat materials, stacked and twisted"
+cornell-university,Cornell University,Cornell,,Ithaca,United States,us,42.441,-76.497,05bnh6r87,I205783295,university,,,nitrides and atom-thin transistors
+university-of-sheffield,University of Sheffield,Sheffield,,Sheffield,United Kingdom,uk,53.383,-1.466,05krs5044,I91136226,university,,,polaritons and printed perovskites
+university-of-groningen,University of Groningen,Groningen,,Groningen,Netherlands,eu,53.219,6.567,012p63287,I169381384,university,,,charge transport in organic films
+university-of-potsdam,University of Potsdam,Potsdam,,Potsdam,Germany,eu,52.399,13.066,03bnmw459,I176453806,university,,,where perovskite and organic cells lose their energy
+university-of-valencia,University of Valencia,Valencia,,Valencia,Spain,eu,39.474,-0.38,043nxc105,I16097986,university,,,evaporated perovskites and light-emitting cells
+weizmann-institute-of-science,Weizmann Institute of Science,Weizmann,,Rehovot,Israel,me,31.894,34.812,0316ej306,I53964585,university,,,"perovskites, defects and flat crystals"
+pennsylvania-state-university,Pennsylvania State University,Penn State,,State College,United States,us,40.793,-77.86,04p491231,I130769515,university,,,"flat materials, grown and shared"
+university-of-rochester,University of Rochester,Rochester,,Rochester,United States,us,43.155,-77.616,022kthw22,I5388228,university,,,"where OLEDs began, next door at Kodak; quantum dots"
+imec,"imec, Leuven",imec,,Leuven,Belgium,eu,50.88,4.701,02kcbn207,I4210114974,institute,,,"image sensors and displays, on the way to a factory"

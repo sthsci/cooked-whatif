@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Claude rates the world's students and researchers, subject by subject</title>
-<meta name="description" content="Claude's impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in six fields, each checked against public data. Compare the same place across subjects. Built with Claude as a test.">
-<script src="../assets/nav.js?v=7a6051e2"></script>
-<link rel="stylesheet" href="students.css?v=f3728fa1">
+<meta name="description" content="Claude's impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in twelve fields, each checked against public data. Compare the same place across subjects. Built with Claude as a test.">
+<script src="../assets/nav.js?v=eb998e54"></script>
+<link rel="stylesheet" href="students.css?v=b649e83a">
 <link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
 <!-- brand -->
 <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
 <meta property="og:title" content="How Claude rates the world&#x27;s students and researchers, subject by subject">
-<meta property="og:description" content="Claude&#x27;s impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in six fields, each checked against public data.">
+<meta property="og:description" content="Claude&#x27;s impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in twelve fields, each checked against public data.">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/students/">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/students.png">
 <meta property="og:image:width" content="1200">
@@ -30,10 +30,10 @@
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=7a6051e2"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=7a6051e2">
-<script src="../assets/motion.js?v=7a6051e2" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How Claude rates the world's students and researchers, subject by subject","description":"Claude's impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in six fields, each checked against public data. Compare the same place across subjects. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/students/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://www.anthropic.com","https://doi.org/10.48550/arXiv.2205.01833","https://inspirehep.net","https://doi.org/10.5281/zenodo.6347574","https://pubmed.ncbi.nlm.nih.gov","https://doi.org/10.1145/2629489","https://icpc.global","https://orcid.org","https://doi.org/10.21105/joss.00861"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/students","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=eb998e54"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=eb998e54">
+<script src="../assets/motion.js?v=eb998e54" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How Claude rates the world's students and researchers, subject by subject","description":"Claude's impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in twelve fields, each checked against public data. Compare the same place across subjects. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/students/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://www.anthropic.com","https://doi.org/10.48550/arXiv.2205.01833","https://inspirehep.net","https://doi.org/10.5281/zenodo.6347574","https://pubmed.ncbi.nlm.nih.gov","https://doi.org/10.1145/2629489","https://icpc.global","https://orcid.org","https://doi.org/10.21105/joss.00861"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/students","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -42,7 +42,7 @@
   <header>
     <span class="kicker">By subject · worldwide</span>
     <h1>How Claude rates the world's students and researchers</h1>
-    <p class="lede">One subject at a time, Claude Opus 5.6 gives its impressions of the people in it. Nine subjects are about students, at the same <b class="n"></b> universities. Six are about research fields, each with its own places, twelve aspects of its own and a small model to play with. All are checked against measured facts.</p>
+    <p class="lede">One subject at a time, Claude Opus 5.6 gives its impressions of the people in it. Nine subjects are about students, at the same <b class="n"></b> universities. <span data-fields="A">Twelve</span> are about research fields, each with its own places, twelve aspects of its own and a small model to play with. All are checked against measured facts.</p>
     <div class="subs" id="subs" role="group" aria-label="On this page"></div>
     <p class="notice"><b>These are a language model's opinions, not measurements.</b> Claude has never met these people. It repeats the reputations it has read about, stereotypes included, and says nothing about any one person.</p>
   </header>
@@ -55,12 +55,13 @@
   <section id="fields">
     <h2>Research fields</h2>
     <p class="sub">Universities, hospitals and institutes with the most highly cited papers in each field. What Claude rates is the people who do the research, not the teaching.</p>
-    <div class="cards big" id="fcards"></div>
+    <div id="fcards"></div>
   </section>
 
   <section id="across">
     <h2>Same place, different fields</h2>
-    <p class="sub">Claude's score for technical brilliance, for places that are on three or more of the six lists. A blank means the place is not on that list: most have fewer highly cited papers there, and for some their country had already filled its share (34 for the United States, eight for any other). Click a field to sort by it, a score to see the details.</p>
+    <p class="sub">Claude's score for technical brilliance, for places that are on at least three of the <span data-fields="a">twelve</span> lists. A blank means the place is not on that list: most have fewer highly cited papers there, and for some their country had already filled its share. Click a field to sort by it, a score to see the details.</p>
+    <div class="chips" id="hg" role="group" aria-label="Show one group of fields"></div>
     <div class="scroll" tabindex="0" role="region" aria-label="Brilliance by place and field" style="max-height:640px"><table class="heat" id="heat"></table></div>
     <p class="hint" id="hsay"></p>
   </section>
@@ -91,7 +92,7 @@
   </footer>
 </div>
 <script src="hub.js?v=bb00965a"></script>
-<script src="fields.js?v=ec9c3238"></script>
+<script src="fields.js?v=f0ef6e33"></script>
 <script src="common.js?v=b0ddc9ce"></script>
 <script>
 (function () {
@@ -106,20 +107,26 @@
   const mean = a => a.reduce((x, y) => x + y, 0) / a.length, corr = (a, b) => { const p = mean(a), q = mean(b); let s = 0, t = 0, r = 0; a.forEach((x, i) => { s += (x - p) * (b[i] - q); t += (x - p) ** 2; r += (b[i] - q) ** 2; }); return s / Math.sqrt(t * r); };
 
   document.querySelectorAll(".n").forEach(e => { e.textContent = U.length; });
-  const F = window.FIELDS.fields, FS = { "mathematical-biology": "Maths biology", "theoretical-physics": "Physics", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells" }, SHORT = { "mathematical-biology": "Maths", "theoretical-physics": "Physics", "cell-immunology": "Cell", "t-cells": "T", "b-cells": "B", "nk-cells": "NK" };
+  const F = window.FIELDS.fields, FS = Object.fromEntries(F.map(f => [f.key, f.short])), GR = [...new Set(F.map(f => f.group))];
+  const say = n => ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen"][n] || n, Say = n => say(n)[0].toUpperCase() + say(n).slice(1);
+  document.querySelectorAll("[data-fields]").forEach(e => { e.textContent = (e.dataset.fields === "A" ? Say : say)(F.length); });
   $("#subs").innerHTML = `<a href="#subjects">Students in ${K.length} subjects</a><a href="#fields">${F.length} research fields</a><a href="#across">Same place, different fields</a><a href="#compare">Same university, two subjects</a>`;
-  $("#fcards").innerHTML = F.map(f => `<a class="panel" href="${f.key}/"><h3>${f.name}</h3><p>Claude's top five for technical brilliance: ${ls(f.top.map(t => t[1]))}.</p><p>${f.n} places in ${f.countries} countries. To try: “${f.lab}”.</p><p class="go">Open ${f.name} →</p></a>`).join("");
+  $("#fcards").innerHTML = GR.map(q => `<h3 class="grp">${q}</h3><div class="cards big">${F.filter(f => f.group === q).map(f => `<a class="panel" href="${f.key}/"><h3>${f.name}</h3><p>Claude's top five for technical brilliance: ${ls(f.top.map(t => t[1]))}.</p><p>${f.n} places in ${f.countries} countries. To try: “${f.lab}”.</p><p class="go">Open ${f.name} →</p></a>`).join("")}</div>`).join("");
 
   // ---- the same place in several fields
-  { const R = window.FIELDS.many.map(([n, c, r, site, m]) => ({ n, c, r, m, mean: mean(Object.values(m).map(v => v[1])), k: Object.keys(m).length })), by = { k: "", d: -1 }, all = R.flatMap(u => Object.values(u.m).map(v => v[1])).sort((a, b) => a - b), cut = [.2, .4, .6, .8].map(q => all[Math.floor(q * all.length)]);
+  { const R = window.FIELDS.many.map(([n, c, r, site, m]) => ({ n, c, r, m, mean: mean(Object.values(m).map(v => v[1])), k: Object.keys(m).length })), by = { k: "", d: -1, g: "" }, all = R.flatMap(u => Object.values(u.m).map(v => v[1])).sort((a, b) => a - b), cut = [.2, .4, .6, .8].map(q => all[Math.floor(q * all.length)]);
     let step; const shades = () => { step = [0, .25, .5, .75, 1].map(t => { const c = Paint.seq(t); return `background:${c};color:${Paint.ink(c)}`; }); };
-    const heat = () => { const get = u => by.k === "n" ? u.n : by.k ? (u.m[by.k] ? u.m[by.k][1] : -1) : u.k * 1000 + u.mean, L = [...R].sort((a, b) => (typeof get(a) === "string" ? get(a).localeCompare(get(b)) : get(a) - get(b)) * by.d), th = (k, t) => `<th${k === "n" ? "" : ' class="n"'}${by.k === k ? ` aria-sort="${by.d > 0 ? "ascending" : "descending"}"` : ""}><button type="button" data-k="${k}">${t}${by.k === k ? (by.d > 0 ? " ↑" : " ↓") : ""}</button></th>`;
-      $("#heat").innerHTML = `<thead><tr>${th("n", "Place")}${F.map(f => th(f.key, `<span class="wide">${FS[f.key]}</span><span class="slim" title="${f.name}">${SHORT[f.key]}</span>`)).join("")}</tr></thead><tbody>${L.map(u => `<tr><td>${esc(u.n)} <span>${esc(u.c)}</span></td>${F.map(f => { const v = u.m[f.key]; return v ? `<td class="n"><a href="${f.key}/#p=${v[0]}" style="${step[cut.filter(q => v[1] >= q).length]}" aria-label="${esc(u.n)}, ${f.name}: ${Math.round(v[1])}">${Math.round(v[1])}</a></td>` : "<td></td>"; }).join("")}</tr>`).join("")}</tbody>`; };
+    const inG = u => cols().filter(f => u.m[f.key]).length, cols = () => by.g ? F.filter(f => f.group === by.g) : F;
+    const heat = () => { const C = cols(), get = u => by.k === "n" ? u.n : by.k ? (u.m[by.k] ? u.m[by.k][1] : -1) : (by.g ? inG(u) : u.k) * 1000 + mean(C.filter(f => u.m[f.key]).map(f => u.m[f.key][1])), L = R.filter(u => !by.g || inG(u) >= 2).sort((a, b) => (typeof get(a) === "string" ? get(a).localeCompare(get(b)) : get(a) - get(b)) * by.d), th = (k, t) => `<th${k === "n" ? "" : ' class="n"'}${by.k === k ? ` aria-sort="${by.d > 0 ? "ascending" : "descending"}"` : ""}><button type="button" data-k="${k}">${t}${by.k === k ? (by.d > 0 ? " ↑" : " ↓") : ""}</button></th>`;
+      $("#heat").innerHTML = `<thead><tr>${th("n", "Place")}${C.map(f => th(f.key, `<span class="wide">${f.short}</span><span class="slim" title="${f.name}">${f.slim}</span>`)).join("")}</tr></thead><tbody>${L.map(u => `<tr><td>${esc(u.n)} <span>${esc(u.c)}</span></td>${C.map(f => { const v = u.m[f.key]; return v ? `<td class="n"><a href="${f.key}/#p=${v[0]}" style="${step[cut.filter(q => v[1] >= q).length]}" aria-label="${esc(u.n)}, ${f.name}: ${Math.round(v[1])}">${Math.round(v[1])}</a></td>` : "<td></td>"; }).join("")}</tr>`).join("")}</tbody>`; };
+    $("#hg").innerHTML = ["", ...GR].map(q => `<button type="button" data-g="${q}" aria-pressed="${q === by.g}" style="padding-left:10px">${q || "All fields"}</button>`).join("");
+    $("#hg").onclick = e => { const b = e.target.closest("button"); if (!b) return; by.g = b.dataset.g; by.k = ""; by.d = -1; $("#hg").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); heat(); };
     $("#heat").onclick = e => { const b = e.target.closest("th button"); if (b) { const k = b.dataset.k; if (by.k === k) by.d = -by.d; else { by.k = k; by.d = k === "n" ? 1 : -1; } heat(); $(`#heat [data-k="${k}"]`).focus(); } };
     shades(); heat(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { shades(); heat(); }); const G = R.map(u => { const v = Object.entries(u.m).map(([k, x]) => [x[1], k]).sort((a, b) => b[0] - a[0]); return [v[0][0] - v[v.length - 1][0], u, v[0], v[v.length - 1]]; }).sort((a, b) => b[0] - a[0]), g = G[0];
-    $("#hsay").innerHTML = `${R.length} places. Scores move by ${mean(G.map(x => x[0])).toFixed(0)} points between a place's best and worst field on average, and most at ${esc(g[1].n)}: ${Math.round(g[2][0])} in ${FS[g[2][1]].replace(/^(?!(T|B|NK) )./, c => c.toLowerCase())}, ${Math.round(g[3][0])} in ${FS[g[3][1]].replace(/^(?!(T|B|NK) )./, c => c.toLowerCase())}. NK cell scores run about nine points lower than the others at most places, which makes up much of this. Scores come from separate sessions, so gaps of a few points mean nothing.`; }
+    const off = F.map(f => { const d = R.filter(u => u.m[f.key]).map(u => u.m[f.key][1] - mean(Object.entries(u.m).filter(([k]) => k !== f.key).map(x => x[1][1]))); return { f, d: mean(d) }; }).sort((a, b) => a.d - b.d)[0], low = { t: off.d < -3 ? `Scores in ${off.f.short.replace(/^(?!(T|B|NK|ML|AI) )./, c => c.toLowerCase())} run lowest, about ${Math.round(-off.d)} points below the same places' other fields. ` : "" };
+    $("#hsay").innerHTML = `${R.length} places. Scores move by ${mean(G.map(x => x[0])).toFixed(0)} points between a place's best and worst field on average, and most at ${esc(g[1].n)}: ${Math.round(g[2][0])} in ${FS[g[2][1]].replace(/^(?!(T|B|NK|ML|AI) )./, c => c.toLowerCase())}, ${Math.round(g[3][0])} in ${FS[g[3][1]].replace(/^(?!(T|B|NK|ML|AI) )./, c => c.toLowerCase())}. ${low.t}Scores come from separate sessions, so gaps of a few points mean nothing.`; }
 
-  $("#cards").innerHTML = K.map(k => { const top = U.map((u, i) => i).filter(i => SB[k].m.know[i] >= LOW).sort((a, b) => SB[k].m.cracked[b] - SB[k].m.cracked[a]).slice(0, 5).map(i => U[i].s), sp = SB[k].special.map(s => s.replace(/^(?!AI\b)./, c => c.toLowerCase()));
+  $("#cards").innerHTML = K.map(k => { const top = U.map((u, i) => i).filter(i => SB[k].m.know[i] >= LOW).sort((a, b) => SB[k].m.cracked[b] - SB[k].m.cracked[a]).slice(0, 5).map(i => U[i].s), sp = SB[k].special.map(s => s.replace(/^(?![A-Z]{2})./, c => c.toLowerCase()));
     return `<a class="panel" href="${k}/"><h3>${SB[k].name}</h3><p>Claude's top five for technical brilliance: ${ls(top)}.</p><p>${Object.keys(SB[k].aspects).length} aspects, including ${ls(sp)}. Checked against ${SB[k].checked}. ${SB[k].companies} companies.</p><p class="go">Open ${SB[k].short} →</p></a>`; }).join("");
 
   function draw() {

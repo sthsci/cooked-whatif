@@ -129,3 +129,25 @@ TEXT = {
             (2018, "Vento-Tormo and colleagues", "A cell-by-cell map of early pregnancy shows three kinds of womb NK cell.", "Wellcome Sanger Institute, near Cambridge", None, "10.1038/s41586-018-0698-6"),
             (2020, "Liu and colleagues", "Eleven patients get CAR-NK cells. Eight respond.", "MD Anderson, Houston", "md-anderson-cancer-center", "10.1056/nejmoa1910607")]),
 }
+
+# The eleven fields of December 2026: their words are in field_texts/<field>.json. Papers are chosen by OpenAlex topic or keyword (data/fields_queries.json).
+import json
+from pathlib import Path
+_T = "articles and reviews on {} in any journal, by OpenAlex topic"
+_K = "articles and reviews on {} in any journal, by subject keyword"
+_MORE = {
+    "particle-physics": ("eight topics", "cern", _T.format("particle physics, its detectors and accelerators, and dark matter, with cosmic rays"), " Papers by large collaborations count for every place among their authors, sometimes more than a hundred: high counts here say who belongs to the big experiments, not how much each did."),
+    "polymers": ("fifteen topics", "umass-amherst", _T.format("polymers, from their synthesis to gels, composites and conducting plastics"), ""),
+    "optoelectronics": ("eight topics", "university-of-cambridge", _T.format("OLEDs, quantum dots, perovskites, organic and thin-film electronics, luminescent materials and plasmonics"), ""),
+    "nanocatalysis": ("nine topics", "fritz-haber-institute", _T.format("electrocatalysts, photocatalysts, catalysis on surfaces and nanoparticles, and the making of ammonia and fuels from CO2"), ""),
+    "batteries": ("three topics", "dalhousie-university", _T.format("battery electrodes, solid electrolytes, lithium metal and sulfur, and battery modelling"), ""),
+    "nanomedicine": ("five topics", "utrecht-university", _T.format("drug delivery, nanoparticles for treating and imaging cancer, and gene and RNA delivery"), ""),
+    "cell-cycle": ("any journal, by keyword", "crick", _K.format("the cell cycle, mitosis, meiosis and DNA replication"), ""),
+    "developmental-biology": ("five topics", "university-of-cambridge", _T.format("developmental biology, pluripotent stem cells, zebrafish, and the Hedgehog and Wnt signals"), " Work on flies, plants or frogs that OpenAlex files under genetics or cell biology is counted only in part."),
+    "cancer-plasticity": ("any journal, by keyword", "mit", _K.format("cancer cells that change: epithelial–mesenchymal transition, cancer stem cells, lineage plasticity, persisters and mixed tumours"), ""),
+    "scientific-ml": ("eleven sciences, by keyword", "university-of-cambridge", "articles and reviews in eleven natural, health and engineering sciences whose keywords include machine learning, deep learning or their relatives", " Papers that only apply a standard method to a dataset count too, so the numbers show who uses machine learning, not who invents it. In medicine only the basic sciences are included."),
+    "ai-research": ("sixteen topics", "mila", _T.format("machine learning, language, vision, reinforcement learning, graphs, explanations and robustness"), " Conference papers, where most of this field publishes, are often missing or filed as preprints, so these counts favour places that write for journals."),
+}
+for _k, (_where, _start, _papers, _extra) in _MORE.items():
+    _f = Path(__file__).resolve().parent / "field_texts" / f"{_k}.json"
+    if _f.exists(): TEXT[_k] = dict(json.loads(_f.read_text()), where=_where, start=_start, papers=_papers, extra=_extra)
