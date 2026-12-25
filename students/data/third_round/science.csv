@@ -1,0 +1,219 @@
+world,name,country,ror,biomedical,physical,life_earth,maths_computing,rule,added
+1,Zhejiang University,CN,00a2xv884,1892.0,1955.0,714.0,889.0,science+science_country,False
+2,Tsinghua University,CN,03cve4549,548.0,2547.0,401.0,1392.0,science+science_country,False
+3,Shanghai Jiao Tong University,CN,0220qvk04,2331.0,2152.0,267.0,941.0,science,False
+4,Harvard University,US,03vek6s52,5003.0,636.0,223.0,361.0,science+science_country,False
+5,Sichuan University,CN,011ashp19,2902.0,1595.0,294.0,500.0,science,True
+6,Central South University,CN,00f1zfq44,1760.0,2002.0,373.0,620.0,science,True
+7,Huazhong University of Science and Technology,CN,00p991c53,1658.0,1728.0,182.0,846.0,science,False
+8,Harbin Institute of Technology,CN,01yqg2h08,137.0,2201.0,270.0,1066.0,science,False
+9,University of the Chinese Academy of Sciences,CN,05qbk4x57,597.0,1663.0,789.0,451.0,science,True
+10,Sun Yat-sen University,CN,0064kty71,2413.0,993.0,385.0,531.0,science,False
+11,Wuhan University,CN,033vjfk17,1177.0,1041.0,481.0,799.0,science,False
+12,Peking University,CN,02v51f717,1851.0,1041.0,483.0,495.0,science,False
+13,Xi'an Jiaotong University,CN,017zhmm22,491.0,2019.0,160.0,806.0,science,False
+19,Stanford University,US,00f54p054,1921.0,740.0,217.0,412.0,science+science_country,False
+27,National University of Singapore,SG,01tgyzw49,972.0,907.0,205.0,462.0,science+science_country,False
+31,University of Toronto,CA,03dbr7087,1995.0,426.0,147.0,275.0,science+science_country,False
+32,University of Oxford,GB,052gg0110,1391.0,505.0,270.0,316.0,science+science_country,False
+35,University College London,GB,02jx3x895,1728.0,417.0,151.0,305.0,science+science_country,False
+36,Imperial College London,GB,041kmwe10,1194.0,618.0,158.0,377.0,science,False
+38,Nanyang Technological University,SG,02e7b5302,251.0,825.0,87.0,733.0,science+science_country,False
+39,Cornell University,US,05bnh6r87,1481.0,346.0,295.0,179.0,science,False
+41,ETH Zürich,CH,05a28rw58,342.0,662.0,369.0,385.0,science+science_country,False
+43,Massachusetts Institute of Technology,US,042nb2s44,744.0,834.0,132.0,431.0,science,False
+45,Johns Hopkins University,US,00za53h95,2215.0,262.0,84.0,174.0,science,False
+46,University of Michigan,US,00jmfr291,1567.0,437.0,148.0,262.0,science,False
+48,University of Cambridge,GB,013meh722,995.0,644.0,209.0,284.0,science,False
+54,University of Pennsylvania,US,00b30xv10,1901.0,235.0,50.0,186.0,science,False
+57,"University of California, San Diego",US,0168r3w48,1218.0,350.0,175.0,226.0,science,False
+59,University of New South Wales,AU,03r8z3t63,673.0,520.0,205.0,312.0,science+science_country,False
+60,Monash University,AU,02bfwt286,982.0,372.0,192.0,267.0,science+science_country,False
+61,University of British Columbia,CA,03rmrcq20,913.0,344.0,276.0,187.0,science+science_country,False
+65,"University of Washington, Seattle",US,00cvxb145,1114.0,269.0,227.0,176.0,science,False
+66,Yale University,US,03v76x132,1444.0,212.0,154.0,162.0,science,False
+67,"University of California, Los Angeles",US,046rm7j60,1114.0,411.0,138.0,213.0,science,False
+68,University of Melbourne,AU,01ej9dk98,1075.0,229.0,230.0,194.0,science,False
+69,Columbia University,US,00hj8s172,1215.0,264.0,169.0,194.0,science,False
+70,University of Sydney,AU,0384j8v12,1100.0,270.0,155.0,255.0,science,False
+73,University of Copenhagen,DK,035b05819,1302.0,170.0,229.0,81.0,science+science_country,True
+74,King Saud University,SA,02f81g417,458.0,481.0,207.0,295.0,science+science_country,False
+75,Seoul National University,KR,04h9pn542,936.0,471.0,112.0,216.0,science+science_country,False
+76,"University of California, Berkeley",US,01an7q238,385.0,545.0,221.0,260.0,science,False
+81,University of Queensland,AU,00rqy9422,793.0,345.0,246.0,128.0,science,True
+86,Katholieke Universiteit Leuven,BE,05f950310,917.0,352.0,105.0,218.0,science+science_country,False
+88,University of Florida,US,02y3ad647,676.0,184.0,295.0,152.0,science,False
+94,Vellore Institute of Technology,IN,00qzypv28,180.0,416.0,69.0,520.0,science+science_country,False
+95,Pennsylvania State University,US,04p491231,477.0,402.0,229.0,173.0,science,False
+97,"University of Wisconsin, Madison",US,01y2jtd41,672.0,325.0,203.0,166.0,science,False
+98,Duke University,US,00py81415,1264.0,165.0,80.0,141.0,science,False
+99,McGill University,CA,01pxwe438,920.0,256.0,141.0,149.0,science,False
+100,The University of Tokyo,JP,057zh3y96,471.0,558.0,149.0,159.0,science+science_country,False
+101,Technical University of Munich,DE,02kkvpp62,449.0,325.0,160.0,282.0,science+science_country,False
+102,Ohio State University,US,00rs6vg23,960.0,279.0,120.0,143.0,science,False
+103,University of Chicago,US,024mw5h28,614.0,571.0,82.0,170.0,science,False
+104,University of Alberta,CA,0160cpw27,560.0,334.0,162.0,214.0,science,False
+108,New York University,US,0190ak572,975.0,206.0,61.0,232.0,science,False
+109,Ghent University,BE,00cv9y106,535.0,307.0,213.0,154.0,science+science_country,False
+110,"University of Illinois, Urbana-Champaign",US,047426m28,308.0,456.0,169.0,227.0,science,False
+112,Utrecht University,NL,04pp8hn57,798.0,152.0,229.0,101.0,science+science_country,True
+113,"University of California, Davis",US,05rrcem69,638.0,152.0,275.0,106.0,science,True
+114,"Texas A&M University, College Station",US,01f5ytq51,389.0,324.0,197.0,222.0,science,False
+120,Sapienza University of Rome,IT,02be6w209,779.0,246.0,126.0,163.0,science+science_country,False
+121,Northwestern University,US,000e0be47,938.0,412.0,28.0,131.0,science,False
+122,University of Naples Federico II,IT,05290cv24,639.0,264.0,154.0,168.0,science+science_country,False
+124,Wageningen University & Research,NL,04qw24q55,197.0,80.0,451.0,47.0,science+science_country,True
+125,Delft University of Technology,NL,02e2c7k09,86.0,536.0,111.0,306.0,science,False
+126,University of São Paulo,BR,036rp1748,630.0,200.0,228.0,96.0,science+science_country,False
+127,Yonsei University,KR,01wjejq96,809.0,327.0,53.0,186.0,science+science_country,False
+129,"University of California, San Francisco",US,043mz5j54,1559.0,38.0,22.0,48.0,science,False
+130,The University of Edinburgh,GB,01nrxwf90,664.0,214.0,144.0,164.0,science,False
+131,California Institute of Technology,US,05dxps055,119.0,494.0,214.0,143.0,science,False
+132,"University of Minnesota, Twin Cities",US,017zqws13,695.0,235.0,151.0,125.0,science,False
+133,University of Padova,IT,00240q980,686.0,217.0,144.0,148.0,science,False
+136,The University of Manchester,GB,027m9bs27,502.0,404.0,99.0,176.0,science,False
+137,Princeton University,US,00hx57361,214.0,505.0,121.0,199.0,science,False
+139,University of Tehran,IR,05vf56z40,133.0,410.0,194.0,175.0,science+science_country,False
+140,Aarhus University,DK,01aj84f44,450.0,139.0,241.0,124.0,science+science_country,False
+141,University of Texas at Austin,US,00hj54h04,279.0,392.0,139.0,194.0,science,False
+144,Purdue University,US,02dqehb95,214.0,408.0,136.0,214.0,science,False
+145,University of Pittsburgh,US,01an3r305,1183.0,138.0,29.0,93.0,science,True
+147,University of Zurich,CH,02crff812,850.0,143.0,111.0,111.0,science+science_country,False
+148,Université de Paris-Cité (EPE),FR,05f82e368,1091.0,117.0,69.0,79.0,science+science_country,True
+151,Université Paris-Saclay (EPE),FR,03xjwb503,368.0,311.0,136.0,176.0,science+science_country,False
+154,Washington University in St. Louis,US,01yc7t268,1120.0,87.0,52.0,83.0,science,True
+155,"University of Technology, Sydney",AU,03f0f6041,181.0,266.0,115.0,299.0,science,False
+156,Case Western Reserve University,US,051fd9666,1327.0,72.0,22.0,43.0,science,True
+157,University of Bologna,IT,01111rn36,530.0,207.0,130.0,156.0,science,False
+159,King's College London,GB,0220mzb33,1054.0,91.0,34.0,125.0,science,False
+160,King Abdulaziz University,SA,02ma4wv74,270.0,259.0,75.0,304.0,science+science_country,False
+161,University of Southern California,US,03taz7m60,778.0,126.0,67.0,169.0,science,False
+163,University of Groningen,NL,012p63287,787.0,221.0,72.0,93.0,science,True
+165,Ecole Polytechnique Fédérale de Lausanne,CH,02s376052,183.0,481.0,60.0,218.0,science,False
+166,Michigan State University,US,05hs6h993,293.0,193.0,188.0,155.0,science,True
+167,University of Nottingham,GB,01ee9ar58,346.0,338.0,117.0,147.0,science,False
+169,"University of North Carolina, Chapel Hill",US,0130frc33,899.0,114.0,69.0,95.0,science,True
+174,University of Bristol,GB,0524sp257,361.0,161.0,177.0,131.0,science,False
+176,Georgia Institute of Technology,US,01zkghx44,145.0,379.0,66.0,251.0,science,False
+178,King Abdullah University of Science and Technology,SA,01q3tbs38,71.0,516.0,121.0,119.0,science,False
+179,Sorbonne University,FR,02en5vm52,548.0,194.0,116.0,97.0,science,False
+180,Universidade de Lisboa,PT,01c27hj86,270.0,231.0,172.0,118.0,science+science_country,False
+182,Karolinska Institutet,SE,056d84691,1235.0,23.0,18.0,30.0,science+science_country,True
+183,University of Waterloo,CA,01aff2v68,141.0,295.0,95.0,241.0,science,False
+184,University of Milan,IT,00wjc7c48,805.0,76.0,108.0,58.0,science,True
+185,Ludwig-Maximilians-Universität München,DE,05591te55,661.0,218.0,70.0,92.0,science+science_country,True
+186,Sungkyunkwan University,KR,04q78tk20,429.0,346.0,21.0,186.0,science,False
+187,University of Leeds,GB,024mrxd33,377.0,181.0,169.0,90.0,science,False
+188,University of Porto,PT,043pwc612,468.0,212.0,138.0,76.0,science+science_country,False
+189,Korea University,KR,047dqcg40,345.0,323.0,67.0,161.0,science,False
+190,Norwegian University of Science and Technology,NO,05xg72x27,208.0,280.0,92.0,209.0,science+science_country,False
+191,"University of Maryland, College Park",US,047s2c258,174.0,328.0,145.0,123.0,science,False
+194,Politecnico di Milano,IT,01nffqt88,76.0,350.0,52.0,275.0,science,False
+195,University of Helsinki,FI,040af2s02,512.0,91.0,178.0,56.0,science+science_country,True
+196,Lund University,SE,012a77v79,476.0,186.0,146.0,62.0,science+science_country,True
+197,Korea Advanced Institute of Science and Technology,KR,05apxxy63,132.0,446.0,20.0,236.0,science,False
+198,University of Adelaide,AU,00892tw58,329.0,234.0,134.0,113.0,science,True
+199,Vanderbilt University,US,02vm5rt34,908.0,94.0,27.0,90.0,science,True
+201,Heidelberg University,DE,038t36y30,833.0,173.0,32.0,66.0,science,True
+202,Technical University of Denmark,DK,04qtj9h94,122.0,338.0,146.0,119.0,science,False
+203,University of Birmingham,GB,03angcq70,539.0,206.0,86.0,92.0,science,False
+205,University of Calgary,CA,03yjb2x39,627.0,165.0,77.0,83.0,science,True
+206,Virginia Polytechnic Institute and State University,US,02smfhw86,165.0,204.0,134.0,179.0,science,False
+207,Tel Aviv University,IL,04mhzgx49,627.0,140.0,59.0,119.0,science+science_country,False
+208,Leiden University,NL,027bh9e22,673.0,155.0,59.0,88.0,science,True
+209,RWTH Aachen University,DE,04xfq0f34,273.0,353.0,39.0,174.0,science,False
+210,University of Exeter,GB,03yghzc09,230.0,109.0,207.0,93.0,science,False
+211,North Carolina State University,US,04tj63d06,216.0,221.0,141.0,124.0,science,False
+212,McMaster University,CA,02fa3aq29,681.0,154.0,28.0,117.0,science,False
+217,University of Bern,CH,02k7v4d05,629.0,89.0,116.0,45.0,science,True
+219,University of Arizona,US,03m2x1q45,369.0,186.0,140.0,68.0,science,True
+220,Kyoto University,JP,02kpeqv85,293.0,348.0,78.0,94.0,science+science_country,False
+222,"Rutgers, The State University of New Jersey",US,05vt9qd57,485.0,153.0,86.0,108.0,science,True
+223,The University of Texas MD Anderson Cancer Center,US,04twxam07,1123.0,14.0,2.0,27.0,science,False
+224,Deakin University,AU,02czsnj07,274.0,145.0,101.0,181.0,science,False
+225,University of Pisa,IT,03ad39j10,406.0,161.0,92.0,125.0,science,False
+227,Emory University,US,03czfpz43,887.0,48.0,37.0,55.0,science,True
+228,"University of California, Irvine",US,04gyf1771,441.0,191.0,80.0,104.0,science,False
+229,Radboud University,NL,016xsfp80,740.0,87.0,40.0,86.0,science,True
+230,University of Florence,IT,04jr1s763,490.0,122.0,99.0,92.0,science,True
+231,SRM Institute of Science and Technology,IN,050113w36,132.0,257.0,61.0,221.0,science+science_country,False
+232,Universiti Sains Malaysia,MY,02rgb2k63,193.0,232.0,84.0,177.0,science+science_country,False
+233,University of Western Australia,AU,047272k79,285.0,106.0,179.0,73.0,science,True
+234,RMIT University,AU,04ttjf776,116.0,337.0,73.0,161.0,science,False
+236,"University of Colorado, Boulder",US,02ttsq026,143.0,258.0,153.0,82.0,science,False
+237,Uppsala University,SE,048a87296,426.0,181.0,100.0,76.0,science,False
+238,Arizona State University,US,03efmqc40,161.0,176.0,130.0,151.0,science,False
+240,King Fahd University of Petroleum and Minerals,SA,03yez3163,12.0,436.0,69.0,148.0,science,False
+241,Erasmus University Rotterdam,NL,057w15z03,942.0,18.0,19.0,48.0,science,True
+242,University of Oslo,NO,01xtthb56,567.0,74.0,92.0,77.0,science+science_country,False
+243,Cairo University,EG,03q21mh05,313.0,182.0,111.0,98.0,science+science_country,False
+244,Université de Montréal,CA,0161xgx34,442.0,126.0,47.0,159.0,science,False
+247,University of Utah,US,03r0ha626,562.0,123.0,64.0,81.0,science,False
+248,University of Amsterdam,NL,04dkp9463,486.0,128.0,65.0,109.0,science,False
+249,National Taiwan University,TW,05bqach95,407.0,189.0,79.0,89.0,science+science_country,False
+250,Karlsruhe Institute of Technology,DE,04t3en479,62.0,355.0,84.0,131.0,science,False
+251,Technische Universität Dresden,DE,042aqky30,309.0,276.0,47.0,120.0,science,False
+252,Australian National University,AU,019wvm592,166.0,185.0,151.0,88.0,science,True
+253,Aristotle University of Thessaloniki,GR,02j61yw88,336.0,141.0,118.0,85.0,science+science_country,False
+254,Universiti Kebangsaan Malaysia,MY,00bw8d226,212.0,197.0,93.0,140.0,science+science_country,False
+259,Universität Hamburg,DE,00g30e956,500.0,147.0,61.0,79.0,science,True
+260,University College Dublin,IE,05m7pjf47,326.0,101.0,95.0,131.0,science+science_country,False
+261,University of Ottawa,CA,03c4mmv16,518.0,104.0,59.0,95.0,science,True
+262,"University of California, Santa Barbara",US,02t274463,65.0,289.0,139.0,75.0,science,False
+263,University of Auckland,NZ,03b94tp07,305.0,146.0,102.0,103.0,science+science_country,False
+264,Western University,CA,02grkyz14,439.0,164.0,55.0,99.0,science,True
+266,University of Barcelona,ES,021018s57,432.0,146.0,100.0,47.0,science+science_country,True
+267,Georg-August-Universität Göttingen,DE,01y9bpm73,233.0,142.0,162.0,49.0,science,True
+269,University of Turin,IT,048tbm396,474.0,86.0,108.0,48.0,science,True
+272,Hanyang University,KR,046865y68,182.0,307.0,38.0,140.0,science,False
+274,Tohoku University,JP,01dq60k83,208.0,274.0,82.0,84.0,science,False
+275,Indian Institute of Technology Kharagpur,IN,03w5sq511,51.0,254.0,123.0,106.0,science,False
+280,Universiti Putra Malaysia,MY,02e91jd64,161.0,173.0,127.0,94.0,science,True
+284,National and Kapodistrian University of Athens,GR,04gnjpq42,650.0,59.0,52.0,48.0,science+science_country,True
+286,Banaras Hindu University,IN,04cdn2797,204.0,162.0,112.0,96.0,science,True
+287,University of Geneva,CH,01swzsf04,440.0,171.0,65.0,54.0,science,True
+289,University of Campinas,BR,04wffgt70,231.0,144.0,109.0,86.0,science+science_country,False
+292,University of Basel,CH,02s6k3f65,526.0,124.0,54.0,42.0,science,True
+293,University of Bonn,DE,041nas322,312.0,94.0,98.0,90.0,science,True
+296,Politecnico di Torino,IT,00bgk9508,47.0,263.0,44.0,180.0,science,False
+297,Aalborg University,DK,04m5j1k67,165.0,98.0,36.0,232.0,science,False
+298,King Khalid University,SA,052kwzs30,132.0,299.0,50.0,113.0,science,False
+299,Iran University of Science and Technology,IR,01jw2p796,23.0,371.0,32.0,142.0,science+science_country,False
+300,University of Gothenburg,SE,01tm6cn81,520.0,47.0,86.0,36.0,science,True
+301,Indian Institute of Technology Roorkee,IN,00582g326,40.0,256.0,83.0,127.0,science,False
+303,Qatar University,QA,00yhnba62,169.0,168.0,62.0,149.0,science+science_country,False
+304,KTH Royal Institute of Technology,SE,026vcq606,55.0,245.0,48.0,174.0,science,False
+305,Freie Universität Berlin,DE,046ak2485,395.0,91.0,98.0,45.0,science,True
+306,University of Vienna,AT,03prydq77,111.0,136.0,123.0,105.0,science+science_country,False
+307,Friedrich-Alexander-Universität Erlangen-Nürnberg,DE,00f7hpc57,330.0,199.0,34.0,97.0,science,False
+308,Vrije Universiteit Amsterdam,NL,008xxew50,432.0,56.0,75.0,77.0,science,True
+309,Osaka University,JP,035t8zc32,360.0,271.0,17.0,66.0,science,True
+312,University of Freiburg,DE,0245cg223,405.0,95.0,81.0,55.0,science,True
+314,Indian Institute of Technology Delhi,IN,049tgcd06,63.0,290.0,53.0,130.0,science,False
+316,Queensland University of Technology,AU,03pnv4752,179.0,164.0,50.0,153.0,science,False
+317,University of Lausanne,CH,019whta54,480.0,23.0,99.0,35.0,science,True
+323,National Autonomous University of Mexico,MX,01tmp8f25,211.0,122.0,131.0,43.0,science+science_country,True
+327,University of Bari Aldo Moro,IT,027ynra39,419.0,52.0,90.0,48.0,science,True
+328,COMSATS Institute of Information Technology,PK,00nqqvk19,52.0,166.0,41.0,209.0,science+science_country,False
+333,University of Malaya,MY,00rzspn62,167.0,169.0,55.0,134.0,science,False
+335,University of Coimbra,PT,04z8k9a98,246.0,150.0,79.0,70.0,science,False
+337,Kyung Hee University,KR,01zqcg218,257.0,159.0,55.0,92.0,science,False
+341,University of Granada,ES,04njjy449,215.0,85.0,82.0,111.0,science+science_country,False
+351,Khalifa University of Science and Technology,AE,05hffr360,63.0,255.0,39.0,133.0,science_country,False
+363,Mansoura University,EG,01k8vtd75,175.0,156.0,50.0,117.0,science_country,False
+366,Charles University,CZ,024d6js02,335.0,84.0,76.0,51.0,science_country,True
+380,University of Johannesburg,ZA,04z6c2n17,74.0,152.0,82.0,104.0,science_country,False
+384,The Hebrew University of Jerusalem,IL,03qxff017,304.0,104.0,62.0,57.0,science_country,True
+389,Aalto University,FI,020hwjq30,36.0,249.0,29.0,134.0,science_country,False
+391,National Yang Ming Chiao Tung University,TW,00se2k293,271.0,152.0,10.0,112.0,science_country,False
+405,University of Belgrade,RS,02qsmb048,186.0,93.0,73.0,79.0,science_country,False
+413,United Arab Emirates University,AE,01km6p862,117.0,119.0,69.0,93.0,science_country,False
+417,Chulalongkorn University,TH,028wp3y58,242.0,144.0,62.0,32.0,science_country,True
+434,University of Ljubljana,SI,05njb9z20,221.0,99.0,54.0,66.0,science_country,False
+436,Medical University of Vienna,AT,05n3x4p02,576.0,17.0,8.0,21.0,science_country,True
+439,"Trinity College Dublin, The University of Dublin",IE,02tyrky19,301.0,98.0,40.0,49.0,science_country,True
+445,"National University of Sciences and Technology, Islamabad",PK,03w2j5y17,35.0,169.0,47.0,112.0,science_country,False
+457,University of Zagreb,HR,00mv6sv71,173.0,99.0,67.0,59.0,science_country,True
+460,University of KwaZulu-Natal,ZA,04qzfn040,163.0,73.0,77.0,63.0,science_country,False
+491,AGH University of Science and Technology,PL,00bas1c41,32.0,169.0,43.0,98.0,science_country,False
+496,Jagiellonian University,PL,03bqmcz70,251.0,105.0,40.0,41.0,science_country,False

@@ -1,7 +1,8 @@
 """
 Papers of every university on the students pages, by subject, from OpenAlex (keyless; CC0).
 
-    python3 -I scripts/fetch_openalex.py cs|eee CACHE_DIR      # -> <subject>/data/sources/openalex.csv; resumable
+    python3 -I scripts/fetch_openalex.py SUBJECT CACHE_DIR [added]   # -> <subject>/data/sources/openalex.csv; resumable
+                                                                     # added: only universities the file does not have yet
 
 Articles, reviews, conference papers and book chapters, 2021-2025, by main topic, with at least one author at the university.
 Universities are counted many at a time: each request filters on 57 of them and groups by institution, and any that fall outside
@@ -12,6 +13,9 @@ CS: the field Computer Science. compute = parallel, cloud and distributed comput
 EEE: 128 topics in five areas (AREAS), chosen from the subfields Electrical and Electronic Engineering, Control and Systems
 Engineering, Electronic, Optical and Magnetic Materials, Computer Networks, Hardware and Signal Processing. Battery and
 solar-cell chemistry is left out: most of it is done in chemistry and materials departments.
+The sciences: each subject is a handful of parts (PARTS) that do not overlap, so that their sum is the subject. A part is a list
+of OpenAlex subfields (S) or, where the subfields do not follow the subject, of topics (T). ai = papers of the subject that
+OpenAlex tags with machine learning, deep learning or artificial intelligence. "all" as subject: every paper of a university, whatever the subject.
 """
 import csv, hashlib, json, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -35,6 +39,36 @@ MEASURES = dict(
     cs=dict(papers=[CS], ai=[AI], theory=["primary_topic.subfield.id:1703,"], systems=["primary_topic.subfield.id:1705|1708|1712,"], compute=[PT + T("10054 10101 10715 10829 11181 10772 14067 14098 10502") + ","],
             company=[CS + FIRM], intl=[CS + INTL], top10=[CS + TOP], ai_top10=[AI + TOP], all_fields=[""]),
     eee=dict({k: [PT + v + ","] for k, v in AREAS.items()}, company=[H1 + FIRM, H2 + FIRM], intl=[H1 + INTL, H2 + INTL], top10=[H1 + TOP, H2 + TOP], chip_journals=[CHIPJ]))
+S = lambda s: "primary_topic.subfield.id:" + "|".join(s.split()) + ","
+P = lambda s: PT + T(s) + ","
+PARTS = dict(
+    biology=dict(cells=S("1307 1309 1311 1312"), ecology=S("1103 1104 1105 1109 1110 2303 2309"), neuro=S("2802 2804 2805 2806"), microbes=S("2403 2404 2405 2406")),
+    biochemistry=dict(structure=P("10044 11162 10857 10407 11908 11124 10934 11335"), enzymes=P("10404 11617 11844 11618 12770 11626 11481 10301 10303 12763 12412 11924 12688 11308 10169"), genes=P("10222 10521 10604 10123 10432 10269 10878 10725 11841 11482 11736"),
+                      drugs=P("10211 10178 11178 10493 10724 12534 10375 11041 10602 12434 12104"), synbio=P("10932 10621 11970 10207 10836 11289 12254")),
+    chemistry=dict(physical=S("1606"), organic=S("1605"), inorganic=S("1604 1503"), analytical=S("1602 1607"), electro=S("1603")),
+    physics=dict(particles=S("3106"), astro=S("3103"), matter=S("3104"), quantum=S("3107"), stat=S("3109"), instruments=S("3105")),
+    materials=dict(metals=S("2506 2503"), polymers=S("2507"), electronic=S("2504"), chemistry=S("2505"), bio=S("2502"), surfaces=S("2508"), energy=P("10018 10281 10409 10247 10045 10590")),
+    pure_maths=dict(algebra=P("11166 11680 11703 11673 11428 12069 10061 10287 10849"), geometry=P("13080 10304 12396 12351 10896 10229 11151"), analysis=P("11210 10884 11049 12062 11564 12812 12037 10588 11545 11022 10899 11822 11152 13234 11716"), discrete=P("10948 11476 11329 11130")),
+    applied_maths=dict(modelling=P("10482 11829 13286 10410 12100"), equations=P("10194 11012 10940 11654 10541 12589 10360 10173 10339 11751"), numerics=P("11416 12727 12661 12404 10963 11205 13487 12303 10288"), stats=P("13141 10968 11235 10243 10136 11871 10845 14374 12056 13030"),
+                       decisions=P("10050 10328 11031 11195 10974 12709 11413 12659 12101 12177 11720 10357 11502")))
+GENOMES = P("10015 10887 11289 10885 10621 12254")            # genomics and bioinformatics, a part of cells
+AIKEY = "keywords.id:machine-learning|deep-learning|artificial-intelligence,"
+
+
+def whole(parts):                      # the parts together, in as few requests as the 100-value limit allows
+    out = []
+    for kind in ("primary_topic.subfield.id:", PT):
+        v = [x for f in parts.values() if f.startswith(kind) for x in f[len(kind):-1].split("|")]; assert len(v) == len(set(v))
+        out += [kind + "|".join(v[a:a + 100]) + "," for a in range(0, len(v), 100)]
+    return out
+
+
+for k, parts in PARTS.items():
+    W = whole(parts); MEASURES[k.replace("_", "-")] = {**{a: [f] for a, f in parts.items()}, "top10": [f + TOP for f in W], "company": [f + FIRM for f in W], "intl": [f + INTL for f in W], "ai": [f + AIKEY for f in W]}
+MEASURES["biology"]["genomes"] = [GENOMES]
+del MEASURES["pure-maths"]["company"], MEASURES["materials"]["energy"]
+W = S("2502 2503 2504 2505 2506 2507 2508"); MEASURES["materials"].update(top10=[W + TOP], company=[W + FIRM], intl=[W + INTL], ai=[W + AIKEY], energy=[PARTS["materials"]["energy"]])
+MEASURES["all"] = dict(all_fields=[""])
 # merged in or just before 2021-2025, with most of its papers still under the old records: Tokyo Institute of Technology and Tokyo Medical and Dental University
 MERGED = {"science-tokyo": ["I114531698", "I125602781"]}
 last = 0.0
@@ -82,18 +116,25 @@ def count(flt, ids, cache):
 
 def main():
     subj, cache = sys.argv[1], Path(sys.argv[2]); cache.mkdir(parents=True, exist_ok=True)
-    unis = list(csv.DictReader(open(ROOT / "data" / "universities.csv")))
+    unis = list(csv.DictReader(open(ROOT / "data" / "universities.csv"))); dest = ROOT / subj / "data" / "sources" / "openalex.csv" if subj != "all" else ROOT / "data" / "sources" / "openalex_all.csv"; have = {}
+    if "added" in sys.argv:
+        have = {r["id"]: r for r in csv.DictReader(open(dest))}; every, unis = unis, [u for u in unis if u["id"] not in have]
     oid = {u["id"]: get(f"https://api.openalex.org/institutions/ror:{u['ror']}?select=id,works_count", cache, True) for u in unis}
     ids = [d["id"].rsplit("/", 1)[1] for d in sorted(oid.values(), key=lambda d: -d["works_count"])]; assert len(set(ids)) == len(unis)
     tab = {k: [count(f, ids, cache) for f in fs] for k, fs in MEASURES[subj].items()}
     for u, old in MERGED.items():       # papers with any of the merged institutions, each counted once
+        if u in have:
+            continue
         me = oid[u]["id"].rsplit("/", 1)[1]
         for k, fs in MEASURES[subj].items():
             for f, t in zip(fs, tab[k]):
                 n = get(BASE + f + "authorships.institutions.id:" + "|".join([me, *old]) + "&select=id&per_page=1", cache)["meta"]["count"]; assert n >= t[me]; t[me] = n
-    with open(ROOT / subj / "data" / "sources" / "openalex.csv", "w", newline="") as f:
-        w = csv.writer(f); w.writerow(["id", *tab])
-        w.writerows([u["id"], *[sum(t[oid[u["id"]]["id"].rsplit("/", 1)[1]] for t in ts) for ts in tab.values()]] for u in unis)
+    rows = {u["id"]: [u["id"], *[sum(t[oid[u["id"]]["id"].rsplit("/", 1)[1]] for t in ts) for ts in tab.values()]] for u in unis}
+    if have:
+        rows |= {k: [r["id"], *[r[c] for c in tab]] for k, r in have.items()}; unis = every
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with open(dest, "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["id", *tab]); w.writerows(rows[u["id"]] for u in unis)
     print("\nwritten", subj, len(unis))
 
 

@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.3", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-25.4", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -41,6 +41,13 @@
     ["students", "students/", "All subjects", "How Claude rates the people in each field"],
     ["cs", "students/cs/", "Computer science"],
     ["eee", "students/eee/", "Electrical & electronic engineering"],
+    ["biology", "students/biology/", "Biology"],
+    ["biochemistry", "students/biochemistry/", "Biochemistry"],
+    ["chemistry", "students/chemistry/", "Chemistry"],
+    ["physics", "students/physics/", "Physics"],
+    ["materials", "students/materials/", "Materials science"],
+    ["pure-maths", "students/pure-maths/", "Pure mathematics"],
+    ["applied-maths", "students/applied-maths/", "Applied mathematics"],
     ["mathematical-biology", "students/mathematical-biology/", "Mathematical biology"],
     ["theoretical-physics", "students/theoretical-physics/", "Theoretical physics"],
     ["cell-immunology", "students/cell-immunology/", "Cell immunology"],
@@ -66,6 +73,7 @@
     ["central", "Royal Central School of Speech and Drama"]];
   // The bar, in order: a page key, or a menu of page keys. In a menu, a string that is not a page is a small heading, an
   // object opens into its own list, and [address, name, line] is any other link.
+  const STUDENTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"];
   const BAR = [
     { key: "rankings", label: "Rankings", items: ["atlas", "world", "number-one", "research"] },
     { key: "regions", label: "Regions", two: true, items: [
@@ -73,7 +81,7 @@
       ["UK programmes, course by course", "imperial", "imperial-explore", "new-logo", "oxford", "cambridge",
         { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }]] },
     { key: "by-subject", label: "Subjects", two: true, items: [
-      ["students", "Students", "cs", "eee"],
+      ["students", "Students", ...STUDENTS],
       ["Research fields", "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"]] },
     "retractions", "careers",
     { key: "about", label: "Methods", right: true, items: ["methods", ["methods/#sources", "Sources and DOIs", "Every dataset and method, with its reference"],
@@ -96,9 +104,16 @@
     "east-asia": ["measured modelled", "689 universities", "east-asia", `ai onet eastasia leiden openalex ror wikidata ${MAPS}`],
     "south-asia": ["measured modelled", "564 universities, 13 countries", "south-asia", `ai onet mysg leiden wikidata ${MAPS}`],
     "middle-east": ["measured modelled", "317 universities", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
-    students: ["rated measured", "Two student subjects, six research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
+    students: ["rated measured", "Nine student subjects, six research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
     cs: ["rated measured", "285 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
     eee: ["rated measured", "285 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
+    "biology": ["rated measured", "345 universities, 83 companies", "students/biology", "claude openalex ror wikidata orcid umap leiden"],
+    "biochemistry": ["rated measured", "345 universities, 62 companies", "students/biochemistry", "claude openalex ror wikidata orcid umap leiden"],
+    "chemistry": ["rated measured", "345 universities, 111 companies", "students/chemistry", "claude openalex ror wikidata orcid umap leiden"],
+    "physics": ["rated measured", "345 universities, 96 companies", "students/physics", "claude openalex ror wikidata orcid umap leiden"],
+    "materials": ["rated measured", "345 universities, 108 companies", "students/materials", "claude openalex ror wikidata orcid umap leiden"],
+    "pure-maths": ["rated measured", "345 universities, 64 companies", "students/pure-maths", "claude openalex ror wikidata orcid umap leiden"],
+    "applied-maths": ["rated measured", "345 universities, 72 companies", "students/applied-maths", "claude openalex ror wikidata orcid umap leiden"],
     "mathematical-biology": ["rated measured", "93 places", "students/mathematical-biology", "claude openalex ror umap"],
     "theoretical-physics": ["rated measured", "96 places", "students/theoretical-physics", "claude openalex inspire ror umap"],
     "cell-immunology": ["rated measured", "95 places", "students/cell-immunology", "claude openalex ror pubmed umap"],
@@ -334,7 +349,7 @@
     const inp = d.querySelector("input"), ul = d.querySelector("ul");
     let hits = [], on = 0;
     const paint = () => {
-      ul.innerHTML = hits.length ? hits.map((u, i) => `<li role="option" id="find-${i}" aria-selected="${i === on}"><a href="${u.ed === "s" ? `${at("students/cs/")}#u=${u.id.slice(2)}` : `${at("university/")}#${encodeURIComponent(u.id).replace("%3A", ":")}`}" class="${i === on ? "on" : ""}" tabindex="-1">${badge(u)}<span>${esc(u.name)}${u.short && fold(u.short) !== fold(u.name) && u.short.length < 14 ? ` <small style="display:inline">(${esc(u.short)})</small>` : ""}<small>${esc(u.where)} · ${REGIONS[u.ed] || "on the subject pages only"}</small></span></a></li>`).join("")
+      ul.innerHTML = hits.length ? hits.map((u, i) => `<li role="option" id="find-${i}" aria-selected="${i === on}"><a href="${u.ed === "s" ? `${at("students/")}#u=${u.id.slice(2)}` : `${at("university/")}#${encodeURIComponent(u.id).replace("%3A", ":")}`}" class="${i === on ? "on" : ""}" tabindex="-1">${badge(u)}<span>${esc(u.name)}${u.short && fold(u.short) !== fold(u.name) && u.short.length < 14 ? ` <small style="display:inline">(${esc(u.short)})</small>` : ""}<small>${esc(u.where)} · ${REGIONS[u.ed] || "on the subject pages only"}</small></span></a></li>`).join("")
         : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Most universities in Japan, Switzerland, Norway, Russia, Latin America and Africa are not covered yet." : "Start typing a name."}</li>`;
       inp.setAttribute("aria-activedescendant", hits.length ? `find-${on}` : "");
       const a = ul.querySelector("a.on"); if (a) a.scrollIntoView({ block: "nearest" });
@@ -394,7 +409,7 @@
   document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); else if (e.target.closest("[data-access-switch]") && window.Paint) window.Paint.toggle(); });
 
   // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
-  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", "mathematical-biology": "Mathematical biology", "theoretical-physics": "Theoretical physics", "cell-immunology": "Cell immunology", "t-cells": "T cell biology", "b-cells": "B cell biology", "nk-cells": "NK cell biology", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
+  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", biology: "Biology students", biochemistry: "Biochemistry students", chemistry: "Chemistry students", physics: "Physics students", materials: "Materials science students", "pure-maths": "Pure mathematics students", "applied-maths": "Applied mathematics students", "mathematical-biology": "Mathematical biology", "theoretical-physics": "Theoretical physics", "cell-immunology": "Cell immunology", "t-cells": "T cell biology", "b-cells": "B cell biology", "nk-cells": "NK cell biology", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
   function talk() {
     const n = nav(), term = n && TALK[n.dataset.current], foot = document.querySelector(".wrap > footer");
     if (!term || !foot || document.querySelector(".giscus, #comments")) return;
@@ -423,7 +438,7 @@
       `<blockquote>“Everybody has won, and all must have prizes.”<cite>The Dodo, asked who won the race, in <i>Alice’s Adventures in Wonderland</i> (1865)</cite></blockquote></div>` +
       `<div><h3>Rankings</h3><ul>${["atlas", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>Subjects</h3><ul>${["students", "cs", "eee", "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Subjects</h3><ul>${["students", ...STUDENTS, "mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
       `<div class="base"><span>Edition ${EDITION}, updated ${day(UPDATED)}</span>${DOI ? `<a href="https://doi.org/${DOI}">DOI ${DOI}</a>` : ""}<span>Code under the MIT licence; data under each source’s own</span><span>Not affiliated with any university</span></div>`;
     document.body.appendChild(f);

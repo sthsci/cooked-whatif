@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Claude rates the world's students and researchers, subject by subject</title>
-<meta name="description" content="Claude's impressions of students in two subjects and researchers in six fields, from mathematical biology to NK cells, each checked against public data. Compare the same place across subjects. Built with Claude as a test.">
-<script src="../assets/nav.js?v=b9292c5c"></script>
+<meta name="description" content="Claude's impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in six fields, each checked against public data. Compare the same place across subjects. Built with Claude as a test.">
+<script src="../assets/nav.js?v=7a6051e2"></script>
 <link rel="stylesheet" href="students.css?v=f3728fa1">
 <link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
 <!-- brand -->
@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
 <meta property="og:title" content="How Claude rates the world&#x27;s students and researchers, subject by subject">
-<meta property="og:description" content="Claude&#x27;s impressions of students in two subjects and researchers in six fields, from mathematical biology to NK cells, each checked against public data. Compare the same place across subjects.">
+<meta property="og:description" content="Claude&#x27;s impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in six fields, each checked against public data.">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/students/">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/students.png">
 <meta property="og:image:width" content="1200">
@@ -30,10 +30,10 @@
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/25">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=b9292c5c"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=b9292c5c">
-<script src="../assets/motion.js?v=b9292c5c" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How Claude rates the world's students and researchers, subject by subject","description":"Claude's impressions of students in two subjects and researchers in six fields, from mathematical biology to NK cells, each checked against public data. Compare the same place across subjects. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/students/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://www.anthropic.com","https://doi.org/10.48550/arXiv.2205.01833","https://inspirehep.net","https://doi.org/10.5281/zenodo.6347574","https://pubmed.ncbi.nlm.nih.gov","https://doi.org/10.1145/2629489","https://icpc.global","https://orcid.org","https://doi.org/10.21105/joss.00861"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/students","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=7a6051e2"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=7a6051e2">
+<script src="../assets/motion.js?v=7a6051e2" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How Claude rates the world's students and researchers, subject by subject","description":"Claude's impressions of students in nine subjects, from computer science to pure mathematics, and of researchers in six fields, each checked against public data. Compare the same place across subjects. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/students/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://www.anthropic.com","https://doi.org/10.48550/arXiv.2205.01833","https://inspirehep.net","https://doi.org/10.5281/zenodo.6347574","https://pubmed.ncbi.nlm.nih.gov","https://doi.org/10.1145/2629489","https://icpc.global","https://orcid.org","https://doi.org/10.21105/joss.00861"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/students","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -42,8 +42,8 @@
   <header>
     <span class="kicker">By subject · worldwide</span>
     <h1>How Claude rates the world's students and researchers</h1>
-    <p class="lede">One subject at a time, Claude Opus 5.6 gives its impressions of the people in it. Two subjects are about students, at the same <b class="n"></b> universities. Six are about research fields, each with its own places, twelve aspects of its own and a small model to play with. All are checked against measured facts.</p>
-    <div class="subs" id="subs" role="group" aria-label="Subject"></div>
+    <p class="lede">One subject at a time, Claude Opus 5.6 gives its impressions of the people in it. Nine subjects are about students, at the same <b class="n"></b> universities. Six are about research fields, each with its own places, twelve aspects of its own and a small model to play with. All are checked against measured facts.</p>
+    <div class="subs" id="subs" role="group" aria-label="On this page"></div>
     <p class="notice"><b>These are a language model's opinions, not measurements.</b> Claude has never met these people. It repeats the reputations it has read about, stereotypes included, and says nothing about any one person.</p>
   </header>
 
@@ -66,7 +66,7 @@
   </section>
 
   <section id="compare">
-    <h2>Same students, two subjects</h2>
+    <h2>Same university, two subjects</h2>
     <p class="sub">A university on the diagonal gets the same score in both. Above it, Claude rates the subject on the upright axis higher.</p>
     <div class="bar">
       <label>Aspect<select id="asp"></select></label>
@@ -90,7 +90,7 @@
     After Bryan Owens' chart <a href="https://x.com/BryanOwens/status/2135161078950584365">“How Claude Opus 5.6 rates CS majors”</a> (@BryanOwens) and Sian Gooding's <a href="https://x.com/SianGooding/status/2135734637859098862">UK version</a> (@SianGooding). This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. How each subject was made is at the foot of its page.
   </footer>
 </div>
-<script src="hub.js?v=94819fae"></script>
+<script src="hub.js?v=bb00965a"></script>
 <script src="fields.js?v=ec9c3238"></script>
 <script src="common.js?v=b0ddc9ce"></script>
 <script>
@@ -101,13 +101,13 @@
   const asp = (k, a) => a === "jobs" ? SB[k].jobs : a, get = (k, a, i) => SB[k].m[asp(k, a)][i];     // "jobs" has its own name in each subject
   const NAME = { theory: "Theory & maths", ai: "AI", breadth: "Interests beyond the subject", jobs: "Top jobs", know: "How well Claude knows them" };
   const SHARED = Object.keys(SB[K[0]].aspects).map(a => a === SB[K[0]].jobs ? "jobs" : a).filter(a => K.every(k => asp(k, a) in SB[k].m)).concat("know"), LAB = a => NAME[a] || SB[K[0]].aspects[a];
-  const st = { a: "cracked", x: K[0], y: K[1], reg: "", u: U.findIndex(u => u.id === "imperial") };
+  const st = { a: "cracked", x: K[0], y: K[1], reg: "", u: U.findIndex(u => u.id === "imperial") }, fromHash = () => { const h = new URLSearchParams(location.hash.slice(1)).get("u"), i = U.findIndex(u => u.id === h); if (i >= 0) st.u = i; return i >= 0; };
   const ls = a => a.slice(0, -1).join(", ") + " and " + a[a.length - 1], known = i => get(st.x, "know", i) >= LOW && get(st.y, "know", i) >= LOW;
   const mean = a => a.reduce((x, y) => x + y, 0) / a.length, corr = (a, b) => { const p = mean(a), q = mean(b); let s = 0, t = 0, r = 0; a.forEach((x, i) => { s += (x - p) * (b[i] - q); t += (x - p) ** 2; r += (b[i] - q) ** 2; }); return s / Math.sqrt(t * r); };
 
   document.querySelectorAll(".n").forEach(e => { e.textContent = U.length; });
   const F = window.FIELDS.fields, FS = { "mathematical-biology": "Maths biology", "theoretical-physics": "Physics", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells" }, SHORT = { "mathematical-biology": "Maths", "theoretical-physics": "Physics", "cell-immunology": "Cell", "t-cells": "T", "b-cells": "B", "nk-cells": "NK" };
-  $("#subs").innerHTML = `<a href="./" aria-current="page">All subjects</a>` + K.map(k => `<a href="${k}/">${SB[k].name}</a>`).join("") + F.map(f => `<a href="${f.key}/">${f.name}</a>`).join("");
+  $("#subs").innerHTML = `<a href="#subjects">Students in ${K.length} subjects</a><a href="#fields">${F.length} research fields</a><a href="#across">Same place, different fields</a><a href="#compare">Same university, two subjects</a>`;
   $("#fcards").innerHTML = F.map(f => `<a class="panel" href="${f.key}/"><h3>${f.name}</h3><p>Claude's top five for technical brilliance: ${ls(f.top.map(t => t[1]))}.</p><p>${f.n} places in ${f.countries} countries. To try: “${f.lab}”.</p><p class="go">Open ${f.name} →</p></a>`).join("");
 
   // ---- the same place in several fields
@@ -147,7 +147,7 @@
     $("#rh").textContent = `Higher in ${sx} than in ${sy}`; $("#rl").innerHTML = d.slice(0, 12).filter(v => v[0] <= -.5).map(row).join("");
     $("#lhint").textContent = `${LAB(st.a)}, difference in points, among the ${d.length} universities Claude says it knows in both subjects.`;
     const gap = a => mean(U.map((u, i) => Math.abs(get(st.x, a, i) - get(st.y, a, i)))), cr = a => corr(U.map((u, i) => get(st.x, a, i)), U.map((u, i) => get(st.y, a, i)));
-    $("#say").innerHTML = `<b>Claude changes its mind about talent, hardly about people.</b> Between ${sx} and ${sy}, a university's brilliance score moves by ${gap("cracked").toFixed(1)} points on average, but “hard to sit next to” by only ${gap("insufferable").toFixed(1)} and teamwork by ${gap("teamwork").toFixed(1)}. It seems to give one personality to a whole university, whatever the subject. It also knows ${sx} students better: ${mean(SB[st.x].m.know).toFixed(0)} out of 100 on average, against ${mean(SB[st.y].m.know).toFixed(0)} for ${sy}.`;
+    $("#say").innerHTML = `<b>${gap("cracked") > 1.3 * Math.max(gap("insufferable"), gap("teamwork")) ? "Claude changes its mind about talent, hardly about people." : "How far the two subjects differ."}</b> Between ${sx} and ${sy}, a university's brilliance score moves by ${gap("cracked").toFixed(1)} points on average, “hard to sit next to” by ${gap("insufferable").toFixed(1)} and teamwork by ${gap("teamwork").toFixed(1)}. ${gap("cracked") > 1.3 * Math.max(gap("insufferable"), gap("teamwork")) ? "It seems to give one personality to a whole university, whatever the subject. " : ""}` + (kx => { const [a, b] = kx[0][1] >= kx[1][1] ? kx : [kx[1], kx[0]]; return a[1] - b[1] < 1 ? `It says it knows both equally well (${a[1].toFixed(0)} out of 100 on average).` : `It says it knows ${a[0]} students better: ${a[1].toFixed(0)} out of 100 on average, against ${b[1].toFixed(0)} for ${b[0]}.`; })([[sx, mean(SB[st.x].m.know)], [sy, mean(SB[st.y].m.know)]]);
   }
   const opt = (v, t, s) => `<option value="${v}"${s ? " selected" : ""}>${esc(t)}</option>`, all = () => { draw(); one(); lists(); };
   const chips = () => { $("#regs").innerHTML = `<button type="button" data-r="" aria-pressed="${!st.reg}">${swatch("c", "var(--ink-3)")}All</button>` + Object.entries(REG).map(([k, [n]]) => `<button type="button" data-r="${k}" aria-pressed="${st.reg === k}">${swatch(k, `var(--${k})`)}${n}</button>`).join(""); };
@@ -161,6 +161,7 @@
   $("#find").addEventListener("input", e => { const q = e.target.value.trim().toLowerCase(); if (q.length < 2) return; let i = U.findIndex(u => u.n.toLowerCase() === q || u.s.toLowerCase() === q); if (i < 0) { const L = U.map((u, j) => j).filter(j => (U[j].n + " " + U[j].s).toLowerCase().includes(q)); if (L.length === 1) i = L[0]; } if (i >= 0) { st.u = i; draw(); one(); } });
   for (const s of ["#ll", "#rl"]) $(s).onclick = e => { const b = e.target.closest("[data-u]"); if (b) { st.u = +b.dataset.u; draw(); one(); $("#p").scrollIntoView({ block: "nearest" }); } };
   let t = 0, w0 = innerWidth; window.addEventListener("resize", () => { if (innerWidth === w0) return; w0 = innerWidth; clearTimeout(t); t = setTimeout(draw, 120); });
+  const here = () => { if (fromHash()) { draw(); one(); $("#compare").scrollIntoView(); } }; window.addEventListener("hashchange", here); if (/u=/.test(location.hash)) setTimeout(here, 60);
   chips(); all(); Paint.redraw(() => { window.Kit.renew(); draw(); });
 })();
 </script>

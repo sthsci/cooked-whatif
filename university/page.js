@@ -133,6 +133,10 @@
 
   // ---- Claude's ratings, subject by subject
   function rated(us) {
+    // first every brilliance score on one page, students and researchers side by side; then each subject with its strongest aspects
+    const one = field => { const L = D.subjects.map((s, k) => [s, k]).filter(([s, k]) => !!s.field === field && us.some(x => x.rated[k])); if (!L.length) return "";
+      const rows = L.sort((a, b) => Math.max(...us.map(x => (x.rated[b[1]] || [0, 0])[1])) - Math.max(...us.map(x => (x.rated[a[1]] || [0, 0])[1]))).map(([s, k]) => `<a class="row" href="../students/${s.key}/#${field ? "p" : "u"}=${us.find(x => x.rated[k]).rated[k][0]}"><span>${s.name}</span><span class="tr">${us.map(x => x.rated[k] ? `<i style="width:${x.rated[k][1]}%;background:var(--${us.length > 1 ? (x === us[0] ? "link" : "gold") : "k-rated"})"></i>` : "").join("")}</span><b>${us.map(x => x.rated[k] ? Math.round(x.rated[k][1]) : "–").join(" · ")}</b></a>`).join("");
+      return `<div class="panel"><h3>${field ? "Its researchers" : "Its students"}</h3><p class="sub" style="margin:0">Technical brilliance out of 100${us.length > 1 ? `: ${us.map(x => S.esc(x.short || x.name)).join(" · ")}` : ""}</p><div class="brows">${rows}</div></div>`; };
     const cards = D.subjects.map((s, k) => {
       const xs = us.filter(x => x.rated[k]);
       if (!xs.length) return "";
@@ -140,7 +144,7 @@
         return `${us.length > 1 ? `<p class="note" style="margin-top:12px"><b>${S.esc(x.short || x.name)}</b></p>` : ""}<div class="bars" style="--c:var(--k-rated)"><div><span>${s.aspects[0]}</span><i style="width:${br}%"></i><b>${Math.round(br)}</b></div>${top.map(([j, m]) => `<div><span>${s.aspects[j]}</span><i style="width:${m}%"></i><b>${Math.round(m)}</b></div>`).join("")}</div>`; }).join("")}
         <p class="note"><a href="../students/${s.key}/#${s.field ? "p" : "u"}=${xs[0].rated[k][0]}${xs[1] ? `&v=${xs[1].rated[k][0]}` : ""}">All aspects, checked against ${s.field ? "papers" : "facts"} →</a></p></div>`;
     }).join("");
-    return cards && `<section><h2>How Claude rates its people ${S.kindTag("rated")}</h2><p class="sub">Brilliance and the three strongest aspects, for students in two subjects and researchers in six fields, where we have them. These are a language model's impressions, not measurements.</p><div class="rated">${cards}</div></section>`;
+    return cards && `<section><h2>How Claude rates its people ${S.kindTag("rated")}</h2><p class="sub">Nine student subjects and six research fields, where we have them. These are a language model's impressions, not measurements.</p><div class="rated two">${one(false)}${one(true)}</div><details class="more-rated"><summary>The three strongest aspects in each subject</summary><div class="rated">${cards}</div></details></section>`;
   }
 
   function further(u) {

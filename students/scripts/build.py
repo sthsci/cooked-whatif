@@ -120,11 +120,11 @@ def subject(key):
     for i, (id_, r) in enumerate(u.iterrows()):
         row = dict(id=id_, n=r["name"], s=r.short, c=r.country, r=r.region, m=[round(float(v), 1) for v in M.iloc[i]], lo=[int(v) for v in lo[i]], hi=[int(v) for v in hi[i]], e=[round(float(v), 3) if kinds[k] == SHARE else round(float(v), 1) for k, v in raw.iloc[i].items()],
                    x=[int(o[k[2:]][id_]) for k in shown], g=int(gi[i]), gk=round(float(keep[i]), 2), p=round(float(pred["cracked"][i]), 1), cg=[int(co[k][id_]) for k in tot], co={k: int(co[k][id_]) for k, *_ in comp if co[k][id_]},
-                   nc=nc[i], ne=ne[i], xy={k: [r1(P[i][:2]), r1(U[i])] for k, (_, P, U) in spaces.items()}, by=[k for k in ("chart", "research", "icpc", "cs", "eee", "tech", "country") if str(r["by_" + k]) not in ("", "False")])
+                   nc=nc[i], ne=ne[i], xy={k: [r1(P[i][:2]), r1(U[i])] for k, (_, P, U) in spaces.items()}, by=[k for k in ("chart", "research", "icpc", "cs", "eee", "tech", "country", "science") if str(r["by_" + k]) not in ("", "False")])
         for k, v in extra.items():
             row[k] = v[i]
         rows.append(row)
-    out = dict(key=key, name=C["name"], short=C["short"], who=C["short"] + " students", jobs=C["jobs"], aspects=C["aspects"], record=C["record"], xfacts=shown, focus=F, companies=comp, cgroups=[(g, ct.label["group_" + g]) for g in C["companies"]], stats=S,
+    out = dict(key=key, name=C["name"], short=C["short"], who=C["short"] + " students", jobs=C["jobs"], aspects=C["aspects"], record=C["record"], xfacts=shown, focus=F, facts=C["facts"], companies=comp, cgroups=[(g, ct.label["group_" + g]) for g in C["companies"]], stats=S,
                spaces={k: dict(evr=r1(p.explained_variance_ratio_[:2]), load=[r1(c) for c in p.components_[:2]]) for k, (p, _, _) in spaces.items()}, unis=rows)
     (ROOT / key / "data.js").write_text("/* built by scripts/build.py */\nwindow.DATA = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
     T = u[["name", "short", "country", "region", "ror", "wikidata"]].join(M.round(1)).join(raw.round(4).add_prefix("fact_"))
@@ -138,7 +138,7 @@ WORDS = "zero one two three four five six seven eight nine ten eleven twelve thi
 def page(key):
     from texts import TEXT
     C = SUBJECTS[key]; t = (ROOT / "scripts" / "page.html").read_text(); na, nf, nr = WORDS[len(C["aspects"])], WORDS[len(C["record"])], WORDS[C["raters"]]
-    for k, v in (TEXT[key] | dict(key=key, n=str(len(pd.read_csv(ROOT / "data" / "universities.csv"))), naspects=na, Naspects=na.capitalize(), nfacts=nf, runs=nr, Runs=nr.capitalize(), switch=switch(key, "../"))).items():
+    for k, v in (TEXT[key] | dict(key=key, n=str(len(ratings(key)[0])), naspects=na, Naspects=na.capitalize(), nfacts=nf, runs=nr, Runs=nr.capitalize(), switch=switch(key, "../"))).items():
         t = t.replace("{{" + k + "}}", v)
     assert "{{" not in t, t[t.index("{{"):][:60]
     (ROOT / key / "index.html").write_text(t)
@@ -146,9 +146,9 @@ def page(key):
 
 def hub():
     from texts import TEXT
-    out = {}; u = None
+    out = {}; u = None; shared = set.intersection(*[{"jobs" if a == C["jobs"] else a for a, _ in C["aspects"]} for C in SUBJECTS.values()])
     for key, C in SUBJECTS.items():
-        u, A, X, M = ratings(key); out[key] = dict(name=C["name"], short=C["short"], jobs=C["jobs"], checked=TEXT[key]["checked"], special=[l for a, l in C["aspects"] if a in C["focus"]["aspects"]], companies=int(sum(g in C["companies"] for g in pd.read_csv(SRC / "company_totals.csv", keep_default_na=False).group)), aspects=dict(C["aspects"]), m={a: [round(float(v), 1) for v in M[a]] for a in A + ["know"]})
+        u, A, X, M = ratings(key); out[key] = dict(name=C["name"], short=C["short"], jobs=C["jobs"], checked=TEXT[key]["checked"], special=[l for a, l in C["aspects"] if a in C["focus"]["aspects"]], companies=int(sum(g in C["companies"] for g in pd.read_csv(SRC / "company_totals.csv", keep_default_na=False).group)), aspects=dict(C["aspects"]), m={a: [round(float(v), 1) for v in M[a]] for a in A + ["know"] if a in shared or a in (C["jobs"], "know")})
     D = dict(subjects=out, unis=[[i, r.short, r["name"], r.country, r.region] for i, r in u.iterrows()])
     (ROOT / "hub.js").write_text("/* built by scripts/build.py */\nwindow.HUB = " + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + ";\n"); print("hub", list(out), len(u))
 

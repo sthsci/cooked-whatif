@@ -30,6 +30,22 @@ def eee_record(o, al, src):
     return raw, fit, {}
 
 
+def science_record(parts, sub=None, base=None, company=True, ai=True):
+    """The record of a science: its papers, how highly cited, how large a part of the university, what they are on, with whom, and
+    known alumni. parts: the parts that add up to the subject. sub: a smaller strand inside them. base: the parts over which highly
+    cited papers, companies, countries and AI were counted, where that is not all of them (see fetch_openalex.py)."""
+    def fn(o, al, src):
+        n = o[parts].sum(axis=1); m = o[base].sum(axis=1) if base else n; every = pd.read_csv(src.parent.parent.parent / "data" / "sources" / "openalex_all.csv").set_index("id").loc[o.index].all_fields
+        key = src.parent.parent.name; a = al[key]; raw = pd.DataFrame(dict(volume=n, top10=o.top10 / m, focus=n / every)); fit = pd.DataFrame(dict(volume=np.log10(n + 1), top10=shares(o.top10, m), focus=raw.focus))
+        for k in parts:
+            raw[k + "_share"], fit[k + "_share"] = o[k] / n, shares(o[k], n)
+        for k, col, d in [(sub, sub, n)] * bool(sub) + [("ai", "ai", m)] * ai + [("company", "company", m)] * company + [("intl", "intl", m)]:
+            name = k if k in ("company", "intl") else k + "_share"; raw[name], fit[name] = o[col] / d, shares(o[col], d)
+        raw["alumni"], fit["alumni"] = a, np.log1p(a)
+        return raw, fit, {}
+    return fn
+
+
 SUBJECTS = dict(
     cs=dict(name="Computer science", short="CS", raters=4, record_fn=cs_record, jobs="big_tech", charts=True,
             aspects=[("cracked", "Technical brilliance"), ("insufferable", "Hard to sit next to"), ("theory", "Theory & maths"), ("systems", "Building systems"), ("ai", "AI & machine learning"), ("ai_build", "Building with AI"),
@@ -50,6 +66,43 @@ SUBJECTS = dict(
 SUBJECTS["cs"]["groups"] = [("theory", 1, "Theory and contests"), ("systems", 1, "Systems builders"), ("ai_build", 1, "AI product makers"), ("breadth", 1, "Broad and research-minded")]
 SUBJECTS["eee"]["groups"] = [("research", 1, "Close to physics"), ("teamwork", 1, "Hands-on team players"), ("startups", 1, "Careers and start-ups"), ("pressure", 1, "Rigorous and classical")]
 # a closer look at one strand: Claude's aspects against the facts nearest to them ("co:" = people at a group of companies)
+SUBJECTS["cs"]["facts"], SUBJECTS["eee"]["facts"] = {}, dict(n_chips="Chip and circuit papers", n_devices="Device and photonics papers", n_power="Power and energy papers", n_comms="Communications papers", n_control="Control and robotics papers")
 SUBJECTS["cs"]["focus"] = dict(aspects=["ai", "ai_build", "compute", "ai_labs"], facts=["ai_top", "ai_share", "compute_papers", "co:ai", "co:chips"], pairs=[("ai", "ai_top"), ("compute", "compute_papers"), ("ai_labs", "co:ai")])
 SUBJECTS["eee"]["focus"] = dict(aspects=["chips", "devices", "power", "comms", "control", "ai"], facts=["chip_journals", "n_chips", "n_devices", "n_power", "n_comms", "n_control", "co:chips", "co:power"],
                                 pairs=[("chips", "chip_journals"), ("devices", "n_devices"), ("power", "n_power"), ("comms", "n_comms"), ("control", "n_control")])
+
+# the seven sciences: aspects from briefs.py; here what they are checked against
+def science(key, what, parts, alumni, companies, pairs, sub=None, base=None, company=True, ai=True):
+    from briefs import SCIENCES, aspects
+    d = SCIENCES[key]; label = dict(aspects(key)); rec = [("volume", f"{what} papers", LOG), ("top10", f"Highly cited {what.lower()} papers", SHARE), ("focus", f"{what} share of all papers", SHARE)]
+    rec += [(k + "_share", f"{v} share", SHARE) for k, v in parts.items()] + [(k + "_share", f"{v} share", SHARE) for k, v in (sub or {}).items()] + [("ai_share", "Papers using machine learning", SHARE)] * ai
+    rec += [("company", "Papers with companies", SHARE)] * company + [("intl", "Papers with other countries", SHARE), ("alumni", alumni, LOG)]
+    SUBJECTS[key] = dict(name=d["name"], short=d["short"], raters=4, record_fn=science_record(list(parts), next(iter(sub or {}), None), base, company, ai), jobs="top_jobs", charts=False, aspects=[(a, l) for a, l in label.items()], record=rec, companies=companies, facts={"n_" + k: v + ": papers" for k, v in {**parts, **(sub or {})}.items()},
+                         axes=dict(claude=["cracked", "breadth", "teamwork"], character=["breadth", "teamwork", "startups"], record=["volume", next(iter(parts)) + "_share", "alumni"]), focus=dict(aspects=[a for a, _ in pairs], facts=[f for _, f in pairs], pairs=pairs))
+
+
+science("biology", "Biology", dict(cells="Molecules & cells", ecology="Evolution & ecology", neuro="Brains & behaviour", microbes="Microbes & immunity"), "Biologists on Wikipedia", ["pharma", "instr", "chem", "ai"],
+        [("cells", "n_cells"), ("ecology", "n_ecology"), ("neuro", "n_neuro"), ("microbes", "n_microbes"), ("ai", "n_genomes"), ("top_jobs", "co:pharma")], sub=dict(genomes="Genomics & bioinformatics"))
+science("biochemistry", "Biochemistry", dict(structure="Protein structure", enzymes="Enzymes & metabolism", genes="DNA & RNA", drugs="Drugs & receptors", synbio="Engineering & methods"), "Biochemists on Wikipedia", ["pharma", "instr", "chem"],
+        [("structure", "n_structure"), ("enzymes", "n_enzymes"), ("genes", "n_genes"), ("drugs", "n_drugs"), ("synbio", "n_synbio"), ("top_jobs", "co:pharma")])
+science("chemistry", "Chemistry", dict(physical="Physical chemistry", organic="Organic chemistry", inorganic="Inorganic chemistry & catalysis", analytical="Analytical chemistry", electro="Electrochemistry"), "Chemists on Wikipedia", ["pharma", "chem", "energy", "metals", "instr", "chips"],
+        [("theory", "n_physical"), ("organic", "n_organic"), ("inorganic", "n_inorganic"), ("analytical", "n_analytical"), ("green", "n_electro"), ("medicinal", "co:pharma"), ("top_jobs", "co:chem")])
+science("physics", "Physics", dict(particles="Particles & nuclei", astro="Astronomy", matter="Condensed matter", quantum="Atoms, light & quantum", stat="Statistical physics", instruments="Instruments"), "Physicists and astronomers on Wikipedia", ["instr", "chips", "aero", "quant", "big", "ai"],
+        [("particles", "n_particles"), ("astro", "n_astro"), ("matter", "n_matter"), ("quantum", "n_quantum"), ("experiment", "co:instr"), ("top_jobs", "co:chips")])
+science("materials", "Materials", dict(metals="Metals & ceramics", polymers="Polymers", electronic="Electronic materials", chemistry="Materials chemistry", bio="Biomaterials", surfaces="Surfaces & coatings", energy="Batteries, fuel & solar cells"), "Materials scientists on Wikipedia",
+        ["metals", "chem", "energy", "chips", "aero", "power", "instr"], [("metals", "n_metals"), ("polymers", "n_polymers"), ("electronic", "n_electronic"), ("energy", "n_energy"), ("bio", "n_bio"), ("top_jobs", "co:chips")], base=["metals", "polymers", "electronic", "chemistry", "bio", "surfaces"])
+science("pure-maths", "Pure mathematics", dict(algebra="Algebra & number theory", geometry="Geometry & topology", analysis="Analysis", discrete="Combinatorics & codes"), "Mathematicians on Wikipedia", ["quant", "finance", "big", "ai"],
+        [("algebra", "n_algebra"), ("geometry", "n_geometry"), ("analysis", "n_analysis"), ("discrete", "n_discrete"), ("top_jobs", "co:quant")], company=False, ai=False)
+science("applied-maths", "Applied mathematics", dict(modelling="Mathematical models", equations="Equations & fluids", numerics="Numerical methods", stats="Statistics", decisions="Decisions & operations"), "Statisticians and applied mathematicians on Wikipedia", ["quant", "finance", "big", "ai", "aero"],
+        [("modelling", "n_modelling"), ("mechanics", "n_equations"), ("numerics", "n_numerics"), ("stats", "n_stats"), ("decisions", "n_decisions"), ("top_jobs", "co:finance")])
+
+# the kinds of reputation, named after what each scores highest on once the overall level is taken out: (aspect, sign, name)
+for key, names in {
+    "biology": [("ai", 1, "Code and engineering"), ("ecology", 1, "Boots, benches and teamwork"), ("medicine", 1, "On the way to medicine"), ("cells", 1, "Molecular and research-bound")],
+    "biochemistry": [("ai", 1, "Numbers and engineering"), ("research", 1, "Research-bound"), ("teamwork", 1, "Team players at the bench"), ("insufferable", 1, "Confident all-rounders")],
+    "chemistry": [("insufferable", 1, "Confident all-rounders"), ("green", 1, "Intense, with an eye on energy"), ("organic", 1, "Classical synthesis and research"), ("teamwork", 1, "Team players at the bench")],
+    "physics": [("contests", 1, "Theory and olympiads"), ("insufferable", 1, "Confident all-rounders"), ("startups", 1, "Headed for tech"), ("experiment", 1, "Builders and stargazers")],
+    "materials": [("theory", 1, "Close to physics"), ("insufferable", 1, "Confident all-rounders"), ("making", 1, "Furnaces and teamwork"), ("pressure", 1, "Metals and long hours")],
+    "pure-maths": [("insufferable", 1, "Confident all-rounders"), ("contests", 1, "Contests and computers"), ("theory", 1, "Rigour and research"), ("commonroom", 1, "Chalk and common rooms")],
+    "applied-maths": [("top_jobs", 1, "Headed for finance and tech"), ("modelling", 1, "Modellers"), ("pressure", 1, "Contests and long hours"), ("research", 1, "Close to pure maths")]}.items():
+    SUBJECTS[key]["groups"] = names

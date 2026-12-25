@@ -1,17 +1,26 @@
 # How Claude rates the world's students and researchers
 
-Live: [all subjects](https://sthsci.github.io/cooked-whatif/students/) · [computer science](https://sthsci.github.io/cooked-whatif/students/cs/) · [electrical and electronic engineering](https://sthsci.github.io/cooked-whatif/students/eee/)
+Live: [all subjects](https://sthsci.github.io/cooked-whatif/students/)
 
 Research fields: [mathematical biology](https://sthsci.github.io/cooked-whatif/students/mathematical-biology/) · [theoretical physics](https://sthsci.github.io/cooked-whatif/students/theoretical-physics/) · [cell immunology](https://sthsci.github.io/cooked-whatif/students/cell-immunology/) · [T cells](https://sthsci.github.io/cooked-whatif/students/t-cells/) · [B cells](https://sthsci.github.io/cooked-whatif/students/b-cells/) · [NK cells](https://sthsci.github.io/cooked-whatif/students/nk-cells/) ([how they were made](#research-fields))
 
-Claude Opus 5.6's impressions of the students at 285 universities in 58 countries and territories, one subject at a time, set against measured facts. **The ratings are a language model's opinions about reputations. They are not measurements of students and say nothing about any person.**
+Claude Opus 5.6's impressions of the students at 345 universities in 60 countries and territories, in nine subjects, one at a time, set against measured facts. **The ratings are a language model's opinions about reputations. They are not measurements of students and say nothing about any person.**
 
-| | Computer science (`cs/`) | EEE (`eee/`) |
-|---|---|---|
-| Aspects | 15, four of them on AI and computing | 16, six of them on parts of the subject |
-| Measured facts | 12 | 11 |
-| Companies | 88: AI labs, big tech, chips, Asia's tech giants, trading firms | 113: chips, electrical and energy, telecoms, Asia, aerospace, big tech, AI labs |
-| Universities Claude barely knows (below 30 of 100) | 28 | 77 |
+Computer science and EEE came first, with 285 universities. Their 60 added universities are rated and linked to the first scale; their pages follow once the papers are counted.
+
+<!-- subjects -->
+| Subject | Universities | Aspects | Measured facts | Companies | Universities Claude barely knows (below 30 of 100) | Single-rater reliability (ICC), lowest to highest aspect | Single scores within five points of the mean |
+|---|---|---|---|---|---|---|---|
+| [Computer science](https://sthsci.github.io/cooked-whatif/students/cs/) (`cs/`) | 285 | 15 | 12 | 88 | 28 | 0.87 (teamwork) to 0.98 | 96% |
+| [Electrical and electronic engineering](https://sthsci.github.io/cooked-whatif/students/eee/) (`eee/`) | 285 | 16 | 11 | 113 | 77 | 0.83 (insufferable) to 0.97 | 93% |
+| [Biology](https://sthsci.github.io/cooked-whatif/students/biology/) (`biology/`) | 345 | 16 | 12 | 83 | 88 | 0.86 (teamwork) to 0.98 | 88% |
+| [Biochemistry](https://sthsci.github.io/cooked-whatif/students/biochemistry/) (`biochemistry/`) | 345 | 16 | 12 | 62 | 129 | 0.88 (teamwork) to 0.96 | 86% |
+| [Chemistry](https://sthsci.github.io/cooked-whatif/students/chemistry/) (`chemistry/`) | 345 | 16 | 12 | 111 | 138 | 0.82 (insufferable) to 0.95 | 86% |
+| [Physics](https://sthsci.github.io/cooked-whatif/students/physics/) (`physics/`) | 345 | 16 | 13 | 96 | 108 | 0.75 (teamwork) to 0.97 | 86% |
+| [Materials science](https://sthsci.github.io/cooked-whatif/students/materials/) (`materials/`) | 345 | 16 | 14 | 108 | 164 | 0.73 (insufferable) to 0.96 | 85% |
+| [Mathematics (pure)](https://sthsci.github.io/cooked-whatif/students/pure-maths/) (`pure-maths/`) | 345 | 16 | 9 | 64 | 112 | 0.78 (teamwork) to 0.98 | 85% |
+| [Mathematics (applied)](https://sthsci.github.io/cooked-whatif/students/applied-maths/) (`applied-maths/`) | 345 | 16 | 12 | 72 | 78 | 0.86 (teamwork) to 0.97 | 88% |
+<!-- /subjects -->
 
 ## Which universities
 
@@ -21,18 +30,16 @@ Every subject uses the same list (`data/universities.csv`), so that subjects can
 - `cs`: top 250 on the same Leiden measure (Open Edition 2026), at most eight per country;
 - `eee`: top 150 for highly cited EEE papers in OpenAlex, 2021–2025, at most eight per country;
 - `tech`: 30 or more people at the fifteen companies counted first (ORCID);
+- `science`: among the first 200 for highly cited papers in the four science fields of the Leiden Ranking together, at most twelve per country and 50 in the US, or its country's first two if among the world's first 500 (`scripts/universities_science.py`);
 - `country`: among its country's first three in the Leiden list, if in the world's first 500.
 
 ## Ratings
 
-Four separate runs of Claude Opus 5.6 per subject (Claude Code subagents) each got the subject's brief (`<subject>/data/rater_prompt.md`) and all 285 names in their own shuffled order, with instructions to use no web search, script or other file. Every run is in `<subject>/data/ratings/`. In computer science, "cracked" and "insufferable" use Bryan Owens' definitions.
+Four separate runs of Claude Opus 5.6 per subject (Claude Code subagents) each got the subject's brief (`<subject>/data/rater_prompt.md`) and all the names in their own shuffled order, with instructions to use no web search, script or other file. Every run is in `<subject>/data/ratings/`. In computer science, "cracked" and "insufferable" use Bryan Owens' definitions.
 
-| | CS | EEE |
-|---|---|---|
-| Single-rater reliability (ICC), lowest to highest aspect | 0.87 (teamwork) to 0.98 | 0.83 (insufferable) to 0.97 |
-| Single scores within five points of the mean | 96% | 93% |
+In computer science and EEE four later runs rated the 60 added universities together with 40 old ones, without being told which were which. Each was put on the first scale by matching mean and spread on the 40 (`scripts/link_added.py`); on them, the later runs agree with the first at 0.92 or more on every aspect but "insufferable" (0.88) and teamwork (0.75 to 0.80). The files as they came are in `ratings_285/` and `ratings_added/`.
 
-That is consistency, not accuracy: the runs share one model's blind spots. The first edition's six CS runs are kept in `cs/data/ratings_first/`; over its 147 universities the new averages correlate with the old at 0.97 or more on every shared aspect. Rank correlation with the original charts, whose positions were read off the images by eye (`cs/data/sources/charts_read_off.csv`): 0.96 and 0.86 (North America, Claude Opus 5.6), 0.92 and 0.77 (UK, GPT-6.2).
+Reliability and closeness of the runs are in the table above. That is consistency, not accuracy: the runs share one model's blind spots. The first edition's six CS runs are kept in `cs/data/ratings_first/`; over its 147 universities the new averages correlate with the old at 0.97 or more on every shared aspect. Rank correlation with the original charts, whose positions were read off the images by eye (`cs/data/sources/charts_read_off.csv`): 0.96 and 0.86 (North America, Claude Opus 5.6), 0.92 and 0.77 (UK, GPT-6.2).
 
 ## Measured record
 
@@ -40,8 +47,9 @@ That is consistency, not accuracy: the runs share one model's blind spots. The f
 |---|---|
 | CS: papers; highly cited share; CS share of all papers; highly cited AI papers; computing papers; AI, theory and systems shares; share with a company; share with another country | OpenAlex, 2021–2025: works whose primary topic is in Computer Science |
 | EEE: papers; highly cited share; shares in chips, devices, power, communications and control; papers in six core circuit and device journals; share with a company; share with another country | OpenAlex, 2021–2025: 128 topics in five areas, listed in `scripts/fetch_openalex.py`. Battery and solar-cell chemistry is left out |
+| The seven sciences: papers; highly cited share; share of all the university's papers; shares of the parts of the subject; share using machine learning; share with a company; share with another country | OpenAlex, 2021–2025: each subject is four to seven parts that do not overlap, made of subfields or topics; the lists are in `scripts/fetch_openalex.py` (`PARTS`) |
 | ICPC World Finals record (CS): mean finish over ten finals, 100 for first, 0 for last or absent | cphof.org, 2016–2025 |
-| Alumni with a Wikipedia page: computer scientists and programmers (CS); electrical and electronic engineers and IEEE Fellows (EEE) | Wikidata |
+| Alumni with a Wikipedia page: computer scientists and programmers (CS); electrical and electronic engineers and IEEE Fellows (EEE); biologists, biochemists, chemists, physicists and astronomers, materials scientists, mathematicians, statisticians and applied mathematicians | Wikidata |
 
 Shares are pulled towards the overall share when a university has few papers. **Merged universities** are counted with their predecessors: alumni through Wikidata's "replaces", "follows" and "merged into" links, and papers for the Institute of Science Tokyo, formed in 2024, whose earlier papers OpenAlex files under Tokyo Institute of Technology. The first edition missed both.
 
@@ -59,34 +67,36 @@ These counts are shown on the pages and can be used as a chart axis. They are no
 
 ## Findings
 
-| | CS | EEE |
-|---|---|---|
-| Spread held by one overall level | 74% | 64% |
-| "Cracked" predicted by the facts, on held-out universities | 77% | 73% |
-| … by fame alone (Wikipedia language editions) | 24% | 21% |
-| Teamwork predicted by the facts / by world region alone | 38% / 29% | 19% / 37% |
-| "Top jobs" score against people counted at the companies (rank correlation) | 0.84 | 0.89 |
-| Correlation of the AI score with "cracked" | 0.94 | 0.92 |
-| Agreement of the four character groups on resampled data (adjusted Rand) | 0.56 | 0.74 |
+| Subject | Spread held by one overall level | "Cracked" predicted by the facts, on held-out universities | … by fame alone (Wikipedia language editions) | Teamwork predicted by the facts / by world region alone | "Top jobs" score against people counted at the companies (rank correlation) | Correlation of the AI score with "cracked" | Agreement of the four character groups on resampled data (adjusted Rand) |
+|---|---|---|---|---|---|---|---|
+| CS | 74% | 77% | 24% | 38% / 29% | 0.84 | 0.94 | 0.56 |
+| EEE | 64% | 73% | 21% | 19% / 37% | 0.89 | 0.92 | 0.74 |
+| Biology | 52% | 69% | 48% | 22% / 20% | 0.81 | 0.82 | 0.63 |
+| Biochem | 66% | 81% | 55% | 14% / 20% | 0.82 | 0.83 | 0.60 |
+| Chemistry | 60% | 69% | 44% | 22% / 25% | 0.75 | 0.82 | 0.76 |
+| Physics | 62% | 74% | 39% | 24% / 39% | 0.76 | 0.86 | 0.71 |
+| Materials | 54% | 64% | 26% | 21% / 31% | 0.75 | 0.81 | 0.62 |
+| Pure maths | 65% | 67% | 40% | 18% / 40% | 0.72 | 0.76 | 0.66 |
+| Applied maths | 62% | 55% | 30% | 5% / 23% | 0.72 | 0.88 | 0.71 |
 
-- Between the two subjects "cracked" moves by 5.6 points on average, but "insufferable" and teamwork by only 2.0: Claude seems to give a whole university one personality.
+- Between CS and EEE "cracked" moves by 5.6 points on average, but "insufferable" and teamwork by only 2.0: Claude seems to give a whole university one personality.
 - The brief forbade national stereotypes, yet region predicts teamwork, so distrust the personality scores most.
 
 ## Rebuild
 
 ```
-python3 -I scripts/fetch_openalex.py cs CACHE_DIR      # keyless; also eee; stops on 429, resumable
+python3 -I scripts/fetch_openalex.py cs CACHE_DIR      # keyless; any subject, and "all"; stops on 429, resumable
 python3 -I scripts/fetch_wikidata.py CACHE.csv         # one query per university, resumable
 python3 -I scripts/icpc.py --fetch RAW_DIR
 python3 -I scripts/fetch_companies.py RAW_DIR          # ORCID institution names only
 python3 scripts/build.py cs                            # -> cs/data.js, cs/data/students.csv, cs/index.html (25 seconds)
-python3 scripts/build.py eee
+python3 scripts/build.py eee                           # and the seven sciences
 python3 scripts/build.py hub                           # -> hub.js
 ```
 
 `scripts/universities.py` made the first 147 from the ROR matches and `data/names.txt`; `scripts/universities_add.py` adds the rest from `data/second_round/`.
 
-**Adding a subject:** its settings go in `scripts/subjects.py` (which lists the steps) and its words in `scripts/texts.py`. The pages share `scripts/page.html`, `page.js`, `common.js` and `students.css`.
+**Adding a subject:** its aspects and brief go in `scripts/briefs.py`, its settings in `scripts/subjects.py` (which lists the steps) and its words in `scripts/texts.py`. The pages share `scripts/page.html`, `page.js`, `common.js` and `students.css`.
 
 ## Research fields
 

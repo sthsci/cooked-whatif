@@ -21,7 +21,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SUBJECTS = ["cs", "eee"]
+SUBJECTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"]
 FIELDS = ["mathematical-biology", "theoretical-physics", "cell-immunology", "t-cells", "b-cells", "nk-cells"]
 MEASURES = [  # key, name, unit in the table, decimals, what it is
     ("research", "Research volume", "papers", 0, "Papers from 2021–2024, as the Leiden Ranking counts them"),
