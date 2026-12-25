@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a year costs: tuition at 2,506 universities</title>
+<meta name="description" content="A year of undergraduate tuition at 2,506 universities in 59 countries, in purchasing-power dollars, against what each one publishes: papers, highly cited work and reach. Where study is free, where it is dear, and the gap between public and private. Built with Claude as a test.">
+<script src="../assets/nav.js?v=d0a98976"></script>
+<link rel="stylesheet" href="../students/students.css?v=b649e83a">
+<link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
+<style>
+.rk .row { display: grid; grid-template-columns: minmax(130px, 42%) minmax(0, 1fr) 72px; align-items: center; gap: 10px; padding: 4px 0; font-size: 13.5px; }
+.rk .row small { color: var(--ink-3); }
+.rk .row .t { position: relative; height: 14px; }
+.rk .row .t .fill { position: absolute; top: 50%; left: 0; height: 11px; border-radius: 0 4px 4px 0; background: var(--a); transform: translateY(-50%); }
+.rk .row .t .whisk { position: absolute; top: 50%; height: 2px; background: var(--ink-3); transform: translateY(-50%); }
+.rk .row .n { text-align: right; font-variant-numeric: tabular-nums; }
+html[data-access="on"] .rk .row .t .fill { height: 12px; box-shadow: inset 0 0 0 1px var(--ink); }
+.two.wide { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); }
+@media (max-width: 860px) { .two.wide { grid-template-columns: minmax(0, 1fr); } }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: start; }
+#sect table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+#sect th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); padding: 4px 8px 4px 0; }
+#sect td { padding: 5px 8px 5px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+#sect td:first-child { font-variant-numeric: normal; }
+#one dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 12px 0 0; font-size: 13.5px; }
+#one dt { color: var(--ink-2); } #one dd { margin: 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+#one h3 { margin: 0 0 2px; font-size: 17px; } #one .m { color: var(--ink-3); font-size: 13px; }
+</style>
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/money/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="What a year costs: tuition at 2,506 universities">
+<meta property="og:description" content="A year of undergraduate tuition at 2,506 universities in 59 countries, in purchasing-power dollars, against what each one publishes: papers, highly cited work and reach.">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/money/">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/money.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The map of 3,304 universities, with those of this edition in colour">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="What a year costs: tuition at 2,506 universities">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2026/12/25">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
+<script src="../assets/paint.js?v=d0a98976"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=d0a98976">
+<script src="../assets/motion.js?v=d0a98976" defer></script>
+<script src="../assets/savechart.js?v=d0a98976" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"What a year costs: tuition at 2,506 universities","description":"A year of undergraduate tuition at 2,506 universities in 59 countries, in purchasing-power dollars, against what each one publishes: papers, highly cited work and reach. Where study is free, where it is dear, and the gap between public and private. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/money/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.1145/2629489"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,304 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/money","encodingFormat":"text/csv"}}</script>
+<!-- /brand -->
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="money"></nav>
+  <header>
+    <span class="kicker">What a degree costs · worldwide</span>
+    <h1>What a year costs</h1>
+    <p class="lede">A year of undergraduate tuition at <b>2,506</b> universities in 59 countries, in purchasing-power dollars, set against what each one publishes. Fees differ in what they even mean: a cap set by law, a rate a university prints, an average of what its students pay. This page keeps that difference visible rather than hiding it in one number.</p>
+    <p class="notice"><b>A fee is not a price list.</b> Most figures are what a country's own students pay, not what someone from abroad pays, and none of them covers living costs, bursaries or the loans that stand between the fee and the bill. Where a country publishes only one figure, that is the figure here.</p>
+    <div class="tiles" id="tiles"></div>
+  </header>
+
+  <section id="chart">
+    <h2>Does paying more buy more research?</h2>
+    <p class="sub" id="csub"></p>
+    <div class="bar">
+      <label>Against<select id="ysel"><option value="top10">Highly cited papers</option><option value="papers">Papers 2021–2024</option><option value="profile">Wikipedia languages</option></select></label>
+      <label>Find a university<input type="search" id="find" placeholder="e.g. Imperial" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="regs" role="group" aria-label="Show one region"></div>
+    <div class="two wide">
+      <div class="plot" id="p1"><svg class="c" role="img" aria-label="Scatter chart: a year of tuition against what each university publishes"></svg><div class="tip" hidden></div></div>
+      <div class="panel" id="one"><h3>Pick a university</h3><p class="m">Click a mark, or search above. The card shows its fee as published, and what it publishes in papers.</p></div>
+    </div>
+    <p class="note" id="answer"></p>
+    <p class="hint">The fee axis is logarithmic, so the free universities sit together at the left and the gaps between large fees do not swallow the rest.</p>
+  </section>
+
+  <section id="places">
+    <h2>Where it costs most, and where it costs nothing</h2>
+    <p class="sub">The middle fee in each country with at least three universities here. The thin line runs from the cheapest to the dearest of them, so a country with one famous private university does not look dear by itself.</p>
+    <div class="two">
+      <div class="panel rk"><h3>Dearest</h3><div id="dear"></div></div>
+      <div class="panel rk"><h3>Cheapest</h3><div id="cheap"></div></div>
+    </div>
+  </section>
+
+  <section id="sector">
+    <h2>Public and private</h2>
+    <p class="sub" id="ssub"></p>
+    <div class="panel" id="sect"></div>
+    <p class="hint">Only countries with at least eight universities here and figures for both kinds. A private university is one the country's own register calls private, however it is funded.</p>
+  </section>
+
+  <section id="all">
+    <h2>All universities</h2>
+    <p class="sub" id="tsub"></p>
+    <div class="scroll"><table id="tb"></table></div>
+    <p class="hint"><button type="button" class="btn" id="more">Show more</button> <a href="../world/data/tuition.csv" download>Download the table (CSV)</a> · <a href="../world/map.html">See the fees on the world map</a></p>
+  </section>
+
+  <section id="method">
+    <h2>How it was made</h2>
+    <p><b>Where the figures come from.</b> Each country's own open data, not a league table: IPEDS for the United States, Eurydice for the European Union, GOV.UK for the United Kingdom, KOSAF for South Korea, the Ministry of Education for Taiwan, and the equivalent register elsewhere. Each row in <a href="../world/data/tuition.csv">tuition.csv</a> carries its own source, year and address.</p>
+    <p><b>What the number means.</b> One year of undergraduate tuition as published, converted to 2026 dollars at purchasing-power parity, so that a fee in Istanbul and a fee in Boston can sit on the same axis. “Regulated” means a cap set by law, “published” a rate the university prints, “average” a figure the country averages over its students. A fee of nothing means tuition is free for the country's own students, not that a degree there costs nothing to live through.</p>
+    <p><b>What is missing.</b> 798 of the 3,304 universities publish no figure we could find, or publish one we could not compare. They are left out of this page rather than guessed at. Fees for students from abroad are a different and much larger number, and are not here.</p>
+    <p><b>Reading it honestly.</b> Fees and research move together in places mostly because rich countries have both. Nothing on this page shows that paying more causes anything. The <a href="../methods/">methods page</a> defines every other measure used here.</p>
+  </section>
+
+  <footer>
+    <b>Data.</b> Each country's own published fees, listed row by row in <a href="../world/data/tuition.csv">tuition.csv</a>; <a href="https://open.leidenranking.com">CWTS Leiden Ranking</a> (CC0) for papers; <a href="https://ror.org">ROR</a> (CC0) for names. <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Not affiliated with any university. To correct a figure, open an <a href="https://github.com/sthsci/cooked-whatif/issues">issue on GitHub</a>.
+  </footer>
+</div>
+<script src="../world/money-data.js?v=b063d897"></script>
+<script src="../students/common.js?v=b0ddc9ce"></script>
+<script src="page.js?v=6bb622c1"></script>
+</body>
+</html>
