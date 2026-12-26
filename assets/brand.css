@@ -321,3 +321,24 @@ dialog.dlg::backdrop { background: rgba(10, 17, 30, .45); }
 .savechart .menu[hidden] { display: none; }  /* the class rule above beats the browser's own [hidden], so say it here */
 .savechart .menu button:hover, .savechart .menu button:focus-visible { background: var(--chip); }
 @media print { .savechart { display: none; } }
+
+/* the dodo that asks for a comment: bottom right, after a while, and only until it is sent away */
+.saydodo { position: fixed; right: 18px; bottom: 18px; z-index: 40; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+.saydodo[hidden] { display: none; }
+.saydodo .bird { width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--ink); box-shadow: 0 6px 20px rgba(20, 33, 58, .18); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.saydodo .bird svg { width: 34px; height: 34px; }
+.saydodo .bird:hover { border-color: var(--link); }
+.saydodo .bird:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.saydodo .card { width: min(290px, calc(100vw - 36px)); background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(20, 33, 58, .2); padding: 14px 16px 12px; font-size: 13.5px; line-height: 1.45; }
+.saydodo .card[hidden] { display: none; }
+.saydodo .card b { display: block; font: 650 16px/1.25 var(--display); margin-bottom: 4px; }
+.saydodo .card p { margin: 0 0 10px; color: var(--ink-2); }
+.saydodo .card .go { display: flex; flex-wrap: wrap; gap: 8px; }
+.saydodo .card a { display: inline-block; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; }
+.saydodo .card a.first { background: var(--link); border-color: var(--link); color: #fff; }
+.saydodo .card a:hover { border-color: var(--link); }
+.saydodo .card .away { margin-top: 10px; border: 0; background: none; padding: 0; color: var(--ink-3); font: inherit; font-size: 12.5px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media (prefers-reduced-motion: no-preference) { .saydodo .bird { animation: dodoin .5s ease-out both; } .saydodo .card { animation: dodoin .25s ease-out both; } }
+@keyframes dodoin { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (max-width: 560px) { .saydodo { right: 12px; bottom: 12px; } .saydodo .bird { width: 48px; height: 48px; } .saydodo .bird svg { width: 29px; height: 29px; } }
+@media print { .saydodo { display: none; } }

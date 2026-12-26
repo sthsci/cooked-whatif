@@ -474,14 +474,32 @@
   // ================================================================ visits and page views: plain totals, no names, no cookies
   // A visit is counted once per browser tab and day, a view once per page, tab and day. Read back on the Visitors page.
   const SINCE = "2026-12-24";  // the day counting began
-  const KEYS = { visits: "visits-all", day: d => `visits-day-${d}`, views: "views-all", page: key => `views-page-${key}` };
+  const KEYS = { visits: "visits-all", day: d => `visits-day-${d}`, views: "views-all", page: key => `views-page-${key}`,
+    where: cc => `where-${cc}`, placed: "where-all" };
+  const hit = k => fetch(`${ABACUS}hit/${SPACE}/${k}`, { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store", keepalive: true }).catch(() => {});
+
+  // Roughly where a visit came from. The browser's own time zone says which country the computer is set to,
+  // and the lookup happens here, in the browser: no address is sent anywhere, nothing is asked of anyone else,
+  // and what the site keeps is one tally per country. A time zone is not an address, and it is often wrong
+  // (a traveller, a VPN, a clock left on another country) -- the visitors page says so.
+  function country() {
+    let tz = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { /* no Intl: not placed */ }
+    const place = () => { const cc = tz && window.WHERE && window.WHERE.zone[tz]; hit(KEYS.where(/^[A-Z]{2}$/.test(cc || "") ? cc : "ZZ")); hit(KEYS.placed); };
+    if (window.WHERE) return place();
+    const s = document.createElement("script");  // the table of time zones is fetched only when a visit is counted
+    s.src = at("assets/where.js") + "?v=" + EDITION; s.onload = place; s.onerror = () => { hit(KEYS.where("ZZ")); hit(KEYS.placed); };
+    document.head.appendChild(s);
+  }
+
   function visits() {
     const n = nav();
     if (!n || !BY[n.dataset.current]) return;
     const key = n.dataset.current, today = new Date().toISOString().slice(0, 10), first = k => { if (sessionStorage.getItem(k) === today) return false; sessionStorage.setItem(k, today); return true; };
     let hits = [];
     try { if (first(`seen-${key}`)) hits = [KEYS.page(key), KEYS.views, ...(first("seen") ? [KEYS.day(today), KEYS.visits] : [])]; } catch (e) { return; }  // no storage: not counted rather than counted twice
-    hits.forEach(k => fetch(`${ABACUS}hit/${SPACE}/${k}`, { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store", keepalive: true }).catch(() => {}));
+    hits.forEach(hit);
+    if (hits.includes(KEYS.visits)) country();  // a new visit: add one to its country's tally as well
     if (GOATCOUNTER && ONLINE && !document.getElementById("goatcounter-js")) {
       const s = document.createElement("script");
       s.id = "goatcounter-js"; s.async = true; s.src = "https://gc.zgo.at/count.js";
@@ -510,7 +528,36 @@
     });
   }
 
-  const start = () => { bar(); updated(); tags(); talk(); foot(); visits(); roomy(); document.dispatchEvent(new Event("sitenav")); };
+  // The dodo asks for a comment, once the reader has stayed a while or read most of the way down. Sent away,
+  // it stays away for three months; after a comment, for a year. Nothing about this is counted or stored anywhere
+  // but in this browser.
+  function saydodo() {
+    const KEY = "say-dodo", now = Date.now(), MONTH = 2592e6;
+    let until = 0; try { until = Number(localStorage.getItem(KEY)) || 0; } catch (e) { return; }  // no storage: no pop-up
+    if (now < until) return;
+    const box = document.createElement("div");
+    box.className = "saydodo"; box.hidden = true;
+    box.innerHTML = `<div class="card" hidden role="dialog" aria-label="Leave a comment">` +
+      `<b>Anything to say?</b><p>What is wrong, what is missing, or what you would like to see: all of it helps, and it is all read.</p>` +
+      `<div class="go"><a class="first" href="${REPO}/discussions/new/choose" target="_blank" rel="noopener">Leave a comment</a>` +
+      `<a href="${REPO}/issues/new?${new URLSearchParams({ title: "Something is wrong on this page", body: `Page: ${location.origin}${location.pathname}\n\nWhat is wrong:\n` })}" target="_blank" rel="noopener">Report a problem</a></div>` +
+      `<button type="button" class="away">No thanks, hide this</button></div>` +
+      `<button type="button" class="bird" aria-label="Leave a comment" aria-expanded="false" title="Leave a comment">${MARK}</button>`;
+    document.body.appendChild(box);
+    const card = box.querySelector(".card"), bird = box.querySelector(".bird");
+    const open = on => { card.hidden = !on; bird.setAttribute("aria-expanded", String(on)); if (on) card.querySelector("a").focus(); };
+    bird.addEventListener("click", () => open(card.hidden));
+    box.querySelector(".away").addEventListener("click", () => { box.remove(); try { localStorage.setItem(KEY, String(now + 3 * MONTH)); } catch (e) { /* nothing to remember it with */ } });
+    box.querySelectorAll(".go a").forEach(a => a.addEventListener("click", () => { try { localStorage.setItem(KEY, String(now + 12 * MONTH)); } catch (e) { /* as above */ } setTimeout(() => box.remove(), 400); }));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && !card.hidden) { open(false); bird.focus(); } });
+    const deep = () => (scrollY + innerHeight) / Math.max(document.body.scrollHeight, 1) > .55;
+    const show = () => { if (!box.hidden) return; box.hidden = false; removeEventListener("scroll", look); };
+    const look = () => { if (deep()) show(); };
+    addEventListener("scroll", look, { passive: true });
+    setTimeout(show, 50e3);  // or simply after a while, for a page nobody scrolls
+  }
+
+  const start = () => { bar(); updated(); tags(); talk(); foot(); visits(); roomy(); saydodo(); document.dispatchEvent(new Event("sitenav")); };
   if (document.readyState !== "loading") start();
   else {
     // the header, the update band and the tags go in as soon as the page's own header has arrived, not after its big data files
