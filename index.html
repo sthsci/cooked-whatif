@@ -110,17 +110,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 .board { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
 .board .tabs { margin: 12px 12px 0; }
 .board .what { margin: 10px 18px 6px; color: var(--ink-2); font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
-.board ol { list-style: none; margin: 0; padding: 4px 8px 10px; display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, auto); gap: 0 20px; }
-.board li a { display: grid; grid-template-columns: 26px 64px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 8px 10px; border-radius: 10px; text-decoration: none; color: var(--ink); }
-.board li a:hover { background: var(--chip); }
-.board .r { white-space: nowrap; font: 650 17px/1 var(--display); color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
-.board .n { font-weight: 620; line-height: 1.25; }
-.board .n small { display: block; font-weight: 400; font-size: 12.5px; color: var(--ink-3); }
-.board .v { font-variant-numeric: tabular-nums; font-weight: 650; }
-.board .ubadge { justify-self: center; } .board .ubadge.strip { width: 64px; }
 .board > .notice { margin: 4px 18px 14px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 10px; background: var(--chip); font-size: 14px; color: var(--ink-2); } .board > .notice b { color: var(--ink); } .board > .notice a { color: var(--link); }
-.board .b { grid-column: 3 / -1; height: 4px; border-radius: 2px; background: var(--grid); overflow: hidden; }
-.board .b i { display: block; height: 100%; border-radius: 2px; background: var(--c); transition: width .5s cubic-bezier(.2, .8, .2, 1); }
 .board .plot { position: relative; margin: 2px 12px 0; }
 .board .plot svg { display: block; width: 100%; height: auto; }
 .board figcaption { margin: 0 6px 2px; color: var(--ink-3); font-size: 13px; }
@@ -131,8 +121,6 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 .board .tip small { color: var(--ink-3); }
 .board .more { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; padding: 11px 18px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); }
 .board .more a { color: var(--link); font-weight: 600; }
-@media (max-width: 760px) { .board ol { grid-template-columns: 1fr; grid-auto-flow: row; grid-template-rows: none; } .board .tabs { display: flex; } }
-@media (max-width: 480px) { .board li a { grid-template-columns: 22px 48px minmax(0, 1fr) auto; column-gap: 10px; } .board .ubadge.strip { width: 48px; } }
 /* how the numbers are made */
 .kinds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; padding: 14px 0 6px; }
 @media (max-width: 900px) { .kinds { grid-template-columns: 1fr 1fr; } } @media (max-width: 520px) { .kinds { grid-template-columns: 1fr; } }
@@ -201,16 +189,15 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   </dl>
 
   <section class="group" id="first">
-    <div class="ghead"><h2>Who retracts the most?</h2><p>Measured, not an opinion: every university’s retraction rate against its share of highly cited papers, and the ten highest rates.</p></div>
+    <div class="ghead"><h2>Who retracts the most?</h2><p>Measured, not an opinion: every university’s retraction rate against its share of highly cited papers.</p></div>
     <div class="board" id="board">
       <p class="what" id="boardWhat"></p>
       <figure class="plot">
         <svg id="pvRetract" viewBox="0 0 760 400" role="img" aria-label="A scatter plot of 1,539 universities: the share of their papers among the world's 10% most cited across the bottom, their retractions per 10,000 papers up the side on a logarithmic scale. The cloud is wide at every level of citation impact and the two measures are unrelated; the ten highest rates sit near the middle of the impact range, far above the rest in rate."></svg>
         <div class="tip" id="pvTip" role="status" aria-live="polite"></div>
-        <figcaption>Each mark is one of 1,539 universities with at least 1,000 papers that the Leiden Ranking covers; the ten in the list below are named. The two measures are unrelated (Spearman ρ −0.01, p 0.7): the fifty highest rates sit at the same median share of highly cited papers as everyone else, 9.9% against 10.0%. Hover for a name; click to open its page.</figcaption>
+        <figcaption>Each mark is one of 1,539 universities with at least 1,000 papers that the Leiden Ranking covers; the ten highest rates are named. The two measures are unrelated (Spearman ρ −0.01, p 0.7): the fifty highest rates sit at the same median share of highly cited papers as everyone else, 9.9% against 10.0%. Hover for a name; click to open its page.</figcaption>
       </figure>
       <div class="leg" id="pvLeg"></div>
-      <ol id="boardList"></ol>
       <p class="notice" id="boardNote"><b>Imperial has its old logo on this site, and only the old one. On purpose.</b> The new one, from 2024, is ugly in our opinion. <a href="imperial/new-logo.html">See what the numbers say</a>. All logos belong to their universities; <a href="methods/#logos">where they come from</a>.</p>
       <div class="more"><span>Norway, Russia, Latin America and Africa outside Egypt are not in the regional editions yet.</span><a id="boardMore" href="university/">See all 3,424 →</a></div>
     </div>
@@ -403,7 +390,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <section class="group" id="news">
     <div class="ghead"><h2>What's new</h2></div>
     <ul class="news">
-      <li><time datetime="2026-12-26">26 December 2026</time><span>The home page’s list is now the <a href="retractions/">retraction rates</a> alone, highest first, over a chart of all 1,539 universities with enough papers to measure: the retraction rate against the share of highly cited papers. The two turn out to be unrelated. The lists it used to share space with are still on <a href="university/">every university’s page</a> and in the <a href="students/cs/">student subjects</a>.</span></li>
+      <li><time datetime="2026-12-26">26 December 2026</time><span>The home page now carries one chart in place of its lists: all 1,539 universities with enough papers to measure, their <a href="retractions/">retraction rate</a> against their share of highly cited papers, the ten highest rates named. The two turn out to be unrelated. The lists that were there are still on <a href="university/">every university’s page</a> and in the <a href="students/cs/">student subjects</a>.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="students/cs/">Computer science</a> and <a href="students/eee/">electrical and electronic engineering</a> now cover all <b>345</b> universities, as the seven sciences do, and the eleven newer research fields have fresh paper counts.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Two countries join their regions: <b>Switzerland</b> (12 universities) is now on the <a href="eu/">EU + Switzerland</a> page, built from ETER like the EU-27, and <b>Japan</b> (108) on the <a href="east-asia/">East Asia</a> page, where its subject mix is estimated from research as mainland China's is. Both trees were rebuilt around them, and both countries are on the world map, in the atlas and in the profiles. Neither country publishes graduates by university and field, so their subject mix is estimated from their research, as mainland China's is.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="careers/">Where a PhD leads</a> now covers five fields, not one: mathematics, computing, theoretical and experimental physics and the life sciences, 4,770 people in all, from public ORCID records.</span></li>
@@ -661,7 +648,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 
     // hover: the nearest university, and a click opens its page
     const del = d3.Delaunay.from(P, d => xs(d[3]), d => ys(d[4]));
-    const ring = g.append("circle").attr("r", Pt.size(narrow ? 3.8 : 4.4) + 3).attr("fill", "none").attr("stroke", css("--ink")).attr("stroke-width", 1.6).attr("opacity", 0).attr("data-nosave", "");
+    const ring = g.append("circle").attr("r", Pt.size(narrow ? 4.4 : 5.2) + 3).attr("fill", "none").attr("stroke", css("--ink")).attr("stroke-width", 1.8).attr("opacity", 0).attr("data-nosave", "");
     let on = null;
     const box = svg.node().parentElement;
     svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", W - m.r - m.l).attr("height", H - m.b - m.t).attr("fill", "transparent").attr("data-nosave", "")
@@ -671,9 +658,10 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         if (!d) return;
         on = d; ring.attr("cx", xs(d[3])).attr("cy", ys(d[4])).attr("opacity", 1);
         tip.innerHTML = `<b>${S.esc(d[1])}</b><small>${S.REGIONS[d[2]] || d[2]}</small><br>${d[4].toFixed(1)} retracted per 10,000 · ${d[3].toFixed(1)}% highly cited`;
-        const rect = box.getBoundingClientRect(), k = rect.width / W;
-        tip.style.left = Math.min(Math.max(xs(d[3]) * k - 110, 4), rect.width - 230) + "px";
-        tip.style.top = Math.max(ys(d[4]) * k - 62, 4) + "px";
+        const rect = box.getBoundingClientRect(), k = rect.width / W, cx = xs(d[3]) * k, cy = ys(d[4]) * k;
+        const tw = tip.offsetWidth, th = tip.offsetHeight, gap = 20;                    // beside the mark, never over it
+        tip.style.left = Math.max(2, Math.min(rect.width - tw - 2, cx + gap + tw > rect.width ? cx - tw - gap : cx + gap)) + "px";
+        tip.style.top = Math.max(2, Math.min(rect.height - th - 2, cy - th - gap < 0 ? cy + gap : cy - th - gap)) + "px";
         tip.style.opacity = 1;
       })
       .on("mouseleave", () => { tip.style.opacity = 0; ring.attr("opacity", 0); on = null; })
@@ -686,18 +674,9 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   // the ten highest retraction rates
   function board() {
     document.getElementById("kFields").innerHTML = window.HOME.fields.map(f => `<dt>${f[1]}</dt><dd>${f[3]}</dd>`).join("");
-    const S = window.SiteNav, L = window.HOME, fmt = d3.format(","), list = document.getElementById("boardList"), what = document.getElementById("boardWhat"), more = document.getElementById("boardMore");
-    const T = {
-      retract: ["measured", "Papers from 2015–2024 later retracted, per 10,000, highest first; at least 1,000 papers. The rate allows for chance in small universities, and a retraction is not by itself misconduct: a paper can be withdrawn for an honest error, and a university that checks its own work finds more.", v => v.toFixed(1), "retractions/", 0],
-    };
-    const show = key => {
-      const [kind, text, f, all, from] = T[key], rows = L[key], top = rows[0][5];
-      what.innerHTML = `${S.kindTag(kind)}<span>${text}</span>`;
-      list.innerHTML = rows.map(([id, name, short, ed, where, v, b], i) => `<li><a href="${/:/.test(id) ? `university/#${id}` : `students/${key}/#u=${id}`}" style="--c:var(--${ed}, var(--other))"><span class="r">${i + 1}</span>${S.badge({ id: /:/.test(id) ? id : "st:" + id, name, short, ed, b })}<span class="n">${S.esc(name)}<small>${S.esc(where)}</small></span><span class="v">${f(v)}</span><span class="b"><i style="width:0" data-w="${100 * (v - from) / (top - from)}"></i></span></a></li>`).join("");
-      setTimeout(() => list.querySelectorAll("[data-w]").forEach(b => { b.style.width = b.dataset.w + "%"; }), 30);
-      more.href = all; more.textContent = "Every retraction rate →";
-    };
-    show("retract");
+    const S = window.SiteNav, what = document.getElementById("boardWhat"), more = document.getElementById("boardMore");
+    what.innerHTML = `${S.kindTag("measured")}<span>Papers from 2015–2024 later retracted, per 10,000 papers; at least 1,000 papers. The rate allows for chance in small universities, and a retraction is not by itself misconduct: a paper can be withdrawn for an honest error, and a university that checks its own work finds more.</span>`;
+    more.href = "retractions/"; more.textContent = "Every retraction rate →";
     retractPlot();
     let wide = window.innerWidth >= 560, t;
     window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { const w = window.innerWidth >= 560; if (w !== wide) { wide = w; retractPlot(); } }, 200); });
