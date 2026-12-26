@@ -140,7 +140,7 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
       s += `<polyline points="${pts.map(q => q.map(v => v.toFixed(1)).join(",")).join(" ")}" fill="none" stroke="var(--ink-2)" stroke-width="1.6" stroke-dasharray="4 3"/>`;
       s += pts.map(q => `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="2.4" fill="var(--ink-2)"/>`).join("");
       const end = pts[pts.length - 1];
-      s += `<text class="lab" x="${Math.min(end[0] + 6, W - 2)}" y="${Math.max(Tp + 10, end[1] - 8)}" text-anchor="end" style="font-weight:650;fill:var(--ink-2)" paint-order="stroke" stroke="var(--card)" stroke-width="3">${nf(last)} in all</text>`;
+      s += `<text class="lab" x="${Math.min(end[0] + 6, W - 2)}" y="${Math.max(Tp + 9, end[1] - 20)}" text-anchor="end" style="font-weight:650;fill:var(--ink-2)" paint-order="stroke" stroke="var(--card)" stroke-width="3">${nf(last)} in all</text>`;
     }
     box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Bar chart of visits per day, with the running total since counting began">${s}</svg><div class="tip" hidden></div>`;
     const tip = box.querySelector(".tip"), show = g => { const d = g.dataset.d, v = got[d], i = dates.indexOf(d); tip.innerHTML = `<b>${v == null ? "–" : nf(v)}</b> ${v === 1 ? "visit" : "visits"}<br><span class="m">${label(d)}</span>`; tip.hidden = false; tip.style.left = Math.max(4, Math.min(box.clientWidth - tip.offsetWidth - 4, 18 + x(i) + w / 2 - tip.offsetWidth / 2)) + "px"; tip.style.top = Math.max(2, 16 + y(v || 0) - tip.offsetHeight - 10) + "px"; };
