@@ -110,16 +110,11 @@ def field(key):
 
 
 def leaders(unis, tag, n=10):
-    """The first ten on a few measures. Highly cited: only universities Leiden covers, with at least 1,000 papers."""
+    """The home page's list: the ten highest retraction rates, of universities with at least 1,000 papers."""
     row = lambda u, v: [u[0], u[1], u[2], u[0].split(":")[0], u[4] if u[3] == u[4] or u[3] in ("England", "Scotland", "Wales", "Northern Ireland") else f"{u[3]}, {u[4]}" if u[4] not in u[3] else u[3], v, u[15]]
-    first = lambda j, ok=lambda u: True: [row(u, u[6][j]) for u in sorted((u for u in unis if u[6][j] is not None and ok(u)), key=lambda u: -u[6][j])[:n]]
-    out = {"research": first(0), "impact": first(1, lambda u: "c" not in u[7] and u[6][0] >= 1000)}
-    # retractions: the highest rates first
+    # the highest retraction rates first
     worst = sorted((u for u in unis if u[6][10] is not None and u[6][0] and u[6][0] >= 1000), key=lambda u: -u[6][10])
-    out["retract"] = [row(u, u[6][10]) for u in worst[:n]]
-    for k in SUBJECTS:
-        d = js(f"students/{k}/data.js")
-        out[k] = [[u["id"], u["n"], u["s"] if u["s"] != u["n"] else "", u["r"], u["c"], u["m"][0], tag.get(u["id"]) or letters(u["n"], u["s"], "")] for u in sorted(d["unis"], key=lambda u: -u["m"][0])[:n]]
+    out = {"retract": [row(u, u[6][10]) for u in worst[:n]]}
     out["fields"] = []  # each research field and the place Claude thinks most brilliant
     for k in FIELDS:
         d = js(f"students/{k}/data.js"); u = max(d["places"], key=lambda u: u[10][0])
