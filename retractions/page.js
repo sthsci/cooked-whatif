@@ -62,6 +62,47 @@
     $("#chint").textContent = `Universities with few papers are drawn towards the typical level (${f1(typical())}), because one or two retractions there say little. The stripes are universities with none, one, two and so on; ${nf(zero)} of the ${nf(R.length)} have none of this kind. Click a mark for the university's reasons.`;
   }
 
+  /* ---- how concentrated a university's retractions are among its own authors (retraction_authors.py).
+     Nobody is named or counted here: a university's figure is the share of its retracted papers that have at
+     least one of its five most-retracted authors on them, and it is shown against the share usual at its size. */
+  const CONC = Object.fromEntries((M.conc || []).map(c => [c[0], { p: c[1], a: c[2], t1: c[3], t5: c[4] }]));
+  const line = p => M.fit.length ? M.fit[0] + M.fit[1] * Math.log10(p) : 0;
+
+  function spread() {
+    const box = document.querySelector("#spread"); if (!M.conc || !M.conc.length) { if (box) box.hidden = true; return; }
+    const plot = $("#sp"), svg = plot.querySelector("svg"), W = plot.clientWidth, H = Math.min(520, Math.max(380, W * .5)), m = { l: 44, r: 16, t: 30, b: 44 };
+    const C = U.filter(u => CONC[u.id]).map(u => ({ u, c: CONC[u.id] }));
+    const X0 = Math.log10(Math.min(...C.map(d => d.c.p)) * .85), X1 = Math.log10(Math.max(...C.map(d => d.c.p)) * 1.2);
+    const x = p => m.l + (Math.log10(p) - X0) / (X1 - X0) * (W - m.l - m.r), y = v => H - m.b - v / 100 * (H - m.t - m.b);
+    let s = "";
+    for (const t of [0, 20, 40, 60, 80, 100]) s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(t)}" y2="${y(t)}" stroke="var(--grid)"/><text class="ax" x="${m.l - 7}" y="${y(t) + 4}" text-anchor="end">${t}%</text>`;
+    for (const t of [20, 50, 100, 200, 500, 1000].concat(W > 600 ? [2000] : [])) if (Math.log10(t) > X0 && Math.log10(t) < X1)
+      s += `<line x1="${x(t)}" x2="${x(t)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--grid)"/><text class="ax" x="${x(t)}" y="${H - m.b + 17}" text-anchor="middle">${nf(t)}</text>`;
+    const acc = Paint.on, rim = Object.fromEntries(EDS.map(e => [e, Paint.ink(Paint.css("--" + e))]));
+    const pts = C.map(d => ({ i: d.u.i, u: d.u, c: d.c, x: x(d.c.p), y: y(d.c.t5), on: !st.e || d.u.e === st.e }));
+    for (const p of [...pts].sort((a, b) => a.on - b.on)) s += shape(p.u.e, p.x, p.y, Paint.size((p.on ? 3.7 : 2.4) * (W < 600 ? .72 : 1)),
+      `fill="${regCol(p.u.e)}" fill-opacity="${!p.on ? .1 : acc ? 1 : Paint.dark() ? .92 : .72}" stroke="${acc ? rim[p.u.e] : "var(--card)"}" stroke-width="${p.on ? .7 : 0}"`);
+    const ends = [Math.pow(10, X0), Math.pow(10, X1)];
+    s += `<line x1="${x(ends[0])}" y1="${y(line(ends[0]))}" x2="${x(ends[1])}" y2="${y(line(ends[1]))}" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+    s += `<text class="lab" style="font-weight:650" x="${x(ends[0]) + 6}" y="${y(line(ends[0])) - 9}" paint-order="stroke" stroke="var(--card)" stroke-width="4" stroke-linejoin="round">usual at this size</text>`;
+    const seen = pts.filter(p => p.on);
+    s += labels(seen, [m.l, m.t, W - m.r, H - m.b], p => Math.abs(p.c.t5 - line(p.c.p)) / (M.fit[2] || 1) + Math.log10(p.c.p) / 4, W > 700 ? 16 : 7, i => U[i].s, () => false,
+      [[m.l, y(line(ends[0])) - 22, m.l + 128, y(line(ends[0])) - 2]]);
+    s += `<text class="axt" x="${m.l}" y="18">Share of its retracted papers with one of its five most-retracted authors on them</text>`;
+    s += `<text class="axt" x="${W - m.r}" y="${H - 8}" text-anchor="end">Its retracted papers \u2192</text>`;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.setAttribute("height", H); svg.innerHTML = s;
+    hover(plot, seen, i => { const u = U[i], c = CONC[u.id], d = Math.round(c.t5 - line(c.p));
+      return `<b>${esc(u.n)}</b><br>${tag(u.e)}<span class="m">${esc(u.c)}</span><br>${c.t5}% of its ${nf(c.p)} retracted papers <span class="m">(usual at this size: ${Math.round(line(c.p))}%)</span><br><span class="m">${nf(c.a)} of its authors wrote them; the busiest one is on ${c.t1}%</span>`;
+    }, i => { const u = U[i]; if (R.includes(u)) { go(u); $("#one").scrollIntoView({ block: "center" }); } });
+    const far = C.slice().sort((a, b) => (b.c.t5 - line(b.c.p)) - (a.c.t5 - line(a.c.p)));
+    $("#ssub").innerHTML = `A rate says how often a university's papers are withdrawn, not whether they come from one group or from all over it. `
+      + `Each mark is one of the ${nf(C.length)} universities with at least 20 retracted papers and at least 10 authors on them: how many it has across, `
+      + `and up the side how many of those its five most-retracted authors are on. Nobody is named, and no figure here belongs to a person.`;
+    $("#shint").innerHTML = `The share falls with size on its own \u2014 the more retractions a university has, the harder it is for any five people to be on many of them \u2014 so the dashed line is the share usual at each size, and what matters is the distance from it. `
+      + `Above it, the retractions sit with a few people: ${esc(far[0].u.s)} is the furthest, at ${far[0].c.t5}% where ${Math.round(line(far[0].c.p))}% is usual. Below it they are spread across the place. `
+      + `A retraction is not by itself misconduct, and a co-author may have had nothing to do with why a paper was withdrawn.`;
+  }
+
   /* ---- one university */
   function one() {
     const u = st.u, box = $("#one"); if (u.p < M.min) { box.innerHTML = `<h3>${esc(u.n)}</h3><p>${esc(u.c)} · ${u.p ? `${nf(u.p)} papers in ${M.years[0]}–${M.years[1]}, too few for a rate` : "no paper count in OpenAlex"}. Retractions found: ${nf(cnt(u))}.</p>`; return; }
@@ -115,7 +156,7 @@
   /* ---- controls */
   const why = () => { $("#why").innerHTML = K.map(k => `<button type="button" data-k="${k}" aria-pressed="${st.k === k}">${esc(SHORT[k])}</button>`).join(""); };
   const chips = () => { $("#regs").innerHTML = `<button type="button" data-e="" aria-pressed="${!st.e}">${swatch("c", "var(--ink-3)")}All</button>` + EDS.map(e => `<button type="button" data-e="${e}" aria-pressed="${st.e === e}">${swatch(e, regCol(e))}${esc(NAME[e])}</button>`).join(""); };
-  const all = () => { why(); chips(); $("#noh").checked = st.h; draw(); one(); lists(); table(); };
+  const all = () => { why(); chips(); $("#noh").checked = st.h; draw(); spread(); one(); lists(); table(); };
   const go = u => { st.u = u; if (st.e && u.e !== st.e) { st.e = ""; chips(); lists(); table(); } draw(); one(); write(); };
   $("#why").onclick = e => { const b = e.target.closest("button"); if (b) { st.k = b.dataset.k; all(); write(); } };
   $("#noh").onchange = e => { st.h = e.target.checked; all(); write(); };
@@ -126,7 +167,7 @@
   for (const q of ["#hl", "#ll"]) $(q).onclick = e => { const b = e.target.closest("[data-u]"); if (b) { go(U[+b.dataset.u]); $("#one").scrollIntoView({ block: "center" }); } };
   $("#names").innerHTML = U.map(u => `<option value="${esc(u.n)}">`).join("");
   $("#find").addEventListener("input", e => { const q = e.target.value.trim().toLowerCase(); if (q.length < 3) return; let u = U.find(d => d.n.toLowerCase() === q || d.s.toLowerCase() === q); if (!u) { const L = U.filter(d => (d.n + " " + d.s).toLowerCase().includes(q)); if (L.length === 1) u = L[0]; } if (u) go(u); });
-  let t = 0, w0 = innerWidth; addEventListener("resize", () => { if (innerWidth === w0) return; w0 = innerWidth; clearTimeout(t); t = setTimeout(draw, 120); });
+  let t = 0, w0 = innerWidth; addEventListener("resize", () => { if (innerWidth === w0) return; w0 = innerWidth; clearTimeout(t); t = setTimeout(() => { draw(); spread(); }, 120); });
   addEventListener("hashchange", () => { read(); all(); }); Paint.redraw(all); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", all);
   read(); words(); all();
 })();

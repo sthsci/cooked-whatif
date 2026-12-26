@@ -17,6 +17,28 @@ Left out: conference papers and book chapters; corrections and expressions of co
 
 **No personal data.** The Retraction Watch file names authors, so it is not in this repository. Only its institution, country, publisher, date, type, DOI and reason columns were read, and only counts per university are published. The DOIs were looked up in OpenAlex to find each paper's institutions.
 
+## One group, or all over the place?
+
+A rate says how often a university's papers are withdrawn, not whether they come from one group or from the whole
+place. [`world/scripts/retraction_authors.py`](../world/scripts/retraction_authors.py) reads the retracted papers
+themselves from OpenAlex and measures, for each university, what share of them have at least one of its five
+most-retracted authors on them. 814 universities qualify, and across them the median share is 29%: a quarter to a
+third of a university's retractions involve its five busiest names, and the rest are spread across everyone else.
+
+The share falls with size by itself, since the more retractions a university has the harder it is for any five
+people to be on many of them, so the page draws the share usual at each size (70.7 - 23.6 x log10 of the papers,
+fitted over the 814, residuals about 16 points wide) and what it asks you to read is the distance from that line.
+Concentration and the rate itself are barely related (Spearman 0.07): a high rate does not mean one group.
+
+**Still no personal data.** OpenAlex returns author names; they are dropped as each page arrives and only the
+pseudonymous author id is kept, inside the build, to tell one author from another while counting. The published
+file [`world/data/retraction_authors.csv`](../world/data/retraction_authors.csv) has one row per university and
+none for a person: its retracted papers, how many of its authors wrote them, and the shares the busiest one and
+the busiest five are on. A university appears only with at least 20 such papers and at least 10 authors, and the
+shares are whole numbers, so none of them can be read back to an individual. The cache of pages, which holds those
+ids, stays outside the repository. Naming researchers is left to [Retraction
+Watch](https://retractionwatch.com), who do that work with an editorial process and a right of reply.
+
 ## Reasons
 
 Retraction Watch gives each paper one or more of about a hundred reasons. They are grouped into five (`GROUPS` in [`world/scripts/retractions.py`](../world/scripts/retractions.py)); a paper can be in several.

@@ -54,6 +54,24 @@ def gamma_fit(r, n):
     return -float(min((minimize(f, [np.log(a), np.log(a * n.sum() / max(r.sum(), 1))], method="Nelder-Mead", options=dict(maxiter=4000)) for a in (.3, 1, 3)), key=lambda m: m.fun).fun)
 
 
+def spread():
+    """How concentrated each university's retractions are among its own authors (retraction_authors.py), and the line
+       they are read against. The share has a floor built into it: the more retracted papers a university has, the
+       harder it is for any five people to be on many of them, so the line is the share expected at that number of
+       papers, and what the page reads is how far above or below it a university sits. No person appears here."""
+    f = ROOT / "data" / "retraction_authors.csv"
+    if not f.exists():
+        print("no data/retraction_authors.csv: the concentration section will be empty")
+        return [], []
+    rows = [[r["id"], int(r["papers"]), int(r["authors"]), int(r["top1"]), int(r["top5"])] for r in csv.DictReader(open(f, encoding="utf-8"))]
+    x = np.log10([r[1] for r in rows]); y = np.array([r[4] for r in rows], float)
+    b, a = np.polyfit(x, y, 1)
+    res = y - (a + b * x)
+    print(f"concentration: {len(rows)} universities, median five-author share {np.median(y):.0f}%, "
+          f"line {a:.1f} {b:+.1f} x log10(papers), spread of the residuals {res.std():.1f} points")
+    return rows, [round(float(a), 2), round(float(b), 2), round(float(res.std()), 2)]
+
+
 def main():
     U = R0.universities(); R = {x["id"]: x for x in csv.DictReader(open(ROOT / "data" / "retractions.csv"))}
     S = json.loads((ROOT / "data" / "retractions_summary.json").read_text()); keys = ["retracted"] + [k for k, _ in S["groups"]]
@@ -80,7 +98,8 @@ def main():
             w.writerow([u["id"], u["name"], u["country"], int(n[i]), int(r[i]), int(known[i]), *[int(X[k][i]) for k in keys[1:]], int(X["retracted_h"][i]), *([round(float(v[i]), 3) for v in (rate, lo, hi, sd, copy)] if ok[i] else [""] * 5)])
     rows = [[u["id"], u["name"], u["short"] if u["short"] != u["name"] else 0, u["ed"], u["country"], int(n[i]), *[int(X[k][i]) for k in keys], *[int(X[k + "_h"][i]) for k in keys]] for i, u in enumerate(U)]
     big = ok & (n >= 5000)
-    meta = dict(years=S["years"], min=MIN_PAPERS, keys=keys, labels=dict(S["groups"]), prior={k: [[round(v, 6) for v in p] for p in q] for k, q in pri.items()}, summary=S,
+    conc, fit = spread()
+    meta = dict(years=S["years"], min=MIN_PAPERS, keys=keys, labels=dict(S["groups"]), prior={k: [[round(v, 6) for v in p] for p in q] for k, q in pri.items()}, summary=S, conc=conc, fit=fit,
                 known=[int(v) for v in known], agree=round(float(spearmanr(known[big] / n[big], r[big] / n[big])[0]), 2), world=WORLD)
     (ROOT / "retractions-data.js").write_text("window.RETRACTIONS=" + json.dumps(dict(meta=meta, unis=rows), ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     mu, s = pri["retracted"][0]; zero = np.exp(posterior(np.zeros(int(ok.sum())), n[ok], mu, s)[0]).sum()
