@@ -115,6 +115,10 @@ def leaders(unis, tag, n=10):
     # the highest retraction rates first
     worst = sorted((u for u in unis if u[6][10] is not None and u[6][0] and u[6][0] >= 1000), key=lambda u: -u[6][10])
     out = {"retract": [row(u, u[6][10]) for u in worst[:n]]}
+    # and the whole field behind them: the retraction rate against the share of highly cited papers,
+    # both measured, for every university Leiden covers with at least 1,000 papers
+    pts = [u for u in unis if u[6][1] is not None and u[6][10] is not None and "c" not in u[7] and u[6][0] and u[6][0] >= 1000]
+    out["scatter"] = [[u[0], u[1], u[0].split(":")[0], round(u[6][1], 1), round(u[6][10], 1)] for u in pts]
     out["fields"] = []  # each research field and the place Claude thinks most brilliant
     for k in FIELDS:
         d = js(f"students/{k}/data.js"); u = max(d["places"], key=lambda u: u[10][0])

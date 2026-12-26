@@ -6,7 +6,7 @@
 <title>High-Dimensional Universities</title>
 <meta name="description" content="How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
 <script src="assets/figure.js?v=86c174cb"></script>
-<script src="assets/nav.js?v=307e13ce"></script>
+<script src="assets/nav.js?v=decef3e7"></script>
 <style>
 :root {
   color-scheme: light;
@@ -121,6 +121,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 .board > .notice { margin: 4px 18px 14px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 10px; background: var(--chip); font-size: 14px; color: var(--ink-2); } .board > .notice b { color: var(--ink); } .board > .notice a { color: var(--link); }
 .board .b { grid-column: 3 / -1; height: 4px; border-radius: 2px; background: var(--grid); overflow: hidden; }
 .board .b i { display: block; height: 100%; border-radius: 2px; background: var(--c); transition: width .5s cubic-bezier(.2, .8, .2, 1); }
+.board .plot { position: relative; margin: 2px 12px 0; }
+.board .plot svg { display: block; width: 100%; height: auto; }
+.board figcaption { margin: 0 6px 2px; color: var(--ink-3); font-size: 13px; }
+.board .leg { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 2px 18px 8px; color: var(--ink-2); font-size: 12.5px; }
+.board .leg span { display: inline-flex; align-items: center; gap: 5px; }
+.board .tip { position: absolute; z-index: 3; pointer-events: none; opacity: 0; transition: opacity .12s; max-width: 230px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--card); box-shadow: 0 8px 24px rgba(0, 0, 0, .14); font-size: 12.5px; line-height: 1.35; }
+.board .tip b { display: block; font-weight: 640; }
+.board .tip small { color: var(--ink-3); }
 .board .more { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; padding: 11px 18px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-2); }
 .board .more a { color: var(--link); font-weight: 600; }
 @media (max-width: 760px) { .board ol { grid-template-columns: 1fr; grid-auto-flow: row; grid-template-rows: none; } .board .tabs { display: flex; } }
@@ -158,10 +166,10 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="citation_publication_date" content="2026/12/25">
 <meta name="citation_doi" content="10.5281/zenodo.25598877">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="assets/paint.js?v=307e13ce"></script>
-<link rel="stylesheet" href="assets/brand.css?v=307e13ce">
-<script src="assets/motion.js?v=307e13ce" defer></script>
-<script src="assets/savechart.js?v=307e13ce" defer></script>
+<script src="assets/paint.js?v=decef3e7"></script>
+<link rel="stylesheet" href="assets/brand.css?v=decef3e7">
+<script src="assets/motion.js?v=decef3e7" defer></script>
+<script src="assets/savechart.js?v=decef3e7" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-25","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
 <!-- /brand -->
 </head>
@@ -193,9 +201,15 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   </dl>
 
   <section class="group" id="first">
-    <div class="ghead"><h2>Who retracts the most?</h2><p>Measured, not an opinion: the ten highest retraction rates among the 3,424 universities.</p></div>
+    <div class="ghead"><h2>Who retracts the most?</h2><p>Measured, not an opinion: every university’s retraction rate against its share of highly cited papers, and the ten highest rates.</p></div>
     <div class="board" id="board">
       <p class="what" id="boardWhat"></p>
+      <figure class="plot">
+        <svg id="pvRetract" viewBox="0 0 760 400" role="img" aria-label="A scatter plot of 1,539 universities: the share of their papers among the world's 10% most cited across the bottom, their retractions per 10,000 papers up the side on a logarithmic scale. The cloud is wide at every level of citation impact and the two measures are unrelated; the ten highest rates sit near the middle of the impact range, far above the rest in rate."></svg>
+        <div class="tip" id="pvTip" role="status" aria-live="polite"></div>
+        <figcaption>Each mark is one of 1,539 universities with at least 1,000 papers that the Leiden Ranking covers; the ten in the list below are named. The two measures are unrelated (Spearman ρ −0.01, p 0.7): the fifty highest rates sit at the same median share of highly cited papers as everyone else, 9.9% against 10.0%. Hover for a name; click to open its page.</figcaption>
+      </figure>
+      <div class="leg" id="pvLeg"></div>
       <ol id="boardList"></ol>
       <p class="notice" id="boardNote"><b>Imperial has its old logo on this site, and only the old one. On purpose.</b> The new one, from 2024, is ugly in our opinion. <a href="imperial/new-logo.html">See what the numbers say</a>. All logos belong to their universities; <a href="methods/#logos">where they come from</a>.</p>
       <div class="more"><span>Norway, Russia, Latin America and Africa outside Egypt are not in the regional editions yet.</span><a id="boardMore" href="university/">See all 3,424 →</a></div>
@@ -389,7 +403,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <section class="group" id="news">
     <div class="ghead"><h2>What's new</h2></div>
     <ul class="news">
-      <li><time datetime="2026-12-26">26 December 2026</time><span>The home page’s list is now the <a href="retractions/">retraction rates</a> alone, highest first. The measured and rated lists it used to share space with are still on <a href="university/">every university’s page</a> and in the <a href="students/cs/">student subjects</a>.</span></li>
+      <li><time datetime="2026-12-26">26 December 2026</time><span>The home page’s list is now the <a href="retractions/">retraction rates</a> alone, highest first, over a chart of all 1,539 universities with enough papers to measure: the retraction rate against the share of highly cited papers. The two turn out to be unrelated. The lists it used to share space with are still on <a href="university/">every university’s page</a> and in the <a href="students/cs/">student subjects</a>.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="students/cs/">Computer science</a> and <a href="students/eee/">electrical and electronic engineering</a> now cover all <b>345</b> universities, as the seven sciences do, and the eleven newer research fields have fresh paper counts.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Two countries join their regions: <b>Switzerland</b> (12 universities) is now on the <a href="eu/">EU + Switzerland</a> page, built from ETER like the EU-27, and <b>Japan</b> (108) on the <a href="east-asia/">East Asia</a> page, where its subject mix is estimated from research as mainland China's is. Both trees were rebuilt around them, and both countries are on the world map, in the atlas and in the profiles. Neither country publishes graduates by university and field, so their subject mix is estimated from their research, as mainland China's is.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span><a href="careers/">Where a PhD leads</a> now covers five fields, not one: mathematics, computing, theoretical and experimental physics and the life sciences, 4,770 people in all, from public ORCID records.</span></li>
@@ -440,7 +454,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script src="world/atlas-preview.js?v=d682745d"></script>
 <script src="assets/brand/dodo-map.js?v=9c45d384"></script>
 <script src="assets/logos/list.js?v=2b4384eb"></script>
-<script src="assets/home.js?v=32426857"></script>
+<script src="assets/home.js?v=0c9c310c"></script>
 <script src="east-asia/preview.js?v=21bd5de4"></script>
 <script src="south-asia/preview.js?v=2ff1a9e5"></script>
 <script src="middle-east/preview.js?v=c3bec005"></script>
@@ -593,6 +607,82 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   }
   window.addEventListener("resize", () => { const c = document.querySelector("#heroMap canvas"); if (c && c.clientWidth !== H.w) hero(); });
 
+  // the field behind the list: every university's retraction rate against its share of highly cited papers
+  function retractPlot() {
+    const P = window.HOME && window.HOME.scatter, svg = d3.select("#pvRetract"), tip = document.getElementById("pvTip");
+    if (!P || svg.empty()) return;
+    const S = window.SiteNav, Pt = window.Paint, narrow = (svg.node().clientWidth || 760) < 560;   // on a phone the same drawing has to be coarser
+    const W = narrow ? 430 : 760, H = narrow ? 330 : 400, m = narrow ? { l: 48, r: 10, t: 16, b: 40 } : { l: 58, r: 18, t: 20, b: 48 };
+    const named = new Set((window.HOME.retract || []).map(r => r[0]));            // the ten in the list, named on the chart
+    svg.attr("viewBox", `0 0 ${W} ${H}`).selectAll("*").remove();
+    const xs = d3.scaleLinear().domain(d3.extent(P, d => d[3])).nice().range([m.l, W - m.r]);
+    const ys = d3.scaleLog().domain([d3.min(P, d => d[4]) * .85, d3.max(P, d => d[4]) * 1.15]).range([H - m.b, m.t]);
+    const ink3 = css("--ink-3"), grid = css("--grid"), line = css("--line"), card = css("--card");
+
+    const g = svg.append("g");
+    [1, 3, 10, 30, 100, 300].filter(v => v >= ys.domain()[0] && v <= ys.domain()[1]).forEach(v => {
+      g.append("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", ys(v)).attr("y2", ys(v)).attr("stroke", grid);
+      g.append("text").attr("x", m.l - 9).attr("y", ys(v) + 4).attr("text-anchor", "end").attr("font-size", narrow ? 13 : 11.5).attr("fill", ink3).text(v);
+    });
+    xs.ticks(narrow ? 4 : 6).forEach(v => {
+      g.append("line").attr("x1", xs(v)).attr("x2", xs(v)).attr("y1", m.t).attr("y2", H - m.b).attr("stroke", grid);
+      g.append("text").attr("x", xs(v)).attr("y", H - m.b + 17).attr("text-anchor", "middle").attr("font-size", narrow ? 13 : 11.5).attr("fill", ink3).text(v + "%");
+    });
+    const mx = d3.median(P, d => d[3]), my = d3.median(P, d => d[4]);             // where the middle university sits
+    [[xs(mx), m.t, xs(mx), H - m.b], [m.l, ys(my), W - m.r, ys(my)]].forEach(([x1, y1, x2, y2]) =>
+      g.append("line").attr("x1", x1).attr("y1", y1).attr("x2", x2).attr("y2", y2).attr("stroke", line).attr("stroke-dasharray", "4 4"));
+    g.append("text").attr("x", xs(mx) + 5).attr("y", m.t + 11).attr("font-size", narrow ? 12 : 11).attr("fill", ink3).text("median " + mx.toFixed(1) + "%");
+    g.append("text").attr("x", W - m.r).attr("y", ys(my) - 5).attr("text-anchor", "end").attr("font-size", narrow ? 12 : 11).attr("fill", ink3).text(narrow ? "median " + my.toFixed(1) : "median " + my.toFixed(1) + " per 10,000");
+    g.append("text").attr("x", (m.l + W - m.r) / 2).attr("y", H - 10).attr("text-anchor", "middle").attr("font-size", narrow ? 13.5 : 12.5).attr("fill", css("--ink-2")).text("share of papers among the world's 10% most cited →");
+    g.append("text").attr("transform", `rotate(-90,16,${(m.t + H - m.b) / 2})`).attr("x", 16).attr("y", (m.t + H - m.b) / 2).attr("text-anchor", "middle").attr("font-size", narrow ? 13.5 : 12.5).attr("fill", css("--ink-2")).text("↑ retractions per 10,000 papers");
+
+    const marks = g.append("g"), big = g.append("g"), edge = css(Pt.on ? "--ink" : "--card");
+    P.forEach(d => {
+      const first = named.has(d[0]), r = Pt.size(first ? (narrow ? 3.8 : 4.4) : (narrow ? 1.9 : 2.3));
+      (first ? big : marks).append("path").attr("d", Pt.path(Pt.REGION[d[2]] ?? 8, r)).attr("transform", `translate(${xs(d[3])},${ys(d[4])})`)
+        .attr("fill", css("--" + d[2])).attr("fill-opacity", first ? 1 : .5).attr("stroke", first ? edge : "none").attr("stroke-width", first ? 1.6 : 0);
+    });
+    // names for the ten, to the right of the mark where there is room, else to the left, else left to the list
+    const placed = [{ x0: xs(mx) - 2, x1: xs(mx) + 82, y0: m.t, y1: m.t + 15 },        // the two median labels are already there
+                    { x0: W - m.r - 128, x1: W - m.r, y0: ys(my) - 16, y1: ys(my) - 2 }];
+    const hit = r => placed.some(q => r.x0 < q.x1 && q.x0 < r.x1 && r.y0 < q.y1 && q.y0 < r.y1);
+    P.filter(d => named.has(d[0])).sort((a, b) => b[4] - a[4]).forEach(d => {
+      if (narrow && placed.length > 4) return;                                       // the list below names all ten
+      const short = (window.HOME.retract.find(r => r[0] === d[0]) || [])[2] || d[1];
+      const x = xs(d[3]), y = ys(d[4]), w = short.length * (narrow ? 6.3 : 5.9), off = Pt.size(narrow ? 3.8 : 4.4) + 4, box = { y0: y - 7, y1: y + 7 };
+      const right = { ...box, x0: x + off - 1, x1: x + off + w }, left = { ...box, x0: x - off - w, x1: x - off + 1 };
+      if (y < m.t + 7) return;                                                       // no room above the plot
+      const side = right.x1 <= W - m.r && !hit(right) ? right : left.x0 >= m.l && !hit(left) ? left : null;
+      if (!side) return;
+      placed.push(side);
+      big.append("text").attr("x", side === right ? x + off : x - off).attr("y", y + 3.6).attr("text-anchor", side === right ? "start" : "end")
+        .attr("font-size", narrow ? 12.5 : 11.5).attr("fill", css("--ink-2")).attr("paint-order", "stroke").attr("stroke", card).attr("stroke-width", 3).text(short);
+    });
+
+    // hover: the nearest university, and a click opens its page
+    const del = d3.Delaunay.from(P, d => xs(d[3]), d => ys(d[4]));
+    const ring = g.append("circle").attr("r", Pt.size(narrow ? 3.8 : 4.4) + 3).attr("fill", "none").attr("stroke", css("--ink")).attr("stroke-width", 1.6).attr("opacity", 0).attr("data-nosave", "");
+    let on = null;
+    const box = svg.node().parentElement;
+    svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", W - m.r - m.l).attr("height", H - m.b - m.t).attr("fill", "transparent").attr("data-nosave", "")
+      .style("cursor", "pointer")
+      .on("mousemove", ev => {
+        const [px, py] = d3.pointer(ev), d = P[del.find(px, py)];
+        if (!d) return;
+        on = d; ring.attr("cx", xs(d[3])).attr("cy", ys(d[4])).attr("opacity", 1);
+        tip.innerHTML = `<b>${S.esc(d[1])}</b><small>${S.REGIONS[d[2]] || d[2]}</small><br>${d[4].toFixed(1)} retracted per 10,000 · ${d[3].toFixed(1)}% highly cited`;
+        const rect = box.getBoundingClientRect(), k = rect.width / W;
+        tip.style.left = Math.min(Math.max(xs(d[3]) * k - 110, 4), rect.width - 230) + "px";
+        tip.style.top = Math.max(ys(d[4]) * k - 62, 4) + "px";
+        tip.style.opacity = 1;
+      })
+      .on("mouseleave", () => { tip.style.opacity = 0; ring.attr("opacity", 0); on = null; })
+      .on("click", () => { if (on) location.href = "university/#" + on[0]; });
+
+    document.getElementById("pvLeg").innerHTML = Object.keys(S.REGIONS).map(k =>
+      `<span>${Pt.icon(Pt.REGION[k], css("--" + k))}${S.REGIONS[k]}</span>`).join("");
+  }
+
   // the ten highest retraction rates
   function board() {
     document.getElementById("kFields").innerHTML = window.HOME.fields.map(f => `<dt>${f[1]}</dt><dd>${f[3]}</dd>`).join("");
@@ -608,6 +698,9 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       more.href = all; more.textContent = "Every retraction rate →";
     };
     show("retract");
+    retractPlot();
+    let wide = window.innerWidth >= 560, t;
+    window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { const w = window.innerWidth >= 560; if (w !== wide) { wide = w; retractPlot(); } }, 200); });
     document.getElementById("kinds").innerHTML = Object.keys(S.KINDS).map(k => `<div>${S.kindTag(k)}<br>${S.KINDS[k][1]}</div>`).join("");
     window.Motion.tabs(document.querySelector("#heroMap .tabs"), k => H.go(k === "dodo" ? 1 : 0));
   }
@@ -704,8 +797,8 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     });
   }
   draw();
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
-  window.Paint.redraw(draw);
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { draw(); retractPlot(); });
+  window.Paint.redraw(() => { draw(); retractPlot(); });
   if (document.readyState === "complete" || window.Motion) board(); else document.addEventListener("DOMContentLoaded", board);
 })();
 </script>
