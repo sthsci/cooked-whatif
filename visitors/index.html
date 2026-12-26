@@ -25,6 +25,12 @@ table.v td.n { text-align: right; font-variant-numeric: tabular-nums; width: 1%;
 table.v td.b { width: 45%; } table.v td.b i { display: block; height: 10px; border-radius: 0 4px 4px 0; background: var(--link); min-width: 2px; }
 table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 560px) { table.v td.b { width: 30%; } }
+.bar .seg { display: flex; width: 100%; height: 26px; border-radius: 8px; overflow: hidden; background: var(--grid); }
+.bar .seg i { display: block; height: 100%; min-width: 2px; }
+.leg { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; font-size: 13.5px; }
+.leg span { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); }
+.leg b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.leg em { font-style: normal; color: var(--ink-3); }
 .how p { max-width: 78ch; color: var(--ink-2); } .how a { color: var(--link); }
 </style>
 <!-- brand -->
@@ -70,6 +76,11 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
       <h2>Visits per day</h2>
       <p class="sub" id="dSub"></p>
       <div class="panel days" id="days"></div>
+    </section>
+    <section>
+      <h2>Where the views go</h2>
+      <p class="sub" id="gSub">Asking the counter…</p>
+      <div class="panel"><div class="bar"><span class="seg" id="segs" role="group" aria-label="Views by part of the site"></span></div><div id="glegend" class="leg"></div></div>
     </section>
     <section>
       <h2>Pages</h2>
@@ -120,9 +131,43 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
         (v && (d === peak || i === n - 1 || room) ? `<text x="${x(i) + w / 2}" y="${yy - 6}" text-anchor="middle" style="font-weight:650;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3px">${nf(v)}</text>` : "") +
         ((n - 1 - i) % every === 0 ? `<text class="ax" x="${x(i) + w / 2}" y="${H - 6}" text-anchor="middle">${i === n - 1 ? "today" : label(d)}</text>` : "") + `</g>`;
     });
-    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Bar chart of visits per day">${s}</svg><div class="tip" hidden></div>`;
+    const run = [];                                                   // the running total since counting began
+    dates.reduce((t, d) => { const v = got[d]; if (v == null) { run.push(null); return t; } run.push(t + v); return t + v; }, 0);
+    const last = run.filter(v => v != null).pop();
+    if (last && run.filter(v => v != null).length > 1) {
+      const ry = v => Tp + (H - B - Tp) * (1 - v / (last * 1.08));
+      const pts = run.map((v, i) => v == null ? null : [x(i) + w / 2, ry(v)]).filter(Boolean);
+      s += `<polyline points="${pts.map(q => q.map(v => v.toFixed(1)).join(",")).join(" ")}" fill="none" stroke="var(--ink-2)" stroke-width="1.6" stroke-dasharray="4 3"/>`;
+      s += pts.map(q => `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="2.4" fill="var(--ink-2)"/>`).join("");
+      const end = pts[pts.length - 1];
+      s += `<text class="lab" x="${Math.min(end[0] + 6, W - 2)}" y="${Math.max(Tp + 10, end[1] - 8)}" text-anchor="end" style="font-weight:650;fill:var(--ink-2)" paint-order="stroke" stroke="var(--card)" stroke-width="3">${nf(last)} in all</text>`;
+    }
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Bar chart of visits per day, with the running total since counting began">${s}</svg><div class="tip" hidden></div>`;
     const tip = box.querySelector(".tip"), show = g => { const d = g.dataset.d, v = got[d], i = dates.indexOf(d); tip.innerHTML = `<b>${v == null ? "–" : nf(v)}</b> ${v === 1 ? "visit" : "visits"}<br><span class="m">${label(d)}</span>`; tip.hidden = false; tip.style.left = Math.max(4, Math.min(box.clientWidth - tip.offsetWidth - 4, 18 + x(i) + w / 2 - tip.offsetWidth / 2)) + "px"; tip.style.top = Math.max(2, 16 + y(v || 0) - tip.offsetHeight - 10) + "px"; };
     box.querySelectorAll("g[data-d]").forEach(g => { g.addEventListener("pointerenter", () => show(g)); g.addEventListener("focus", () => show(g)); g.addEventListener("pointerleave", () => { tip.hidden = true; }); g.addEventListener("blur", () => { tip.hidden = true; }); });
+  }
+
+  // ---- where the views go: the same page counts, gathered into the parts of the site
+  const SUBJECTS = ["students", "cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"];
+  const REGIONS = ["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"];
+  const PROGS = ["imperial", "imperial-explore", "new-logo", "oxford", "cambridge", "london"];
+  const PART = key => key === "home" ? "Home" : REGIONS.includes(key) ? "Regions" : PROGS.includes(key) ? "UK programmes"
+    : SUBJECTS.includes(key) ? "Students" : /^students\//.test(N.PAGES.find(q => q[0] === key)[1]) ? "Research fields"
+    : ["methods", "visitors"].includes(key) ? "About" : "Rankings and tools";
+  const PARTS = ["Home", "Rankings and tools", "Regions", "Students", "Research fields", "UK programmes", "About"];
+  const PCOL = ["--uk", "--eu", "--us", "--ea", "--sa", "--ca", "--me"];
+
+  function parts(P) {
+    const by = PARTS.map((name, i) => ({ name, col: `var(${PCOL[i]})`, n: sum(P.filter(p => PART(p.key) === name).map(p => p.n)) }));
+    const all = sum(by.map(b => b.n));
+    const pc = v => all ? Math.round(100 * v / all) : 0;
+    $("segs").innerHTML = by.filter(b => b.n).map(b =>
+      `<i style="flex:${b.n} 1 0;background:${b.col};${Paint.stripes(PARTS.indexOf(b.name))}" title="${N.esc(b.name)}: ${nf(b.n)}"></i>`).join("");
+    $("glegend").innerHTML = by.filter(b => b.n).sort((a, c) => c.n - a.n).map(b =>
+      `${Paint.icon(PARTS.indexOf(b.name), b.col, 11)}<span>${N.esc(b.name)} <b>${nf(b.n)}</b> <em>${pc(b.n)}%</em></span>`).join("");
+    const top = by.filter(b => b.n).sort((a, c) => c.n - a.n)[0];
+    $("gSub").textContent = all ? `Every page view so far, by the part of the site it belongs to: ${nf(all)} in all, most of them ${top.name.toLowerCase()} (${pc(top.n)}%).`
+      : "Nothing has been opened yet.";
   }
 
   // ---- views per page
@@ -135,6 +180,7 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
         (none.length ? `<tr><td colspan="3" style="color:var(--ink-2)">Not opened yet: ${none.map(p => `<a href="${N.at(p.href)}" style="color:inherit">${N.esc(p.name)}</a>`).join(", ")}</td></tr>` : "") +
         (lost.length ? `<tr><td colspan="3" style="color:var(--ink-2)">No answer from the counter: ${lost.map(p => N.esc(p.name)).join(", ")}</td></tr>` : "");
       $("pSub").textContent = done < P.length ? `Asking the counter, one page at a time: ${done} of ${P.length}.` : "A view inside a page, such as another map or another university, belongs to that page.";
+      parts(P);
     };
     draw();
     return Promise.all(P.map(p => count(N.KEYS.page(p.key)).then(v => { p.n = v; }, () => { p.n = null; }).then(() => { done++; draw(); }))).then(() => sum(P.map(p => p.n)));
