@@ -47,7 +47,7 @@ Every figure is tagged by how it was made:
 | [South and Southeast Asia](https://sthsci.github.io/cooked-whatif/south-asia/) | 564 in 13 countries | Estimated from research output: no country here publishes graduates by university and field | [`south-asia/`](south-asia/README.md) |
 | [Middle East](https://sthsci.github.io/cooked-whatif/middle-east/) | 317 | Graduates by faculty for Turkey, from YÖK; estimated from research output elsewhere | [`middle-east/`](middle-east/README.md) |
 
-Two countries are built apart from their region's own sources, because neither publishes graduates by university and field in a form this site can use, and then join their region's edition page in full. Both are built from research output alone, as mainland China is. Switzerland belongs to the continental Europe region and Japan to East Asia; neither region's own page covers them yet, because each page's tree and groups come from one run over the universities it had.
+Two countries have a folder of their own, because they were first built apart from their region, from research output alone, and then joined its edition page in full: Switzerland the EU + Switzerland page, Japan the East Asia page. Switzerland's mix of subjects now comes from ETER, as for the EU-27; Japan's is still estimated from research output, as mainland China's is.
 
 | Country | Universities | Where the mix of subjects comes from | Folder |
 |---|---|---|---|

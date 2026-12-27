@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-25.14", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-27", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -228,7 +228,7 @@
       : Array.isArray(it) ? `<a href="${at(it[0])}"><span>${esc(it[1])}${it[2] ? `<small>${esc(it[2])}</small>` : ""}</span></a>` : have.includes(it.key) ? expander(it) : "";
     const keys = items => items.flatMap(it => typeof it === "string" ? [it] : Array.isArray(it) ? (it.some(x => BY[x]) || it.some(x => typeof x === "object") ? keys(it) : []) : [it.key]);
     n.innerHTML = BAR.map(b => {
-      if (typeof b === "string") return have.includes(b) ? link(b) : "";
+      if (typeof b === "string") return have.includes(b) ? link(b, BY[b].label) : "";  // the name alone: the bar has no room for the line under it
       const id = `navmenu-${b.key}`, here = keys(b.items).includes(cur);
       const body = b.two ? b.items.map(col => `<div>${col.map(entry).join("")}</div>`).join("") : b.items.map(entry).join("");
       return `<span class="navmenu${b.right ? " right" : ""}" data-menu="${b.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${b.label}</button><div class="menu${b.two ? " two" : ""}${b.three ? " three" : ""}" id="${id}">${body}</div></span>`;
@@ -377,7 +377,7 @@
     let hits = [], on = 0;
     const paint = () => {
       ul.innerHTML = hits.length ? hits.map((u, i) => `<li role="option" id="find-${i}" aria-selected="${i === on}"><a href="${u.ed === "s" ? `${at("students/")}#u=${u.id.slice(2)}` : `${at("university/")}#${encodeURIComponent(u.id).replace("%3A", ":")}`}" class="${i === on ? "on" : ""}" tabindex="-1">${badge(u)}<span>${esc(u.name)}${u.short && fold(u.short) !== fold(u.name) && u.short.length < 14 ? ` <small style="display:inline">(${esc(u.short)})</small>` : ""}<small>${esc(u.where)} · ${REGIONS[u.ed] || "on the subject pages only"}</small></span></a></li>`).join("")
-        : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Most universities in Japan, Switzerland, Norway, Russia, Latin America and Africa are not covered yet." : "Start typing a name."}</li>`;
+        : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Most universities in Norway, Russia, Latin America and Africa outside Egypt are not covered yet." : "Start typing a name."}</li>`;
       inp.setAttribute("aria-activedescendant", hits.length ? `find-${on}` : "");
       const a = ul.querySelector("a.on"); if (a) a.scrollIntoView({ block: "nearest" });
     };
