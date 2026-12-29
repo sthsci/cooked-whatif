@@ -4,7 +4,7 @@ Live: [all subjects](https://sthsci.github.io/cooked-whatif/students/)
 
 Research fields: [mathematical biology](https://sthsci.github.io/cooked-whatif/students/mathematical-biology/) · [theoretical physics](https://sthsci.github.io/cooked-whatif/students/theoretical-physics/) · [cell immunology](https://sthsci.github.io/cooked-whatif/students/cell-immunology/) · [T cells](https://sthsci.github.io/cooked-whatif/students/t-cells/) · [B cells](https://sthsci.github.io/cooked-whatif/students/b-cells/) · [NK cells](https://sthsci.github.io/cooked-whatif/students/nk-cells/) ([how they were made](#research-fields))
 
-Claude Opus 5.6's impressions of the students at 345 universities in 60 countries and territories, in 17 subjects, one at a time, set against measured facts. **The ratings are a language model's opinions about reputations. They are not measurements of students and say nothing about any person.**
+Claude Opus 5.6's impressions of the students at 345 universities in 60 countries and territories, in 23 subjects, one at a time, set against measured facts. **The ratings are a language model's opinions about reputations. They are not measurements of students and say nothing about any person.**
 
 Computer science and EEE came first, with 285 universities; their 60 added universities were rated and linked to the first scale, and joined the pages once the papers were counted (25 December 2026).
 
@@ -25,9 +25,15 @@ Computer science and EEE came first, with 285 universities; their 60 added unive
 | [Energy & nuclear engineering](https://sthsci.github.io/cooked-whatif/students/energy/) (`energy/`) | 345 | 16 | 12 | 56 | 189 | 0.80 (insufferable) to 0.95 | 90% |
 | [Materials science](https://sthsci.github.io/cooked-whatif/students/materials/) (`materials/`) | 345 | 16 | 14 | 108 | 164 | 0.73 (insufferable) to 0.96 | 85% |
 | [Physics](https://sthsci.github.io/cooked-whatif/students/physics/) (`physics/`) | 345 | 16 | 13 | 96 | 108 | 0.75 (teamwork) to 0.97 | 86% |
+| [Astronomy](https://sthsci.github.io/cooked-whatif/students/astronomy/) (`astronomy/`) | 345 | 16 | 12 | 66 | 156 | 0.88 (insufferable) to 0.97 | 93% |
 | [Chemistry](https://sthsci.github.io/cooked-whatif/students/chemistry/) (`chemistry/`) | 345 | 16 | 12 | 111 | 138 | 0.82 (insufferable) to 0.95 | 86% |
+| [Earth sciences](https://sthsci.github.io/cooked-whatif/students/earth/) (`earth/`) | 345 | 16 | 12 | 49 | 163 | 0.85 (insufferable) to 0.97 | 92% |
+| [Environmental science](https://sthsci.github.io/cooked-whatif/students/environment/) (`environment/`) | 345 | 16 | 12 | 68 | 165 | 0.87 (insufferable) to 0.97 | 96% |
 | [Biology](https://sthsci.github.io/cooked-whatif/students/biology/) (`biology/`) | 345 | 16 | 12 | 83 | 88 | 0.86 (teamwork) to 0.98 | 88% |
 | [Biochemistry](https://sthsci.github.io/cooked-whatif/students/biochemistry/) (`biochemistry/`) | 345 | 16 | 12 | 62 | 129 | 0.88 (teamwork) to 0.96 | 86% |
+| [Neuroscience](https://sthsci.github.io/cooked-whatif/students/neuroscience/) (`neuroscience/`) | 345 | 16 | 11 | 82 | 163 | 0.88 (teamwork) to 0.97 | 94% |
+| [Pharmacology & pharmacy](https://sthsci.github.io/cooked-whatif/students/pharmacology/) (`pharmacology/`) | 345 | 16 | 11 | 59 | 202 | 0.88 (teamwork) to 0.96 | 94% |
+| [Agricultural & food science](https://sthsci.github.io/cooked-whatif/students/agriculture/) (`agriculture/`) | 345 | 16 | 12 | 34 | 248 | 0.84 (insufferable) to 0.98 | 93% |
 <!-- /subjects -->
 
 ## Which universities
@@ -109,7 +115,7 @@ python3 scripts/register_subjects.py                   # the menu, search, cards
 
 ## Research fields
 
-Seventeen fields, each with its own list of places, twelve aspects of its own and a small model of something it is known for. The people rated are the **researchers of a place as a group**: universities, hospitals and research institutes. **These are a language model's opinions too, and say nothing about any person.**
+Twenty-three fields, each with its own list of places, twelve aspects of its own and a small model of something it is known for. The people rated are the **researchers of a place as a group**: universities, hospitals and research institutes. **These are a language model's opinions too, and say nothing about any person.**
 
 <!-- fields -->
 | | Places (countries) | Papers 2016–2025 | Highly cited | Counted in | The model |
@@ -131,9 +137,17 @@ Seventeen fields, each with its own list of places, twelve aspects of its own an
 | [Cancer cell plasticity](https://sthsci.github.io/cooked-whatif/students/cancer-plasticity/) | 96 (19) | 73,418 | 13,194 | any journal, by keyword | Drug-tolerant persisters: the cells that sit it out |
 | [Machine learning for science](https://sthsci.github.io/cooked-whatif/students/scientific-ml/) | 100 (19) | 53,358 | 12,578 | eleven sciences, by keyword | A physics-informed network: teach it the law of a swing |
 | [AI & machine learning](https://sthsci.github.io/cooked-whatif/students/ai-research/) | 99 (19) | 142,918 | 15,989 | sixteen topics | Double descent: the bigger model that was supposed to be worse |
+| [Protein folding & design](https://sthsci.github.io/cooked-whatif/students/protein-design/) | 100 (22) | 38,639 | 4,166 | any journal, by keyword | The HP model: design a chain that folds |
+| [Ageing](https://sthsci.github.io/cooked-whatif/students/ageing/) | 100 (19) | 47,670 | 8,186 | any journal, by keyword | Gompertz's law: cure a disease, or age more slowly? |
+| [Quantum computing](https://sthsci.github.io/cooked-whatif/students/quantum-computing/) | 99 (21) | 54,349 | 9,639 | two topics | The surface code: when a bigger code is a safer one |
+| [Fusion energy](https://sthsci.github.io/cooked-whatif/students/fusion/) | 99 (25) | 48,673 | 1,746 | three topics | Lighting a plasma: how hot, how dense, how long |
+| [Robotics](https://sthsci.github.io/cooked-whatif/students/robotics/) | 100 (20) | 83,728 | 8,736 | seven topics | Balancing a pole on a cart, seen too late |
+| [Climate modelling](https://sthsci.github.io/cooked-whatif/students/climate-modelling/) | 93 (19) | 114,534 | 11,175 | five topics | Snowball Earth: dim the sun a little, and try to get back |
 <!-- /fields -->
 
 **Places.** Ranked by highly cited papers in the field (OpenAlex), at most 34 from the United States and eight from any other country, until there were 90. Then a few were added by hand; `places.csv` says why. A hospital or an institute is rated together with its university unless it is well known by its own name; the counts follow OpenAlex, which files many hospitals on their own. Funders, umbrella bodies, networks and companies are left out. `data/fields_considered.csv` lists every institution we saw above the cut and what was decided about it. Where places tied at the cut, the order of their OpenAlex ids decided, which is arbitrary: eight places with as many papers as the last one taken were left out that way. For T cells the cut (97) is below the 200th institution on OpenAlex's list (105); places with 97 to 104 papers were visible only in the 25 countries we asked for separately, which do not include the UK, France, the Netherlands or Australia. In theoretical physics six of the fifteen journals, on particles, gravity and cosmology, publish about three quarters of the papers; Physical Review Letters and the large condensed-matter journals are not among them, so places strong in quantum matter or quantum information can be missing.
+
+The six fields added on 29 December 2026 (proteins, ageing, quantum computing, fusion, robotics and climate modelling) follow the later rule, at most 20 places per country, with up to ten added by hand. Companies count in quantum computing, as in AI research, because some of the machines exist nowhere else; General Atomics and Commonwealth Fusion Systems are in fusion because one runs a national tokamak and the other is building one; Google & DeepMind is in proteins and in climate modelling, for AlphaFold and for weather forecasts. National laboratories and weather services are rated as places of their own, but ministries and funders are not. NASA's centres, the NOAA laboratories and the climate laboratories of Paris (as IPSL) are taken one by one or together as they usually sign.
 
 **Ratings.** Four separate runs of Claude Opus 5.6 per field, as for the subjects: own shuffled order, told to use no tools except to write the answers. Briefs and runs are in `<field>/data/`. Asked too, for comparison with the subjects: how hard the people are to sit next to at a conference dinner. The average is about 50 in every field, so the pages give only that (`data/dinner.json`). Scores per place are not published, because some of these groups are only a handful of people.
 
@@ -159,6 +173,12 @@ Seventeen fields, each with its own list of places, twelve aspects of its own an
 | Cancer cell plasticity | 0.91, 0.86 | 76% | 0.98 | -0.03 | 0.25 | 0.37 | 66% |
 | Machine learning for science | 0.91, 0.83 | 70% | 0.98 | 0.43 | 0.52 | 0.44 | 69% |
 | AI & machine learning | 0.90, 0.82 | 70% | 0.98 | 0.14 | 0.24 | 0.49 | 71% |
+| Protein folding & design | 0.89, 0.83 | 77% | 0.96 | 0.69 | 0.58 | 0.46 | 67% |
+| Ageing | 0.89, 0.80 | 76% | 0.98 | 0.34 | 0.48 | 0.44 | 75% |
+| Quantum computing | 0.95, 0.91 | 81% | 0.97 | 0.58 | 0.68 | 0.53 | 76% |
+| Fusion energy | 0.95, 0.91 | 81% | 0.94 | 0.57 | 0.73 | 0.55 | 80% |
+| Robotics | 0.90, 0.86 | 73% | 0.96 | 0.31 | 0.52 | 0.51 | 68% |
+| Climate modelling | 0.93, 0.85 | 79% | 0.96 | 0.57 | 0.63 | 0.52 | 66% |
 <!-- /checks -->
 
 Speciality is what a place is known for, given how good it is thought to be: its twelve aspects minus their mean. About three in ten places change group when the data are resampled, so read the groups as a sketch.

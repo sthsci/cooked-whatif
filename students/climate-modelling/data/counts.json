@@ -1,0 +1,78 @@
+{
+ "rule": {
+  "country": 20,
+  "top": 90,
+  "cut": 99
+ },
+ "highly_cited": {
+  "n": 11175,
+  "smallest": 90
+ },
+ "papers": {
+  "n": 114534,
+  "smallest": 321
+ },
+ "topics": {
+  "atmosphere": {
+   "n": 1898,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "ocean": {
+   "n": 5088,
+   "smallest": 37,
+   "source": "openalex"
+  },
+  "clouds": {
+   "n": 2139,
+   "smallest": 17,
+   "source": "openalex"
+  },
+  "ice": {
+   "n": 1639,
+   "smallest": 16,
+   "source": "openalex"
+  },
+  "carbon": {
+   "n": 178,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "past": {
+   "n": 220,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "extremes": {
+   "n": 5239,
+   "smallest": 36,
+   "source": "openalex"
+  },
+  "regional": {
+   "n": 1933,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "seasons": {
+   "n": 2883,
+   "smallest": 16,
+   "source": "openalex"
+  },
+  "supercomputers": {
+   "n": 682,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "learning": {
+   "n": 615,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "policy": {
+   "n": 1471,
+   "smallest": 12,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-29"
+}

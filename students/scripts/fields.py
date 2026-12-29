@@ -300,18 +300,121 @@ FIELDS = {
             ("systems", "Chips & scale", "training at scale, compilers, efficient models, hardware"),
             ("open", "Open or closed", "how much of it anyone can use: 0 = a press release, 100 = weights, data and code"),
         ]),
+    "protein-design": dict(
+        name="Protein folding & design", who="protein scientists", about="how proteins fold, what they look like and how to make new ones",
+        cracked="sketches a fold on a napkin, has the gene by Friday and the structure by the Friday after",
+        aspects=[
+            ("prediction", "Predicting shapes", "from sequence to structure by computer: AlphaFold and its relatives, evolution as a clue"),
+            ("design", "New to nature", "proteins designed from nothing: folds, binders, cages, enzymes"),
+            ("evolution", "Directed evolution", "mutate, select, repeat: better enzymes, antibodies and glowing proteins"),
+            ("folding", "The act of folding", "pathways, energy landscapes, stability, single molecules pulled apart"),
+            ("dynamics", "Every atom moving", "molecular dynamics: force fields, sampling, long simulations"),
+            ("cryoem", "Cryo-electron microscopy", "molecules frozen in ice, and tomography inside cells"),
+            ("crystals", "Crystals & X-rays", "crystallography, synchrotrons and X-ray lasers"),
+            ("floppy", "Proteins without a shape", "disordered proteins, droplets inside cells, and NMR to watch them"),
+            ("membrane", "In the membrane", "channels, transporters and receptors"),
+            ("misfolding", "Folding gone wrong", "amyloid, prions, chaperones, Alzheimer's and Parkinson's"),
+            ("medicines", "Into medicine", "designed drugs, antibodies and vaccines, and the companies that sell them"),
+            ("bench", "Bench or graphics card", "where the work happens: 0 = all on graphics cards, 100 = all at the bench"),
+        ]),
+    "ageing": dict(
+        name="Ageing", who="ageing researchers", about="the biology of ageing",
+        cracked="has kept the same mice alive for four years and can say which drug did it",
+        aspects=[
+            ("genes", "Worms, flies & yeast", "long-lived mutants, insulin signals and the genetics of short-lived animals"),
+            ("mice", "Old mice", "lifespan studies in mice and rats, and drugs tested in them"),
+            ("senescence", "Cells that will not leave", "senescent cells, the signals they send, and drugs that clear them"),
+            ("telomeres", "Telomeres", "the ends of chromosomes, telomerase and DNA damage"),
+            ("diet", "Eating less", "caloric restriction, fasting, mTOR, rapamycin and metformin"),
+            ("energy", "Mitochondria & NAD", "how cells make energy and clean up: mitochondria, sirtuins, autophagy"),
+            ("clocks", "Clocks of age", "epigenetic clocks and other measures of how old a body really is"),
+            ("rejuvenation", "Turning back", "reprogramming, stem cells, young blood"),
+            ("brain", "The ageing brain", "memory, sleep and neurodegeneration in old age"),
+            ("immunity", "Old defences", "immune cells in old age, and the slow fire of inflammation"),
+            ("people", "People who grow old", "centenarians, twins, cohorts and frailty"),
+            ("promises", "Bold promises", "how much is promised: 0 = a mouse is a mouse, 100 = nobody will have to die"),
+        ]),
+    "quantum-computing": dict(
+        name="Quantum computing", who="quantum computing researchers", about="quantum computers: building them, keeping them right and finding work for them",
+        cracked="tunes forty qubits before lunch and knows which one is sulking",
+        aspects=[
+            ("superconducting", "Superconducting circuits", "transmons, resonators and refrigerators colder than space"),
+            ("ions", "Trapped ions", "single charged atoms held by electric fields and spoken to with lasers"),
+            ("atoms", "Neutral atoms", "atoms in tweezers of light, Rydberg states, simulators of matter"),
+            ("photons", "Light", "photons as qubits: sources, detectors, chips, boson sampling"),
+            ("spins", "Spins in solids", "silicon, quantum dots, donors and flaws in diamond"),
+            ("topology", "Knots & Majoranas", "qubits that would be protected by topology"),
+            ("correction", "Error correction", "codes, decoders, thresholds and fault tolerance"),
+            ("algorithms", "Algorithms & proofs", "what a quantum computer can do faster, and the proof that it can"),
+            ("simulation", "Chemistry & materials", "simulating molecules and materials, variational methods, today's noisy machines"),
+            ("networks", "Networks & secret keys", "quantum key distribution, repeaters, satellites, a quantum internet"),
+            ("industry", "Close to companies", "start-ups, patents and people who move between the two"),
+            ("calm", "Hype or error bars", "how they talk about it: 0 = it will change everything next year, 100 = reads out the error bars"),
+        ]),
+    "fusion": dict(
+        name="Fusion energy", who="fusion researchers", about="fusion energy and the hot plasma it needs",
+        cracked="holds a plasma for one second longer and knows which tile paid for it",
+        aspects=[
+            ("tokamaks", "Tokamaks", "running doughnut-shaped machines and getting more out of each pulse"),
+            ("stellarators", "Stellarators", "twisted machines that need no current in the plasma"),
+            ("lasers", "Laser fusion", "small capsules crushed by large lasers"),
+            ("turbulence", "Turbulence", "why heat leaks out, and the barriers that hold it"),
+            ("stability", "When it slips away", "instabilities, disruptions and runaway electrons"),
+            ("heating", "Heating & driving", "beams, radio waves and microwaves, fast particles"),
+            ("wall", "The wall", "the divertor, tungsten and lithium: what touches the plasma"),
+            ("materials", "Steel under neutrons", "radiation damage, breeding tritium, blankets"),
+            ("magnets", "Magnets", "superconductors, old and new, and the forces on them"),
+            ("measuring", "Seeing inside", "measuring something at a hundred million degrees"),
+            ("computing", "Simulation & control", "the largest computers, and machine learning at the controls"),
+            ("plant", "A power station", "from one good pulse to electricity: reactor design, private companies, costs"),
+        ]),
+    "robotics": dict(
+        name="Robotics", who="roboticists", about="robotics",
+        cracked="fixes the firmware of a robot while running along beside it",
+        aspects=[
+            ("hands", "Hands", "grasping, touch, and doing up a button"),
+            ("legs", "Legs", "walking, running, climbing and not falling over"),
+            ("flying", "Drones & swarms", "flying robots, and many robots acting as one"),
+            ("maps", "Where am I?", "mapping and localisation from cameras and lasers"),
+            ("learning", "Learning", "learning by trial, by watching people, and from very large models"),
+            ("planning", "Planning & control", "finding a path and following it, with proofs"),
+            ("soft", "Soft bodies", "robots of rubber, air and muscle-like materials, many copied from animals"),
+            ("medical", "Surgery", "robots in operating theatres, catheters and capsules"),
+            ("wearable", "Robots you wear", "exoskeletons, prostheses and rehabilitation"),
+            ("people", "Living with people", "robots that work, talk and share a room with us, and safety"),
+            ("outdoors", "Out in the mud", "farms, mines, the sea floor, disasters and other planets"),
+            ("demo", "One good take", "how they show results: 0 = one perfect video, 100 = a thousand trials, failures included"),
+        ]),
+    "climate-modelling": dict(
+        name="Climate modelling", who="climate modellers", about="modelling the climate",
+        cracked="finds the missing watt per square metre, and the line of Fortran that ate it",
+        aspects=[
+            ("atmosphere", "Air & storms", "the circulation of the atmosphere, jets, cyclones, thunderstorms"),
+            ("ocean", "The ocean", "currents, heat uptake, El Niño and the Atlantic overturning"),
+            ("clouds", "Clouds & dust", "clouds, aerosols, and how strongly the Earth answers to carbon dioxide"),
+            ("ice", "Ice & sea level", "sea ice, ice sheets, glaciers and how far the water will rise"),
+            ("carbon", "Carbon & living things", "forests, soils, plankton and the carbon cycle"),
+            ("past", "Past climates", "ice ages and hothouses as a test for the models"),
+            ("extremes", "Extremes & blame", "heatwaves, floods and droughts, and how much of each is our doing"),
+            ("regional", "Close to home", "monsoons, mountains and cities: climate at the scale of a region"),
+            ("seasons", "The season ahead", "weather forecasts, seasonal and ten-year predictions, data assimilation"),
+            ("supercomputers", "Kilometres & computers", "ever finer grids on ever larger machines"),
+            ("learning", "Machine learning", "emulators, and networks that forecast the weather"),
+            ("policy", "Into policy", "the IPCC, national plans, and what would happen if we dimmed the sun"),
+        ]),
 }
 
 
 # short names, where the full one would read oddly on a button
 # how the menu and the overview group them; then a short name and a very short one for the table's headings
 GROUPS = [
-    ("Life sciences", ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine"]),
-    ("Physics & materials", ["theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries"]),
-    ("Maths & computing", ["mathematical-biology", "scientific-ml", "ai-research"])]
+    ("Life sciences", ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine", "protein-design", "ageing"]),
+    ("Physics & materials", ["theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries", "quantum-computing", "fusion"]),
+    ("Maths & computing", ["mathematical-biology", "scientific-ml", "ai-research", "robotics", "climate-modelling"])]
 SHORT = {"mathematical-biology": ("Maths biology", "Maths"), "theoretical-physics": ("Theory", "Theory"), "cell-immunology": ("Cell immunology", "Imm."), "t-cells": ("T cells", "T"), "b-cells": ("B cells", "B"), "nk-cells": ("NK cells", "NK"),
          "particle-physics": ("Particles", "Part."), "polymers": ("Polymers", "Poly."), "optoelectronics": ("Light & devices", "Light"), "nanocatalysis": ("Nanocatalysis", "Cat."), "batteries": ("Batteries", "Batt."), "nanomedicine": ("Nanomedicine", "Med."),
-         "cell-cycle": ("Cell cycle", "Cycle"), "developmental-biology": ("Development", "Dev."), "cancer-plasticity": ("Cancer plasticity", "Cancer"), "scientific-ml": ("ML for science", "SciML"), "ai-research": ("AI research", "AI")}
+         "cell-cycle": ("Cell cycle", "Cycle"), "developmental-biology": ("Development", "Dev."), "cancer-plasticity": ("Cancer plasticity", "Cancer"), "scientific-ml": ("ML for science", "SciML"), "ai-research": ("AI research", "AI"),
+         "protein-design": ("Proteins", "Prot."), "ageing": ("Ageing", "Age"), "quantum-computing": ("Quantum", "Quant."), "fusion": ("Fusion", "Fus."), "robotics": ("Robotics", "Rob."), "climate-modelling": ("Climate", "Clim.")}
 assert sorted(k for _, g in GROUPS for k in g) == sorted(FIELDS) == sorted(SHORT)
 NAMES = {**{k: d["name"] for k, d in FIELDS.items()}, "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "cs": "Computer science students", "eee": "Electrical engineering students"}
 

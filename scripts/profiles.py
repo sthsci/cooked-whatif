@@ -23,8 +23,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from regions import region_of  # noqa: E402
-SUBJECTS = ["cs", "statistics", "applied-maths", "pure-maths", "eee", "mechanical", "aerospace", "civil", "chemical-eng", "biomedical-eng", "industrial", "energy", "materials", "physics", "chemistry", "biology", "biochemistry"]
-FIELDS = ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries", "mathematical-biology", "scientific-ml", "ai-research"]
+SUBJECTS = ["cs", "statistics", "applied-maths", "pure-maths", "eee", "mechanical", "aerospace", "civil", "chemical-eng", "biomedical-eng", "industrial", "energy", "materials", "physics", "astronomy", "chemistry", "earth", "environment", "biology", "biochemistry", "neuroscience", "pharmacology", "agriculture"]
+FIELDS = ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine", "protein-design", "ageing", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries", "quantum-computing", "fusion", "mathematical-biology", "scientific-ml", "ai-research", "robotics", "climate-modelling"]
 MEASURES = [  # key, name, unit in the table, decimals, what it is
     ("research", "Research volume", "papers", 0, "Papers from 2021–2024, as the Leiden Ranking counts them"),
     ("impact", "Highly cited papers", "%", 1, "Share of its papers among the 10% most cited in the world in their field and year"),

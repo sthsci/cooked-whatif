@@ -1,0 +1,73 @@
+{
+ "rule": {
+  "country": 20,
+  "top": 90,
+  "cut": 32
+ },
+ "highly_cited": {
+  "n": 8736,
+  "smallest": 15
+ },
+ "papers": {
+  "n": 83728,
+  "smallest": 62
+ },
+ "topics": {
+  "hands": {
+   "n": 1300,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "legs": {
+   "n": 1078,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "flying": {
+   "n": 663,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "maps": {
+   "n": 1019,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "learning": {
+   "n": 728,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "planning": {
+   "n": 2776,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "soft": {
+   "n": 1733,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "medical": {
+   "n": 640,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "wearable": {
+   "n": 796,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "people": {
+   "n": 1736,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "outdoors": {
+   "n": 349,
+   "smallest": 1,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-29"
+}

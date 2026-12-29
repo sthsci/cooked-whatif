@@ -1,0 +1,78 @@
+{
+ "rule": {
+  "country": 20,
+  "top": 90,
+  "cut": 28
+ },
+ "highly_cited": {
+  "n": 1746,
+  "smallest": 17
+ },
+ "papers": {
+  "n": 48673,
+  "smallest": 137
+ },
+ "topics": {
+  "tokamaks": {
+   "n": 2968,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "stellarators": {
+   "n": 834,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "lasers": {
+   "n": 1949,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "turbulence": {
+   "n": 1704,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "stability": {
+   "n": 1991,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "heating": {
+   "n": 2302,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "wall": {
+   "n": 3692,
+   "smallest": 15,
+   "source": "openalex"
+  },
+  "materials": {
+   "n": 2327,
+   "smallest": 11,
+   "source": "openalex"
+  },
+  "magnets": {
+   "n": 151,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "measuring": {
+   "n": 1370,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "computing": {
+   "n": 860,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "plant": {
+   "n": 904,
+   "smallest": 4,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-29"
+}

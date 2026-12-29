@@ -1,0 +1,73 @@
+{
+ "rule": {
+  "country": 20,
+  "top": 90,
+  "cut": 22
+ },
+ "highly_cited": {
+  "n": 4166,
+  "smallest": 15
+ },
+ "papers": {
+  "n": 38639,
+  "smallest": 52
+ },
+ "topics": {
+  "prediction": {
+   "n": 1205,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "design": {
+   "n": 685,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "evolution": {
+   "n": 2416,
+   "smallest": 9,
+   "source": "openalex"
+  },
+  "folding": {
+   "n": 2714,
+   "smallest": 11,
+   "source": "openalex"
+  },
+  "dynamics": {
+   "n": 523,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "cryoem": {
+   "n": 1081,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "crystals": {
+   "n": 354,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "floppy": {
+   "n": 2090,
+   "smallest": 11,
+   "source": "openalex"
+  },
+  "membrane": {
+   "n": 224,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "misfolding": {
+   "n": 3156,
+   "smallest": 15,
+   "source": "openalex"
+  },
+  "medicines": {
+   "n": 355,
+   "smallest": 2,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-29"
+}

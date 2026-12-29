@@ -154,5 +154,41 @@
   "low": 47.2,
   "high": 50.5,
   "n": 345
+ },
+ "protein-design": {
+  "mean": 50.5,
+  "low": 50.0,
+  "high": 51.7,
+  "n": 100
+ },
+ "ageing": {
+  "mean": 50.5,
+  "low": 49.0,
+  "high": 51.6,
+  "n": 100
+ },
+ "quantum-computing": {
+  "mean": 51.7,
+  "low": 50.3,
+  "high": 52.7,
+  "n": 99
+ },
+ "fusion": {
+  "mean": 48.5,
+  "low": 46.6,
+  "high": 49.3,
+  "n": 99
+ },
+ "robotics": {
+  "mean": 49.6,
+  "low": 48.4,
+  "high": 51.0,
+  "n": 100
+ },
+ "climate-modelling": {
+  "mean": 49.1,
+  "low": 47.5,
+  "high": 51.7,
+  "n": 93
  }
 }

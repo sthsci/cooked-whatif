@@ -85,6 +85,8 @@ def subject(key):
     fame = np.log(pd.read_csv(SRC / "wikidata_fame.csv").set_index("id").loc[u.index].language_editions)
     raw, e, extra = C["record_fn"](o, al, D / "sources"); E = [k for k, *_ in C["record"]]; assert list(e) == E == list(raw) and not e.isna().any().any()
     raw = raw.fillna(0)
+    for k, _, kind in C["record"]:      # OpenAlex can answer two questions about a tiny department a paper apart: 5 of 4 papers, or 1 of 0
+        if kind == "share": raw[k] = raw[k].replace(np.inf, 0).clip(upper=1)
     co = pd.read_csv(SRC / "company_people.csv", dtype=str).set_index("id").loc[u.index].replace("<3", "-1").astype(int); ct = pd.read_csv(SRC / "company_totals.csv", keep_default_na=False).set_index("key")
     comp = [(k, r.label, r.group) for k, r in ct.iterrows() if r.group in C["companies"]]; comp.sort(key=lambda c: C["companies"].index(c[2])); tot = ["subject_" + key] + ["group_" + g for g in C["companies"]]
 

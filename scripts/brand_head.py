@@ -47,17 +47,23 @@ ALT |= {"cell-immunology": "A drop of blood in which large cells, neutrophils, h
         "developmental-biology": "A falling curve of one chemical over a row of cells, which take three colours from it",
         "cancer-plasticity": "A magnifier over a small tumour: large cells that are awake among small dark ones that sleep, above the count of cells over 100 days",
         "nanomedicine": "Dots leaving the blood for the liver and spleen, with a few of them reaching a tumour",
+        "protein-design": "A chain of light and dark beads on a grid, folded into a compact shape",
+        "ageing": "300 lives as dots, piled up by age at death and coloured by cause, around an average of 82.7 years",
         "theoretical-physics": "A square of 236,196 tiny magnets, dark or light, with patches of every size",
         "particle-physics": "A falling count of photon pairs with a small bump at one mass",
         "polymers": "Many small star-shaped molecules in a box, joined into one large network",
         "optoelectronics": "Two glowing flasks, the colour wanted beside the colour made, and the dots of one up close",
         "nanocatalysis": "A metal surface almost covered by carbon monoxide, with a few atoms of oxygen",
         "batteries": "Branches of metal growing from the bottom of a cell towards the top",
+        "quantum-computing": "A grid of qubits with one flipped, and an alarm on either side of it",
+        "fusion": "A hot plasma in a doughnut-shaped machine, cut through, above bars of the heat that goes in and out",
         "mathematical-biology": "Spots that grew from two chemicals reacting and spreading in a dish",
         "scientific-ml": "A swing's angle over time: a few points, the true curve and a network's forecast",
-        "ai-research": "A wild curve that hits every one of twenty points and misses almost everything between them"}
+        "ai-research": "A wild curve that hits every one of twenty points and misses almost everything between them",
+        "robotics": "A long pole standing on a small cart, with an arrow to either side",
+        "climate-modelling": "A globe with an ice cap, sunlight coming in, some of it sent back, and heat going out"}
 ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("cs", "eee")}
-ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("biology", "aerospace", "applied-maths", "biochemistry", "biomedical-eng", "chemical-eng", "chemistry", "civil", "energy", "industrial", "materials", "mechanical", "physics", "pure-maths", "statistics")}
+ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("biology", "aerospace", "agriculture", "applied-maths", "astronomy", "biochemistry", "biomedical-eng", "chemical-eng", "chemistry", "civil", "earth", "energy", "environment", "industrial", "materials", "mechanical", "neuroscience", "pharmacology", "physics", "pure-maths", "statistics")}
 ALT |= {k: "A chart of programmes: AI exposure against typical pay" for k in ("imperial", "imperial-explore", "oxford", "cambridge", "london")}
 
 

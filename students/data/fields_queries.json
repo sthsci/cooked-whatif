@@ -3027,5 +3027,719 @@
    }
   },
   "topics_within": "field"
+ },
+ "protein-design": {
+  "papers": {
+   "keywords": [
+    "protein-folding",
+    "protein-design",
+    "protein-engineering",
+    "protein-structure-prediction",
+    "directed-evolution",
+    "cryo-electron-microscopy",
+    "structural-biology",
+    "protein-structure",
+    "intrinsically-disordered-proteins",
+    "protein-aggregation",
+    "alphafold",
+    "protein-misfolding"
+   ],
+   "field_ids": [
+    "13",
+    "16",
+    "24",
+    "30"
+   ]
+  },
+  "topics": {
+   "prediction": {
+    "any": [
+     "protein-structure-prediction",
+     "alphafold",
+     "homology-modeling",
+     "protein-language-models",
+     "structural-bioinformatics"
+    ]
+   },
+   "design": {
+    "any": [
+     "protein-design",
+     "de-novo-protein-design",
+     "computational-protein-design",
+     "enzyme-design",
+     "rational-design"
+    ]
+   },
+   "evolution": {
+    "any": [
+     "directed-evolution",
+     "protein-engineering",
+     "phage-display",
+     "enzyme-engineering",
+     "high-throughput-screening"
+    ]
+   },
+   "folding": {
+    "any": [
+     "protein-folding",
+     "protein-stability",
+     "folding-kinetics",
+     "energy-landscape",
+     "single-molecule-force-spectroscopy",
+     "optical-tweezers"
+    ]
+   },
+   "dynamics": {
+    "any": [
+     "molecular-dynamics",
+     "molecular-dynamics-simulation",
+     "conformational-dynamics",
+     "enhanced-sampling"
+    ]
+   },
+   "cryoem": {
+    "any": [
+     "cryo-electron-microscopy",
+     "cryo-electron-tomography",
+     "single-particle-analysis"
+    ]
+   },
+   "crystals": {
+    "any": [
+     "x-ray-crystallography",
+     "protein-crystallization",
+     "crystal-structure",
+     "x-ray-free-electron-laser",
+     "small-angle-x-ray-scattering"
+    ]
+   },
+   "floppy": {
+    "any": [
+     "intrinsically-disordered-proteins",
+     "phase-separation",
+     "liquid-liquid-phase-separation",
+     "nmr-spectroscopy"
+    ]
+   },
+   "membrane": {
+    "any": [
+     "membrane-proteins",
+     "ion-channels",
+     "membrane-transport",
+     "g-protein-coupled-receptors",
+     "lipid-bilayers"
+    ]
+   },
+   "misfolding": {
+    "any": [
+     "protein-aggregation",
+     "protein-misfolding",
+     "amyloid",
+     "amyloid-fibrils",
+     "prions",
+     "molecular-chaperones"
+    ]
+   },
+   "medicines": {
+    "any": [
+     "monoclonal-antibodies",
+     "drug-discovery",
+     "drug-design",
+     "vaccine-design",
+     "antibody-engineering",
+     "therapeutic-antibodies"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "ageing": {
+  "papers": {
+   "keywords": [
+    "longevity",
+    "lifespan",
+    "cellular-senescence",
+    "senescence",
+    "telomeres",
+    "telomere-length",
+    "telomerase",
+    "caloric-restriction",
+    "healthspan",
+    "immunosenescence",
+    "inflammaging",
+    "senolytics",
+    "rejuvenation"
+   ],
+   "field_ids": [
+    "13",
+    "24",
+    "27",
+    "28"
+   ]
+  },
+  "topics": {
+   "genes": {
+    "any": [
+     "caenorhabditis-elegans",
+     "drosophila-melanogaster",
+     "drosophila",
+     "saccharomyces-cerevisiae",
+     "insulin-signaling"
+    ]
+   },
+   "mice": {
+    "any": [
+     "mouse-model",
+     "aged-mice",
+     "murine",
+     "lifespan-extension"
+    ]
+   },
+   "senescence": {
+    "any": [
+     "cellular-senescence",
+     "senolytics",
+     "senescence-associated-secretory-phenotype",
+     "replicative-senescence",
+     "senescent-cells"
+    ]
+   },
+   "telomeres": {
+    "any": [
+     "telomeres",
+     "telomere-length",
+     "telomerase",
+     "telomere-shortening",
+     "dna-damage"
+    ]
+   },
+   "diet": {
+    "any": [
+     "caloric-restriction",
+     "intermittent-fasting",
+     "rapamycin",
+     "metformin",
+     "mtor-signaling",
+     "dietary-restriction"
+    ]
+   },
+   "energy": {
+    "any": [
+     "mitochondrial-dysfunction",
+     "mitochondrial-function",
+     "autophagy",
+     "sirtuins",
+     "sirt1",
+     "nicotinamide-adenine-dinucleotide"
+    ]
+   },
+   "clocks": {
+    "any": [
+     "epigenetic-clocks",
+     "dna-methylation",
+     "biological-age",
+     "epigenetics"
+    ]
+   },
+   "rejuvenation": {
+    "any": [
+     "rejuvenation",
+     "stem-cells",
+     "mesenchymal-stem-cells",
+     "reprogramming",
+     "adult-stem-cells",
+     "parabiosis"
+    ]
+   },
+   "brain": {
+    "any": [
+     "alzheimer-s-disease",
+     "neurodegeneration",
+     "cognitive-decline",
+     "neuroinflammation",
+     "brain-aging"
+    ]
+   },
+   "immunity": {
+    "any": [
+     "immunosenescence",
+     "inflammaging",
+     "chronic-inflammation",
+     "innate-immunity"
+    ]
+   },
+   "people": {
+    "any": [
+     "centenarians",
+     "frailty",
+     "mortality",
+     "successful-aging",
+     "sarcopenia"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "quantum-computing": {
+  "papers": {
+   "topic_ids": [
+    "T10682",
+    "T10020"
+   ]
+  },
+  "topics": {
+   "superconducting": {
+    "any": [
+     "josephson-junctions",
+     "superconducting-qubits",
+     "circuit-quantum-electrodynamics"
+    ]
+   },
+   "ions": {
+    "any": [
+     "trapped-ions",
+     "ion-trap",
+     "trapped-ion-quantum-computing"
+    ]
+   },
+   "atoms": {
+    "any": [
+     "rydberg-atoms",
+     "neutral-atoms",
+     "optical-lattices",
+     "quantum-simulation",
+     "cold-atoms"
+    ]
+   },
+   "photons": {
+    "any": [
+     "integrated-photonics",
+     "single-photon-sources",
+     "single-photons",
+     "spontaneous-parametric-down-conversion",
+     "boson-sampling",
+     "linear-optical-quantum-computing"
+    ]
+   },
+   "spins": {
+    "any": [
+     "quantum-dots",
+     "spin-qubits",
+     "nitrogen-vacancy-centers",
+     "silicon-quantum-dots",
+     "electron-spin"
+    ]
+   },
+   "topology": {
+    "any": [
+     "majorana-fermions",
+     "majorana-zero-modes",
+     "anyons",
+     "topological-order"
+    ]
+   },
+   "correction": {
+    "any": [
+     "quantum-error-correction",
+     "fault-tolerant-quantum-computation",
+     "error-correction",
+     "surface-code"
+    ]
+   },
+   "algorithms": {
+    "any": [
+     "quantum-algorithms",
+     "computational-complexity",
+     "integer-factorization",
+     "quantum-machine-learning",
+     "combinatorial-optimization",
+     "quantum-approximate-optimization-algorithm"
+    ]
+   },
+   "simulation": {
+    "any": [
+     "quantum-chemistry",
+     "variational-quantum-eigensolver",
+     "variational-quantum-algorithms",
+     "error-mitigation",
+     "electronic-structure"
+    ]
+   },
+   "networks": {
+    "any": [
+     "quantum-key-distribution",
+     "quantum-communication",
+     "quantum-networks",
+     "entanglement-distribution",
+     "long-distance-quantum-communication"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "fusion": {
+  "papers": {
+   "topic_ids": [
+    "T10346",
+    "T10592",
+    "T10384"
+   ]
+  },
+  "topics": {
+   "tokamaks": {
+    "any": [
+     "tokamak",
+     "magnetic-confinement-fusion",
+     "h-mode",
+     "plasma-confinement",
+     "pedestal"
+    ]
+   },
+   "stellarators": {
+    "any": [
+     "stellarator",
+     "heliotron"
+    ]
+   },
+   "lasers": {
+    "any": [
+     "inertial-confinement-fusion",
+     "laser-fusion",
+     "laser-produced-plasma",
+     "omega-laser-facility",
+     "high-energy-density-physics",
+     "hohlraum"
+    ]
+   },
+   "turbulence": {
+    "any": [
+     "gyrokinetic-simulation",
+     "plasma-turbulence",
+     "turbulence",
+     "zonal-flows",
+     "turbulent-transport"
+    ]
+   },
+   "stability": {
+    "any": [
+     "magnetohydrodynamics",
+     "runaway-electrons",
+     "disruption",
+     "edge-localized-modes",
+     "tearing-modes",
+     "plasma-disruption"
+    ]
+   },
+   "heating": {
+    "any": [
+     "electron-cyclotron-resonance-heating",
+     "plasma-heating",
+     "neutral-beam-injection",
+     "ion-cyclotron-range-of-frequencies-heating",
+     "electron-cyclotron-current-drive",
+     "lower-hybrid-current-drive"
+    ]
+   },
+   "wall": {
+    "any": [
+     "divertor",
+     "tungsten",
+     "plasma-facing-materials",
+     "plasma-wall-interaction",
+     "scrape-off-layer",
+     "lithium"
+    ]
+   },
+   "materials": {
+    "any": [
+     "irradiation",
+     "tritium",
+     "neutron-irradiation",
+     "tritium-breeding",
+     "radiation-damage"
+    ]
+   },
+   "magnets": {
+    "any": [
+     "superconducting-magnets",
+     "magnets",
+     "high-temperature-superconductors",
+     "toroidal-field-coils"
+    ]
+   },
+   "measuring": {
+    "any": [
+     "plasma-diagnostics",
+     "thomson-scattering",
+     "interferometry",
+     "spectroscopy",
+     "reflectometry"
+    ]
+   },
+   "computing": {
+    "any": [
+     "particle-in-cell-simulation",
+     "machine-learning",
+     "plasma-control",
+     "real-time-control",
+     "deep-learning"
+    ]
+   },
+   "plant": {
+    "any": [
+     "fusion-energy",
+     "fusion-reactor",
+     "demo",
+     "nuclear-engineering",
+     "reactor-design"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "robotics": {
+  "papers": {
+   "topic_ids": [
+    "T10653",
+    "T10879",
+    "T10586",
+    "T10868",
+    "T11023",
+    "T10191",
+    "T11615"
+   ]
+  },
+  "topics": {
+   "hands": {
+    "any": [
+     "robotic-grasping",
+     "grasping",
+     "tactile-sensing",
+     "object-grasping",
+     "robotic-hand",
+     "dexterous-manipulation"
+    ]
+   },
+   "legs": {
+    "any": [
+     "legged-robots",
+     "bipedal-locomotion",
+     "humanoid-robots",
+     "gait",
+     "robot-locomotion"
+    ]
+   },
+   "flying": {
+    "any": [
+     "unmanned-aerial-vehicles",
+     "quadrotor",
+     "multi-robot-systems",
+     "swarm-robotics"
+    ]
+   },
+   "maps": {
+    "any": [
+     "simultaneous-localization-and-mapping",
+     "visual-odometry",
+     "localization",
+     "lidar",
+     "mapping"
+    ]
+   },
+   "learning": {
+    "any": [
+     "reinforcement-learning",
+     "imitation-learning",
+     "deep-reinforcement-learning",
+     "robot-learning"
+    ]
+   },
+   "planning": {
+    "any": [
+     "motion-planning",
+     "path-planning",
+     "trajectory-optimization",
+     "model-predictive-control",
+     "rapidly-exploring-random-tree",
+     "obstacle-avoidance"
+    ]
+   },
+   "soft": {
+    "any": [
+     "soft-robotics",
+     "artificial-muscles",
+     "soft-actuators",
+     "pneumatic-actuators",
+     "biomimetics"
+    ]
+   },
+   "medical": {
+    "any": [
+     "surgical-robotics",
+     "robotic-surgery",
+     "minimally-invasive-surgery"
+    ]
+   },
+   "wearable": {
+    "any": [
+     "exoskeleton",
+     "rehabilitation-robotics",
+     "prostheses",
+     "wearable-robots",
+     "powered-exoskeleton"
+    ]
+   },
+   "people": {
+    "any": [
+     "human-robot-interaction",
+     "human-robot-collaboration",
+     "social-robots",
+     "robot-safety",
+     "teleoperation"
+    ]
+   },
+   "outdoors": {
+    "any": [
+     "autonomous-underwater-vehicles",
+     "agricultural-robotics",
+     "underwater-robotics",
+     "space-robotics",
+     "field-robotics",
+     "search-and-rescue"
+    ]
+   }
+  },
+  "topics_within": "field"
+ },
+ "climate-modelling": {
+  "papers": {
+   "topic_ids": [
+    "T10029",
+    "T10466",
+    "T10347",
+    "T12615",
+    "T11459"
+   ]
+  },
+  "topics": {
+   "atmosphere": {
+    "any": [
+     "atmospheric-circulation",
+     "jet-stream",
+     "tropical-cyclones",
+     "convection",
+     "storm-tracks"
+    ]
+   },
+   "ocean": {
+    "any": [
+     "sea-surface-temperature",
+     "ocean-circulation",
+     "el-nino-southern-oscillation",
+     "southern-ocean",
+     "thermohaline-circulation",
+     "ocean-heat-content"
+    ]
+   },
+   "clouds": {
+    "any": [
+     "aerosols",
+     "cloud-feedback",
+     "clouds",
+     "climate-sensitivity",
+     "ice-nucleating-particles",
+     "radiative-forcing",
+     "cloud-physics"
+    ]
+   },
+   "ice": {
+    "any": [
+     "sea-ice",
+     "arctic-sea-ice",
+     "sea-level-rise",
+     "ice-sheet",
+     "glaciers",
+     "permafrost"
+    ]
+   },
+   "carbon": {
+    "any": [
+     "carbon-cycle",
+     "vegetation",
+     "terrestrial-ecosystems",
+     "carbon-sink",
+     "land-use"
+    ]
+   },
+   "past": {
+    "any": [
+     "paleoclimatology",
+     "holocene",
+     "last-glacial-maximum",
+     "pliocene",
+     "paleoclimate"
+    ]
+   },
+   "extremes": {
+    "any": [
+     "extreme-weather-events",
+     "drought",
+     "heat-waves",
+     "climate-change-attribution",
+     "extreme-climate-events",
+     "extreme-heat",
+     "extreme-precipitation",
+     "floods"
+    ]
+   },
+   "regional": {
+    "any": [
+     "regional-climate-model",
+     "downscaling",
+     "monsoon",
+     "indian-summer-monsoon",
+     "east-asian-summer-monsoon",
+     "orography",
+     "urban-heat-island"
+    ]
+   },
+   "seasons": {
+    "any": [
+     "seasonal-forecasting",
+     "data-assimilation",
+     "numerical-weather-prediction",
+     "predictability",
+     "ensemble-forecasting"
+    ]
+   },
+   "supercomputers": {
+    "any": [
+     "high-performance-computing",
+     "large-eddy-simulation",
+     "cloud-resolving-model"
+    ]
+   },
+   "learning": {
+    "any": [
+     "machine-learning",
+     "deep-learning",
+     "neural-network",
+     "random-forest"
+    ]
+   },
+   "policy": {
+    "any": [
+     "geoengineering",
+     "climate-policy",
+     "solar-radiation-management",
+     "stratospheric-aerosol-injection",
+     "paris-agreement",
+     "carbon-dioxide-removal",
+     "climate-change-mitigation",
+     "climate-change-adaptation"
+    ]
+   }
+  },
+  "topics_within": "field"
  }
 }

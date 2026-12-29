@@ -1,0 +1,114 @@
+{
+ "model": "Gompertz's law: cure a disease, or age more slowly?",
+ "lede": "Everybody does it, nobody asked for it, and nobody agrees what it is. We asked Claude Opus 5.6 what it thinks of the people who study ageing at <b>{n}</b> places: who breeds the long-lived worms, who clears out worn-out cells, who follows twins for a lifetime, and who promises more than the mice do.",
+ "lab_h": "Give them ten more years",
+ "lab_sub": "From about the age of 35, the risk of dying doubles every seven or eight years, so steadily that insurers have relied on it for two centuries. Here are 300 people who live and die by that law. Spare them a disease, or let them age a little more slowly, and the same people live again with the same luck. Guess first how much the end of cancer would add.",
+ "lab_src": "The law is <a href=\"https://doi.org/10.1098/rstl.1825.0026\">Gompertz (1825)</a>. Risks and causes of death are for England and Wales in 2025, from the <a href=\"https://www.nomisweb.co.uk/datasets/mortsa\">Office for National Statistics on Nomis</a> (Open Government Licence). We fitted the line to the ages from 35 to 89: 2.57 in 100,000 at birth, 9.6% more every year. It gives an average life of 82.7 years where the full table gives 81.8, leaves out the dangers of birth and youth, and runs below the real risk past 85. As a check, the <a href=\"https://www.cdc.gov/nchs/data/lifetables/life89_1_4.pdf\">official tables for the United States around 1990 (Anderson, 1999)</a> say that the end of cancer would add 3.4 years to the average life, and 15 to the lives of those it would have killed; we get 3.5 and 15. Why so little was worked out by <a href=\"https://doi.org/10.2307/2060587\">Keyfitz (1977)</a>; a far more detailed simulation of older Americans also found more to win from slower ageing than from a quarter less cancer or heart disease (<a href=\"https://doi.org/10.1377/hlthaff.2013.0052\">Goldman and colleagues, 2013</a>). Simplified: whoever is spared one disease is as healthy as anyone else of that age, today's risks hold for a whole life, and all diseases slow down together. No treatment is known for certain to slow ageing in people.",
+ "checked": " According to PubMed, <a href=\"https://doi.org/10.1007/bf02185763\">Herskind 1996 was at Odense University</a>, <a href=\"https://doi.org/10.1038/36285\">Kuro-o 1997 at the National Institute of Neuroscience in Tokyo</a>, <a href=\"https://doi.org/10.1038/nature02517\">Trifunovic 2004 at the Karolinska</a> and <a href=\"https://doi.org/10.1016/j.cell.2024.08.021\">Yang 2024 at the Institute of Zoology in Beijing</a>; OpenAlex gives the addresses printed on <a href=\"https://openalex.org/works/W1901983160\">McCay 1935</a>, <a href=\"https://openalex.org/works/W2004314923\">Hayflick 1961</a>, <a href=\"https://openalex.org/works/W2122740168\">Greider 1985</a> and <a href=\"https://openalex.org/works/W1974047233\">Horvath 2013</a>; and the <a href=\"https://mathshistory.st-andrews.ac.uk/Biographies/Gompertz/\">MacTutor archive</a> has Gompertz as actuary of the Alliance from 1824.",
+ "found": [
+  [
+   1825,
+   "Gompertz",
+   "The risk of dying grows by the same factor every year of adult life: the line above.",
+   "Alliance insurance company, London",
+   null,
+   "10.1098/rstl.1825.0026"
+  ],
+  [
+   1935,
+   "McCay and colleagues",
+   "Rats kept on short rations stay small, and outlive rats that eat their fill.",
+   "Cornell",
+   null,
+   "10.1093/jn/10.1.63"
+  ],
+  [
+   1961,
+   "Hayflick and Moorhead",
+   "Healthy human cells in a dish divide a few dozen times, and then stop for good.",
+   "Wistar Institute, Philadelphia",
+   null,
+   "10.1016/0014-4827(61)90192-6"
+  ],
+  [
+   1985,
+   "Greider and Blackburn",
+   "An enzyme that adds to the ends of chromosomes, in a pond creature. Its name today: telomerase.",
+   "UC Berkeley",
+   null,
+   "10.1016/0092-8674(85)90170-9"
+  ],
+  [
+   1993,
+   "Kenyon and colleagues",
+   "Change one gene, daf-2, and a worm lives twice as long.",
+   "UC San Francisco",
+   "uc-san-francisco",
+   "10.1038/366461a0"
+  ],
+  [
+   1996,
+   "Herskind and colleagues",
+   "2,872 pairs of Danish twins: genes explain only about a quarter of who lives long.",
+   "Odense University, today's University of Southern Denmark",
+   "university-of-southern-denmark",
+   "10.1007/bf02185763"
+  ],
+  [
+   1997,
+   "Kuro-o and colleagues",
+   "Mice without a working klotho gene seem to age early: stiff arteries, thin bones, a short life.",
+   "National Institute of Neuroscience, Tokyo",
+   null,
+   "10.1038/36285"
+  ],
+  [
+   2004,
+   "Trifunovic and colleagues",
+   "Mice that copy the DNA of their mitochondria carelessly lose hair and bone, and die early.",
+   "Karolinska, Stockholm",
+   "karolinska-institute",
+   "10.1038/nature02517"
+  ],
+  [
+   2005,
+   "Conboy and colleagues",
+   "Joined to the blood of a young mouse, the muscles of an old one mend well again.",
+   "Stanford",
+   "stanford-university",
+   "10.1038/nature03260"
+  ],
+  [
+   2009,
+   "Harrison and colleagues",
+   "Rapamycin, begun late in life, makes mice live longer. Three laboratories saw it at once.",
+   "Jackson Laboratory, with Michigan and San Antonio",
+   "jackson-laboratory",
+   "10.1038/nature08221"
+  ],
+  [
+   2011,
+   "Baker and colleagues",
+   "In mice that age too fast, clearing out worn-out cells puts off some of the damage.",
+   "Mayo Clinic",
+   "mayo-clinic",
+   "10.1038/nature10600"
+  ],
+  [
+   2013,
+   "Horvath",
+   "Marks on DNA work as a clock: they tell the age of nearly any tissue of the body.",
+   "UCLA",
+   "ucla",
+   "10.1186/gb-2013-14-10-r115"
+  ],
+  [
+   2024,
+   "Yang and colleagues",
+   "After 40 months on metformin, the ageing clocks of male monkeys run behind.",
+   "Institute of Zoology, Chinese Academy of Sciences, Beijing",
+   "institute-of-zoology",
+   "10.1016/j.cell.2024.08.021"
+  ]
+ ]
+}

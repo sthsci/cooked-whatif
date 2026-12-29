@@ -1,0 +1,101 @@
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_prediction,n_design,n_evolution,n_folding,n_dynamics,n_cryoem,n_crystals,n_floppy,n_membrane,n_misfolding,n_medicines
+harvard-university,Harvard University,Harvard,,Cambridge,United States,na,42.375,-71.106,03vek6s52,I136199984,university,153,428,,59,36,74,82,7,27,,43,5,125,14
+university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,eu,52.2,0.117,013meh722,I241749,university,126,450,,36,19,41,104,22,25,10,92,2,164,17
+uc-berkeley,UC Berkeley,UC Berkeley,,Berkeley,United States,na,37.872,-122.273,01an7q238,I95457486,university,121,345,,30,18,81,63,11,52,9,62,3,48,4
+uc-san-francisco,UC San Francisco,UCSF,,San Francisco,United States,na,37.775,-122.419,043mz5j54,I180670191,university,120,311,,15,28,66,70,16,49,12,29,11,54,5
+nih,"NIH, Bethesda",NIH,,Bethesda,United States,na,38.981,-77.1,01cwqze88,I1299303238,institute,116,555,,44,15,31,156,21,54,18,110,7,138,15
+stanford-university,Stanford University,Stanford,,Stanford,United States,na,37.424,-122.166,00f54p054,I97018004,university,109,364,,39,31,75,68,12,52,14,34,14,75,16
+university-of-washington,University of Washington,Washington,,Seattle,United States,na,47.606,-122.332,00cvxb145,I201448701,university,106,300,,56,84,38,56,6,23,6,20,5,53,7
+embl,"EMBL, Heidelberg",EMBL,,Heidelberg,Germany,eu,49.408,8.691,03mstc592,I4210138560,institute,102,298,,78,10,20,34,5,40,18,52,2,41,5
+mit,MIT,MIT,,Cambridge,United States,na,42.375,-71.106,042nb2s44,I63966007,university,92,281,,34,25,64,57,12,19,3,33,5,65,10
+university-of-copenhagen,University of Copenhagen,Copenhagen,,Copenhagen,Denmark,eu,55.676,12.566,035b05819,I124055696,university,76,281,,20,12,30,72,11,9,12,92,13,70,7
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,75,280,,19,20,82,48,4,20,7,40,7,73,17
+university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,na,43.706,-79.399,03dbr7087,I185261750,university,74,332,,22,21,28,72,7,23,12,100,6,75,7
+caltech,Caltech,Caltech,,Pasadena,United States,na,34.148,-118.145,05dxps055,I122411786,university,71,159,,,12,89,19,3,16,3,12,3,20,2
+washington-university-in-st-louis,Washington University in St. Louis,WashU,,St Louis,United States,na,38.627,-90.198,01yc7t268,I204465549,university,71,250,,13,6,11,36,9,6,9,113,6,63,4
+university-college-london,University College London,UCL,,London,United Kingdom,eu,51.509,-0.126,02jx3x895,I45129253,university,68,292,,43,8,36,52,16,26,7,31,4,107,8
+university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,na,42.278,-83.741,00jmfr291,I27837315,university,66,310,,49,13,39,71,8,22,4,30,5,105,7
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,eu,51.752,-1.256,052gg0110,I40120149,university,65,320,,33,10,26,56,11,54,10,33,6,69,11
+technical-university-of-munich,Technical University of Munich,TU Munich,,Munich,Germany,eu,48.137,11.575,02kkvpp62,I62916508,university,65,206,,23,14,28,64,15,8,6,32,4,74,
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,63,292,,32,14,74,50,13,39,12,31,6,68,6
+mrc-laboratory-of-molecular-biology,MRC Laboratory of Molecular Biology,MRC LMB,,Cambridge,United Kingdom,eu,52.2,0.117,00tw3jy02,I170203145,institute,62,182,,10,4,19,22,,73,3,12,2,27,3
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,60,280,,23,18,58,63,17,38,9,38,6,59,10
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,57,248,,34,16,63,37,22,14,4,52,5,47,7
+uc-san-diego,UC San Diego,UC San Diego,,San Diego,United States,na,32.716,-117.165,0168r3w48,I36258959,university,56,256,,24,16,32,44,14,26,5,37,5,61,3
+johns-hopkins-university,Johns Hopkins University,Johns Hopkins,,Baltimore,United States,na,39.29,-76.612,00za53h95,I145311948,university,55,267,,31,20,42,82,6,15,4,42,7,69,6
+university-of-basel,University of Basel,Basel,,Basel,Switzerland,eu,47.558,7.573,02s6k3f65,I1850255,university,54,154,,34,6,42,24,6,7,8,,2,31,8
+lmu-munich,LMU Munich,LMU Munich,,Munich,Germany,eu,48.137,11.575,05591te55,I8204097,university,53,207,,,4,13,61,9,9,5,26,0,114,26
+heidelberg-university,Heidelberg University,Heidelberg,,Heidelberg,Germany,eu,49.408,8.691,038t36y30,I223822909,university,52,171,,11,7,13,45,5,13,,27,0,80,4
+university-of-chicago,University of Chicago,Chicago,,Chicago,United States,na,41.85,-87.65,024mw5h28,I40347166,university,51,224,,27,5,40,58,11,13,14,40,5,40,2
+broad-institute,Broad Institute,Broad,,Cambridge,United States,na,42.375,-71.106,05a0ya142,I107606265,institute,46,96,,14,8,29,,3,,,11,0,20,
+scripps-research-institute,Scripps Research Institute,Scripps,,San Diego,United States,na,32.716,-117.165,02dxx6824,I123431417,institute,46,193,,10,11,30,40,8,20,,49,1,45,5
+university-of-zurich,University of Zurich,Zurich,,Zurich,Switzerland,eu,47.367,8.55,02crff812,I202697423,university,46,174,,,9,30,27,14,9,10,69,7,39,2
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,46,246,,22,11,57,39,9,31,10,31,6,42,7
+ucla,UCLA,UCLA,,Los Angeles,United States,na,34.052,-118.244,046rm7j60,I161318765,university,45,171,,7,9,39,27,4,41,3,,6,29,3
+cornell-university,Cornell University,Cornell,,Ithaca,United States,na,42.441,-76.497,05bnh6r87,I205783295,university,45,210,,14,,38,45,8,30,4,23,2,34,4
+weizmann-institute-of-science,Weizmann Institute of Science,Weizmann,,Rehovot,Israel,me,31.894,34.812,0316ej306,I53964585,university,45,206,,12,29,40,70,6,9,3,46,0,31,
+seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,44,155,,49,6,20,23,,8,,22,0,31,3
+university-of-manchester,University of Manchester,Manchester,,Manchester,United Kingdom,eu,53.481,-2.237,027m9bs27,I28407311,university,44,205,,13,,75,27,9,6,5,24,2,51,16
+ut-southwestern,UT Southwestern,UT Southwestern,,Dallas,United States,na,32.783,-96.807,05byvp690,I867280407,hospital,44,134,,29,,,19,,12,3,22,3,21,
+university-of-groningen,University of Groningen,Groningen,,Groningen,Netherlands,eu,53.219,6.567,012p63287,I169381384,university,43,162,,,5,56,29,8,,8,25,4,39,
+university-of-pittsburgh,University of Pittsburgh,Pittsburgh,,Pittsburgh,United States,na,40.441,-79.996,01an3r305,I170201317,university,43,182,,7,9,28,57,18,9,,18,2,57,2
+sorbonne-universite,Sorbonne Université,Sorbonne,,Paris,France,eu,48.853,2.349,02en5vm52,I39804081,university,43,205,,24,22,16,27,13,17,3,28,6,55,5
+columbia-university,Columbia University,Columbia,,New York,United States,na,40.714,-74.006,00hj8s172,I78577930,university,43,147,,25,9,22,28,7,34,3,20,5,20,3
+sickkids,"SickKids, Toronto",SickKids,,Toronto,Canada,na,43.706,-79.399,057q4rt57,I2801317318,hospital,41,117,,,,,20,3,13,7,64,0,15,
+mpi-for-multidisciplinary-sciences,"MPI for Multidisciplinary Sciences, Göttingen",MPI Göttingen,,Göttingen,Germany,eu,51.534,9.932,03av75f26,I4387154714,university,41,144,,20,7,,18,12,16,3,45,4,27,
+zhejiang-university,Zhejiang University,Zhejiang,,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,41,271,,21,11,76,56,27,17,4,23,3,81,14
+universite-paris-cite,Université Paris Cité,Paris Cité,,Paris,France,eu,48.853,2.349,05f82e368,I204730241,university,40,206,,28,11,14,41,12,10,8,36,4,50,4
+epfl,"EPFL, Lausanne",EPFL,,Lausanne,Switzerland,eu,46.516,6.633,02s376052,I5124864,university,40,138,,16,26,25,29,4,13,4,,3,25,
+university-of-edinburgh,University of Edinburgh,Edinburgh,,Edinburgh,United Kingdom,eu,55.952,-3.196,01nrxwf90,I98677209,university,39,141,,20,11,29,19,6,6,,,0,41,3
+utrecht-university,Utrecht University,Utrecht,,Utrecht,Netherlands,eu,52.091,5.122,04pp8hn57,I193662353,university,37,103,,9,,9,31,,11,,,2,25,6
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,35,181,,15,7,43,31,10,16,10,31,5,34,2
+mpi-of-biochemistry,"MPI of Biochemistry, Martinsried",MPI Martinsried,,Martinsried,Germany,eu,48.107,11.452,04py35477,I4210150093,institute,34,91,,,,11,27,,27,,,0,37,
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,eu,51.509,-0.126,041kmwe10,I47508984,university,34,159,,26,5,22,35,6,11,,18,3,43,10
+stockholm-university,Stockholm University,Stockholm,,Stockholm,Sweden,eu,59.329,18.069,05f0yaq80,I161593684,university,32,144,,26,8,9,36,6,17,,23,2,40,
+riken,RIKEN,RIKEN,,Wako,Japan,ea,35.789,139.623,01sjwvz98,I4210110652,institute,32,213,,15,13,34,48,16,37,10,22,7,31,
+mcgill-university,McGill University,McGill,,Montreal,Canada,na,45.509,-73.588,01pxwe438,I5023651,university,32,116,,,,13,26,,16,,15,3,39,
+lund-university,Lund University,Lund,,Lund,Sweden,eu,55.706,13.193,012a77v79,I187531555,university,31,144,,8,5,16,38,,,9,34,0,47,3
+technical-university-of-denmark,Technical University of Denmark,DTU,,Kongens Lyngby,Denmark,eu,55.77,12.504,04qtj9h94,I96673099,university,31,140,,19,4,63,23,,,3,,0,35,5
+university-of-british-columbia,University of British Columbia,UBC,,Vancouver,Canada,na,49.25,-123.119,03rmrcq20,I141945490,university,30,147,,16,6,19,40,,20,,12,2,36,2
+university-of-melbourne,University of Melbourne,Melbourne,,Melbourne,Australia,anz,-37.814,144.963,01ej9dk98,I165779595,university,30,129,,7,,13,22,,12,4,,0,46,
+jiangnan-university,"Jiangnan University, Wuxi",Jiangnan,,Wuxi,China,ea,31.569,120.289,04mkzax54,I111599522,university,29,247,,9,13,182,25,17,,5,,1,29,
+autonomous-university-of-barcelona,Autonomous University of Barcelona,UAB,,Cerdanyola del Vallès,Spain,eu,41.491,2.141,052g8jq94,I123044942,university,29,126,,7,6,22,26,7,6,3,26,1,55,
+university-of-padua,University of Padua,Padua,,Padua,Italy,eu,45.408,11.886,00240q980,I138689650,university,29,140,,18,3,,31,3,,,45,2,29,5
+dkfz,"DKFZ, Heidelberg",DKFZ,,Heidelberg,Germany,eu,49.408,8.691,04cdgtt98,I17937529,institute,29,78,,,,,22,,,,,0,61,
+masaryk-university,"Masaryk University, Brno",Masaryk,,Brno,Czechia,eu,49.195,16.608,02j46qs45,I21449261,university,28,113,,13,14,41,25,5,16,6,16,0,,3
+university-of-hamburg,University of Hamburg,Hamburg,,Hamburg,Germany,eu,53.551,9.993,00g30e956,I159176309,university,27,105,,23,,9,14,3,13,8,,2,24,4
+universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,27,198,,16,6,19,39,6,10,10,45,3,68,8
+tianjin-institute-of-industrial-biotechnology,Tianjin Institute of Industrial Biotechnology,TIB Tianjin,,Tianjin,China,ea,39.141,117.406,042pyga86,I4210139473,institute,27,139,,,8,127,,13,,5,,0,,
+osaka-university,Osaka University,Osaka,,Osaka,Japan,ea,34.694,135.501,035t8zc32,I98285908,university,27,214,,7,5,34,58,9,27,6,16,2,67,5
+university-of-vienna,University of Vienna,Vienna,,Vienna,Austria,eu,48.208,16.372,03prydq77,I129774422,university,26,130,,14,7,,25,5,12,3,46,2,29,2
+university-of-montpellier,University of Montpellier,Montpellier,,Montpellier,France,eu,43.611,3.876,051escj72,I19894307,university,26,120,,17,4,,25,4,,6,37,3,32,2
+uppsala-university,Uppsala University,Uppsala,,Uppsala,Sweden,eu,59.859,17.639,048a87296,I123387679,university,25,122,,12,,26,27,5,,7,31,5,20,5
+vub,"VUB, Brussels",VUB,,Brussels,Belgium,eu,50.85,4.349,006e5kg04,I13469542,university,25,128,,17,5,,20,4,,4,59,0,26,5
+hebrew-university-of-jerusalem,Hebrew University of Jerusalem,Hebrew U.,,Jerusalem,Israel,me,31.769,35.216,03qxff017,I197251160,university,25,128,,10,7,21,22,6,8,,16,0,46,
+grenoble-alpes-university,Grenoble Alpes University,Grenoble,,Saint-Martin-d'Hères,France,eu,45.179,5.763,02rx3b187,I899635006,university,25,182,,22,6,11,25,18,19,16,56,0,25,
+birkbeck,"Birkbeck, London",Birkbeck,,London,United Kingdom,eu,51.509,-0.126,02mb95055,I98259816,university,25,119,,25,,10,21,7,21,6,17,5,27,
+goethe-university-frankfurt,Goethe University Frankfurt,Frankfurt,,Frankfurt am Main,Germany,eu,50.116,8.684,04cvxnb49,I114090438,university,24,123,,7,,10,30,9,13,,22,5,27,4
+university-of-queensland,University of Queensland,Queensland,,Brisbane,Australia,anz,-27.468,153.028,00rqy9422,I165143802,university,24,128,,10,9,39,36,4,11,8,,0,15,4
+nankai-university,Nankai University,Nankai,,Tianjin,China,ea,39.142,117.177,01y1kjr75,I205237279,university,24,123,,26,4,26,19,4,,6,19,0,21,3
+aix-marseille-universite,Aix-Marseille Université,Aix-Marseille,,Marseille,France,eu,43.297,5.381,035xkbk20,I21491767,university,24,152,,14,,15,27,,,6,77,4,24,4
+psl-university,"PSL University, Paris",PSL Paris,,Paris,France,eu,48.853,2.349,013cjyk83,I2746051580,university,24,130,,,16,20,20,10,6,,27,2,35,2
+karolinska-institute,Karolinska Institute,Karolinska,,Stockholm,Sweden,eu,59.329,18.069,056d84691,I28166907,university,24,100,,8,,,20,3,6,,14,0,40,2
+monash-university,Monash University,Monash,,Melbourne,Australia,anz,-37.814,144.963,02bfwt286,I56590836,university,24,138,,16,4,23,22,7,23,3,,3,35,
+sapienza-university-of-rome,Sapienza University of Rome,Sapienza,,Rome,Italy,eu,41.892,12.511,02be6w209,I861853513,university,24,156,,16,,,58,9,,4,31,0,58,3
+dzne,"DZNE, Bonn",DZNE,,Bonn,Germany,eu,50.734,7.095,043j0f473,I2801533059,institute,23,76,,,,,,5,,,22,2,45,
+tu-dresden,TU Dresden,TU Dresden,,Dresden,Germany,eu,51.051,13.738,042aqky30,I78650965,university,23,73,,7,,18,19,,,,17,0,17,3
+university-of-helsinki,University of Helsinki,Helsinki,,Helsinki,Finland,eu,60.17,24.935,040af2s02,I133731052,university,22,104,,,3,11,15,3,10,6,17,0,38,3
+shandong-university,Shandong University,Shandong,,Jinan,China,ea,36.668,116.997,0207yh398,I154099455,university,22,112,,19,6,43,15,,,,,0,18,6
+university-of-marburg,University of Marburg,Marburg,,Marburg,Germany,eu,50.809,8.771,01rdrb571,I161103922,university,22,83,,,,47,11,8,,3,,0,,
+national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,22,123,,12,10,29,24,5,10,,14,0,33,7
+university-of-girona,University of Girona,Girona,,Girona,Spain,eu,41.983,2.825,01xdxns91,I251424209,university,22,,,,8,33,,6,,,,0,,
+google-deepmind,Google & DeepMind,Google,,Mountain View,United States,na,37.386,-122.084,02e9yx751,I4210128969,company,22,,made AlphaFold,24,4,,,,,,,0,,
+princeton-university,Princeton University,Princeton,,Princeton,United States,na,40.349,-74.659,00hx57361,I20089843,university,36,108,"folding theory, condensates and designed proteins",,7,22,30,,19,,21,3,16,
+institut-pasteur,Institut Pasteur,Institut Pasteur,,Paris,France,eu,48.853,2.349,0495fxg12,I157536573,institute,17,103,cryo-electron microscopy and the structures of pathogens,8,,,26,3,16,3,14,0,22,
+rutgers-university,Rutgers University,Rutgers,,New Brunswick,United States,na,40.486,-74.452,05vt9qd57,I102322142,university,38,170,home of the Protein Data Bank in the United States,29,12,16,20,,21,4,25,2,31,2
+university-of-bayreuth,University of Bayreuth,Bayreuth,,Bayreuth,Germany,eu,49.948,11.579,0234wmv40,I54009628,university,,,protein design from ancient building blocks,,16,10,,,,,,0,,
+brandeis-university,Brandeis University,Brandeis,,Waltham,United States,na,42.376,-71.236,05abbep66,I6902469,university,,,cryo-electron microscopy and membrane proteins,,,,12,,,,,0,,
+duke-university,Duke University,Duke,,Durham,United States,na,35.994,-78.899,00py81415,I170897317,university,34,123,"single molecules, disordered proteins and their condensates",14,18,14,20,,14,,19,2,23,4
+unc-chapel-hill,UNC Chapel Hill,UNC,,Chapel Hill,United States,na,35.913,-79.056,0130frc33,I114027177,university,27,142,designed proteins and light-controlled ones,12,17,23,36,,11,,20,7,21,5
+university-of-leeds,University of Leeds,Leeds,,Leeds,United Kingdom,eu,53.796,-1.548,024mrxd33,I130828816,university,20,126,"the Astbury Centre: folding, amyloid and mass spectrometry",,,17,39,11,15,4,20,6,34,6
+indian-institute-of-science,"Indian Institute of Science, Bangalore",IISc,,Bengaluru,India,sa,12.972,77.594,04dese585,I59270414,university,,142,"protein stability and folding, in the country's main school of biophysics",8,8,11,50,12,,4,46,3,32,

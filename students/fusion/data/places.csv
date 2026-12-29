@@ -1,0 +1,100 @@
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_tokamaks,n_stellarators,n_lasers,n_turbulence,n_stability,n_heating,n_wall,n_materials,n_magnets,n_measuring,n_computing,n_plant
+mpi-for-plasma-physics,"MPI for Plasma Physics, Garching and Greifswald",IPP,,Garching,Germany,eu,48.249,11.651,03taest98,I4210139716,institute,355,4430,,888,600,,447,456,519,875,105,19,248,72,208
+uk-atomic-energy-authority,"UK Atomic Energy Authority, Culham",UKAEA,,Abingdon,United Kingdom,eu,51.671,-1.283,0361bwx64,I47367911,institute,273,2196,,263,33,,129,274,230,373,185,17,101,41,124
+lawrence-livermore-national-laboratory,Lawrence Livermore National Laboratory,Livermore,,Livermore,United States,na,37.682,-121.768,041nk4h53,I1282311441,institute,212,1840,,129,7,619,55,126,51,153,29,3,86,82,17
+princeton-plasma-physics-laboratory,Princeton Plasma Physics Laboratory,PPPL,with Princeton University,Princeton,United States,na,40.349,-74.659,03vn1ts68,I2799567181,institute,191,2042,,331,140,35,222,296,273,235,19,14,101,70,39
+oak-ridge-national-laboratory,Oak Ridge National Laboratory,Oak Ridge,,Oak Ridge,United States,na,36.01,-84.27,01qz5mb56,I1289243028,institute,172,1566,,160,41,,58,149,170,295,296,15,57,21,34
+mit,MIT,MIT,,Cambridge,United States,na,42.375,-71.106,042nb2s44,I63966007,university,168,1136,,162,30,164,103,87,145,142,83,9,53,36,26
+epfl,"EPFL, Lausanne",EPFL,,Lausanne,Switzerland,eu,46.516,6.633,02s376052,I5124864,university,155,962,,169,32,,140,124,176,115,,3,40,31,38
+enea,"ENEA, Frascati",ENEA,,Rome,Italy,eu,41.892,12.511,02an8es95,I110120368,institute,148,1438,,172,18,31,48,149,127,145,86,10,70,35,160
+forschungszentrum-julich,Forschungszentrum Jülich,Jülich,,Jülich,Germany,eu,50.921,6.363,02nv7yv05,I171892758,institute,137,1153,,107,75,,23,121,88,417,53,5,41,28,71
+los-alamos-national-laboratory,Los Alamos National Laboratory,Los Alamos,,Los Alamos,United States,na,35.888,-106.307,01e41cf67,I1343871089,institute,110,1143,,40,36,364,,28,15,85,147,1,32,25,9
+iter,"ITER, Cadarache",ITER,,Vinon-sur-Verdon,France,eu,43.725,5.812,01d7n9638,I106530797,institute,109,1155,,111,8,,24,163,117,194,40,11,58,28,39
+karlsruhe-institute-of-technology,Karlsruhe Institute of Technology,Karlsruhe,,Karlsruhe,Germany,eu,49.009,8.404,04t3en479,I102335020,university,103,875,,33,21,,5,40,58,107,177,6,10,,121
+universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,100,850,,41,2,71,42,21,19,50,137,0,14,42,16
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,eu,51.752,-1.256,052gg0110,I40120149,university,100,587,,36,20,55,57,18,21,57,70,1,15,34,12
+uc-san-diego,UC San Diego,UC San Diego,,San Diego,United States,na,32.716,-117.165,0168r3w48,I36258959,university,96,925,,106,4,62,111,104,44,182,19,2,23,46,13
+institut-polytechnique-de-paris,Institut Polytechnique de Paris,IP Paris,,Palaiseau,France,eu,48.718,2.25,042tfbd02,I4210145102,university,95,605,,44,2,85,46,23,23,,,0,15,48,11
+instituto-superior-tecnico,"Instituto Superior Técnico, Lisbon",IST Lisbon,,Lisbon,Portugal,eu,38.717,-9.133,03db2by73,I4387152517,university,95,677,,70,11,11,28,82,65,89,23,1,48,34,38
+university-of-wisconsin-madison,University of Wisconsin–Madison,Wisconsin,,Madison,United States,na,43.073,-89.401,01y2jtd41,I135310074,university,85,870,,127,73,,99,109,86,110,83,6,48,13,18
+university-of-york,University of York,York,,York,United Kingdom,eu,53.958,-1.083,04m01e293,I52099693,university,84,493,,56,6,56,36,45,28,61,,1,17,23,15
+university-of-rochester,University of Rochester,Rochester,,Rochester,United States,na,43.155,-77.616,022kthw22,I5388228,university,84,836,,,0,502,,,,,,0,46,46,6
+istp,"ISTP, Milan",ISTP Milan,,Milan,Italy,eu,45.464,9.19,047rmsn51,I4210154486,institute,82,557,,107,13,,23,106,137,72,12,1,47,26,42
+institute-of-plasma-physics,"Institute of Plasma Physics, Prague",IPP Prague,,Prague,Czechia,eu,50.088,14.421,01h494015,I4210111736,institute,79,554,,64,4,47,13,101,27,118,15,4,46,29,25
+asipp,"ASIPP, Hefei",ASIPP,the home of the EAST tokamak,Hefei,China,ea,31.864,117.281,033cbzv42,I4210114698,institute,78,2609,,384,16,,124,303,392,420,72,18,118,35,56
+consorzio-rfx,"Consorzio RFX, Padua",RFX,,Padua,Italy,eu,45.408,11.886,02ey9hb04,I4405293945,institute,78,628,,127,20,,24,96,75,88,12,3,58,21,47
+differ,"DIFFER, Eindhoven",DIFFER,,Eindhoven,Netherlands,eu,51.441,5.478,03w5dn804,I4210147097,institute,76,457,,65,9,,55,55,49,102,,4,31,15,30
+university-of-texas-at-austin,University of Texas at Austin,UT Austin,,Austin,United States,na,30.267,-97.743,00hj54h04,I86519309,university,75,569,,88,11,16,107,68,65,28,,0,12,24,10
+kth,"KTH, Stockholm",KTH,,Stockholm,Sweden,eu,59.329,18.069,026vcq606,I86987016,university,75,444,,49,2,,16,82,45,90,28,0,14,12,18
+ciemat,"CIEMAT, Madrid",CIEMAT,,Madrid,Spain,eu,40.417,-3.703,05xx77y52,I4210165411,institute,74,702,,57,90,,73,45,83,61,81,2,26,10,42
+university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,na,42.278,-83.741,00jmfr291,I27837315,university,72,543,,,0,56,,,,29,137,2,12,23,
+ucla,UCLA,UCLA,,Los Angeles,United States,na,34.052,-118.244,046rm7j60,I161318765,university,68,724,,69,7,46,85,54,75,45,38,0,54,44,12
+eindhoven-university-of-technology,Eindhoven University of Technology,Eindhoven,,Eindhoven,Netherlands,eu,51.441,5.478,02c2kyt77,I83019370,university,68,367,,51,32,,37,67,46,50,,0,27,13,17
+aix-marseille-universite,Aix-Marseille Université,Aix-Marseille,,Marseille,France,eu,43.297,5.381,035xkbk20,I21491767,university,64,580,,86,7,,74,52,34,144,12,1,15,16,20
+ipplm,"IPPLM, Warsaw",IPPLM,,Warsaw,Poland,eu,52.25,20.908,0452jaa17,I4210142337,institute,64,356,,35,19,47,10,30,45,67,,2,22,17,24
+technical-university-of-denmark,Technical University of Denmark,DTU,,Kongens Lyngby,Denmark,eu,55.77,12.504,04qtj9h94,I96673099,university,63,331,,29,34,,31,31,70,58,,1,32,9,18
+qst,"QST, Japan",QST,,Chiba,Japan,ea,35.6,140.117,020rbyg91,I4210114217,institute,62,1071,,84,4,27,48,50,82,82,81,10,33,41,68
+university-of-tennessee,"University of Tennessee, Knoxville",Tennessee,,Knoxville,United States,na,35.961,-83.921,020f3ap87,I75027704,university,61,504,,29,3,,,24,33,131,151,4,12,,12
+sorbonne-universite,Sorbonne Université,Sorbonne,,Paris,France,eu,48.853,2.349,02en5vm52,I39804081,university,60,393,,38,2,76,37,15,18,,,0,17,28,12
+national-institute-for-fusion-science,"National Institute for Fusion Science, Toki",NIFS,,Toki,Japan,ea,35.35,137.183,01t3wyv61,I4210108322,institute,60,1767,,156,83,34,159,51,262,211,72,14,104,40,30
+helmholtz-zentrum-dresden-rossendorf,Helmholtz-Zentrum Dresden-Rossendorf,HZDR,,Dresden,Germany,eu,51.051,13.738,01zy2cs03,I2801798921,institute,58,323,,,0,40,,,,,39,0,,24,
+university-of-milano-bicocca,University of Milano-Bicocca,Milano-Bicocca,,Milan,Italy,eu,45.464,9.19,01ynf4891,I66752286,university,58,258,,43,4,,21,54,63,21,,0,15,,13
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,eu,51.509,-0.126,041kmwe10,I47508984,university,57,404,,,0,87,6,,,17,27,1,18,16,7
+columbia-university,Columbia University,Columbia,,New York,United States,na,40.714,-74.006,00hj8s172,I78577930,university,57,366,,75,18,,21,103,43,27,,5,14,16,8
+university-of-strathclyde,"University of Strathclyde, Glasgow",Strathclyde,,Glasgow,United Kingdom,eu,55.865,-4.258,00n3w3b69,I181647926,university,55,380,,,0,42,,14,17,16,,0,15,42,
+cea-cadarache,CEA Cadarache,CEA Cadarache,,Saint-Paul-lès-Durance,France,eu,43.685,5.708,01rs1gy10,I4210110641,institute,55,588,,80,11,,62,67,66,113,24,2,25,9,24
+stanford-university,Stanford University,Stanford,,Stanford,United States,na,37.424,-122.166,00f54p054,I97018004,university,53,328,,,0,61,,,,,,0,8,30,
+vtt,"VTT, Finland",VTT,,Espoo,Finland,eu,60.205,24.652,04b181w54,I87653560,institute,52,280,,34,6,,11,25,40,79,13,1,7,8,17
+desy,"DESY, Hamburg",DESY,,Hamburg,Germany,eu,53.551,9.993,01js2sh04,I2801876189,institute,51,225,,,0,19,,,,,,0,,25,
+chalmers-university-of-technology,Chalmers University of Technology,Chalmers,,Gothenburg,Sweden,eu,57.707,11.967,040wg7k59,I66862912,university,50,301,,31,5,,32,75,33,,15,2,,12,6
+aalto-university,Aalto University,Aalto,,Espoo,Finland,eu,60.205,24.652,020hwjq30,I9927081,university,50,357,,30,15,,26,39,67,82,34,1,12,,13
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,49,2260,,264,9,64,111,216,226,268,114,16,128,40,46
+university-of-helsinki,University of Helsinki,Helsinki,,Helsinki,Finland,eu,60.17,24.935,040af2s02,I133731052,university,49,261,,10,2,,,17,14,105,77,0,,7,5
+kurchatov-institute,Kurchatov Institute,Kurchatov,,Moscow,Russia,eu,55.752,37.618,00n1nz186,I2800235667,institute,49,1207,,115,10,40,39,48,129,145,139,8,88,12,36
+slac,SLAC,SLAC,,Menlo Park,United States,na,37.454,-122.182,05gzmn429,I2801935854,institute,48,283,,,0,52,,,,,,0,7,26,
+university-of-maryland,"University of Maryland, College Park",Maryland,,College Park,United States,na,38.981,-76.937,047s2c258,I66946132,university,48,216,,29,44,,28,,,,,2,,11,
+technical-university-of-munich,Technical University of Munich,TU Munich,,Munich,Germany,eu,48.137,11.575,02kkvpp62,I62916508,university,46,334,,62,12,,26,35,25,104,,0,21,,16
+rutherford-appleton-laboratory,Rutherford Appleton Laboratory,Rutherford,,Didcot,United Kingdom,eu,51.609,-1.242,03gq8fr08,I1286704778,institute,45,357,,,0,75,,,,,11,0,10,40,
+queen-s-university-belfast,Queen's University Belfast,Belfast,,Belfast,United Kingdom,eu,54.597,-5.925,00hswnk62,I126231945,university,42,244,,,0,39,,,,,,0,9,26,4
+university-of-padua,University of Padua,Padua,,Padua,Italy,eu,45.408,11.886,00240q980,I138689650,university,41,395,,84,11,,19,55,44,50,11,1,40,14,24
+ghent-university,Ghent University,Ghent,,Ghent,Belgium,eu,51.05,3.717,00cv9y106,I32597200,university,41,279,,31,7,,,31,57,90,26,0,16,8,31
+university-of-rome-tor-vergata,University of Rome Tor Vergata,Tor Vergata,,Rome,Italy,eu,41.892,12.511,02p77k626,I116067653,university,40,299,,33,2,14,7,58,17,26,14,3,22,11,24
+university-of-naples-federico-ii,University of Naples Federico II,Naples Federico II,,Naples,Italy,eu,40.852,14.268,05290cv24,I71267560,university,40,282,,38,0,,,41,24,33,,9,12,20,39
+gsi,"GSI, Darmstadt",GSI,,Darmstadt,Germany,eu,49.872,8.65,02k8cbn47,I169556180,institute,39,226,,,0,35,,,,,,0,,26,
+politecnico-di-torino,"Politecnico di Torino, Turin",Polito,,Turin,Italy,eu,45.07,7.687,00bgk9508,I177477856,university,39,244,,18,0,,,32,36,32,24,10,,,33
+jozef-stefan-institute,"Jožef Stefan Institute, Ljubljana",Stefan,,Ljubljana,Slovenia,eu,46.051,14.505,05060sz93,I3006985408,institute,39,198,,19,2,,,18,30,65,21,3,,7,17
+sandia-national-laboratories,Sandia National Laboratories,Sandia,,Albuquerque,United States,na,35.084,-106.651,01apwpt12,I4210104735,institute,39,534,,23,0,82,8,27,,103,86,0,12,7,5
+university-of-seville,University of Seville,Seville,,Seville,Spain,eu,37.383,-5.973,03yxnpp24,I79238269,university,39,216,,45,6,,11,49,52,24,,0,17,,9
+osaka-university,Osaka University,Osaka,,Osaka,Japan,ea,34.694,135.501,035t8zc32,I98285908,university,39,606,,17,0,149,6,14,23,37,23,0,16,53,9
+national-centre-for-nuclear-research,"National Centre for Nuclear Research, Warsaw",NCBJ Warsaw,,Warsaw,Poland,eu,52.23,21.012,00nzsxq20,I4210097150,institute,38,211,,14,0,16,,17,,18,36,1,9,9,6
+uc-irvine,UC Irvine,UC Irvine,,Irvine,United States,na,33.669,-117.823,04gyf1771,I204250578,university,37,439,,55,10,,78,34,98,21,13,0,17,20,
+southwestern-institute-of-physics,"Southwestern Institute of Physics, Chengdu",SWIP,,Chengdu,China,ea,30.667,104.067,05vrdx898,I4210165845,institute,37,1328,,160,10,,150,159,130,150,54,4,83,11,23
+uppsala-university,Uppsala University,Uppsala,,Uppsala,Sweden,eu,59.859,17.639,048a87296,I123387679,university,36,227,,20,5,,,14,53,21,14,0,8,,8
+tu-wien,"TU Wien, Vienna",TU Wien,,Vienna,Austria,eu,48.208,16.372,04d836q62,I145847075,university,36,,,31,3,,8,38,16,28,,0,,9,5
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,36,809,,,0,182,,,11,,37,1,13,63,
+university-of-cagliari,University of Cagliari,Cagliari,,Cagliari,Italy,eu,39.231,9.119,003109y17,I172446870,university,35,,,20,28,,,15,18,23,,0,,7,10
+fzu-prague,"Institute of Physics, Prague",FZU Prague,,Prague,Czechia,eu,50.088,14.421,02yhj4v17,I4210122644,institute,35,370,,,0,97,,,,,,0,11,32,5
+university-of-dusseldorf,University of Düsseldorf,Düsseldorf,,Düsseldorf,Germany,eu,51.223,6.779,024z2rq82,I44260953,university,35,242,,,3,19,,,,,,0,,28,
+czech-technical-university,"Czech Technical University, Prague",CTU Prague,,Prague,Czechia,eu,50.088,14.421,03kqpb082,I44504214,university,35,342,,18,0,53,,28,,24,24,1,23,24,8
+mephi,"MEPhI, Moscow",MEPhI,,Moscow,Russia,eu,55.752,37.618,04w8z7f34,I887846188,university,35,1062,,83,10,70,28,36,63,168,122,6,54,14,24
+university-of-bordeaux,University of Bordeaux,Bordeaux,,Bordeaux,France,eu,44.841,-0.58,057qpr032,I15057530,university,32,340,,,0,138,,,,,,0,12,32,5
+kyoto-university,Kyoto University,Kyoto,,Kyoto,Japan,ea,35.021,135.754,02kpeqv85,I22299242,university,32,768,,49,10,,81,17,100,88,115,2,32,10,16
+inflpr,"INFLPR, Bucharest",INFLPR,,Bucharest,Romania,eu,44.432,26.106,01468by48,I4210098735,institute,32,219,,17,4,,9,23,19,53,,0,11,9,9
+sapienza-university-of-rome,Sapienza University of Rome,Sapienza,,Rome,Italy,eu,41.892,12.511,02be6w209,I861853513,university,32,295,,25,0,25,7,20,13,,21,3,10,8,30
+seoul-national-university,Seoul National University,Seoul National,,Seoul,South Korea,ea,37.566,126.978,04h9pn542,I139264467,university,31,312,,49,0,,42,32,40,26,,2,22,,9
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,31,790,,28,4,116,41,16,28,40,62,0,11,45,
+barcelona-supercomputing-center,Barcelona Supercomputing Center,BSC,,Barcelona,Spain,eu,41.389,2.159,05sd8tv96,I2799803557,institute,31,,,13,0,,,15,39,,,0,,,8
+psl-university,"PSL University, Paris",PSL Paris,,Paris,France,eu,48.853,2.349,013cjyk83,I2746051580,university,28,180,,34,0,13,36,17,14,15,,0,7,7,6
+kharkiv-institute-of-physics-and-technology,Kharkiv Institute of Physics and Technology,Kharkiv,,Kharkiv,Ukraine,eu,49.982,36.255,00183pc12,I2799905109,institute,28,370,,40,37,,21,29,75,39,38,1,17,,9
+korea-institute-of-fusion-energy,Korea Institute of Fusion Energy,KFE,,Daejeon,South Korea,ea,36.349,127.385,013yz9b19,I4210098950,institute,28,559,,58,4,,39,72,60,29,25,2,37,17,17
+cea-dam,"CEA DAM, near Paris",CEA DAM,,Bruyères-le-Châtel,France,eu,48.589,2.19,00kn4eb29,I4210101455,institute,28,353,,,0,116,,,,,,0,14,23,
+tu-dresden,TU Dresden,TU Dresden,,Dresden,Germany,eu,51.051,13.738,042aqky30,I78650965,university,28,,,,0,17,,,,,,0,,15,
+general-atomics,General Atomics,General Atomics,,San Diego,United States,na,32.716,-117.165,03ngjpk76,I63533367,company,198,1815,runs the DIII-D tokamak,281,12,206,133,304,216,175,16,6,66,60,25
+institute-for-plasma-research,"Institute for Plasma Research, Gandhinagar",IPR,,Gandhinagar,India,sa,23.217,72.683,01hznc410,I4210106276,institute,,519,runs India's tokamaks,36,0,9,22,47,42,50,24,6,32,17,16
+ioffe-institute,"Ioffe Institute, St Petersburg",Ioffe,,St Petersburg,Russia,eu,59.939,30.314,05dkdaa55,I95568926,institute,26,633,spherical tokamaks and diagnostics,61,6,21,48,49,132,61,12,4,89,13,8
+australian-national-university,Australian National University,ANU,,Canberra,Australia,anz,-35.283,149.128,019wvm592,I118347636,university,,,"a stellarator of its own, now in China, and theory",15,17,,5,14,11,26,,0,7,,
+university-of-washington,University of Washington,Washington,,Seattle,United States,na,47.606,-122.332,00cvxb145,I201448701,university,,,"small, unusual ways of holding a plasma",12,2,,,,15,,,0,9,,
+nagoya-university,Nagoya University,Nagoya,,Nagoya,Japan,ea,35.181,136.906,04chrp450,I60134161,university,,380,stellarators and plasma walls,32,6,,47,,35,78,,2,19,9,7
+university-of-warwick,University of Warwick,Warwick,,Coventry,United Kingdom,eu,52.407,-1.512,01a77tt86,I39555362,university,27,168,"theory, stability and pellets",17,2,14,32,16,19,,,0,9,19,
+commonwealth-fusion-systems,Commonwealth Fusion Systems,CFS,,Devens,United States,na,42.545,-71.613,04nj3ht72,I4405262680,company,26,,is building a tokamak with new magnets,20,2,,,18,,28,,2,9,,
+durham-university,Durham University,Durham,,Durham,United Kingdom,eu,54.777,-1.576,01v29qb04,I190082696,university,,,"superconductors for magnets, and training",10,0,,,15,11,,,0,9,,

@@ -1,0 +1,73 @@
+{
+ "rule": {
+  "country": 20,
+  "top": 90,
+  "cut": 42
+ },
+ "highly_cited": {
+  "n": 8186,
+  "smallest": 34
+ },
+ "papers": {
+  "n": 47670,
+  "smallest": 80
+ },
+ "topics": {
+  "genes": {
+   "n": 1036,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "mice": {
+   "n": 763,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "senescence": {
+   "n": 6907,
+   "smallest": 35,
+   "source": "openalex"
+  },
+  "telomeres": {
+   "n": 3175,
+   "smallest": 20,
+   "source": "openalex"
+  },
+  "diet": {
+   "n": 1977,
+   "smallest": 12,
+   "source": "openalex"
+  },
+  "energy": {
+   "n": 1581,
+   "smallest": 8,
+   "source": "openalex"
+  },
+  "clocks": {
+   "n": 608,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "rejuvenation": {
+   "n": 520,
+   "smallest": 3,
+   "source": "openalex"
+  },
+  "brain": {
+   "n": 882,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "immunity": {
+   "n": 2295,
+   "smallest": 13,
+   "source": "openalex"
+  },
+  "people": {
+   "n": 720,
+   "smallest": 5,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-29"
+}

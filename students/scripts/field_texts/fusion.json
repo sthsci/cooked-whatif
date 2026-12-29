@@ -1,0 +1,114 @@
+{
+ "model": "Lighting a plasma: how hot, how dense, how long",
+ "lede": "They heat hydrogen to a hundred million degrees and then try not to let it touch anything. We asked Claude Opus 5.6 what it thinks of the fusion researchers at <b>{n}</b> places: who runs the doughnuts, who twists them, who fires lasers at small capsules, and who worries about the wall.",
+ "lab_h": "Light it, and let go",
+ "lab_sub": "Deuterium and tritium fuse into helium and a neutron. The neutron leaves. The helium stays and keeps the plasma hot, if the heat does not leak out faster. So a plasma has to be hot, dense and well held all at once. The line in the chart shows how much pressure times time this takes at each temperature; it is lowest near 165 million degrees, eleven times as hot as the middle of the Sun.",
+ "lab_src": "The balance is that of <a href=\"https://doi.org/10.1088/0370-1301/70/1/303\">Lawson (1957)</a>, with helium heating as in <a href=\"https://doi.org/10.1063/5.0083990\">Wurzel and Hsu (2022)</a>, from whom we have the X-ray losses and who find the same lowest point: 14 keV, or about 165 million degrees, and a product of temperature, density and time that comes to 9.5 bar seconds. How readily the nuclei fuse: <a href=\"https://doi.org/10.1088/0029-5515/32/4/i07\">Bosch and Hale (1992)</a>. The machines, at the values of their hot centre and with electrons taken to be as hot as the nuclei: Wurzel and Hsu again. The best magnetic machine so far, JET, gave back 0.63 of its heating (<a href=\"https://doi.org/10.1063/5.0297357\">their update of 2025</a>); ITER aims at <a href=\"https://www.ipp.mpg.de/16689/stand\">ten times</a>. The middle of the Sun has <a href=\"https://science.nasa.gov/sun/facts/\">15 million degrees</a>. Simplified: the plasma is the same everywhere, half deuterium and half tritium, with no dirt and no helium ash; nuclei and electrons are equally hot. How long it holds its heat is yours to choose, while in a real machine that time shrinks when you heat harder, and pressure and density have limits. With the heaters off, one second here stands for one holding time. The dots in the picture are not to scale.",
+ "checked": " According to PubMed, <a href=\"https://doi.org/10.1038/s41586-021-03687-w\">Beidler 2021 was at the MPI for Plasma Physics in Greifswald</a>; the addresses printed on the papers, as OpenAlex keeps them, put <a href=\"https://doi.org/10.1088/0370-1301/70/1/303\">Lawson 1957 at Harwell</a>, <a href=\"https://doi.org/10.1038/224488a0\">Peacock 1969 at Culham, with one author at the Kurchatov Institute</a>, <a href=\"https://doi.org/10.1038/239139a0\">Nuckolls 1972 at Livermore</a>, <a href=\"https://doi.org/10.1103/physrevlett.49.1408\">Wagner 1982 at the MPI for Plasma Physics</a>, <a href=\"https://doi.org/10.1088/0741-3335/26/1a/319\">Troyon 1984 in Lausanne</a> and <a href=\"https://doi.org/10.1088/0029-5515/39/2/306\">Keilhacker 1999 at JET</a>; the journey to Moscow is told by <a href=\"https://www.ukaea.org/news/mission-to-moscow-50-years-on/\">the UK Atomic Energy Authority</a>, and the doubling of 1982 by <a href=\"https://www.ipp.mpg.de/3951875/asdex\">the MPI for Plasma Physics</a>.",
+ "found": [
+  [
+   1957,
+   "Lawson",
+   "Hot is not enough: the fuel must also be held together long enough. The sum behind the model above.",
+   "Harwell, near Oxford",
+   null,
+   "10.1088/0370-1301/70/1/303"
+  ],
+  [
+   1958,
+   "Spitzer",
+   "Twist the magnetic cage, and a hot plasma should stay inside it: the stellarator.",
+   "Princeton",
+   "princeton-plasma-physics-laboratory",
+   "10.1063/1.1705883"
+  ],
+  [
+   1969,
+   "Peacock and colleagues",
+   "British physicists take a laser to Moscow and find it is true: the tokamak there is that hot.",
+   "Culham, at the Kurchatov Institute in Moscow",
+   "uk-atomic-energy-authority",
+   "10.1038/224488a0"
+  ],
+  [
+   1972,
+   "Nuckolls and colleagues",
+   "Lasers could crush a speck of hydrogen so hard that it burns.",
+   "Livermore",
+   "lawrence-livermore-national-laboratory",
+   "10.1038/239139a0"
+  ],
+  [
+   1982,
+   "Wagner and colleagues",
+   "Above a certain heating power, a plasma suddenly holds its heat about twice as well: the H-mode.",
+   "MPI for Plasma Physics, Garching",
+   "mpi-for-plasma-physics",
+   "10.1103/physrevlett.49.1408"
+  ],
+  [
+   1984,
+   "Troyon and colleagues",
+   "A simple rule for how much pressure a tokamak can hold: it grows with the current in the plasma.",
+   "Lausanne",
+   "epfl",
+   "10.1088/0741-3335/26/1a/319"
+  ],
+  [
+   1998,
+   "Lin and colleagues",
+   "On a parallel computer, turbulence stirs up winds that calm it down, and less heat leaks out.",
+   "Princeton",
+   "princeton-plasma-physics-laboratory",
+   "10.1126/science.281.5384.1835"
+  ],
+  [
+   1999,
+   "Keilhacker and colleagues",
+   "16 megawatts of fusion power for a moment, nearly two thirds of the heating that went in.",
+   "JET, the European machine at Culham",
+   "uk-atomic-energy-authority",
+   "10.1088/0029-5515/39/2/306"
+  ],
+  [
+   2006,
+   "Takamura and colleagues",
+   "Hot helium grows a fuzz of tiny branches on tungsten, a metal meant for the walls of reactors.",
+   "Nagoya",
+   "nagoya-university",
+   "10.1585/pfr.1.051"
+  ],
+  [
+   2021,
+   "Beidler and colleagues",
+   "A stellarator shaped by computer does what its shape was meant to do: less heat drifts out.",
+   "MPI for Plasma Physics, Greifswald, with many others",
+   "mpi-for-plasma-physics",
+   "10.1038/s41586-021-03687-w"
+  ],
+  [
+   2023,
+   "Song and colleagues",
+   "A hot plasma is held for 1,056 seconds, more than a quarter of an hour.",
+   "Institute of Plasma Physics, Hefei, with partners in France and the United States",
+   "asipp",
+   "10.1126/sciadv.abq5273"
+  ],
+  [
+   2024,
+   "Abu-Shawareb and colleagues",
+   "2.05 megajoules of laser light in, 3.1 of fusion out. The lasers' own electricity is not counted.",
+   "Livermore, with many others",
+   "lawrence-livermore-national-laboratory",
+   "10.1103/physrevlett.132.065102"
+  ],
+  [
+   2024,
+   "Hartwig and colleagues",
+   "A three-metre magnet of high-temperature superconductor reaches 20 tesla.",
+   "MIT, with Commonwealth Fusion Systems",
+   "mit",
+   "10.1109/tasc.2023.3332613"
+  ]
+ ]
+}

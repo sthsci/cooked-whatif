@@ -3259,3 +3259,1069 @@ ai-research,I4210135521,Max Planck Institute for Intelligent Systems,DE,,rated: 
 ai-research,I8087733,University of Tübingen,DE,46,rated: added by hand
 ai-research,I174306211,Technion – Israel Institute of Technology,IL,45,rated: added by hand
 ai-research,I162827531,Indian Institute of Technology Bombay,IN,,rated: added by hand
+protein-design,I1344073410,Howard Hughes Medical Institute,US,208,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I149899117,Max Planck Society,DE,198,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I19820366,Chinese Academy of Sciences,CN,182,left out: government body or funder
+protein-design,I1294671590,Centre National de la Recherche Scientifique,FR,180,left out: government body or funder
+protein-design,I136199984,Harvard University,US,153,rated
+protein-design,I1305996414,Helmholtz Association of German Research Centres,DE,130,left out: government body or funder
+protein-design,I241749,University of Cambridge,GB,126,rated
+protein-design,I1330989302,United States Department of Energy,US,122,left out: government body or funder
+protein-design,I95457486,"University of California, Berkeley",US,121,rated
+protein-design,I180670191,"University of California, San Francisco",US,120,rated
+protein-design,I1299022934,United States Department of Health and Human Services,US,118,left out: government body or funder
+protein-design,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,117,left out: government body or funder
+protein-design,I1299303238,National Institutes of Health,US,116,rated
+protein-design,I4210087105,UK Research and Innovation,GB,111,left out: government body or funder
+protein-design,I97018004,Stanford University,US,109,rated
+protein-design,I201448701,University of Washington,US,106,rated
+protein-design,I39565521,Office of Science,US,106,left out: government body or funder
+protein-design,I4210096427,Institut des Sciences Biologiques,FR,105,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I4210138560,European Molecular Biology Laboratory,DE,102,rated
+protein-design,I124357947,University of London,GB,100,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I90344618,Medical Research Council,GB,97,left out: government body or funder
+protein-design,I154526488,Inserm,FR,94,left out: government body or funder
+protein-design,I63966007,Massachusetts Institute of Technology,US,92,rated
+protein-design,I4210165038,University of Chinese Academy of Sciences,CN,79,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I124055696,University of Copenhagen,DK,76,rated
+protein-design,I35440088,ETH Zurich,CH,75,rated
+protein-design,I185261750,University of Toronto,CA,74,rated
+protein-design,I122411786,California Institute of Technology,US,71,rated
+protein-design,I204465549,Washington University in St. Louis,US,71,rated
+protein-design,I45129253,University College London,GB,68,rated
+protein-design,I27837315,University of Michigan,US,66,rated
+protein-design,I148283060,Lawrence Berkeley National Laboratory,US,65,"rated with University of California, Berkeley"
+protein-design,I40120149,University of Oxford,GB,65,rated
+protein-design,I62916508,Technical University of Munich,DE,65,rated
+protein-design,I99065089,Tsinghua University,CN,63,rated
+protein-design,I170203145,MRC Laboratory of Molecular Biology,GB,62,rated
+protein-design,I20231570,Peking University,CN,60,rated
+protein-design,I134820265,Consejo Superior de Investigaciones Científicas,ES,59,left out: government body or funder
+protein-design,I183067930,Shanghai Jiao Tong University,CN,57,rated
+protein-design,I36258959,University of California San Diego,US,56,rated
+protein-design,I145311948,Johns Hopkins University,US,55,rated
+protein-design,I1850255,University of Basel,CH,54,rated
+protein-design,I8204097,Ludwig-Maximilians-Universität München,DE,53,rated
+protein-design,I223822909,Heidelberg University,DE,52,rated
+protein-design,I40347166,University of Chicago,US,51,rated
+protein-design,I315704651,Leibniz Association,DE,48,left out: government body or funder
+protein-design,I1303153112,European Bioinformatics Institute,GB,47,rated with European Molecular Biology Laboratory
+protein-design,I107606265,Broad Institute,US,46,rated
+protein-design,I123431417,Scripps Research Institute,US,46,rated
+protein-design,I12708293,SIB Swiss Institute of Bioinformatics,CH,46,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I202697423,University of Zurich,CH,46,rated
+protein-design,I74801974,The University of Tokyo,JP,46,rated
+protein-design,I161318765,"University of California, Los Angeles",US,45,rated
+protein-design,I205783295,Cornell University,US,45,rated
+protein-design,I53964585,Weizmann Institute of Science,IL,45,rated
+protein-design,I139264467,Seoul National University,KR,44,rated
+protein-design,I28407311,University of Manchester,GB,44,rated
+protein-design,I867280407,The University of Texas Southwestern Medical Center,US,44,rated
+protein-design,I169381384,University of Groningen,NL,43,rated
+protein-design,I170201317,University of Pittsburgh,US,43,rated
+protein-design,I39804081,Sorbonne Université,FR,43,rated
+protein-design,I78577930,Columbia University,US,43,rated
+protein-design,I4387153040,CERCA Institution,ES,42,left out: government body or funder
+protein-design,I2801317318,The Hospital for Sick Children,CA,41,rated
+protein-design,I4387154714,Max Planck Institute for Multidisciplinary Sciences,DE,41,rated
+protein-design,I76130692,Zhejiang University,CN,41,rated
+protein-design,I1313298211,St. Jude Children's Research Hospital,US,40,over the limit for its country
+protein-design,I204730241,Université Paris Cité,FR,40,rated
+protein-design,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,40,left out: government body or funder
+protein-design,I2802152183,Novant Health,US,40,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I5124864,École Polytechnique Fédérale de Lausanne,CH,40,rated
+protein-design,I1313323035,Russian Academy of Sciences,RU,39,left out: government body or funder
+protein-design,I181547552,Baylor College of Medicine,US,39,over the limit for its country
+protein-design,I2801539370,Harris Health System,US,39,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I98677209,University of Edinburgh,GB,39,rated
+protein-design,I102322142,"Rutgers, The State University of New Jersey",US,38,rated: added by hand
+protein-design,I2802017950,Vlaams Instituut voor Biotechnologie,BE,38,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I32971472,Yale University,US,38,over the limit for its country
+protein-design,I4210090567,National Institute of Diabetes and Digestive and Kidney Diseases,US,38,over the limit for its country
+protein-design,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,38,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I48633490,Mass General Brigham,US,38,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I193662353,Utrecht University,NL,37,rated
+protein-design,I86519309,The University of Texas at Austin,US,37,over the limit for its country
+protein-design,I185103710,"University of California, Santa Cruz",US,36,over the limit for its country
+protein-design,I20089843,Princeton University,US,36,rated: added by hand
+protein-design,I2800139495,Science for Life Laboratory,SE,36,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I126520041,University of Science and Technology of China,CN,35,rated
+protein-design,I4210137306,Stanford Medicine,US,35,rated with Stanford University
+protein-design,I118019719,F. Hoffmann-La Roche AG,CH,34,left out: company
+protein-design,I135310074,University of Wisconsin–Madison,US,34,over the limit for its country
+protein-design,I170897317,Duke University,US,34,rated: added by hand
+protein-design,I4210150093,Max Planck Institute of Biochemistry,DE,34,rated
+protein-design,I47508984,Imperial College London,GB,34,rated
+protein-design,I84218800,"University of California, Davis",US,34,over the limit for its country
+protein-design,I4210129690,Department of Biological Sciences,RU,33,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I4210160507,Center for Life Sciences,CN,33,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I52357470,The Ohio State University,US,33,over the limit for its country
+protein-design,I66946132,"University of Maryland, College Park",US,33,over the limit for its country
+protein-design,I11932220,Institució Catalana de Recerca i Estudis Avançats,ES,32,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I161593684,Stockholm University,SE,32,rated
+protein-design,I4210110652,RIKEN,JP,32,rated
+protein-design,I5023651,McGill University,CA,32,rated
+protein-design,I79576946,University of Pennsylvania,US,32,over the limit for its country
+protein-design,I187531555,Lund University,SE,31,rated
+protein-design,I4210088668,"Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",FR,31,left out: government body or funder
+protein-design,I4210113668,Direction de la Recherche Fondamentale,FR,31,left out: government body or funder
+protein-design,I87216513,Michigan State University,US,31,over the limit for its country
+protein-design,I96673099,Technical University of Denmark,DK,31,rated
+protein-design,I126744593,"University of Maryland, Baltimore",US,30,over the limit for its country
+protein-design,I141945490,University of British Columbia,CA,30,rated
+protein-design,I165779595,The University of Melbourne,AU,30,rated
+protein-design,I4210131661,Max Planck Institute for Biophysical Chemistry,DE,30,"rated with MPI for Multidisciplinary Sciences, Göttingen"
+protein-design,I87048295,Wellcome Trust,GB,30,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I111599522,Jiangnan University,CN,29,rated
+protein-design,I123044942,Universitat Autònoma de Barcelona,ES,29,rated
+protein-design,I138689650,University of Padua,IT,29,rated
+protein-design,I154570441,"University of California, Santa Barbara",US,29,over the limit for its country
+protein-design,I17937529,German Cancer Research Center,DE,29,rated
+protein-design,I2801134892,Novo Nordisk Foundation,DK,29,left out: government body or funder
+protein-design,I57206974,New York University,US,29,over the limit for its country
+protein-design,I103922791,QB3,US,28,over the limit for its country
+protein-design,I21449261,Masaryk University,CZ,28,rated
+protein-design,I4210128300,Institut de Chimie,FR,28,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I4210132884,Barcelona Institute of Science and Technology,ES,28,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I4210140884,National Cancer Institute,US,28,rated with National Institutes of Health
+protein-design,I114027177,University of North Carolina at Chapel Hill,US,27,rated: added by hand
+protein-design,I130769515,Pennsylvania State University,US,27,over the limit for its country
+protein-design,I157725225,University of Illinois Urbana-Champaign,US,27,over the limit for its country
+protein-design,I159176309,Universität Hamburg,DE,27,rated
+protein-design,I277688954,Université Paris-Saclay,FR,27,rated
+protein-design,I4210139473,Tianjin Institute of Industrial Biotechnology,CN,27,rated
+protein-design,I4210155236,National Research Council,IT,27,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I98285908,The University of Osaka,JP,27,rated
+protein-design,I129774422,University of Vienna,AT,26,rated
+protein-design,I1321296531,National Institute of Standards and Technology,US,26,over the limit for its country
+protein-design,I1343035065,United States Department of Commerce,US,26,left out: government body or funder
+protein-design,I19894307,Université de Montpellier,FR,26,rated
+protein-design,I2613432,University of South Florida,US,26,over the limit for its country
+protein-design,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,26,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I74775410,Rice University,US,26,over the limit for its country
+protein-design,I111979921,Northwestern University,US,25,over the limit for its country
+protein-design,I123387679,Uppsala University,SE,25,rated
+protein-design,I13469542,Vrije Universiteit Brussel,BE,25,rated
+protein-design,I197251160,Hebrew University of Jerusalem,IL,25,rated
+protein-design,I4387152226,Hungarian Research Network,HU,25,"left out: network, umbrella body, wrong or doubled record"
+protein-design,I899635006,Université Grenoble Alpes,FR,25,rated
+protein-design,I98259816,"Birkbeck, University of London",GB,25,rated
+protein-design,I114090438,Goethe University Frankfurt,DE,24,rated
+protein-design,I165143802,The University of Queensland,AU,24,rated
+protein-design,I205237279,Nankai University,CN,24,rated
+protein-design,I21491767,Aix-Marseille Université,FR,24,rated
+protein-design,I2746051580,Université Paris Sciences et Lettres,FR,24,rated
+protein-design,I28166907,Karolinska Institutet,SE,24,rated
+protein-design,I4210087915,Massachusetts General Hospital,US,24,over the limit for its country
+protein-design,I4210153543,European Molecular Biology Laboratory,DE,24,"rated with EMBL, Heidelberg"
+protein-design,I4210157240,Institute of Structural and Molecular Biology,GB,24,rated with University College London
+protein-design,I56590836,Monash University,AU,24,rated
+protein-design,I861853513,Sapienza University of Rome,IT,24,rated
+protein-design,I1288882113,Boston Children's Hospital,US,23,over the limit for its country
+protein-design,I12912129,Northeastern University,US,23,over the limit for its country
+protein-design,I200719446,Vanderbilt University,US,23,over the limit for its country
+protein-design,I2799351866,Government of India,IN,23,left out: government body or funder
+protein-design,I2801533059,German Center for Neurodegenerative Diseases,DE,23,rated
+protein-design,I592451,Indiana University,US,23,over the limit for its country
+protein-design,I78650965,Technische Universität Dresden,DE,23,rated
+protein-design,I91045830,Texas A&M University,US,23,over the limit for its country
+protein-design,I133731052,University of Helsinki,FI,22,rated
+protein-design,I154099455,Shandong University,CN,22,rated
+protein-design,I161103922,Philipps University of Marburg,DE,22,rated
+protein-design,I165932596,National University of Singapore,SG,22,rated
+protein-design,I204250578,"University of California, Irvine",US,22,"tied at the cut, not taken"
+protein-design,I251424209,Universitat de Girona,ES,22,rated
+protein-design,I2801876189,Deutsches Elektronen-Synchrotron DESY,DE,22,"tied at the cut, not taken"
+protein-design,I4210128969,Alphabet (United States),US,22,rated: added by hand
+protein-design,I4391767884,State Key Laboratory of Microbial Metabolism,CN,22,rated with Shanghai Jiao Tong University
+protein-design,I76835614,University of Missouri,US,22,"tied at the cut, not taken"
+protein-design,I99464096,KU Leuven,BE,22,"tied at the cut, not taken"
+protein-design,I157536573,Institut Pasteur,FR,,rated: added by hand
+protein-design,I54009628,University of Bayreuth,DE,,rated: added by hand
+protein-design,I6902469,Brandeis University,US,,rated: added by hand
+protein-design,I130828816,University of Leeds,GB,20,rated: added by hand
+protein-design,I59270414,Indian Institute of Science Bangalore,IN,,rated: added by hand
+ageing,I136199984,Harvard University,US,372,rated
+ageing,I1299022934,United States Department of Health and Human Services,US,299,left out: government body or funder
+ageing,I124357947,University of London,GB,295,"left out: network, umbrella body, wrong or doubled record"
+ageing,I1299303238,National Institutes of Health,US,295,rated
+ageing,I1330342723,Mayo Clinic,US,291,rated
+ageing,I154526488,Inserm,FR,269,left out: government body or funder
+ageing,I19820366,Chinese Academy of Sciences,CN,251,left out: government body or funder
+ageing,I1322918889,United States Department of Veterans Affairs,US,243,left out: government body or funder
+ageing,I2799886695,Veterans Health Administration,US,241,left out: government body or funder
+ageing,I48633490,Mass General Brigham,US,236,"left out: network, umbrella body, wrong or doubled record"
+ageing,I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,IT,214,"left out: network, umbrella body, wrong or doubled record"
+ageing,I1294671590,Centre National de la Recherche Scientifique,FR,205,left out: government body or funder
+ageing,I121934306,Tufts University,US,201,rated
+ageing,I4210087105,UK Research and Innovation,GB,193,left out: government body or funder
+ageing,I97018004,Stanford University,US,176,rated
+ageing,I183067930,Shanghai Jiao Tong University,CN,174,rated
+ageing,I90344618,Medical Research Council,GB,166,left out: government body or funder
+ageing,I1283280774,Brigham and Women's Hospital,US,155,rated
+ageing,I45129253,University College London,GB,152,rated
+ageing,I1305996414,Helmholtz Association of German Research Centres,DE,149,left out: government body or funder
+ageing,I4210136897,National Institute on Aging,US,149,rated
+ageing,I180670191,"University of California, San Francisco",US,145,rated
+ageing,I145311948,Johns Hopkins University,US,141,rated
+ageing,I170201317,University of Pittsburgh,US,141,rated
+ageing,I2801357902,Instituto de Salud Carlos III,ES,138,"left out: network, umbrella body, wrong or doubled record"
+ageing,I4210096427,Institut des Sciences Biologiques,FR,138,"left out: network, umbrella body, wrong or doubled record"
+ageing,I4387152914,"Ministerio de Ciencia, Innovación y Universidades",ES,138,left out: government body or funder
+ageing,I20231570,Peking University,CN,134,rated
+ageing,I4387153040,CERCA Institution,ES,133,left out: government body or funder
+ageing,I4210165038,University of Chinese Academy of Sciences,CN,130,"left out: network, umbrella body, wrong or doubled record"
+ageing,I47508984,Imperial College London,GB,125,rated
+ageing,I27837315,University of Michigan,US,124,rated
+ageing,I28166907,Karolinska Institutet,SE,124,rated
+ageing,I1337826666,Buck Institute for Research on Aging,US,122,rated
+ageing,I161318765,"University of California, Los Angeles",US,119,rated
+ageing,I170897317,Duke University,US,119,rated
+ageing,I241749,University of Cambridge,GB,119,rated
+ageing,I201448701,University of Washington,US,118,rated
+ageing,I47720641,Huazhong University of Science and Technology,CN,116,rated
+ageing,I4210087915,Massachusetts General Hospital,US,114,rated
+ageing,I24943067,Fudan University,CN,111,rated
+ageing,I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,110,rated
+ageing,I79576946,University of Pennsylvania,US,109,rated
+ageing,I98677209,University of Edinburgh,GB,109,rated
+ageing,I149899117,Max Planck Society,DE,108,"left out: network, umbrella body, wrong or doubled record"
+ageing,I204465549,Washington University in St. Louis,US,108,rated
+ageing,I4405256427,Deutsche Zentren der Gesundheitsforschung,DE,108,"left out: network, umbrella body, wrong or doubled record"
+ageing,I76130692,Zhejiang University,CN,107,rated
+ageing,I130238516,University of Minnesota,US,106,rated
+ageing,I157773358,Sun Yat-sen University,CN,105,rated
+ageing,I32971472,Yale University,US,105,rated
+ageing,I1344073410,Howard Hughes Medical Institute,US,104,"left out: network, umbrella body, wrong or doubled record"
+ageing,I181547552,Baylor College of Medicine,US,103,over the limit for its country
+ageing,I2801539370,Harris Health System,US,103,"left out: network, umbrella body, wrong or doubled record"
+ageing,I183935753,King's College London,GB,99,rated
+ageing,I2801902503,Gouvernement du Québec,CA,98,left out: government body or funder
+ageing,I40120149,University of Oxford,GB,98,rated
+ageing,I4210139015,Ministère de la Santé et des Services Sociaux (Québec),CA,98,left out: government body or funder
+ageing,I4405279980,Santé Québec,CA,98,left out: government body or funder
+ageing,I99065089,Tsinghua University,CN,95,rated
+ageing,I165932596,National University of Singapore,SG,94,rated
+ageing,I183519381,Capital Medical University,CN,94,rated
+ageing,I1334415907,University Medical Center Groningen,NL,93,rated
+ageing,I4210097159,Assistance Publique – Hôpitaux de Paris,FR,93,"left out: network, umbrella body, wrong or doubled record"
+ageing,I205783295,Cornell University,US,90,over the limit for its country
+ageing,I4210137306,Stanford Medicine,US,90,rated with Stanford University
+ageing,I169381384,University of Groningen,NL,89,rated
+ageing,I139660479,Central South University,CN,88,rated
+ageing,I204730241,Université Paris Cité,FR,88,rated
+ageing,I58200834,Southern Medical University,CN,87,rated
+ageing,I134820265,Consejo Superior de Investigaciones Científicas,ES,86,left out: government body or funder
+ageing,I84884186,Newcastle University,GB,86,rated
+ageing,I1174212,University of Southern California,US,85,rated: added by hand
+ageing,I124055696,University of Copenhagen,DK,83,rated
+ageing,I39804081,Sorbonne Université,FR,83,rated
+ageing,I45438204,The University of Texas at San Antonio,US,83,over the limit for its country
+ageing,I165951966,The University of Texas at San Antonio Health Science Center,US,82,rated: added by hand
+ageing,I867280407,The University of Texas Southwestern Medical Center,US,82,over the limit for its country
+ageing,I24185976,Sichuan University,CN,81,rated
+ageing,I7877124,Charité – Universitätsmedizin Berlin,DE,81,rated
+ageing,I111979921,Northwestern University,US,80,over the limit for its country
+ageing,I4210140884,National Cancer Institute,US,80,rated with National Institutes of Health
+ageing,I78577930,Columbia University,US,79,over the limit for its country
+ageing,I107606265,Broad Institute,US,77,over the limit for its country
+ageing,I129604602,The University of Sydney,AU,77,rated
+ageing,I185261750,University of Toronto,CA,77,rated
+ageing,I5023651,McGill University,CA,77,rated
+ageing,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,74,left out: government body or funder
+ageing,I4210115082,Centro de Investigación Biomédica en Red,ES,74,"left out: network, umbrella body, wrong or doubled record"
+ageing,I114027177,University of North Carolina at Chapel Hill,US,73,over the limit for its country
+ageing,I165779595,The University of Melbourne,AU,73,rated
+ageing,I166337079,Queen Mary University of London,GB,72,rated
+ageing,I36258959,University of California San Diego,US,72,over the limit for its country
+ageing,I116953780,Tongji University,CN,71,rated
+ageing,I1320796813,Mount Sinai Health System,US,71,"left out: network, umbrella body, wrong or doubled record"
+ageing,I32389192,University of Alabama at Birmingham,US,71,over the limit for its country
+ageing,I98704320,Icahn School of Medicine at Mount Sinai,US,70,over the limit for its country
+ageing,I129975664,Albert Einstein College of Medicine,US,67,rated: added by hand
+ageing,I189158943,University of Milan,IT,67,rated
+ageing,I4210112371,Montefiore Health System,US,67,over the limit for its country
+ageing,I7882870,University of Glasgow,GB,67,rated
+ageing,I17937529,German Cancer Research Center,DE,66,rated
+ageing,I34931013,National Institute for Health and Care Research,GB,66,left out: government body or funder
+ageing,I4387153466,Weill Cornell Medicine,US,66,over the limit for its country
+ageing,I47251452,Wake Forest University,US,66,over the limit for its country
+ageing,I4210155236,National Research Council,IT,65,"left out: network, umbrella body, wrong or doubled record"
+ageing,I315704651,Leibniz Association,DE,64,left out: government body or funder
+ageing,I4210089761,West China Hospital of Sichuan University,CN,64,rated with Sichuan University
+ageing,I71999127,Universitat de Barcelona,ES,64,rated
+ageing,I2801316944,Cancer Research UK,GB,63,left out: government body or funder
+ageing,I4210167311,Institute of Zoology,CN,63,rated
+ageing,I51713134,University of Colorado Anschutz,US,63,over the limit for its country
+ageing,I141945490,University of British Columbia,CA,62,rated
+ageing,I115228651,"Agency for Science, Technology and Research",SG,61,left out: government body or funder
+ageing,I121820613,Louisiana State University,US,61,over the limit for its country
+ageing,I5388228,University of Rochester,US,60,over the limit for its country
+ageing,I83519826,Nanjing Medical University,CN,60,rated
+ageing,I180923762,University of Cologne,DE,58,rated
+ageing,I33213144,University of Florida,US,58,over the limit for its country
+ageing,I9360294,University of Bologna,IT,58,rated
+ageing,I2799503643,Columbia University Irving Medical Center,US,57,rated with Columbia University
+ageing,I4210151833,Amsterdam UMC,NL,57,rated
+ageing,I56590836,Monash University,AU,57,rated
+ageing,I74801974,The University of Tokyo,JP,57,rated
+ageing,I139264467,Seoul National University,KR,55,rated
+ageing,I2801339556,Government of the Republic of Korea,KR,55,left out: government body or funder
+ageing,I4210094218,Xuan Wu Hospital of the Capital Medical University,CN,55,rated with Capital Medical University
+ageing,I57206974,New York University,US,55,over the limit for its country
+ageing,I8204097,Ludwig-Maximilians-Universität München,DE,55,rated
+ageing,I1330989302,United States Department of Energy,US,54,left out: government body or funder
+ageing,I150468666,Emory University,US,54,over the limit for its country
+ageing,I27804330,Brown University,US,54,rated: added by hand
+ageing,I4387153853,Altos Labs,US,54,left out: company
+ageing,I95457486,"University of California, Berkeley",US,54,over the limit for its country
+ageing,I99464096,KU Leuven,BE,54,rated
+ageing,I1307098950,Salk Institute for Biological Studies,US,53,rated: added by hand
+ageing,I2801952686,Erasmus MC,NL,53,rated
+ageing,I28407311,University of Manchester,GB,53,rated
+ageing,I4210160344,Tongji Hospital,CN,53,rated with Huazhong University of Science and Technology
+ageing,I1343551460,The University of Texas MD Anderson Cancer Center,US,52,over the limit for its country
+ageing,I151075929,Army Medical University,CN,52,rated
+ageing,I4210132884,Barcelona Institute of Science and Technology,ES,52,"left out: network, umbrella body, wrong or doubled record"
+ageing,I4391768054,State Key Laboratory of Membrane Biology,CN,52,rated with Peking University
+ageing,I103990859,Pennington Biomedical Research Center,US,51,over the limit for its country
+ageing,I135310074,University of Wisconsin–Madison,US,51,rated: added by hand
+ageing,I4210117453,Dana-Farber Cancer Institute,US,51,over the limit for its country
+ageing,I111088046,Boston University,US,50,over the limit for its country
+ageing,I188891513,Sanford Burnham Prebys Medical Discovery Institute,US,50,over the limit for its country
+ageing,I102322142,"Rutgers, The State University of New Jersey",US,49,over the limit for its country
+ageing,I157913058,Generalitat de Catalunya,ES,49,left out: government body or funder
+ageing,I2799853436,Johns Hopkins Medicine,US,49,rated with Johns Hopkins University
+ageing,I39565521,Office of Science,US,49,left out: government body or funder
+ageing,I4210153292,Institut Català de la Salut,ES,49,rated with Hospital Clínic de Barcelona
+ageing,I4210159865,Xiangya Hospital Central South University,CN,49,rated with Central South University
+ageing,I4387152098,Ministry of Science and ICT,KR,49,left out: government body or funder
+ageing,I52357470,The Ohio State University,US,49,over the limit for its country
+ageing,I2800006345,Leiden University Medical Center,NL,48,rated
+ageing,I49332381,University of Oklahoma Health Sciences Center,US,48,over the limit for its country
+ageing,I63966007,Massachusetts Institute of Technology,US,48,over the limit for its country
+ageing,I1334819555,Memorial Sloan Kettering Cancer Center,US,47,over the limit for its country
+ageing,I148283060,Lawrence Berkeley National Laboratory,US,47,"rated with University of California, Berkeley"
+ageing,I4210129222,Wuhan Union Hospital,CN,47,rated with Huazhong University of Science and Technology
+ageing,I4210138270,Cologne Excellence Cluster on Cellular Stress Responses in Aging Associated Diseases,DE,47,rated with University of Cologne
+ageing,I87048295,Wellcome Trust,GB,47,"left out: network, umbrella body, wrong or doubled record"
+ageing,I165143802,The University of Queensland,AU,46,rated
+ageing,I17974374,Universidade de São Paulo,BR,46,rated
+ageing,I200777214,National and Kapodistrian University of Athens,GR,46,rated
+ageing,I4210097066,Shanghai Ninth People's Hospital,CN,46,rated with Shanghai Jiao Tong University
+ageing,I4210153965,Max Planck Institute for Biology of Ageing,DE,46,rated
+ageing,I63634437,Universidad Autónoma de Madrid,ES,46,rated
+ageing,I70931966,Université de Montréal,CA,46,rated
+ageing,I1312222531,Agricultural Research Service,US,45,left out: government body or funder
+ageing,I1336096307,United States Department of Agriculture,US,45,left out: government body or funder
+ageing,I2746051580,Université Paris Sciences et Lettres,FR,45,rated
+ageing,I277688954,Université Paris-Saclay,FR,45,rated
+ageing,I4405265004,Beijing Institute for Stem Cell and Regenerative Medicine,CN,45,"left out: network, umbrella body, wrong or doubled record"
+ageing,I159948400,Jinan University,CN,44,rated
+ageing,I4210088668,"Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",FR,44,left out: government body or funder
+ageing,I4210103346,Nanfang Hospital,CN,44,rated with Southern Medical University
+ageing,I75929689,UConn Health,US,44,over the limit for its country
+ageing,I1288882113,Boston Children's Hospital,US,43,over the limit for its country
+ageing,I138006243,University of Arizona,US,43,over the limit for its country
+ageing,I16097986,Universitat de València,ES,43,rated
+ageing,I39422238,University of Illinois Chicago,US,43,over the limit for its country
+ageing,I4210162197,Vanderbilt Health,US,43,over the limit for its country
+ageing,I901861585,Vanderbilt University Medical Center,US,43,over the limit for its country
+ageing,I98285908,The University of Osaka,JP,43,rated
+ageing,I1282927834,Cedars-Sinai Medical Center,US,42,"tied at the cut, not taken"
+ageing,I197809005,"University of Campania ""Luigi Vanvitelli""",IT,42,rated
+ageing,I223822909,Heidelberg University,DE,42,rated
+ageing,I2801577699,Beijing Institute of Genomics,CN,42,rated
+ageing,I2801752549,Biomedical Research Council,SG,42,left out: government body or funder
+ageing,I3018134672,Helmholtz Munich,DE,42,rated
+ageing,I4210122345,Institute for Research in Biomedicine,ES,42,rated
+ageing,I4210158318,Second Affiliated Hospital of Zhejiang University,CN,42,rated with Zhejiang University
+ageing,I592451,Indiana University,US,42,"tied at the cut, not taken"
+ageing,I76134821,Medical University of Vienna,AT,42,rated
+ageing,I861853513,Sapienza University of Rome,IT,42,rated
+ageing,I4210115256,Jackson Laboratory,US,,rated: added by hand
+ageing,I4210127789,Leibniz Institute on Aging - Fritz Lipmann Institute (FLI),DE,,rated: added by hand
+ageing,I177969490,University of Southern Denmark,DK,,rated: added by hand
+ageing,I1302113299,Babraham Institute,GB,,rated: added by hand
+quantum-computing,I1330989302,United States Department of Energy,US,675,left out: government body or funder
+quantum-computing,I19820366,Chinese Academy of Sciences,CN,600,left out: government body or funder
+quantum-computing,I1294671590,Centre National de la Recherche Scientifique,FR,486,left out: government body or funder
+quantum-computing,I39565521,Office of Science,US,478,left out: government body or funder
+quantum-computing,I126520041,University of Science and Technology of China,CN,432,rated
+quantum-computing,I63966007,Massachusetts Institute of Technology,US,389,rated
+quantum-computing,I1341412227,IBM (United States),US,364,rated
+quantum-computing,I4210114115,IBM Research - Thomas J. Watson Research Center,US,344,rated with IBM (United States)
+quantum-computing,I99065089,Tsinghua University,CN,335,rated
+quantum-computing,I1321296531,National Institute of Standards and Technology,US,334,rated
+quantum-computing,I1343035065,United States Department of Commerce,US,334,left out: government body or funder
+quantum-computing,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,294,left out: government body or funder
+quantum-computing,I122411786,California Institute of Technology,US,286,rated
+quantum-computing,I151746483,University of Waterloo,CA,267,rated
+quantum-computing,I40120149,University of Oxford,GB,264,rated
+quantum-computing,I66946132,"University of Maryland, College Park",US,260,rated
+quantum-computing,I149899117,Max Planck Society,DE,251,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I40347166,University of Chicago,US,247,rated
+quantum-computing,I1305996414,Helmholtz Association of German Research Centres,DE,246,left out: government body or funder
+quantum-computing,I136199984,Harvard University,US,243,rated
+quantum-computing,I165932596,National University of Singapore,SG,229,rated
+quantum-computing,I198811213,National Nuclear Security Administration,US,221,left out: government body or funder
+quantum-computing,I35440088,ETH Zurich,CH,221,rated
+quantum-computing,I138211613,Austrian Academy of Sciences,AT,219,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I4210128969,Alphabet (United States),US,215,rated
+quantum-computing,I95457486,"University of California, Berkeley",US,215,rated
+quantum-computing,I4405289715,Institute for Quantum Computing,CA,214,rated with University of Waterloo
+quantum-computing,I39804081,Sorbonne Université,FR,213,rated
+quantum-computing,I1291425158,Google (United States),US,210,rated with Alphabet (United States)
+quantum-computing,I115455960,Centre for Quantum Technologies,SG,201,rated with National University of Singapore
+quantum-computing,I20231570,Peking University,CN,193,rated
+quantum-computing,I4210155236,National Research Council,IT,185,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I183974707,Perimeter Institute,CA,184,rated
+quantum-computing,I98358874,Delft University of Technology,NL,184,rated
+quantum-computing,I4210108409,Joint Center for Quantum Information and Computer Science,US,181,"rated with University of Maryland, College Park"
+quantum-computing,I32971472,Yale University,US,180,rated
+quantum-computing,I160013858,Istituto Nazionale di Fisica Nucleare,IT,170,left out: government body or funder
+quantum-computing,I183067930,Shanghai Jiao Tong University,CN,170,rated
+quantum-computing,I4210110652,RIKEN,JP,169,rated
+quantum-computing,I9617848,Universitat Politècnica de Catalunya,ES,162,rated with ICFO
+quantum-computing,I1326498283,Institut national de recherche en sciences et technologies du numérique,FR,161,rated
+quantum-computing,I190249584,Universität Innsbruck,AT,160,rated
+quantum-computing,I2801453606,Australian Government,AU,158,left out: government body or funder
+quantum-computing,I75951250,Freie Universität Berlin,DE,158,rated
+quantum-computing,I185261750,University of Toronto,CA,156,rated
+quantum-computing,I124357947,University of London,GB,154,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I148297040,Netherlands Organisation for Applied Scientific Research,NL,149,rated with Delft University of Technology
+quantum-computing,I4210098836,Institut de Physique,FR,149,left out: government body or funder
+quantum-computing,I74801974,The University of Tokyo,JP,147,rated
+quantum-computing,I4210145640,QuTech,NL,146,rated with Delft University of Technology
+quantum-computing,I1343871089,Los Alamos National Laboratory,US,144,rated
+quantum-computing,I4210120050,Triad National Security (United States),US,144,left out: company
+quantum-computing,I4210132884,Barcelona Institute of Science and Technology,ES,138,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I4387153040,CERCA Institution,ES,138,left out: government body or funder
+quantum-computing,I76130692,Zhejiang University,CN,138,rated
+quantum-computing,I148283060,Lawrence Berkeley National Laboratory,US,137,"rated with University of California, Berkeley"
+quantum-computing,I165143802,The University of Queensland,AU,137,rated
+quantum-computing,I1337719021,Australian Research Council,AU,134,left out: government body or funder
+quantum-computing,I4210132349,Department of Employment and Workplace Relations,AU,134,left out: government body or funder
+quantum-computing,I179630473,Institute of Photonic Sciences,ES,132,rated
+quantum-computing,I277688954,Université Paris-Saclay,FR,132,rated
+quantum-computing,I4210103894,Hefei National Center for Physical Sciences at Nanoscale,CN,131,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I62916508,Technical University of Munich,DE,131,rated
+quantum-computing,I4405273159,"CAS Key Laboratory of Quantum Information, USTC",CN,127,rated with University of Science and Technology of China
+quantum-computing,I2746051580,Université Paris Sciences et Lettres,FR,125,rated
+quantum-computing,I45129253,University College London,GB,121,rated
+quantum-computing,I47508984,Imperial College London,GB,121,rated
+quantum-computing,I97018004,Stanford University,US,121,rated
+quantum-computing,I129604602,The University of Sydney,AU,120,rated
+quantum-computing,I171892758,Forschungszentrum Jülich,DE,118,rated
+quantum-computing,I4210126328,IBM Research - Zurich,CH,116,rated with IBM Research
+quantum-computing,I4210159245,Institut des Sciences de l'Information et de leurs Interactions,FR,116,left out: government body or funder
+quantum-computing,I1289243028,Oak Ridge National Laboratory,US,115,rated
+quantum-computing,I129774422,University of Vienna,AT,115,rated
+quantum-computing,I4210159294,UT-Battelle,US,115,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I36234482,University of Bristol,GB,114,rated
+quantum-computing,I4210165038,University of Chinese Academy of Sciences,CN,113,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I124055696,University of Copenhagen,DK,110,rated
+quantum-computing,I1290206253,Microsoft (United States),US,109,rated
+quantum-computing,I4210151733,Joint Quantum Institute,US,109,"rated with University of Maryland, College Park"
+quantum-computing,I4923324,Fraunhofer-Gesellschaft,DE,109,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I114457229,University of Geneva,CH,108,rated
+quantum-computing,I1311688040,Amazon (United States),US,108,left out: company
+quantum-computing,I145847075,TU Wien,AT,107,rated
+quantum-computing,I29607241,École Normale Supérieure - PSL,FR,106,rated
+quantum-computing,I172675005,Nanyang Technological University,SG,105,rated
+quantum-computing,I3045169105,Southern University of Science and Technology,CN,104,rated
+quantum-computing,I27837315,University of Michigan,US,102,rated
+quantum-computing,I8204097,Ludwig-Maximilians-Universität München,DE,100,rated
+quantum-computing,I4210120293,Max Planck Institute of Quantum Optics,DE,99,rated
+quantum-computing,I109736498,Canadian Institute for Advanced Research,CA,98,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I887968799,RWTH Aachen University,DE,97,rated
+quantum-computing,I4210124779,National Aeronautics and Space Administration,US,95,rated with NASA Ames
+quantum-computing,I204730241,Université Paris Cité,FR,92,rated
+quantum-computing,I114017466,University of Technology Sydney,AU,91,rated
+quantum-computing,I139759216,Beijing University of Posts and Telecommunications,CN,90,rated
+quantum-computing,I4210096034,Centre for Quantum Computation and Communication Technology,AU,89,rated with UNSW Sydney
+quantum-computing,I881766915,Nanjing University,CN,89,rated
+quantum-computing,I2251713219,NTT (Japan),JP,88,rated
+quantum-computing,I241749,University of Cambridge,GB,87,rated
+quantum-computing,I3132079568,Institute for Quantum Optics and Quantum Information Innsbruck,AT,86,rated with University of Innsbruck
+quantum-computing,I4210150858,Beijing Academy of Quantum Information Sciences,CN,86,rated
+quantum-computing,I4391767819,State Key Laboratory of Low-Dimensional Quantum Physics,CN,86,rated with Tsinghua University
+quantum-computing,I24943067,Fudan University,CN,85,rated
+quantum-computing,I11932220,Institució Catalana de Recerca i Estudis Avançats,ES,84,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I1319490839,"Ministry of Education, Culture, Sports, Science and Technology",JP,84,left out: government body or funder
+quantum-computing,I4210100980,Vienna Center for Quantum Science and Technology,AT,84,rated with University of Vienna
+quantum-computing,I66862912,Chalmers University of Technology,SE,84,rated
+quantum-computing,I121797337,Leiden University,NL,83,rated
+quantum-computing,I181877577,Shanxi University,CN,83,rated
+quantum-computing,I188538660,University of Colorado Boulder,US,83,rated
+quantum-computing,I20089843,Princeton University,US,83,rated
+quantum-computing,I5124864,École Polytechnique Fédérale de Lausanne,CH,83,rated
+quantum-computing,I1174212,University of Southern California,US,81,rated
+quantum-computing,I1280536761,Ames Research Center,US,81,rated
+quantum-computing,I4387156398,RIKEN Center for Quantum Computing,JP,80,rated with RIKEN
+quantum-computing,I4396570559,Quantinuum (United Kingdom),GB,80,rated
+quantum-computing,I861853513,Sapienza University of Rome,IT,79,rated
+quantum-computing,I4210142743,Munich Center for Quantum Science and Technology,DE,77,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I4405254722,Institute for Theoretical Physics,CH,77,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I154570441,"University of California, Santa Barbara",US,76,rated
+quantum-computing,I121820613,Louisiana State University,US,75,over the limit for its country
+quantum-computing,I4210110240,Max Planck Institute for the Science of Light,DE,75,rated
+quantum-computing,I4210159876,Institute of Physics,CN,75,rated
+quantum-computing,I169108374,University of the Basque Country,ES,74,rated
+quantum-computing,I157725225,University of Illinois Urbana-Champaign,US,73,over the limit for its country
+quantum-computing,I170897317,Duke University,US,73,rated: added by hand
+quantum-computing,I196349391,Universität Ulm,DE,73,rated
+quantum-computing,I4210159731,LIP6,FR,73,rated with Sorbonne University
+quantum-computing,I899635006,Université Grenoble Alpes,FR,73,rated
+quantum-computing,I135117807,Université de Sherbrooke,CA,72,rated
+quantum-computing,I1282105669,Argonne National Laboratory,US,71,over the limit for its country
+quantum-computing,I4210099082,QuSoft,NL,68,rated with University of Amsterdam
+quantum-computing,I4210104735,Sandia National Laboratories,US,68,rated: added by hand
+quantum-computing,I4405269882,Shanghai Research Center for Quantum Sciences,CN,68,rated with University of Science and Technology of China
+quantum-computing,I98285908,The University of Osaka,JP,68,rated
+quantum-computing,I134820265,Consejo Superior de Investigaciones Científicas,ES,67,left out: government body or funder
+quantum-computing,I181647926,University of Strathclyde,GB,66,rated
+quantum-computing,I52099693,University of York,GB,66,rated
+quantum-computing,I96673099,Technical University of Denmark,DK,66,rated
+quantum-computing,I30771326,Italian Institute of Technology,IT,65,rated
+quantum-computing,I4391768004,National Laboratory of Solid State Microstructures,CN,65,rated with Nanjing University
+quantum-computing,I4654613,University of Warsaw,PL,65,rated
+quantum-computing,I887064364,University of Amsterdam,NL,65,rated
+quantum-computing,I135310074,University of Wisconsin–Madison,US,64,rated: added by hand
+quantum-computing,I142263535,University of Nottingham,GB,64,rated
+quantum-computing,I110594554,Ikerbasque,ES,62,left out: government body or funder
+quantum-computing,I138006243,University of Arizona,US,62,over the limit for its country
+quantum-computing,I201448701,University of Washington,US,62,over the limit for its country
+quantum-computing,I4210119158,IonQ (United States),US,62,rated: added by hand
+quantum-computing,I4210125355,Scottish Universities Physics Alliance,GB,62,"left out: network, umbrella body, wrong or doubled record"
+quantum-computing,I4210139586,Russian Quantum Center,RU,62,rated
+quantum-computing,I4405263214,Institut quantique,CA,62,rated with University of Sherbrooke
+quantum-computing,I100066346,University of Stuttgart,DE,61,rated
+quantum-computing,I41198531,Nanjing University of Posts and Telecommunications,CN,61,rated
+quantum-computing,I4210085935,IBM Research - Almaden,US,61,"tied at the cut, not taken"
+quantum-computing,I4210122954,MIT Lincoln Laboratory,US,61,"tied at the cut, not taken"
+quantum-computing,I45084792,University of Florence,IT,61,rated
+quantum-computing,I31746571,UNSW Sydney,AU,,rated: added by hand
+quantum-computing,I53964585,Weizmann Institute of Science,IL,,rated: added by hand
+quantum-computing,I9927081,Aalto University,FI,59,rated: added by hand
+quantum-computing,I35409948,Harish-Chandra Research Institute,IN,,rated: added by hand
+quantum-computing,I16391192,Tel Aviv University,IL,,rated: added by hand
+fusion,I1330989302,United States Department of Energy,US,591,left out: government body or funder
+fusion,I39565521,Office of Science,US,406,left out: government body or funder
+fusion,I149899117,Max Planck Society,DE,398,"left out: network, umbrella body, wrong or doubled record"
+fusion,I4210139716,Max Planck Institute for Plasma Physics,DE,355,rated
+fusion,I1305996414,Helmholtz Association of German Research Centres,DE,320,left out: government body or funder
+fusion,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,290,left out: government body or funder
+fusion,I198811213,National Nuclear Security Administration,US,273,left out: government body or funder
+fusion,I2802373619,Government of the United Kingdom,GB,273,left out: government body or funder
+fusion,I4405259123,Department for Energy Security and Net Zero,GB,273,left out: government body or funder
+fusion,I47367911,United Kingdom Atomic Energy Authority,GB,273,rated
+fusion,I4210094962,Culham Campus,GB,232,rated with UK Atomic Energy Authority
+fusion,I1282311441,Lawrence Livermore National Laboratory,US,212,rated
+fusion,I4210138311,Lawrence Livermore National Security,US,212,"left out: network, umbrella body, wrong or doubled record"
+fusion,I20089843,Princeton University,US,210,rated with Princeton Plasma Physics Laboratory
+fusion,I2800863004,Culham Centre for Fusion Energy,GB,209,rated with UK Atomic Energy Authority
+fusion,I1294671590,Centre National de la Recherche Scientifique,FR,205,left out: government body or funder
+fusion,I63533367,General Atomics (United States),US,198,rated: added by hand
+fusion,I2799567181,Princeton Plasma Physics Laboratory,US,191,rated
+fusion,I1289243028,Oak Ridge National Laboratory,US,172,rated
+fusion,I19820366,Chinese Academy of Sciences,CN,172,left out: government body or funder
+fusion,I4210159294,UT-Battelle,US,172,"left out: network, umbrella body, wrong or doubled record"
+fusion,I63966007,Massachusetts Institute of Technology,US,168,rated
+fusion,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,159,left out: government body or funder
+fusion,I5124864,École Polytechnique Fédérale de Lausanne,CH,155,rated
+fusion,I110120368,"National Agency for New Technologies, Energy and Sustainable Economic Development",IT,148,rated
+fusion,I171892758,Forschungszentrum Jülich,DE,137,rated
+fusion,I4210116617,Max Planck Institute for Plasma Physics - Greifswald,DE,118,rated with Max Planck Institute for Plasma Physics
+fusion,I4210155236,National Research Council,IT,116,"left out: network, umbrella body, wrong or doubled record"
+fusion,I141596103,University of Lisbon,PT,113,rated with Instituto Superior Técnico
+fusion,I202391551,Czech Academy of Sciences,CZ,111,"left out: network, umbrella body, wrong or doubled record"
+fusion,I1343871089,Los Alamos National Laboratory,US,110,rated
+fusion,I4210120050,Triad National Security (United States),US,110,left out: company
+fusion,I106530797,ITER,FR,109,rated
+fusion,I102335020,Karlsruhe Institute of Technology,DE,103,rated
+fusion,I277688954,Université Paris-Saclay,FR,100,rated
+fusion,I40120149,University of Oxford,GB,100,rated
+fusion,I4405253065,Instituto de Plasmas e Fusão Nuclear,PT,100,"rated with Instituto Superior Técnico, Lisbon"
+fusion,I36258959,University of California San Diego,US,96,rated
+fusion,I4387154942,ENEA Frascati Research Centre,IT,96,"rated with ENEA, Frascati"
+fusion,I4210145102,Institut Polytechnique de Paris,FR,95,rated
+fusion,I4387152517,"Instituto Superior Técnico, Lisbon",PT,95,rated
+fusion,I142476485,École Polytechnique,FR,93,rated with Institut Polytechnique de Paris
+fusion,I2802624667,Hefei Institutes of Physical Science,CN,86,"rated with ASIPP, Hefei"
+fusion,I135310074,University of Wisconsin–Madison,US,85,rated
+fusion,I2800991832,Dutch Research Council,NL,84,left out: government body or funder
+fusion,I4405262988,NWO-I,NL,84,"left out: network, umbrella body, wrong or doubled record"
+fusion,I52099693,University of York,GB,84,rated
+fusion,I5388228,University of Rochester,US,84,rated
+fusion,I4210154486,Institute for the Science and Technology of Plasmas,IT,82,rated
+fusion,I4405262925,Laboratory for Laser Energetics,US,80,rated with University of Rochester
+fusion,I4210111736,"Czech Academy of Sciences, Institute of Plasma Physics",CZ,79,rated
+fusion,I4210114698,Institute of Plasma Physics,CN,78,rated
+fusion,I4405293945,Consorzio RFX,IT,78,rated
+fusion,I4210147097,Dutch Institute for Fundamental Energy Research,NL,76,rated
+fusion,I86519309,The University of Texas at Austin,US,75,rated
+fusion,I86987016,KTH Royal Institute of Technology,SE,75,rated
+fusion,I4210165411,"Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas",ES,74,rated
+fusion,I1313323035,Russian Academy of Sciences,RU,72,left out: government body or funder
+fusion,I27837315,University of Michigan,US,72,rated
+fusion,I4210087105,UK Research and Innovation,GB,71,left out: government body or funder
+fusion,I4210098836,Institut de Physique,FR,70,left out: government body or funder
+fusion,I161318765,"University of California, Los Angeles",US,68,rated
+fusion,I83019370,Eindhoven University of Technology,NL,68,rated
+fusion,I4210095849,CNRS Ingénierie,FR,66,left out: government body or funder
+fusion,I1319490839,"Ministry of Education, Culture, Sports, Science and Technology",JP,65,left out: government body or funder
+fusion,I21491767,Aix-Marseille Université,FR,64,rated
+fusion,I4210142337,Institute of Plasma Physics and Laser Microfusion,PL,64,rated
+fusion,I96673099,Technical University of Denmark,DK,63,rated
+fusion,I199525922,National Institutes of Natural Sciences,JP,62,"left out: network, umbrella body, wrong or doubled record"
+fusion,I4210114217,National Institutes for Quantum Science and Technology,JP,62,rated
+fusion,I4210096333,Physical Sciences Division,RU,61,left out: government body or funder
+fusion,I75027704,University of Tennessee at Knoxville,US,61,rated
+fusion,I39804081,Sorbonne Université,FR,60,rated
+fusion,I4210108322,National Institute for Fusion Science,JP,60,rated
+fusion,I2801798921,Helmholtz-Zentrum Dresden-Rossendorf,DE,58,rated
+fusion,I66752286,University of Milano-Bicocca,IT,58,rated
+fusion,I2801339556,Government of the Republic of Korea,KR,57,left out: government body or funder
+fusion,I4387152098,Ministry of Science and ICT,KR,57,left out: government body or funder
+fusion,I47508984,Imperial College London,GB,57,rated
+fusion,I78577930,Columbia University,US,57,rated
+fusion,I162524378,Science and Technology Facilities Council,GB,55,left out: government body or funder
+fusion,I181647926,University of Strathclyde,GB,55,rated
+fusion,I4210110641,CEA Cadarache,FR,55,rated
+fusion,I160013858,Istituto Nazionale di Fisica Nucleare,IT,54,left out: government body or funder
+fusion,I97018004,Stanford University,US,53,rated
+fusion,I4210089493,Ministry of Economic Affairs and Employment,FI,52,left out: government body or funder
+fusion,I87653560,VTT Technical Research Centre of Finland,FI,52,rated
+fusion,I2801876189,Deutsches Elektronen-Synchrotron DESY,DE,51,rated
+fusion,I66862912,Chalmers University of Technology,SE,50,rated
+fusion,I9927081,Aalto University,FI,50,rated
+fusion,I126520041,University of Science and Technology of China,CN,49,rated
+fusion,I133731052,University of Helsinki,FI,49,rated
+fusion,I2800235667,Kurchatov Institute,RU,49,rated
+fusion,I2801935854,SLAC National Accelerator Laboratory,US,48,rated
+fusion,I4387152226,Hungarian Research Network,HU,48,"left out: network, umbrella body, wrong or doubled record"
+fusion,I66946132,"University of Maryland, College Park",US,48,rated
+fusion,I148283060,Lawrence Berkeley National Laboratory,US,46,"rated with University of California, Berkeley"
+fusion,I62916508,Technical University of Munich,DE,46,rated
+fusion,I1286704778,Rutherford Appleton Laboratory,GB,45,rated
+fusion,I126231945,Queen's University Belfast,GB,42,rated
+fusion,I138689650,University of Padua,IT,41,rated
+fusion,I32597200,Ghent University,BE,41,rated
+fusion,I4210113668,Direction de la Recherche Fondamentale,FR,41,left out: government body or funder
+fusion,I116067653,University of Rome Tor Vergata,IT,40,rated
+fusion,I1320481043,European Union,BE,40,left out: government body or funder
+fusion,I4210128565,CEA Paris-Saclay,FR,40,"left out: network, umbrella body, wrong or doubled record"
+fusion,I71267560,University of Naples Federico II,IT,40,rated
+fusion,I124357947,University of London,GB,39,"left out: network, umbrella body, wrong or doubled record"
+fusion,I169556180,"GSI, Darmstadt",DE,39,rated
+fusion,I177477856,Politecnico di Torino,IT,39,rated
+fusion,I3006985408,Jožef Stefan Institute,SI,39,rated
+fusion,I4210104735,Sandia National Laboratories,US,39,rated
+fusion,I4210125355,Scottish Universities Physics Alliance,GB,39,"left out: network, umbrella body, wrong or doubled record"
+fusion,I79238269,Universidad de Sevilla,ES,39,rated
+fusion,I98285908,The University of Osaka,JP,39,rated
+fusion,I4210097150,National Centre for Nuclear Research,PL,38,rated
+fusion,I4210155062,Physique des interactions ioniques et moléculaires,FR,38,rated with Aix-Marseille University
+fusion,I204250578,"University of California, Irvine",US,37,rated
+fusion,I4210165845,Southwestern Institute of Physics,CN,37,rated
+fusion,I4391767682,Central Laser Facility,GB,37,rated with Rutherford Appleton Laboratory
+fusion,I123387679,Uppsala University,SE,36,rated
+fusion,I145847075,TU Wien,AT,36,rated
+fusion,I183067930,Shanghai Jiao Tong University,CN,36,rated
+fusion,I4210087526,Laboratoire pour l'Utilisation des Lasers Intenses,FR,36,rated with Institut Polytechnique de Paris
+fusion,I172446870,University of Cagliari,IT,35,rated
+fusion,I4210122644,FZU - Institute of Physics of the Czech Academy of Sciences,CZ,35,rated
+fusion,I44260953,University of Düsseldorf,DE,35,rated
+fusion,I44504214,Czech Technical University in Prague,CZ,35,rated
+fusion,I887846188,National Research Nuclear University MEPhI,RU,35,rated
+fusion,I9617848,Universitat Politècnica de Catalunya,ES,35,rated with Barcelona Supercomputing Center
+fusion,I4210128796,Institute of Plasma Physics,IT,34,"rated with ISTP, Milan"
+fusion,I15057530,Université de Bordeaux,FR,32,rated
+fusion,I22299242,Kyoto University,JP,32,rated
+fusion,I4210098735,National Institute for Laser Plasma and Radiation Physics,RO,32,rated
+fusion,I4210144908,National Research Council of Science and Technology,KR,32,left out: government body or funder
+fusion,I861853513,Sapienza University of Rome,IT,32,rated
+fusion,I139264467,Seoul National University,KR,31,rated
+fusion,I201181511,École Nationale Supérieure de Techniques Avancées,FR,31,rated with Institut Polytechnique de Paris
+fusion,I20231570,Peking University,CN,31,rated
+fusion,I2799803557,Barcelona Supercomputing Center,ES,31,rated
+fusion,I4210116612,Centre Lasers Intenses et Applications,FR,31,rated with University of Bordeaux
+fusion,I4210128300,Institut de Chimie,FR,31,"left out: network, umbrella body, wrong or doubled record"
+fusion,I4210132720,Laboratoire d'Optique Appliquée,FR,31,rated with Institut Polytechnique de Paris
+fusion,I4405258625,École Nationale Supérieure de Techniques Avancées Paris,FR,31,rated with Institut Polytechnique de Paris
+fusion,I191738243,Cockcroft Institute,GB,28,"left out: network, umbrella body, wrong or doubled record"
+fusion,I2746051580,Université Paris Sciences et Lettres,FR,28,rated
+fusion,I2799905109,Kharkiv Institute of Physics and Technology,UA,28,rated
+fusion,I4210098950,Korea Institute of Fusion Energy,KR,28,rated
+fusion,I4210101455,CEA DAM Île-de-France,FR,28,rated
+fusion,I78650965,Technische Universität Dresden,DE,28,rated
+fusion,I95457486,"University of California, Berkeley",US,28,"tied at the cut, not taken"
+fusion,I99542240,Polish Academy of Sciences,PL,28,"left out: network, umbrella body, wrong or doubled record"
+fusion,I4210106276,Institute for Plasma Research,IN,,rated: added by hand
+fusion,I95568926,Ioffe Institute,RU,26,rated: added by hand
+fusion,I118347636,Australian National University,AU,,rated: added by hand
+fusion,I201448701,University of Washington,US,,rated: added by hand
+fusion,I60134161,Nagoya University,JP,,rated: added by hand
+fusion,I39555362,University of Warwick,GB,27,rated: added by hand
+fusion,I4405262680,Commonwealth Fusion Systems (United States),US,26,rated: added by hand
+fusion,I190082696,Durham University,GB,,rated: added by hand
+robotics,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,348,left out: government body or funder
+robotics,I19820366,Chinese Academy of Sciences,CN,303,left out: government body or funder
+robotics,I35440088,ETH Zurich,CH,237,rated
+robotics,I76130692,Zhejiang University,CN,215,rated
+robotics,I183067930,Shanghai Jiao Tong University,CN,212,rated
+robotics,I204983213,Harbin Institute of Technology,CN,191,rated
+robotics,I63966007,Massachusetts Institute of Technology,US,190,rated
+robotics,I1294671590,Centre National de la Recherche Scientifique,FR,165,left out: government body or funder
+robotics,I99065089,Tsinghua University,CN,165,rated
+robotics,I74973139,Carnegie Mellon University,US,149,rated
+robotics,I82880672,Beihang University,CN,149,rated
+robotics,I890469752,Ministry of Industry and Information Technology,CN,146,left out: government body or funder
+robotics,I30771326,Italian Institute of Technology,IT,144,rated
+robotics,I125839683,Beijing Institute of Technology,CN,141,rated
+robotics,I136199984,Harvard University,US,139,rated
+robotics,I172675005,Nanyang Technological University,SG,131,rated
+robotics,I62916508,Technical University of Munich,DE,128,rated
+robotics,I130701444,Georgia Institute of Technology,US,124,rated
+robotics,I162290304,Scuola Superiore Sant'Anna,IT,121,rated
+robotics,I177725633,Chinese University of Hong Kong,HK,117,rated
+robotics,I889458895,University of Hong Kong,HK,116,rated
+robotics,I5124864,École Polytechnique Fédérale de Lausanne,CH,115,rated
+robotics,I97018004,Stanford University,US,110,rated
+robotics,I4210165038,University of Chinese Academy of Sciences,CN,109,"left out: network, umbrella body, wrong or doubled record"
+robotics,I124357947,University of London,GB,108,"left out: network, umbrella body, wrong or doubled record"
+robotics,I90610280,South China University of Technology,CN,103,rated
+robotics,I165932596,National University of Singapore,SG,100,rated
+robotics,I4210159245,Institut des Sciences de l'Information et de leurs Interactions,FR,98,left out: government body or funder
+robotics,I3045169105,Southern University of Science and Technology,CN,96,rated
+robotics,I86987016,KTH Royal Institute of Technology,SE,93,rated
+robotics,I98358874,Delft University of Technology,NL,93,rated
+robotics,I126520041,University of Science and Technology of China,CN,92,rated
+robotics,I139264467,Seoul National University,KR,91,rated
+robotics,I47508984,Imperial College London,GB,91,rated
+robotics,I95457486,"University of California, Berkeley",US,91,rated
+robotics,I1326498283,Institut national de recherche en sciences et technologies du numérique,FR,90,rated
+robotics,I27837315,University of Michigan,US,90,rated
+robotics,I14243506,Hong Kong Polytechnic University,HK,87,rated
+robotics,I157485424,Korea Advanced Institute of Science and Technology,KR,86,rated
+robotics,I1305996414,Helmholtz Association of German Research Centres,DE,85,left out: government body or funder
+robotics,I149899117,Max Planck Society,DE,81,"left out: network, umbrella body, wrong or doubled record"
+robotics,I151727225,Harbin Engineering University,CN,81,rated
+robotics,I200769079,Hong Kong University of Science and Technology,HK,81,rated
+robotics,I196699116,Wuhan University of Technology,CN,80,rated
+robotics,I93860229,Politecnico di Milano,IT,79,rated
+robotics,I2801339556,Government of the Republic of Korea,KR,78,left out: government body or funder
+robotics,I4391767639,State Key Laboratory of Robotics and Systems,CN,78,rated with Harbin Institute of Technology
+robotics,I17145004,Northwestern Polytechnical University,CN,77,rated
+robotics,I116953780,Tongji University,CN,76,rated
+robotics,I37461747,Wuhan University,CN,76,rated
+robotics,I4210135521,Max Planck Institute for Intelligent Systems,DE,76,rated
+robotics,I76569877,Southeast University,CN,76,rated
+robotics,I47720641,Huazhong University of Science and Technology,CN,72,rated
+robotics,I44142251,Wyss Institute for Biologically Inspired Engineering,US,70,rated with Harvard University
+robotics,I40120149,University of Oxford,GB,67,rated
+robotics,I4391767679,State Key Laboratory Fluid Power and Mechatronic Systems,CN,67,rated with Zhejiang University
+robotics,I36258959,University of California San Diego,US,65,rated
+robotics,I9842412,Nanjing University of Aeronautics and Astronautics,CN,65,rated
+robotics,I122411786,California Institute of Technology,US,64,rated
+robotics,I157773358,Sun Yat-sen University,CN,64,rated
+robotics,I180726961,Shenzhen University,CN,64,rated
+robotics,I4210161128,Bristol Robotics Laboratory,GB,64,rated
+robotics,I43313876,Dalian Maritime University,CN,63,rated
+robotics,I27357992,Dalian University of Technology,CN,61,over the limit for its country
+robotics,I4210112150,Institute of Automation,CN,61,over the limit for its country
+robotics,I4391768146,State Key Laboratory of Mechanical System and Vibration,CN,61,over the limit for its country
+robotics,I4210095849,CNRS Ingénierie,FR,59,left out: government body or funder
+robotics,I202697423,University of Zurich,CH,58,rated
+robotics,I79576946,University of Pennsylvania,US,58,rated
+robotics,I4387152098,Ministry of Science and ICT,KR,57,left out: government body or funder
+robotics,I170215575,National University of Defense Technology,CN,56,over the limit for its country
+robotics,I185261750,University of Toronto,CA,56,rated
+robotics,I157725225,University of Illinois Urbana-Champaign,US,54,rated
+robotics,I16609230,Hunan University,CN,53,over the limit for its country
+robotics,I162868743,Tianjin University,CN,52,over the limit for its country
+robotics,I2801453606,Australian Government,AU,52,left out: government body or funder
+robotics,I94624287,University of Twente,NL,52,rated
+robotics,I134820265,Consejo Superior de Investigaciones Científicas,ES,50,left out: government body or funder
+robotics,I45129253,University College London,GB,50,rated
+robotics,I154099455,Shandong University,CN,49,over the limit for its country
+robotics,I168719708,City University of Hong Kong,HK,49,rated
+robotics,I20231570,Peking University,CN,49,over the limit for its country
+robotics,I36234482,University of Bristol,GB,49,rated with Bristol Robotics Laboratory
+robotics,I9224756,Northeastern University,CN,49,over the limit for its country
+robotics,I2898391981,Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR),DE,48,rated
+robotics,I4405258931,MIT Computer Science and Artificial Intelligence Laboratory,US,47,rated with Massachusetts Institute of Technology
+robotics,I158842170,Chongqing University,CN,46,over the limit for its country
+robotics,I130828816,University of Leeds,GB,45,rated
+robotics,I4210124779,National Aeronautics and Space Administration,US,45,rated with NASA JPL
+robotics,I859038795,Virginia Tech,US,45,rated
+robotics,I115592961,Jiangsu University,CN,44,over the limit for its country
+robotics,I150229711,University of Electronic Science and Technology of China,CN,44,over the limit for its country
+robotics,I160993911,Queensland University of Technology,AU,44,rated
+robotics,I4391767838,State Key Laboratory of Industrial Control Technology,CN,44,over the limit for its country
+robotics,I74801974,The University of Tokyo,JP,44,rated
+robotics,I87445476,Xi'an Jiaotong University,CN,44,over the limit for its country
+robotics,I1174212,University of Southern California,US,43,rated
+robotics,I1330347796,United States Department of Defense,US,43,left out: government body or funder
+robotics,I4210145761,Shenzhen Institutes of Advanced Technology,CN,43,over the limit for its country
+robotics,I98677209,University of Edinburgh,GB,41,rated
+robotics,I44504214,Czech Technical University in Prague,CZ,40,rated
+robotics,I73613424,National Institute of Advanced Industrial Science and Technology,JP,40,rated
+robotics,I219193219,Purdue University West Lafayette,US,39,rated
+robotics,I31746571,UNSW Sydney,AU,39,rated
+robotics,I55712492,Zhejiang University of Technology,CN,39,over the limit for its country
+robotics,I1334627681,Jet Propulsion Laboratory,US,38,rated
+robotics,I142078773,Shenyang Institute of Automation,CN,38,over the limit for its country
+robotics,I176601375,Khalifa University of Science and Technology,AE,38,rated
+robotics,I183935753,King's College London,GB,38,rated
+robotics,I108290504,University of Pisa,IT,37,rated
+robotics,I137902535,North Carolina State University,US,37,rated
+robotics,I1292875679,Commonwealth Scientific and Industrial Research Organisation,AU,36,rated
+robotics,I13469542,Vrije Universiteit Brussel,BE,36,rated
+robotics,I177477856,Politecnico di Torino,IT,36,rated
+robotics,I4210144908,National Research Council of Science and Technology,KR,36,left out: government body or funder
+robotics,I4210155236,National Research Council,IT,36,"left out: network, umbrella body, wrong or doubled record"
+robotics,I4387156119,"Department of Industry, Science and Resources",AU,36,left out: government body or funder
+robotics,I79619799,University of Birmingham,GB,36,rated
+robotics,I92403157,University of Science and Technology Beijing,CN,36,over the limit for its country
+robotics,I135140700,University of Bonn,DE,35,rated
+robotics,I146655781,University of Liverpool,GB,35,rated
+robotics,I154425047,University of Alberta,CA,35,rated
+robotics,I201448701,University of Washington,US,35,rated
+robotics,I4923324,Fraunhofer-Gesellschaft,DE,35,"left out: network, umbrella body, wrong or doubled record"
+robotics,I9617848,Universitat Politècnica de Catalunya,ES,35,rated
+robotics,I36399199,Nanjing University of Science and Technology,CN,34,over the limit for its country
+robotics,I4210118728,State Key Laboratory of Information Engineering in Surveying Mapping and Remote Sensing,CN,34,over the limit for its country
+robotics,I111088046,Boston University,US,33,rated
+robotics,I12912129,Northeastern University,US,33,rated
+robotics,I204824540,University of Wollongong,AU,33,rated
+robotics,I4210127390,State Council of the People's Republic of China,CN,33,left out: government body or funder
+robotics,I4210128969,Alphabet (United States),US,33,left out: company
+robotics,I4391768281,State Key Laboratory of Robotics,CN,33,over the limit for its country
+robotics,I83816512,University of Genoa,IT,33,rated
+robotics,I102335020,Karlsruhe Institute of Technology,DE,32,rated
+robotics,I161318765,"University of California, Los Angeles",US,32,rated
+robotics,I188538660,University of Colorado Boulder,US,32,"tied at the cut, not taken"
+robotics,I194450716,Jilin University,CN,32,"tied at the cut, not taken"
+robotics,I205237279,Nankai University,CN,32,"tied at the cut, not taken"
+robotics,I241749,University of Cambridge,GB,32,rated
+robotics,I4210116480,Flanders Make (Belgium),BE,32,left out: company
+robotics,I4405258862,Université de Toulouse,FR,32,rated
+robotics,I145311948,Johns Hopkins University,US,27,rated: added by hand
+robotics,I150744194,Waseda University,JP,,rated: added by hand
+robotics,I131249849,Oregon State University,US,,rated: added by hand
+robotics,I129604602,The University of Sydney,AU,26,rated: added by hand
+robotics,I161046081,University of Freiburg,DE,30,rated: added by hand
+robotics,I32971472,Yale University,US,31,rated: added by hand
+robotics,I98285908,The University of Osaka,JP,27,rated: added by hand
+robotics,I200719446,Vanderbilt University,US,29,rated: added by hand
+robotics,I177969490,University of Southern Denmark,DK,26,rated: added by hand
+robotics,I1335578998,Florida Institute for Human and Machine Cognition,US,,rated: added by hand
+climate-modelling,I1294671590,Centre National de la Recherche Scientifique,FR,1185,left out: government body or funder
+climate-modelling,I1308126019,National Oceanic and Atmospheric Administration,US,1171,left out: government body or funder
+climate-modelling,I1343035065,United States Department of Commerce,US,1171,left out: government body or funder
+climate-modelling,I19820366,Chinese Academy of Sciences,CN,1053,left out: government body or funder
+climate-modelling,I1305996414,Helmholtz Association of German Research Centres,DE,985,left out: government body or funder
+climate-modelling,I4210148025,Institut National des Sciences de l'Univers,FR,945,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I2799356940,University Corporation for Atmospheric Research,US,935,"rated with NCAR, Boulder"
+climate-modelling,I2802992173,NOAA Oceanic and Atmospheric Research,US,916,left out: government body or funder
+climate-modelling,I1311060795,U.S. National Science Foundation,US,879,left out: government body or funder
+climate-modelling,I107766831,NSF National Center for Atmospheric Research,US,875,rated
+climate-modelling,I4210137449,Office of the Director,US,875,left out: government body or funder
+climate-modelling,I4210124779,National Aeronautics and Space Administration,US,861,rated with NASA Goddard
+climate-modelling,I1330989302,United States Department of Energy,US,781,left out: government body or funder
+climate-modelling,I2799323385,Board of the Swiss Federal Institutes of Technology,CH,695,left out: government body or funder
+climate-modelling,I1293035123,Met Office,GB,692,rated
+climate-modelling,I39565521,Office of Science,US,634,left out: government body or funder
+climate-modelling,I35440088,ETH Zurich,CH,598,rated
+climate-modelling,I188538660,University of Colorado Boulder,US,570,rated
+climate-modelling,I4210152758,Institute of Atmospheric Physics,CN,568,rated
+climate-modelling,I39804081,Sorbonne Université,FR,542,"rated with IPSL, Paris"
+climate-modelling,I78577930,Columbia University,US,520,rated
+climate-modelling,I71052956,University of Reading,GB,519,rated
+climate-modelling,I4405257520,Institute for Atmospheric and Climate Science,CH,506,rated with ETH Zurich
+climate-modelling,I149899117,Max Planck Society,DE,505,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I4210087105,UK Research and Innovation,GB,487,left out: government body or funder
+climate-modelling,I141301092,China Meteorological Administration,CN,484,left out: government body or funder
+climate-modelling,I141816643,Natural Environment Research Council,GB,479,left out: government body or funder
+climate-modelling,I200845125,Nanjing University of Information Science and Technology,CN,474,rated
+climate-modelling,I4210165038,University of Chinese Academy of Sciences,CN,423,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I201448701,University of Washington,US,422,rated
+climate-modelling,I4210113730,Météo-France,FR,422,rated
+climate-modelling,I1325736334,Battelle,US,414,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I142606810,Pacific Northwest National Laboratory,US,413,rated
+climate-modelling,I2802818602,Gouvernement de la République française,FR,408,left out: government body or funder
+climate-modelling,I4210090127,Ministère de l'Europe et des Affaires étrangères,FR,408,left out: government body or funder
+climate-modelling,I4210131494,"Ministère de l'Enseignement Supérieur, de la Recherche et de l'Espace",FR,408,left out: government body or funder
+climate-modelling,I4210166444,Institut de Recherche pour le Développement,FR,408,left out: government body or funder
+climate-modelling,I161675122,Cooperative Institute for Research in Environmental Sciences,US,406,rated with University of Colorado Boulder
+climate-modelling,I315704651,Leibniz Association,DE,394,left out: government body or funder
+climate-modelling,I1306266525,Goddard Space Flight Center,US,385,rated
+climate-modelling,I4210163131,Max Planck Institute for Meteorology,DE,374,rated
+climate-modelling,I40120149,University of Oxford,GB,367,rated
+climate-modelling,I154986956,European Centre for Medium-Range Weather Forecasts,GB,366,rated
+climate-modelling,I80605987,NOAA Earth System Research Laboratory,US,366,rated
+climate-modelling,I2802286613,Government of Canada,CA,341,left out: government body or funder
+climate-modelling,I23923803,University of Exeter,GB,318,rated
+climate-modelling,I1342547582,Environment and Climate Change Canada,CA,317,rated
+climate-modelling,I4210112368,National Centre for Atmospheric Science,GB,317,left out: government body or funder
+climate-modelling,I36258959,University of California San Diego,US,316,rated with Scripps Institution of Oceanography
+climate-modelling,I122411786,California Institute of Technology,US,315,rated
+climate-modelling,I130828816,University of Leeds,GB,313,rated
+climate-modelling,I150209017,Scripps Institution of Oceanography,US,306,rated
+climate-modelling,I127251866,Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung,DE,305,rated
+climate-modelling,I102335020,Karlsruhe Institute of Technology,DE,292,rated
+climate-modelling,I4210133131,Chinese Academy of Meteorological Sciences,CN,292,rated
+climate-modelling,I4210114102,Institut Pierre-Simon Laplace,FR,289,rated
+climate-modelling,I277688954,Université Paris-Saclay,FR,288,"rated with IPSL, Paris"
+climate-modelling,I92446798,Colorado State University,US,287,rated
+climate-modelling,I2801453606,Australian Government,AU,277,left out: government body or funder
+climate-modelling,I4210088553,Centre National de Recherches Météorologiques,FR,274,rated with Météo-France
+climate-modelling,I4405258862,Université de Toulouse,FR,273,rated
+climate-modelling,I195731000,Université de Versailles Saint-Quentin-en-Yvelines,FR,267,"rated with IPSL, Paris"
+climate-modelling,I4210145102,Institut Polytechnique de Paris,FR,267,"rated with IPSL, Paris"
+climate-modelling,I161318765,"University of California, Los Angeles",US,265,rated
+climate-modelling,I191217947,NOAA Geophysical Fluid Dynamics Laboratory,US,265,rated
+climate-modelling,I331567899,Ministry of Infrastructure and Water Management,NL,264,left out: government body or funder
+climate-modelling,I4210140876,Government of Netherlands,NL,264,left out: government body or funder
+climate-modelling,I66946132,"University of Maryland, College Park",US,260,rated
+climate-modelling,I25254941,Beijing Normal University,CN,255,rated
+climate-modelling,I1309140791,Royal Netherlands Meteorological Institute,NL,253,rated
+climate-modelling,I31746571,UNSW Sydney,AU,252,rated
+climate-modelling,I2746051580,Université Paris Sciences et Lettres,FR,250,"rated with IPSL, Paris"
+climate-modelling,I4401200256,Nansen Environmental and Remote Sensing Center,NO,247,rated
+climate-modelling,I2799535048,Centre National d'Études Spatiales,FR,241,left out: government body or funder
+climate-modelling,I1334627681,Jet Propulsion Laboratory,US,240,rated
+climate-modelling,I4432739,University of Bergen,NO,235,rated
+climate-modelling,I1293302089,Swedish Meteorological and Hydrological Institute,SE,231,rated
+climate-modelling,I157773358,Sun Yat-sen University,CN,230,rated
+climate-modelling,I4391767927,State Key Laboratory of Severe Weather,CN,230,rated with Chinese Academy of Meteorological Sciences
+climate-modelling,I1284112523,Ministry of Transport and Communications,FI,229,left out: government body or funder
+climate-modelling,I1285790362,Finnish Meteorological Institute,FI,229,rated
+climate-modelling,I142476485,École Polytechnique,FR,229,rated with Institut Polytechnique de Paris
+climate-modelling,I4210149801,Government of Norway,NO,228,left out: government body or funder
+climate-modelling,I142631665,École nationale des ponts et chaussées,FR,227,"rated with IPSL, Paris"
+climate-modelling,I29607241,École Normale Supérieure - PSL,FR,227,"rated with IPSL, Paris"
+climate-modelling,I198811213,National Nuclear Security Administration,US,225,left out: government body or funder
+climate-modelling,I4210116418,"Ministry of Trade, Industry and Fisheries",NO,225,left out: government body or funder
+climate-modelling,I2802153510,Norwegian Institute of Marine Research,NO,223,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I152304114,Lamont-Doherty Earth Observatory,US,219,rated with Columbia University
+climate-modelling,I116578957,Goddard Institute for Space Studies,US,214,rated
+climate-modelling,I20089843,Princeton University,US,214,rated
+climate-modelling,I1319063186,Langley Research Center,US,212,rated
+climate-modelling,I2799966484,Bjerknes Centre for Climate Research,NO,212,rated with University of Bergen
+climate-modelling,I2898391981,Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR),DE,210,rated
+climate-modelling,I161593684,Stockholm University,SE,209,rated
+climate-modelling,I4210133469,NSF NCAR Climate and Global Dynamics Laboratory,US,208,"rated with NCAR, Boulder"
+climate-modelling,I4387156119,"Department of Industry, Science and Resources",AU,202,left out: government body or funder
+climate-modelling,I1292875679,Commonwealth Scientific and Industrial Research Organisation,AU,199,rated
+climate-modelling,I4210155236,National Research Council,IT,198,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,FR,197,left out: government body or funder
+climate-modelling,I4210113668,Direction de la Recherche Fondamentale,FR,195,left out: government body or funder
+climate-modelling,I4210087306,Laboratoire de Météorologie Dynamique,FR,194,"rated with IPSL, Paris"
+climate-modelling,I4210124937,Laboratoire des Sciences du Climat et de l'Environnement,FR,194,"rated with IPSL, Paris"
+climate-modelling,I4210088668,"Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",FR,189,left out: government body or funder
+climate-modelling,I1282311441,Lawrence Livermore National Laboratory,US,185,rated
+climate-modelling,I4210138311,Lawrence Livermore National Security,US,185,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I134820265,Consejo Superior de Investigaciones Científicas,ES,182,left out: government body or funder
+climate-modelling,I4210117062,Leibniz Institute for Tropospheric Research,DE,181,rated
+climate-modelling,I4405268674,ARC Centre of Excellence for Climate Extremes,AU,180,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I60200437,Potsdam Institute for Climate Impact Research,DE,176,rated
+climate-modelling,I4210089050,NOAA National Environmental Satellite Data and Information Service,US,175,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I159176309,Universität Hamburg,DE,174,rated
+climate-modelling,I881766915,Nanjing University,CN,174,rated
+climate-modelling,I1314042554,Norwegian Meteorological Institute,NO,173,rated
+climate-modelling,I4210095787,NOAA National Weather Service,US,171,rated
+climate-modelling,I4391012567,Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai),CN,171,rated with Sun Yat-sen University
+climate-modelling,I4405257511,CSIRO Environment,AU,171,rated with CSIRO
+climate-modelling,I117965899,University of Hawaiʻi at Mānoa,US,170,rated
+climate-modelling,I180437899,University of Bremen,DE,170,rated
+climate-modelling,I4391768180,State Key Laboratory of Numerical Modeling for Atmospheric Sciences and Geophysical Fluid Dynamics,CN,170,"rated with Institute of Atmospheric Physics, CAS"
+climate-modelling,I9617848,Universitat Politècnica de Catalunya,ES,170,rated with Barcelona Supercomputing Center
+climate-modelling,I172825728,Deutscher Wetterdienst,DE,168,rated
+climate-modelling,I4401200309,Laoshan Laboratory,CN,168,rated with Ocean University of China
+climate-modelling,I4210144891,Science Systems and Applications (United States),US,163,left out: company
+climate-modelling,I8692664,University of Oklahoma,US,163,over the limit for its country
+climate-modelling,I91045830,Texas A&M University,US,163,over the limit for its country
+climate-modelling,I63966007,Massachusetts Institute of Technology,US,160,over the limit for its country
+climate-modelling,I59028903,Ocean University of China,CN,159,rated
+climate-modelling,I4210128139,NOAA Physical Sciences Laboratory,US,158,over the limit for its country
+climate-modelling,I1315852903,Japan Agency for Marine-Earth Science and Technology,JP,157,rated
+climate-modelling,I165779595,The University of Melbourne,AU,156,rated
+climate-modelling,I926574661,Leipzig University,DE,155,rated
+climate-modelling,I4210144776,Earth System Science Interdisciplinary Center,US,154,over the limit for its country
+climate-modelling,I2799803557,Barcelona Supercomputing Center,ES,153,rated
+climate-modelling,I1330347796,United States Department of Defense,US,151,left out: government body or funder
+climate-modelling,I135310074,University of Wisconsin–Madison,US,150,over the limit for its country
+climate-modelling,I74801974,The University of Tokyo,JP,146,rated
+climate-modelling,I148283060,Lawrence Berkeley National Laboratory,US,145,"rated with University of California, Berkeley"
+climate-modelling,I4405259391,Climate Change Research Centre,AU,145,rated with UNSW Sydney
+climate-modelling,I145608581,University of Miami,US,144,over the limit for its country
+climate-modelling,I20231570,Peking University,CN,143,rated
+climate-modelling,I1286406326,Bureau of Meteorology,AU,141,rated
+climate-modelling,I24943067,Fudan University,CN,140,rated
+climate-modelling,I4210093799,NOAA National Centers for Environmental Prediction,US,140,over the limit for its country
+climate-modelling,I899635006,Université Grenoble Alpes,FR,140,rated
+climate-modelling,I99065089,Tsinghua University,CN,140,rated
+climate-modelling,I4210096500,Institute of Atmospheric Sciences and Climate,IT,137,rated
+climate-modelling,I130769515,Pennsylvania State University,US,136,rated: added by hand
+climate-modelling,I106785703,Institut polytechnique de Grenoble,FR,131,rated with Université Grenoble Alpes
+climate-modelling,I204250578,"University of California, Irvine",US,131,over the limit for its country
+climate-modelling,I4210123595,Muséum national d'Histoire naturelle,FR,131,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I4210154188,Laboratoire d'Océanographie et du Climat : Expérimentations et Approches Numériques,FR,131,"rated with IPSL, Paris"
+climate-modelling,I47508984,Imperial College London,GB,131,rated
+climate-modelling,I2801997990,Japan Meteorological Agency,JP,129,rated
+climate-modelling,I4210100914,Ministry of Earth Sciences,IN,129,left out: government body or funder
+climate-modelling,I8204097,Ludwig-Maximilians-Universität München,DE,129,rated
+climate-modelling,I4210108282,CICERO Center for International Climate Research,NO,128,rated
+climate-modelling,I205783295,Cornell University,US,127,over the limit for its country
+climate-modelling,I3130687028,United States Department of the Navy,US,127,over the limit for its country
+climate-modelling,I4210141476,Institute of Tibetan Plateau Research,CN,127,rated
+climate-modelling,I86987016,KTH Royal Institute of Technology,SE,127,rated
+climate-modelling,I118564535,University of Bern,CH,126,rated
+climate-modelling,I4210139971,Direction Générale Déléguée aux Ressources,FR,125,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I4210127390,State Council of the People's Republic of China,CN,124,left out: government body or funder
+climate-modelling,I4210161097,Bolin Centre for Climate Research,SE,124,rated with Stockholm University
+climate-modelling,I76214153,Lanzhou University,CN,124,rated
+climate-modelling,I1281210470,CSIRO Oceans and Atmosphere,AU,123,rated with CSIRO
+climate-modelling,I2801339556,Government of the Republic of Korea,KR,123,left out: government body or funder
+climate-modelling,I4387154391,Observatoire des Sciences de l'Univers de Grenoble,FR,123,rated with Grenoble Alpes University
+climate-modelling,I4391768099,State Key Laboratory of Earth Surface Processes and Resource Ecology,CN,123,rated with Beijing Normal University
+climate-modelling,I4210113896,Qingdao National Laboratory for Marine Science and Technology,CN,121,rated with Ocean University of China
+climate-modelling,I4210121220,Institut des Géosciences de l'Environnement,FR,121,rated with Grenoble Alpes University
+climate-modelling,I4210150872,Délégation Alpes,FR,121,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I141596103,University of Lisbon,PT,120,rated with Instituto Superior Técnico
+climate-modelling,I124357947,University of London,GB,118,"left out: network, umbrella body, wrong or doubled record"
+climate-modelling,I1313323035,Russian Academy of Sciences,RU,117,left out: government body or funder
+climate-modelling,I27841520,NOAA Pacific Marine Environmental Laboratory,US,116,over the limit for its country
+climate-modelling,I37461747,Wuhan University,CN,114,rated
+climate-modelling,I79272384,"University of Maryland, Baltimore County",US,112,over the limit for its country
+climate-modelling,I881427289,University of Gothenburg,SE,112,rated
+climate-modelling,I1329765538,Universities Space Research Association,US,111,over the limit for its country
+climate-modelling,I36234482,University of Bristol,GB,111,rated
+climate-modelling,I1319328641,British Antarctic Survey,GB,110,rated
+climate-modelling,I1299204452,Oeschger Centre for Climate Change Research,CH,109,rated with University of Bern
+climate-modelling,I138006243,University of Arizona,US,109,over the limit for its country
+climate-modelling,I193662353,Utrecht University,NL,109,rated
+climate-modelling,I1118541,University of East Anglia,GB,108,rated
+climate-modelling,I2279609970,Université de Lille,FR,107,rated
+climate-modelling,I392282,"University at Albany, State University of New York",US,106,over the limit for its country
+climate-modelling,I4388446413,Meteorological Research Institute,JP,106,rated with Japan Meteorological Agency
+climate-modelling,I1286959531,United Nations,US,105,left out: government body or funder
+climate-modelling,I4210151455,"Ministry of Science, Technology and Innovation",BR,104,left out: government body or funder
+climate-modelling,I59553526,Stony Brook University,US,103,over the limit for its country
+climate-modelling,I136199984,Harvard University,US,101,over the limit for its country
+climate-modelling,I4210123210,Laboratoire d'Optique Atmosphérique,FR,101,rated with University of Lille
+climate-modelling,I913481162,Wageningen University & Research,NL,101,rated
+climate-modelling,I1324989862,Federal Office of Meteorology and Climatology MeteoSwiss,CH,99,rated
+climate-modelling,I2801247003,United Nations Economic and Social Council,US,99,left out: government body or funder
+climate-modelling,I40347166,University of Chicago,US,99,"tied at the cut, not taken"
+climate-modelling,I1333651918,Indian Institute of Tropical Meteorology,IN,,rated: added by hand
+climate-modelling,I200202764,National Institute for Environmental Studies,JP,,rated: added by hand
+climate-modelling,I4210111827,CMCC Foundation - Euro-Mediterranean Center on Climate Change,IT,,rated: added by hand
+climate-modelling,I157614274,University of Cape Town,ZA,,rated: added by hand
+climate-modelling,I80849659,Instituto Nacional de Pesquisas Espaciais,BR,,rated: added by hand
+climate-modelling,I4210128969,Alphabet (United States),US,,rated: added by hand
+climate-modelling,I4921948,Pusan National University,KR,,rated: added by hand
+climate-modelling,I212119943,University of Victoria,CA,,rated: added by hand

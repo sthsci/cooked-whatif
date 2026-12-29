@@ -1,0 +1,100 @@
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_superconducting,n_ions,n_atoms,n_photons,n_spins,n_topology,n_correction,n_algorithms,n_simulation,n_networks
+university-of-science-and-technology-of-china,University of Science and Technology of China,USTC,,Hefei,China,ea,31.864,117.281,04c4dkn09,I126520041,university,432,1840,,92,14,37,113,12,9,63,77,51,395
+mit,MIT,MIT,,Cambridge,United States,na,42.375,-71.106,042nb2s44,I63966007,university,389,771,,86,19,40,30,5,3,67,114,29,77
+ibm-research,IBM Research,IBM,,Armonk,United States,na,41.126,-73.714,05hh8d621,I1341412227,company,364,624,,97,,44,,2,3,80,114,116,16
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,335,1071,,75,29,45,37,12,9,57,110,63,142
+nist,NIST,NIST,,Gaithersburg,United States,na,39.143,-77.201,05xpvk416,I1321296531,institute,334,767,,73,52,46,32,7,7,72,71,25,57
+caltech,Caltech,Caltech,,Pasadena,United States,na,34.148,-118.145,05dxps055,I122411786,university,286,472,,22,6,37,21,0,7,83,64,32,30
+university-of-waterloo,University of Waterloo,Waterloo,,Waterloo,Canada,na,43.467,-80.516,01aff2v68,I151746483,university,267,767,,28,11,32,7,4,3,83,65,35,82
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,eu,51.752,-1.256,052gg0110,I40120149,university,264,624,,24,23,34,20,4,4,64,67,51,55
+university-of-maryland,"University of Maryland, College Park",Maryland,,College Park,United States,na,38.981,-76.937,047s2c258,I66946132,university,260,624,,50,30,50,15,6,9,70,87,19,45
+university-of-chicago,University of Chicago,Chicago,,Chicago,United States,na,41.85,-87.65,024mw5h28,I40347166,university,247,485,,70,3,29,6,9,1,62,63,51,38
+harvard-university,Harvard University,Harvard,,Cambridge,United States,na,42.375,-71.106,03vek6s52,I136199984,university,243,432,,25,13,44,12,5,5,44,75,44,38
+national-university-of-singapore,National University of Singapore,NUS,,Singapore,Singapore,sa,1.29,103.85,01tgyzw49,I165932596,university,229,791,,31,15,29,26,3,1,30,59,34,90
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,221,436,,51,19,28,10,3,2,38,57,38,38
+google-deepmind,Google & DeepMind,Google,,Mountain View,United States,na,37.386,-122.084,02e9yx751,I4210128969,company,215,299,,54,,33,,3,1,72,57,49,
+uc-berkeley,UC Berkeley,UC Berkeley,,Berkeley,United States,na,37.872,-122.273,01an7q238,I95457486,university,215,405,,41,16,22,,2,3,33,50,39,
+sorbonne-universite,Sorbonne Université,Sorbonne,,Paris,France,eu,48.853,2.349,02en5vm52,I39804081,university,213,603,,33,6,25,31,6,1,35,38,23,59
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,193,592,,9,8,27,35,5,6,24,59,23,78
+perimeter-institute,Perimeter Institute,Perimeter,,Waterloo,Canada,na,43.467,-80.516,013m0ej23,I183974707,institute,184,420,,,,18,12,3,3,61,38,21,23
+delft-university-of-technology,Delft University of Technology,Delft,,Delft,Netherlands,eu,52.007,4.356,02e2c7k09,I98358874,university,184,386,,63,4,6,,28,1,54,39,12,86
+yale-university,Yale University,Yale,,New Haven,United States,na,41.308,-72.928,03v76x132,I32971472,university,180,309,,88,,10,,0,4,87,12,14,20
+shanghai-jiao-tong-university,Shanghai Jiao Tong University,SJTU Shanghai,,Shanghai,China,ea,31.222,121.458,0220qvk04,I183067930,university,170,681,,,,21,45,2,1,11,49,6,111
+riken,RIKEN,RIKEN,,Wako,Japan,ea,35.789,139.623,01sjwvz98,I4210110652,institute,169,432,,68,5,25,5,3,1,57,36,32,22
+inria,Inria,Inria,,Le Chesnay-Rocquencourt,France,eu,48.821,2.131,02kvxyf05,I1326498283,institute,161,403,,24,2,14,8,0,1,45,44,14,28
+university-of-innsbruck,University of Innsbruck,Innsbruck,with IQOQI Innsbruck,Innsbruck,Austria,eu,47.263,11.395,054pv6659,I190249584,university,160,377,,,42,25,14,2,2,36,50,18,51
+free-university-of-berlin,Free University of Berlin,FU Berlin,,Berlin,Germany,eu,52.524,13.411,046ak2485,I75951250,university,158,263,,,3,11,,0,5,38,29,15,30
+university-of-toronto,University of Toronto,Toronto,,Toronto,Canada,na,43.706,-79.399,03dbr7087,I185261750,university,156,331,,,3,23,32,2,0,16,44,60,33
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,147,500,,37,3,17,13,3,0,50,53,36,43
+los-alamos-national-laboratory,Los Alamos National Laboratory,Los Alamos,,Los Alamos,United States,na,35.888,-106.307,01e41cf67,I1343871089,institute,144,288,,,2,18,,2,0,,91,59,
+zhejiang-university,Zhejiang University,Zhejiang,,Hangzhou,China,ea,30.294,120.161,00a2xv884,I76130692,university,138,536,,47,,14,24,6,2,9,30,8,59
+university-of-queensland,University of Queensland,Queensland,,Brisbane,Australia,anz,-27.468,153.028,00rqy9422,I165143802,university,137,469,,18,16,9,30,9,0,63,20,,35
+icfo,"ICFO, Barcelona",ICFO,,Barcelona,Spain,eu,41.389,2.159,03g5ew477,I179630473,institute,132,342,,,5,9,20,0,0,,22,9,55
+universite-paris-saclay,Université Paris-Saclay,Paris-Saclay,,Gif-sur-Yvette,France,eu,48.683,2.133,03xjwb503,I277688954,university,132,356,,28,2,17,37,9,1,22,20,13,40
+technical-university-of-munich,Technical University of Munich,TU Munich,,Munich,Germany,eu,48.137,11.575,02kkvpp62,I62916508,university,131,356,,19,,12,,0,1,13,46,13,26
+psl-university,"PSL University, Paris",PSL Paris,,Paris,France,eu,48.853,2.349,013cjyk83,I2746051580,university,125,306,,28,5,19,18,0,0,18,15,,22
+university-college-london,University College London,UCL,,London,United Kingdom,eu,51.509,-0.126,02jx3x895,I45129253,university,121,286,,11,4,14,,2,2,40,42,32,15
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,eu,51.509,-0.126,041kmwe10,I47508984,university,121,350,,,20,23,17,2,0,24,49,32,24
+stanford-university,Stanford University,Stanford,,Stanford,United States,na,37.424,-122.166,00f54p054,I97018004,university,121,245,,15,3,10,6,0,0,26,22,7,16
+university-of-sydney,University of Sydney,Sydney,,Sydney,Australia,anz,-33.868,151.207,0384j8v12,I129604602,university,120,241,,14,17,,8,2,3,78,24,10,
+forschungszentrum-julich,Forschungszentrum Jülich,Jülich,,Jülich,Germany,eu,50.921,6.363,02nv7yv05,I171892758,institute,118,301,,66,11,15,,9,4,53,45,25,
+oak-ridge-national-laboratory,Oak Ridge National Laboratory,Oak Ridge,,Oak Ridge,United States,na,36.01,-84.27,01qz5mb56,I1289243028,institute,115,274,,9,4,19,10,0,0,,39,35,41
+university-of-vienna,University of Vienna,Vienna,,Vienna,Austria,eu,48.208,16.372,03prydq77,I129774422,university,115,283,,8,,8,24,3,0,,,,66
+university-of-bristol,University of Bristol,Bristol,,Bristol,United Kingdom,eu,51.455,-2.597,0524sp257,I36234482,university,114,305,,,4,11,32,5,0,15,27,10,41
+university-of-copenhagen,University of Copenhagen,Copenhagen,,Copenhagen,Denmark,eu,55.676,12.566,035b05819,I124055696,university,110,276,,32,5,7,11,7,1,16,14,20,33
+microsoft-research,Microsoft Research,Microsoft,,Redmond,United States,na,47.674,-122.122,00d0nc645,I1290206253,company,109,209,,12,,20,,3,7,43,42,11,
+university-of-geneva,University of Geneva,Geneva,,Geneva,Switzerland,eu,46.202,6.146,01swzsf04,I114457229,university,108,232,,,,5,13,1,0,,,,56
+tu-wien,"TU Wien, Vienna",TU Wien,,Vienna,Austria,eu,48.208,16.372,04d836q62,I145847075,university,107,251,,7,3,6,17,3,0,,,,66
+ecole-normale-superieure,"École Normale Supérieure, Paris",ENS Paris,,Paris,France,eu,48.853,2.349,05a0dhs15,I29607241,institute,106,241,,21,3,14,17,0,0,16,,,16
+nanyang-technological-university,Nanyang Technological University,NTU,,Singapore,Singapore,sa,1.29,103.85,02e7b5302,I172675005,university,105,391,,21,5,15,13,3,0,17,29,14,38
+sustech,"SUSTech, Shenzhen",SUSTech,,Shenzhen,China,ea,22.546,114.068,049tv2d57,I3045169105,university,104,377,,36,7,19,5,7,2,19,37,19,39
+university-of-michigan,University of Michigan,Michigan,,Ann Arbor,United States,na,42.278,-83.741,00jmfr291,I27837315,university,102,246,,26,5,15,,2,0,20,34,12,19
+lmu-munich,LMU Munich,LMU Munich,,Munich,Germany,eu,48.137,11.575,05591te55,I8204097,university,100,254,,14,4,23,,0,1,12,36,14,28
+mpi-of-quantum-optics,"MPI of Quantum Optics, Garching",MPQ Garching,,Garching,Germany,eu,48.249,11.651,01vekys64,I4210120293,institute,99,239,,,10,24,,0,1,10,26,7,35
+rwth-aachen-university,RWTH Aachen University,Aachen,,Aachen,Germany,eu,50.777,6.083,04xfq0f34,I887968799,university,97,213,,32,6,8,,7,3,45,35,13,
+universite-paris-cite,Université Paris Cité,Paris Cité,,Paris,France,eu,48.853,2.349,05f82e368,I204730241,university,92,244,,21,3,10,21,3,1,17,38,10,21
+university-of-technology-sydney,University of Technology Sydney,UTS,,Sydney,Australia,anz,-33.868,151.207,03f0f6041,I114017466,university,91,296,,10,3,5,23,1,0,19,39,8,20
+beijing-university-of-posts-and-telecommunications,Beijing University of Posts and Telecommunications,BUPT,,Beijing,China,ea,39.907,116.397,04w9fbh59,I139759216,university,90,713,,,,,13,9,0,11,52,8,177
+nanjing-university,Nanjing University,Nanjing,,Nanjing,China,ea,32.062,118.778,01rxvg760,I881766915,university,89,499,,75,,16,34,5,0,8,17,,81
+ntt,NTT,NTT,,Tokyo,Japan,ea,35.69,139.753,00berct97,I2251713219,company,88,329,,15,,9,7,4,0,29,27,11,52
+university-of-cambridge,University of Cambridge,Cambridge,,Cambridge,United Kingdom,eu,52.2,0.117,013meh722,I241749,university,87,291,,,,7,,2,2,16,31,30,41
+beijing-academy-of-quantum-information-sciences,Beijing Academy of Quantum Information Sciences,BAQIS,,Beijing,China,ea,39.908,116.397,04nqf9k60,I4210150858,institute,86,304,,36,12,20,12,3,2,19,27,21,53
+fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,85,342,,9,,8,20,0,1,8,25,8,49
+chalmers-university-of-technology,Chalmers University of Technology,Chalmers,,Gothenburg,Sweden,eu,57.707,11.967,040wg7k59,I66862912,university,84,179,,43,3,13,,0,0,17,12,11,15
+leiden-university,Leiden University,Leiden,,Leiden,Netherlands,eu,52.158,4.493,027bh9e22,I121797337,university,83,163,,10,3,10,4,3,1,15,42,29,
+shanxi-university,"Shanxi University, Taiyuan",Shanxi,,Taiyuan,China,ea,37.869,112.56,03y3e3s17,I181877577,university,83,588,,,5,15,20,6,0,16,,,103
+university-of-colorado-boulder,University of Colorado Boulder,Colorado,,Boulder,United States,na,40.015,-105.271,02ttsq026,I188538660,university,83,237,,29,22,13,,2,5,18,14,11,
+princeton-university,Princeton University,Princeton,,Princeton,United States,na,40.349,-74.659,00hx57361,I20089843,university,83,214,,32,,10,,2,1,14,18,7,
+epfl,"EPFL, Lausanne",EPFL,,Lausanne,Switzerland,eu,46.516,6.633,02s376052,I5124864,university,83,158,,15,,11,8,3,0,,27,23,
+university-of-southern-california,University of Southern California,USC,,Los Angeles,United States,na,34.052,-118.244,03taz7m60,I1174212,university,81,269,,23,,11,,1,2,27,48,7,
+nasa-ames,NASA Ames,NASA Ames,,Mountain View,United States,na,37.386,-122.084,02acart68,I1280536761,institute,81,146,,8,,7,,0,1,8,52,24,
+quantinuum,Quantinuum,Quantinuum,,Cambridge,United Kingdom,eu,52.2,0.117,0507j3z22,I4396570559,company,80,137,,,4,,,0,1,14,23,36,
+sapienza-university-of-rome,Sapienza University of Rome,Sapienza,,Rome,Italy,eu,41.892,12.511,02be6w209,I861853513,university,79,195,,8,,10,39,6,0,,26,8,32
+uc-santa-barbara,UC Santa Barbara,UC Santa Barbara,,Santa Barbara,United States,na,34.421,-119.698,02t274463,I154570441,university,76,163,,37,2,11,7,2,7,29,18,10,
+mpi-for-the-science-of-light,"MPI for the Science of Light, Erlangen",MPL Erlangen,,Erlangen,Germany,eu,49.591,11.008,020as7681,I4210110240,institute,75,239,,,,5,22,2,0,10,,,29
+institute-of-physics,"Institute of Physics, CAS Beijing",CAS Physics,,Beijing,China,ea,39.907,116.397,05cvf7v30,I4210159876,institute,75,247,,47,,11,5,4,3,9,14,13,20
+university-of-the-basque-country,University of the Basque Country,Basque Country,,Leioa,Spain,eu,43.327,-2.989,000xsnr85,I169108374,university,74,265,,28,17,19,6,0,0,8,39,22,
+ulm-university,Ulm University,Ulm,,Ulm,Germany,eu,48.398,9.992,032000t02,I196349391,university,73,216,,12,12,13,17,7,0,9,,6,25
+grenoble-alpes-university,Grenoble Alpes University,Grenoble,,Saint-Martin-d'Hères,France,eu,45.179,5.763,02rx3b187,I899635006,university,73,187,,30,,9,5,6,0,13,,,13
+university-of-sherbrooke,University of Sherbrooke,Sherbrooke,with the Institut quantique,Sherbrooke,Canada,na,45.4,-71.899,00kybxq39,I135117807,university,72,144,,43,,5,,2,0,25,,,
+osaka-university,Osaka University,Osaka,,Osaka,Japan,ea,34.694,135.501,035t8zc32,I98285908,university,68,221,,,5,10,7,0,0,21,43,25,24
+university-of-strathclyde,"University of Strathclyde, Glasgow",Strathclyde,,Glasgow,United Kingdom,eu,55.865,-4.258,00n3w3b69,I181647926,university,66,139,,,3,7,11,0,0,7,11,10,29
+university-of-york,University of York,York,,York,United Kingdom,eu,53.958,-1.083,04m01e293,I52099693,university,66,204,,,,,,0,0,,,,51
+technical-university-of-denmark,Technical University of Denmark,DTU,,Kongens Lyngby,Denmark,eu,55.77,12.504,04qtj9h94,I96673099,university,66,184,,,,,11,3,0,10,,13,49
+italian-institute-of-technology,"Italian Institute of Technology, Genoa",IIT Genoa,,Genoa,Italy,eu,44.405,8.944,042t93s57,I30771326,institute,65,189,,,4,8,,2,0,,13,,
+university-of-warsaw,University of Warsaw,Warsaw,,Warsaw,Poland,eu,52.23,21.012,039bjqg32,I4654613,university,65,228,,,,,15,0,3,7,,,21
+university-of-amsterdam,University of Amsterdam,Amsterdam,,Amsterdam,Netherlands,eu,52.374,4.89,04dkp9463,I887064364,university,65,184,,,8,6,,2,0,11,22,12,13
+university-of-nottingham,University of Nottingham,Nottingham,,Nottingham,United Kingdom,eu,52.954,-1.15,01ee9ar58,I142263535,university,64,151,,,3,12,,0,1,,,,
+russian-quantum-center,"Russian Quantum Center, Moscow",RQC Moscow,,Moscow,Russia,eu,55.752,37.616,03v8t4025,I4210139586,institute,62,279,,44,13,,11,0,0,10,16,10,53
+university-of-stuttgart,University of Stuttgart,Stuttgart,,Stuttgart,Germany,eu,48.782,9.177,04vnq7t77,I100066346,university,61,179,,15,4,8,17,7,0,9,19,7,25
+nanjing-university-of-posts-and-telecommunications,Nanjing University of Posts and Telecommunications,NJUPT,,Nanjing,China,ea,32.062,118.778,043bpky34,I41198531,university,61,344,,8,,,24,0,0,9,12,,119
+university-of-florence,University of Florence,Florence,,Florence,Italy,eu,43.779,11.246,04jr1s763,I45084792,university,61,207,,,6,6,7,2,0,,19,,32
+unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,42,199,qubits in silicon,,,,6,5,0,11,15,6,18
+duke-university,Duke University,Duke,,Durham,United States,na,35.994,-78.899,00py81415,I170897317,university,73,186,trapped ions,,29,7,,0,0,38,14,14,18
+weizmann-institute-of-science,Weizmann Institute of Science,Weizmann,,Rehovot,Israel,me,31.894,34.812,0316ej306,I53964585,university,,,"ions, atoms and theory",,6,,,0,1,10,,,
+aalto-university,Aalto University,Aalto,,Espoo,Finland,eu,60.205,24.652,020hwjq30,I9927081,university,59,204,superconducting circuits and very cold electronics,41,,,5,2,0,14,,,
+university-of-wisconsin-madison,University of Wisconsin–Madison,Wisconsin,,Madison,United States,na,43.073,-89.401,01y2jtd41,I135310074,university,64,137,neutral atoms and superconducting circuits,41,,,,2,0,22,21,15,
+sandia-national-laboratories,Sandia National Laboratories,Sandia,,Albuquerque,United States,na,35.084,-106.651,01apwpt12,I4210104735,institute,68,162,"ion traps for other groups, and silicon",8,16,,5,2,0,9,17,17,
+ionq,IonQ,IonQ,,College Park,United States,na,38.982,-76.929,02ft1jb97,I4210119158,company,62,,sells trapped-ion computers,,20,5,,0,0,16,13,8,
+harish-chandra-research-institute,"Harish-Chandra Research Institute, Prayagraj",HRI,,Prayagraj,India,sa,25.445,81.843,0165d9303,I35409948,institute,,173,"the theory of entanglement, in India",,,,,0,0,,,,18
+tel-aviv-university,Tel Aviv University,Tel Aviv,,Tel Aviv,Israel,me,32.081,34.781,04mhzgx49,I16391192,university,,,foundations and quantum thermodynamics,,,,9,2,0,,,7,13

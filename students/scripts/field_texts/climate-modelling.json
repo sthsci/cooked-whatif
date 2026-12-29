@@ -1,0 +1,114 @@
+{
+ "model": "Snowball Earth: dim the sun a little, and try to get back",
+ "lede": "They keep a second Earth in a computer, and ask it what we would rather not try on the first. We asked Claude Opus 5.6 what it thinks of the climate modellers at <b>{n}</b> places: who knows the clouds, who knows the ice, and who still understands the Fortran.",
+ "lab_h": "Turn down the sun",
+ "lab_sub": "Ice is bright, and sends sunlight back. So cold makes ice, and ice makes cold. Dim the sun by a few per cent and the ice creeps down from the poles. A little more, and it runs to the equator by itself. Then turn the sun back up, and see how little that helps. This is a cartoon of a planet, not a forecast for ours.",
+ "lab_src": "An energy balance model after <a href=\"https://doi.org/10.3402/tellusa.v21i5.10109\">Budyko (1969)</a> and <a href=\"https://doi.org/10.1175/1520-0450(1969)008&lt;0392:AGCMBO&gt;2.0.CO;2\">Sellers (1969)</a>, in the form reviewed by <a href=\"https://doi.org/10.1029/RG019i001p00091\">North and colleagues (1981)</a>, where the planet freezes over when the sun loses about a tenth. The numbers are the standard ones of <a href=\"https://doi.org/10.21105/joss.00659\">climlab (Rose, 2018)</a>: heat to space 210 + 2 W/m² for each °C, ice below −10 °C, 62% of the sunlight sent back by ice. We soften the edge of the ice a little. Each doubling of carbon dioxide adds 3.93 W/m² (<a href=\"https://doi.org/10.1017/9781009157896.009\">IPCC, 2021</a>). Far above today's amounts that rule is stretched beyond its use: a full climate model was still frozen at 550 times today's carbon dioxide (<a href=\"https://doi.org/10.1038/nature02640\">Pierrehumbert, 2004</a>). There are no seasons, continents or moving clouds here. Heat simply spreads towards the poles, and the sea is one shallow layer.",
+ "checked": " According to PubMed, <a href=\"https://doi.org/10.1038/35041539\">Cox 2000 was at the Hadley Centre of the Met Office, then in Bracknell</a>; <a href=\"https://doi.org/10.1038/nature03089\">Stott 2004 at the Met Office's unit in Reading</a>. The first pages of the papers give <a href=\"https://doi.org/10.3402/tellusa.v13i2.9491\">Stommel 1961 at Harvard</a> and <a href=\"https://doi.org/10.3402/tellusa.v21i5.10109\">Budyko 1969 at the Main Geophysical Observatory in Leningrad</a>.",
+ "found": [
+  [
+   1896,
+   "Arrhenius",
+   "What carbon dioxide does to the warmth of the ground, worked out by hand, latitude by latitude.",
+   "Stockholms Högskola, today's Stockholm University",
+   "stockholm-university",
+   "10.1080/14786449608620846"
+  ],
+  [
+   1956,
+   "Phillips",
+   "Starting from air at rest, a computer makes its own jet stream and westerly winds.",
+   "Institute for Advanced Study, Princeton",
+   null,
+   "10.1002/qj.49708235202"
+  ],
+  [
+   1961,
+   "Stommel",
+   "Warmth and salt can drive an ocean current in two steady ways, not just one.",
+   "Harvard",
+   null,
+   "10.3402/tellusa.v13i2.9491"
+  ],
+  [
+   1967,
+   "Manabe and Wetherald",
+   "Double the carbon dioxide, let the air stay as damp as before, and the ground warms by about 2 °C.",
+   "Geophysical Fluid Dynamics Laboratory, then in Washington",
+   "gfdl",
+   "10.1175/1520-0469(1967)024<0241:TEOTAW>2.0.CO;2"
+  ],
+  [
+   1969,
+   "Budyko",
+   "A little less sunlight, and ice could cover the Earth: the model above.",
+   "Main Geophysical Observatory, Leningrad; in the same year <a href=\"https://doi.org/10.1175/1520-0450(1969)008&lt;0392:AGCMBO&gt;2.0.CO;2\">Sellers in Arizona</a>",
+   null,
+   "10.3402/tellusa.v21i5.10109"
+  ],
+  [
+   1976,
+   "Hasselmann",
+   "Day-to-day weather, added up, is enough to make the climate wander.",
+   "Max Planck Institute for Meteorology, Hamburg",
+   "mpi-for-meteorology",
+   "10.3402/tellusa.v28i6.11316"
+  ],
+  [
+   1986,
+   "Cane and colleagues",
+   "A model of the Pacific and its winds forecasts El Niño a year or more ahead.",
+   "Lamont–Doherty, Columbia",
+   "columbia-university",
+   "10.1038/321827a0"
+  ],
+  [
+   1998,
+   "Hoffman and colleagues",
+   "Rocks in Namibia suggest that the Earth once froze over, and that volcanic gas thawed it.",
+   "Harvard, with Maryland",
+   null,
+   "10.1126/science.281.5381.1342"
+  ],
+  [
+   2000,
+   "Cox and colleagues",
+   "In a model with living forests and soils, warming turns the land from a carbon sink into a source.",
+   "Met Office Hadley Centre, Bracknell",
+   "met-office",
+   "10.1038/35041539"
+  ],
+  [
+   2004,
+   "Stott and colleagues",
+   "Our emissions very likely at least doubled the risk of a summer as hot as Europe's in 2003.",
+   "Met Office, Reading, with Oxford",
+   "met-office",
+   "10.1038/nature03089"
+  ],
+  [
+   2006,
+   "Goswami and colleagues",
+   "Over central India the heaviest monsoon rains became more frequent between 1951 and 2000.",
+   "Indian Institute of Tropical Meteorology, Pune, with IISc Bangalore",
+   "indian-institute-of-tropical-meteorology",
+   "10.1126/science.1132027"
+  ],
+  [
+   2007,
+   "Miura and colleagues",
+   "A model of the whole globe, fine enough for storm clouds, follows a vast patch of rain eastwards.",
+   "JAMSTEC, Yokohama, with Tokyo",
+   "jamstec",
+   "10.1126/science.1148443"
+  ],
+  [
+   2023,
+   "Lam and colleagues",
+   "A network that learnt from past weather beats the best single forecast on most counts, in a minute.",
+   "Google DeepMind, London",
+   "google-deepmind",
+   "10.1126/science.adi2336"
+  ]
+ ]
+}

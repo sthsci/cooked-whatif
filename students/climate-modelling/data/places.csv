@@ -1,0 +1,94 @@
+id,place,short,includes,city,country,region,lat,lon,ror,openalex,kind,highly_cited,papers,added_because,n_atmosphere,n_ocean,n_clouds,n_ice,n_carbon,n_past,n_extremes,n_regional,n_seasons,n_supercomputers,n_learning,n_policy
+ncar,"NCAR, Boulder",NCAR,,Boulder,United States,na,40.015,-105.271,05cvfcr44,I107766831,institute,875,2963,,109,260,186,98,17,23,269,62,209,86,30,148
+met-office,"Met Office, Exeter",Met Office,,Exeter,United Kingdom,eu,50.724,-3.528,01ch2yn61,I1293035123,institute,692,2245,,62,235,144,72,19,8,338,90,234,19,17,132
+eth-zurich,ETH Zurich,ETH Zurich,,Zurich,Switzerland,eu,47.367,8.55,05a28rw58,I35440088,university,598,1338,,71,90,187,27,7,12,236,52,38,12,13,95
+university-of-colorado-boulder,University of Colorado Boulder,Colorado,,Boulder,United States,na,40.015,-105.271,02ttsq026,I188538660,university,570,2106,,47,244,135,189,6,10,108,30,137,46,28,58
+institute-of-atmospheric-physics,"Institute of Atmospheric Physics, Beijing",IAP Beijing,,Beijing,China,ea,39.908,116.397,0424h4e32,I4210152758,institute,568,4773,,242,689,91,98,14,27,549,300,219,17,33,105
+columbia-university,Columbia University,Columbia,,New York,United States,na,40.714,-74.006,00hj8s172,I78577930,university,520,1677,,91,270,140,52,11,25,207,34,60,35,22,86
+university-of-reading,University of Reading,Reading,,Reading,United Kingdom,eu,51.456,-0.971,05v62cm79,I71052956,university,519,1833,,86,220,109,56,3,8,197,73,194,17,13,73
+nanjing-university-of-information-science-and-technology,Nanjing University of Information Science and Technology,NUIST,,Nanjing,China,ea,32.062,118.778,02y0rxk19,I200845125,university,474,4697,,191,591,97,85,7,21,561,262,243,27,59,83
+university-of-washington,University of Washington,Washington,,Seattle,United States,na,47.606,-122.332,00cvxb145,I201448701,university,422,1433,,55,166,135,155,2,15,63,17,59,35,12,35
+meteo-france,"Météo-France, Toulouse",Météo-France,,Toulouse,France,eu,43.604,1.444,0233st365,I4210113730,institute,422,1491,,45,112,65,61,13,4,184,51,157,42,14,60
+pacific-northwest-national-laboratory,Pacific Northwest National Laboratory,PNNL,,Richland,United States,na,46.286,-119.284,05h992307,I142606810,institute,413,1425,,48,89,167,34,7,2,129,29,25,59,18,82
+nasa-goddard,NASA Goddard,NASA Goddard,,Greenbelt,United States,na,39.005,-76.876,0171mag52,I1306266525,institute,385,1596,,33,85,81,65,9,,60,,103,22,23,
+mpi-for-meteorology,"MPI for Meteorology, Hamburg",MPI Hamburg,,Hamburg,Germany,eu,53.551,9.993,05esem239,I4210163131,institute,374,969,,59,107,104,44,19,14,73,27,32,40,,66
+university-of-oxford,University of Oxford,Oxford,,Oxford,United Kingdom,eu,51.752,-1.256,052gg0110,I40120149,university,367,1003,,53,94,66,30,3,4,182,25,76,11,13,90
+ecmwf,"ECMWF, Reading",ECMWF,,Reading,United Kingdom,eu,51.456,-0.971,014w0fd65,I154986956,institute,366,1018,,45,93,21,37,3,,81,13,273,14,29,23
+noaa,"NOAA, Boulder",NOAA Boulder,,Boulder,United States,na,40.015,-105.271,033tt8e33,I80605987,institute,366,1435,,33,145,102,55,3,,84,14,141,46,19,42
+university-of-exeter,University of Exeter,Exeter,,Exeter,United Kingdom,eu,50.724,-3.528,03yghzc09,I23923803,university,318,925,,46,112,60,33,19,6,111,30,63,11,8,88
+environment-and-climate-change-canada,Environment and Climate Change Canada,ECCC,,Ottawa,Canada,na,45.411,-75.698,026ny0e17,I1342547582,institute,317,1091,,23,67,56,97,5,,116,27,108,13,9,40
+caltech,Caltech,Caltech,,Pasadena,United States,na,34.148,-118.145,05dxps055,I122411786,university,315,1210,,50,108,72,48,7,3,72,13,50,39,8,25
+university-of-leeds,University of Leeds,Leeds,,Leeds,United Kingdom,eu,53.796,-1.548,024mrxd33,I130828816,university,313,865,,23,51,150,32,7,7,66,21,27,16,8,62
+scripps-institution-of-oceanography,Scripps Institution of Oceanography,Scripps Ocean.,with the rest of UC San Diego,La Jolla,United States,na,32.847,-117.274,04v7hvq31,I150209017,institute,306,1014,,23,163,89,34,3,8,113,24,48,13,10,29
+alfred-wegener-institute,"Alfred Wegener Institute, Bremerhaven",AWI,,Bremerhaven,Germany,eu,53.536,8.593,032e6b942,I127251866,institute,305,975,,34,95,37,230,5,23,42,27,49,6,5,14
+karlsruhe-institute-of-technology,Karlsruhe Institute of Technology,Karlsruhe,,Karlsruhe,Germany,eu,49.009,8.404,04t3en479,I102335020,university,292,976,,26,37,98,,2,5,120,35,70,34,13,37
+chinese-academy-of-meteorological-sciences,Chinese Academy of Meteorological Sciences,CAMS,,Beijing,China,ea,39.908,116.397,034b53w38,I4210133131,institute,292,2413,,101,162,54,23,3,7,271,111,144,13,23,26
+ipsl,"IPSL, Paris",IPSL,"the federation of the Paris climate laboratories: Sorbonne, Paris-Saclay, École Polytechnique, ENS",Paris,France,eu,48.853,2.349,02haar591,I4210114102,institute,289,795,,32,76,73,26,5,7,80,16,27,4,11,37
+colorado-state-university,Colorado State University,Colorado State,,Fort Collins,United States,na,40.585,-105.084,03k1gpj17,I92446798,university,287,1238,,64,127,143,27,4,,72,13,82,34,40,34
+university-of-toulouse,University of Toulouse,Toulouse,,Toulouse,France,eu,43.604,1.444,01ahyrz84,I4405258862,university,273,982,,33,98,40,29,8,,95,37,90,27,14,34
+ucla,UCLA,UCLA,,Los Angeles,United States,na,34.052,-118.244,046rm7j60,I161318765,university,265,949,,41,81,47,,3,5,121,16,26,20,9,40
+gfdl,"GFDL, Princeton",GFDL,,Princeton,United States,na,40.349,-74.659,03vmn1898,I191217947,institute,265,814,,43,138,84,38,9,3,85,17,55,19,12,22
+university-of-maryland,"University of Maryland, College Park",Maryland,,College Park,United States,na,38.981,-76.937,047s2c258,I66946132,university,260,1280,,36,117,36,68,8,,106,47,122,14,22,18
+beijing-normal-university,Beijing Normal University,Beijing Normal,,Beijing,China,ea,39.907,116.397,022k4wk35,I25254941,university,255,1490,,52,207,49,40,6,,226,57,36,,18,68
+knmi,"KNMI, De Bilt",KNMI,,De Bilt,Netherlands,eu,52.11,5.181,05dfgh554,I1309140791,institute,253,653,,24,41,26,18,2,,141,26,39,14,9,30
+unsw-sydney,UNSW Sydney,UNSW,,Sydney,Australia,anz,-33.868,151.207,03r8z3t63,I31746571,university,252,808,,35,172,21,24,2,7,189,56,,8,7,29
+nansen-center,"Nansen Center, Bergen",Nansen,,Bergen,Norway,eu,60.393,5.324,05ey0h058,I4401200256,institute,247,919,,55,121,,110,7,11,78,34,74,,12,38
+nasa-jet-propulsion-laboratory,NASA Jet Propulsion Laboratory,JPL,,Pasadena,United States,na,34.148,-118.145,027k65916,I1334627681,institute,240,998,,35,92,58,39,7,,62,,41,34,8,13
+university-of-bergen,University of Bergen,Bergen,with the Bjerknes Centre,Bergen,Norway,eu,60.393,5.324,03zga2b32,I4432739,university,235,905,,60,120,,99,7,11,77,34,43,,,38
+smhi,"SMHI, Norrköping",SMHI,,Norrköping,Sweden,eu,58.594,16.183,00hgzve81,I1293302089,institute,231,765,,25,68,56,42,4,12,107,53,31,17,5,36
+sun-yat-sen-university,Sun Yat-sen University,Sun Yat-sen,,Guangzhou,China,ea,23.117,113.25,0064kty71,I157773358,university,230,1689,,106,209,43,79,2,4,301,112,64,6,27,30
+finnish-meteorological-institute,Finnish Meteorological Institute,FMI,,Helsinki,Finland,eu,60.17,24.935,05hppb561,I1285790362,institute,229,818,,,44,51,73,3,2,36,,55,14,10,22
+nasa-giss,"NASA GISS, New York",NASA GISS,,New York,United States,na,40.714,-74.006,01cyfxe35,I116578957,institute,214,629,,27,63,84,27,6,10,48,,,14,8,31
+princeton-university,Princeton University,Princeton,,Princeton,United States,na,40.349,-74.659,00hx57361,I20089843,university,214,798,,41,108,77,32,9,3,91,17,54,23,10,24
+nasa-langley,NASA Langley,NASA Langley,,Hampton,United States,na,37.03,-76.345,0399mhs52,I1319063186,institute,212,801,,,48,58,23,,,,,,8,9,
+german-aerospace-center,German Aerospace Center,DLR,,Cologne,Germany,eu,50.933,6.95,04bwf3e34,I2898391981,institute,210,632,,15,,62,29,2,,,,34,10,17,
+stockholm-university,Stockholm University,Stockholm,,Stockholm,Sweden,eu,59.329,18.069,05f0yaq80,I161593684,university,209,715,,26,74,83,53,5,14,67,23,19,16,5,22
+csiro,CSIRO,CSIRO,,Canberra,Australia,anz,-35.283,149.128,03qn8fb07,I1292875679,institute,199,724,,48,197,43,21,12,3,108,25,32,,5,61
+lawrence-livermore-national-laboratory,Lawrence Livermore National Laboratory,Livermore,,Livermore,United States,na,37.682,-121.768,041nk4h53,I1282311441,institute,185,540,,21,37,65,17,,4,36,,,35,16,
+tropos,"TROPOS, Leipzig",TROPOS,,Leipzig,Germany,eu,51.34,12.371,03a5xsc56,I4210117062,institute,181,461,,,,94,,,,,,,15,,
+potsdam-institute-for-climate-impact-research,Potsdam Institute for Climate Impact Research,PIK,,Potsdam,Germany,eu,52.399,13.066,03e8s1d88,I60200437,institute,176,373,,20,47,20,,7,4,101,20,,,,57
+university-of-hamburg,University of Hamburg,Hamburg,,Hamburg,Germany,eu,53.551,9.993,00g30e956,I159176309,university,174,641,,26,63,37,54,13,5,60,24,44,14,,40
+nanjing-university,Nanjing University,Nanjing,,Nanjing,China,ea,32.062,118.778,01rxvg760,I881766915,university,174,1436,,85,125,29,35,,,180,93,50,19,17,
+norwegian-meteorological-institute,Norwegian Meteorological Institute,MET Norway,,Oslo,Norway,eu,59.913,10.746,001n36p86,I1314042554,institute,173,480,,,,33,52,3,,63,15,52,,11,26
+us-national-weather-service,US National Weather Service,US Weather Service,,Silver Spring,United States,na,38.991,-77.026,00tgqzw13,I4210095787,institute,171,1065,,30,133,,20,,,85,,140,10,19,
+university-of-hawaii,University of Hawaii,Hawaii,,Honolulu,United States,na,21.307,-157.858,01wspgy28,I117965899,university,170,908,,45,243,19,,,8,83,46,31,,,19
+university-of-bremen,University of Bremen,Bremen,,Bremen,Germany,eu,53.076,8.807,04ers2y35,I180437899,university,170,473,,,,25,106,3,12,,,,,7,
+german-weather-service,German Weather Service,DWD,,Offenbach,Germany,eu,50.101,8.766,02nrqs528,I172825728,institute,168,614,,19,,23,,3,,,26,95,26,10,12
+ocean-university-of-china,"Ocean University of China, Qingdao",Ocean U. China,,Qingdao,China,ea,36.065,120.38,04rdtx186,I59028903,university,159,1225,,53,277,27,79,,4,87,30,39,,11,17
+jamstec,"JAMSTEC, Yokosuka",JAMSTEC,,Yokosuka,Japan,ea,35.284,139.667,059qg2m13,I1315852903,institute,157,861,,50,145,28,19,6,7,77,30,81,20,13,32
+university-of-melbourne,University of Melbourne,Melbourne,,Melbourne,Australia,anz,-37.814,144.963,01ej9dk98,I165779595,university,156,559,,30,85,17,20,6,6,114,17,30,,5,45
+leipzig-university,Leipzig University,Leipzig,,Leipzig,Germany,eu,51.34,12.371,03s7gtk40,I926574661,university,155,399,,,,55,29,,,,,,19,8,19
+barcelona-supercomputing-center,Barcelona Supercomputing Center,BSC,,Barcelona,Spain,eu,41.389,2.159,05sd8tv96,I2799803557,institute,153,424,,13,53,,31,2,,65,,51,5,6,17
+university-of-tokyo,University of Tokyo,Tokyo,,Tokyo,Japan,ea,35.69,139.692,057zh3y96,I74801974,university,146,893,,52,127,42,27,,14,98,30,62,28,6,40
+peking-university,Peking University,Peking,,Beijing,China,ea,39.907,116.397,02v51f717,I20231570,university,143,904,,36,74,69,,8,19,83,19,29,13,16,29
+bureau-of-meteorology,"Bureau of Meteorology, Melbourne",BoM,,Melbourne,Australia,anz,-37.814,144.963,04dkp1p98,I1286406326,institute,141,693,,36,147,34,,3,,87,26,76,,,14
+fudan-university,Fudan University,Fudan,,Shanghai,China,ea,31.222,121.458,013q1eq08,I24943067,university,140,1090,,62,168,19,23,4,3,117,53,71,,16,21
+grenoble-alpes-university,Grenoble Alpes University,Grenoble,,Saint-Martin-d'Hères,France,eu,45.179,5.763,02rx3b187,I899635006,university,140,447,,15,51,,31,4,3,75,,17,,,18
+tsinghua-university,Tsinghua University,Tsinghua,,Beijing,China,ea,39.907,116.397,03cve4549,I99065089,university,140,713,,24,63,,,,,97,34,28,,20,28
+isac,"ISAC, Bologna",ISAC,,Bologna,Italy,eu,44.522,11.338,00n8ttd98,I4210096500,institute,137,525,,19,,31,,,,60,,35,,4,
+imperial-college-london,Imperial College London,Imperial,,London,United Kingdom,eu,51.509,-0.126,041kmwe10,I47508984,university,131,369,,18,,60,,4,,46,,29,7,7,30
+japan-meteorological-agency,Japan Meteorological Agency,JMA,with its research institute in Tsukuba,Tokyo,Japan,ea,35.69,139.692,02772kk97,I2801997990,institute,129,837,,47,59,37,16,,,114,36,113,18,,15
+lmu-munich,LMU Munich,LMU Munich,,Munich,Germany,eu,48.137,11.575,05591te55,I8204097,university,129,468,,17,,28,,3,,48,15,49,32,12,27
+cicero,"CICERO, Oslo",CICERO,,Oslo,Norway,eu,59.913,10.746,01gw5dy53,I4210108282,institute,128,,,,,50,,6,,50,,,,,42
+institute-of-tibetan-plateau-research,Institute of Tibetan Plateau Research,ITP Beijing,,Beijing,China,ea,39.907,116.397,03zn6c508,I4210141476,institute,127,634,,36,38,20,,6,12,84,49,,,,25
+kth,"KTH, Stockholm",KTH,,Stockholm,Sweden,eu,59.329,18.069,026vcq606,I86987016,university,127,474,,18,49,49,35,,11,50,15,17,12,,15
+university-of-bern,University of Bern,Bern,,Bern,Switzerland,eu,46.948,7.447,02k7v4d05,I118564535,university,126,412,,26,38,20,,5,4,88,18,,,5,37
+lanzhou-university,Lanzhou University,Lanzhou,,Lanzhou,China,ea,36.057,103.84,01mkqqe32,I76214153,university,124,1170,,61,73,47,,,3,127,61,38,7,6,24
+wuhan-university,Wuhan University,Wuhan,,Wuhan,China,ea,30.583,114.267,033vjfk17,I37461747,university,114,735,,,51,23,32,,,103,18,,,25,13
+university-of-gothenburg,University of Gothenburg,Gothenburg,,Gothenburg,Sweden,eu,57.707,11.967,01tm6cn81,I881427289,university,112,380,,21,,22,26,5,3,60,23,,,,13
+university-of-bristol,University of Bristol,Bristol,,Bristol,United Kingdom,eu,51.455,-2.597,0524sp257,I36234482,university,111,,,13,,19,27,6,8,70,,,,6,38
+british-antarctic-survey,British Antarctic Survey,BAS,,Cambridge,United Kingdom,eu,52.2,0.117,01rhff309,I1319328641,institute,110,,,,65,23,58,,3,,,,,8,
+utrecht-university,Utrecht University,Utrecht,,Utrecht,Netherlands,eu,52.091,5.122,04pp8hn57,I193662353,university,109,342,,,44,,19,4,9,,,19,,13,48
+university-of-east-anglia,University of East Anglia,East Anglia,,Norwich,United Kingdom,eu,52.628,1.298,026k5mg93,I1118541,university,108,366,,,50,19,36,6,,50,13,,,,36
+university-of-lille,University of Lille,Lille,,Lille,France,eu,50.634,3.055,02kzqn938,I2279609970,university,107,390,,,,22,,,,,,,8,,
+wageningen-university-research,Wageningen University & Research,Wageningen,,Wageningen,Netherlands,eu,51.97,5.667,04qw24q55,I913481162,university,101,,,,,,17,7,,50,,,24,,24
+meteoswiss,MeteoSwiss,MeteoSwiss,,Zurich,Switzerland,eu,47.367,8.55,03wbkx358,I1324989862,institute,99,,,,,20,,,,,16,38,,,
+indian-institute-of-tropical-meteorology,"Indian Institute of Tropical Meteorology, Pune",IITM,,Pune,India,sa,18.52,73.855,03jf2m686,I1333651918,institute,,975,the monsoon and India's first Earth system model,43,149,29,,,3,122,208,36,8,8,13
+national-institute-for-environmental-studies,"National Institute for Environmental Studies, Tsukuba",NIES,,Tsukuba,Japan,ea,36.083,140.117,02hw5fp67,I200202764,institute,,,"Japan's climate model, with Tokyo and JAMSTEC",,,30,,6,,50,,,,,26
+cmcc,"CMCC, Italy",CMCC,,Lecce,Italy,eu,40.355,18.172,01tf11a61,I4210111827,institute,97,,Italy's climate model,12,41,,19,,,65,32,36,,8,28
+university-of-cape-town,University of Cape Town,Cape Town,,Cape Town,South Africa,af,-33.963,18.476,03p74gp79,I157614274,university,,,Africa's best known group for regional climate,,63,,,,,76,24,,,,43
+inpe,"INPE, Brazil",INPE,,São José dos Campos,Brazil,la,-23.179,-45.887,04xbn6x09,I80849659,institute,94,695,Brazil's climate model and the Amazon,39,91,,,3,,124,23,53,7,6,23
+google-deepmind,Google & DeepMind,Google,,Mountain View,United States,na,37.386,-122.084,02e9yx751,I4210128969,company,,,weather forecasts by machine learning,,,,,,,,,,,,
+pusan-national-university,Pusan National University,Pusan,,Busan,South Korea,ea,35.102,129.03,01an57a31,I4921948,university,,458,the IBS Center for Climate Physics,23,89,,,,4,72,58,29,,,
+university-of-victoria,University of Victoria,Victoria,,Victoria,Canada,na,48.436,-123.352,04s5mat29,I212119943,university,91,331,next door to Canada's climate model,,,27,28,3,4,58,14,,,,27
+pennsylvania-state-university,Pennsylvania State University,Penn State,,State College,United States,na,40.793,-77.86,04p491231,I130769515,university,136,694,"past climates, ice and what to do with uncertainty",31,,32,,3,2,59,20,57,14,,

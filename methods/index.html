@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=7cf0ecba"></script>
+<script src="../assets/nav.js?v=a6d3a9f1"></script>
 <link rel="stylesheet" href="../students/students.css?v=b649e83a">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
@@ -80,10 +80,10 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=7cf0ecba"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=7cf0ecba">
-<script src="../assets/motion.js?v=7cf0ecba" defer></script>
-<script src="../assets/savechart.js?v=7cf0ecba" defer></script>
+<script src="../assets/paint.js?v=a6d3a9f1"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=a6d3a9f1">
+<script src="../assets/motion.js?v=a6d3a9f1" defer></script>
+<script src="../assets/savechart.js?v=a6d3a9f1" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -149,7 +149,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     <section id="ratings">
       <h2>What Claude's ratings are</h2>
       <p>On the subject pages, a language model (Claude Opus 5.6) says how it sees the students of each university. It rated every university in four separate runs, each in a different order and without looking anything up; the average is shown. The runs agree closely, but that shows the opinion is steady, not that it is right.</p>
-      <p>The seventeen research fields work the same way, but the places are those with the most highly cited papers in the field, institutes and hospitals included, and each field has twelve aspects of its own.</p>
+      <p>The twenty-three research fields work the same way, but the places are those with the most highly cited papers in the field, institutes and hospitals included, and each field has twelve aspects of its own.</p>
       <p>Each subject page checks the ratings against measured facts and shows where they follow reputation or region instead. They describe reputations. They say nothing about any person.</p>
     </section>
 
@@ -195,8 +195,9 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       <h3 style="margin-top:22px">What has changed</h3>
       <ul class="log">
         <li><time datetime="2026-12-29">29 December 2026</time><span>369 more universities: all of Europe, with Russia and the Nordic countries, Mexico, and Africa. The UK, the EU and Switzerland are now one region, Europe; the US, Canada and Mexico are North America; Egypt moved to Africa. The profile groups and the map were worked out again.</span></li>
-        <li><time datetime="2026-12-29">29 December 2026</time><span>Eight more student subjects.</span></li>
+        <li><time datetime="2026-12-29">29 December 2026</time><span>Fourteen more student subjects, so that science and engineering are covered.</span></li>
         <li><time datetime="2026-12-29">29 December 2026</time><span>Halftone pictures, and hatching for every estimate. The subject mix of six universities (UCLouvain, ULB, Liège, Mons, Namur and IMT Atlantique) had been counted as measured on the shared map and in the profiles; it is estimated from their papers, and is marked so now.</span></li>
+        <li><time datetime="2026-12-29">29 December 2026</time><span>On three subject pages the share of papers with other countries was impossible for one tiny department each: 125% at Gothenburg in aerospace, 111% at UN Rosario in biomedical engineering, and a division by zero at HIAST in statistics, which broke the chart when that fact was put on an axis. Shares now stay between 0 and 100%. No rating or comparison used the wrong figures.</span></li>
         <li><time datetime="2026-12-29">29 December 2026</time><span>The believability scores of “Make your university #1”, world edition, were worked out again with a better sampler. The earlier run had not settled (largest R-hat 1.13), so its odds were less certain than the page suggested.</span></li>
         <li><time datetime="2026-12-29">29 December 2026</time><span>On the home page the dots of the dodo carried the profile groups of an older map under the names of the newer one, so several groups had the wrong name and colour. Each dot now has its present group.</span></li>
         <li><time datetime="2026-12-29">29 December 2026</time><span>Conferences listed under “Türkiye”, “Korea (South)” or “Macao” now count for their towns on the world map.</span></li>
@@ -265,7 +266,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
   "use strict";
   const $ = id => document.getElementById(id), css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim(), nf = v => v.toLocaleString("en-GB");
   const USED = { measured: "Papers, citations, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
-    rated: "How Claude sees students in 17 subjects and researchers in seventeen fields.", pilot: "Career paths of 4,770 PhDs in five fields, and of 833 life scientists through their papers." };
+    rated: "How Claude sees students in 23 subjects and researchers in twenty-three fields.", pilot: "Career paths of 4,770 PhDs in five fields, and of 833 life scientists through their papers." };
   const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror inspire pubmed wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
     ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods and design", "umap tsne bonsai xd mfa tol"]];
 

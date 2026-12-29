@@ -1,0 +1,114 @@
+{
+ "model": "The HP model: design a chain that folds",
+ "lede": "A protein is a chain that settles into one particular shape, and nobody hands it the instructions. We asked Claude Opus 5.6 what it thinks of the people who study such chains at <b>{n}</b> places: who predicts the shape, who freezes the molecule and takes its picture, who draws proteins that nature never tried, and who still owns a bench.",
+ "lab_h": "Design a chain that folds",
+ "lab_sub": "Sixteen beads on a string, on a flat grid. Some fear water and stick together when they touch; the others do not mind. That is enough for the central puzzle of proteins: most chains crumple into several shapes that are equally good, and only about one in 43 has a single best one. You choose the beads. Then heat decides whether the shape lasts.",
+ "lab_src": "The HP model is from <a href=\"https://doi.org/10.1021/ma00200a030\">Lau and Dill (1989)</a>; the moving chain follows the rule of <a href=\"https://doi.org/10.1063/1.1699114\">Metropolis and colleagues (1953)</a>, with ends, corners and cranks that turn and now and then a whole arm, as in the pivot algorithm of <a href=\"https://doi.org/10.1007/bf01022990\">Madras and Sokal (1988)</a>. Your browser goes through all 802,075 shapes of the chain. We did the same for all 65,536 sequences: 1,539 have a single best shape, the number that <a href=\"https://doi.org/10.1023/a:1016225010659\">Irbäck and Troein (2002)</a> list. “Unfold it” is, very roughly, the experiment of <a href=\"https://doi.org/10.1073/pnas.47.9.1309\">Anfinsen and colleagues (1961)</a>. Simplified: real proteins live in three dimensions and have twenty kinds of bead, not two. Here a shape and its mirror image count as one, temperature 1 is the strength of one contact, and moves are not seconds. In real proteins the fear of water itself changes with temperature, and some come apart in the cold as well (<a href=\"https://doi.org/10.3109/10409239009090612\">Privalov, 1990</a>).",
+ "checked": " According to PubMed, <a href=\"https://doi.org/10.1038/s41586-021-03819-2\">Jumper 2021 was at DeepMind in London</a>; OpenAlex gives the addresses printed on <a href=\"https://openalex.org/works/W1985854865\">Kendrew 1958</a>, <a href=\"https://openalex.org/works/W2049902088\">Ramachandran 1963</a>, <a href=\"https://openalex.org/works/W2050292589\">Henderson 1975</a>, <a href=\"https://openalex.org/works/W2079199763\">McCammon 1977</a> and <a href=\"https://openalex.org/works/W1995785876\">Adrian 1984</a>; and <a href=\"https://doi.org/10.1073/pnas.87.2.638\">Lau and Dill's next paper</a> has the San Francisco address that also stands on the one from 1989.",
+ "found": [
+  [
+   1958,
+   "Kendrew and colleagues",
+   "The first protein seen in three dimensions: myoglobin, and it is far less tidy than anyone had hoped.",
+   "MRC unit at the Cavendish Laboratory, Cambridge, today's Laboratory of Molecular Biology",
+   "mrc-laboratory-of-molecular-biology",
+   "10.1038/181662a0"
+  ],
+  [
+   1961,
+   "Anfinsen and colleagues",
+   "An enzyme, unfolded in a test tube, finds its shape again by itself. The chain knows the way.",
+   "NIH, Bethesda",
+   "nih",
+   "10.1073/pnas.47.9.1309"
+  ],
+  [
+   1963,
+   "Ramachandran and colleagues",
+   "A map of how far a protein chain can twist before its atoms collide. It still checks new structures.",
+   "University of Madras",
+   null,
+   "10.1016/s0022-2836(63)80023-6"
+  ],
+  [
+   1975,
+   "Henderson and Unwin",
+   "First look at a protein inside a membrane: seven rods, packed side by side.",
+   "MRC Laboratory of Molecular Biology, Cambridge",
+   "mrc-laboratory-of-molecular-biology",
+   "10.1038/257028a0"
+  ],
+  [
+   1977,
+   "McCammon and colleagues",
+   "A protein set in motion on a computer, atom by atom. Inside, it behaves more like a liquid.",
+   "Harvard",
+   "harvard-university",
+   "10.1038/267585a0"
+  ],
+  [
+   1982,
+   "Prusiner",
+   "Scrapie, a brain disease of sheep, seems to be passed on by a protein. He calls it a prion.",
+   "UC San Francisco",
+   "uc-san-francisco",
+   "10.1126/science.6801762"
+  ],
+  [
+   1984,
+   "Adrian and colleagues",
+   "Freeze a virus so fast that the ice stays clear as glass, and an electron microscope sees it unharmed.",
+   "EMBL, Heidelberg",
+   "embl",
+   "10.1038/308032a0"
+  ],
+  [
+   1989,
+   "Lau and Dill",
+   "Two kinds of bead on a grid are enough to ask why proteins fold: the model above.",
+   "UC San Francisco",
+   "uc-san-francisco",
+   "10.1021/ma00200a030"
+  ],
+  [
+   1993,
+   "Chen and Arnold",
+   "Mutate, pick the best, repeat: an enzyme learns to work in a solvent that should ruin it.",
+   "Caltech",
+   "caltech",
+   "10.1073/pnas.90.12.5618"
+  ],
+  [
+   2003,
+   "Kuhlman and colleagues",
+   "Top7: a protein with a fold not seen in nature, drawn on a computer, then made. It fits the drawing.",
+   "University of Washington, with Fred Hutch, Seattle",
+   "university-of-washington",
+   "10.1126/science.1089427"
+  ],
+  [
+   2009,
+   "Brangwynne and colleagues",
+   "Some parts of a cell are droplets. In worm embryos they fuse, drip and dissolve.",
+   "Max Planck Institute of Molecular Cell Biology and Genetics, Dresden",
+   null,
+   "10.1126/science.1172046"
+  ],
+  [
+   2015,
+   "Yan and colleagues",
+   "The spliceosome, which edits the messages from genes, seen in yeast almost down to the atoms.",
+   "Tsinghua University, Beijing",
+   "tsinghua-university",
+   "10.1126/science.aac7629"
+  ],
+  [
+   2021,
+   "Jumper and colleagues",
+   "AlphaFold reads a sequence and gives the shape, often about as well as an experiment would.",
+   "DeepMind, London",
+   "google-deepmind",
+   "10.1038/s41586-021-03819-2"
+  ]
+ ]
+}

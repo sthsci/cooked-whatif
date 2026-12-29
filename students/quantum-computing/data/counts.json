@@ -1,0 +1,68 @@
+{
+ "rule": {
+  "country": 20,
+  "top": 90,
+  "cut": 61
+ },
+ "highly_cited": {
+  "n": 9639,
+  "smallest": 40
+ },
+ "papers": {
+  "n": 54349,
+  "smallest": 104
+ },
+ "topics": {
+  "superconducting": {
+   "n": 1389,
+   "smallest": 7,
+   "source": "openalex"
+  },
+  "ions": {
+   "n": 401,
+   "smallest": 2,
+   "source": "openalex"
+  },
+  "atoms": {
+   "n": 793,
+   "smallest": 5,
+   "source": "openalex"
+  },
+  "photons": {
+   "n": 746,
+   "smallest": 4,
+   "source": "openalex"
+  },
+  "spins": {
+   "n": 192,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "topology": {
+   "n": 85,
+   "smallest": 1,
+   "source": "openalex"
+  },
+  "correction": {
+   "n": 1462,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "algorithms": {
+   "n": 1977,
+   "smallest": 10,
+   "source": "openalex"
+  },
+  "simulation": {
+   "n": 1086,
+   "smallest": 6,
+   "source": "openalex"
+  },
+  "networks": {
+   "n": 2421,
+   "smallest": 12,
+   "source": "openalex"
+  }
+ },
+ "counted": "2026-12-29"
+}
