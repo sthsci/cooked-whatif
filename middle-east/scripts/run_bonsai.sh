@@ -9,7 +9,7 @@
 #   git clone https://github.com/dhdegroot/Bonsai-data-representation && pip install -r requirements.txt
 #
 # Input (written by `python3 scripts/analyse.py prepare`): data/bonsai_input/
-#   features.txt             10 features x 317 universities, z-scored
+#   features.txt             10 features x 286 universities, z-scored
 #   standard_deviations.txt  matching error bars (sampling error, assumption allowance, 5.0 where imputed)
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")/.." && pwd)"

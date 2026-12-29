@@ -34,9 +34,9 @@ NEAR = 25.0          # kilometres: universities this close count as one place
 RINGS = [25, 100]    # kilometres: how far "within reach" reaches
 K = 8                # neighbours in the graph the statistics use
 
-REGIONS = {"uk": "United Kingdom", "eu": "Continental Europe", "us": "United States", "ca": "Canada",
-           "anz": "Australia & New Zealand", "ea": "East Asia", "sa": "South & Southeast Asia", "me": "Middle East",
-           }
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from regions import REGIONS as SITE_REGIONS  # noqa: E402
+REGIONS = {k: v[0] for k, v in SITE_REGIONS.items()}
 
 
 def km(a, b):
@@ -194,7 +194,7 @@ def main():
                      "hot": [{"name": W[i]["name"], "town": P[i]["where"], "z": round(float(z), 2)} for i, z in best]}
         hot += [(ed, W[i]["name"], P[i]["where"], float(z)) for i, z in best]
 
-    out = {"built": "2026-12-25", "near_km": NEAR, "rings": RINGS, "k": K, "muspan": use_muspan,
+    out = {"built": "2026-12-29", "near_km": NEAR, "rings": RINGS, "k": K, "muspan": use_muspan,
            "places": places[:60], "stats": stats,
            "counts": {"universities": len(ids), "with_station": sum(1 for r in rows if str(r["stations_2km"]).isdigit() and int(r["stations_2km"]) > 0),
                       "with_airport": sum(1 for r in rows if str(r["air_pax_100km"]).isdigit() and int(r["air_pax_100km"]) > 0),

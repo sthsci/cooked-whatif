@@ -1,0 +1,33 @@
+leiden_id,name,country,p,p_top10,pp_top10,p_ssh,p_bmh,p_pse,p_les,p_mcs,ror
+1121,National Autonomous University of Mexico,MX,10381.0,548.0,5.3,889.0,3000.0,3034.0,2553.0,905.0,01tmp8f25
+3729,"National Polytechnic Institute, Mexico",MX,5153.0,245.0,4.8,276.0,1343.0,1579.0,1092.0,863.0,059sp8j34
+9568,Tecnológico de Monterrey,MX,3110.0,370.0,11.9,717.0,776.0,629.0,321.0,667.0,03ayjn504
+1364,University of Guadalajara,MX,2187.0,111.0,5.1,287.0,786.0,410.0,374.0,329.0,043xj7k26
+168,Autonomous University of Nuevo Leon,MX,2096.0,98.0,4.7,152.0,1066.0,510.0,220.0,148.0,01fh86n78
+9560,Universidad Autónoma Metropolitana,MX,1733.0,83.0,4.8,151.0,406.0,578.0,311.0,287.0,02kta5139
+18574,Benemérita Universidad Autónoma de Puebla,MX,1228.0,51.0,4.2,90.0,309.0,516.0,134.0,179.0,03p2z7827
+18575,University of Guanajuato,MX,1194.0,55.0,4.6,80.0,239.0,536.0,138.0,201.0,058cjye32
+18577,Michoacan University of Saint Nicholas of Hidalgo,MX,1029.0,44.0,4.2,76.0,185.0,433.0,239.0,95.0,00z0kq074
+101160,Universidad Autónoma de San Luis Potosí,MX,1010.0,34.0,3.3,45.0,296.0,358.0,183.0,128.0,000917t60
+18994,Universidad Veracruzana,MX,1007.0,42.0,4.2,101.0,296.0,192.0,280.0,139.0,03efxn362
+53019,Autonomous University of Mexico State,MX,854.0,37.0,4.3,112.0,207.0,206.0,234.0,95.0,0079gpv38
+53867,Autonomous University of Queretaro,MX,812.0,59.0,7.3,49.0,205.0,210.0,212.0,136.0,00v8fdc16
+55543,Universidad Autónoma del Estado de Hidalgo,MX,748.0,36.0,4.9,52.0,175.0,252.0,189.0,80.0,031f8kt38
+18576,Universidad Autónoma del Estado de Morelos,MX,694.0,31.0,4.5,32.0,166.0,257.0,172.0,68.0,03rzb4f20
+70044,Universidad Autónoma de Baja California,MX,694.0,41.0,6.0,113.0,180.0,142.0,171.0,88.0,05xwcq167
+18993,Universidad de Sonora,MX,652.0,29.0,4.5,53.0,152.0,246.0,157.0,44.0,00c32gy34
+53020,Instituto de Ecología,MX,596.0,35.0,5.8,22.0,89.0,18.0,465.0,2.0,03yvabt26
+70110,Universidad Autónoma de Coahuila,MX,518.0,40.0,7.7,24.0,132.0,200.0,122.0,40.0,00dpnh189
+53237,Autonomous University of Yucatan,MX,496.0,20.0,4.0,41.0,170.0,80.0,155.0,49.0,032p1n739
+9567,Autonomous University of Sinaloa,MX,494.0,23.0,4.7,42.0,128.0,110.0,183.0,32.0,05g1mh260
+55646,Colegio de Postgraduados Mexico,MX,473.0,19.0,4.0,28.0,92.0,23.0,316.0,13.0,00qfnf017
+53873,Autonomous University of Zacatecas,MX,462.0,29.0,6.2,37.0,132.0,148.0,69.0,75.0,01m296r74
+70153,Autonomous University of Chihuahua,MX,427.0,17.0,4.1,51.0,146.0,77.0,127.0,25.0,04mrrw205
+70164,Universidad Autónoma de Ciudad Juárez,MX,420.0,22.0,5.3,76.0,92.0,115.0,37.0,100.0,05fj8cf83
+55915,Universidad Autónoma de Guerrero,MX,380.0,20.0,5.2,45.0,132.0,26.0,108.0,69.0,054tbkd46
+70072,Universidad Juárez Autónoma de Tabasco,MX,349.0,11.0,3.1,34.0,93.0,88.0,100.0,34.0,04ee58018
+70152,Autonomous University of Tamaulipas,MX,320.0,20.0,6.3,78.0,61.0,35.0,90.0,57.0,04hhneb29
+55877,Universidad Autónoma de Tlaxcala,MX,314.0,14.0,4.5,30.0,136.0,25.0,116.0,7.0,021vseb03
+169,"Iberoamerican University, Mexico City",MX,231.0,14.0,5.9,81.0,54.0,35.0,16.0,45.0,05vss7635
+55903,Universidad Autónoma de la Ciudad de México,MX,229.0,9.0,4.1,21.0,75.0,52.0,46.0,36.0,04q0r6m34
+70165,Chapingo Autonomous University,MX,227.0,11.0,4.7,20.0,40.0,14.0,145.0,8.0,04ctjby61

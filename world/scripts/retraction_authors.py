@@ -59,23 +59,21 @@ def institutions(cache):
     """our id -> OpenAlex institution id, by ROR; kept as a source file so the build can be repeated"""
     out = ROOT / "data" / "sources" / "openalex_institutions.csv"
     rows = [r for r in csv.DictReader(open(ROOT / "data" / "world.csv", encoding="utf-8")) if r["ror"]]
-    if out.exists():
-        have = {r["id"]: r["openalex"] for r in csv.DictReader(open(out, encoding="utf-8"))}
-        if len(have) >= len(rows) * .97:
-            return have
-    by_ror = {}
-    rors = sorted({r["ror"] for r in rows})
-    for i in range(0, len(rors), 50):
-        d = get(BASE + "institutions?per-page=50&select=id,ror&filter=ror:" + "|".join(rors[i:i + 50]), cache / f"ids_{i // 50:03d}.json")
-        for x in d["results"]:
-            by_ror[x["ror"].rsplit("/", 1)[-1]] = x["id"].rsplit("/", 1)[-1]
-        print(f"  institutions {i + 50}/{len(rors)}", flush=True)
+    by_ror = {r["ror"]: r["openalex"] for r in csv.DictReader(open(out, encoding="utf-8"))} if out.exists() else {}
+    papers = ROOT / "data" / "sources" / "openalex_papers.csv"      # fetch_papers.py has looked most of them up already
+    if papers.exists():
+        by_ror = {**{r["ror"]: r["openalex_id"] for r in csv.DictReader(open(papers, encoding="utf-8")) if r["ror"] == r["counts_for"]}, **by_ror}
+    rors = sorted({r["ror"] for r in rows} - set(by_ror))
+    if len(rors) > .03 * len(rows):
+        for i in range(0, len(rors), 50):
+            d = get(BASE + "institutions?per-page=50&select=id,ror&filter=ror:" + "|".join(rors[i:i + 50]), cache / f"ids_{rors[i]}.json")
+            for x in d["results"]:
+                by_ror[x["ror"].rsplit("/", 1)[-1]] = x["id"].rsplit("/", 1)[-1]
+            print(f"  institutions {i + 50}/{len(rors)}", flush=True)
     have = {r["id"]: by_ror[r["ror"]] for r in rows if r["ror"] in by_ror}
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["id", "ror", "openalex"])
-        for r in rows:
-            if r["ror"] in by_ror:
-                w.writerow([r["id"], r["ror"], by_ror[r["ror"]]])
+        w.writerows([r["id"], r["ror"], by_ror[r["ror"]]] for r in rows if r["ror"] in by_ror)
     return have
 
 
@@ -104,8 +102,10 @@ def reduce(works):
 
 def pages(cache):
     """every retracted paper as [[author id, [institution ids]], ...]"""
-    done = 0
-    for lo, hi, n in slices(datetime.date(2015, 1, 1), datetime.date(2024, 12, 31)):
+    done, plan = 0, cache / "slices.json"      # the ranges are kept with the pages: OpenAlex's counts move, and new ranges would mean new pages
+    if not plan.exists():
+        plan.write_text(json.dumps([[str(lo), str(hi), n] for lo, hi, n in slices(datetime.date(2015, 1, 1), datetime.date(2024, 12, 31))]))
+    for lo, hi, n in json.loads(plan.read_text()):
         f = f"{FILTER},from_publication_date:{lo},to_publication_date:{hi}"
         for pg in range(1, -(-n // 200) + 1):
             cf = cache / f"page_{lo}_{pg:03d}.json"

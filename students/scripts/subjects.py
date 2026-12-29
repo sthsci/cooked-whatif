@@ -3,6 +3,7 @@ The subjects of the students channel. To add one: a rating brief and ratings in 
 fetch_openalex.py (MEASURES), its alumni through fetch_wikidata.py, its companies through fetch_companies.py (SUBJECTS),
 an entry here and a page in <key>/index.html; then run build.py <key>.
 """
+from pathlib import Path
 import numpy as np, pandas as pd
 
 LOG, SHARE, PLAIN = "log", "share", "plain"
@@ -96,6 +97,36 @@ science("pure-maths", "Pure mathematics", dict(algebra="Algebra & number theory"
 science("applied-maths", "Applied mathematics", dict(modelling="Mathematical models", equations="Equations & fluids", numerics="Numerical methods", stats="Statistics", decisions="Decisions & operations"), "Statisticians and applied mathematicians on Wikipedia", ["quant", "finance", "big", "ai", "aero"],
         [("modelling", "n_modelling"), ("mechanics", "n_equations"), ("numerics", "n_numerics"), ("stats", "n_stats"), ("decisions", "n_decisions"), ("top_jobs", "co:finance")])
 
+# added on 29 December 2026: the rest of science and engineering
+science("mechanical", "Mechanical engineering", dict(design="Machines & vehicles", solids="Strength & materials", fluids="Heat & fluids", making="Manufacturing", robots="Robots & control"), "Mechanical engineers on Wikipedia", ["cars", "machines", "aero", "power", "energy", "big"],
+        [("design", "n_design"), ("solids", "n_solids"), ("fluids", "n_fluids"), ("making", "n_making"), ("robots", "n_robots"), ("top_jobs", "co:cars")])
+science("aerospace", "Aerospace engineering", dict(aero="Aerodynamics", propulsion="Engines & rockets", space="Spacecraft & satellites", flight="Aircraft, control & air traffic"), "Aerospace engineers and astronauts on Wikipedia", ["aero", "machines", "cars", "big"],
+        [("aero", "n_aero"), ("propulsion", "n_propulsion"), ("space", "n_space"), ("flight", "n_flight"), ("top_jobs", "co:aero")])
+science("civil", "Civil engineering", dict(structures="Structures & earthquakes", materials="Concrete & asphalt", ground="Soil, rock & tunnels", water="Water & coasts", transport="Transport", building="Construction & buildings"), "Civil engineers on Wikipedia", ["build", "geo", "util", "energy"],
+        [("structures", "n_structures"), ("materials", "n_materials"), ("ground", "n_ground"), ("water", "n_water"), ("transport", "n_transport"), ("top_jobs", "co:build")])
+science("chemical-eng", "Chemical engineering", dict(reactions="Reactions & catalysis", separation="Separation & capture", process="Processes & flow", energy="Fuels, hydrogen & batteries"), "Chemical engineers on Wikipedia", ["chem", "energy", "pharma", "food", "metals"],
+        [("reactions", "n_reactions"), ("separation", "n_separation"), ("process", "n_process"), ("energy", "n_energy"), ("bio", "co:pharma"), ("top_jobs", "co:chem")])
+science("biomedical-eng", "Biomedical engineering", dict(tissue="Tissue & biomaterials", imaging="Medical imaging", movement="Movement & prosthetics", devices="Sensors & devices", neural="Brain interfaces"), "Biomedical engineers on Wikipedia", ["med", "pharma", "instr", "big"],
+        [("tissue", "n_tissue"), ("imaging", "n_imaging"), ("movement", "n_movement"), ("devices", "n_devices"), ("neural", "n_neural"), ("top_jobs", "co:med")])
+science("industrial", "Industrial engineering", dict(production="Production & factories", supply="Supply chains & logistics", operations="Operations research", quality="Quality & reliability", people="Ergonomics & safety"), "Industrial and systems engineers on Wikipedia", ["cars", "machines", "power", "finance", "food", "big"],
+        [("production", "n_production"), ("supply", "n_supply"), ("operations", "n_operations"), ("quality", "n_quality"), ("people", "n_people"), ("top_jobs", "co:finance")])
+science("energy", "Energy", dict(nuclear="Nuclear", petroleum="Oil, gas & mining", renewables="Renewables & biofuels", storage="Batteries & hydrogen", systems="Energy systems"), "Nuclear, petroleum, mining and energy engineers on Wikipedia", ["util", "energy", "power", "geo"],
+        [("nuclear", "n_nuclear"), ("petroleum", "n_petroleum"), ("renewables", "n_renewables"), ("storage", "n_storage"), ("systems", "n_systems"), ("top_jobs", "co:energy")])
+science("earth", "Earth science", dict(rocks="Rocks & geochemistry", quakes="Geophysics", oceans="Oceans", climate="Atmosphere", fossils="Landscapes & fossils"), "Geologists, meteorologists and other earth scientists on Wikipedia", ["geo", "energy", "build"],
+        [("rocks", "n_rocks"), ("quakes", "n_quakes"), ("oceans", "n_oceans"), ("climate", "n_climate"), ("fossils", "n_fossils"), ("top_jobs", "co:geo")])
+science("environment", "Environmental science", dict(water="Water", pollution="Pollution & waste", climate="Climate change", nature="Ecology & conservation", policy="Policy & management"), "Environmental scientists and ecologists on Wikipedia", ["build", "util", "chem", "energy"],
+        [("water", "n_water"), ("pollution", "n_pollution"), ("climate", "n_climate"), ("nature", "n_nature"), ("policy", "n_policy"), ("top_jobs", "co:build")])
+science("astronomy", "Astronomy", dict(stars="Stars & galaxies", cosmos="Cosmology & gravity", planets="The Sun & planets", extremes="Black holes & explosions", observing="Telescopes"), "Astronomers on Wikipedia", ["aero", "instr", "big", "ai"],
+        [("stars", "n_stars"), ("cosmos", "n_cosmos"), ("planets", "n_planets"), ("extremes", "n_extremes"), ("observing", "n_observing"), ("top_jobs", "co:aero")])
+science("statistics", "Statistics", dict(inference="Statistical methods", medical="Medical statistics", society="Surveys & teaching", learning="Statistical learning", money="Forecasting & finance"), "Statisticians on Wikipedia", ["finance", "quant", "pharma", "big", "ai"],
+        [("inference", "n_inference"), ("medical", "n_medical"), ("society", "n_society"), ("ai", "n_learning"), ("money", "n_money"), ("top_jobs", "co:finance")])
+science("neuroscience", "Neuroscience", dict(molecules="Cells & development", circuits="Senses & hormones", mind="Cognition & behaviour", disease="Brain diseases"), "Neuroscientists and neurologists on Wikipedia", ["pharma", "med", "instr", "ai"],
+        [("molecules", "n_molecules"), ("circuits", "n_circuits"), ("mind", "n_mind"), ("disease", "n_disease"), ("neurotech", "co:med"), ("top_jobs", "co:pharma")])
+science("pharmacology", "Pharmacology", dict(discovery="Drug discovery", delivery="Drug delivery", action="How drugs work", safety="Toxicology"), "Pharmacologists and pharmacists on Wikipedia", ["pharma", "med", "chem"],
+        [("discovery", "n_discovery"), ("delivery", "n_delivery"), ("theory", "n_action"), ("safety", "n_safety"), ("top_jobs", "co:pharma")])
+science("agriculture", "Agricultural and food science", dict(crops="Crops & plants", animals="Animals", food="Food science", soil="Soil", forests="Forests & fisheries"), "Agronomists, foresters and food scientists on Wikipedia", ["food", "chem"],
+        [("crops", "n_crops"), ("animals", "n_animals"), ("food", "n_food"), ("soil", "n_soil"), ("forests", "n_forests"), ("top_jobs", "co:food")])
+
 # the kinds of reputation, named after what each scores highest on once the overall level is taken out: (aspect, sign, name)
 for key, names in {
     "biology": [("ai", 1, "Code and engineering"), ("ecology", 1, "Boots, benches and teamwork"), ("medicine", 1, "On the way to medicine"), ("cells", 1, "Molecular and research-bound")],
@@ -104,5 +135,32 @@ for key, names in {
     "physics": [("contests", 1, "Theory and olympiads"), ("insufferable", 1, "Confident all-rounders"), ("startups", 1, "Headed for tech"), ("experiment", 1, "Builders and stargazers")],
     "materials": [("theory", 1, "Close to physics"), ("insufferable", 1, "Confident all-rounders"), ("making", 1, "Furnaces and teamwork"), ("pressure", 1, "Metals and long hours")],
     "pure-maths": [("insufferable", 1, "Confident all-rounders"), ("contests", 1, "Contests and computers"), ("theory", 1, "Rigour and research"), ("commonroom", 1, "Chalk and common rooms")],
-    "applied-maths": [("top_jobs", 1, "Headed for finance and tech"), ("modelling", 1, "Modellers"), ("pressure", 1, "Contests and long hours"), ("research", 1, "Close to pure maths")]}.items():
+    "applied-maths": [("top_jobs", 1, "Headed for finance and tech"), ("modelling", 1, "Modellers"), ("pressure", 1, "Contests and long hours"), ("research", 1, "Close to pure maths")],
+    "mechanical": [("theory", 1, "Close to physics"), ("startups", 1, "AI and start-ups"), ("solids", 1, "Strength, heat and long hours"), ("workshop", 1, "Workshops and teamwork")],
+    "aerospace": [("theory", 1, "Close to physics"), ("startups", 1, "AI and start-ups"), ("pressure", 1, "Engines and long hours"), ("building", 1, "Builders and team players")],
+    "civil": [("theory", 1, "Equations and long hours"), ("startups", 1, "Confident all-rounders"), ("ground", 1, "Structures and ground"), ("site", 1, "Sites and teamwork")],
+    "chemical-eng": [("startups", 1, "AI and start-ups"), ("breadth", 1, "Close to chemistry"), ("theory", 1, "Equations and long hours"), ("teamwork", 1, "Pilot plants and teamwork")],
+    "biomedical-eng": [("pressure", 1, "Algorithms and long hours"), ("breadth", 1, "Broad and research-minded"), ("insufferable", 1, "Confident and entrepreneurial"), ("teamwork", 1, "Builders and team players")],
+    "industrial": [("theory", 1, "Close to maths"), ("breadth", 1, "Broad, with AI in mind"), ("teamwork", 1, "Case studies and teamwork"), ("production", 1, "Factories and long hours")],
+    "energy": [("theory", 1, "Close to physics"), ("renewables", 1, "Wind, sun and teamwork"), ("startups", 1, "AI and start-ups"), ("petroleum", 1, "Reactors, oil and field work")],
+    "earth": [("theory", 1, "Close to physics"), ("rocks", 1, "Rocks, fossils and field work"), ("climate", 1, "Climate and teamwork"), ("startups", 1, "Confident and entrepreneurial")],
+    "environment": [("cracked", 1, "Research and long hours"), ("startups", 1, "Clean water and start-ups"), ("policy", 1, "Policy and public life"), ("nature", 1, "Nature and field work")],
+    "astronomy": [("pressure", 1, "Theory and long hours"), ("research", 1, "Research and the cosmos"), ("top_jobs", 1, "Headed for tech"), ("observing", 1, "Telescopes and outreach")],
+    "statistics": [("theory", 1, "Close to pure maths"), ("contests", 1, "Contests and code"), ("inference", 1, "Methods, medicine and teamwork"), ("money", 1, "Headed for finance")],
+    "neuroscience": [("ai", 1, "Models and engineering"), ("research", 1, "Cells, circuits and research"), ("teamwork", 1, "Minds and teamwork"), ("insufferable", 1, "Confident and career-minded")],
+    "pharmacology": [("ai", 1, "Numbers and start-ups"), ("biologics", 1, "Biologics and breadth"), ("patients", 1, "Pharmacy and patients"), ("discovery", 1, "Drug discovery at the bench")],
+    "agriculture": [("theory", 1, "Theory and research"), ("fieldwork", 1, "Fields and farms"), ("top_jobs", 1, "Headed for the food industry"), ("forests", 1, "Forests and breadth")]}.items():
     SUBJECTS[key]["groups"] = names
+
+# the groups, and the order, in which the menus and the overview list them
+GROUPS = [["Computing & maths", "cs", "statistics", "applied-maths", "pure-maths"],
+          ["Engineering", "eee", "mechanical", "aerospace", "civil", "chemical-eng", "biomedical-eng", "industrial", "energy", "materials"],
+          ["Physical & earth sciences", "physics", "astronomy", "chemistry", "earth", "environment"],
+          ["Life sciences", "biology", "biochemistry", "neuroscience", "pharmacology", "agriculture"]]
+assert sorted(SUBJECTS) == sorted(k for g in GROUPS for k in g[1:])
+SUBJECTS = {k: dict(SUBJECTS[k], group=g[0]) for g in GROUPS for k in g[1:]}
+
+
+def ready(also=None):
+    """The subjects whose page has been built; menus and lists leave out the ones still waiting for data."""
+    return [k for k in SUBJECTS if k == also or (Path(__file__).resolve().parents[1] / k / "index.html").exists()]

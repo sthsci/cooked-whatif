@@ -1,6 +1,6 @@
 # Switzerland
 
-12 universities in Switzerland, in the **continental Europe** region of the world pages: the
+12 universities in Switzerland, in the **Europe** region of the world pages: the
 [world map](https://sthsci.github.io/cooked-whatif/world/map.html#country=Switzerland),
 [the atlas](https://sthsci.github.io/cooked-whatif/world/atlas.html),
 [university profiles](https://sthsci.github.io/cooked-whatif/university/) and

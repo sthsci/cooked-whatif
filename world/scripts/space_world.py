@@ -78,7 +78,7 @@ def zscores(w):
 def error_bars(w, Z):
     """(n, 12) error bars in pool standard deviations; NaN where the value is missing."""
     sd = np.full(Z.shape, SD_MEASURED)
-    proxy = (w.field_source == "research proxy").to_numpy()
+    proxy = w.field_source.isin(["research proxy", "publications (estimate)"]).to_numpy()   # both are estimates from papers
     for j, key in enumerate(KEYS):
         if key == "research":
             sd[w.pubs_est.astype(bool).to_numpy(), j] = SD_ESTIMATED

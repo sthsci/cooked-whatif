@@ -1,5 +1,6 @@
 /* The world map of every university (world/map.html): draws the land from world/data/land.js and a dot for each university
-   from world/data/map.js, on the Equal Earth projection, and lets you drag, zoom, colour, filter and pick one.
+   from world/data/map.js, on the Equal Earth projection, and lets you drag, zoom, colour, filter and pick one. Seen whole, the
+   crowds are a halftone (assets/halftone.js): bigger dots where there are more universities, in the colour of those around.
    Colours and shapes come from assets/paint.js, so the accessible mode works here too. */
 (function () {
   "use strict";
@@ -9,9 +10,8 @@
   const cv = $("map"), g = cv.getContext("2d"), wrap = $("mapwrap");
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const nf = n => n == null ? "–" : n.toLocaleString("en-GB");
-  const REGIONS = { uk: "United Kingdom", eu: "Continental Europe", us: "United States", ca: "Canada", anz: "Australia & NZ",
-    ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East" };
-  const EDS = ["uk", "eu", "us", "ca", "sa", "ea", "anz", "me"];   // the order of the key; the shape of each is Paint's
+  const REGIONS = { eu: "Europe", na: "North America", anz: "Australia & NZ", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa" };
+  const EDS = ["eu", "na", "sa", "ea", "anz", "me", "af"];   // the order of the key; the shape of each is Paint's
 
   // ---------------------------------------------------------------- the measures that can be coloured
   const MEAS = {
@@ -42,6 +42,15 @@
   for (let lat = 90; lat >= -90; lat -= 1.5) EDGE.push(project(lat, -180));
   for (let lat = -90; lat <= 90; lat += 1.5) EDGE.push(project(lat, 180));
 
+  /* The land, projected once. An outline across the 180th meridian (Chukotka, Fiji) jumps from one edge of the map to the other;
+     it is drawn whole at both edges instead, and the map's own edge cuts off what sticks out. */
+  const RINGS = [];
+  for (const ring of LAND.land) {
+    let turn = 0; const lng = ring.map((p, i) => { if (i) { const d = p[0] - ring[i - 1][0]; if (d > 180000) turn -= 360000; else if (d < -180000) turn += 360000; } return p[0] + turn; });
+    const lo = Math.min(...lng), hi = Math.max(...lng), around = hi - lo > 359000;                                           // Antarctica goes all the way round
+    for (const by of around || (lo >= -180000 && hi <= 180000) ? [0] : lo < -180000 ? [0, 360000] : [0, -360000]) RINGS.push(ring.map((p, i) => project(p[1] / 1000, ((around ? p[0] : lng[i]) + by) / 1000)));
+  }
+
   // ---------------------------------------------------------------- what is on screen
   const view = { k: 1, x: 0, y: 0 };                                           // k: how far in; x, y: the middle, in projected units
   let W = 900, H = 500, dpr = 1, scale = 1;
@@ -55,7 +64,7 @@
   }
 
   // ---------------------------------------------------------------- which universities are drawn
-  const state = { by: "ed", size: "papers", country: "", q: "", sort: "papers", off: new Set(), pick: null };
+  const state = { as: "halftone", by: "ed", size: "papers", country: "", q: "", sort: "papers", off: new Set(), pick: null };
   const has = u => u[I.lat] != null;
   function keys() {                                                            // the groups of the colour, in order
     if (state.by === "ed") return EDS.map(e => ({ id: e, name: REGIONS[e], shape: Paint.REGION[e] }));
@@ -72,7 +81,7 @@
   }
 
   // ---------------------------------------------------------------- colours
-  const CAT = i => css("--" + (state.by === "ed" ? EDS[i] : ["uk", "ea", "eu", "us", "sa", "me", "anz"][i % 7]));
+  const CAT = i => css("--" + (state.by === "ed" ? EDS[i] : ["eu", "ea", "af", "na", "sa", "me", "anz"][i % 7]));
   let lo = 0, hi = 1, logged = false;
   function range() {
     const k = state.by; if (MEAS[k].kind !== "num") return;
@@ -102,30 +111,53 @@
     return z * (1.8 + 5.2 * Math.sqrt(Math.min(1, v / m)));
   }
 
+  // ---------------------------------------------------------------- the halftone
+  const NEAR = 5, FEW = 40;                                                    // from this zoom, for this few, or in one country, each university has its own dot
+  let order = [], lone = { key: "", most: 1 };
+  const crowd = () => state.as === "halftone" && view.k < NEAR && order.length > FEW && !state.country;
+  function landPath(c) { for (const ring of RINGS) { for (let i = 0; i < ring.length; i++) { const x = sx(ring[i]), y = sy(ring[i]); i ? c.lineTo(x, y) : c.moveTo(x, y); } c.closePath(); } }
+  function edgePath(c) { c.beginPath(); EDGE.forEach((q, i) => { const x = sx(q), y = sy(q); i ? c.lineTo(x, y) : c.moveTo(x, y); }); c.closePath(); }
+  function halftone() {
+    const at = order.map(u => { const q = project(u[I.lat], u[I.lng]); return [sx(q), sy(q)]; }), wide = Math.max(4.6, Math.min(12, W / 112)), blur = wide * Math.sqrt(view.k);
+    const key = [W, order.length, state.country, state.q, state.by, [...state.off]].join("|");
+    if (lone.key !== key) {                                                    // the densest place of the whole world sets full ink, so that dragging changes nothing
+      const s0 = scale; lone = { key, most: Halftone.field(order.map(u => { const q = project(u[I.lat], u[I.lng]); return [W / 2 + q[0] * s0, H / 2 + q[1] * s0]; }), W, H, wide).most };
+    }
+    const full = Math.max(1, lone.most / Math.pow(view.k, 1.3)), all = Halftone.field(at, W, H, blur), on = Halftone.mask(W, H, landPath, at), bare = css("--ink-3"), shape = new Map();
+    let ink;
+    if (MEAS[state.by].kind === "cat") {                                       // the region, or group, most of the universities around belong to
+      ink = Halftone.inks(keys().map((key, i) => { shape.set(CAT(i), key.shape); return [CAT(i), at.filter((_, j) => String(keyOf(order[j])) === String(key.id))]; }), W, H, blur, bare);
+    } else {                                                                   // the average of the universities around that have a figure
+      const some = at.map((p, j) => [p[0], p[1], order[j][I[state.by]]]).filter(p => p[2] != null).map(p => [p[0], p[1], norm(p[2])]);
+      const n = Halftone.field(some.map(p => [p[0], p[1]]), W, H, blur), sum = Halftone.field(some, W, H, blur), ramp = d => state.by === "ai" ? Paint.div((d - .5) * 2, "sunset") : Paint.seq(d, RAMP[state.by] || "iridescent"), hues = Array.from({ length: 33 }, (_, i) => ramp(i / 32));
+      ink = (x, y) => { const v = n.at(x, y); return v < .04 ? bare : hues[Math.round(Math.max(0, Math.min(1, sum.at(x, y) / v)) * 32)]; };
+    }
+    Halftone.screen(g, { w: W, h: H, cell: W < 560 ? 3.6 : 5.6, ox: sx([0, 0]), oy: sy([0, 0]), ink, tone: (x, y) => on(x, y) ? .06 + .94 * Math.min(1, Math.pow(all.at(x, y) / full, .6)) : 0,
+      mark: Paint.on ? (c, col, x, y, r) => Paint.trace(c, shape.get(col) || 0, x, y, r) : null });
+  }
+
   // ---------------------------------------------------------------- drawing
-  let order = [];
   function draw() {
     const ink = css("--ink"), line = css("--line"), card = css("--card");
     g.clearRect(0, 0, W, H);
-    g.beginPath();                                                             // the world is an oval, not a rectangle: the sea stops at its edge
-    EDGE.forEach((q, i) => { const x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath();
+    edgePath(g);                                                               // the world is an oval, not a rectangle: the sea stops at its edge
     g.save(); g.clip(); g.fillStyle = css("--chip"); g.fillRect(0, 0, W, H);
     // land
-    g.beginPath();
-    for (const ring of LAND.land) { for (let i = 0; i < ring.length; i++) { const p = [ring[i][0] / 1000, ring[i][1] / 1000], q = project(p[1], p[0]), x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.closePath(); }
+    g.beginPath(); landPath(g);
     g.fillStyle = css("--card"); g.fill("evenodd");
     g.strokeStyle = line; g.lineWidth = 1; g.beginPath();
-    for (const ring of LAND.lines) { for (let i = 0; i < ring.length; i++) { const p = [ring[i][0] / 1000, ring[i][1] / 1000], q = project(p[1], p[0]), x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); } }
+    for (const ring of LAND.lines) { for (let i = 0; i < ring.length; i++) { const p = [ring[i][0] / 1000, ring[i][1] / 1000], q = project(p[1], p[0]), x = sx(q), y = sy(q); i && Math.abs(ring[i][0] - ring[i - 1][0]) < 180000 ? g.lineTo(x, y) : g.moveTo(x, y); } }   // a border across the 180th meridian starts again on the other side
     g.stroke();
+    order = U.filter(shown); order.sort((a, b) => radius(a) - radius(b));      // the biggest last, so they sit on top
+    const many = crowd(); if (many) halftone();
     g.restore();
-    g.beginPath(); EDGE.forEach((q, i) => { const x = sx(q), y = sy(q); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath();
+    edgePath(g);
     g.strokeStyle = line; g.lineWidth = 1; g.stroke();
-    // the universities, the biggest last so they sit on top
-    order = U.filter(shown); order.sort((a, b) => radius(a) - radius(b));
+    // the universities
     let seen = 0;
     for (const u of order) {
       const q = project(u[I.lat], u[I.lng]), x = sx(q), y = sy(q); if (x < -20 || x > W + 20 || y < -20 || y > H + 20) continue;
-      seen++; const c = colour(u), r = radius(u);
+      seen++; if (many) continue; const c = colour(u), r = radius(u);
       if (!c) { g.beginPath(); g.arc(x, y, r, 0, 7); g.strokeStyle = css("--ink-3"); g.lineWidth = 1.2; g.stroke(); continue; }
       Paint.dot(g, shapeOf(u), x, y, r, c, { w: r > 3 ? .8 : 0, ring: card });
     }
@@ -133,7 +165,9 @@
       const q = project(state.pick[I.lat], state.pick[I.lng]), x = sx(q), y = sy(q);
       g.beginPath(); g.arc(x, y, radius(state.pick) + 6, 0, 7); g.strokeStyle = ink; g.lineWidth = 2; g.stroke();
     }
-    $("shown").textContent = `${nf(seen)} of ${nf(M.n)} universities on the map${state.country ? ` in ${state.country}` : ""}${state.q ? `, matching “${state.q}”` : ""}. ${M.no_place} have no campus to place: they teach only online.`;
+    $("shown").textContent = `${nf(seen)} of ${nf(M.n)} universities on the map${state.country ? ` in ${state.country}` : ""}${state.q ? `, matching “${state.q}”` : ""}. ${M.no_place} have no campus to place: they teach only online.` +
+      (many ? ` More ink means more universities around, ${MEAS[state.by].kind === "cat" ? "in the colour most of them have" : "in the colour of their average"}; the faintest dots are only land. Zoom in, or pick a country, and each university gets its own dot.` : "");
+    $("size").disabled = many; cv.setAttribute("aria-label", many ? `A world map in halftone: more ink where there are more of the ${nf(M.n)} universities` : `A world map with a dot for each of the ${nf(M.n)} universities`);
   }
 
   // ---------------------------------------------------------------- the key under the controls
@@ -219,8 +253,7 @@
         `${hot ? "<p class=\"m\">The hottest neighbourhoods, by Getis-Ord G*:</p>" + hot : ""}</div>`;
     }).join("");
     const c = (window.PROX && window.PROX.counts) || {};
-    $("statnote").innerHTML = `Canada is left out: it has fewer than 40 universities with papers here, too few to ask the question of. ` +
-      `${nf(c.universities || 0)} universities have a place on the map; ${nf(c.with_station || 0)} have a station within 2 km, ${nf(c.with_airport || 0)} an airport within 100 km, ` +
+    $("statnote").innerHTML = `${nf(c.universities || 0)} universities have a place on the map; ${nf(c.with_station || 0)} have a station within 2 km, ${nf(c.with_airport || 0)} an airport within 100 km, ` +
       `and ${nf(c.with_conference || 0)} sit in a town that has held a conference. Written by <a href="scripts/proximity.py">world/scripts/proximity.py</a>, with ` +
       `<a href="https://www.muspan.co.uk/">MuSpAn</a>.`;
   }
@@ -256,6 +289,7 @@
   $("zhome").onclick = () => { view.k = 1; view.x = 0; view.y = 0; draw(); };
 
   // ---------------------------------------------------------------- the controls
+  $("as").onchange = e => { state.as = e.target.value; draw(); };
   $("by").onchange = e => { state.by = e.target.value; state.off.clear(); range(); drawKeys(); draw(); };
   $("size").onchange = e => { state.size = e.target.value; draw(); };
   $("country").onchange = e => { state.country = e.target.value; drawKeys(); draw(); };

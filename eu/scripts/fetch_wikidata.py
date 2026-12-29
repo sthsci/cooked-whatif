@@ -122,7 +122,7 @@ def main():
         for k in ids:
             if r in rows and k not in MANUAL:
                 out.append(dict(eter_id=k, **rows[r]))
-    out += list(manual_rows().values())
+    out += [] if eter.MORE else list(manual_rows().values())
     write(out)
     print(f"{len(out)} institutions linked; THE id {sum(bool(o['the_id']) for o in out)}, ARWU id {sum(bool(o['arwu_id']) for o in out)}")
 

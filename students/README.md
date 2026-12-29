@@ -4,7 +4,7 @@ Live: [all subjects](https://sthsci.github.io/cooked-whatif/students/)
 
 Research fields: [mathematical biology](https://sthsci.github.io/cooked-whatif/students/mathematical-biology/) · [theoretical physics](https://sthsci.github.io/cooked-whatif/students/theoretical-physics/) · [cell immunology](https://sthsci.github.io/cooked-whatif/students/cell-immunology/) · [T cells](https://sthsci.github.io/cooked-whatif/students/t-cells/) · [B cells](https://sthsci.github.io/cooked-whatif/students/b-cells/) · [NK cells](https://sthsci.github.io/cooked-whatif/students/nk-cells/) ([how they were made](#research-fields))
 
-Claude Opus 5.6's impressions of the students at 345 universities in 60 countries and territories, in nine subjects, one at a time, set against measured facts. **The ratings are a language model's opinions about reputations. They are not measurements of students and say nothing about any person.**
+Claude Opus 5.6's impressions of the students at 345 universities in 60 countries and territories, in 17 subjects, one at a time, set against measured facts. **The ratings are a language model's opinions about reputations. They are not measurements of students and say nothing about any person.**
 
 Computer science and EEE came first, with 285 universities; their 60 added universities were rated and linked to the first scale, and joined the pages once the papers were counted (25 December 2026).
 
@@ -12,14 +12,22 @@ Computer science and EEE came first, with 285 universities; their 60 added unive
 | Subject | Universities | Aspects | Measured facts | Companies | Universities Claude barely knows (below 30 of 100) | Single-rater reliability (ICC), lowest to highest aspect | Single scores within five points of the mean |
 |---|---|---|---|---|---|---|---|
 | [Computer science](https://sthsci.github.io/cooked-whatif/students/cs/) (`cs/`) | 345 | 15 | 12 | 88 | 34 | 0.87 (teamwork) to 0.98 | 96% |
+| [Statistics](https://sthsci.github.io/cooked-whatif/students/statistics/) (`statistics/`) | 345 | 16 | 12 | 90 | 188 | 0.88 (insufferable) to 0.97 | 97% |
+| [Mathematics (applied)](https://sthsci.github.io/cooked-whatif/students/applied-maths/) (`applied-maths/`) | 345 | 16 | 12 | 72 | 78 | 0.86 (teamwork) to 0.97 | 88% |
+| [Mathematics (pure)](https://sthsci.github.io/cooked-whatif/students/pure-maths/) (`pure-maths/`) | 345 | 16 | 9 | 64 | 112 | 0.78 (teamwork) to 0.98 | 85% |
 | [Electrical and electronic engineering](https://sthsci.github.io/cooked-whatif/students/eee/) (`eee/`) | 345 | 16 | 11 | 113 | 114 | 0.83 (insufferable) to 0.97 | 94% |
+| [Mechanical engineering](https://sthsci.github.io/cooked-whatif/students/mechanical/) (`mechanical/`) | 345 | 16 | 12 | 93 | 122 | 0.88 (breadth) to 0.97 | 95% |
+| [Aerospace engineering](https://sthsci.github.io/cooked-whatif/students/aerospace/) (`aerospace/`) | 345 | 16 | 11 | 63 | 232 | 0.86 (insufferable) to 0.97 | 94% |
+| [Civil engineering](https://sthsci.github.io/cooked-whatif/students/civil/) (`civil/`) | 345 | 16 | 13 | 63 | 142 | 0.88 (insufferable) to 0.97 | 95% |
+| [Chemical engineering](https://sthsci.github.io/cooked-whatif/students/chemical-eng/) (`chemical-eng/`) | 345 | 16 | 11 | 87 | 172 | 0.88 (insufferable) to 0.95 | 93% |
+| [Biomedical engineering](https://sthsci.github.io/cooked-whatif/students/biomedical-eng/) (`biomedical-eng/`) | 345 | 16 | 12 | 79 | 167 | 0.84 (insufferable) to 0.96 | 95% |
+| [Industrial engineering](https://sthsci.github.io/cooked-whatif/students/industrial/) (`industrial/`) | 345 | 16 | 12 | 104 | 217 | 0.83 (teamwork) to 0.96 | 96% |
+| [Energy & nuclear engineering](https://sthsci.github.io/cooked-whatif/students/energy/) (`energy/`) | 345 | 16 | 12 | 56 | 189 | 0.80 (insufferable) to 0.95 | 90% |
+| [Materials science](https://sthsci.github.io/cooked-whatif/students/materials/) (`materials/`) | 345 | 16 | 14 | 108 | 164 | 0.73 (insufferable) to 0.96 | 85% |
+| [Physics](https://sthsci.github.io/cooked-whatif/students/physics/) (`physics/`) | 345 | 16 | 13 | 96 | 108 | 0.75 (teamwork) to 0.97 | 86% |
+| [Chemistry](https://sthsci.github.io/cooked-whatif/students/chemistry/) (`chemistry/`) | 345 | 16 | 12 | 111 | 138 | 0.82 (insufferable) to 0.95 | 86% |
 | [Biology](https://sthsci.github.io/cooked-whatif/students/biology/) (`biology/`) | 345 | 16 | 12 | 83 | 88 | 0.86 (teamwork) to 0.98 | 88% |
 | [Biochemistry](https://sthsci.github.io/cooked-whatif/students/biochemistry/) (`biochemistry/`) | 345 | 16 | 12 | 62 | 129 | 0.88 (teamwork) to 0.96 | 86% |
-| [Chemistry](https://sthsci.github.io/cooked-whatif/students/chemistry/) (`chemistry/`) | 345 | 16 | 12 | 111 | 138 | 0.82 (insufferable) to 0.95 | 86% |
-| [Physics](https://sthsci.github.io/cooked-whatif/students/physics/) (`physics/`) | 345 | 16 | 13 | 96 | 108 | 0.75 (teamwork) to 0.97 | 86% |
-| [Materials science](https://sthsci.github.io/cooked-whatif/students/materials/) (`materials/`) | 345 | 16 | 14 | 108 | 164 | 0.73 (insufferable) to 0.96 | 85% |
-| [Mathematics (pure)](https://sthsci.github.io/cooked-whatif/students/pure-maths/) (`pure-maths/`) | 345 | 16 | 9 | 64 | 112 | 0.78 (teamwork) to 0.98 | 85% |
-| [Mathematics (applied)](https://sthsci.github.io/cooked-whatif/students/applied-maths/) (`applied-maths/`) | 345 | 16 | 12 | 72 | 78 | 0.86 (teamwork) to 0.97 | 88% |
 <!-- /subjects -->
 
 ## Which universities
@@ -47,9 +55,9 @@ Reliability and closeness of the runs are in the table above. That is consistenc
 |---|---|
 | CS: papers; highly cited share; CS share of all papers; highly cited AI papers; computing papers; AI, theory and systems shares; share with a company; share with another country | OpenAlex, 2021–2025: works whose primary topic is in Computer Science |
 | EEE: papers; highly cited share; shares in chips, devices, power, communications and control; papers in six core circuit and device journals; share with a company; share with another country | OpenAlex, 2021–2025: 128 topics in five areas, listed in `scripts/fetch_openalex.py`. Battery and solar-cell chemistry is left out |
-| The seven sciences: papers; highly cited share; share of all the university's papers; shares of the parts of the subject; share using machine learning; share with a company; share with another country | OpenAlex, 2021–2025: each subject is four to seven parts that do not overlap, made of subfields or topics; the lists are in `scripts/fetch_openalex.py` (`PARTS`) |
+| Every other subject: papers; highly cited share; share of all the university's papers; shares of the parts of the subject; share using machine learning; share with a company; share with another country | OpenAlex, 2021–2025: each subject is a few parts that do not overlap, made of subfields or topics; the lists are in `scripts/fetch_openalex.py` (`PARTS`). In astronomy only papers with fewer than 100 authors count |
 | ICPC World Finals record (CS): mean finish over ten finals, 100 for first, 0 for last or absent | cphof.org, 2016–2025 |
-| Alumni with a Wikipedia page: computer scientists and programmers (CS); electrical and electronic engineers and IEEE Fellows (EEE); biologists, biochemists, chemists, physicists and astronomers, materials scientists, mathematicians, statisticians and applied mathematicians | Wikidata |
+| Alumni with a Wikipedia page: computer scientists and programmers (CS); electrical and electronic engineers and IEEE Fellows (EEE); biologists, biochemists, chemists, physicists and astronomers, materials scientists, mathematicians, statisticians and applied mathematicians; and the matching professions for the engineering, earth and life science subjects added on 29 December 2026 (`scripts/fetch_wikidata.py`) | Wikidata |
 
 Shares are pulled towards the overall share when a university has few papers. **Merged universities** are counted with their predecessors: alumni through Wikidata's "replaces", "follows" and "merged into" links, and papers for the Institute of Science Tokyo, formed in 2024, whose earlier papers OpenAlex files under Tokyo Institute of Technology. The first edition missed both.
 
@@ -90,8 +98,9 @@ python3 -I scripts/fetch_wikidata.py CACHE.csv         # one query per universit
 python3 -I scripts/icpc.py --fetch RAW_DIR
 python3 -I scripts/fetch_companies.py RAW_DIR          # ORCID institution names only
 python3 scripts/build.py cs                            # -> cs/data.js, cs/data/students.csv, cs/index.html (25 seconds)
-python3 scripts/build.py eee                           # and the seven sciences
-python3 scripts/build.py hub                           # -> hub.js
+python3 scripts/build.py eee                           # and every other subject
+python3 scripts/build.py hub                           # -> hub.js, and the row of links on every page
+python3 scripts/register_subjects.py                   # the menu, search, cards, counts and README tables
 ```
 
 `scripts/universities.py` made the first 147 from the ROR matches and `data/names.txt`; `scripts/universities_add.py` adds the rest from `data/second_round/`.

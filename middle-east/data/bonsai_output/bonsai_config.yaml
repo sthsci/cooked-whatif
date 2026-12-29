@@ -6,7 +6,7 @@ start_time:
 ###################################### Input-output configurations ###################################################
 
 # dataset [str, required]: Identifier of dataset.
-dataset: me_universities
+dataset: middle_east_universities
 
 # data_folder [str, default='']:
 # Path (absolute or relative to "bonsai-development") to folder where input data can be found. This folder

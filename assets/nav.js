@@ -7,14 +7,14 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-27", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2026-12-29", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
   const DOI = "10.5281/zenodo.25598877", ARCHIVE = { edition: "2026.12", doi: "10.5281/zenodo.25598878", date: "2026-12-24" };
   // Visits: Abacus counts them without an account (see visits() below); a GoatCounter code here adds GoatCounter's own count.
   const GOATCOUNTER = "";  // "abc" for abc.goatcounter.com
-  const NAME = "High-Dimensional Universities: an open analysis of 3,424 universities";
+  const NAME = "High-Dimensional Universities: an open analysis of 3,793 universities";
   const REPO = "https://github.com/sthsci/cooked-whatif", SITE = "https://sthsci.github.io/cooked-whatif/";
   const ONLINE = location.hostname === "sthsci.github.io";
   // Presses of the update button and visits are counted by Abacus (abacus.jasoncameron.dev), a free counter: numbers only, no
@@ -25,31 +25,42 @@
   // ================================================================ the pages: key, address, name, a line for the menu
   const PAGES = [
     ["home", "", "Home"],
-    ["atlas", "world/atlas.html", "All universities on one map", "3,424 universities in eleven dimensions"],
+    ["atlas", "world/atlas.html", "All universities on one map", "3,793 universities in eleven dimensions"],
     ["map", "world/map.html", "Where they are in the world", "Every university on the world map, with what each place has within reach"],
-    ["money", "money/", "What a year costs", "Tuition at 2,506 universities, against what they publish"],
+    ["money", "money/", "What a year costs", "Tuition at 2,764 universities, against what they publish"],
     ["world", "world/", "Design your own ranking", "Set the weights, see who comes first"],
     ["number-one", "universities/number-one.html", "Make any university #1", "The smallest change that puts it on top"],
     ["research", "research/", "Research powerhouses", "CAS, CNRS, Max Planck, NIH and 103 more"],
-    ["university", "university/", "University profiles", "One page for each of the 3,424"],
+    ["university", "university/", "University profiles", "One page for each of the 3,793"],
     ["universities", "universities/", "United Kingdom"],
-    ["eu", "eu/", "EU + Switzerland", "The EU-27 and Switzerland, in the continental Europe region"],
+    ["eu", "eu/", "EU + Switzerland"],
     ["us", "us/", "United States"],
     ["canada", "canada/", "Canada"],
+    ["europe", "europe/", "Europe", "48 countries, from Iceland to Russia"],
+    ["north-america", "north-america/", "North America", "The United States, Canada and Mexico"],
+    ["africa", "africa/", "Africa", "50 countries, Egypt among them"],
     ["anz", "anz/", "Australia & New Zealand"],
     ["east-asia", "east-asia/", "East Asia", "Mainland China, Japan, Taiwan, South Korea, Hong Kong, Macau"],
     ["south-asia", "south-asia/", "South & Southeast Asia"],
     ["middle-east", "middle-east/", "Middle East"],
     ["students", "students/", "All subjects", "How Claude rates the people in each field"],
     ["cs", "students/cs/", "Computer science"],
+    ["statistics", "students/statistics/", "Statistics"],
+    ["applied-maths", "students/applied-maths/", "Applied mathematics"],
+    ["pure-maths", "students/pure-maths/", "Pure mathematics"],
     ["eee", "students/eee/", "Electrical & electronic engineering"],
+    ["mechanical", "students/mechanical/", "Mechanical engineering"],
+    ["aerospace", "students/aerospace/", "Aerospace engineering"],
+    ["civil", "students/civil/", "Civil engineering"],
+    ["chemical-eng", "students/chemical-eng/", "Chemical engineering"],
+    ["biomedical-eng", "students/biomedical-eng/", "Biomedical engineering"],
+    ["industrial", "students/industrial/", "Industrial engineering"],
+    ["energy", "students/energy/", "Energy & nuclear engineering"],
+    ["materials", "students/materials/", "Materials science"],
+    ["physics", "students/physics/", "Physics"],
+    ["chemistry", "students/chemistry/", "Chemistry"],
     ["biology", "students/biology/", "Biology"],
     ["biochemistry", "students/biochemistry/", "Biochemistry"],
-    ["chemistry", "students/chemistry/", "Chemistry"],
-    ["physics", "students/physics/", "Physics"],
-    ["materials", "students/materials/", "Materials science"],
-    ["pure-maths", "students/pure-maths/", "Pure mathematics"],
-    ["applied-maths", "students/applied-maths/", "Applied mathematics"],
     ["cell-immunology", "students/cell-immunology/", "Cell immunology"],
     ["t-cells", "students/t-cells/", "T cell biology"],
     ["b-cells", "students/b-cells/", "B cell biology"],
@@ -88,14 +99,18 @@
   // object opens into its own list, and [address, name, line] is any other link.
   // research fields, in the groups of the menu (written by scripts/register_fields.py)
   const FIELDS = [["Life sciences", "cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine"], ["Physics & materials", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries"], ["Maths & computing", "mathematical-biology", "scientific-ml", "ai-research"]];
-  const STUDENTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"];
+  // student subjects, in the groups of the menu (written by students/scripts/register_subjects.py)
+  const STUDENT_GROUPS = [["Computing & maths", "cs", "statistics", "applied-maths", "pure-maths"], ["Engineering", "eee", "mechanical", "aerospace", "civil", "chemical-eng", "biomedical-eng", "industrial", "energy", "materials"], ["Physical & earth sciences", "physics", "chemistry"], ["Life sciences", "biology", "biochemistry"]];
+  const STUDENTS = STUDENT_GROUPS.flatMap(g => g.slice(1));
+  const REGION_PAGES = ["europe", "north-america", "africa", "middle-east", "south-asia", "east-asia", "anz"], CLOSER = ["universities", "eu", "us", "canada"];
   const BAR = [
     { key: "rankings", label: "Rankings", items: ["atlas", "map", "money", "world", "number-one", "research"] },
-    { key: "regions", label: "Regions", two: true, items: [
-      ["One region", "universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"],
+    { key: "regions", label: "Regions", two: true, three: true, items: [
+      ["One region", ...REGION_PAGES], ["A closer look", ...CLOSER],
       ["UK programmes, course by course", "imperial", "imperial-explore", "new-logo", "oxford", "cambridge",
         { key: "london", label: "University of London", hint: `${LONDON.length} members`, all: "All members", members: LONDON }]] },
-    { key: "by-subject", label: "Subjects", two: true, three: true, items: [["students", "Students", ...STUDENTS], [...FIELDS[0]], FIELDS.slice(1).flat()] },
+    { key: "by-subject", label: "Subjects", two: true, three: true, four: true, items: (([a, b, ...c], [d, ...e], of = w => ([q, ...k]) => [`${w} · ${q}`, ...k]) =>
+      [["students", ...[a, b].flatMap(of("Students"))], c.flatMap(of("Students")), of("Research")(d), e.flatMap(of("Research"))])(STUDENT_GROUPS, FIELDS) },
     "retractions", "careers",
     { key: "about", label: "Methods", right: true, items: ["methods", ["methods/#sources", "Sources and DOIs", "Every dataset and method, with its reference"],
       ["methods/#cite", "How to cite"], ["methods/#corrections", "Corrections"], "visitors", [REPO, "Code and data", "Everything on GitHub"]] },
@@ -103,14 +118,14 @@
   // What a page's figures are, for the tags under its title and its Cite box: kinds of evidence, coverage, folder, sources
   const RANK = "leiden openalex wikidata ai", MAPS = "umap bonsai";
   const INFO = {
-    home: ["measured modelled rated", "3,424 universities", "", `${RANK} retractionwatch ror claude ${MAPS} mfa`],
-    atlas: ["measured modelled", "3,424 universities, eight regions", "world", `${RANK} retractionwatch ror ${MAPS} tsne xd mfa`],
-    map: ["measured", "3,424 universities, 3,410 websites", "world", `${RANK} retractionwatch ror naturalearth crossrefevents muspan`],
-    money: ["measured", "2,506 universities with a published fee", "money", "leiden ror wikidata"],
-    world: ["measured", "3,424 universities, ten measures", "world", RANK],
-    "number-one": ["measured modelled", "3,424 universities", "universities", `${RANK} leo nss ref`],
-    research: ["measured", "107 organisations, 3,424 universities", "research", "openalex leiden wikidata"],
-    university: ["measured modelled rated", "3,424 universities", "world", `${RANK} retractionwatch ror claude umap mfa`],
+    home: ["measured modelled rated", "3,793 universities", "", `${RANK} retractionwatch ror claude ${MAPS} mfa`],
+    atlas: ["measured modelled", "3,793 universities, seven regions", "world", `${RANK} retractionwatch ror ${MAPS} tsne xd mfa`],
+    map: ["measured", "3,793 universities, 3,779 websites", "world", `${RANK} retractionwatch ror naturalearth crossrefevents muspan`],
+    money: ["measured", "2,764 universities with a published fee", "money", "leiden ror wikidata"],
+    world: ["measured", "3,793 universities, ten measures", "world", RANK],
+    "number-one": ["measured modelled", "3,793 universities", "universities", `${RANK} leo nss ref`],
+    research: ["measured", "107 organisations, 3,793 universities", "research", "openalex leiden wikidata"],
+    university: ["measured modelled rated", "3,793 universities", "world", `${RANK} retractionwatch ror claude umap mfa`],
     universities: ["measured modelled", "149 universities", "universities", `ai onet leo nss ref wikidata ${MAPS}`],
     eu: ["measured modelled", "778 universities, 28 countries", "eu", `ai onet eter leiden wikidata ${MAPS}`],
     us: ["measured modelled", "698 universities, 50 states and DC", "us", `ai onet ipeds leiden openalex wikidata ${MAPS}`],
@@ -118,17 +133,28 @@
     anz: ["measured modelled", "50 universities, two countries", "anz", `ai onet aunz leiden openalex wikidata ${MAPS}`],
     "east-asia": ["measured modelled", "797 universities, six places", "east-asia", `ai onet eastasia leiden openalex ror wikidata ${MAPS}`],
     "south-asia": ["measured modelled", "564 universities, 13 countries", "south-asia", `ai onet mysg leiden wikidata ${MAPS}`],
-    "middle-east": ["measured modelled", "317 universities", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
-    students: ["rated measured", "Nine student subjects, seventeen research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
+    europe: ["measured modelled", "1,093 universities, 48 countries", "europe", `ai onet eter leo leiden openalex ror wikidata ${MAPS}`],
+    "north-america": ["measured modelled", "801 universities, three countries", "north-america", `ai onet ipeds statcan statcan2 leiden openalex ror wikidata ${MAPS}`],
+    africa: ["measured modelled", "202 universities, 50 countries", "africa", `ai onet leiden openalex ror wikidata ${MAPS}`],
+    "middle-east": ["measured modelled", "286 universities, 15 countries", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
+    students: ["rated measured", "17 student subjects, seventeen research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
     cs: ["rated measured", "345 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
-    eee: ["rated measured", "345 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
-    "biology": ["rated measured", "345 universities, 83 companies", "students/biology", "claude openalex ror wikidata orcid umap leiden"],
-    "biochemistry": ["rated measured", "345 universities, 62 companies", "students/biochemistry", "claude openalex ror wikidata orcid umap leiden"],
-    "chemistry": ["rated measured", "345 universities, 111 companies", "students/chemistry", "claude openalex ror wikidata orcid umap leiden"],
-    "physics": ["rated measured", "345 universities, 96 companies", "students/physics", "claude openalex ror wikidata orcid umap leiden"],
-    "materials": ["rated measured", "345 universities, 108 companies", "students/materials", "claude openalex ror wikidata orcid umap leiden"],
-    "pure-maths": ["rated measured", "345 universities, 64 companies", "students/pure-maths", "claude openalex ror wikidata orcid umap leiden"],
+    statistics: ["rated measured", "345 universities, 90 companies", "students/statistics", "claude openalex ror wikidata orcid umap leiden"],
     "applied-maths": ["rated measured", "345 universities, 72 companies", "students/applied-maths", "claude openalex ror wikidata orcid umap leiden"],
+    "pure-maths": ["rated measured", "345 universities, 64 companies", "students/pure-maths", "claude openalex ror wikidata orcid umap leiden"],
+    eee: ["rated measured", "345 universities, 113 companies", "students/eee", "claude openalex ror wikidata orcid umap"],
+    mechanical: ["rated measured", "345 universities, 93 companies", "students/mechanical", "claude openalex ror wikidata orcid umap leiden"],
+    aerospace: ["rated measured", "345 universities, 63 companies", "students/aerospace", "claude openalex ror wikidata orcid umap leiden"],
+    civil: ["rated measured", "345 universities, 63 companies", "students/civil", "claude openalex ror wikidata orcid umap leiden"],
+    "chemical-eng": ["rated measured", "345 universities, 87 companies", "students/chemical-eng", "claude openalex ror wikidata orcid umap leiden"],
+    "biomedical-eng": ["rated measured", "345 universities, 79 companies", "students/biomedical-eng", "claude openalex ror wikidata orcid umap leiden"],
+    industrial: ["rated measured", "345 universities, 104 companies", "students/industrial", "claude openalex ror wikidata orcid umap leiden"],
+    energy: ["rated measured", "345 universities, 56 companies", "students/energy", "claude openalex ror wikidata orcid umap leiden"],
+    materials: ["rated measured", "345 universities, 108 companies", "students/materials", "claude openalex ror wikidata orcid umap leiden"],
+    physics: ["rated measured", "345 universities, 96 companies", "students/physics", "claude openalex ror wikidata orcid umap leiden"],
+    chemistry: ["rated measured", "345 universities, 111 companies", "students/chemistry", "claude openalex ror wikidata orcid umap leiden"],
+    biology: ["rated measured", "345 universities, 83 companies", "students/biology", "claude openalex ror wikidata orcid umap leiden"],
+    biochemistry: ["rated measured", "345 universities, 62 companies", "students/biochemistry", "claude openalex ror wikidata orcid umap leiden"],
     "cell-immunology": ["rated measured", "95 places", "students/cell-immunology", "claude openalex ror pubmed umap"],
     "t-cells": ["rated measured", "96 places", "students/t-cells", "claude openalex ror pubmed umap"],
     "b-cells": ["rated measured", "95 places", "students/b-cells", "claude openalex ror pubmed umap"],
@@ -147,7 +173,7 @@
     "scientific-ml": ["rated measured", "100 places", "students/scientific-ml", "claude openalex ror pubmed umap"],
     "ai-research": ["rated measured", "99 places", "students/ai-research", "claude openalex ror pubmed umap"],
     "new-logo": ["measured modelled", "69 disputed rebrands", "imperial", "felix petition ucas"],
-    retractions: ["measured modelled", "3,046 universities, 54,372 retracted papers", "retractions", "openalex retractionwatch ror leiden"],
+    retractions: ["measured modelled", "3,401 universities, 54,372 retracted papers", "retractions", "openalex retractionwatch ror leiden"],
     careers: ["pilot modelled", "4,770 PhDs in five fields", "careers", "openalex orcid ror inspire"],
     imperial: ["measured modelled", "265 programmes", "imperial", "ai onet ashe"],
     "imperial-explore": ["measured modelled", "265 programmes, 15 dimensions", "imperial", "ai onet ashe leo"],
@@ -178,8 +204,9 @@
     rated: ["AI-rated", "Claude's impressions, averaged over four separate runs: opinions, not measurements."],
     pilot: ["Pilot", "A first try on a small sample, to see whether the method works."],
   };
-  const REGIONS = { uk: "United Kingdom", eu: "Continental Europe", us: "United States", ca: "Canada",
-    anz: "Australia & New Zealand", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East" };
+  const REGIONS = { eu: "Europe", na: "North America", anz: "Australia & New Zealand", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa" };
+  // A university's id starts with the table it came from (uk:…, us:…, ca:…); its region is this. The same rule as scripts/regions.py.
+  const regionOf = id => /^me:EG-/.test(id) ? "af" : (p => ({ uk: "eu", us: "na", ca: "na" }[p] || p))(id.split(":")[0]);
   /* dodo, from scripts/logo.py */ const MARK = '<svg viewBox="-13 -3 119 104" aria-hidden="true"><path d="M7.7 34.1C2.6 31.4 -2.1 24.4 -0.3 18.6C1.3 14.7 6.5 15.5 6.7 19.8C4.5 17.9 2.1 19.3 2.3 22.0C3.0 25.9 6.9 28.8 10.4 30.9ZM6.0 39.9C0.2 40.3 -7.4 36.8 -9.0 30.9C-9.7 26.8 -4.9 24.7 -2.5 28.3C-5.3 27.9 -6.6 30.3 -5.0 32.5C-2.3 35.4 2.5 35.8 6.6 35.7ZM8.7 44.8C4.8 47.7 -2.1 48.5 -5.8 45.1C-8.2 42.5 -5.7 38.9 -2.4 40.3C-4.6 41.3 -4.4 43.6 -2.3 44.4C0.9 45.3 4.4 43.4 7.3 41.6Z" fill="var(--dodo-tail)"/><path d="M46.9 95.9C49.0 96.2 52.2 93.6 53.6 91.4C55.0 89.2 55.5 85.3 55.1 82.5C54.7 79.6 51.5 76.8 51.1 74.3C50.7 71.9 50.9 69.0 52.6 67.7C54.4 66.5 59.1 67.9 61.7 66.7C64.3 65.5 67.4 63.2 68.4 60.8C69.3 58.3 67.6 54.9 67.5 52.0C67.4 49.2 66.4 45.7 67.8 43.8C69.3 41.9 74.2 42.3 76.3 40.5C78.5 38.7 80.0 35.7 80.8 33.0C81.6 30.2 81.8 26.7 81.2 23.8C80.6 21.0 79.1 18.0 77.1 15.9C75.1 13.8 72.2 12.3 69.4 11.2C66.6 10.1 63.5 9.6 60.5 9.2C57.5 8.7 53.9 7.5 51.5 8.5C49.1 9.6 48.2 13.9 45.9 15.5C43.7 17.2 40.8 17.7 38.0 18.4C35.2 19.2 32.1 19.7 29.1 20.2C26.1 20.8 22.9 20.9 20.1 21.8C17.2 22.7 14.3 23.9 11.9 25.6C9.5 27.4 6.5 29.6 5.5 32.1C4.5 34.6 4.7 38.1 5.9 40.5C7.1 42.9 11.3 44.0 12.8 46.4C14.3 48.9 14.1 52.2 14.9 55.1C15.7 57.9 16.2 61.1 17.9 63.6C19.5 66.0 22.2 67.9 24.7 69.6C27.2 71.3 30.5 71.9 32.8 73.8C35.1 75.7 37.1 78.1 38.3 80.7C39.6 83.4 39.1 87.1 40.5 89.6C41.9 92.1 44.7 95.6 46.9 95.9Z" fill="var(--dodo-body)"/><path d="M71.4 18.5C67.0 16.5 58.0 17.4 55.8 23.7C53.6 30.8 58.9 37.1 65.6 39.3C68.3 40.2 70.5 41.5 71.4 42.4C75.9 35.3 76.3 26.3 71.4 18.5Z" fill="var(--dodo-face)"/><path d="M48.2 91.5L60.7 95.5M48.2 91.5L49.1 97.3M48.2 91.5L37.5 95.5" stroke="var(--dodo-toes)" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M70.5 20.1C78.6 19.2 83.9 25.0 89.3 24.6C95.5 24.1 98.7 29.0 97.8 36.2C96.9 42.0 94.2 46.4 91.1 49.1C91.1 44.2 89.3 40.6 85.7 39.7C81.2 38.4 76.8 42.4 69.6 42.4C75.4 35.3 75.9 26.3 70.5 20.1Z" fill="var(--dodo-bill)"/><path d="M86.2 24.8C87.5 24.6 88.4 24.6 89.3 24.6C95.5 24.1 98.7 29.0 97.8 36.2C96.9 42.0 94.2 46.4 91.1 49.1C91.1 44.2 89.3 40.6 85.7 39.7C87.9 35.3 88.4 29.9 86.2 24.8Z" fill="var(--dodo-hook)"/><path d="M76.3 31.7C81.7 33.0 87.1 31.7 92.0 35.7" stroke="var(--dodo-line)" stroke-width="1.5" fill="none" stroke-linecap="round"/><circle cx="63.8" cy="27.2" r="4.4" fill="var(--dodo-white)"/><circle cx="64.5" cy="27.2" r="2.4" fill="var(--dodo-line)"/><path d="M26.8 36.2C24.1 48.7 33.9 58.5 49.1 54.0C43.7 52.2 42.0 50.4 41.1 47.8C38.4 47.8 35.7 46.9 34.8 44.2C32.1 43.3 28.6 40.6 26.8 36.2Z" fill="var(--dodo-wing)"/></svg>'; /* end dodo */
 
   // pages that exist on the live site (menus list only these); a page can override with window.SITE_PAGES
@@ -203,7 +230,7 @@
     if (!head) {
       const wrap = n.closest(".wrap") || document.body;
       head = document.createElement("div"); head.className = "site-head"; head.setAttribute("role", "banner");
-      head.innerHTML = `<div class="site-in"><a class="brand" href="${at("")}" aria-label="High-Dimensional Universities: home page">${MARK}<span><b>High-Dimensional Universities</b><small>An open analysis of 3,424 universities</small></span></a>` +
+      head.innerHTML = `<div class="site-in"><a class="brand" href="${at("")}" aria-label="High-Dimensional Universities: home page">${MARK}<span><b>High-Dimensional Universities</b><small>An open analysis of 3,793 universities</small></span></a>` +
         `<button type="button" class="find-btn" aria-haspopup="dialog" title="Find a university (press /)">${ICON.find}<span>Find a university</span></button>${accessible("acc-btn", "Accessible")}` +
         `<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>`;
       const room = getComputedStyle(wrap).maxWidth;
@@ -231,7 +258,7 @@
       if (typeof b === "string") return have.includes(b) ? link(b, BY[b].label) : "";  // the name alone: the bar has no room for the line under it
       const id = `navmenu-${b.key}`, here = keys(b.items).includes(cur);
       const body = b.two ? b.items.map(col => `<div>${col.map(entry).join("")}</div>`).join("") : b.items.map(entry).join("");
-      return `<span class="navmenu${b.right ? " right" : ""}" data-menu="${b.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${b.label}</button><div class="menu${b.two ? " two" : ""}${b.three ? " three" : ""}" id="${id}">${body}</div></span>`;
+      return `<span class="navmenu${b.right ? " right" : ""}" data-menu="${b.key}"><button type="button" aria-expanded="false" aria-controls="${id}"${here ? ' class="current"' : ""}>${b.label}</button><div class="menu${b.two ? " two" : ""}${b.three ? " three" : ""}${b.four ? " four" : ""}" id="${id}">${body}</div></span>`;
     }).join("");
     n.insertAdjacentHTML("beforeend", accessible("acc-row", "Accessible mode: shapes as well as colours"));
     n.querySelectorAll(".navmenu").forEach(wire);
@@ -364,7 +391,7 @@
   function withList(then) {
     if (list) return then();
     const ready = () => {
-      list = (window.FIND || []).map(([id, name, short, where, more, b]) => ({ id, name, short, where, b, more: more ? more.split(" | ").map(fold) : [], ed: id.split(":")[0], fn: fold(name), fs: fold(short || name), ws: fold(name + " " + short + " " + where + " " + (REGIONS[id.split(":")[0]] || "")).split(" ") }));
+      list = (window.FIND || []).map(([id, name, short, where, more, b]) => ({ id, name, short, where, b, more: more ? more.split(" | ").map(fold) : [], ed: regionOf(id), fn: fold(name), fs: fold(short || name), ws: fold(name + " " + short + " " + where + " " + (REGIONS[regionOf(id)] || "")).split(" ") }));
       then();
     };
     const names = () => { if (window.FIND) ready(); else script(at("assets/find.js"), ready); };
@@ -372,12 +399,12 @@
   }
   function find(start = "", then = null) {  // then: what to do with the chosen id, instead of opening its profile
     const d = dialog("find-dlg", `<div class="dhead">${ICON.find.replace("<svg", '<svg width="20" height="20"')}<input type="search" placeholder="Name, short name or place: UCL, Kyoto, 清华" aria-label="Find a university" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="find-list"><button type="button" class="x" aria-label="Close">×</button></div>` +
-      `<ul class="found" id="find-list" role="listbox"></ul><div class="foot">3,424 universities in eight regions. Arrow keys to move, Enter to open.</div>`);
+      `<ul class="found" id="find-list" role="listbox"></ul><div class="foot">3,793 universities in seven regions. Arrow keys to move, Enter to open.</div>`);
     const inp = d.querySelector("input"), ul = d.querySelector("ul");
     let hits = [], on = 0;
     const paint = () => {
       ul.innerHTML = hits.length ? hits.map((u, i) => `<li role="option" id="find-${i}" aria-selected="${i === on}"><a href="${u.ed === "s" ? `${at("students/")}#u=${u.id.slice(2)}` : `${at("university/")}#${encodeURIComponent(u.id).replace("%3A", ":")}`}" class="${i === on ? "on" : ""}" tabindex="-1">${badge(u)}<span>${esc(u.name)}${u.short && fold(u.short) !== fold(u.name) && u.short.length < 14 ? ` <small style="display:inline">(${esc(u.short)})</small>` : ""}<small>${esc(u.where)} · ${REGIONS[u.ed] || "on the subject pages only"}</small></span></a></li>`).join("")
-        : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Most universities in Norway, Russia, Latin America and Africa outside Egypt are not covered yet." : "Start typing a name."}</li>`;
+        : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Universities in Latin America south of Mexico, and in Central Asia, are not covered yet." : "Start typing a name."}</li>`;
       inp.setAttribute("aria-activedescendant", hits.length ? `find-${on}` : "");
       const a = ul.querySelector("a.on"); if (a) a.scrollIntoView({ block: "nearest" });
     };
@@ -436,7 +463,7 @@
   document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); else if (e.target.closest("[data-access-switch]") && window.Paint) window.Paint.toggle(); });
 
   // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
-  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", eee: "EEE students", biology: "Biology students", biochemistry: "Biochemistry students", chemistry: "Chemistry students", physics: "Physics students", materials: "Materials science students", "pure-maths": "Pure mathematics students", "applied-maths": "Applied mathematics students", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "cell-cycle": "Cell cycle", "developmental-biology": "Developmental biology", "cancer-plasticity": "Cancer cell plasticity", "nanomedicine": "Nanomedicine", "theoretical-physics": "Theoretical physics", "particle-physics": "Particle physics", "polymers": "Polymer science", "optoelectronics": "Optoelectronic nanomaterials", "nanocatalysis": "Nanocatalysis", "batteries": "Batteries", "mathematical-biology": "Mathematical biology", "scientific-ml": "Machine learning for science", "ai-research": "AI & machine learning", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
+  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", statistics: "Statistics students", "applied-maths": "Applied mathematics students", "pure-maths": "Pure mathematics students", eee: "EEE students", mechanical: "Mechanical engineering students", aerospace: "Aerospace engineering students", civil: "Civil engineering students", "chemical-eng": "Chemical engineering students", "biomedical-eng": "Biomedical engineering students", industrial: "Industrial engineering students", energy: "Energy & nuclear engineering students", materials: "Materials science students", physics: "Physics students", chemistry: "Chemistry students", biology: "Biology students", biochemistry: "Biochemistry students", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "cell-cycle": "Cell cycle", "developmental-biology": "Developmental biology", "cancer-plasticity": "Cancer cell plasticity", "nanomedicine": "Nanomedicine", "theoretical-physics": "Theoretical physics", "particle-physics": "Particle physics", "polymers": "Polymer science", "optoelectronics": "Optoelectronic nanomaterials", "nanocatalysis": "Nanocatalysis", "batteries": "Batteries", "mathematical-biology": "Mathematical biology", "scientific-ml": "Machine learning for science", "ai-research": "AI & machine learning", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
   function talk() {
     const n = nav(), term = n && TALK[n.dataset.current], foot = document.querySelector(".wrap > footer");
     if (!term || !foot || document.querySelector(".giscus, #comments")) return;
@@ -463,9 +490,9 @@
     f.className = "site-foot"; f.setAttribute("role", "contentinfo");
     f.innerHTML = `<div class="in"><div class="me">${MARK}<b>High-Dimensional Universities</b>An independent, open analysis. No university pays for, sees or approves its numbers.` +
       `<blockquote>“Everybody has won, and all must have prizes.”<cite>The Dodo, asked who won the race, in <i>Alice’s Adventures in Wonderland</i> (1865)</cite></blockquote></div>` +
-      `<div><h3>Rankings</h3><ul>${["atlas", "map", "money", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${["universities", "eu", "us", "canada", "anz", "east-asia", "south-asia", "middle-east"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>Students</h3><ul>${["students", ...STUDENTS].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>Research fields</h3><ul>${FIELDS.flatMap(g => g.slice(1)).map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Rankings</h3><ul>${["atlas", "map", "money", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${[...REGION_PAGES, ...CLOSER].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Students</h3><ul>${["students", ...STUDENTS].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Research fields</h3><ul>${FIELDS.flatMap(g => g.slice(1)).map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
       `<div class="base"><span>Edition ${EDITION}, updated ${day(UPDATED)}</span>${DOI ? `<a href="https://doi.org/${DOI}">DOI ${DOI}</a>` : ""}<span>Code under the MIT licence; data under each source’s own</span><span>Not affiliated with any university</span></div>`;
     document.body.appendChild(f);
@@ -509,7 +536,7 @@
     }
   }
 
-  window.SiteNav = { render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, ARCHIVE, KINDS, ICON, REGIONS, INFO, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
+  window.SiteNav = { render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, ARCHIVE, KINDS, ICON, REGIONS, INFO, regionOf, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
     find, cite, citation, badge, logo, initials, withList, lookup, sourceList, withSources, wireCopy, kindTag, at, esc, list: () => list };
   // ---- heatmaps on the regional pages: the names of the measures can be longer than the room left for them, so the
   // drawing's box is widened until every name is inside it, on screen and in an exported figure

@@ -1,0 +1,56 @@
+country,broad,field,ai,physical,top_detailed
+EU27_2020,00,Generic programmes,0.2572,25.6,Basic programmes and qualifications 50%; Personal skills and development 47%; Literacy and numeracy 4%
+EU27_2020,01,Education,0.1824,35.8,Education science 28%; Teacher training with subject specialisation 24%; Training for pre-school teachers 17%; Teacher training without subject specialisation 16%
+EU27_2020,02,Arts and humanities,0.2748,22.8,Language acquisition 25%; Literature and linguistics 13%; History and archaeology 10%; Music and performing arts 10%
+EU27_2020,03,"Social sciences, journalism and information",0.2621,19.9,Psychology 27%; Political sciences and civics 16%; Economics 14%; Sociology and cultural studies 13%
+EU27_2020,04,"Business, administration and law",0.2484,13.8,"Management and administration 37%; Law 20%; Business and administration not further defined 12%; Inter-disciplinary programmes and qualifications involving business, administration and law 11%"
+EU27_2020,05,"Natural sciences, mathematics and statistics",0.2367,24.6,Biology 15%; Biological and related sciences not further defined 12%; Chemistry 11%; Mathematics 10%
+EU27_2020,06,ICT,0.2865,6.7,Software and applications development and analysis 37%; Information and communication technologies not further defined 18%; Inter-disciplinary programmes and qualifications involving information and communication technologies 17%; Database and network design and administration 15%
+EU27_2020,07,"Engineering, manufacturing and construction",0.2171,19.9,"Electronics and automation 16%; Mechanics and metal trades 12%; Building and civil engineering 11%; Inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction 11%"
+EU27_2020,08,"Agriculture, forestry, fisheries and veterinary",0.1753,40.8,"Crop and livestock production 42%; Veterinary 20%; Forestry 11%; Inter-disciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary 7%"
+EU27_2020,09,Health and welfare,0.1522,35.2,Medicine 29%; Nursing and midwifery 24%; Therapy and rehabilitation 12%; Social work and counselling 10%
+EU27_2020,10,Services,0.1825,37.9,"Sports 33%; Protection of persons and property 18%; Travel, tourism and leisure 17%; Transport services 8%"
+NO,00,Generic programmes,0.2572,25.6,Generic programmes and qualifications not elsewhere classified 100%
+NO,01,Education,0.1789,37.7,Education science 38%; Training for pre-school teachers 26%; Teacher training without subject specialisation 21%; Teacher training with subject specialisation 15%
+NO,02,Arts and humanities,0.2614,25.1,Music and performing arts 21%; History and archaeology 20%; Audio-visual techniques and media production 13%; Fine arts 10%
+NO,03,"Social sciences, journalism and information",0.267,18.0,Economics 27%; Sociology and cultural studies 21%; Political sciences and civics 17%; Psychology 16%
+NO,04,"Business, administration and law",0.2532,13.8,Management and administration 64%; Law 15%; Marketing and advertising 12%; Accounting and taxation 3%
+NO,05,"Natural sciences, mathematics and statistics",0.2333,24.9,Biology 29%; Biochemistry 15%; Earth sciences 14%; Physics 14%
+NO,06,ICT,0.2831,5.6,Software and applications development and analysis 85%; Database and network design and administration 12%; Inter-disciplinary programmes and qualifications involving information and communication technologies 2%; Computer use 1%
+NO,07,"Engineering, manufacturing and construction",0.2123,20.1,Building and civil engineering 19%; Electronics and automation 16%; Engineering and engineering trades not elsewhere classified 14%; Chemical engineering and processes 11%
+NO,08,"Agriculture, forestry, fisheries and veterinary",0.1701,40.0,"Crop and livestock production 32%; Fisheries 32%; Forestry 17%; Agriculture, forestry, fisheries and veterinary not elsewhere classified 8%"
+NO,09,Health and welfare,0.1454,33.1,Nursing and midwifery 55%; Social work and counselling 10%; Therapy and rehabilitation 8%; Child care and youth services 7%
+NO,10,Services,0.1723,39.4,"Sports 34%; Protection of persons and property 32%; Transport services 12%; Travel, tourism and leisure 9%"
+RS,00,Generic programmes,0.2572,25.6,Basic programmes and qualifications 50%; Personal skills and development 47%; Literacy and numeracy 4%
+RS,01,Education,0.1734,41.5,Training for pre-school teachers 52%; Teacher training without subject specialisation 19%; Teacher training with subject specialisation 18%; Education science 11%
+RS,02,Arts and humanities,0.2844,21.1,Language acquisition 28%; Audio-visual techniques and media production 24%; Literature and linguistics 11%; Fine arts 8%
+RS,03,"Social sciences, journalism and information",0.2718,12.3,Economics 56%; Psychology 23%; Journalism and reporting 10%; Sociology and cultural studies 5%
+RS,04,"Business, administration and law",0.2453,13.7,"Management and administration 36%; Law 31%; Finance, banking and insurance 18%; Accounting and taxation 8%"
+RS,05,"Natural sciences, mathematics and statistics",0.2406,21.6,Earth sciences 20%; Biology 20%; Environmental sciences 18%; Chemistry 16%
+RS,06,ICT,0.2881,7.5,Database and network design and administration 52%; Software and applications development and analysis 47%; Computer use 1%
+RS,07,"Engineering, manufacturing and construction",0.2147,22.0,"Mechanics and metal trades 18%; Electronics and automation 15%; Motor vehicles, ships and aircraft 13%; Building and civil engineering 13%"
+RS,08,"Agriculture, forestry, fisheries and veterinary",0.1765,41.3,Crop and livestock production 61%; Veterinary 22%; Horticulture 9%; Forestry 8%
+RS,09,Health and welfare,0.1498,38.2,Medicine 27%; Nursing and midwifery 20%; Therapy and rehabilitation 19%; Pharmacy 14%
+RS,10,Services,0.1836,39.5,"Protection of persons and property 31%; Travel, tourism and leisure 21%; Sports 14%; Community sanitation 11%"
+XK,00,Generic programmes,0.2572,25.6,Basic programmes and qualifications 50%; Personal skills and development 47%; Literacy and numeracy 4%
+XK,01,Education,0.1824,35.8,Education science 28%; Teacher training with subject specialisation 24%; Training for pre-school teachers 17%; Teacher training without subject specialisation 16%
+XK,02,Arts and humanities,0.2748,22.8,Language acquisition 25%; Literature and linguistics 13%; History and archaeology 10%; Music and performing arts 10%
+XK,03,"Social sciences, journalism and information",0.2621,19.9,Psychology 27%; Political sciences and civics 16%; Economics 14%; Sociology and cultural studies 13%
+XK,04,"Business, administration and law",0.2484,13.8,"Management and administration 37%; Law 20%; Business and administration not further defined 12%; Inter-disciplinary programmes and qualifications involving business, administration and law 11%"
+XK,05,"Natural sciences, mathematics and statistics",0.2367,24.6,Biology 15%; Biological and related sciences not further defined 12%; Chemistry 11%; Mathematics 10%
+XK,06,ICT,0.2865,6.7,Software and applications development and analysis 37%; Information and communication technologies not further defined 18%; Inter-disciplinary programmes and qualifications involving information and communication technologies 17%; Database and network design and administration 15%
+XK,07,"Engineering, manufacturing and construction",0.2171,19.9,"Electronics and automation 16%; Mechanics and metal trades 12%; Building and civil engineering 11%; Inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction 11%"
+XK,08,"Agriculture, forestry, fisheries and veterinary",0.1753,40.8,"Crop and livestock production 42%; Veterinary 20%; Forestry 11%; Inter-disciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary 7%"
+XK,09,Health and welfare,0.1522,35.2,Medicine 29%; Nursing and midwifery 24%; Therapy and rehabilitation 12%; Social work and counselling 10%
+XK,10,Services,0.1825,37.9,"Sports 33%; Protection of persons and property 18%; Travel, tourism and leisure 17%; Transport services 8%"
+ME,00,Generic programmes,0.2572,25.6,Basic programmes and qualifications 50%; Personal skills and development 47%; Literacy and numeracy 4%
+ME,01,Education,0.1824,35.8,Education science 28%; Teacher training with subject specialisation 24%; Training for pre-school teachers 17%; Teacher training without subject specialisation 16%
+ME,02,Arts and humanities,0.2748,22.8,Language acquisition 25%; Literature and linguistics 13%; History and archaeology 10%; Music and performing arts 10%
+ME,03,"Social sciences, journalism and information",0.2621,19.9,Psychology 27%; Political sciences and civics 16%; Economics 14%; Sociology and cultural studies 13%
+ME,04,"Business, administration and law",0.2484,13.8,"Management and administration 37%; Law 20%; Business and administration not further defined 12%; Inter-disciplinary programmes and qualifications involving business, administration and law 11%"
+ME,05,"Natural sciences, mathematics and statistics",0.2367,24.6,Biology 15%; Biological and related sciences not further defined 12%; Chemistry 11%; Mathematics 10%
+ME,06,ICT,0.2865,6.7,Software and applications development and analysis 37%; Information and communication technologies not further defined 18%; Inter-disciplinary programmes and qualifications involving information and communication technologies 17%; Database and network design and administration 15%
+ME,07,"Engineering, manufacturing and construction",0.2171,19.9,"Electronics and automation 16%; Mechanics and metal trades 12%; Building and civil engineering 11%; Inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction 11%"
+ME,08,"Agriculture, forestry, fisheries and veterinary",0.1753,40.8,"Crop and livestock production 42%; Veterinary 20%; Forestry 11%; Inter-disciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary 7%"
+ME,09,Health and welfare,0.1522,35.2,Medicine 29%; Nursing and midwifery 24%; Therapy and rehabilitation 12%; Social work and counselling 10%
+ME,10,Services,0.1825,37.9,"Sports 33%; Protection of persons and property 18%; Travel, tourism and leisure 17%; Transport services 8%"

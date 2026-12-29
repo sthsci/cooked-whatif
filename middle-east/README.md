@@ -1,8 +1,10 @@
 # How exposed to AI are universities in the Middle East?
 
-317 universities in Turkey (120), Iran (80), the Arab states of West Asia (78), Egypt (31) and Israel (8): every one
+286 universities in Turkey (120), Iran (80), the Arab states of West Asia (78) and Israel (8): every one
 listed in the CWTS Leiden Ranking Open Edition 2026. Each is placed by the AI exposure of its fields of study, fame,
-research and field mix, then compared with PCA, UMAP and a Bonsai tree. Cyprus is in the EU edition.
+research and field mix, then compared with PCA, UMAP and a Bonsai tree. Cyprus is on the Europe page. Egypt's
+31 universities, part of this edition until 29 December 2026, are on the [Africa](../africa/) page; their rows stay in
+`data/universities.csv` here, with the same ids.
 
 **Credit.** The original idea is the chart “你的大学要凉了吗？” (“Is your university going cold?”) by **@lesliedqbb**,
 and the scoring follows **@Ananth7e**'s “How cooked is your job?”. This edition was built with Claude (Opus 5.5) as a
@@ -14,7 +16,7 @@ ranking organisations.
 | | Universities | Field mix | Women, size |
 |---|---|---|---|
 | Turkey | 120 | **graduates**: YÖK 2023–2024, by faculty, onto ISCED-F | YÖK |
-| Iran, Israel, Egypt, Arab states | 197 | **research proxy** (marked “estimated”, hollow marks) | not available |
+| Iran, Israel, Arab states | 166 | **research proxy** (marked “estimated”, hollow marks) | not available |
 
 * **Turkey.** YÖK higher-education statistics 2023–2024: table 12 (graduates by university, academic unit and sex)
   and table 17 (national bachelor's graduates by ISCED-F detailed field). Both were downloaded by hand from
@@ -57,7 +59,7 @@ The analysis uses 10 measures:
 | Other | fame, age |
 
 * **Not analysed: women and size.** These are known for Turkey only. They are shown but not analysed, and universities without them are hidden when either is on an axis.
-* **Research:** Leiden 2026 for all 317. The Social Sciences University of Ankara (18 papers) is missing from Leiden's ranking list and comes from Leiden's full table in `world/data/sources/leiden_fields_2026.csv`.
+* **Research:** Leiden 2026 for all 286. The Social Sciences University of Ankara (18 papers) is missing from Leiden's ranking list and comes from Leiden's full table in `world/data/sources/leiden_fields_2026.csv`.
 * **Fame:** Wikidata sitelinks.
 * **Age:** Wikidata inception.
 * **Rankings:** THE 2027 and ARWU 2025 are compared with the analysis but never used in it.
@@ -98,11 +100,10 @@ python3 -I scripts/make_page.py                   # -> index.html, from ../us/in
 | IL | Israel |
 | GULF | Saudi Arabia, the UAE, Qatar, Kuwait, Oman, Bahrain, Yemen |
 | LEV | Iraq, Jordan, Lebanon, Syria, Palestine |
-| EG | Egypt |
 
 ## Caveats
 
-* Field source and country coincide: graduates exist only for Turkey. Field source explains 41% of the
+* Field source and country coincide: graduates exist only for Turkey. Field source explains 40% of the
   arts-and-humanities variation and about a quarter of PCA 2 and 3. Estimated mixes are smoother than real ones.
 * Leiden lists research-active universities only, so this is not every university in the region.
 * Turkey's mix covers bachelor's-level graduates only. Mixed faculties are split by national shares, so differences

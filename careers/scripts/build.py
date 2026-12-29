@@ -32,6 +32,7 @@ import math
 import random
 import re
 import statistics
+import sys
 import unicodedata
 from pathlib import Path
 
@@ -48,28 +49,14 @@ PI_MIN_GAP = 5               # earliest PI stage, in years after the first paper
 PI_MIN_L = 2                 # last-author papers needed in the three-year window
 SENIOR_START = 2             # this many last-author papers in the first three years: senior already, dropped
 
-# the site's regions, in an order whose neighbouring colours stay apart under colour blindness; the rest of the
-# world, Switzerland, Norway, Latin America and Africa included, is "Elsewhere"
+# the site's regions (scripts/regions.py), in an order whose neighbouring colours stay apart under colour blindness; the rest of the
+# world, Latin America south of Mexico above all, is "Elsewhere"
+sys.path.insert(0, str(SITE / "scripts"))
+from regions import region_of_country as region  # noqa: E402
 REG_LABEL = {
-    "uk": "UK", "eu": "EU", "us": "US", "anz": "Aus & NZ", "ca": "Canada",
-    "sa": "S & SE Asia", "ea": "East Asia", "me": "Middle East", "other": "Elsewhere",
+    "eu": "Europe", "na": "North America", "anz": "Aus & NZ",
+    "sa": "S & SE Asia", "ea": "East Asia", "me": "Middle East", "af": "Africa", "other": "Elsewhere",
 }
-REGION = {
-    "GB": "uk", "US": "us", "CA": "ca", "AU": "anz", "NZ": "anz",
-    "CN": "ea", "JP": "ea", "KR": "ea", "TW": "ea", "HK": "ea", "MO": "ea", "MN": "ea",
-    "IN": "sa", "SG": "sa", "ID": "sa", "VN": "sa", "TH": "sa", "MY": "sa", "PK": "sa", "BD": "sa", "LK": "sa",
-    "PH": "sa", "NP": "sa", "MM": "sa", "KH": "sa", "LA": "sa", "BN": "sa", "BT": "sa", "MV": "sa", "AF": "sa",
-    "IR": "me", "TR": "me", "IL": "me", "SA": "me", "EG": "me", "AE": "me", "QA": "me", "JO": "me",
-    "LB": "me", "KW": "me", "OM": "me", "BH": "me", "IQ": "me", "SY": "me", "PS": "me", "YE": "me",
-}
-EU27 = set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split())
-
-
-def region(cc):
-    cc = (cc or "").upper()
-    if cc in EU27:
-        return "eu"
-    return REGION.get(cc, "other")
 
 
 # ---- institutions -> nodes -----------------------------------------------------------------------------------
@@ -173,7 +160,7 @@ def node_region(n):
         return WORLD_BY_ID[key]["ed"]
     if kind == "o":
         o = ORG_BY_ID[key]
-        return o["region"] if o["region"] != "other" else region(o["cc"])
+        return region(o["cc"]) if region(o["cc"]) != "other" else o["region"]
     cc = (INST.get(key) or {}).get("cc") or (NODE_CC[n].most_common(1)[0][0] if NODE_CC[n] else None)
     return region(cc)
 

@@ -1,0 +1,149 @@
+code,field,broad,ai,physical,mix
+F000,Generic programmes and qualifications not further defined,00,0.2572,25.6,CAH23-01
+F001,Basic programmes and qualifications,00,0.2572,25.6,CAH23-01
+F002,Literacy and numeracy,00,0.2572,25.6,CAH23-01
+F003,Personal skills and development,00,0.2572,25.6,CAH23-01
+F009,Generic programmes and qualifications not elsewhere classified,00,0.2572,25.6,CAH23-01
+F0110,Education not further defined,01,0.1825,34.9,CAH22-01
+F0111,Education science,01,0.1825,34.9,CAH22-01
+F0112,Training for pre-school teachers,01,0.1593,50.2,custom
+F0113,Teacher training without subject specialisation,01,0.1825,34.9,CAH22-01
+F0114,Teacher training with subject specialisation,01,0.1984,27.5,custom
+F0119,Education not elsewhere classified,01,0.1825,34.9,CAH22-01
+F018,Inter-disciplinary programmes and qualifications involving education,01,0.1825,34.9,CAH22-01
+F020,Arts and humanities not further defined,02,0.2637,24.1,CAH20-01
+F0210,Arts not further defined,02,0.241,29.3,CAH25-01
+F0211,Audio-visual techniques and media production,02,0.3087,17.6,CAH24-01
+F0212,"Fashion, interior and industrial design",02,0.241,29.3,CAH25-01
+F0213,Fine arts,02,0.241,29.3,CAH25-01
+F0214,Handicrafts,02,0.241,29.3,CAH25-01
+F0215,Music and performing arts,02,0.2102,37.6,CAH25-02
+F0219,Arts not elsewhere classified,02,0.241,29.3,CAH25-01
+F0220,Humanities (except languages) not further defined,02,0.2637,24.1,CAH20-01
+F0221,Religion and theology,02,0.2675,16.4,CAH20-02
+F0222,History and archaeology,02,0.2637,24.1,CAH20-01
+F0223,Philosophy and ethics,02,0.2675,16.4,CAH20-02
+F0229,Humanities (except languages) not elsewhere classified,02,0.2637,24.1,CAH20-01
+F0230,Languages not further defined,02,0.3168,15.5,CAH19-04
+F0231,Language acquisition,02,0.3168,15.5,CAH19-04
+F0232,Literature and linguistics,02,0.2812,22.4,CAH19-01
+F0239,Languages not elsewhere classified,02,0.3168,15.5,CAH19-04
+F028,Inter-disciplinary programmes and qualifications involving arts and humanities,02,0.2637,24.1,CAH20-01
+F029,Arts and humanities not elsewhere classified,02,0.2637,24.1,CAH20-01
+F030,"Social sciences, journalism and information not further defined",03,0.243,25.9,CAH15-01
+F0310,Social and behavioural sciences not further defined,03,0.243,25.9,CAH15-01
+F0311,Economics,03,0.285,4.1,CAH15-02
+F0312,Political sciences and civics,03,0.2944,13.4,CAH15-03
+F0313,Psychology,03,0.2254,26.5,CAH04-01
+F0314,Sociology and cultural studies,03,0.243,25.9,CAH15-01
+F0319,Social and behavioural sciences not elsewhere classified,03,0.243,25.9,CAH15-01
+F0320,Journalism and information not further defined,03,0.3087,17.6,CAH24-01
+F0321,Journalism and reporting,03,0.3087,17.6,CAH24-01
+F0322,"Library, information and archival studies",03,0.2672,35.5,custom
+F0329,Journalism and information not elsewhere classified,03,0.3087,17.6,CAH24-01
+F038,"Inter-disciplinary programmes and qualifications involving social sciences, journalism and information",03,0.243,25.9,CAH15-01
+F039,"Social sciences, journalism and information not elsewhere classified",03,0.243,25.9,CAH15-01
+F040,"Business, administration and law not further defined",04,0.257,12.7,CAH17-01
+F0410,Business and administration not further defined,04,0.257,12.7,CAH17-01
+F0411,Accounting and taxation,04,0.2453,11.8,custom
+F0412,"Finance, banking and insurance",04,0.2871,8.6,custom
+F0413,Management and administration,04,0.257,12.7,CAH17-01
+F0414,Marketing and advertising,04,0.2952,14.0,custom
+F0415,Secretarial and office work,04,0.2633,42.5,custom
+F0416,Wholesale and retail sales,04,0.2683,22.1,custom
+F0417,Work skills,04,0.257,12.7,CAH17-01
+F0419,Business and administration not elsewhere classified,04,0.257,12.7,CAH17-01
+F042,Law,04,0.198,17.9,CAH16-01
+F048,"Inter-disciplinary programmes and qualifications involving business, administration and law",04,0.257,12.7,CAH17-01
+F049,"Business, administration and law not elsewhere classified",04,0.257,12.7,CAH17-01
+F050,"Natural sciences, mathematics and statistics not further defined",05,0.2064,38.2,CAH07-04
+F0510,Biological and related sciences not further defined,05,0.2285,29.6,CAH03-01
+F0511,Biology,05,0.2285,29.6,CAH03-01
+F0512,Biochemistry,05,0.2285,29.6,CAH03-01
+F0519,Biological and related sciences not elsewhere classified,05,0.2285,29.6,CAH03-01
+F0520,Environment not further defined,05,0.2518,16.2,CAH26-01
+F0521,Environmental sciences,05,0.2518,16.2,CAH26-01
+F0522,Natural environments and wildlife,05,0.1985,23.2,custom
+F0529,Environment not elsewhere classified,05,0.2518,16.2,CAH26-01
+F0530,Physical sciences not further defined,05,0.2064,38.2,CAH07-04
+F0531,Chemistry,05,0.2279,35.8,CAH07-02
+F0532,Earth sciences,05,0.2209,19.9,custom
+F0533,Physics,05,0.2738,10.9,CAH07-01
+F0539,Physical sciences not elsewhere classified,05,0.2064,38.2,CAH07-04
+F0540,Mathematics and statistics not further defined,05,0.265,7.3,CAH09-01
+F0541,Mathematics,05,0.265,7.3,CAH09-01
+F0542,Statistics,05,0.2971,3.9,custom
+F058,"Inter-disciplinary programmes and qualifications involving natural sciences, mathematics and statistics",05,0.2064,38.2,CAH07-04
+F059,"Natural sciences, mathematics and statistics not elsewhere classified",05,0.2064,38.2,CAH07-04
+F0610,Information and communication technologies not further defined,06,0.2871,6.4,CAH11-01
+F0611,Computer use,06,0.3128,25.9,custom
+F0612,Database and network design and administration,06,0.2938,9.4,custom
+F0613,Software and applications development and analysis,06,0.2812,4.9,custom
+F0619,Information and communication technologies not elsewhere classified,06,0.2871,6.4,CAH11-01
+F068,Inter-disciplinary programmes and qualifications involving information and communication technologies,06,0.2871,6.4,CAH11-01
+F070,"Engineering, manufacturing and construction not further defined",07,0.2208,17.7,CAH10-01
+F0710,Engineering and engineering trades not further defined,07,0.2208,17.7,CAH10-01
+F0711,Chemical engineering and processes,07,0.1964,35.6,custom
+F0712,Environmental protection technology,07,0.1989,23.6,custom
+F0713,Electricity and energy,07,0.1791,24.2,custom
+F0714,Electronics and automation,07,0.2326,25.7,custom
+F0715,Mechanics and metal trades,07,0.2446,20.7,custom
+F0716,"Motor vehicles, ships and aircraft",07,0.2152,26.9,custom
+F0719,Engineering and engineering trades not elsewhere classified,07,0.2208,17.7,CAH10-01
+F0720,Manufacturing and processing not further defined,07,0.2089,20.8,CAH10-03
+F0721,Food processing,07,0.2051,48.2,custom
+F0722,"Materials (glass, paper, plastic and wood)",07,0.2089,20.8,CAH10-03
+F0723,"Textiles (clothes, footwear and leather)",07,0.2331,34.4,custom
+F0724,Mining and extraction,07,0.2098,16.3,custom
+F0729,Manufacturing and processing not elsewhere classified,07,0.2089,20.8,CAH10-03
+F0730,Architecture and construction not further defined,07,0.2105,6.6,CAH13-01
+F0731,Architecture and town planning,07,0.2105,6.6,CAH13-01
+F0732,Building and civil engineering,07,0.2001,8.5,custom
+F078,"Inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction",07,0.2208,17.7,CAH10-01
+F079,"Engineering, manufacturing and construction not elsewhere classified",07,0.2208,17.7,CAH10-01
+F080,"Agriculture, forestry, fisheries and veterinary not further defined",08,0.1918,33.9,CAH06-01
+F0810,Agriculture not further defined,08,0.1918,33.9,CAH06-01
+F0811,Crop and livestock production,08,0.1918,33.9,CAH06-01
+F0812,Horticulture,08,0.1882,38.4,custom
+F0819,Agriculture not elsewhere classified,08,0.1918,33.9,CAH06-01
+F082,Forestry,08,0.1266,34.9,custom
+F083,Fisheries,08,0.1662,46.2,custom
+F084,Veterinary,08,0.1467,66.0,CAH05-01
+F088,"Inter-disciplinary programmes and qualifications involving agriculture, forestry, fisheries and veterinary",08,0.1918,33.9,CAH06-01
+F089,"Agriculture, forestry, fisheries and veterinary not elsewhere classified",08,0.1918,33.9,CAH06-01
+F090,Health and welfare not further defined,09,0.1235,45.5,CAH02-06
+F0910,Health not further defined,09,0.1235,45.5,CAH02-06
+F0911,Dental studies,09,0.0717,66.5,custom
+F0912,Medicine,09,0.1433,37.2,custom
+F0913,Nursing and midwifery,09,0.1201,31.7,CAH02-04
+F0914,Medical diagnostic and treatment technology,09,0.1149,54.1,custom
+F0915,Therapy and rehabilitation,09,0.1438,40.3,custom
+F0916,Pharmacy,09,0.2487,28.0,CAH02-02
+F0917,Traditional and complementary medicine and therapy,09,0.1132,55.4,custom
+F0919,Health not elsewhere classified,09,0.1235,45.5,CAH02-06
+F0920,Welfare not further defined,09,0.1842,30.3,CAH15-04
+F0921,Care of the elderly and of disabled adults,09,0.1472,44.6,custom
+F0922,Child care and youth services,09,0.2026,36.9,custom
+F0923,Social work and counselling,09,0.2627,8.2,custom
+F0929,Welfare not elsewhere classified,09,0.1842,30.3,CAH15-04
+F098,Inter-disciplinary programmes and qualifications involving health and welfare,09,0.1235,45.5,CAH02-06
+F099,Health and welfare not elsewhere classified,09,0.1235,45.5,CAH02-06
+F100,Services not further defined,10,0.257,12.7,CAH17-01
+F1010,Personal services not further defined,10,0.257,12.7,CAH17-01
+F1011,Domestic services,10,0.1504,67.5,custom
+F1012,Hair and beauty services,10,0.1001,71.4,custom
+F1013,"Hotel, restaurants and catering",10,0.2082,28.9,custom
+F1014,Sports,10,0.1817,33.6,CAH03-02
+F1015,"Travel, tourism and leisure",10,0.2651,24.1,custom
+F1019,Personal services not elsewhere classified,10,0.257,12.7,CAH17-01
+F1020,Hygiene and occupational health services not further defined,10,0.1886,26.5,custom
+F1021,Community sanitation,10,0.1641,42.3,custom
+F1022,Occupational health and safety,10,0.1907,28.3,custom
+F1029,Hygiene and occupational health services not elsewhere classified,10,0.1886,26.5,custom
+F1030,Security services not further defined,10,0.1363,55.3,custom
+F1031,Military and defence,10,0.1495,40.4,custom
+F1032,Protection of persons and property,10,0.1363,55.3,custom
+F1039,Security services not elsewhere classified,10,0.1363,55.3,custom
+F104,Transport services,10,0.1729,28.1,custom
+F108,Inter-disciplinary programmes and qualifications involving services,10,0.257,12.7,CAH17-01
+F109,Services not elsewhere classified,10,0.257,12.7,CAH17-01

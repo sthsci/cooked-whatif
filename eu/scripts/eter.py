@@ -6,9 +6,12 @@ ETER marks missing values with a code ("m" missing, "a" not applicable, "x" incl
 """
 import glob
 import json
+import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+TOP = Path(__file__).resolve().parent.parent.parent
+MORE = os.environ.get("ETER_SET") == "europe"   # Norway, Serbia, Kosovo and Montenegro, for the Europe page (europe/scripts/build_eter.sh)
+ROOT = TOP / "europe" / "eter" if MORE else TOP / "eu"
 SRC = ROOT / "data" / "sources"
 BASE, FALLBACK = 2022, (2023, 2021)
 
@@ -24,6 +27,9 @@ LANGS = {"AT": ["de"], "BE": ["nl", "fr"], "BG": ["bg"], "CY": ["el"], "CZ": ["c
          "IE": [], "IT": ["it"], "LT": ["lt"], "LU": ["fr", "de"], "LV": ["lv"], "MT": ["mt"], "NL": ["nl"],
          "PL": ["pl"], "PT": ["pt"], "RO": ["ro"], "SE": ["sv"], "SI": ["sl"], "SK": ["sk"],
          "CH": ["de", "fr", "it"]}   # Switzerland is on this page too, though ETER was downloaded for the EU-27
+if MORE:
+    COUNTRY = {"NO": "Norway", "RS": "Serbia", "XK": "Kosovo", "ME": "Montenegro"}
+    LANGS = {"NO": ["no"], "RS": ["sr"], "XK": ["sq"], "ME": ["sr", "sh"]}
 
 
 def _year(y):

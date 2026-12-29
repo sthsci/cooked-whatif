@@ -2,15 +2,14 @@
 window.Kit = (function () {
   "use strict";
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  // region: name, kind of mark (shape repeats the colour's message, and is the same on every page of the site). Three regions exist only here: Russia takes
-  // the shape that is left, Latin America and South Africa share one with another region and have a dot in the middle in accessible mode
-  const REG = { uk: ["UK", "uk"], us: ["US", "us"], ca: ["Canada", "ca"], eu: ["Continental Europe", "eu"], ea: ["East Asia", "ea"], sa: ["South & Southeast Asia", "sa"], me: ["Middle East & North Africa", "me"], ru: ["Russia, Belarus, Kazakhstan", "ru"], la: ["Latin America", "la"], anz: ["Australia & New Zealand", "anz"], af: ["South Africa", "af"] };
-  const SHAPE = { ...Paint.REGION, ru: 8, la: 4, af: 6, c: 0 }, DOTTED = ["la", "af"];
+  // region: name, kind of mark (shape repeats the colour's message, and is the same on every page of the site). Latin America exists only here and takes the shape that is left
+  const REG = { eu: ["Europe", "eu"], na: ["North America", "na"], ea: ["East Asia", "ea"], sa: ["South & Southeast Asia", "sa"], me: ["Middle East", "me"], af: ["Africa", "af"], anz: ["Australia & New Zealand", "anz"], la: ["Latin America", "la"] };
+  const SHAPE = { ...Paint.REGION, la: 8, c: 0 };
   const med = a => { const b = [...a].sort((x, y) => x - y), n = b.length; return n % 2 ? b[(n - 1) / 2] : (b[n / 2 - 1] + b[n / 2]) / 2; };
   const regCol = r => `var(--${r})`;
 
   /* ---- marks. kind: a region, or a number for anything else (the shapes of Paint.NAMES) */
-  const shape = (kind, x, y, r, attrs) => { const at = [x, y].map(v => v.toFixed(1)); return `<path transform="translate(${at})" d="${Paint.path(SHAPE[kind] ?? +kind, r, true)}" ${attrs}/>` + (Paint.on && DOTTED.includes(kind) ? `<circle cx="${at[0]}" cy="${at[1]}" r="${(r * .32).toFixed(1)}" fill="var(--ink)"/>` : ""); };
+  const shape = (kind, x, y, r, attrs) => { const at = [x, y].map(v => v.toFixed(1)); return `<path transform="translate(${at})" d="${Paint.path(SHAPE[kind] ?? +kind, r, true)}" ${attrs}/>`; };
   // a place on a chart. on: chosen; low: hollow, Claude knows little about it; dim: another region is picked. Accessible mode: larger, with a dark outline
   const mark = (kind, x, y, r, col, { on, low, dim } = {}) => dim ? `<g opacity=".16">${shape(kind, x, y, Paint.size(r), 'fill="var(--ink-3)"')}</g>` : shape(kind, x, y, Paint.size(r), `fill="${low ? "var(--card)" : col}" ` +
     (Paint.on ? `stroke="var(--ink)" stroke-width="${on ? 2.6 : low ? 1.8 : .9}"` : low ? `stroke="${col}" stroke-width="1.8"` : `stroke="var(--${on ? "ink" : "card"})" stroke-width="${on ? 2 : 1}"`));

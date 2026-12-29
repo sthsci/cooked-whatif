@@ -32,7 +32,7 @@ const S=window.SiteNav; console.log(JSON.stringify({name:S.NAME,pages:S.PAGES,in
 
 # what the preview picture shows, for people who cannot see it
 ALT = {"home": "A dodo drawn with 3,304 coloured dots, one for each university", "visitors": "A dodo drawn with 3,304 coloured dots, one for each university",
-       "atlas": "A map of 3,424 dots, one for each university, coloured by region", "map": "The world map with a dot at each university, thickest over Europe, the east of China and the United States", "world": "Sliders for the weights of ten measures",
+       "atlas": "A map of 3,793 dots, one for each university, coloured by region", "map": "The world map with a dot at each university, thickest over Europe, the east of China and the United States", "world": "Sliders for the weights of ten measures",
        "number-one": "Four example press releases, from Harvard as the world's #1 to Arts University Bournemouth with anything goes",
        "research": "A chart of papers against highly cited share: research organisations as diamonds among universities as dots",
        "university": "Forty-two lettered badges in the colours of their regions", "retractions": "The map of universities, darker where more papers were retracted",
@@ -57,7 +57,7 @@ ALT |= {"cell-immunology": "A drop of blood in which large cells, neutrophils, h
         "scientific-ml": "A swing's angle over time: a few points, the true curve and a network's forecast",
         "ai-research": "A wild curve that hits every one of twenty points and misses almost everything between them"}
 ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("cs", "eee")}
-ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths")}
+ALT |= {k: "A chart of 345 universities by two of Claude's ratings" for k in ("biology", "aerospace", "applied-maths", "biochemistry", "biomedical-eng", "chemical-eng", "chemistry", "civil", "energy", "industrial", "materials", "mechanical", "physics", "pure-maths", "statistics")}
 ALT |= {k: "A chart of programmes: AI exposure against typical pay" for k in ("imperial", "imperial-explore", "oxford", "cambridge", "london")}
 
 
@@ -79,7 +79,7 @@ def preview(key, title, desc, url):
         return []
     e, pic = html.escape, f"{SITE}assets/og/{key}.png"
     og = {"type": "website", "site_name": "High-Dimensional Universities", "title": title, "description": short(desc), "url": url, "image": pic, "image:width": 1200, "image:height": 630,
-          "image:alt": ALT.get(key, "The map of 3,424 universities, with those of this edition in colour")}
+          "image:alt": ALT.get(key, "The map of 3,793 universities, with those of this edition in colour")}
     return [f'<link rel="canonical" href="{url}">', *[f'<meta property="og:{k}" content="{e(str(v))}">' for k, v in og.items()], '<meta name="twitter:card" content="summary_large_image">']
 
 
@@ -128,9 +128,9 @@ def sitemap(reg):
 
 def cite(reg):
     """CITATION.cff (GitHub's "Cite this repository") and .zenodo.json (what Zenodo writes on the record when a release is archived)."""
-    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,424 universities in eight regions, put on one scale and drawn "
+    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,793 universities in seven regions, put on one scale and drawn "
              "with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. "
-             "Every figure is tagged as measured, modelled or AI-rated.")
+             "Each page says which of its figures are measured, modelled or AI-rated.")
     words = ["higher education", "universities", "bibliometrics", "dimensionality reduction", "UMAP", "AI exposure", "retractions", "open data"]
     src, old = [s for s in reg["sources"].values() if s[2]], reg["archive"]
     q = lambda t: json.dumps(t, ensure_ascii=False)

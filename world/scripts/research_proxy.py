@@ -65,8 +65,10 @@ KEYWORDS = {
 FITTED_KW = [k for k, (_, m) in KEYWORDS.items() if m is None]
 
 
-def leiden():
+def leiden(extra=None):
     d = pd.read_csv(SOURCE, dtype={"leiden_id": str, "ror": str}).fillna({"ror": ""})
+    if extra:   # universities Leiden leaves out, with their papers by field counted in OpenAlex (scripts/openalex_extra.py)
+        d = pd.concat([d, pd.read_csv(extra, dtype={"leiden_id": str, "ror": str}).fillna({"ror": "", "leiden_id": ""})], ignore_index=True)
     R = d[LF].to_numpy(float)
     d["fsum"] = R.sum(axis=1)
     return d, R / np.where(R.sum(axis=1, keepdims=True) > 0, R.sum(axis=1, keepdims=True), 1)
@@ -201,9 +203,9 @@ def do_fit():
     print("keywords", json.dumps(rep["keywords"]), "\ncounts in fit", rep["keyword_counts_in_fit"])
 
 
-def do_apply(src, dst):
+def do_apply(src, dst, extra=None):
     model = json.loads((ROOT / "data" / "research_proxy.json").read_text())
-    d, R = leiden()
+    d, R = leiden(extra)
     keys = [l.strip().replace("https://ror.org/", "") for l in open(src) if l.strip()]
     by_ror = {r: i for i, r in enumerate(d.ror) if r}
     by_id = {r: i for i, r in enumerate(d.leiden_id)}
@@ -237,6 +239,6 @@ if __name__ == "__main__":
         do_fit()
     elif "--apply" in sys.argv:
         i = sys.argv.index("--apply")
-        do_apply(sys.argv[i + 1], sys.argv[i + 2])
+        do_apply(sys.argv[i + 1], sys.argv[i + 2], sys.argv[sys.argv.index("--extra") + 1] if "--extra" in sys.argv else None)
     else:
         print(__doc__)

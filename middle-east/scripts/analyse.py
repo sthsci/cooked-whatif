@@ -1,6 +1,7 @@
 """
-High-dimensional analysis of universities in the Middle East (Turkey, Iran, Israel, Egypt and the Arab states of
-West Asia): features, uncertainties, PCA, UMAP, and Bonsai input/output.
+High-dimensional analysis of universities in the Middle East (Turkey, Iran, Israel and the Arab states of West Asia):
+features, uncertainties, PCA, UMAP, and Bonsai input/output. Egypt is in the same table of sources but on the page about
+Africa. scripts/region_table.py uses this file for Europe, North America and Africa as well.
 
     python3 -I scripts/analyse.py prepare      # writes data/bonsai_input/ (features + error bars)
     (run Bonsai: scripts/run_bonsai.sh)
@@ -61,7 +62,9 @@ ESTIMATE_SD = 0.5   # extra, for values estimated a second way (OpenAlex citatio
 IMPUTED_SD = 5.0    # effectively "unknown" for Bonsai
 FLOOR_SD = 0.05
 TRIM = (1, 99)      # percentiles
-REGION_NAME = bt.REGIONS
+REGION_NAME = {k: v for k, v in bt.REGIONS.items() if k != "EG"}
+DROP = ("EG",)       # countries of the table that belong to another region
+BUILT = "2026-12-29"
 
 # rankings, compared with the analysis but never fed into it: key, label, short label, scope
 RANKINGS = [
@@ -88,7 +91,10 @@ def rank_value(r):
 
 
 def load():
-    u = pd.read_csv(DATA / "universities.csv", dtype={"id": str, "rank_the": str, "rank_arwu": str})
+    u = pd.read_csv(DATA / "universities.csv", dtype={"id": str, "rank_the": str, "rank_arwu": str}, keep_default_na=False, na_values=[""])
+    if DROP:
+        u = u[~u.iso.isin(DROP)].reset_index(drop=True)
+        u["rank_leiden"] = u.rank_leiden.rank(method="min")
     u["fame_source"] = "sitelinks"
     u["sitelinks"] = u.fame
     u["fame"] = u.fame.clip(lower=1)   # a few universities have a Wikidata item but no Wikipedia article
@@ -143,7 +149,7 @@ def prepare():
     BIN.mkdir(parents=True, exist_ok=True)
     np.savetxt(BIN / "features.txt", X, delimiter="\t", fmt="%.6f")
     np.savetxt(BIN / "standard_deviations.txt", S, delimiter="\t", fmt="%.6f")
-    (BIN / "cellID.txt").write_text("\n".join(u.id) + "\n")
+    (BIN / "cellID.txt").write_text("\n".join(u.id.str.replace(":", "_")) + "\n")     # Bonsai allows no colon in a name
     (BIN / "geneID.txt").write_text("\n".join(c for c, _, _ in FEATURES) + "\n")
     print("Bonsai input:", X.shape, "imputed cells:", int(imp.sum()), "fame from", u.fame_source.iloc[0])
     print({FEATURES[f][0]: int(imp[f].sum()) for f in range(len(FEATURES)) if imp[f].any()})
@@ -164,6 +170,7 @@ def read_bonsai():
     f = final[-1]
     edges = pd.read_csv(f / "edgeInfo.txt", sep="\t", header=None, names=["a", "b", "len"])
     verts = pd.read_csv(f / "vertInfo.txt", sep="\t")
+    verts["vertName"] = verts.vertName.replace({i.replace(":", "_"): i for i in load().id})
     nwk = next(f.glob("*.nwk")).read_text().strip()
     return f, edges, verts, nwk
 
@@ -250,7 +257,7 @@ def ranking_analysis(u, Z, scores, emb, emb3, D_feat, D_tree, fam, fam_label):
     return dict(
         list=[dict(key=k, label=l, short=sh, scope=sc, n=int((~np.isnan(rank[k])).sum())) for k, l, sh, sc in RANKINGS],
         measures=measures, corr=corr, agree=agree, know=know, models=models, over=over, under=under,
-        families=families, per=per, retrieved="2026-12-09",
+        families=families, per=per, retrieved="2026-12-29",
     )
 
 
@@ -359,7 +366,7 @@ def finish():
 
 
 def write_data_js(u, emb, analysis):
-    fl = pd.read_csv(DATA / "fields.csv", dtype={"id": str, "code": str})
+    fl = pd.read_csv(DATA / "fields.csv", dtype={"id": str, "code": str}, keep_default_na=False, na_values=[""])
     by_u = {k: g.sort_values("share", ascending=False) for k, g in fl.groupby("id")}
     e = emb.set_index("id")
     num_cols = ["grads", "ai", "physical", "women", "breadth", "stem", "health", "arts_hums", "business", "education", "pubs",
@@ -378,20 +385,17 @@ def write_data_js(u, emb, analysis):
         flds = [] if g is None else [[x.code, round(float(x.share), 4), round(float(x.ai), 4), round(float(x.physical), 1)] for x in g.itertuples() if x.share >= 0.005]
         unis.append(dict(id=r.id, name=r["name"], short=r["short"], local=r.local if isinstance(r.local, str) else "",
                          state=r.iso, state_name=r.country, city=r["where"] if isinstance(r["where"], str) else "",
-                         country=r.country, group=REGION_NAME[r.region], control=r.control if isinstance(r.control, str) else "",
+                         country=r.nation if "nation" in u.columns else r.country, group=REGION_NAME[r.region], control=r.control if isinstance(r.control, str) else "",
                          est=bool(r.proxy), field_source=r.field_source, ror=r.ror,
                          rank_the=r.rank_the_printed, rank_arwu=r.rank_arwu_printed,
                          wiki=[r.enwiki, "en"] if isinstance(r.enwiki, str) and r.enwiki else None,
                          wikidata=r.wikidata if isinstance(r.wikidata, str) else "", dims=d, fields=flds))
     names = {**{c: n for c, n in zip(fl.code, fl.field)}}
-    meta = dict(built="2026-12-09", n=len(unis), regions=REGION_NAME, states=bt.COUNTRY_NAME, fields=names,
+    meta = dict(built=BUILT, n=len(unis), regions=REGION_NAME, states={k: v for k, v in bt.COUNTRY_NAME.items() if k not in DROP}, fields=names,
                 groups=list(REGION_NAME.values()), fame_source=analysis["fame_source"])
     blob = dict(meta=meta, analysis=analysis, universities=unis)
     (ROOT / "data.js").write_text("window.UNIS = " + json.dumps(blob, separators=(",", ":"), ensure_ascii=False) + ";\n", encoding="utf-8")
     print("data.js", round((ROOT / "data.js").stat().st_size / 1024), "KB")
-    # a small file for the preview on the site's home page: AI exposure, fame, region, short name
-    pv = [[x["dims"]["ai"], x["dims"]["fame"], x["dims"]["region"], x["short"]] for x in unis if x["dims"]["fame"]]
-    (ROOT / "preview.js").write_text("window.ED_ME = " + json.dumps(dict(n=len(unis), fame=meta["fame_source"], regions=REGION_NAME, pts=pv), separators=(",", ":"), ensure_ascii=False) + ";\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

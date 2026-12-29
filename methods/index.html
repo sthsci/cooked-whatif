@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=3ac44f2a"></script>
+<script src="../assets/nav.js?v=7cf0ecba"></script>
 <link rel="stylesheet" href="../students/students.css?v=b649e83a">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
@@ -32,12 +32,17 @@ table.m thead th { border-top: 0; border-bottom: 1px solid var(--line); font-siz
 table.m th:first-child, table.m td:first-child { text-align: left; }
 table.m td:first-child b { font-weight: 640; } table.m td:first-child small { display: block; color: var(--ink-3); font-size: 12.5px; line-height: 1.35; min-width: 210px; }
 table.m td.c { position: relative; min-width: 74px; }
-table.m td.c i { display: block; height: 5px; border-radius: 3px; margin-top: 5px; background: linear-gradient(90deg, var(--link) 0 var(--a), color-mix(in srgb, var(--link) 32%, var(--card)) var(--a) var(--b), var(--grid) var(--b)); }
+table.m td.c i { display: block; height: 8px; border-radius: 3px; margin-top: 5px; background: linear-gradient(90deg, var(--link) 0 var(--a), transparent var(--a)), linear-gradient(90deg, transparent var(--b), var(--none) var(--b)), var(--hatch); --none: color-mix(in srgb, var(--ink-3) 22%, var(--card)); }
 table.m td.c small { color: var(--ink-3); }
-/* accessible mode: the estimated part is striped, the part without a figure is an empty box */
-html[data-access="on"] table.m td.c i { height: 9px; box-shadow: inset 0 0 0 1px var(--ink-3); background: linear-gradient(90deg, var(--link) 0 var(--a), transparent var(--a)), linear-gradient(90deg, transparent var(--b), var(--card) var(--b)), repeating-linear-gradient(45deg, var(--link) 0 2px, var(--card) 2px 5px); }
-html[data-access="on"] .key i.e { background: repeating-linear-gradient(45deg, var(--link) 0 2px, var(--card) 2px 5px) !important; } html[data-access="on"] .key i { height: 10px; box-shadow: inset 0 0 0 1px var(--ink-3); } html[data-access="on"] .key i.none { background: var(--card) !important; }
-.key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-2); } .key i { display: inline-block; width: 22px; height: 6px; border-radius: 3px; margin-right: 7px; vertical-align: 2px; }
+/* the estimated part is hatched; in accessible mode the part without a figure is an empty box */
+html[data-access="on"] table.m td.c i { height: 9px; box-shadow: inset 0 0 0 1px var(--ink-3); --none: var(--card); }
+html[data-access="on"] .key i { height: 10px; box-shadow: inset 0 0 0 1px var(--ink-3); } html[data-access="on"] .key i.none { background: var(--card) !important; }
+.key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-2); } .key i { display: inline-block; width: 24px; height: 9px; border-radius: 3px; margin-right: 7px; vertical-align: 0; }
+.key i.e { background: var(--hatch); } .key i.none { background: color-mix(in srgb, var(--ink-3) 22%, var(--card)); }
+.mix { margin: 0 0 18px; } .mix figcaption { font-size: 14px; color: var(--ink-2); margin: 10px 0 0; } .mix h3 { font: 650 17px/1.3 var(--display); margin: 0 0 6px; }
+.mix .r { display: grid; grid-template-columns: 176px minmax(0, 1fr) 220px; gap: 2px 14px; align-items: center; margin: 7px 0; font-size: 14px; font-variant-numeric: tabular-nums; } .mix .r span:last-child { color: var(--ink-2); }
+.mix .b { display: flex; gap: 2px; height: 18px; } .mix .b i { display: block; height: 100%; border-radius: 4px; background: var(--c); } .mix .b i.e { --hatch-line: var(--c); background: repeating-linear-gradient(135deg, var(--c) 0 2.4px, color-mix(in srgb, var(--c) 16%, var(--card)) 2.4px 6px); }
+@media (max-width: 720px) { .mix .r { grid-template-columns: 1fr; margin: 12px 0; } }
 .note { font-size: 13.5px; color: var(--ink-2); }
 .duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; } @media (max-width: 860px) { .duo { grid-template-columns: minmax(0, 1fr); } }
 .duo .panel h3 { font: 650 17px/1.3 var(--display); }
@@ -75,10 +80,10 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=3ac44f2a"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=3ac44f2a">
-<script src="../assets/motion.js?v=3ac44f2a" defer></script>
-<script src="../assets/savechart.js?v=3ac44f2a" defer></script>
+<script src="../assets/paint.js?v=7cf0ecba"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=7cf0ecba">
+<script src="../assets/motion.js?v=7cf0ecba" defer></script>
+<script src="../assets/savechart.js?v=7cf0ecba" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -110,19 +115,21 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 
     <section id="measures">
       <h2>The measures</h2>
-      <p>Eleven measures place the 3,424 universities on the map. Tuition is shown but does not: country alone explains 77% of it, so it would act as a country label.</p>
-      <div class="key"><span><i style="background:var(--link)"></i>measured</span><span><i class="e" style="background:color-mix(in srgb, var(--link) 32%, var(--card))"></i>estimated</span><span><i class="none" style="background:var(--grid)"></i>no figure</span></div>
+      <p>Eleven measures place the 3,793 universities on the map. Tuition is shown but does not: country alone explains 78% of it, so it would act as a country label.</p>
+      <div class="key"><span><i style="background:var(--link)"></i>measured</span><span><i class="e"></i>estimated</span><span><i class="none"></i>no figure</span></div>
       <div class="tw"><table class="m" id="cover"><thead></thead><tbody></tbody></table></div>
       <p class="note">The percentages are the share of universities with a figure, estimates included. The weight is how much one step on that measure counts on the map.</p>
     </section>
 
     <section id="gaps">
       <h2>How gaps are filled</h2>
+      <figure class="panel mix"><h3>Where the subject mix is measured, and where it is estimated</h3><div class="key"><span><i style="background:var(--ink-3)"></i>from published graduates or students</span><span><i class="e" style="--hatch-line:var(--ink-3);background:repeating-linear-gradient(135deg, var(--ink-3) 0 2px, transparent 2px 5px)"></i>estimated from research</span></div><div id="mix"></div>
+        <figcaption>Universities by region. Hatching means the same on every page: this figure is an estimate.</figcaption></figure>
       <div class="duo">
-        <div class="panel"><h3>Graduates by subject</h3><p>Mainland China, Japan, India and most other countries in South and Southeast Asia and the Middle East do not publish graduates by university and subject in a form this site can use. For 1,287 universities the mix is estimated from what they publish in five broad fields.</p><p>Tested on regions the estimate had never seen, it follows the real figures at a correlation of 0.71 for AI exposure, 0.77 for STEM and 0.82 for health, but only 0.21 for arts and humanities.</p></div>
-        <div class="panel"><h3>Papers and citations</h3><p>About 900 universities are not in the Leiden Ranking. Their papers are counted in OpenAlex and scaled by how the two sources compare where both cover a university.</p></div>
-        <div class="panel"><h3>Tuition</h3><p>2,226 universities have their own fee or one set by law. Another 280 get a typical fee for their country and sector. The rest have none.</p></div>
-        <div class="panel"><h3>Everything else</h3><p>A missing value is shown as “–” and counts as average on the maps. Estimates are marked “est.” wherever they appear.</p></div>
+        <div class="panel"><h3>Graduates by subject</h3><p>For Russia, Ukraine, Mexico, mainland China, Japan, India and most other countries in Africa, South and Southeast Asia and the Middle East, this site has no figures on graduates by university and subject: they are not published, or not in a form it can use. For 1,622 universities the mix is estimated from what they publish in five broad fields.</p><p>Tested on regions the estimate had never seen, it follows the real figures at a correlation of 0.71 for AI exposure, 0.77 for STEM and 0.82 for health, but only 0.21 for arts and humanities.</p></div>
+        <div class="panel"><h3>Papers and citations</h3><p>About 980 universities are not in the Leiden Ranking. Their papers are counted in OpenAlex and scaled by how the two sources compare where both cover a university.</p></div>
+        <div class="panel"><h3>Tuition</h3><p>2,479 universities have their own fee or one set by law. Another 285 get a typical fee for their country and sector. The rest have none.</p></div>
+        <div class="panel"><h3>Everything else</h3><p>A missing value is shown as “–” and counts as average on the maps. Estimates are marked “est.” and hatched wherever they appear; on the scatter charts they are hollow marks.</p></div>
       </div>
     </section>
 
@@ -150,8 +157,8 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       <h2>Limits</h2>
       <ul>
         <li><b>This is not an official ranking.</b> It is one person's independent project. No university, ranking company or government has reviewed, paid for or approved it.</li>
-        <li><b>Places are missing.</b> Norway, Russia, Northern Ireland, Latin America and Africa outside Egypt are not in the regional editions yet. Some of their universities are on the subject pages. Switzerland and Japan are in the world pages but have no edition page of their own.</li>
-        <li><b>Regions count differently.</b> Each has its own statistics on graduates, with its own subject classes. Comparisons within a region are safer than across.</li>
+        <li><b>Places are missing.</b> Latin America south of Mexico and Central Asia are not here yet, though a few of their universities are on the subject pages. In countries without such graduate figures, among them Russia, Ukraine, Mexico and most of Africa, only universities with enough research to be in the Leiden Ranking or OpenAlex are in, so smaller teaching universities are missing. Vatican City, Comoros, Eritrea, Guinea-Bissau and São Tomé have none that qualify.</li>
+        <li><b>Countries count differently.</b> Each has its own statistics on graduates, with its own subject classes. Comparisons within a country are safer than across.</li>
         <li><b>AI exposure is not job loss.</b> It says how much of a job's work people already do successfully with an AI chatbot. The authors of that measure stress that it does not predict which jobs will go.</li>
         <li><b>A retraction names a paper, not a guilty university.</b> Papers have authors at several places, and a university that checks its own work can end up with more.</li>
         <li><b>A logo is not an endorsement.</b> The logos belong to the universities and are here only to tell them apart. <a href="#logos">Where they come from</a></li>
@@ -187,6 +194,12 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       </ul>
       <h3 style="margin-top:22px">What has changed</h3>
       <ul class="log">
+        <li><time datetime="2026-12-29">29 December 2026</time><span>369 more universities: all of Europe, with Russia and the Nordic countries, Mexico, and Africa. The UK, the EU and Switzerland are now one region, Europe; the US, Canada and Mexico are North America; Egypt moved to Africa. The profile groups and the map were worked out again.</span></li>
+        <li><time datetime="2026-12-29">29 December 2026</time><span>Eight more student subjects.</span></li>
+        <li><time datetime="2026-12-29">29 December 2026</time><span>Halftone pictures, and hatching for every estimate. The subject mix of six universities (UCLouvain, ULB, Liège, Mons, Namur and IMT Atlantique) had been counted as measured on the shared map and in the profiles; it is estimated from their papers, and is marked so now.</span></li>
+        <li><time datetime="2026-12-29">29 December 2026</time><span>The believability scores of “Make your university #1”, world edition, were worked out again with a better sampler. The earlier run had not settled (largest R-hat 1.13), so its odds were less certain than the page suggested.</span></li>
+        <li><time datetime="2026-12-29">29 December 2026</time><span>On the home page the dots of the dodo carried the profile groups of an older map under the names of the newer one, so several groups had the wrong name and colour. Each dot now has its present group.</span></li>
+        <li><time datetime="2026-12-29">29 December 2026</time><span>Conferences listed under “Türkiye”, “Korea (South)” or “Macao” now count for their towns on the world map.</span></li>
         <li><time datetime="2026-12-24">24 December 2026</time><span>New colours, Paul Tol's schemes, and an accessible mode in which every group also has a shape.</span></li>
         <li><time datetime="2026-12-24">24 December 2026</time><span>The site has a DOI: edition 2026.12 is archived at Zenodo.</span></li>
         <li><time datetime="2026-12-24">24 December 2026</time><span>Six research fields joined the students' subjects. They rate places, research institutes and hospitals included, not only universities.</span></li>
@@ -206,12 +219,12 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
         <div class="swrows" id="swrows"></div>
         <p class="note" id="swnote" aria-live="polite"></p>
       </div>
-      <p>Every pair of region colours was measured as the three kinds of colour-blind reader see them, in OKLab, before they were
-      chosen: the closest pair is Canada and East Asia. That is why the marks carry shapes as well.</p>
-      <p>No eight colours stay apart in grey, on a poor print or in strong sunlight. The <b>accessible mode</b> therefore does not rely on colour:</p>
+      <p><b>Halftone and hatching.</b> The world map, the region cards and the dodo are printed in halftone: bigger dots where there are more universities. Hatching means one thing, that a figure is estimated. Charts keep plain marks, so that nothing competes with the data. Both are drawn by this site's own code, after the twenty printed textures that <a href="https://x.com/profpicsou/status/2137816387821125990">@profpicsou</a> posted on 29 December 2026.</p>
+      <p>Every pair of region colours was measured as colour-blind readers see it (CIEDE2000). The closest pair is Africa and East Asia. That is why the marks carry shapes as well.</p>
+      <p>No seven colours stay apart in grey, on a poor print or in strong sunlight. The <b>accessible mode</b> therefore does not rely on colour:</p>
       <ul>
         <li>Every region, group and level has a shape of its own, with a dark outline, in charts, legends and filters.</li>
-        <li>Bars carry stripes, heat tables show their numbers, and two-sided scales show a plus or a minus.</li>
+        <li>Bars that compare kinds of thing carry stripes too, each kind its own, as their legends say; heat tables show their numbers, and two-sided scales show a plus or a minus.</li>
         <li>Marks are larger, small text and lines are darker, and links are underlined.</li>
       </ul>
       <div class="marks" id="marks"></div>
@@ -221,7 +234,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 
     <section id="logos">
       <h2>University logos</h2>
-      <p><b id="nlogo"></b> of the 3,424 universities have their own logo here. The rest have a tile with their letters, drawn by this site. A logo is used only if Wikimedia Commons gives it a free licence, and each one was looked at before it went in. Many universities, above all in East and South Asia and in Africa, have no free logo there; that says nothing about them.</p>
+      <p><b id="nlogo"></b> of the 3,793 universities have their own logo here. The rest have a tile with their letters, drawn by this site. A logo is used only if Wikimedia Commons gives it a free licence, and each one was looked at before it went in. Many universities, above all in East and South Asia, Africa and Russia, have no free logo there; that says nothing about them.</p>
       <p class="notice"><b>Imperial College London has its old logo here, and only the old one. On purpose.</b> It was replaced in 2024. In our opinion the new one is ugly, and <a href="../imperial/new-logo.html">a whole page explains, with statistics, what went wrong</a>. It is drawn after a picture of the real one, in its two blues, not taken from Commons. Every other logo is meant to be the current one; if yours is out of date, <a href="https://github.com/sthsci/cooked-whatif/issues">tell us</a>.</p>
       <p>Wide logos with a sign beside the name are cut to the sign in lists and shown whole on the university’s page. Logos and seals are trademarks of their universities. They are not covered by this site’s licence, and no university has any part in this site.</p>
       <p><a href="../assets/logos/credits.csv" download>Every file with its author and licence (CSV)</a></p>
@@ -229,7 +242,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     <section id="logo">
       <h2>Why a dodo?</h2>
       <div class="bird">
-        <div class="panel"><canvas id="turn" role="img" aria-label="The map of all 3,424 universities, which can be turned; at 120 degrees its outline is a dodo"></canvas><div class="ctl"><label for="deg">Turn the map</label><input type="range" id="deg" min="0" max="360" value="120" step="1"><output for="deg" id="dego">120°</output></div></div>
+        <div class="panel"><canvas id="turn" role="img" aria-label="The map of all 3,793 universities, which can be turned; at 120 degrees its outline is a dodo"></canvas><div class="ctl"><label for="deg">Turn the map</label><input type="range" id="deg" min="0" max="360" value="120" step="1"><output for="deg" id="dego">120°</output></div></div>
         <div>
           <p>The logo is the map. UMAP places the universities by likeness, and the result has no up or down. Turned by 120 degrees, its outline is a stout bird on one leg: medical universities make the leg, STEM-leaning ones the head, older and well-known ones the tail.</p>
           <p>Four fresh copies of Claude were shown early drafts without a hint. All four had a dodo among their first three guesses, one of them first. The beak, foot and tail feathers were added to the outline.</p>
@@ -241,28 +254,30 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     </section>
   </main>
   <footer>
-    <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Code: MIT licence. Data: each source's own licence, listed above. Not affiliated with or endorsed by any university or data provider.
+    <b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; the halftone and hatching follow an idea by @profpicsou; built with Claude (Opus 5.6) as a test. Code: MIT licence. Data: each source's own licence, listed above. Not affiliated with or endorsed by any university or data provider.
   </footer>
 </div>
 <script src="../assets/logos/list.js?v=2b4384eb"></script>
-<script src="data.js?v=73744ddf"></script>
-<script src="../assets/brand/dodo-map.js?v=9c45d384"></script>
+<script src="data.js?v=5599b2db"></script>
+<script src="../assets/brand/dodo-map.js?v=d96ee347"></script>
 <script>
 (function () {
   "use strict";
   const $ = id => document.getElementById(id), css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim(), nf = v => v.toLocaleString("en-GB");
   const USED = { measured: "Papers, citations, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
-    rated: "How Claude sees students in nine subjects and researchers in seventeen fields.", pilot: "Career paths of 4,770 PhDs in five fields, and of 833 life scientists through their papers." };
+    rated: "How Claude sees students in 17 subjects and researchers in seventeen fields.", pilot: "Career paths of 4,770 PhDs in five fields, and of 833 life scientists through their papers." };
   const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror inspire pubmed wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
     ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods and design", "umap tsne bonsai xd mfa tol"]];
 
   function table() {
     const D = window.METHODS, R = SiteNav.REGIONS, total = D.sizes.reduce((a, b) => a + b, 0);
     const cell = (m, e, n) => `<td class="c" title="${nf(m)} measured, ${nf(e)} estimated, ${nf(n - m - e)} without a figure">${Math.round(100 * (m + e) / n)}%<i style="--a:${100 * m / n}%;--b:${100 * (m + e) / n}%"></i></td>`;
-    $("cover").tHead.innerHTML = `<tr><th>Measure</th><th>Weight</th><th>All</th>${D.eds.map(e => `<th>${R[e].replace("United Kingdom", "UK").replace("Continental Europe", "Europe").replace("United States", "US").replace("Australia & New Zealand", "Australia, NZ").replace("South & Southeast Asia", "South, SE Asia")}</th>`).join("")}</tr>`;
+    $("cover").tHead.innerHTML = `<tr><th>Measure</th><th>Weight</th><th>All</th>${D.eds.map(e => `<th>${R[e].replace("Australia & New Zealand", "Australia, NZ").replace("South & Southeast Asia", "South, SE Asia")}</th>`).join("")}</tr>`;
     $("cover").tBodies[0].innerHTML = D.measures.map(([key, label, what, w, by]) => `<tr><td><b>${label}</b><small>${SiteNav.esc(what)}</small></td><td>${w ? w.toFixed(2) : "–"}</td>${cell(by.reduce((s, c) => s + c[0], 0), by.reduce((s, c) => s + c[1], 0), total)}${by.map((c, i) => cell(c[0], c[1], D.sizes[i])).join("")}</tr>`).join("");
+    const ai = D.measures.find(m => m[0] === "ai")[4], most = Math.max(...D.sizes);          // AI exposure comes from the subject mix, so it is estimated where the mix is
+    $("mix").innerHTML = D.eds.map((e, i) => [e, ...ai[i]]).sort((a, b) => b[1] + b[2] - a[1] - a[2]).map(([e, m, x]) => `<div class="r" style="--c:var(--${e})"><span>${R[e]}</span><div class="b" aria-hidden="true">${m ? `<i style="width:${100 * m / most}%"></i>` : ""}${x ? `<i class="e" style="width:${100 * x / most}%"></i>` : ""}</div><span>${[m ? nf(m) + " measured" : "", x ? nf(x) + " estimated" : ""].filter(Boolean).join(", ")}</span></div>`).join("");
     const f = D.fidelity, pc = v => Math.round(100 * v) + "%";
-    $("keep").innerHTML = [["t-SNE", pc(f.tsne.knn), f.tsne.trust.toFixed(2), "0.62"], ["Bonsai tree, along its branches", "41%", "0.91", "0.67"], ["UMAP", pc(f.umap.knn), f.umap.trust.toFixed(2), "0.60"], ["PCA, first two components", pc(f.pca.knn), f.pca.trust.toFixed(2), "0.71"]]
+    $("keep").innerHTML = [["t-SNE", pc(f.tsne.knn), f.tsne.trust.toFixed(2), "0.62"], ["Bonsai tree, along its branches", "39%", "0.90", "0.72"], ["UMAP", pc(f.umap.knn), f.umap.trust.toFixed(2), "0.59"], ["PCA, first two components", pc(f.pca.knn), f.pca.trust.toFixed(2), "0.71"]]
       .map(r => `<tr>${r.map((c, i) => `<td>${i ? c : `<b>${c}</b>`}</td>`).join("")}</tr>`).join("");
   }
 
@@ -286,9 +301,9 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 
   // the region colours as people with other kinds of sight see them, after the formulas on Paul Tol's page; the differences were measured with CIEDE2000
   const SIGHT = { normal: "Full colour sight", green: "Green-blind", red: "Red-blind", grey: "In grey" };
-  const OLD = { light: "#0040c2 #7b3f00 #0c894e #fa549c #9560f2 #c69a0a #00ade1 #8b0082".split(" "), dark: "#0064e2 #b34c00 #0b7d5c #dc7b93 #9d7dff #a69713 #1baecb #b531a4".split(" ") };
-  const GAP = { light: { normal: [21, 15], green: [11, 15], red: [10, 15], grey: [0, 2] }, dark: { normal: [20, 16], green: [10, 14], red: [10, 15], grey: [0, 1] } };
-  const ORDER = "uk eu ch us ca anz ea jp sa me".split(" ");
+  const OLD = { light: "#0040c2 #7b3f00 #0c894e #fa549c #9560f2 #c69a0a #00ade1 #8b0082".split(" "), dark: "#0064e2 #b34c00 #0b7d5c #dc7b93 #9d7dff #a69713 #1baecb #b531a4".split(" ") };   // until 24 December 2026, when there were eight regions
+  const GAP = { light: { normal: [21, 20], green: [11, 15], red: [10, 15], grey: [0, 2] }, dark: { normal: [20, 17], green: [10, 14], red: [10, 15], grey: [0, 1] } };
+  const ORDER = "eu na anz ea sa me af".split(" "), WAS = ["United Kingdom", "Continental Europe", "United States", "Canada", "Australia & New Zealand", "East Asia", "South & Southeast Asia", "Middle East"];
   let sight = "green";
   function seen(c, kind) {
     const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), p = v.map(x => x ** 2.2), back = x => Math.round(Math.min(255, Math.max(0, x) ** (1 / 2.2)));
@@ -300,9 +315,9 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
   function colours() {
     const mode = Paint.dark() ? "dark" : "light", now = ORDER.map(k => css("--" + k));
     $("sight").innerHTML = Object.entries(SIGHT).map(([k, n]) => `<button type="button" data-k="${k}" aria-pressed="${k === sight}">${n}</button>`).join("");
-    const row = (name, L) => `<div>${name}</div><div class="sw" role="img" aria-label="${name}: the eight region colours">${L.map((c, i) => `<i style="background:${seen(c, sight)}" title="${SiteNav.REGIONS[ORDER[i]]}"></i>`).join("")}</div>`;
-    $("swrows").innerHTML = row("Before", OLD[mode]) + row("Now", now);
-    $("swnote").textContent = `Smallest difference between two regions: ${GAP[mode][sight][0]} before, ${GAP[mode][sight][1]} now (CIEDE2000; differences under about 10 are hard to see on small marks).` + (sight === "normal" ? " That is the price of the change." : "");
+    const row = (name, L, T) => `<div>${name}</div><div class="sw" role="img" aria-label="${name}: the colours of ${L.length} regions">${L.map((c, i) => `<i style="background:${seen(c, sight)}" title="${T[i]}"></i>`).join("")}</div>`;
+    $("swrows").innerHTML = row("Before", OLD[mode], WAS) + row("Now", now, ORDER.map(k => SiteNav.REGIONS[k]));
+    $("swnote").textContent = `Smallest difference between two regions: ${GAP[mode][sight][0]} before, ${GAP[mode][sight][1]} now (CIEDE2000; differences under about 10 are hard to see on small marks).`;
     $("marks").innerHTML = ORDER.map(k => `<span>${Paint.icon(k, `var(--${k})`, 18, true)}${SiteNav.REGIONS[k]}</span>`).join("");
   }
 

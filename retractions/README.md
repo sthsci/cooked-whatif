@@ -2,7 +2,7 @@
 
 Live: [sthsci.github.io/cooked-whatif/retractions](https://sthsci.github.io/cooked-whatif/retractions/)
 
-How many of each university's papers were retracted, and why, for 3,046 of the 3,424 universities on the [atlas](../world/README.md#every-university-on-one-map). **A retraction names a paper, not a guilty university**: papers have authors at several places, and notices often do not say who was at fault.
+How many of each university's papers were retracted, and why, for 3,401 of the 3,793 universities on the [atlas](../world/README.md#every-university-on-one-map). **A retraction names a paper, not a guilty university**: papers have authors at several places, and notices often do not say who was at fault.
 
 ## What is counted
 
@@ -22,12 +22,12 @@ Left out: conference papers and book chapters; corrections and expressions of co
 A rate says how often a university's papers are withdrawn, not whether they come from one group or from the whole
 place. [`world/scripts/retraction_authors.py`](../world/scripts/retraction_authors.py) reads the retracted papers
 themselves from OpenAlex and measures, for each university, what share of them have at least one of its five
-most-retracted authors on them. 814 universities qualify, and across them the median share is 29%: a quarter to a
+most-retracted authors on them. 859 universities qualify, and across them the median share is 29%: a quarter to a
 third of a university's retractions involve its five busiest names, and the rest are spread across everyone else.
 
 The share falls with size by itself, since the more retractions a university has the harder it is for any five
-people to be on many of them, so the page draws the share usual at each size (70.7 - 23.6 x log10 of the papers,
-fitted over the 814, residuals about 16 points wide) and what it asks you to read is the distance from that line.
+people to be on many of them, so the page draws the share usual at each size (71.9 - 23.9 x log10 of the papers,
+fitted over the 859, residuals about 16 points wide) and what it asks you to read is the distance from that line.
 Concentration and the rate itself are barely related (Spearman 0.07): a high rate does not mean one group.
 
 **Still no personal data.** OpenAlex returns author names; they are dropped as each page arrives and only the
@@ -56,19 +56,19 @@ Retraction Watch gives each paper one or more of about a hundred reasons. They a
 
 ## The index
 
-One retracted paper at a small university would otherwise put it at the top. So the number retracted is modelled as Poisson with mean papers × rate, and the logs of the rates as normally spread across universities. The middle and width of that spread are fitted to all universities at once (maximum likelihood), for each reason, with and without Hindawi. The index is the posterior median, and the range shown is the middle 90%. The typical rate is 8.7 per 10,000, with a spread of 1.3 in log units. A gamma spread, the usual choice, fits much worse (log-likelihood −10,936 against −10,724). It is the same kind of model as Sanity's for gene counts (Breda, Zavolan & van Nimwegen, *Nature Biotechnology*, 2021), so the log rates and their error bars can go into the atlas's [Bonsai tree](../world/README.md#every-university-on-one-map). Universities with fewer than 500 papers get no rate.
+One retracted paper at a small university would otherwise put it at the top. So the number retracted is modelled as Poisson with mean papers × rate, and the logs of the rates as normally spread across universities. The middle and width of that spread are fitted to all universities at once (maximum likelihood), for each reason, with and without Hindawi. The index is the posterior median, and the range shown is the middle 90%. The typical rate is 8.3 per 10,000, with a spread of 1.3 in log units. A gamma spread, the usual choice, fits much worse (log-likelihood −12,039 against −11,788). It is the same kind of model as Sanity's for gene counts (Breda, Zavolan & van Nimwegen, *Nature Biotechnology*, 2021), so the log rates and their error bars can go into the atlas's [Bonsai tree](../world/README.md#every-university-on-one-map). Universities with fewer than 500 papers get no rate.
 
 ## Checks
 
 - **Are the marked papers really retracted?** In a random sample of 590 papers OpenAlex marks, 72% were in Retraction Watch and 19% more say "retracted" in their title; 5% say "withdrawn", mostly accepted papers pulled before publication, and 3% carry no mark. Of 100 random papers from Retraction Watch, OpenAlex marks all 100.
 - **Do the two sources agree?** Retraction Watch lists 67% of the retractions counted here. Its totals put universities in nearly the same order: rank correlation 0.97 for counts, and 0.96 for rates at universities with 5,000 papers or more.
 - **Are papers given to the right university?** For 23,377 papers the universities are OpenAlex's. 575 that it lacks, or has without institutions, were matched by name. Where both ways could be used, 89% of the matches by name agreed with OpenAlex, and about 45 read by eye were all right.
-- **Does the model fit?** It expects 433 universities with no retraction; 488 have none.
+- **Does the model fit?** It expects 489 universities with no retraction; 540 have none.
 
 ## Read with care
 
 - Publishers differ widely in how hard they look, and fields in how often papers are checked. The rates are not adjusted for a university's mix of fields.
-- Reasons are known for about two thirds of the retractions, so the rates by reason are on the low side.
+- Reasons are known for about two thirds of the retractions, so the rates by reason are on the low side. For 489 universities (the 369 added on 29 December 2026, and the 120 in Japan and Switzerland added four days earlier) the reasons have not been read yet; the page says so, and leaves them out of the rates by reason.
 - At a small university one author can account for most of the retractions.
 - Recent papers have had less time to be retracted.
 - A low rate can mean careful work, or that nobody has looked. A university that investigates its own papers can end up with more retractions, not fewer.

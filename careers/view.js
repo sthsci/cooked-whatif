@@ -9,7 +9,7 @@
     lead: ["Faculty or group-leader post", "--g0"], postdoc: ["Postdoc or fixed-term research", "--g4"], acad: ["Other post at a university or institute", "--g3"],
     company: ["Company", "--g1"], public: ["Government, school, hospital, other or unclear", "--g5"], none: ["No job listed for that year", ""],
   };
-  const KINDS = F.kinds, REGION = { uk: "UK", eu: "EU", us: "US", anz: "Australia and New Zealand", ca: "Canada", sa: "South and South-East Asia", ea: "East Asia", me: "Middle East", other: "Elsewhere" };
+  const KINDS = F.kinds, REGION = { eu: "Europe", na: "North America", anz: "Australia and New Zealand", sa: "South and South-East Asia", ea: "East Asia", me: "Middle East", af: "Africa", other: "Elsewhere" };
   const WORK = { software: "Software, data and computing", research: "Research and science", engineer: "Engineering and technical work", manage: "Management, direction, founders", advice: "Consulting, policy, regulation, writing",
     finance: "Finance and risk", teaching: "Teaching", rest: "Other titles", untitled: "No title given" };
   const EMP = { company: "Company", government: "Government or public agency", school: "School", health: "Hospital or clinic", other: "Other or unclear" };

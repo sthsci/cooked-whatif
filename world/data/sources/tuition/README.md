@@ -20,7 +20,7 @@ purchasing power for household consumption (World Bank PA.NUS.PRVT.PP, in `../pp
 for fees quoted in another currency, in `../fx_worldbank.csv`; Taiwan from the ADB's ICP 2021 results).
 
 Each regional file was compiled from public, keyless sources by an AI agent (Claude) and checked for format and sources,
-not figure by figure; the scripts named below rebuild them.
+not figure by figure; the scripts named below rebuild them, where there is one.
 
 | File | Universities with a figure | Main sources | Script |
 |---|---|---|---|
@@ -32,7 +32,13 @@ not figure by figure; the scripts named below rebuild them.
 | `sa.csv` | 61 of 564 | IIT and NIT fee notices 2025/26; Sri Lanka UGC handbook (free); Philippines RA 10931 (free at state universities); university fee pages and decrees in Singapore, Indonesia, Malaysia, Pakistan, Thailand and Brunei | `tuition_sa.py` |
 | `me.csv` | 292 of 317 | Turkey: free public study (SBB rules 2026/27) and the 2026 placement guide's list fees for foundation universities (YÖK Atlas); UNESCO GEM PEER country profiles for free public study (Iraq, Saudi Arabia, Egypt, Kuwait, UAE, Yemen); Iran: the 2026/27 entrance-exam guide; Israel: the Council for Higher Education's base tuition; private universities' fee pages | `tuition_me.py` |
 
-Known limits: South and Southeast Asia is thin, because fees there are mostly neither regulated nor published in one
+| `eu_new.csv` | 133 of 166 | the rest of Europe: free state-funded places in Russia (reported by Expert, April 2026), Ukraine, Moldova and Belarus; the European Commission's country profiles for Norway and Liechtenstein; government decisions and press reports for the Western Balkans; university fee pages elsewhere | none: Claude read the page each row names |
+| `af.csv` | 114 of 171 | Africa outside Egypt (which is in `me.csv`): UNESCO GEM PEER country profiles for Morocco, Ethiopia and Libya; ministry figures reported in the press for Algeria, Kenya and Cameroon; a June 2025 press survey for 25 Nigerian universities; universities' own fee books, South Africa's above all | none: Claude read the page each row names |
+| `mx.csv` | 14 of 32 | Mexico: the universities' own fee pages and press reports; public ones charge little or nothing | none: Claude read the page each row names |
+
+Known limits: in countries where the state pays for some places and the rest pay (Russia, Ukraine, Moldova and others), the
+figure is the state-funded place, which is free; what a fee-paying student pays there can be several thousand dollars.
+Three fees (Liechtenstein, Monaco and Eswatini) have no purchasing-power rate and are left out of the comparisons. South and Southeast Asia is thin, because fees there are mostly neither regulated nor published in one
 official place; mainland China covers only the provinces whose standard was found; fees for 2026/27 are converted at
 2025 price levels, which overstates them in countries with high inflation (Turkey, Iran); Taiwan's private fees are
 before the government's NT$35,000 deduction (each row's note gives the net figure).

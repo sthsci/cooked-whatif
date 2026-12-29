@@ -74,7 +74,7 @@ def rule(C, first, added, firms, f):
 def east(p, m, T, low):
     """How Claude treats East Asia: points above or below the United States at the same number of highly cited papers (listed places only; a regression on their logarithm and the region), and the link between
     brilliance and highly cited papers among all other places."""
-    ok = T.notna().values; r = p.region.values[ok]; R = [x for x in sorted(set(r)) if x != "us"]; D = np.column_stack([np.ones(ok.sum()), np.log(T[ok])] + [(r == x).astype(float) for x in R])
+    ok = T.notna().values; r = np.where(p.country == "United States", "us", p.region)[ok]; R = [x for x in sorted(set(r)) if x != "us"]; D = np.column_stack([np.ones(ok.sum()), np.log(T[ok])] + [(r == x).astype(float) for x in R])
     o = p.region.values != "ea"; return round(float(np.linalg.lstsq(D, m[ok], rcond=None)[0][2 + R.index("ea")]), 1), rho(m[o], T.fillna(low / 2)[o])
 
 

@@ -145,7 +145,7 @@ def grouping(w, sp, G, key):
     lab, same, K = np.array(g["labels"]), np.array(g["refit_same"]), g["k"]
     cent = np.array(g["centres"])                     # unweighted z-scores of the eleven space measures
     Zt = sp["Z"][:, KEYS.index("tuition")]
-    proxy = (w.field_source == "research proxy").to_numpy()
+    proxy = w.field_source.isin(["research proxy", "publications (estimate)"]).to_numpy()   # both are estimates from papers
     groups, taken = [], []
     for k in range(K):
         mm, c = lab == k, np.zeros(len(KEYS))
@@ -260,7 +260,7 @@ def main():
     Ps = P / np.percentile(np.abs(P[:, :2]), 99)
     wt = dict(zip(SPACE_KEYS, sp["wt"]))
     blob = dict(
-        built="2026-12-25", n=n, ids=w.id.tolist(),
+        built="2026-12-29", n=n, ids=w.id.tolist(),
         features=[dict(key=k, label=l, space=bool(b), block=b, weight=round(float(wt[k]), 3) if b else 0)
                   for k, _, _, l, b in FEATURES],
         blocks={b: dict(name=BLOCK_NAMES[b], eig=round(v, 2)) for b, v in sp["lam"].items()},

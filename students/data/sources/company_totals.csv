@@ -1,7 +1,7 @@
 key,label,group,people,with_a_past,left_out
 openai,OpenAI,ai,149,50,8
-anthropic,Anthropic,ai,92,46,5
-deepmind,Google DeepMind,ai,272,111,2
+anthropic,Anthropic,ai,91,45,6
+deepmind,Google DeepMind,ai,271,111,3
 xai,xAI,ai,16,5,1
 mistral,Mistral AI,ai,21,4,0
 cohere,Cohere,ai,37,16,0
@@ -23,11 +23,11 @@ baai,Beijing Academy of AI,ai,16,1,0
 google,Google,big,5016,1870,57
 microsoft,Microsoft,big,3918,1609,60
 meta,Meta,big,2885,812,18
-amazon,Amazon,big,3341,1258,26
+amazon,Amazon,big,3339,1257,28
 apple,Apple,big,1238,563,14
-ibm,IBM,big,2723,1211,48
-oracle,Oracle,big,859,373,22
-salesforce,Salesforce,big,342,139,6
+ibm,IBM,big,2722,1210,49
+oracle,Oracle,big,858,372,23
+salesforce,Salesforce,big,341,138,7
 adobe,Adobe,big,512,178,4
 sap,SAP,big,478,200,2
 uber,Uber,big,171,58,2
@@ -37,7 +37,7 @@ bloomberg,Bloomberg,big,187,76,1
 spotify,Spotify,big,170,38,0
 servicenow,ServiceNow,big,145,53,3
 airbnb,Airbnb,big,66,19,0
-cisco,Cisco,big,669,360,19
+cisco,Cisco,big,668,360,20
 nvidia,Nvidia,chips,1379,576,21
 intel,Intel,chips,1817,917,19
 amd,AMD,chips,753,219,3
@@ -52,12 +52,12 @@ mediatek,MediaTek,chips,158,70,0
 ti,Texas Instruments,chips,251,138,2
 infineon,Infineon,chips,501,218,2
 st,STMicroelectronics,chips,407,151,0
-nxp,NXP,chips,243,92,1
+nxp,NXP,chips,242,92,2
 adi,Analog Devices,chips,172,91,1
 marvell,Marvell,chips,92,44,0
 synopsys,Synopsys,chips,277,121,3
 cadence,Cadence,chips,169,71,0
-amat,Applied Materials,chips,277,179,0
+amat,Applied Materials,chips,276,179,1
 renesas,Renesas,chips,82,33,0
 cerebras,Cerebras,chips,35,14,1
 samsung,Samsung,asia,2918,1073,8
@@ -65,7 +65,7 @@ huawei,Huawei,asia,2318,770,9
 tencent,Tencent,asia,1558,281,2
 alibaba,Alibaba,asia,2604,315,2
 bytedance,ByteDance,asia,1262,227,2
-baidu,Baidu,asia,534,80,0
+baidu,Baidu,asia,533,80,1
 xiaomi,Xiaomi,asia,334,48,0
 meituan,Meituan,asia,296,45,0
 jd,JD.com,asia,435,52,1
@@ -74,43 +74,43 @@ lg,LG,asia,290,112,0
 sony,Sony,asia,495,192,1
 fujitsu,Fujitsu,asia,456,183,0
 nec,NEC,asia,326,120,1
-tcs,Tata Consultancy Services,asia,1157,434,6
+tcs,Tata Consultancy Services,asia,1156,433,7
 infosys,Infosys,asia,440,165,2
-wipro,Wipro,asia,305,112,4
+wipro,Wipro,asia,304,112,5
 yandex,Yandex,asia,226,63,1
 rakuten,Rakuten,asia,78,21,1
 ericsson,Ericsson,telecom,676,330,3
 nokia,Nokia,telecom,728,353,4
-ntt,NTT,telecom,925,348,2
+ntt,NTT,telecom,924,348,3
 att,AT&T,telecom,149,57,1
-vodafone,Vodafone,telecom,157,75,2
+vodafone,Vodafone,telecom,156,75,3
 bt,BT,telecom,82,28,0
 orange,Orange,telecom,238,50,1
 zte,ZTE,telecom,238,34,0
 chinamobile,China Mobile,telecom,1125,108,1
 telefonica,Telefónica,telecom,60,39,0
-siemens,Siemens,power,1518,696,4
+siemens,Siemens,power,1511,691,11
 abb,ABB,power,386,216,2
 schneider,Schneider Electric,power,245,115,0
-ge,General Electric,power,552,321,2
+ge,General Electric,power,550,320,4
 hitachi,Hitachi,power,714,300,3
 mitsubishi,Mitsubishi Electric,power,329,125,0
 toshiba,Toshiba,power,274,100,0
 panasonic,Panasonic,power,244,89,1
-bosch,Bosch,power,1081,521,2
-philips,Philips,power,377,190,3
-tesla,Tesla,power,224,115,1
+bosch,Bosch,power,1080,520,3
+philips,Philips,power,375,188,5
+tesla,Tesla,power,223,115,2
 byd,BYD,power,142,46,0
 stategrid,State Grid (China),power,3119,203,0
-nationalgrid,National Grid,power,51,24,0
+nationalgrid,National Grid,power,50,23,1
 edf,EDF,power,234,129,0
-airbus,Airbus,aero,451,217,1
+airbus,Airbus,aero,450,217,2
 thales,Thales,aero,451,182,0
 bae,BAE Systems,aero,116,62,0
 lockheed,Lockheed Martin,aero,219,110,2
 northrop,Northrop Grumman,aero,220,111,0
 raytheon,RTX (Raytheon),aero,204,95,2
-boeing,Boeing,aero,322,150,1
+boeing,Boeing,aero,321,149,2
 spacex,SpaceX,aero,62,17,0
 citadel,Citadel,quant,153,69,0
 janestreet,Jane Street,quant,25,10,1
@@ -121,20 +121,20 @@ optiver,Optiver,quant,4,3,0
 sig,Susquehanna,quant,6,5,0
 rentec,Renaissance Technologies,quant,3,3,0
 pfizer,Pfizer,pharma,1827,812,12
-roche,Roche and Genentech,pharma,2735,1216,8
-novartis,Novartis,pharma,1704,776,5
-astrazeneca,AstraZeneca,pharma,2332,1199,8
-gsk,GSK,pharma,1745,906,8
+roche,Roche and Genentech,pharma,2733,1215,10
+novartis,Novartis,pharma,1703,775,6
+astrazeneca,AstraZeneca,pharma,2331,1198,9
+gsk,GSK,pharma,1744,905,9
 merck,Merck & Co. and Merck KGaA,pharma,2084,1028,9
-sanofi,Sanofi,pharma,1298,549,5
-novonordisk,Novo Nordisk,pharma,806,435,1
-jnj,Johnson & Johnson,pharma,1341,667,4
-lilly,Eli Lilly,pharma,469,297,5
+sanofi,Sanofi,pharma,1297,549,6
+novonordisk,Novo Nordisk,pharma,804,434,3
+jnj,Johnson & Johnson,pharma,1338,665,7
+lilly,Eli Lilly,pharma,468,296,6
 bms,Bristol Myers Squibb,pharma,1040,547,6
-bayer,Bayer,pharma,1040,483,8
+bayer,Bayer,pharma,1039,483,9
 abbvie,AbbVie,pharma,1071,519,3
 amgen,Amgen,pharma,748,400,3
-gilead,Gilead,pharma,464,208,3
+gilead,Gilead,pharma,463,208,4
 boehringer,Boehringer Ingelheim,pharma,891,420,4
 takeda,Takeda,pharma,426,235,4
 moderna,Moderna,pharma,242,126,1
@@ -142,13 +142,13 @@ biontech,BioNTech,pharma,192,93,0
 regeneron,Regeneron,pharma,611,307,0
 vertex,Vertex,pharma,230,139,0
 biogen,Biogen,pharma,318,170,4
-novonesis,Novonesis (Novozymes),pharma,155,96,0
+novonesis,Novonesis (Novozymes),pharma,154,96,1
 lonza,Lonza,pharma,137,84,0
 csl,CSL,pharma,74,50,1
 wuxi,WuXi AppTec,pharma,151,65,1
 basf,BASF,chem,571,275,0
-dow,Dow,chem,376,239,1
-dupont,DuPont,chem,100,75,0
+dow,Dow,chem,374,238,3
+dupont,DuPont,chem,99,75,1
 evonik,Evonik,chem,110,67,0
 solvay,Solvay and Syensqo,chem,54,41,0
 covestro,Covestro,chem,45,24,0
@@ -158,8 +158,8 @@ sabic,SABIC,chem,118,69,0
 lgchem,LG Chem,chem,106,39,0
 syngenta,Syngenta,chem,458,249,0
 corteva,Corteva,chem,415,193,0
-unilever,Unilever,chem,332,141,0
-pg,Procter & Gamble,chem,312,149,0
+unilever,Unilever,chem,331,140,1
+pg,Procter & Gamble,chem,311,149,1
 loreal,L'Oréal,chem,432,221,0
 airliquide,Air Liquide,chem,112,64,1
 linde,Linde,chem,38,17,0
@@ -175,12 +175,12 @@ m3,3M,metals,142,112,1
 saintgobain,Saint-Gobain,metals,200,129,0
 umicore,Umicore,metals,52,30,0
 kyocera,Kyocera,metals,73,18,0
-shell,Shell,energy,250,163,0
+shell,Shell,energy,248,163,2
 bp,BP,energy,104,44,0
 exxon,ExxonMobil,energy,363,206,1
 chevron,Chevron,energy,97,65,1
 total,TotalEnergies,energy,139,98,0
-aramco,Saudi Aramco,energy,1049,414,0
+aramco,Saudi Aramco,energy,1048,414,1
 equinor,Equinor,energy,225,100,1
 petrobras,Petrobras,energy,2060,829,1
 sinopec,Sinopec,energy,845,216,0
@@ -210,7 +210,7 @@ illumina,Illumina,instr,223,136,1
 tenx,10x Genomics,instr,49,37,1
 nanopore,Oxford Nanopore,instr,50,32,0
 goldman,Goldman Sachs,finance,103,46,2
-jpmorgan,JPMorgan Chase,finance,473,183,2
+jpmorgan,JPMorgan Chase,finance,472,183,3
 morganstanley,Morgan Stanley,finance,95,46,0
 blackrock,BlackRock,finance,93,40,1
 hsbc,HSBC,finance,121,49,0
@@ -226,26 +226,165 @@ axa,AXA,finance,49,18,0
 mckinsey,McKinsey,finance,177,93,6
 bcg,BCG,finance,157,71,1
 bain,Bain & Company,finance,18,16,0
-group_ai,AI labs and AI companies,,1586,518,0
-group_big,Big tech and software,,23148,8865,0
-group_chips,Chips and computing hardware,,8360,3840,0
-group_asia,Asia's tech giants,,16219,4353,0
+toyota,Toyota,cars,702,271,0
+vw,"Volkswagen, Audi and Porsche",cars,382,158,1
+bmw,BMW,cars,366,139,3
+mercedes,Mercedes-Benz and Daimler,cars,429,152,1
+ford,Ford,cars,358,189,1
+gm,General Motors,cars,414,214,1
+stellantis,"Stellantis (Fiat, Peugeot, Chrysler)",cars,258,105,0
+renault,Renault,cars,145,59,1
+honda,Honda,cars,226,83,0
+nissan,Nissan,cars,101,31,0
+hyundai,Hyundai and Kia,cars,609,186,0
+volvo,Volvo,cars,260,124,2
+jlr,Jaguar Land Rover,cars,106,58,0
+continental,Continental,cars,104,52,0
+zf,ZF,cars,119,54,0
+denso,Denso,cars,119,46,0
+valeo,Valeo,cars,163,86,0
+michelin,Michelin,cars,90,38,0
+alstom,Alstom and Bombardier,cars,142,64,2
+rolls,Rolls-Royce,machines,134,75,4
+safran,Safran,machines,189,72,0
+honeywell,Honeywell,machines,261,136,2
+caterpillar,Caterpillar,machines,149,87,1
+cummins,Cummins,machines,146,59,0
+danfoss,Danfoss,machines,74,41,0
+atlascopco,Atlas Copco and Epiroc,machines,55,35,0
+skf,SKF,machines,61,28,0
+schaeffler,Schaeffler,machines,77,32,0
+komatsu,Komatsu,machines,37,15,0
+wartsila,Wärtsilä,machines,44,25,0
+emerson,Emerson,machines,21,15,0
+mhi,Mitsubishi Heavy Industries,machines,72,23,0
+kawasaki,Kawasaki Heavy Industries,machines,37,4,0
+trumpf,Trumpf,machines,65,27,1
+voith,Voith and Andritz,machines,72,33,0
+dassault,Dassault,machines,72,46,0
+ansys,Ansys,machines,171,104,0
+arup,Arup,build,290,156,1
+aecom,AECOM,build,323,172,0
+jacobs,Jacobs,build,101,81,0
+wsp,WSP,build,587,288,0
+mottmac,Mott MacDonald,build,137,52,0
+atkins,AtkinsRéalis,build,148,71,0
+arcadis,Arcadis,build,176,89,0
+ramboll,Ramboll,build,173,108,0
+cowi,COWI,build,72,43,0
+sweco,Sweco,build,70,41,0
+stantec,Stantec,build,162,87,0
+tetratech,Tetra Tech,build,128,62,0
+haskoning,Royal HaskoningDHV,build,59,24,0
+dhi,DHI,build,104,54,0
+erm,ERM,build,46,18,0
+veolia,Veolia and Suez,build,182,71,0
+bechtel,Bechtel,build,74,39,0
+vinci,Vinci,build,6,6,0
+skanska,Skanska,build,23,14,0
+lnt,Larsen & Toubro,build,252,115,0
+holcim,Holcim and Cemex,build,146,70,1
+chinabuild,China's state builders,build,695,112,0
+riotinto,Rio Tinto,geo,88,42,1
+bhp,BHP,geo,61,30,1
+vale,Vale,geo,154,108,1
+anglo,Anglo American,geo,123,41,0
+glencore,Glencore,geo,38,14,0
+slb,SLB (Schlumberger),geo,2335,500,0
+halliburton,Halliburton,geo,392,128,1
+bakerhughes,Baker Hughes,geo,507,155,0
+fugro,Fugro,geo,113,70,0
+viridien,Viridien (CGG),geo,42,32,0
+newmont,Newmont and Barrick,geo,60,16,0
+srk,SRK Consulting,geo,45,29,0
+framatome,Framatome and Orano,util,133,61,1
+westinghouse,Westinghouse,util,95,43,1
+rosatom,Rosatom,util,120,26,0
+cnnc,China's nuclear companies,util,369,28,0
+kepco,Korea Electric Power,util,219,58,0
+enel,Enel,util,95,42,0
+iberdrola,Iberdrola,util,45,25,0
+engie,Engie,util,234,99,0
+rwe,RWE and E.ON,util,57,28,0
+orsted,Ørsted,util,30,13,0
+vattenfall,Vattenfall,util,45,31,0
+eskom,Eskom,util,238,104,0
+goldwind,Goldwind and Envision,util,70,18,1
+sgre,Siemens Energy and Siemens Gamesa,util,236,115,3
+medtronic,Medtronic,med,410,195,4
+healthineers,Siemens Healthineers,med,456,194,3
+gehealth,GE HealthCare,med,244,147,2
+stryker,Stryker,med,124,58,0
+bostonsci,Boston Scientific,med,228,91,2
+abbott,Abbott,med,503,260,5
+bd,Becton Dickinson,med,185,75,1
+smithneph,Smith+Nephew,med,63,29,0
+zimmer,Zimmer Biomet,med,56,31,0
+edwards,Edwards Lifesciences,med,70,31,0
+intuitive,Intuitive Surgical,med,109,63,1
+baxter,Baxter,med,67,34,0
+fresenius,Fresenius,med,276,139,1
+cochlear,Cochlear,med,8,7,0
+mindray,Mindray and United Imaging,med,232,71,1
+neuralink,Neuralink and Synchron,med,13,11,0
+nestle,Nestlé,food,508,255,0
+danone,Danone,food,345,76,2
+cargill,Cargill,food,157,62,0
+mars,Mars,food,34,18,0
+pepsico,PepsiCo and Coca-Cola,food,334,148,0
+deere,John Deere,food,133,64,0
+kws,KWS,food,59,29,0
+limagrain,Limagrain,food,39,19,0
+yara,Yara,food,45,25,0
+dsm,dsm-firmenich,food,193,94,2
+givaudan,Givaudan and IFF,food,126,61,1
+arla,Arla and FrieslandCampina,food,76,36,1
+kraft,"Kraft Heinz, General Mills and Kellogg",food,73,41,0
+adm,ADM and Bunge,food,123,64,0
+cpfoods,Charoen Pokphand,food,7,5,0
+chrhansen,Chr. Hansen,food,58,39,0
+tyson,"JBS, BRF and Tyson",food,19,8,0
+group_ai,AI labs and AI companies,,1584,517,0
+group_big,Big tech and software,,23143,8862,0
+group_chips,Chips and computing hardware,,8359,3840,0
+group_asia,Asia's tech giants,,16216,4352,0
 group_quant,Trading firms,,232,115,0
-group_telecom,Telecoms,,4376,1421,0
-group_power,Electrical and energy,,9480,3182,0
-group_aero,Aerospace and defence,,2036,939,0
-group_pharma,Pharma and biotech,,23937,11707,0
-group_chem,Chemicals and consumer goods,,3742,1952,0
+group_telecom,Telecoms,,4374,1421,0
+group_power,Electrical and energy,,9469,3175,0
+group_aero,Aerospace and defence,,2034,938,0
+group_pharma,Pharma and biotech,,23927,11702,0
+group_chem,Chemicals and consumer goods,,3738,1950,0
 group_metals,"Steel, glass and ceramics",,1677,847,0
-group_energy,"Oil, gas and batteries",,6554,2444,0
+group_energy,"Oil, gas and batteries",,6552,2444,0
 group_instr,Instruments and quantum hardware,,2545,1414,0
-group_finance,"Banks, insurers and consultancies",,1775,805,0
-subject_cs,subject_cs,,49376,17589,0
-subject_eee,subject_eee,,64967,22967,0
-subject_biology,subject_biology,,31783,15570,0
-subject_biochemistry,subject_biochemistry,,30198,15053,0
-subject_chemistry,subject_chemistry,,46774,22172,0
-subject_physics,subject_physics,,37802,15626,0
-subject_materials,subject_materials,,34359,14591,0
-subject_pure-maths,subject_pure-maths,,26686,10270,0
-subject_applied-maths,subject_applied-maths,,28717,11205,0
+group_finance,"Banks, insurers and consultancies",,1774,805,0
+group_cars,"Cars, trains and their parts",,5084,2103,0
+group_machines,"Engines, machines and simulation",,1736,856,0
+group_build,"Engineering, building and environment firms",,3946,1768,0
+group_geo,Mining and oilfield services,,3953,1162,0
+group_util,Nuclear and electricity companies,,1986,691,0
+group_med,Medical devices,,3038,1432,0
+group_food,Food and farming,,2327,1042,0
+subject_cs,subject_cs,,49367,17585,0
+subject_eee,subject_eee,,64948,22957,0
+subject_biology,subject_biology,,31768,15563,0
+subject_biochemistry,subject_biochemistry,,30185,15047,0
+subject_chemistry,subject_chemistry,,46758,22166,0
+subject_physics,subject_physics,,37793,15622,0
+subject_materials,subject_materials,,34340,14581,0
+subject_pure-maths,subject_pure-maths,,26679,10267,0
+subject_applied-maths,subject_applied-maths,,28708,11201,0
+subject_mechanical,subject_mechanical,,47958,18334,0
+subject_aerospace,subject_aerospace,,31975,12743,0
+subject_civil,subject_civil,,16428,6058,0
+subject_chemical-eng,subject_chemical-eng,,38187,17961,0
+subject_biomedical-eng,subject_biomedical-eng,,52603,23377,0
+subject_industrial,subject_industrial,,43469,16800,0
+subject_energy,subject_energy,,21718,7354,0
+subject_earth,subject_earth,,14444,5369,0
+subject_environment,subject_environment,,16217,6849,0
+subject_astronomy,subject_astronomy,,29257,11697,0
+subject_statistics,subject_statistics,,50591,21961,0
+subject_neuroscience,subject_neuroscience,,31067,15047,0
+subject_pharmacology,subject_pharmacology,,30674,15064,0
+subject_agriculture,subject_agriculture,,6062,2990,0

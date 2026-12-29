@@ -1,0 +1,11 @@
+ai
+physical
+stem
+health
+arts_hums
+business
+women
+pubs
+top10
+fame
+age

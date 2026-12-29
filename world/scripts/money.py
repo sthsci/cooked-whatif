@@ -9,6 +9,7 @@ country publishes only that, and nothing here covers living costs.
 """
 import csv
 import json
+import sys
 from pathlib import Path
 
 R = Path(__file__).resolve().parents[2]
@@ -17,9 +18,9 @@ read = lambda p: list(csv.DictReader(open(p, encoding="utf-8")))
 num = lambda s: float(s) if s not in ("", None) else None
 med = lambda a: (lambda b, n: b[n // 2] if n % 2 else (b[n // 2 - 1] + b[n // 2]) / 2)(sorted(a), len(a))
 
-REG = {"uk": "United Kingdom", "eu": "Continental Europe", "us": "United States", "ca": "Canada",
-       "anz": "Australia & New Zealand", "ea": "East Asia", "sa": "South & Southeast Asia", "me": "Middle East",
-           }
+sys.path.insert(0, str(R / "scripts"))
+from regions import REGIONS  # noqa: E402
+REG = {k: v[0] for k, v in REGIONS.items()}
 
 
 def main():
@@ -78,7 +79,7 @@ def main():
            "within_top10": round(med(within), 3) if within else None, "within_n": len(within)}
 
     out = {
-        "built": "2026-12-25", "n": len(unis), "all": len(W), "none": len(W) - len(unis),
+        "built": "2026-12-29", "n": len(unis), "all": len(W), "none": len(W) - len(unis),
         "fields": ["id", "name", "short", "country", "ed", "fee", "local", "cur", "sector", "basis", "year", "src",
                    "papers", "top10", "profile"],
         "regions": REG, "unis": unis, "places": places,

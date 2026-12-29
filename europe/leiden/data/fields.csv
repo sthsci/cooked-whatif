@@ -1,0 +1,1519 @@
+id,narrow,field,share,ai,physical
+AZ-000y2g343,04x,"Business, administration and law",0.488,0.257,12.7
+AZ-000y2g343,03x,"Social sciences, journalism and information",0.2026,0.243,25.9
+AZ-000y2g343,06x,ICT,0.0749,0.2871,6.4
+AZ-000y2g343,07x,"Engineering, manufacturing and construction",0.0699,0.2208,17.7
+AZ-000y2g343,02x,Arts and humanities,0.0509,0.2637,24.1
+AZ-000y2g343,01x,Education,0.0469,0.1825,34.9
+AZ-000y2g343,05x,"Natural sciences, mathematics and statistics",0.0299,0.2064,38.2
+AZ-000y2g343,10x,Services,0.015,0.257,12.7
+AZ-000y2g343,08x,"Agriculture, forestry, fisheries and veterinary",0.014,0.1918,33.9
+AZ-000y2g343,09x,Health and welfare,0.005,0.1235,45.5
+AZ-000y2g343,00x,Generic programmes,0.003,0.2572,25.6
+UA-0027cag10,09x,Health and welfare,0.801,0.1235,45.5
+UA-0027cag10,05x,"Natural sciences, mathematics and statistics",0.047,0.2064,38.2
+UA-0027cag10,07x,"Engineering, manufacturing and construction",0.036,0.2208,17.7
+UA-0027cag10,04x,"Business, administration and law",0.031,0.257,12.7
+UA-0027cag10,03x,"Social sciences, journalism and information",0.03,0.243,25.9
+UA-0027cag10,02x,Arts and humanities,0.021,0.2637,24.1
+UA-0027cag10,01x,Education,0.013,0.1825,34.9
+UA-0027cag10,06x,ICT,0.008,0.2871,6.4
+UA-0027cag10,10x,Services,0.008,0.257,12.7
+UA-0027cag10,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+UA-0027cag10,00x,Generic programmes,0.002,0.2572,25.6
+IT-0031wrj91,04x,"Business, administration and law",0.3714,0.257,12.7
+IT-0031wrj91,03x,"Social sciences, journalism and information",0.3183,0.243,25.9
+IT-0031wrj91,01x,Education,0.1161,0.1825,34.9
+IT-0031wrj91,02x,Arts and humanities,0.1071,0.2637,24.1
+IT-0031wrj91,10x,Services,0.02,0.257,12.7
+IT-0031wrj91,06x,ICT,0.019,0.2871,6.4
+IT-0031wrj91,09x,Health and welfare,0.014,0.1235,45.5
+IT-0031wrj91,07x,"Engineering, manufacturing and construction",0.013,0.2208,17.7
+IT-0031wrj91,05x,"Natural sciences, mathematics and statistics",0.011,0.2064,38.2
+IT-0031wrj91,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+IT-0031wrj91,00x,Generic programmes,0.004,0.2572,25.6
+IT-004fze387,07x,"Engineering, manufacturing and construction",0.3716,0.2208,17.7
+IT-004fze387,04x,"Business, administration and law",0.1568,0.257,12.7
+IT-004fze387,05x,"Natural sciences, mathematics and statistics",0.1139,0.2064,38.2
+IT-004fze387,06x,ICT,0.1009,0.2871,6.4
+IT-004fze387,02x,Arts and humanities,0.0879,0.2637,24.1
+IT-004fze387,09x,Health and welfare,0.0539,0.1235,45.5
+IT-004fze387,03x,"Social sciences, journalism and information",0.049,0.243,25.9
+IT-004fze387,01x,Education,0.033,0.1825,34.9
+IT-004fze387,10x,Services,0.022,0.257,12.7
+IT-004fze387,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+IT-004fze387,00x,Generic programmes,0.005,0.2572,25.6
+GB-00a0jsq62,09x,Health and welfare,0.8028,0.1235,45.5
+GB-00a0jsq62,04x,"Business, administration and law",0.048,0.257,12.7
+GB-00a0jsq62,03x,"Social sciences, journalism and information",0.045,0.243,25.9
+GB-00a0jsq62,05x,"Natural sciences, mathematics and statistics",0.038,0.2064,38.2
+GB-00a0jsq62,02x,Arts and humanities,0.023,0.2637,24.1
+GB-00a0jsq62,01x,Education,0.018,0.1825,34.9
+GB-00a0jsq62,06x,ICT,0.008,0.2871,6.4
+GB-00a0jsq62,10x,Services,0.008,0.257,12.7
+GB-00a0jsq62,07x,"Engineering, manufacturing and construction",0.004,0.2208,17.7
+GB-00a0jsq62,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+GB-00a0jsq62,00x,Generic programmes,0.002,0.2572,25.6
+RU-00a45v709,07x,"Engineering, manufacturing and construction",0.605,0.2208,17.7
+RU-00a45v709,05x,"Natural sciences, mathematics and statistics",0.09,0.2064,38.2
+RU-00a45v709,06x,ICT,0.089,0.2871,6.4
+RU-00a45v709,04x,"Business, administration and law",0.065,0.257,12.7
+RU-00a45v709,02x,Arts and humanities,0.044,0.2637,24.1
+RU-00a45v709,10x,Services,0.031,0.257,12.7
+RU-00a45v709,03x,"Social sciences, journalism and information",0.023,0.243,25.9
+RU-00a45v709,01x,Education,0.02,0.1825,34.9
+RU-00a45v709,08x,"Agriculture, forestry, fisheries and veterinary",0.015,0.1918,33.9
+RU-00a45v709,09x,Health and welfare,0.015,0.1235,45.5
+RU-00a45v709,00x,Generic programmes,0.003,0.2572,25.6
+RU-00em04n91,07x,"Engineering, manufacturing and construction",0.578,0.2208,17.7
+RU-00em04n91,06x,ICT,0.093,0.2871,6.4
+RU-00em04n91,04x,"Business, administration and law",0.09,0.257,12.7
+RU-00em04n91,05x,"Natural sciences, mathematics and statistics",0.076,0.2064,38.2
+RU-00em04n91,02x,Arts and humanities,0.047,0.2637,24.1
+RU-00em04n91,03x,"Social sciences, journalism and information",0.039,0.243,25.9
+RU-00em04n91,10x,Services,0.031,0.257,12.7
+RU-00em04n91,01x,Education,0.025,0.1825,34.9
+RU-00em04n91,08x,"Agriculture, forestry, fisheries and veterinary",0.014,0.1918,33.9
+RU-00em04n91,09x,Health and welfare,0.004,0.1235,45.5
+RU-00em04n91,00x,Generic programmes,0.003,0.2572,25.6
+CY-00excyz84,04x,"Business, administration and law",0.236,0.257,12.7
+CY-00excyz84,07x,"Engineering, manufacturing and construction",0.206,0.2208,17.7
+CY-00excyz84,03x,"Social sciences, journalism and information",0.143,0.243,25.9
+CY-00excyz84,02x,Arts and humanities,0.097,0.2637,24.1
+CY-00excyz84,06x,ICT,0.078,0.2871,6.4
+CY-00excyz84,05x,"Natural sciences, mathematics and statistics",0.077,0.2064,38.2
+CY-00excyz84,01x,Education,0.068,0.1825,34.9
+CY-00excyz84,09x,Health and welfare,0.047,0.1235,45.5
+CY-00excyz84,10x,Services,0.027,0.257,12.7
+CY-00excyz84,08x,"Agriculture, forestry, fisheries and veterinary",0.015,0.1918,33.9
+CY-00excyz84,00x,Generic programmes,0.006,0.2572,25.6
+RU-00fycgp36,09x,Health and welfare,0.812,0.1235,45.5
+RU-00fycgp36,05x,"Natural sciences, mathematics and statistics",0.048,0.2064,38.2
+RU-00fycgp36,03x,"Social sciences, journalism and information",0.031,0.243,25.9
+RU-00fycgp36,04x,"Business, administration and law",0.03,0.257,12.7
+RU-00fycgp36,07x,"Engineering, manufacturing and construction",0.027,0.2208,17.7
+RU-00fycgp36,02x,Arts and humanities,0.021,0.2637,24.1
+RU-00fycgp36,01x,Education,0.012,0.1825,34.9
+RU-00fycgp36,10x,Services,0.008,0.257,12.7
+RU-00fycgp36,06x,ICT,0.007,0.2871,6.4
+RU-00fycgp36,00x,Generic programmes,0.002,0.2572,25.6
+RU-00fycgp36,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+RU-00hs7dr46,07x,"Engineering, manufacturing and construction",0.4575,0.2208,17.7
+RU-00hs7dr46,05x,"Natural sciences, mathematics and statistics",0.1409,0.2064,38.2
+RU-00hs7dr46,04x,"Business, administration and law",0.1169,0.257,12.7
+RU-00hs7dr46,02x,Arts and humanities,0.0779,0.2637,24.1
+RU-00hs7dr46,03x,"Social sciences, journalism and information",0.0629,0.243,25.9
+RU-00hs7dr46,06x,ICT,0.047,0.2871,6.4
+RU-00hs7dr46,01x,Education,0.036,0.1825,34.9
+RU-00hs7dr46,09x,Health and welfare,0.024,0.1235,45.5
+RU-00hs7dr46,10x,Services,0.018,0.257,12.7
+RU-00hs7dr46,08x,"Agriculture, forestry, fisheries and veterinary",0.014,0.1918,33.9
+RU-00hs7dr46,00x,Generic programmes,0.005,0.2572,25.6
+GB-00hswnk62,04x,"Business, administration and law",0.192,0.257,12.7
+GB-00hswnk62,07x,"Engineering, manufacturing and construction",0.153,0.2208,17.7
+GB-00hswnk62,03x,"Social sciences, journalism and information",0.149,0.243,25.9
+GB-00hswnk62,09x,Health and welfare,0.138,0.1235,45.5
+GB-00hswnk62,05x,"Natural sciences, mathematics and statistics",0.107,0.2064,38.2
+GB-00hswnk62,02x,Arts and humanities,0.092,0.2637,24.1
+GB-00hswnk62,01x,Education,0.068,0.1825,34.9
+GB-00hswnk62,06x,ICT,0.047,0.2871,6.4
+GB-00hswnk62,10x,Services,0.029,0.257,12.7
+GB-00hswnk62,08x,"Agriculture, forestry, fisheries and veterinary",0.019,0.1918,33.9
+GB-00hswnk62,00x,Generic programmes,0.006,0.2572,25.6
+RU-00pb8h375,07x,"Engineering, manufacturing and construction",0.5744,0.2208,17.7
+RU-00pb8h375,06x,ICT,0.1169,0.2871,6.4
+RU-00pb8h375,04x,"Business, administration and law",0.0989,0.257,12.7
+RU-00pb8h375,05x,"Natural sciences, mathematics and statistics",0.0679,0.2064,38.2
+RU-00pb8h375,02x,Arts and humanities,0.049,0.2637,24.1
+RU-00pb8h375,10x,Services,0.03,0.257,12.7
+RU-00pb8h375,03x,"Social sciences, journalism and information",0.025,0.243,25.9
+RU-00pb8h375,01x,Education,0.018,0.1825,34.9
+RU-00pb8h375,09x,Health and welfare,0.011,0.1235,45.5
+RU-00pb8h375,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+RU-00pb8h375,00x,Generic programmes,0.003,0.2572,25.6
+UA-00qk1f078,07x,"Engineering, manufacturing and construction",0.3037,0.2208,17.7
+UA-00qk1f078,04x,"Business, administration and law",0.1668,0.257,12.7
+UA-00qk1f078,05x,"Natural sciences, mathematics and statistics",0.1179,0.2064,38.2
+UA-00qk1f078,03x,"Social sciences, journalism and information",0.0939,0.243,25.9
+UA-00qk1f078,02x,Arts and humanities,0.0899,0.2637,24.1
+UA-00qk1f078,06x,ICT,0.0639,0.2871,6.4
+UA-00qk1f078,01x,Education,0.0599,0.1825,34.9
+UA-00qk1f078,09x,Health and welfare,0.035,0.1235,45.5
+UA-00qk1f078,08x,"Agriculture, forestry, fisheries and veterinary",0.033,0.1918,33.9
+UA-00qk1f078,10x,Services,0.03,0.257,12.7
+UA-00qk1f078,00x,Generic programmes,0.006,0.2572,25.6
+AM-00s8vne50,07x,"Engineering, manufacturing and construction",0.4012,0.2208,17.7
+AM-00s8vne50,05x,"Natural sciences, mathematics and statistics",0.1367,0.2064,38.2
+AM-00s8vne50,04x,"Business, administration and law",0.1248,0.257,12.7
+AM-00s8vne50,02x,Arts and humanities,0.0828,0.2637,24.1
+AM-00s8vne50,06x,ICT,0.0669,0.2871,6.4
+AM-00s8vne50,03x,"Social sciences, journalism and information",0.0539,0.243,25.9
+AM-00s8vne50,09x,Health and welfare,0.0459,0.1235,45.5
+AM-00s8vne50,01x,Education,0.0379,0.1825,34.9
+AM-00s8vne50,10x,Services,0.024,0.257,12.7
+AM-00s8vne50,08x,"Agriculture, forestry, fisheries and veterinary",0.02,0.1918,33.9
+AM-00s8vne50,00x,Generic programmes,0.006,0.2572,25.6
+UA-00syn5v21,07x,"Engineering, manufacturing and construction",0.5311,0.2208,17.7
+UA-00syn5v21,06x,ICT,0.1202,0.2871,6.4
+UA-00syn5v21,04x,"Business, administration and law",0.1182,0.257,12.7
+UA-00syn5v21,05x,"Natural sciences, mathematics and statistics",0.0581,0.2064,38.2
+UA-00syn5v21,02x,Arts and humanities,0.0521,0.2637,24.1
+UA-00syn5v21,03x,"Social sciences, journalism and information",0.0391,0.243,25.9
+UA-00syn5v21,10x,Services,0.0321,0.257,12.7
+UA-00syn5v21,01x,Education,0.0251,0.1825,34.9
+UA-00syn5v21,09x,Health and welfare,0.013,0.1235,45.5
+UA-00syn5v21,08x,"Agriculture, forestry, fisheries and veterinary",0.008,0.1918,33.9
+UA-00syn5v21,00x,Generic programmes,0.003,0.2572,25.6
+RU-00v0z9322,07x,"Engineering, manufacturing and construction",0.5576,0.2208,17.7
+RU-00v0z9322,06x,ICT,0.1161,0.2871,6.4
+RU-00v0z9322,04x,"Business, administration and law",0.0941,0.257,12.7
+RU-00v0z9322,05x,"Natural sciences, mathematics and statistics",0.0711,0.2064,38.2
+RU-00v0z9322,02x,Arts and humanities,0.049,0.2637,24.1
+RU-00v0z9322,09x,Health and welfare,0.031,0.1235,45.5
+RU-00v0z9322,10x,Services,0.031,0.257,12.7
+RU-00v0z9322,03x,"Social sciences, journalism and information",0.023,0.243,25.9
+RU-00v0z9322,01x,Education,0.018,0.1825,34.9
+RU-00v0z9322,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+RU-00v0z9322,00x,Generic programmes,0.003,0.2572,25.6
+AD-00w7mf142,04x,"Business, administration and law",0.28,0.257,12.7
+AD-00w7mf142,03x,"Social sciences, journalism and information",0.224,0.243,25.9
+AD-00w7mf142,01x,Education,0.104,0.1825,34.9
+AD-00w7mf142,02x,Arts and humanities,0.104,0.2637,24.1
+AD-00w7mf142,09x,Health and welfare,0.083,0.1235,45.5
+AD-00w7mf142,05x,"Natural sciences, mathematics and statistics",0.064,0.2064,38.2
+AD-00w7mf142,06x,ICT,0.044,0.2871,6.4
+AD-00w7mf142,10x,Services,0.036,0.257,12.7
+AD-00w7mf142,08x,"Agriculture, forestry, fisheries and veterinary",0.034,0.1918,33.9
+AD-00w7mf142,07x,"Engineering, manufacturing and construction",0.02,0.2208,17.7
+AD-00w7mf142,00x,Generic programmes,0.007,0.2572,25.6
+RU-00x5je630,07x,"Engineering, manufacturing and construction",0.515,0.2208,17.7
+RU-00x5je630,04x,"Business, administration and law",0.12,0.257,12.7
+RU-00x5je630,06x,ICT,0.093,0.2871,6.4
+RU-00x5je630,03x,"Social sciences, journalism and information",0.068,0.243,25.9
+RU-00x5je630,05x,"Natural sciences, mathematics and statistics",0.061,0.2064,38.2
+RU-00x5je630,02x,Arts and humanities,0.05,0.2637,24.1
+RU-00x5je630,01x,Education,0.033,0.1825,34.9
+RU-00x5je630,10x,Services,0.031,0.257,12.7
+RU-00x5je630,09x,Health and welfare,0.015,0.1235,45.5
+RU-00x5je630,08x,"Agriculture, forestry, fisheries and veterinary",0.011,0.1918,33.9
+RU-00x5je630,00x,Generic programmes,0.003,0.2572,25.6
+UA-00yp5c433,07x,"Engineering, manufacturing and construction",0.59,0.2208,17.7
+UA-00yp5c433,06x,ICT,0.103,0.2871,6.4
+UA-00yp5c433,04x,"Business, administration and law",0.09,0.257,12.7
+UA-00yp5c433,05x,"Natural sciences, mathematics and statistics",0.074,0.2064,38.2
+UA-00yp5c433,02x,Arts and humanities,0.046,0.2637,24.1
+UA-00yp5c433,03x,"Social sciences, journalism and information",0.03,0.243,25.9
+UA-00yp5c433,10x,Services,0.029,0.257,12.7
+UA-00yp5c433,01x,Education,0.019,0.1825,34.9
+UA-00yp5c433,09x,Health and welfare,0.01,0.1235,45.5
+UA-00yp5c433,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+UA-00yp5c433,00x,Generic programmes,0.003,0.2572,25.6
+RU-010pmpe69,07x,"Engineering, manufacturing and construction",0.355,0.2208,17.7
+RU-010pmpe69,05x,"Natural sciences, mathematics and statistics",0.149,0.2064,38.2
+RU-010pmpe69,04x,"Business, administration and law",0.111,0.257,12.7
+RU-010pmpe69,02x,Arts and humanities,0.082,0.2637,24.1
+RU-010pmpe69,09x,Health and welfare,0.077,0.1235,45.5
+RU-010pmpe69,03x,"Social sciences, journalism and information",0.066,0.243,25.9
+RU-010pmpe69,06x,ICT,0.048,0.2871,6.4
+RU-010pmpe69,01x,Education,0.047,0.1825,34.9
+RU-010pmpe69,08x,"Agriculture, forestry, fisheries and veterinary",0.031,0.1918,33.9
+RU-010pmpe69,10x,Services,0.028,0.257,12.7
+RU-010pmpe69,00x,Generic programmes,0.006,0.2572,25.6
+RU-013pk4y14,09x,Health and welfare,0.8158,0.1235,45.5
+RU-013pk4y14,05x,"Natural sciences, mathematics and statistics",0.047,0.2064,38.2
+RU-013pk4y14,03x,"Social sciences, journalism and information",0.033,0.243,25.9
+RU-013pk4y14,04x,"Business, administration and law",0.032,0.257,12.7
+RU-013pk4y14,02x,Arts and humanities,0.021,0.2637,24.1
+RU-013pk4y14,07x,"Engineering, manufacturing and construction",0.019,0.2208,17.7
+RU-013pk4y14,01x,Education,0.013,0.1825,34.9
+RU-013pk4y14,10x,Services,0.008,0.257,12.7
+RU-013pk4y14,06x,ICT,0.007,0.2871,6.4
+RU-013pk4y14,00x,Generic programmes,0.002,0.2572,25.6
+RU-013pk4y14,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+DE-015qjqf64,09x,Health and welfare,0.6456,0.1235,45.5
+DE-015qjqf64,08x,"Agriculture, forestry, fisheries and veterinary",0.1291,0.1918,33.9
+DE-015qjqf64,05x,"Natural sciences, mathematics and statistics",0.0791,0.2064,38.2
+DE-015qjqf64,04x,"Business, administration and law",0.045,0.257,12.7
+DE-015qjqf64,03x,"Social sciences, journalism and information",0.026,0.243,25.9
+DE-015qjqf64,07x,"Engineering, manufacturing and construction",0.024,0.2208,17.7
+DE-015qjqf64,02x,Arts and humanities,0.018,0.2637,24.1
+DE-015qjqf64,01x,Education,0.016,0.1825,34.9
+DE-015qjqf64,10x,Services,0.01,0.257,12.7
+DE-015qjqf64,06x,ICT,0.005,0.2871,6.4
+DE-015qjqf64,00x,Generic programmes,0.002,0.2572,25.6
+RU-017kqpz20,07x,"Engineering, manufacturing and construction",0.2212,0.2208,17.7
+RU-017kqpz20,05x,"Natural sciences, mathematics and statistics",0.1612,0.2064,38.2
+RU-017kqpz20,04x,"Business, administration and law",0.1161,0.257,12.7
+RU-017kqpz20,03x,"Social sciences, journalism and information",0.0911,0.243,25.9
+RU-017kqpz20,02x,Arts and humanities,0.0901,0.2637,24.1
+RU-017kqpz20,08x,"Agriculture, forestry, fisheries and veterinary",0.0901,0.1918,33.9
+RU-017kqpz20,01x,Education,0.0891,0.1825,34.9
+RU-017kqpz20,09x,Health and welfare,0.0521,0.1235,45.5
+RU-017kqpz20,10x,Services,0.0521,0.257,12.7
+RU-017kqpz20,06x,ICT,0.028,0.2871,6.4
+RU-017kqpz20,00x,Generic programmes,0.009,0.2572,25.6
+RU-018159086,09x,Health and welfare,0.8158,0.1235,45.5
+RU-018159086,05x,"Natural sciences, mathematics and statistics",0.047,0.2064,38.2
+RU-018159086,03x,"Social sciences, journalism and information",0.031,0.243,25.9
+RU-018159086,04x,"Business, administration and law",0.031,0.257,12.7
+RU-018159086,02x,Arts and humanities,0.021,0.2637,24.1
+RU-018159086,07x,"Engineering, manufacturing and construction",0.02,0.2208,17.7
+RU-018159086,01x,Education,0.013,0.1825,34.9
+RU-018159086,06x,ICT,0.008,0.2871,6.4
+RU-018159086,10x,Services,0.008,0.257,12.7
+RU-018159086,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+RU-018159086,00x,Generic programmes,0.002,0.2572,25.6
+NL-018dfmf50,04x,"Business, administration and law",0.319,0.257,12.7
+NL-018dfmf50,03x,"Social sciences, journalism and information",0.245,0.243,25.9
+NL-018dfmf50,02x,Arts and humanities,0.106,0.2637,24.1
+NL-018dfmf50,01x,Education,0.097,0.1825,34.9
+NL-018dfmf50,09x,Health and welfare,0.071,0.1235,45.5
+NL-018dfmf50,06x,ICT,0.054,0.2871,6.4
+NL-018dfmf50,05x,"Natural sciences, mathematics and statistics",0.037,0.2064,38.2
+NL-018dfmf50,07x,"Engineering, manufacturing and construction",0.03,0.2208,17.7
+NL-018dfmf50,10x,Services,0.026,0.257,12.7
+NL-018dfmf50,08x,"Agriculture, forestry, fisheries and veterinary",0.01,0.1918,33.9
+NL-018dfmf50,00x,Generic programmes,0.005,0.2572,25.6
+RU-019vsm959,07x,"Engineering, manufacturing and construction",0.663,0.2208,17.7
+RU-019vsm959,05x,"Natural sciences, mathematics and statistics",0.094,0.2064,38.2
+RU-019vsm959,06x,ICT,0.084,0.2871,6.4
+RU-019vsm959,04x,"Business, administration and law",0.053,0.257,12.7
+RU-019vsm959,02x,Arts and humanities,0.04,0.2637,24.1
+RU-019vsm959,10x,Services,0.024,0.257,12.7
+RU-019vsm959,03x,"Social sciences, journalism and information",0.016,0.243,25.9
+RU-019vsm959,01x,Education,0.01,0.1825,34.9
+RU-019vsm959,09x,Health and welfare,0.01,0.1235,45.5
+RU-019vsm959,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-019vsm959,00x,Generic programmes,0.002,0.2572,25.6
+UA-019z71x08,04x,"Business, administration and law",0.5271,0.257,12.7
+UA-019z71x08,03x,"Social sciences, journalism and information",0.2385,0.243,25.9
+UA-019z71x08,06x,ICT,0.0721,0.2871,6.4
+UA-019z71x08,01x,Education,0.0531,0.1825,34.9
+UA-019z71x08,02x,Arts and humanities,0.0531,0.2637,24.1
+UA-019z71x08,07x,"Engineering, manufacturing and construction",0.023,0.2208,17.7
+UA-019z71x08,10x,Services,0.011,0.257,12.7
+UA-019z71x08,05x,"Natural sciences, mathematics and statistics",0.009,0.2064,38.2
+UA-019z71x08,09x,Health and welfare,0.007,0.1235,45.5
+UA-019z71x08,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+UA-019z71x08,00x,Generic programmes,0.002,0.2572,25.6
+RU-01ae6h598,07x,"Engineering, manufacturing and construction",0.553,0.2208,17.7
+RU-01ae6h598,04x,"Business, administration and law",0.098,0.257,12.7
+RU-01ae6h598,06x,ICT,0.095,0.2871,6.4
+RU-01ae6h598,05x,"Natural sciences, mathematics and statistics",0.072,0.2064,38.2
+RU-01ae6h598,02x,Arts and humanities,0.048,0.2637,24.1
+RU-01ae6h598,03x,"Social sciences, journalism and information",0.046,0.243,25.9
+RU-01ae6h598,10x,Services,0.032,0.257,12.7
+RU-01ae6h598,01x,Education,0.028,0.1825,34.9
+RU-01ae6h598,08x,"Agriculture, forestry, fisheries and veterinary",0.014,0.1918,33.9
+RU-01ae6h598,09x,Health and welfare,0.011,0.1235,45.5
+RU-01ae6h598,00x,Generic programmes,0.003,0.2572,25.6
+RU-01bb1zm18,07x,"Engineering, manufacturing and construction",0.3694,0.2208,17.7
+RU-01bb1zm18,05x,"Natural sciences, mathematics and statistics",0.1401,0.2064,38.2
+RU-01bb1zm18,04x,"Business, administration and law",0.1231,0.257,12.7
+RU-01bb1zm18,02x,Arts and humanities,0.0831,0.2637,24.1
+RU-01bb1zm18,09x,Health and welfare,0.0651,0.1235,45.5
+RU-01bb1zm18,06x,ICT,0.0621,0.2871,6.4
+RU-01bb1zm18,03x,"Social sciences, journalism and information",0.0601,0.243,25.9
+RU-01bb1zm18,01x,Education,0.042,0.1825,34.9
+RU-01bb1zm18,10x,Services,0.026,0.257,12.7
+RU-01bb1zm18,08x,"Agriculture, forestry, fisheries and veterinary",0.023,0.1918,33.9
+RU-01bb1zm18,00x,Generic programmes,0.006,0.2572,25.6
+FR-01c7wz417,09x,Health and welfare,0.213,0.1235,45.5
+FR-01c7wz417,05x,"Natural sciences, mathematics and statistics",0.153,0.2064,38.2
+FR-01c7wz417,04x,"Business, administration and law",0.133,0.257,12.7
+FR-01c7wz417,03x,"Social sciences, journalism and information",0.131,0.243,25.9
+FR-01c7wz417,02x,Arts and humanities,0.094,0.2637,24.1
+FR-01c7wz417,01x,Education,0.089,0.1825,34.9
+FR-01c7wz417,08x,"Agriculture, forestry, fisheries and veterinary",0.067,0.1918,33.9
+FR-01c7wz417,10x,Services,0.051,0.257,12.7
+FR-01c7wz417,07x,"Engineering, manufacturing and construction",0.033,0.2208,17.7
+FR-01c7wz417,06x,ICT,0.026,0.2871,6.4
+FR-01c7wz417,00x,Generic programmes,0.01,0.2572,25.6
+FR-01cbtr271,07x,"Engineering, manufacturing and construction",0.4815,0.2208,17.7
+FR-01cbtr271,05x,"Natural sciences, mathematics and statistics",0.1562,0.2064,38.2
+FR-01cbtr271,04x,"Business, administration and law",0.0871,0.257,12.7
+FR-01cbtr271,02x,Arts and humanities,0.0751,0.2637,24.1
+FR-01cbtr271,06x,ICT,0.0521,0.2871,6.4
+FR-01cbtr271,09x,Health and welfare,0.0521,0.1235,45.5
+FR-01cbtr271,03x,"Social sciences, journalism and information",0.036,0.243,25.9
+FR-01cbtr271,01x,Education,0.025,0.1825,34.9
+FR-01cbtr271,10x,Services,0.018,0.257,12.7
+FR-01cbtr271,08x,"Agriculture, forestry, fisheries and veterinary",0.012,0.1918,33.9
+FR-01cbtr271,00x,Generic programmes,0.005,0.2572,25.6
+IS-01db6h964,04x,"Business, administration and law",0.197,0.257,12.7
+IS-01db6h964,03x,"Social sciences, journalism and information",0.169,0.243,25.9
+IS-01db6h964,09x,Health and welfare,0.12,0.1235,45.5
+IS-01db6h964,07x,"Engineering, manufacturing and construction",0.114,0.2208,17.7
+IS-01db6h964,05x,"Natural sciences, mathematics and statistics",0.111,0.2064,38.2
+IS-01db6h964,02x,Arts and humanities,0.094,0.2637,24.1
+IS-01db6h964,01x,Education,0.085,0.1825,34.9
+IS-01db6h964,08x,"Agriculture, forestry, fisheries and veterinary",0.039,0.1918,33.9
+IS-01db6h964,10x,Services,0.036,0.257,12.7
+IS-01db6h964,06x,ICT,0.028,0.2871,6.4
+IS-01db6h964,00x,Generic programmes,0.007,0.2572,25.6
+FR-01dkyve95,05x,"Natural sciences, mathematics and statistics",0.153,0.2064,38.2
+FR-01dkyve95,04x,"Business, administration and law",0.145,0.257,12.7
+FR-01dkyve95,03x,"Social sciences, journalism and information",0.12,0.243,25.9
+FR-01dkyve95,01x,Education,0.114,0.1825,34.9
+FR-01dkyve95,08x,"Agriculture, forestry, fisheries and veterinary",0.113,0.1918,33.9
+FR-01dkyve95,02x,Arts and humanities,0.099,0.2637,24.1
+FR-01dkyve95,09x,Health and welfare,0.078,0.1235,45.5
+FR-01dkyve95,07x,"Engineering, manufacturing and construction",0.072,0.2208,17.7
+FR-01dkyve95,10x,Services,0.066,0.257,12.7
+FR-01dkyve95,06x,ICT,0.029,0.2871,6.4
+FR-01dkyve95,00x,Generic programmes,0.011,0.2572,25.6
+RU-01e5ckr65,07x,"Engineering, manufacturing and construction",0.2913,0.2208,17.7
+RU-01e5ckr65,04x,"Business, administration and law",0.1642,0.257,12.7
+RU-01e5ckr65,03x,"Social sciences, journalism and information",0.1251,0.243,25.9
+RU-01e5ckr65,05x,"Natural sciences, mathematics and statistics",0.1231,0.2064,38.2
+RU-01e5ckr65,02x,Arts and humanities,0.0871,0.2637,24.1
+RU-01e5ckr65,01x,Education,0.0681,0.1825,34.9
+RU-01e5ckr65,09x,Health and welfare,0.04,0.1235,45.5
+RU-01e5ckr65,08x,"Agriculture, forestry, fisheries and veterinary",0.035,0.1918,33.9
+RU-01e5ckr65,06x,ICT,0.032,0.2871,6.4
+RU-01e5ckr65,10x,Services,0.028,0.257,12.7
+RU-01e5ckr65,00x,Generic programmes,0.006,0.2572,25.6
+UA-01f74x078,07x,"Engineering, manufacturing and construction",0.5045,0.2208,17.7
+UA-01f74x078,04x,"Business, administration and law",0.1361,0.257,12.7
+UA-01f74x078,06x,ICT,0.1271,0.2871,6.4
+UA-01f74x078,02x,Arts and humanities,0.0551,0.2637,24.1
+UA-01f74x078,05x,"Natural sciences, mathematics and statistics",0.048,0.2064,38.2
+UA-01f74x078,03x,"Social sciences, journalism and information",0.047,0.243,25.9
+UA-01f74x078,10x,Services,0.034,0.257,12.7
+UA-01f74x078,01x,Education,0.029,0.1825,34.9
+UA-01f74x078,08x,"Agriculture, forestry, fisheries and veterinary",0.008,0.1918,33.9
+UA-01f74x078,09x,Health and welfare,0.008,0.1235,45.5
+UA-01f74x078,00x,Generic programmes,0.003,0.2572,25.6
+RU-01hnrbb29,04x,"Business, administration and law",0.512,0.257,12.7
+RU-01hnrbb29,03x,"Social sciences, journalism and information",0.222,0.243,25.9
+RU-01hnrbb29,06x,ICT,0.076,0.2871,6.4
+RU-01hnrbb29,02x,Arts and humanities,0.053,0.2637,24.1
+RU-01hnrbb29,01x,Education,0.05,0.1825,34.9
+RU-01hnrbb29,07x,"Engineering, manufacturing and construction",0.038,0.2208,17.7
+RU-01hnrbb29,05x,"Natural sciences, mathematics and statistics",0.017,0.2064,38.2
+RU-01hnrbb29,10x,Services,0.013,0.257,12.7
+RU-01hnrbb29,09x,Health and welfare,0.01,0.1235,45.5
+RU-01hnrbb29,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+RU-01hnrbb29,00x,Generic programmes,0.002,0.2572,25.6
+LI-01qjrx392,04x,"Business, administration and law",0.3184,0.257,12.7
+LI-01qjrx392,06x,ICT,0.1487,0.2871,6.4
+LI-01qjrx392,03x,"Social sciences, journalism and information",0.1417,0.243,25.9
+LI-01qjrx392,07x,"Engineering, manufacturing and construction",0.1357,0.2208,17.7
+LI-01qjrx392,02x,Arts and humanities,0.1108,0.2637,24.1
+LI-01qjrx392,01x,Education,0.0689,0.1825,34.9
+LI-01qjrx392,10x,Services,0.0289,0.257,12.7
+LI-01qjrx392,05x,"Natural sciences, mathematics and statistics",0.024,0.2064,38.2
+LI-01qjrx392,09x,Health and welfare,0.016,0.1235,45.5
+LI-01qjrx392,00x,Generic programmes,0.005,0.2572,25.6
+LI-01qjrx392,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+UA-01s7y5e82,07x,"Engineering, manufacturing and construction",0.377,0.2208,17.7
+UA-01s7y5e82,04x,"Business, administration and law",0.155,0.257,12.7
+UA-01s7y5e82,05x,"Natural sciences, mathematics and statistics",0.12,0.2064,38.2
+UA-01s7y5e82,02x,Arts and humanities,0.085,0.2637,24.1
+UA-01s7y5e82,03x,"Social sciences, journalism and information",0.085,0.243,25.9
+UA-01s7y5e82,06x,ICT,0.061,0.2871,6.4
+UA-01s7y5e82,01x,Education,0.044,0.1825,34.9
+UA-01s7y5e82,09x,Health and welfare,0.034,0.1235,45.5
+UA-01s7y5e82,10x,Services,0.021,0.257,12.7
+UA-01s7y5e82,08x,"Agriculture, forestry, fisheries and veterinary",0.013,0.1918,33.9
+UA-01s7y5e82,00x,Generic programmes,0.005,0.2572,25.6
+UA-01t5m8p03,04x,"Business, administration and law",0.3516,0.257,12.7
+UA-01t5m8p03,03x,"Social sciences, journalism and information",0.2488,0.243,25.9
+UA-01t5m8p03,02x,Arts and humanities,0.1089,0.2637,24.1
+UA-01t5m8p03,01x,Education,0.0979,0.1825,34.9
+UA-01t5m8p03,06x,ICT,0.0709,0.2871,6.4
+UA-01t5m8p03,07x,"Engineering, manufacturing and construction",0.0539,0.2208,17.7
+UA-01t5m8p03,10x,Services,0.024,0.257,12.7
+UA-01t5m8p03,09x,Health and welfare,0.019,0.1235,45.5
+UA-01t5m8p03,05x,"Natural sciences, mathematics and statistics",0.016,0.2064,38.2
+UA-01t5m8p03,00x,Generic programmes,0.005,0.2572,25.6
+UA-01t5m8p03,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-01t6bjk79,09x,Health and welfare,0.8236,0.1235,45.5
+RU-01t6bjk79,05x,"Natural sciences, mathematics and statistics",0.0461,0.2064,38.2
+RU-01t6bjk79,03x,"Social sciences, journalism and information",0.0351,0.243,25.9
+RU-01t6bjk79,04x,"Business, administration and law",0.0341,0.257,12.7
+RU-01t6bjk79,02x,Arts and humanities,0.022,0.2637,24.1
+RU-01t6bjk79,01x,Education,0.014,0.1825,34.9
+RU-01t6bjk79,06x,ICT,0.008,0.2871,6.4
+RU-01t6bjk79,10x,Services,0.008,0.257,12.7
+RU-01t6bjk79,07x,"Engineering, manufacturing and construction",0.005,0.2208,17.7
+RU-01t6bjk79,00x,Generic programmes,0.002,0.2572,25.6
+RU-01t6bjk79,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+RU-01tv9ph92,07x,"Engineering, manufacturing and construction",0.3433,0.2208,17.7
+RU-01tv9ph92,04x,"Business, administration and law",0.1487,0.257,12.7
+RU-01tv9ph92,05x,"Natural sciences, mathematics and statistics",0.1257,0.2064,38.2
+RU-01tv9ph92,02x,Arts and humanities,0.0868,0.2637,24.1
+RU-01tv9ph92,03x,"Social sciences, journalism and information",0.0739,0.243,25.9
+RU-01tv9ph92,06x,ICT,0.0689,0.2871,6.4
+RU-01tv9ph92,01x,Education,0.0489,0.1825,34.9
+RU-01tv9ph92,09x,Health and welfare,0.0439,0.1235,45.5
+RU-01tv9ph92,10x,Services,0.0279,0.257,12.7
+RU-01tv9ph92,08x,"Agriculture, forestry, fisheries and veterinary",0.0259,0.1918,33.9
+RU-01tv9ph92,00x,Generic programmes,0.006,0.2572,25.6
+UA-01w60n236,07x,"Engineering, manufacturing and construction",0.2295,0.2208,17.7
+UA-01w60n236,04x,"Business, administration and law",0.2156,0.257,12.7
+UA-01w60n236,03x,"Social sciences, journalism and information",0.1627,0.243,25.9
+UA-01w60n236,02x,Arts and humanities,0.0908,0.2637,24.1
+UA-01w60n236,05x,"Natural sciences, mathematics and statistics",0.0908,0.2064,38.2
+UA-01w60n236,01x,Education,0.0669,0.1825,34.9
+UA-01w60n236,09x,Health and welfare,0.0659,0.1235,45.5
+UA-01w60n236,06x,ICT,0.0429,0.2871,6.4
+UA-01w60n236,10x,Services,0.021,0.257,12.7
+UA-01w60n236,08x,"Agriculture, forestry, fisheries and veterinary",0.009,0.1918,33.9
+UA-01w60n236,00x,Generic programmes,0.005,0.2572,25.6
+AT-01w6qp003,09x,Health and welfare,0.639,0.1235,45.5
+AT-01w6qp003,08x,"Agriculture, forestry, fisheries and veterinary",0.131,0.1918,33.9
+AT-01w6qp003,05x,"Natural sciences, mathematics and statistics",0.078,0.2064,38.2
+AT-01w6qp003,04x,"Business, administration and law",0.047,0.257,12.7
+AT-01w6qp003,03x,"Social sciences, journalism and information",0.028,0.243,25.9
+AT-01w6qp003,07x,"Engineering, manufacturing and construction",0.024,0.2208,17.7
+AT-01w6qp003,02x,Arts and humanities,0.019,0.2637,24.1
+AT-01w6qp003,01x,Education,0.017,0.1825,34.9
+AT-01w6qp003,10x,Services,0.01,0.257,12.7
+AT-01w6qp003,06x,ICT,0.005,0.2871,6.4
+AT-01w6qp003,00x,Generic programmes,0.002,0.2572,25.6
+UA-01x3jjv63,07x,"Engineering, manufacturing and construction",0.2857,0.2208,17.7
+UA-01x3jjv63,04x,"Business, administration and law",0.1469,0.257,12.7
+UA-01x3jjv63,05x,"Natural sciences, mathematics and statistics",0.1299,0.2064,38.2
+UA-01x3jjv63,03x,"Social sciences, journalism and information",0.1129,0.243,25.9
+UA-01x3jjv63,09x,Health and welfare,0.1069,0.1235,45.5
+UA-01x3jjv63,02x,Arts and humanities,0.0839,0.2637,24.1
+UA-01x3jjv63,01x,Education,0.0519,0.1825,34.9
+UA-01x3jjv63,06x,ICT,0.037,0.2871,6.4
+UA-01x3jjv63,10x,Services,0.023,0.257,12.7
+UA-01x3jjv63,08x,"Agriculture, forestry, fisheries and veterinary",0.016,0.1918,33.9
+UA-01x3jjv63,00x,Generic programmes,0.006,0.2572,25.6
+RU-01yecy831,09x,Health and welfare,0.8098,0.1235,45.5
+RU-01yecy831,05x,"Natural sciences, mathematics and statistics",0.047,0.2064,38.2
+RU-01yecy831,03x,"Social sciences, journalism and information",0.031,0.243,25.9
+RU-01yecy831,04x,"Business, administration and law",0.031,0.257,12.7
+RU-01yecy831,07x,"Engineering, manufacturing and construction",0.025,0.2208,17.7
+RU-01yecy831,02x,Arts and humanities,0.021,0.2637,24.1
+RU-01yecy831,01x,Education,0.013,0.1825,34.9
+RU-01yecy831,06x,ICT,0.008,0.2871,6.4
+RU-01yecy831,10x,Services,0.008,0.257,12.7
+RU-01yecy831,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-01yecy831,00x,Generic programmes,0.002,0.2572,25.6
+GB-01yp9g959,04x,"Business, administration and law",0.2072,0.257,12.7
+GB-01yp9g959,09x,Health and welfare,0.1732,0.1235,45.5
+GB-01yp9g959,03x,"Social sciences, journalism and information",0.1652,0.243,25.9
+GB-01yp9g959,05x,"Natural sciences, mathematics and statistics",0.0991,0.2064,38.2
+GB-01yp9g959,02x,Arts and humanities,0.0951,0.2637,24.1
+GB-01yp9g959,07x,"Engineering, manufacturing and construction",0.0951,0.2208,17.7
+GB-01yp9g959,01x,Education,0.0701,0.1825,34.9
+GB-01yp9g959,06x,ICT,0.048,0.2871,6.4
+GB-01yp9g959,10x,Services,0.029,0.257,12.7
+GB-01yp9g959,08x,"Agriculture, forestry, fisheries and veterinary",0.012,0.1918,33.9
+GB-01yp9g959,00x,Generic programmes,0.006,0.2572,25.6
+RU-01yqewm58,07x,"Engineering, manufacturing and construction",0.4376,0.2208,17.7
+RU-01yqewm58,05x,"Natural sciences, mathematics and statistics",0.1499,0.2064,38.2
+RU-01yqewm58,04x,"Business, administration and law",0.1049,0.257,12.7
+RU-01yqewm58,02x,Arts and humanities,0.0769,0.2637,24.1
+RU-01yqewm58,03x,"Social sciences, journalism and information",0.0709,0.243,25.9
+RU-01yqewm58,09x,Health and welfare,0.048,0.1235,45.5
+RU-01yqewm58,01x,Education,0.038,0.1825,34.9
+RU-01yqewm58,06x,ICT,0.032,0.2871,6.4
+RU-01yqewm58,10x,Services,0.019,0.257,12.7
+RU-01yqewm58,08x,"Agriculture, forestry, fisheries and veterinary",0.018,0.1918,33.9
+RU-01yqewm58,00x,Generic programmes,0.005,0.2572,25.6
+RU-01zzkcm34,07x,"Engineering, manufacturing and construction",0.5604,0.2208,17.7
+RU-01zzkcm34,04x,"Business, administration and law",0.1009,0.257,12.7
+RU-01zzkcm34,06x,ICT,0.0989,0.2871,6.4
+RU-01zzkcm34,05x,"Natural sciences, mathematics and statistics",0.0699,0.2064,38.2
+RU-01zzkcm34,02x,Arts and humanities,0.048,0.2637,24.1
+RU-01zzkcm34,03x,"Social sciences, journalism and information",0.043,0.243,25.9
+RU-01zzkcm34,10x,Services,0.031,0.257,12.7
+RU-01zzkcm34,01x,Education,0.026,0.1825,34.9
+RU-01zzkcm34,08x,"Agriculture, forestry, fisheries and veterinary",0.011,0.1918,33.9
+RU-01zzkcm34,09x,Health and welfare,0.008,0.1235,45.5
+RU-01zzkcm34,00x,Generic programmes,0.003,0.2572,25.6
+BY-021036w13,07x,"Engineering, manufacturing and construction",0.386,0.2208,17.7
+BY-021036w13,04x,"Business, administration and law",0.14,0.257,12.7
+BY-021036w13,05x,"Natural sciences, mathematics and statistics",0.128,0.2064,38.2
+BY-021036w13,02x,Arts and humanities,0.084,0.2637,24.1
+BY-021036w13,06x,ICT,0.069,0.2871,6.4
+BY-021036w13,03x,"Social sciences, journalism and information",0.065,0.243,25.9
+BY-021036w13,09x,Health and welfare,0.046,0.1235,45.5
+BY-021036w13,01x,Education,0.04,0.1825,34.9
+BY-021036w13,10x,Services,0.022,0.257,12.7
+BY-021036w13,08x,"Agriculture, forestry, fisheries and veterinary",0.015,0.1918,33.9
+BY-021036w13,00x,Generic programmes,0.005,0.2572,25.6
+RU-023bq8521,07x,"Engineering, manufacturing and construction",0.362,0.2208,17.7
+RU-023bq8521,04x,"Business, administration and law",0.173,0.257,12.7
+RU-023bq8521,06x,ICT,0.116,0.2871,6.4
+RU-023bq8521,05x,"Natural sciences, mathematics and statistics",0.104,0.2064,38.2
+RU-023bq8521,02x,Arts and humanities,0.091,0.2637,24.1
+RU-023bq8521,03x,"Social sciences, journalism and information",0.046,0.243,25.9
+RU-023bq8521,01x,Education,0.036,0.1825,34.9
+RU-023bq8521,09x,Health and welfare,0.033,0.1235,45.5
+RU-023bq8521,10x,Services,0.025,0.257,12.7
+RU-023bq8521,08x,"Agriculture, forestry, fisheries and veterinary",0.009,0.1918,33.9
+RU-023bq8521,00x,Generic programmes,0.005,0.2572,25.6
+AL-023p15505,04x,"Business, administration and law",0.3197,0.257,12.7
+AL-023p15505,03x,"Social sciences, journalism and information",0.2488,0.243,25.9
+AL-023p15505,02x,Arts and humanities,0.1049,0.2637,24.1
+AL-023p15505,01x,Education,0.0989,0.1825,34.9
+AL-023p15505,07x,"Engineering, manufacturing and construction",0.0529,0.2208,17.7
+AL-023p15505,09x,Health and welfare,0.049,0.1235,45.5
+AL-023p15505,06x,ICT,0.048,0.2871,6.4
+AL-023p15505,05x,"Natural sciences, mathematics and statistics",0.037,0.2064,38.2
+AL-023p15505,10x,Services,0.025,0.257,12.7
+AL-023p15505,08x,"Agriculture, forestry, fisheries and veterinary",0.011,0.1918,33.9
+AL-023p15505,00x,Generic programmes,0.005,0.2572,25.6
+RU-023znxa73,07x,"Engineering, manufacturing and construction",0.3616,0.2208,17.7
+RU-023znxa73,04x,"Business, administration and law",0.1369,0.257,12.7
+RU-023znxa73,05x,"Natural sciences, mathematics and statistics",0.1329,0.2064,38.2
+RU-023znxa73,02x,Arts and humanities,0.0849,0.2637,24.1
+RU-023znxa73,03x,"Social sciences, journalism and information",0.0709,0.243,25.9
+RU-023znxa73,06x,ICT,0.0609,0.2871,6.4
+RU-023znxa73,01x,Education,0.047,0.1825,34.9
+RU-023znxa73,09x,Health and welfare,0.046,0.1235,45.5
+RU-023znxa73,10x,Services,0.027,0.257,12.7
+RU-023znxa73,08x,"Agriculture, forestry, fisheries and veterinary",0.026,0.1918,33.9
+RU-023znxa73,00x,Generic programmes,0.006,0.2572,25.6
+IT-025602r80,04x,"Business, administration and law",0.237,0.257,12.7
+IT-025602r80,03x,"Social sciences, journalism and information",0.155,0.243,25.9
+IT-025602r80,07x,"Engineering, manufacturing and construction",0.107,0.2208,17.7
+IT-025602r80,09x,Health and welfare,0.105,0.1235,45.5
+IT-025602r80,02x,Arts and humanities,0.1,0.2637,24.1
+IT-025602r80,05x,"Natural sciences, mathematics and statistics",0.081,0.2064,38.2
+IT-025602r80,01x,Education,0.077,0.1825,34.9
+IT-025602r80,06x,ICT,0.075,0.2871,6.4
+IT-025602r80,10x,Services,0.033,0.257,12.7
+IT-025602r80,08x,"Agriculture, forestry, fisheries and veterinary",0.023,0.1918,33.9
+IT-025602r80,00x,Generic programmes,0.007,0.2572,25.6
+FR-025s1b152,04x,"Business, administration and law",0.3253,0.257,12.7
+FR-025s1b152,03x,"Social sciences, journalism and information",0.2683,0.243,25.9
+FR-025s1b152,02x,Arts and humanities,0.1041,0.2637,24.1
+FR-025s1b152,01x,Education,0.1031,0.1825,34.9
+FR-025s1b152,09x,Health and welfare,0.0601,0.1235,45.5
+FR-025s1b152,05x,"Natural sciences, mathematics and statistics",0.035,0.2064,38.2
+FR-025s1b152,06x,ICT,0.035,0.2871,6.4
+FR-025s1b152,07x,"Engineering, manufacturing and construction",0.031,0.2208,17.7
+FR-025s1b152,10x,Services,0.024,0.257,12.7
+FR-025s1b152,08x,"Agriculture, forestry, fisheries and veterinary",0.009,0.1918,33.9
+FR-025s1b152,00x,Generic programmes,0.005,0.2572,25.6
+RU-0262qgk29,07x,"Engineering, manufacturing and construction",0.3114,0.2208,17.7
+RU-0262qgk29,05x,"Natural sciences, mathematics and statistics",0.1437,0.2064,38.2
+RU-0262qgk29,04x,"Business, administration and law",0.1267,0.257,12.7
+RU-0262qgk29,03x,"Social sciences, journalism and information",0.0868,0.243,25.9
+RU-0262qgk29,02x,Arts and humanities,0.0848,0.2637,24.1
+RU-0262qgk29,09x,Health and welfare,0.0729,0.1235,45.5
+RU-0262qgk29,01x,Education,0.0569,0.1825,34.9
+RU-0262qgk29,06x,ICT,0.0409,0.2871,6.4
+RU-0262qgk29,08x,"Agriculture, forestry, fisheries and veterinary",0.0379,0.1918,33.9
+RU-0262qgk29,10x,Services,0.0309,0.257,12.7
+RU-0262qgk29,00x,Generic programmes,0.007,0.2572,25.6
+RU-029njb796,07x,"Engineering, manufacturing and construction",0.3233,0.2208,17.7
+RU-029njb796,04x,"Business, administration and law",0.1562,0.257,12.7
+RU-029njb796,05x,"Natural sciences, mathematics and statistics",0.1261,0.2064,38.2
+RU-029njb796,03x,"Social sciences, journalism and information",0.1141,0.243,25.9
+RU-029njb796,02x,Arts and humanities,0.0861,0.2637,24.1
+RU-029njb796,01x,Education,0.0621,0.1825,34.9
+RU-029njb796,09x,Health and welfare,0.035,0.1235,45.5
+RU-029njb796,06x,ICT,0.034,0.2871,6.4
+RU-029njb796,08x,"Agriculture, forestry, fisheries and veterinary",0.031,0.1918,33.9
+RU-029njb796,10x,Services,0.026,0.257,12.7
+RU-029njb796,00x,Generic programmes,0.006,0.2572,25.6
+UA-02aaqv166,07x,"Engineering, manufacturing and construction",0.3397,0.2208,17.7
+UA-02aaqv166,04x,"Business, administration and law",0.1658,0.257,12.7
+UA-02aaqv166,05x,"Natural sciences, mathematics and statistics",0.1149,0.2064,38.2
+UA-02aaqv166,03x,"Social sciences, journalism and information",0.0999,0.243,25.9
+UA-02aaqv166,02x,Arts and humanities,0.0859,0.2637,24.1
+UA-02aaqv166,06x,ICT,0.0579,0.2871,6.4
+UA-02aaqv166,01x,Education,0.049,0.1825,34.9
+UA-02aaqv166,09x,Health and welfare,0.048,0.1235,45.5
+UA-02aaqv166,10x,Services,0.021,0.257,12.7
+UA-02aaqv166,08x,"Agriculture, forestry, fisheries and veterinary",0.013,0.1918,33.9
+UA-02aaqv166,00x,Generic programmes,0.005,0.2572,25.6
+RU-02b4gv182,08x,"Agriculture, forestry, fisheries and veterinary",0.3373,0.1918,33.9
+RU-02b4gv182,05x,"Natural sciences, mathematics and statistics",0.1562,0.2064,38.2
+RU-02b4gv182,04x,"Business, administration and law",0.1522,0.257,12.7
+RU-02b4gv182,07x,"Engineering, manufacturing and construction",0.1031,0.2208,17.7
+RU-02b4gv182,03x,"Social sciences, journalism and information",0.0881,0.243,25.9
+RU-02b4gv182,01x,Education,0.0541,0.1825,34.9
+RU-02b4gv182,02x,Arts and humanities,0.049,0.2637,24.1
+RU-02b4gv182,09x,Health and welfare,0.023,0.1235,45.5
+RU-02b4gv182,10x,Services,0.023,0.257,12.7
+RU-02b4gv182,06x,ICT,0.01,0.2871,6.4
+RU-02b4gv182,00x,Generic programmes,0.004,0.2572,25.6
+MD-02b82hk77,07x,"Engineering, manufacturing and construction",0.494,0.2208,17.7
+MD-02b82hk77,04x,"Business, administration and law",0.104,0.257,12.7
+MD-02b82hk77,06x,ICT,0.092,0.2871,6.4
+MD-02b82hk77,05x,"Natural sciences, mathematics and statistics",0.073,0.2064,38.2
+MD-02b82hk77,03x,"Social sciences, journalism and information",0.057,0.243,25.9
+MD-02b82hk77,02x,Arts and humanities,0.051,0.2637,24.1
+MD-02b82hk77,01x,Education,0.039,0.1825,34.9
+MD-02b82hk77,10x,Services,0.038,0.257,12.7
+MD-02b82hk77,08x,"Agriculture, forestry, fisheries and veterinary",0.026,0.1918,33.9
+MD-02b82hk77,09x,Health and welfare,0.022,0.1235,45.5
+MD-02b82hk77,00x,Generic programmes,0.004,0.2572,25.6
+SM-02c8cxz64,07x,"Engineering, manufacturing and construction",0.3604,0.2208,17.7
+SM-02c8cxz64,04x,"Business, administration and law",0.1742,0.257,12.7
+SM-02c8cxz64,03x,"Social sciences, journalism and information",0.1251,0.243,25.9
+SM-02c8cxz64,05x,"Natural sciences, mathematics and statistics",0.1101,0.2064,38.2
+SM-02c8cxz64,02x,Arts and humanities,0.0831,0.2637,24.1
+SM-02c8cxz64,01x,Education,0.049,0.1825,34.9
+SM-02c8cxz64,09x,Health and welfare,0.039,0.1235,45.5
+SM-02c8cxz64,06x,ICT,0.038,0.2871,6.4
+SM-02c8cxz64,10x,Services,0.014,0.257,12.7
+SM-02c8cxz64,00x,Generic programmes,0.004,0.2572,25.6
+SM-02c8cxz64,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+UA-02cyra061,09x,Health and welfare,0.2973,0.1235,45.5
+UA-02cyra061,04x,"Business, administration and law",0.1592,0.257,12.7
+UA-02cyra061,03x,"Social sciences, journalism and information",0.1512,0.243,25.9
+UA-02cyra061,05x,"Natural sciences, mathematics and statistics",0.1281,0.2064,38.2
+UA-02cyra061,02x,Arts and humanities,0.0911,0.2637,24.1
+UA-02cyra061,01x,Education,0.0601,0.1825,34.9
+UA-02cyra061,06x,ICT,0.036,0.2871,6.4
+UA-02cyra061,07x,"Engineering, manufacturing and construction",0.033,0.2208,17.7
+UA-02cyra061,10x,Services,0.03,0.257,12.7
+UA-02cyra061,00x,Generic programmes,0.007,0.2572,25.6
+UA-02cyra061,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+RU-02dn9h927,07x,"Engineering, manufacturing and construction",0.209,0.2208,17.7
+RU-02dn9h927,04x,"Business, administration and law",0.189,0.257,12.7
+RU-02dn9h927,03x,"Social sciences, journalism and information",0.129,0.243,25.9
+RU-02dn9h927,05x,"Natural sciences, mathematics and statistics",0.107,0.2064,38.2
+RU-02dn9h927,09x,Health and welfare,0.097,0.1235,45.5
+RU-02dn9h927,02x,Arts and humanities,0.092,0.2637,24.1
+RU-02dn9h927,01x,Education,0.064,0.1825,34.9
+RU-02dn9h927,06x,ICT,0.057,0.2871,6.4
+RU-02dn9h927,10x,Services,0.029,0.257,12.7
+RU-02dn9h927,08x,"Agriculture, forestry, fisheries and veterinary",0.021,0.1918,33.9
+RU-02dn9h927,00x,Generic programmes,0.006,0.2572,25.6
+RU-02he2nc27,07x,"Engineering, manufacturing and construction",0.4274,0.2208,17.7
+RU-02he2nc27,05x,"Natural sciences, mathematics and statistics",0.1542,0.2064,38.2
+RU-02he2nc27,04x,"Business, administration and law",0.1001,0.257,12.7
+RU-02he2nc27,02x,Arts and humanities,0.0801,0.2637,24.1
+RU-02he2nc27,03x,"Social sciences, journalism and information",0.049,0.243,25.9
+RU-02he2nc27,06x,ICT,0.048,0.2871,6.4
+RU-02he2nc27,01x,Education,0.042,0.1825,34.9
+RU-02he2nc27,08x,"Agriculture, forestry, fisheries and veterinary",0.033,0.1918,33.9
+RU-02he2nc27,09x,Health and welfare,0.033,0.1235,45.5
+RU-02he2nc27,10x,Services,0.027,0.257,12.7
+RU-02he2nc27,00x,Generic programmes,0.006,0.2572,25.6
+BA-02hhwgd43,04x,"Business, administration and law",0.1936,0.257,12.7
+BA-02hhwgd43,07x,"Engineering, manufacturing and construction",0.1417,0.2208,17.7
+BA-02hhwgd43,09x,Health and welfare,0.1357,0.1235,45.5
+BA-02hhwgd43,03x,"Social sciences, journalism and information",0.1287,0.243,25.9
+BA-02hhwgd43,05x,"Natural sciences, mathematics and statistics",0.1058,0.2064,38.2
+BA-02hhwgd43,02x,Arts and humanities,0.0948,0.2637,24.1
+BA-02hhwgd43,06x,ICT,0.0679,0.2871,6.4
+BA-02hhwgd43,01x,Education,0.0669,0.1825,34.9
+BA-02hhwgd43,10x,Services,0.0339,0.257,12.7
+BA-02hhwgd43,08x,"Agriculture, forestry, fisheries and veterinary",0.024,0.1918,33.9
+BA-02hhwgd43,00x,Generic programmes,0.007,0.2572,25.6
+MC-02kb5sz66,04x,"Business, administration and law",0.345,0.257,12.7
+MC-02kb5sz66,03x,"Social sciences, journalism and information",0.282,0.243,25.9
+MC-02kb5sz66,02x,Arts and humanities,0.106,0.2637,24.1
+MC-02kb5sz66,01x,Education,0.105,0.1825,34.9
+MC-02kb5sz66,09x,Health and welfare,0.042,0.1235,45.5
+MC-02kb5sz66,06x,ICT,0.036,0.2871,6.4
+MC-02kb5sz66,07x,"Engineering, manufacturing and construction",0.031,0.2208,17.7
+MC-02kb5sz66,05x,"Natural sciences, mathematics and statistics",0.023,0.2064,38.2
+MC-02kb5sz66,10x,Services,0.022,0.257,12.7
+MC-02kb5sz66,00x,Generic programmes,0.004,0.2572,25.6
+MC-02kb5sz66,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-02w1g0f30,09x,Health and welfare,0.809,0.1235,45.5
+RU-02w1g0f30,05x,"Natural sciences, mathematics and statistics",0.047,0.2064,38.2
+RU-02w1g0f30,04x,"Business, administration and law",0.031,0.257,12.7
+RU-02w1g0f30,03x,"Social sciences, journalism and information",0.03,0.243,25.9
+RU-02w1g0f30,07x,"Engineering, manufacturing and construction",0.028,0.2208,17.7
+RU-02w1g0f30,02x,Arts and humanities,0.021,0.2637,24.1
+RU-02w1g0f30,01x,Education,0.012,0.1825,34.9
+RU-02w1g0f30,06x,ICT,0.009,0.2871,6.4
+RU-02w1g0f30,10x,Services,0.008,0.257,12.7
+RU-02w1g0f30,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+RU-02w1g0f30,00x,Generic programmes,0.002,0.2572,25.6
+MK-02wk2vx54,04x,"Business, administration and law",0.1942,0.257,12.7
+MK-02wk2vx54,09x,Health and welfare,0.1481,0.1235,45.5
+MK-02wk2vx54,07x,"Engineering, manufacturing and construction",0.1391,0.2208,17.7
+MK-02wk2vx54,03x,"Social sciences, journalism and information",0.1251,0.243,25.9
+MK-02wk2vx54,05x,"Natural sciences, mathematics and statistics",0.1041,0.2064,38.2
+MK-02wk2vx54,02x,Arts and humanities,0.0951,0.2637,24.1
+MK-02wk2vx54,06x,ICT,0.0731,0.2871,6.4
+MK-02wk2vx54,01x,Education,0.0631,0.1825,34.9
+MK-02wk2vx54,10x,Services,0.032,0.257,12.7
+MK-02wk2vx54,08x,"Agriculture, forestry, fisheries and veterinary",0.019,0.1918,33.9
+MK-02wk2vx54,00x,Generic programmes,0.007,0.2572,25.6
+RU-02wnaj108,07x,"Engineering, manufacturing and construction",0.5806,0.2208,17.7
+RU-02wnaj108,06x,ICT,0.0971,0.2871,6.4
+RU-02wnaj108,04x,"Business, administration and law",0.0891,0.257,12.7
+RU-02wnaj108,05x,"Natural sciences, mathematics and statistics",0.0751,0.2064,38.2
+RU-02wnaj108,02x,Arts and humanities,0.046,0.2637,24.1
+RU-02wnaj108,03x,"Social sciences, journalism and information",0.036,0.243,25.9
+RU-02wnaj108,10x,Services,0.029,0.257,12.7
+RU-02wnaj108,01x,Education,0.02,0.1825,34.9
+RU-02wnaj108,09x,Health and welfare,0.017,0.1235,45.5
+RU-02wnaj108,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+RU-02wnaj108,00x,Generic programmes,0.003,0.2572,25.6
+CY-02x8svs93,04x,"Business, administration and law",0.221,0.257,12.7
+CY-02x8svs93,07x,"Engineering, manufacturing and construction",0.133,0.2208,17.7
+CY-02x8svs93,03x,"Social sciences, journalism and information",0.131,0.243,25.9
+CY-02x8svs93,09x,Health and welfare,0.104,0.1235,45.5
+CY-02x8svs93,02x,Arts and humanities,0.099,0.2637,24.1
+CY-02x8svs93,05x,"Natural sciences, mathematics and statistics",0.089,0.2064,38.2
+CY-02x8svs93,06x,ICT,0.085,0.2871,6.4
+CY-02x8svs93,01x,Education,0.071,0.1825,34.9
+CY-02x8svs93,10x,Services,0.035,0.257,12.7
+CY-02x8svs93,08x,"Agriculture, forestry, fisheries and veterinary",0.025,0.1918,33.9
+CY-02x8svs93,00x,Generic programmes,0.007,0.2572,25.6
+RU-02x91aj62,07x,"Engineering, manufacturing and construction",0.515,0.2208,17.7
+RU-02x91aj62,04x,"Business, administration and law",0.126,0.257,12.7
+RU-02x91aj62,06x,ICT,0.107,0.2871,6.4
+RU-02x91aj62,03x,"Social sciences, journalism and information",0.059,0.243,25.9
+RU-02x91aj62,05x,"Natural sciences, mathematics and statistics",0.055,0.2064,38.2
+RU-02x91aj62,02x,Arts and humanities,0.052,0.2637,24.1
+RU-02x91aj62,10x,Services,0.031,0.257,12.7
+RU-02x91aj62,01x,Education,0.03,0.1825,34.9
+RU-02x91aj62,09x,Health and welfare,0.015,0.1235,45.5
+RU-02x91aj62,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+RU-02x91aj62,00x,Generic programmes,0.003,0.2572,25.6
+RU-02yqqv993,09x,Health and welfare,0.809,0.1235,45.5
+RU-02yqqv993,05x,"Natural sciences, mathematics and statistics",0.046,0.2064,38.2
+RU-02yqqv993,04x,"Business, administration and law",0.034,0.257,12.7
+RU-02yqqv993,03x,"Social sciences, journalism and information",0.033,0.243,25.9
+RU-02yqqv993,02x,Arts and humanities,0.022,0.2637,24.1
+RU-02yqqv993,07x,"Engineering, manufacturing and construction",0.022,0.2208,17.7
+RU-02yqqv993,01x,Education,0.013,0.1825,34.9
+RU-02yqqv993,06x,ICT,0.008,0.2871,6.4
+RU-02yqqv993,10x,Services,0.008,0.257,12.7
+RU-02yqqv993,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+RU-02yqqv993,00x,Generic programmes,0.002,0.2572,25.6
+RU-02z5czc07,09x,Health and welfare,0.8058,0.1235,45.5
+RU-02z5czc07,05x,"Natural sciences, mathematics and statistics",0.046,0.2064,38.2
+RU-02z5czc07,04x,"Business, administration and law",0.033,0.257,12.7
+RU-02z5czc07,03x,"Social sciences, journalism and information",0.031,0.243,25.9
+RU-02z5czc07,07x,"Engineering, manufacturing and construction",0.023,0.2208,17.7
+RU-02z5czc07,02x,Arts and humanities,0.022,0.2637,24.1
+RU-02z5czc07,01x,Education,0.014,0.1825,34.9
+RU-02z5czc07,06x,ICT,0.009,0.2871,6.4
+RU-02z5czc07,10x,Services,0.009,0.257,12.7
+RU-02z5czc07,08x,"Agriculture, forestry, fisheries and veterinary",0.005,0.1918,33.9
+RU-02z5czc07,00x,Generic programmes,0.002,0.2572,25.6
+RU-033zpbv42,07x,"Engineering, manufacturing and construction",0.553,0.2208,17.7
+RU-033zpbv42,06x,ICT,0.121,0.2871,6.4
+RU-033zpbv42,04x,"Business, administration and law",0.113,0.257,12.7
+RU-033zpbv42,05x,"Natural sciences, mathematics and statistics",0.06,0.2064,38.2
+RU-033zpbv42,02x,Arts and humanities,0.051,0.2637,24.1
+RU-033zpbv42,03x,"Social sciences, journalism and information",0.032,0.243,25.9
+RU-033zpbv42,10x,Services,0.031,0.257,12.7
+RU-033zpbv42,01x,Education,0.021,0.1825,34.9
+RU-033zpbv42,09x,Health and welfare,0.01,0.1235,45.5
+RU-033zpbv42,08x,"Agriculture, forestry, fisheries and veterinary",0.005,0.1918,33.9
+RU-033zpbv42,00x,Generic programmes,0.003,0.2572,25.6
+RU-035k4m812,09x,Health and welfare,0.8186,0.1235,45.5
+RU-035k4m812,05x,"Natural sciences, mathematics and statistics",0.0471,0.2064,38.2
+RU-035k4m812,03x,"Social sciences, journalism and information",0.0311,0.243,25.9
+RU-035k4m812,04x,"Business, administration and law",0.0311,0.257,12.7
+RU-035k4m812,02x,Arts and humanities,0.021,0.2637,24.1
+RU-035k4m812,07x,"Engineering, manufacturing and construction",0.019,0.2208,17.7
+RU-035k4m812,01x,Education,0.012,0.1825,34.9
+RU-035k4m812,06x,ICT,0.008,0.2871,6.4
+RU-035k4m812,10x,Services,0.008,0.257,12.7
+RU-035k4m812,00x,Generic programmes,0.002,0.2572,25.6
+RU-035k4m812,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+RU-036yvre49,09x,Health and welfare,0.1766,0.1235,45.5
+RU-036yvre49,07x,"Engineering, manufacturing and construction",0.1517,0.2208,17.7
+RU-036yvre49,04x,"Business, administration and law",0.1437,0.257,12.7
+RU-036yvre49,05x,"Natural sciences, mathematics and statistics",0.1377,0.2064,38.2
+RU-036yvre49,03x,"Social sciences, journalism and information",0.1238,0.243,25.9
+RU-036yvre49,02x,Arts and humanities,0.0888,0.2637,24.1
+RU-036yvre49,01x,Education,0.0669,0.1825,34.9
+RU-036yvre49,10x,Services,0.0349,0.257,12.7
+RU-036yvre49,06x,ICT,0.0339,0.2871,6.4
+RU-036yvre49,08x,"Agriculture, forestry, fisheries and veterinary",0.0339,0.1918,33.9
+RU-036yvre49,00x,Generic programmes,0.008,0.2572,25.6
+RU-03a9mf398,01x,Education,0.391,0.1825,34.9
+RU-03a9mf398,03x,"Social sciences, journalism and information",0.111,0.243,25.9
+RU-03a9mf398,05x,"Natural sciences, mathematics and statistics",0.105,0.2064,38.2
+RU-03a9mf398,07x,"Engineering, manufacturing and construction",0.102,0.2208,17.7
+RU-03a9mf398,02x,Arts and humanities,0.098,0.2637,24.1
+RU-03a9mf398,04x,"Business, administration and law",0.096,0.257,12.7
+RU-03a9mf398,06x,ICT,0.03,0.2871,6.4
+RU-03a9mf398,08x,"Agriculture, forestry, fisheries and veterinary",0.026,0.1918,33.9
+RU-03a9mf398,10x,Services,0.02,0.257,12.7
+RU-03a9mf398,09x,Health and welfare,0.017,0.1235,45.5
+RU-03a9mf398,00x,Generic programmes,0.004,0.2572,25.6
+UA-03aph1990,07x,"Engineering, manufacturing and construction",0.513,0.2208,17.7
+UA-03aph1990,04x,"Business, administration and law",0.126,0.257,12.7
+UA-03aph1990,06x,ICT,0.095,0.2871,6.4
+UA-03aph1990,03x,"Social sciences, journalism and information",0.071,0.243,25.9
+UA-03aph1990,05x,"Natural sciences, mathematics and statistics",0.056,0.2064,38.2
+UA-03aph1990,02x,Arts and humanities,0.051,0.2637,24.1
+UA-03aph1990,01x,Education,0.032,0.1825,34.9
+UA-03aph1990,10x,Services,0.03,0.257,12.7
+UA-03aph1990,09x,Health and welfare,0.017,0.1235,45.5
+UA-03aph1990,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+UA-03aph1990,00x,Generic programmes,0.003,0.2572,25.6
+IT-03aydme10,07x,"Engineering, manufacturing and construction",0.3063,0.2208,17.7
+IT-03aydme10,04x,"Business, administration and law",0.2072,0.257,12.7
+IT-03aydme10,03x,"Social sciences, journalism and information",0.1141,0.243,25.9
+IT-03aydme10,02x,Arts and humanities,0.0911,0.2637,24.1
+IT-03aydme10,05x,"Natural sciences, mathematics and statistics",0.0901,0.2064,38.2
+IT-03aydme10,06x,ICT,0.0771,0.2871,6.4
+IT-03aydme10,01x,Education,0.0521,0.1825,34.9
+IT-03aydme10,09x,Health and welfare,0.032,0.1235,45.5
+IT-03aydme10,10x,Services,0.02,0.257,12.7
+IT-03aydme10,00x,Generic programmes,0.005,0.2572,25.6
+IT-03aydme10,08x,"Agriculture, forestry, fisheries and veterinary",0.005,0.1918,33.9
+FR-03e8rf594,07x,"Engineering, manufacturing and construction",0.3834,0.2208,17.7
+FR-03e8rf594,05x,"Natural sciences, mathematics and statistics",0.1481,0.2064,38.2
+FR-03e8rf594,04x,"Business, administration and law",0.1131,0.257,12.7
+FR-03e8rf594,02x,Arts and humanities,0.0821,0.2637,24.1
+FR-03e8rf594,03x,"Social sciences, journalism and information",0.0601,0.243,25.9
+FR-03e8rf594,06x,ICT,0.0511,0.2871,6.4
+FR-03e8rf594,09x,Health and welfare,0.049,0.1235,45.5
+FR-03e8rf594,01x,Education,0.046,0.1825,34.9
+FR-03e8rf594,08x,"Agriculture, forestry, fisheries and veterinary",0.033,0.1918,33.9
+FR-03e8rf594,10x,Services,0.028,0.257,12.7
+FR-03e8rf594,00x,Generic programmes,0.006,0.2572,25.6
+UA-03edafd86,09x,Health and welfare,0.8126,0.1235,45.5
+UA-03edafd86,05x,"Natural sciences, mathematics and statistics",0.0421,0.2064,38.2
+UA-03edafd86,04x,"Business, administration and law",0.0401,0.257,12.7
+UA-03edafd86,03x,"Social sciences, journalism and information",0.0391,0.243,25.9
+UA-03edafd86,02x,Arts and humanities,0.022,0.2637,24.1
+UA-03edafd86,01x,Education,0.015,0.1825,34.9
+UA-03edafd86,07x,"Engineering, manufacturing and construction",0.009,0.2208,17.7
+UA-03edafd86,06x,ICT,0.008,0.2871,6.4
+UA-03edafd86,10x,Services,0.008,0.257,12.7
+UA-03edafd86,00x,Generic programmes,0.002,0.2572,25.6
+UA-03edafd86,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+RU-03f9nc143,07x,"Engineering, manufacturing and construction",0.5606,0.2208,17.7
+RU-03f9nc143,06x,ICT,0.1101,0.2871,6.4
+RU-03f9nc143,04x,"Business, administration and law",0.0891,0.257,12.7
+RU-03f9nc143,05x,"Natural sciences, mathematics and statistics",0.0751,0.2064,38.2
+RU-03f9nc143,02x,Arts and humanities,0.048,0.2637,24.1
+RU-03f9nc143,10x,Services,0.032,0.257,12.7
+RU-03f9nc143,09x,Health and welfare,0.029,0.1235,45.5
+RU-03f9nc143,03x,"Social sciences, journalism and information",0.024,0.243,25.9
+RU-03f9nc143,01x,Education,0.02,0.1825,34.9
+RU-03f9nc143,08x,"Agriculture, forestry, fisheries and veterinary",0.009,0.1918,33.9
+RU-03f9nc143,00x,Generic programmes,0.003,0.2572,25.6
+UA-03ftejk10,07x,"Engineering, manufacturing and construction",0.344,0.2208,17.7
+UA-03ftejk10,04x,"Business, administration and law",0.158,0.257,12.7
+UA-03ftejk10,05x,"Natural sciences, mathematics and statistics",0.119,0.2064,38.2
+UA-03ftejk10,02x,Arts and humanities,0.087,0.2637,24.1
+UA-03ftejk10,03x,"Social sciences, journalism and information",0.078,0.243,25.9
+UA-03ftejk10,06x,ICT,0.072,0.2871,6.4
+UA-03ftejk10,01x,Education,0.048,0.1825,34.9
+UA-03ftejk10,09x,Health and welfare,0.042,0.1235,45.5
+UA-03ftejk10,10x,Services,0.026,0.257,12.7
+UA-03ftejk10,08x,"Agriculture, forestry, fisheries and veterinary",0.02,0.1918,33.9
+UA-03ftejk10,00x,Generic programmes,0.006,0.2572,25.6
+AL-03g9v2404,04x,"Business, administration and law",0.266,0.257,12.7
+AL-03g9v2404,03x,"Social sciences, journalism and information",0.203,0.243,25.9
+AL-03g9v2404,02x,Arts and humanities,0.103,0.2637,24.1
+AL-03g9v2404,01x,Education,0.1,0.1825,34.9
+AL-03g9v2404,07x,"Engineering, manufacturing and construction",0.074,0.2208,17.7
+AL-03g9v2404,05x,"Natural sciences, mathematics and statistics",0.071,0.2064,38.2
+AL-03g9v2404,09x,Health and welfare,0.053,0.1235,45.5
+AL-03g9v2404,06x,ICT,0.047,0.2871,6.4
+AL-03g9v2404,08x,"Agriculture, forestry, fisheries and veterinary",0.04,0.1918,33.9
+AL-03g9v2404,10x,Services,0.036,0.257,12.7
+AL-03g9v2404,00x,Generic programmes,0.007,0.2572,25.6
+RU-03paz2a60,07x,"Engineering, manufacturing and construction",0.553,0.2208,17.7
+RU-03paz2a60,04x,"Business, administration and law",0.11,0.257,12.7
+RU-03paz2a60,06x,ICT,0.104,0.2871,6.4
+RU-03paz2a60,05x,"Natural sciences, mathematics and statistics",0.063,0.2064,38.2
+RU-03paz2a60,02x,Arts and humanities,0.049,0.2637,24.1
+RU-03paz2a60,03x,"Social sciences, journalism and information",0.048,0.243,25.9
+RU-03paz2a60,10x,Services,0.029,0.257,12.7
+RU-03paz2a60,01x,Education,0.024,0.1825,34.9
+RU-03paz2a60,09x,Health and welfare,0.013,0.1235,45.5
+RU-03paz2a60,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-03paz2a60,00x,Generic programmes,0.003,0.2572,25.6
+AT-03pt86f80,09x,Health and welfare,0.824,0.1235,45.5
+AT-03pt86f80,05x,"Natural sciences, mathematics and statistics",0.046,0.2064,38.2
+AT-03pt86f80,03x,"Social sciences, journalism and information",0.035,0.243,25.9
+AT-03pt86f80,04x,"Business, administration and law",0.033,0.257,12.7
+AT-03pt86f80,02x,Arts and humanities,0.022,0.2637,24.1
+AT-03pt86f80,01x,Education,0.013,0.1825,34.9
+AT-03pt86f80,06x,ICT,0.008,0.2871,6.4
+AT-03pt86f80,10x,Services,0.008,0.257,12.7
+AT-03pt86f80,07x,"Engineering, manufacturing and construction",0.007,0.2208,17.7
+AT-03pt86f80,00x,Generic programmes,0.002,0.2572,25.6
+AT-03pt86f80,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+UA-03r6hpz93,04x,"Business, administration and law",0.5195,0.257,12.7
+UA-03r6hpz93,03x,"Social sciences, journalism and information",0.2252,0.243,25.9
+UA-03r6hpz93,06x,ICT,0.0791,0.2871,6.4
+UA-03r6hpz93,02x,Arts and humanities,0.0531,0.2637,24.1
+UA-03r6hpz93,01x,Education,0.0501,0.1825,34.9
+UA-03r6hpz93,07x,"Engineering, manufacturing and construction",0.035,0.2208,17.7
+UA-03r6hpz93,05x,"Natural sciences, mathematics and statistics",0.012,0.2064,38.2
+UA-03r6hpz93,10x,Services,0.012,0.257,12.7
+UA-03r6hpz93,09x,Health and welfare,0.008,0.1235,45.5
+UA-03r6hpz93,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+UA-03r6hpz93,00x,Generic programmes,0.002,0.2572,25.6
+RU-03sfk2504,07x,"Engineering, manufacturing and construction",0.42,0.2208,17.7
+RU-03sfk2504,04x,"Business, administration and law",0.135,0.257,12.7
+RU-03sfk2504,05x,"Natural sciences, mathematics and statistics",0.131,0.2064,38.2
+RU-03sfk2504,02x,Arts and humanities,0.082,0.2637,24.1
+RU-03sfk2504,03x,"Social sciences, journalism and information",0.064,0.243,25.9
+RU-03sfk2504,06x,ICT,0.063,0.2871,6.4
+RU-03sfk2504,01x,Education,0.039,0.1825,34.9
+RU-03sfk2504,09x,Health and welfare,0.024,0.1235,45.5
+RU-03sfk2504,10x,Services,0.021,0.257,12.7
+RU-03sfk2504,08x,"Agriculture, forestry, fisheries and veterinary",0.016,0.1918,33.9
+RU-03sfk2504,00x,Generic programmes,0.005,0.2572,25.6
+RU-03shav252,07x,"Engineering, manufacturing and construction",0.5846,0.2208,17.7
+RU-03shav252,04x,"Business, administration and law",0.0901,0.257,12.7
+RU-03shav252,06x,ICT,0.0791,0.2871,6.4
+RU-03shav252,05x,"Natural sciences, mathematics and statistics",0.0761,0.2064,38.2
+RU-03shav252,03x,"Social sciences, journalism and information",0.0551,0.243,25.9
+RU-03shav252,02x,Arts and humanities,0.044,0.2637,24.1
+RU-03shav252,10x,Services,0.026,0.257,12.7
+RU-03shav252,01x,Education,0.024,0.1825,34.9
+RU-03shav252,09x,Health and welfare,0.012,0.1235,45.5
+RU-03shav252,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+RU-03shav252,00x,Generic programmes,0.003,0.2572,25.6
+GB-03svjbs84,09x,Health and welfare,0.8088,0.1235,45.5
+GB-03svjbs84,05x,"Natural sciences, mathematics and statistics",0.044,0.2064,38.2
+GB-03svjbs84,03x,"Social sciences, journalism and information",0.039,0.243,25.9
+GB-03svjbs84,04x,"Business, administration and law",0.038,0.257,12.7
+GB-03svjbs84,02x,Arts and humanities,0.023,0.2637,24.1
+GB-03svjbs84,01x,Education,0.018,0.1825,34.9
+GB-03svjbs84,10x,Services,0.01,0.257,12.7
+GB-03svjbs84,06x,ICT,0.007,0.2871,6.4
+GB-03svjbs84,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+GB-03svjbs84,07x,"Engineering, manufacturing and construction",0.003,0.2208,17.7
+GB-03svjbs84,00x,Generic programmes,0.002,0.2572,25.6
+MD-03xww6m08,09x,Health and welfare,0.822,0.1235,45.5
+MD-03xww6m08,05x,"Natural sciences, mathematics and statistics",0.047,0.2064,38.2
+MD-03xww6m08,03x,"Social sciences, journalism and information",0.035,0.243,25.9
+MD-03xww6m08,04x,"Business, administration and law",0.033,0.257,12.7
+MD-03xww6m08,02x,Arts and humanities,0.022,0.2637,24.1
+MD-03xww6m08,01x,Education,0.014,0.1825,34.9
+MD-03xww6m08,10x,Services,0.009,0.257,12.7
+MD-03xww6m08,06x,ICT,0.007,0.2871,6.4
+MD-03xww6m08,07x,"Engineering, manufacturing and construction",0.006,0.2208,17.7
+MD-03xww6m08,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+MD-03xww6m08,00x,Generic programmes,0.002,0.2572,25.6
+AL-03y2x8717,09x,Health and welfare,0.8228,0.1235,45.5
+AL-03y2x8717,05x,"Natural sciences, mathematics and statistics",0.045,0.2064,38.2
+AL-03y2x8717,03x,"Social sciences, journalism and information",0.036,0.243,25.9
+AL-03y2x8717,04x,"Business, administration and law",0.035,0.257,12.7
+AL-03y2x8717,02x,Arts and humanities,0.022,0.2637,24.1
+AL-03y2x8717,01x,Education,0.014,0.1825,34.9
+AL-03y2x8717,06x,ICT,0.008,0.2871,6.4
+AL-03y2x8717,10x,Services,0.008,0.257,12.7
+AL-03y2x8717,07x,"Engineering, manufacturing and construction",0.005,0.2208,17.7
+AL-03y2x8717,00x,Generic programmes,0.002,0.2572,25.6
+AL-03y2x8717,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+RU-0412y9z21,07x,"Engineering, manufacturing and construction",0.3357,0.2208,17.7
+RU-0412y9z21,05x,"Natural sciences, mathematics and statistics",0.1499,0.2064,38.2
+RU-0412y9z21,04x,"Business, administration and law",0.1139,0.257,12.7
+RU-0412y9z21,02x,Arts and humanities,0.0829,0.2637,24.1
+RU-0412y9z21,03x,"Social sciences, journalism and information",0.0749,0.243,25.9
+RU-0412y9z21,09x,Health and welfare,0.0719,0.1235,45.5
+RU-0412y9z21,01x,Education,0.0539,0.1825,34.9
+RU-0412y9z21,06x,ICT,0.041,0.2871,6.4
+RU-0412y9z21,08x,"Agriculture, forestry, fisheries and veterinary",0.038,0.1918,33.9
+RU-0412y9z21,10x,Services,0.031,0.257,12.7
+RU-0412y9z21,00x,Generic programmes,0.007,0.2572,25.6
+RU-041szz343,07x,"Engineering, manufacturing and construction",0.5095,0.2208,17.7
+RU-041szz343,04x,"Business, administration and law",0.1241,0.257,12.7
+RU-041szz343,06x,ICT,0.1071,0.2871,6.4
+RU-041szz343,03x,"Social sciences, journalism and information",0.0581,0.243,25.9
+RU-041szz343,05x,"Natural sciences, mathematics and statistics",0.0561,0.2064,38.2
+RU-041szz343,02x,Arts and humanities,0.0521,0.2637,24.1
+RU-041szz343,10x,Services,0.031,0.257,12.7
+RU-041szz343,01x,Education,0.029,0.1825,34.9
+RU-041szz343,09x,Health and welfare,0.024,0.1235,45.5
+RU-041szz343,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+RU-041szz343,00x,Generic programmes,0.003,0.2572,25.6
+RU-0421w8947,07x,"Engineering, manufacturing and construction",0.262,0.2208,17.7
+RU-0421w8947,04x,"Business, administration and law",0.147,0.257,12.7
+RU-0421w8947,05x,"Natural sciences, mathematics and statistics",0.131,0.2064,38.2
+RU-0421w8947,09x,Health and welfare,0.093,0.1235,45.5
+RU-0421w8947,03x,"Social sciences, journalism and information",0.09,0.243,25.9
+RU-0421w8947,02x,Arts and humanities,0.089,0.2637,24.1
+RU-0421w8947,01x,Education,0.058,0.1825,34.9
+RU-0421w8947,06x,ICT,0.058,0.2871,6.4
+RU-0421w8947,08x,"Agriculture, forestry, fisheries and veterinary",0.033,0.1918,33.9
+RU-0421w8947,10x,Services,0.032,0.257,12.7
+RU-0421w8947,00x,Generic programmes,0.007,0.2572,25.6
+GB-043jzw605,09x,Health and welfare,0.35,0.1235,45.5
+GB-043jzw605,05x,"Natural sciences, mathematics and statistics",0.144,0.2064,38.2
+GB-043jzw605,03x,"Social sciences, journalism and information",0.134,0.243,25.9
+GB-043jzw605,04x,"Business, administration and law",0.13,0.257,12.7
+GB-043jzw605,02x,Arts and humanities,0.088,0.2637,24.1
+GB-043jzw605,01x,Education,0.051,0.1825,34.9
+GB-043jzw605,06x,ICT,0.035,0.2871,6.4
+GB-043jzw605,10x,Services,0.03,0.257,12.7
+GB-043jzw605,07x,"Engineering, manufacturing and construction",0.027,0.2208,17.7
+GB-043jzw605,00x,Generic programmes,0.008,0.2572,25.6
+GB-043jzw605,08x,"Agriculture, forestry, fisheries and veterinary",0.003,0.1918,33.9
+UA-0441cbj57,04x,"Business, administration and law",0.202,0.257,12.7
+UA-0441cbj57,03x,"Social sciences, journalism and information",0.154,0.243,25.9
+UA-0441cbj57,07x,"Engineering, manufacturing and construction",0.138,0.2208,17.7
+UA-0441cbj57,05x,"Natural sciences, mathematics and statistics",0.111,0.2064,38.2
+UA-0441cbj57,01x,Education,0.098,0.1825,34.9
+UA-0441cbj57,02x,Arts and humanities,0.098,0.2637,24.1
+UA-0441cbj57,08x,"Agriculture, forestry, fisheries and veterinary",0.067,0.1918,33.9
+UA-0441cbj57,10x,Services,0.045,0.257,12.7
+UA-0441cbj57,09x,Health and welfare,0.04,0.1235,45.5
+UA-0441cbj57,06x,ICT,0.039,0.2871,6.4
+UA-0441cbj57,00x,Generic programmes,0.008,0.2572,25.6
+RU-044cm3z84,07x,"Engineering, manufacturing and construction",0.362,0.2208,17.7
+RU-044cm3z84,05x,"Natural sciences, mathematics and statistics",0.137,0.2064,38.2
+RU-044cm3z84,04x,"Business, administration and law",0.131,0.257,12.7
+RU-044cm3z84,03x,"Social sciences, journalism and information",0.088,0.243,25.9
+RU-044cm3z84,02x,Arts and humanities,0.082,0.2637,24.1
+RU-044cm3z84,09x,Health and welfare,0.064,0.1235,45.5
+RU-044cm3z84,01x,Education,0.047,0.1825,34.9
+RU-044cm3z84,06x,ICT,0.041,0.2871,6.4
+RU-044cm3z84,10x,Services,0.023,0.257,12.7
+RU-044cm3z84,08x,"Agriculture, forestry, fisheries and veterinary",0.02,0.1918,33.9
+RU-044cm3z84,00x,Generic programmes,0.005,0.2572,25.6
+UA-044n25186,07x,"Engineering, manufacturing and construction",0.377,0.2208,17.7
+UA-044n25186,04x,"Business, administration and law",0.153,0.257,12.7
+UA-044n25186,05x,"Natural sciences, mathematics and statistics",0.122,0.2064,38.2
+UA-044n25186,03x,"Social sciences, journalism and information",0.092,0.243,25.9
+UA-044n25186,02x,Arts and humanities,0.084,0.2637,24.1
+UA-044n25186,06x,ICT,0.052,0.2871,6.4
+UA-044n25186,01x,Education,0.047,0.1825,34.9
+UA-044n25186,09x,Health and welfare,0.032,0.1235,45.5
+UA-044n25186,10x,Services,0.021,0.257,12.7
+UA-044n25186,08x,"Agriculture, forestry, fisheries and veterinary",0.015,0.1918,33.9
+UA-044n25186,00x,Generic programmes,0.005,0.2572,25.6
+MD-0475kvb92,04x,"Business, administration and law",0.2677,0.257,12.7
+MD-0475kvb92,03x,"Social sciences, journalism and information",0.2118,0.243,25.9
+MD-0475kvb92,07x,"Engineering, manufacturing and construction",0.1279,0.2208,17.7
+MD-0475kvb92,02x,Arts and humanities,0.0989,0.2637,24.1
+MD-0475kvb92,01x,Education,0.0939,0.1825,34.9
+MD-0475kvb92,05x,"Natural sciences, mathematics and statistics",0.0679,0.2064,38.2
+MD-0475kvb92,06x,ICT,0.036,0.2871,6.4
+MD-0475kvb92,09x,Health and welfare,0.034,0.1235,45.5
+MD-0475kvb92,10x,Services,0.029,0.257,12.7
+MD-0475kvb92,08x,"Agriculture, forestry, fisheries and veterinary",0.027,0.1918,33.9
+MD-0475kvb92,00x,Generic programmes,0.006,0.2572,25.6
+UA-047988g19,04x,"Business, administration and law",0.5185,0.257,12.7
+UA-047988g19,03x,"Social sciences, journalism and information",0.2152,0.243,25.9
+UA-047988g19,06x,ICT,0.0881,0.2871,6.4
+UA-047988g19,02x,Arts and humanities,0.0541,0.2637,24.1
+UA-047988g19,01x,Education,0.048,0.1825,34.9
+UA-047988g19,07x,"Engineering, manufacturing and construction",0.031,0.2208,17.7
+UA-047988g19,10x,Services,0.013,0.257,12.7
+UA-047988g19,05x,"Natural sciences, mathematics and statistics",0.012,0.2064,38.2
+UA-047988g19,09x,Health and welfare,0.012,0.1235,45.5
+UA-047988g19,08x,"Agriculture, forestry, fisheries and veterinary",0.005,0.1918,33.9
+UA-047988g19,00x,Generic programmes,0.003,0.2572,25.6
+RU-04bgrkn57,09x,Health and welfare,0.811,0.1235,45.5
+RU-04bgrkn57,05x,"Natural sciences, mathematics and statistics",0.047,0.2064,38.2
+RU-04bgrkn57,04x,"Business, administration and law",0.031,0.257,12.7
+RU-04bgrkn57,03x,"Social sciences, journalism and information",0.03,0.243,25.9
+RU-04bgrkn57,07x,"Engineering, manufacturing and construction",0.027,0.2208,17.7
+RU-04bgrkn57,02x,Arts and humanities,0.021,0.2637,24.1
+RU-04bgrkn57,01x,Education,0.012,0.1825,34.9
+RU-04bgrkn57,06x,ICT,0.009,0.2871,6.4
+RU-04bgrkn57,10x,Services,0.008,0.257,12.7
+RU-04bgrkn57,00x,Generic programmes,0.002,0.2572,25.6
+RU-04bgrkn57,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+RU-04g525b43,09x,Health and welfare,0.8152,0.1235,45.5
+RU-04g525b43,05x,"Natural sciences, mathematics and statistics",0.048,0.2064,38.2
+RU-04g525b43,03x,"Social sciences, journalism and information",0.032,0.243,25.9
+RU-04g525b43,04x,"Business, administration and law",0.031,0.257,12.7
+RU-04g525b43,02x,Arts and humanities,0.021,0.2637,24.1
+RU-04g525b43,07x,"Engineering, manufacturing and construction",0.02,0.2208,17.7
+RU-04g525b43,01x,Education,0.013,0.1825,34.9
+RU-04g525b43,06x,ICT,0.008,0.2871,6.4
+RU-04g525b43,10x,Services,0.008,0.257,12.7
+RU-04g525b43,00x,Generic programmes,0.002,0.2572,25.6
+RU-04g525b43,08x,"Agriculture, forestry, fisheries and veterinary",0.002,0.1918,33.9
+RU-04kayk232,09x,Health and welfare,0.8168,0.1235,45.5
+RU-04kayk232,05x,"Natural sciences, mathematics and statistics",0.046,0.2064,38.2
+RU-04kayk232,03x,"Social sciences, journalism and information",0.035,0.243,25.9
+RU-04kayk232,04x,"Business, administration and law",0.034,0.257,12.7
+RU-04kayk232,02x,Arts and humanities,0.022,0.2637,24.1
+RU-04kayk232,01x,Education,0.015,0.1825,34.9
+RU-04kayk232,10x,Services,0.009,0.257,12.7
+RU-04kayk232,06x,ICT,0.008,0.2871,6.4
+RU-04kayk232,07x,"Engineering, manufacturing and construction",0.008,0.2208,17.7
+RU-04kayk232,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-04kayk232,00x,Generic programmes,0.002,0.2572,25.6
+RU-04m4wwh75,04x,"Business, administration and law",0.198,0.257,12.7
+RU-04m4wwh75,03x,"Social sciences, journalism and information",0.163,0.243,25.9
+RU-04m4wwh75,05x,"Natural sciences, mathematics and statistics",0.12,0.2064,38.2
+RU-04m4wwh75,01x,Education,0.117,0.1825,34.9
+RU-04m4wwh75,02x,Arts and humanities,0.101,0.2637,24.1
+RU-04m4wwh75,08x,"Agriculture, forestry, fisheries and veterinary",0.094,0.1918,33.9
+RU-04m4wwh75,07x,"Engineering, manufacturing and construction",0.091,0.2208,17.7
+RU-04m4wwh75,10x,Services,0.055,0.257,12.7
+RU-04m4wwh75,06x,ICT,0.026,0.2871,6.4
+RU-04m4wwh75,09x,Health and welfare,0.026,0.1235,45.5
+RU-04m4wwh75,00x,Generic programmes,0.009,0.2572,25.6
+CY-04mk5mk38,04x,"Business, administration and law",0.2462,0.257,12.7
+CY-04mk5mk38,03x,"Social sciences, journalism and information",0.1962,0.243,25.9
+CY-04mk5mk38,07x,"Engineering, manufacturing and construction",0.1351,0.2208,17.7
+CY-04mk5mk38,02x,Arts and humanities,0.0971,0.2637,24.1
+CY-04mk5mk38,01x,Education,0.0891,0.1825,34.9
+CY-04mk5mk38,05x,"Natural sciences, mathematics and statistics",0.0801,0.2064,38.2
+CY-04mk5mk38,09x,Health and welfare,0.0561,0.1235,45.5
+CY-04mk5mk38,06x,ICT,0.036,0.2871,6.4
+CY-04mk5mk38,10x,Services,0.03,0.257,12.7
+CY-04mk5mk38,08x,"Agriculture, forestry, fisheries and veterinary",0.028,0.1918,33.9
+CY-04mk5mk38,00x,Generic programmes,0.006,0.2572,25.6
+RU-04pbtsc74,04x,"Business, administration and law",0.485,0.257,12.7
+RU-04pbtsc74,03x,"Social sciences, journalism and information",0.197,0.243,25.9
+RU-04pbtsc74,07x,"Engineering, manufacturing and construction",0.088,0.2208,17.7
+RU-04pbtsc74,06x,ICT,0.077,0.2871,6.4
+RU-04pbtsc74,02x,Arts and humanities,0.049,0.2637,24.1
+RU-04pbtsc74,01x,Education,0.042,0.1825,34.9
+RU-04pbtsc74,05x,"Natural sciences, mathematics and statistics",0.031,0.2064,38.2
+RU-04pbtsc74,10x,Services,0.012,0.257,12.7
+RU-04pbtsc74,09x,Health and welfare,0.009,0.1235,45.5
+RU-04pbtsc74,08x,"Agriculture, forestry, fisheries and veterinary",0.008,0.1918,33.9
+RU-04pbtsc74,00x,Generic programmes,0.002,0.2572,25.6
+RU-04q6a0352,09x,Health and welfare,0.7942,0.1235,45.5
+RU-04q6a0352,05x,"Natural sciences, mathematics and statistics",0.045,0.2064,38.2
+RU-04q6a0352,04x,"Business, administration and law",0.036,0.257,12.7
+RU-04q6a0352,07x,"Engineering, manufacturing and construction",0.035,0.2208,17.7
+RU-04q6a0352,03x,"Social sciences, journalism and information",0.033,0.243,25.9
+RU-04q6a0352,02x,Arts and humanities,0.021,0.2637,24.1
+RU-04q6a0352,01x,Education,0.014,0.1825,34.9
+RU-04q6a0352,06x,ICT,0.008,0.2871,6.4
+RU-04q6a0352,10x,Services,0.008,0.257,12.7
+RU-04q6a0352,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-04q6a0352,00x,Generic programmes,0.002,0.2572,25.6
+RU-04t2ss102,07x,"Engineering, manufacturing and construction",0.2737,0.2208,17.7
+RU-04t2ss102,05x,"Natural sciences, mathematics and statistics",0.1469,0.2064,38.2
+RU-04t2ss102,09x,Health and welfare,0.1399,0.1235,45.5
+RU-04t2ss102,04x,"Business, administration and law",0.1179,0.257,12.7
+RU-04t2ss102,02x,Arts and humanities,0.0839,0.2637,24.1
+RU-04t2ss102,03x,"Social sciences, journalism and information",0.0779,0.243,25.9
+RU-04t2ss102,06x,ICT,0.05,0.2871,6.4
+RU-04t2ss102,01x,Education,0.048,0.1825,34.9
+RU-04t2ss102,10x,Services,0.03,0.257,12.7
+RU-04t2ss102,08x,"Agriculture, forestry, fisheries and veterinary",0.025,0.1918,33.9
+RU-04t2ss102,00x,Generic programmes,0.007,0.2572,25.6
+RU-04txgxn49,07x,"Engineering, manufacturing and construction",0.399,0.2208,17.7
+RU-04txgxn49,04x,"Business, administration and law",0.143,0.257,12.7
+RU-04txgxn49,05x,"Natural sciences, mathematics and statistics",0.123,0.2064,38.2
+RU-04txgxn49,02x,Arts and humanities,0.085,0.2637,24.1
+RU-04txgxn49,06x,ICT,0.085,0.2871,6.4
+RU-04txgxn49,03x,"Social sciences, journalism and information",0.051,0.243,25.9
+RU-04txgxn49,09x,Health and welfare,0.044,0.1235,45.5
+RU-04txgxn49,01x,Education,0.034,0.1825,34.9
+RU-04txgxn49,10x,Services,0.021,0.257,12.7
+RU-04txgxn49,08x,"Agriculture, forestry, fisheries and veterinary",0.01,0.1918,33.9
+RU-04txgxn49,00x,Generic programmes,0.005,0.2572,25.6
+RU-04w8z7f34,07x,"Engineering, manufacturing and construction",0.5245,0.2208,17.7
+RU-04w8z7f34,05x,"Natural sciences, mathematics and statistics",0.1451,0.2064,38.2
+RU-04w8z7f34,04x,"Business, administration and law",0.1021,0.257,12.7
+RU-04w8z7f34,02x,Arts and humanities,0.0751,0.2637,24.1
+RU-04w8z7f34,06x,ICT,0.0561,0.2871,6.4
+RU-04w8z7f34,03x,"Social sciences, journalism and information",0.038,0.243,25.9
+RU-04w8z7f34,01x,Education,0.022,0.1825,34.9
+RU-04w8z7f34,09x,Health and welfare,0.015,0.1235,45.5
+RU-04w8z7f34,10x,Services,0.013,0.257,12.7
+RU-04w8z7f34,08x,"Agriculture, forestry, fisheries and veterinary",0.005,0.1918,33.9
+RU-04w8z7f34,00x,Generic programmes,0.004,0.2572,25.6
+RU-04xnm9a92,04x,"Business, administration and law",0.5255,0.257,12.7
+RU-04xnm9a92,03x,"Social sciences, journalism and information",0.2412,0.243,25.9
+RU-04xnm9a92,06x,ICT,0.0681,0.2871,6.4
+RU-04xnm9a92,01x,Education,0.0541,0.1825,34.9
+RU-04xnm9a92,02x,Arts and humanities,0.0531,0.2637,24.1
+RU-04xnm9a92,07x,"Engineering, manufacturing and construction",0.02,0.2208,17.7
+RU-04xnm9a92,05x,"Natural sciences, mathematics and statistics",0.011,0.2064,38.2
+RU-04xnm9a92,10x,Services,0.011,0.257,12.7
+RU-04xnm9a92,09x,Health and welfare,0.01,0.1235,45.5
+RU-04xnm9a92,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-04xnm9a92,00x,Generic programmes,0.002,0.2572,25.6
+LT-04y7eh037,04x,"Business, administration and law",0.223,0.257,12.7
+LT-04y7eh037,03x,"Social sciences, journalism and information",0.179,0.243,25.9
+LT-04y7eh037,01x,Education,0.102,0.1825,34.9
+LT-04y7eh037,02x,Arts and humanities,0.1,0.2637,24.1
+LT-04y7eh037,05x,"Natural sciences, mathematics and statistics",0.099,0.2064,38.2
+LT-04y7eh037,07x,"Engineering, manufacturing and construction",0.097,0.2208,17.7
+LT-04y7eh037,08x,"Agriculture, forestry, fisheries and veterinary",0.059,0.1918,33.9
+LT-04y7eh037,09x,Health and welfare,0.056,0.1235,45.5
+LT-04y7eh037,10x,Services,0.043,0.257,12.7
+LT-04y7eh037,06x,ICT,0.034,0.2871,6.4
+LT-04y7eh037,00x,Generic programmes,0.008,0.2572,25.6
+RU-04zn7jb34,04x,"Business, administration and law",0.347,0.257,12.7
+RU-04zn7jb34,03x,"Social sciences, journalism and information",0.291,0.243,25.9
+RU-04zn7jb34,01x,Education,0.114,0.1825,34.9
+RU-04zn7jb34,02x,Arts and humanities,0.106,0.2637,24.1
+RU-04zn7jb34,07x,"Engineering, manufacturing and construction",0.03,0.2208,17.7
+RU-04zn7jb34,06x,ICT,0.026,0.2871,6.4
+RU-04zn7jb34,05x,"Natural sciences, mathematics and statistics",0.025,0.2064,38.2
+RU-04zn7jb34,10x,Services,0.024,0.257,12.7
+RU-04zn7jb34,08x,"Agriculture, forestry, fisheries and veterinary",0.016,0.1918,33.9
+RU-04zn7jb34,09x,Health and welfare,0.016,0.1235,45.5
+RU-04zn7jb34,00x,Generic programmes,0.005,0.2572,25.6
+GE-051qn8h41,04x,"Business, administration and law",0.184,0.257,12.7
+GE-051qn8h41,03x,"Social sciences, journalism and information",0.152,0.243,25.9
+GE-051qn8h41,05x,"Natural sciences, mathematics and statistics",0.123,0.2064,38.2
+GE-051qn8h41,07x,"Engineering, manufacturing and construction",0.107,0.2208,17.7
+GE-051qn8h41,01x,Education,0.099,0.1825,34.9
+GE-051qn8h41,02x,Arts and humanities,0.097,0.2637,24.1
+GE-051qn8h41,09x,Health and welfare,0.08,0.1235,45.5
+GE-051qn8h41,08x,"Agriculture, forestry, fisheries and veterinary",0.071,0.1918,33.9
+GE-051qn8h41,10x,Services,0.048,0.257,12.7
+GE-051qn8h41,06x,ICT,0.03,0.2871,6.4
+GE-051qn8h41,00x,Generic programmes,0.009,0.2572,25.6
+RU-05256ym39,07x,"Engineering, manufacturing and construction",0.3357,0.2208,17.7
+RU-05256ym39,05x,"Natural sciences, mathematics and statistics",0.1419,0.2064,38.2
+RU-05256ym39,04x,"Business, administration and law",0.1239,0.257,12.7
+RU-05256ym39,09x,Health and welfare,0.0879,0.1235,45.5
+RU-05256ym39,02x,Arts and humanities,0.0829,0.2637,24.1
+RU-05256ym39,03x,"Social sciences, journalism and information",0.0829,0.243,25.9
+RU-05256ym39,01x,Education,0.047,0.1825,34.9
+RU-05256ym39,06x,ICT,0.044,0.2871,6.4
+RU-05256ym39,10x,Services,0.025,0.257,12.7
+RU-05256ym39,08x,"Agriculture, forestry, fisheries and veterinary",0.023,0.1918,33.9
+RU-05256ym39,00x,Generic programmes,0.006,0.2572,25.6
+UA-052pe2w94,07x,"Engineering, manufacturing and construction",0.6189,0.2208,17.7
+UA-052pe2w94,06x,ICT,0.0903,0.2871,6.4
+UA-052pe2w94,05x,"Natural sciences, mathematics and statistics",0.0853,0.2064,38.2
+UA-052pe2w94,04x,"Business, administration and law",0.0712,0.257,12.7
+UA-052pe2w94,02x,Arts and humanities,0.0431,0.2637,24.1
+UA-052pe2w94,10x,Services,0.0271,0.257,12.7
+UA-052pe2w94,03x,"Social sciences, journalism and information",0.0261,0.243,25.9
+UA-052pe2w94,01x,Education,0.016,0.1825,34.9
+UA-052pe2w94,09x,Health and welfare,0.012,0.1235,45.5
+UA-052pe2w94,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+UA-052pe2w94,00x,Generic programmes,0.003,0.2572,25.6
+UA-0542q3127,07x,"Engineering, manufacturing and construction",0.5195,0.2208,17.7
+UA-0542q3127,04x,"Business, administration and law",0.1251,0.257,12.7
+UA-0542q3127,06x,ICT,0.1111,0.2871,6.4
+UA-0542q3127,05x,"Natural sciences, mathematics and statistics",0.0561,0.2064,38.2
+UA-0542q3127,03x,"Social sciences, journalism and information",0.0531,0.243,25.9
+UA-0542q3127,02x,Arts and humanities,0.0521,0.2637,24.1
+UA-0542q3127,10x,Services,0.032,0.257,12.7
+UA-0542q3127,01x,Education,0.03,0.1825,34.9
+UA-0542q3127,08x,"Agriculture, forestry, fisheries and veterinary",0.01,0.1918,33.9
+UA-0542q3127,09x,Health and welfare,0.008,0.1235,45.5
+UA-0542q3127,00x,Generic programmes,0.003,0.2572,25.6
+RU-0543j5e78,07x,"Engineering, manufacturing and construction",0.3457,0.2208,17.7
+RU-0543j5e78,05x,"Natural sciences, mathematics and statistics",0.1389,0.2064,38.2
+RU-0543j5e78,04x,"Business, administration and law",0.1259,0.257,12.7
+RU-0543j5e78,02x,Arts and humanities,0.0839,0.2637,24.1
+RU-0543j5e78,09x,Health and welfare,0.0819,0.1235,45.5
+RU-0543j5e78,03x,"Social sciences, journalism and information",0.0679,0.243,25.9
+RU-0543j5e78,06x,ICT,0.0589,0.2871,6.4
+RU-0543j5e78,01x,Education,0.043,0.1825,34.9
+RU-0543j5e78,10x,Services,0.026,0.257,12.7
+RU-0543j5e78,08x,"Agriculture, forestry, fisheries and veterinary",0.022,0.1918,33.9
+RU-0543j5e78,00x,Generic programmes,0.006,0.2572,25.6
+AZ-054gw3b40,07x,"Engineering, manufacturing and construction",0.438,0.2208,17.7
+AZ-054gw3b40,05x,"Natural sciences, mathematics and statistics",0.136,0.2064,38.2
+AZ-054gw3b40,04x,"Business, administration and law",0.122,0.257,12.7
+AZ-054gw3b40,02x,Arts and humanities,0.081,0.2637,24.1
+AZ-054gw3b40,06x,ICT,0.07,0.2871,6.4
+AZ-054gw3b40,03x,"Social sciences, journalism and information",0.047,0.243,25.9
+AZ-054gw3b40,09x,Health and welfare,0.037,0.1235,45.5
+AZ-054gw3b40,01x,Education,0.032,0.1825,34.9
+AZ-054gw3b40,10x,Services,0.02,0.257,12.7
+AZ-054gw3b40,08x,"Agriculture, forestry, fisheries and veterinary",0.012,0.1918,33.9
+AZ-054gw3b40,00x,Generic programmes,0.005,0.2572,25.6
+RU-055f7t516,04x,"Business, administration and law",0.293,0.257,12.7
+RU-055f7t516,03x,"Social sciences, journalism and information",0.177,0.243,25.9
+RU-055f7t516,07x,"Engineering, manufacturing and construction",0.14,0.2208,17.7
+RU-055f7t516,02x,Arts and humanities,0.104,0.2637,24.1
+RU-055f7t516,06x,ICT,0.093,0.2871,6.4
+RU-055f7t516,01x,Education,0.077,0.1825,34.9
+RU-055f7t516,05x,"Natural sciences, mathematics and statistics",0.045,0.2064,38.2
+RU-055f7t516,09x,Health and welfare,0.033,0.1235,45.5
+RU-055f7t516,10x,Services,0.026,0.257,12.7
+RU-055f7t516,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+RU-055f7t516,00x,Generic programmes,0.005,0.2572,25.6
+UA-0576vga12,07x,"Engineering, manufacturing and construction",0.2315,0.2208,17.7
+UA-0576vga12,04x,"Business, administration and law",0.1906,0.257,12.7
+UA-0576vga12,03x,"Social sciences, journalism and information",0.1108,0.243,25.9
+UA-0576vga12,05x,"Natural sciences, mathematics and statistics",0.1028,0.2064,38.2
+UA-0576vga12,02x,Arts and humanities,0.0928,0.2637,24.1
+UA-0576vga12,09x,Health and welfare,0.0878,0.1235,45.5
+UA-0576vga12,06x,ICT,0.0749,0.2871,6.4
+UA-0576vga12,01x,Education,0.0579,0.1825,34.9
+UA-0576vga12,10x,Services,0.0279,0.257,12.7
+UA-0576vga12,08x,"Agriculture, forestry, fisheries and veterinary",0.017,0.1918,33.9
+UA-0576vga12,00x,Generic programmes,0.006,0.2572,25.6
+FR-05a1dws80,07x,"Engineering, manufacturing and construction",0.3044,0.2208,17.7
+FR-05a1dws80,04x,"Business, administration and law",0.1896,0.257,12.7
+FR-05a1dws80,06x,ICT,0.1138,0.2871,6.4
+FR-05a1dws80,05x,"Natural sciences, mathematics and statistics",0.0968,0.2064,38.2
+FR-05a1dws80,02x,Arts and humanities,0.0938,0.2637,24.1
+FR-05a1dws80,03x,"Social sciences, journalism and information",0.0649,0.243,25.9
+FR-05a1dws80,09x,Health and welfare,0.0469,0.1235,45.5
+FR-05a1dws80,01x,Education,0.0439,0.1825,34.9
+FR-05a1dws80,10x,Services,0.0279,0.257,12.7
+FR-05a1dws80,08x,"Agriculture, forestry, fisheries and veterinary",0.012,0.1918,33.9
+FR-05a1dws80,00x,Generic programmes,0.006,0.2572,25.6
+RU-05c0ns027,07x,"Engineering, manufacturing and construction",0.6026,0.2208,17.7
+RU-05c0ns027,06x,ICT,0.0891,0.2871,6.4
+RU-05c0ns027,05x,"Natural sciences, mathematics and statistics",0.0821,0.2064,38.2
+RU-05c0ns027,04x,"Business, administration and law",0.0781,0.257,12.7
+RU-05c0ns027,02x,Arts and humanities,0.044,0.2637,24.1
+RU-05c0ns027,03x,"Social sciences, journalism and information",0.033,0.243,25.9
+RU-05c0ns027,10x,Services,0.028,0.257,12.7
+RU-05c0ns027,01x,Education,0.019,0.1825,34.9
+RU-05c0ns027,09x,Health and welfare,0.012,0.1235,45.5
+RU-05c0ns027,08x,"Agriculture, forestry, fisheries and veterinary",0.009,0.1918,33.9
+RU-05c0ns027,00x,Generic programmes,0.003,0.2572,25.6
+GB-05cncd958,07x,"Engineering, manufacturing and construction",0.309,0.2208,17.7
+GB-05cncd958,04x,"Business, administration and law",0.179,0.257,12.7
+GB-05cncd958,05x,"Natural sciences, mathematics and statistics",0.109,0.2064,38.2
+GB-05cncd958,02x,Arts and humanities,0.092,0.2637,24.1
+GB-05cncd958,03x,"Social sciences, journalism and information",0.087,0.243,25.9
+GB-05cncd958,06x,ICT,0.08,0.2871,6.4
+GB-05cncd958,01x,Education,0.057,0.1825,34.9
+GB-05cncd958,10x,Services,0.03,0.257,12.7
+GB-05cncd958,08x,"Agriculture, forestry, fisheries and veterinary",0.029,0.1918,33.9
+GB-05cncd958,09x,Health and welfare,0.022,0.1235,45.5
+GB-05cncd958,00x,Generic programmes,0.006,0.2572,25.6
+IS-05d2kyx68,04x,"Business, administration and law",0.234,0.257,12.7
+IS-05d2kyx68,07x,"Engineering, manufacturing and construction",0.178,0.2208,17.7
+IS-05d2kyx68,03x,"Social sciences, journalism and information",0.126,0.243,25.9
+IS-05d2kyx68,02x,Arts and humanities,0.099,0.2637,24.1
+IS-05d2kyx68,06x,ICT,0.098,0.2871,6.4
+IS-05d2kyx68,09x,Health and welfare,0.088,0.1235,45.5
+IS-05d2kyx68,05x,"Natural sciences, mathematics and statistics",0.076,0.2064,38.2
+IS-05d2kyx68,01x,Education,0.06,0.1825,34.9
+IS-05d2kyx68,10x,Services,0.028,0.257,12.7
+IS-05d2kyx68,08x,"Agriculture, forestry, fisheries and veterinary",0.007,0.1918,33.9
+IS-05d2kyx68,00x,Generic programmes,0.006,0.2572,25.6
+GE-05fd1hd85,04x,"Business, administration and law",0.224,0.257,12.7
+GE-05fd1hd85,07x,"Engineering, manufacturing and construction",0.198,0.2208,17.7
+GE-05fd1hd85,03x,"Social sciences, journalism and information",0.129,0.243,25.9
+GE-05fd1hd85,02x,Arts and humanities,0.097,0.2637,24.1
+GE-05fd1hd85,05x,"Natural sciences, mathematics and statistics",0.085,0.2064,38.2
+GE-05fd1hd85,06x,ICT,0.083,0.2871,6.4
+GE-05fd1hd85,01x,Education,0.068,0.1825,34.9
+GE-05fd1hd85,09x,Health and welfare,0.059,0.1235,45.5
+GE-05fd1hd85,10x,Services,0.03,0.257,12.7
+GE-05fd1hd85,08x,"Agriculture, forestry, fisheries and veterinary",0.021,0.1918,33.9
+GE-05fd1hd85,00x,Generic programmes,0.006,0.2572,25.6
+RU-05fw97k56,07x,"Engineering, manufacturing and construction",0.3766,0.2208,17.7
+RU-05fw97k56,05x,"Natural sciences, mathematics and statistics",0.1359,0.2064,38.2
+RU-05fw97k56,04x,"Business, administration and law",0.1339,0.257,12.7
+RU-05fw97k56,02x,Arts and humanities,0.0849,0.2637,24.1
+RU-05fw97k56,03x,"Social sciences, journalism and information",0.0659,0.243,25.9
+RU-05fw97k56,06x,ICT,0.0599,0.2871,6.4
+RU-05fw97k56,01x,Education,0.0509,0.1825,34.9
+RU-05fw97k56,08x,"Agriculture, forestry, fisheries and veterinary",0.035,0.1918,33.9
+RU-05fw97k56,10x,Services,0.029,0.257,12.7
+RU-05fw97k56,09x,Health and welfare,0.022,0.1235,45.5
+RU-05fw97k56,00x,Generic programmes,0.006,0.2572,25.6
+RU-05g1k4d79,07x,"Engineering, manufacturing and construction",0.2677,0.2208,17.7
+RU-05g1k4d79,04x,"Business, administration and law",0.2108,0.257,12.7
+RU-05g1k4d79,03x,"Social sciences, journalism and information",0.1009,0.243,25.9
+RU-05g1k4d79,06x,ICT,0.0959,0.2871,6.4
+RU-05g1k4d79,02x,Arts and humanities,0.0949,0.2637,24.1
+RU-05g1k4d79,05x,"Natural sciences, mathematics and statistics",0.0879,0.2064,38.2
+RU-05g1k4d79,01x,Education,0.0559,0.1825,34.9
+RU-05g1k4d79,09x,Health and welfare,0.038,0.1235,45.5
+RU-05g1k4d79,10x,Services,0.027,0.257,12.7
+RU-05g1k4d79,08x,"Agriculture, forestry, fisheries and veterinary",0.015,0.1918,33.9
+RU-05g1k4d79,00x,Generic programmes,0.006,0.2572,25.6
+RU-05gba0366,07x,"Engineering, manufacturing and construction",0.346,0.2208,17.7
+RU-05gba0366,04x,"Business, administration and law",0.184,0.257,12.7
+RU-05gba0366,05x,"Natural sciences, mathematics and statistics",0.104,0.2064,38.2
+RU-05gba0366,03x,"Social sciences, journalism and information",0.1,0.243,25.9
+RU-05gba0366,02x,Arts and humanities,0.089,0.2637,24.1
+RU-05gba0366,06x,ICT,0.069,0.2871,6.4
+RU-05gba0366,01x,Education,0.052,0.1825,34.9
+RU-05gba0366,10x,Services,0.022,0.257,12.7
+RU-05gba0366,08x,"Agriculture, forestry, fisheries and veterinary",0.015,0.1918,33.9
+RU-05gba0366,09x,Health and welfare,0.014,0.1235,45.5
+RU-05gba0366,00x,Generic programmes,0.005,0.2572,25.6
+RU-05ggagb37,07x,"Engineering, manufacturing and construction",0.463,0.2208,17.7
+RU-05ggagb37,05x,"Natural sciences, mathematics and statistics",0.132,0.2064,38.2
+RU-05ggagb37,04x,"Business, administration and law",0.126,0.257,12.7
+RU-05ggagb37,02x,Arts and humanities,0.08,0.2637,24.1
+RU-05ggagb37,06x,ICT,0.07,0.2871,6.4
+RU-05ggagb37,03x,"Social sciences, journalism and information",0.047,0.243,25.9
+RU-05ggagb37,01x,Education,0.03,0.1825,34.9
+RU-05ggagb37,09x,Health and welfare,0.02,0.1235,45.5
+RU-05ggagb37,10x,Services,0.018,0.257,12.7
+RU-05ggagb37,08x,"Agriculture, forestry, fisheries and veterinary",0.009,0.1918,33.9
+RU-05ggagb37,00x,Generic programmes,0.005,0.2572,25.6
+UA-05h1pdj54,04x,"Business, administration and law",0.3337,0.257,12.7
+UA-05h1pdj54,03x,"Social sciences, journalism and information",0.2615,0.243,25.9
+UA-05h1pdj54,02x,Arts and humanities,0.1052,0.2637,24.1
+UA-05h1pdj54,01x,Education,0.0972,0.1825,34.9
+UA-05h1pdj54,09x,Health and welfare,0.0601,0.1235,45.5
+UA-05h1pdj54,06x,ICT,0.0481,0.2871,6.4
+UA-05h1pdj54,07x,"Engineering, manufacturing and construction",0.0381,0.2208,17.7
+UA-05h1pdj54,05x,"Natural sciences, mathematics and statistics",0.0281,0.2064,38.2
+UA-05h1pdj54,10x,Services,0.022,0.257,12.7
+UA-05h1pdj54,00x,Generic programmes,0.005,0.2572,25.6
+UA-05h1pdj54,08x,"Agriculture, forestry, fisheries and veterinary",0.001,0.1918,33.9
+RU-05jcsqx24,07x,"Engineering, manufacturing and construction",0.3524,0.2208,17.7
+RU-05jcsqx24,04x,"Business, administration and law",0.1401,0.257,12.7
+RU-05jcsqx24,05x,"Natural sciences, mathematics and statistics",0.1281,0.2064,38.2
+RU-05jcsqx24,02x,Arts and humanities,0.0861,0.2637,24.1
+RU-05jcsqx24,06x,ICT,0.0801,0.2871,6.4
+RU-05jcsqx24,09x,Health and welfare,0.0651,0.1235,45.5
+RU-05jcsqx24,03x,"Social sciences, journalism and information",0.0581,0.243,25.9
+RU-05jcsqx24,01x,Education,0.04,0.1825,34.9
+RU-05jcsqx24,10x,Services,0.026,0.257,12.7
+RU-05jcsqx24,08x,"Agriculture, forestry, fisheries and veterinary",0.018,0.1918,33.9
+RU-05jcsqx24,00x,Generic programmes,0.006,0.2572,25.6
+RU-05mm0yv21,01x,Education,0.386,0.1825,34.9
+RU-05mm0yv21,03x,"Social sciences, journalism and information",0.138,0.243,25.9
+RU-05mm0yv21,07x,"Engineering, manufacturing and construction",0.132,0.2208,17.7
+RU-05mm0yv21,04x,"Business, administration and law",0.119,0.257,12.7
+RU-05mm0yv21,02x,Arts and humanities,0.096,0.2637,24.1
+RU-05mm0yv21,05x,"Natural sciences, mathematics and statistics",0.089,0.2064,38.2
+RU-05mm0yv21,06x,ICT,0.02,0.2871,6.4
+RU-05mm0yv21,10x,Services,0.009,0.257,12.7
+RU-05mm0yv21,09x,Health and welfare,0.005,0.1235,45.5
+RU-05mm0yv21,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-05mm0yv21,00x,Generic programmes,0.002,0.2572,25.6
+FR-05r0ccb59,07x,"Engineering, manufacturing and construction",0.3694,0.2208,17.7
+FR-05r0ccb59,04x,"Business, administration and law",0.1441,0.257,12.7
+FR-05r0ccb59,05x,"Natural sciences, mathematics and statistics",0.1281,0.2064,38.2
+FR-05r0ccb59,02x,Arts and humanities,0.0861,0.2637,24.1
+FR-05r0ccb59,03x,"Social sciences, journalism and information",0.0691,0.243,25.9
+FR-05r0ccb59,06x,ICT,0.0671,0.2871,6.4
+FR-05r0ccb59,01x,Education,0.049,0.1825,34.9
+FR-05r0ccb59,08x,"Agriculture, forestry, fisheries and veterinary",0.029,0.1918,33.9
+FR-05r0ccb59,10x,Services,0.028,0.257,12.7
+FR-05r0ccb59,09x,Health and welfare,0.024,0.1235,45.5
+FR-05r0ccb59,00x,Generic programmes,0.006,0.2572,25.6
+RU-05sa6gg87,07x,"Engineering, manufacturing and construction",0.5766,0.2208,17.7
+RU-05sa6gg87,06x,ICT,0.1131,0.2871,6.4
+RU-05sa6gg87,04x,"Business, administration and law",0.0981,0.257,12.7
+RU-05sa6gg87,05x,"Natural sciences, mathematics and statistics",0.0691,0.2064,38.2
+RU-05sa6gg87,02x,Arts and humanities,0.048,0.2637,24.1
+RU-05sa6gg87,10x,Services,0.03,0.257,12.7
+RU-05sa6gg87,03x,"Social sciences, journalism and information",0.027,0.243,25.9
+RU-05sa6gg87,01x,Education,0.019,0.1825,34.9
+RU-05sa6gg87,09x,Health and welfare,0.01,0.1235,45.5
+RU-05sa6gg87,08x,"Agriculture, forestry, fisheries and veterinary",0.006,0.1918,33.9
+RU-05sa6gg87,00x,Generic programmes,0.003,0.2572,25.6
+RU-05t58bx13,07x,"Engineering, manufacturing and construction",0.5886,0.2208,17.7
+RU-05t58bx13,06x,ICT,0.0951,0.2871,6.4
+RU-05t58bx13,04x,"Business, administration and law",0.0891,0.257,12.7
+RU-05t58bx13,05x,"Natural sciences, mathematics and statistics",0.0751,0.2064,38.2
+RU-05t58bx13,02x,Arts and humanities,0.045,0.2637,24.1
+RU-05t58bx13,03x,"Social sciences, journalism and information",0.038,0.243,25.9
+RU-05t58bx13,10x,Services,0.027,0.257,12.7
+RU-05t58bx13,01x,Education,0.019,0.1825,34.9
+RU-05t58bx13,09x,Health and welfare,0.016,0.1235,45.5
+RU-05t58bx13,08x,"Agriculture, forestry, fisheries and veterinary",0.004,0.1918,33.9
+RU-05t58bx13,00x,Generic programmes,0.003,0.2572,25.6
+RU-05vehv290,07x,"Engineering, manufacturing and construction",0.1778,0.2208,17.7
+RU-05vehv290,05x,"Natural sciences, mathematics and statistics",0.1469,0.2064,38.2
+RU-05vehv290,04x,"Business, administration and law",0.1449,0.257,12.7
+RU-05vehv290,03x,"Social sciences, journalism and information",0.1119,0.243,25.9
+RU-05vehv290,01x,Education,0.0999,0.1825,34.9
+RU-05vehv290,08x,"Agriculture, forestry, fisheries and veterinary",0.0959,0.1918,33.9
+RU-05vehv290,02x,Arts and humanities,0.0949,0.2637,24.1
+RU-05vehv290,10x,Services,0.0549,0.257,12.7
+RU-05vehv290,09x,Health and welfare,0.033,0.1235,45.5
+RU-05vehv290,06x,ICT,0.03,0.2871,6.4
+RU-05vehv290,00x,Generic programmes,0.01,0.2572,25.6
+RU-05w13qg40,07x,"Engineering, manufacturing and construction",0.633,0.2208,17.7
+RU-05w13qg40,05x,"Natural sciences, mathematics and statistics",0.098,0.2064,38.2
+RU-05w13qg40,06x,ICT,0.08,0.2871,6.4
+RU-05w13qg40,04x,"Business, administration and law",0.051,0.257,12.7
+RU-05w13qg40,02x,Arts and humanities,0.04,0.2637,24.1
+RU-05w13qg40,10x,Services,0.027,0.257,12.7
+RU-05w13qg40,09x,Health and welfare,0.024,0.1235,45.5
+RU-05w13qg40,03x,"Social sciences, journalism and information",0.02,0.243,25.9
+RU-05w13qg40,01x,Education,0.014,0.1825,34.9
+RU-05w13qg40,08x,"Agriculture, forestry, fisheries and veterinary",0.01,0.1918,33.9
+RU-05w13qg40,00x,Generic programmes,0.003,0.2572,25.6

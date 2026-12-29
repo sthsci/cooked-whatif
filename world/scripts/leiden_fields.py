@@ -67,6 +67,9 @@ def main():
     base["ror"] = base.name.map(names)
     # Leiden's list names one university differently from its registry: Capital University - Egypt (formerly Helwan)
     base.loc[base.leiden_id == "18556", "ror"] = "00h55v928"
+    # and gives no ROR id for two Ukrainian ones that have one
+    for name, ror in {'National University "Kyiv Aviation Institute"': "01f74x078", "National University Zaporizhzhia Polytechnic": "03aph1990"}.items():
+        base.loc[base.name == name, "ror"] = ror
     base["ror"] = base.ror.astype(str).str.replace("https://ror.org/", "", regex=False).replace("nan", "")
     base.to_csv(ROOT / "data" / "sources" / "leiden_fields_2026.csv", index=False)
     s = base[[f"p_{k}" for k in list(FIELDS.values())[1:]]].sum(axis=1)

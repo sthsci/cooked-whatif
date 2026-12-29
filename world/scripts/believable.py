@@ -1,12 +1,15 @@
 """
 How believable is a league table? World edition of the Bayesian model in ../../universities/scripts/believable.py,
-over all 3,424 universities of the regional editions (number_one.py).
+over all 3,793 universities of the site (number_one.py).
 
 Each university u has a latent standing theta_u, explained partly by our measures:
     theta_u = Z_u . beta + tau * eta_u,           beta ~ N(0, 0.5), tau ~ HalfNormal(0.5), eta_u ~ N(0, 1)
 Each table t (THE 2027, ARWU 2025, Leiden 2026) sees the universities here it ranks as a noisy, linearly distorted copy:
     y_tu = a_t + b_t * (theta_u + nu_t * e_tu),   e_tu ~ N(0, 1),    a_THE = 0, b_THE = 1
     log nu_t ~ N(mu_nu, s_nu)
+The thousands of eta_u are integrated out by hand (each university's one to three positions are jointly normal given the
+rest), and theta_u is drawn from its exact conditional afterwards: the same model, but the sampler sees about 20 numbers
+instead of 3,800, and tau, which is close to zero, mixes. (Until 29 December 2026 the eta_u were sampled: R-hat 1.13.)
 y_tu is the normal score of u's position among the universities here that t ranks. With only three tables the
 shared noise prior is loosely pinned down, so believable tables (fresh draws: theta plus noise nu_new ~ LogNormal(mu_nu,
 s_nu)) vary more in how noisy they are than in the UK edition. 100 posterior draws are kept (200 in the other
@@ -19,6 +22,8 @@ import os
 import sys
 from pathlib import Path
 
+for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "NUMBA_NUM_THREADS"):
+    os.environ.setdefault(_v, "1")          # one core for each of the four chains, and no more
 os.environ.setdefault("PYTENSOR_FLAGS", "cxx=")  # sampling is compiled with Numba instead of a C toolchain
 import numpy as np
 import pymc as pm
@@ -48,11 +53,14 @@ def main():
     y, u_idx, t_idx = np.concatenate(ys), np.concatenate(us), np.concatenate(ts)
     print(f"{n} universities, {len(set(u_idx))} ranked by at least one table, {len(y)} positions", flush=True)
 
+    Y, SEEN = np.zeros((n, T)), np.zeros((n, T))
+    Y[u_idx, t_idx], SEEN[u_idx, t_idx] = y, 1
+    seen = np.where(SEEN.any(1))[0]
+    Y, SEEN = Y[seen], SEEN[seen]
+
     with pm.Model():
         beta = pm.Normal("beta", 0, 0.5, shape=X.shape[1])
         tau = pm.HalfNormal("tau", 0.5)
-        eta = pm.Normal("eta", 0, 1, shape=n)
-        theta = pm.Deterministic("theta", pm.math.dot(X, beta) + tau * eta)
         a_free = pm.Normal("a_free", 0, 1, shape=T - 1)
         logb_free = pm.Normal("logb_free", 0, 0.5, shape=T - 1)
         a = pm.math.concatenate([np.zeros(1), a_free])
@@ -61,7 +69,14 @@ def main():
         s_nu = pm.HalfNormal("s_nu", 0.5)
         lognu = pm.Deterministic("lognu", mu_nu + s_nu * pm.Normal("z_nu", 0, 1, shape=T))
         nu = pm.Deterministic("nu", pm.math.exp(lognu))
-        pm.Normal("y", a[t_idx] + b[t_idx] * theta[u_idx], b[t_idx] * nu[t_idx], observed=y)
+        # z = (y - a) / b - X beta is normal with covariance tau^2 (all ones) + diag(nu^2) within a university
+        z = (Y - a) / b - pm.math.dot(X[seen], beta)[:, None]
+        prec = SEEN / nu ** 2
+        W, S = prec.sum(1), (prec * z).sum(1)
+        pm.Potential("y", -0.5 * (pm.math.log(1 + tau ** 2 * W) + (prec * z ** 2).sum(1) - tau ** 2 * S ** 2 / (1 + tau ** 2 * W)).sum()
+                     - (SEEN.sum(0) * (pm.math.log(nu) + pm.math.log(b))).sum())
+        pm.Deterministic("a", a)
+        pm.Deterministic("b", b)
         idata = pm.sample(DRAWS, tune=TUNE, chains=CHAINS, cores=CHAINS, target_accept=0.98, random_seed=7, progressbar=False,
                           compile_kwargs={"mode": "NUMBA"})
 
@@ -75,7 +90,14 @@ def main():
     S = post.sizes["s"]
     rng = np.random.default_rng(11)
     pick = rng.choice(S, DRAWS_OUT, replace=False)
-    theta_d = post["theta"].values.T[pick]
+    theta_d = np.empty((DRAWS_OUT, n))
+    for d, s in enumerate(pick):
+        g = lambda k: post[k].isel(s=s).values
+        fit, tau, prec = X @ g("beta"), float(g("tau")), SEEN / g("nu") ** 2
+        W, R = np.zeros(n), np.zeros(n)
+        W[seen], R[seen] = prec.sum(1), (prec * ((Y - g("a")) / g("b") - fit[seen, None])).sum(1)
+        shrink = tau ** 2 / (1 + tau ** 2 * W)
+        theta_d[d] = fit + shrink * R + np.sqrt(shrink) * rng.standard_normal(n)
     nu_new = np.exp(rng.normal(post["mu_nu"].values[pick], post["s_nu"].values[pick]))
     beta_d = post["beta"].values.T
     nu_t = post["nu"].values.T
@@ -103,11 +125,11 @@ def main():
         rebuilt[t[0]] = dict(believability=round(bel, 3), rho=round(rho, 3))
         print(f"  rebuilt {t[3]:7} rho {rho:.2f}  believability {bel:.0%}")
     lead = np.argsort(-first)[:8]
-    print("honest chance of #1 (all 3,424):", ", ".join(f"{U[i]['short']} {first[i]:.1%}" for i in lead))
+    print("honest chance of #1 (all 3,793):", ", ".join(f"{U[i]['short']} {first[i]:.1%}" for i in lead))
 
     labels = {m[0]: m[4] for m in no.MEASURES}
     blob = dict(
-        built="2026-12-09",
+        built="2026-12-29",
         draws=DRAWS_OUT,
         theta=[[round(float(x), 2) for x in row] for row in theta_d],
         nu=[round(float(x), 4) for x in nu_new],

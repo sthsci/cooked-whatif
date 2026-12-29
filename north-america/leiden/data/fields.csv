@@ -1,0 +1,353 @@
+id,narrow,field,share,ai,physical
+MX-000917t60,07x,"Engineering, manufacturing and construction",0.256,0.2208,17.7
+MX-000917t60,05x,"Natural sciences, mathematics and statistics",0.143,0.2064,38.2
+MX-000917t60,04x,"Business, administration and law",0.128,0.257,12.7
+MX-000917t60,09x,Health and welfare,0.113,0.1235,45.5
+MX-000917t60,02x,Arts and humanities,0.087,0.2637,24.1
+MX-000917t60,03x,"Social sciences, journalism and information",0.081,0.243,25.9
+MX-000917t60,01x,Education,0.057,0.1825,34.9
+MX-000917t60,06x,ICT,0.054,0.2871,6.4
+MX-000917t60,08x,"Agriculture, forestry, fisheries and veterinary",0.039,0.1918,33.9
+MX-000917t60,10x,Services,0.035,0.257,12.7
+MX-000917t60,00x,Generic programmes,0.007,0.2572,25.6
+MX-0079gpv38,07x,"Engineering, manufacturing and construction",0.1788,0.2208,17.7
+MX-0079gpv38,04x,"Business, administration and law",0.1548,0.257,12.7
+MX-0079gpv38,05x,"Natural sciences, mathematics and statistics",0.1339,0.2064,38.2
+MX-0079gpv38,03x,"Social sciences, journalism and information",0.1119,0.243,25.9
+MX-0079gpv38,09x,Health and welfare,0.0949,0.1235,45.5
+MX-0079gpv38,02x,Arts and humanities,0.0929,0.2637,24.1
+MX-0079gpv38,01x,Education,0.0789,0.1825,34.9
+MX-0079gpv38,08x,"Agriculture, forestry, fisheries and veterinary",0.0569,0.1918,33.9
+MX-0079gpv38,06x,ICT,0.046,0.2871,6.4
+MX-0079gpv38,10x,Services,0.043,0.257,12.7
+MX-0079gpv38,00x,Generic programmes,0.008,0.2572,25.6
+MX-00c32gy34,07x,"Engineering, manufacturing and construction",0.262,0.2208,17.7
+MX-00c32gy34,05x,"Natural sciences, mathematics and statistics",0.15,0.2064,38.2
+MX-00c32gy34,04x,"Business, administration and law",0.122,0.257,12.7
+MX-00c32gy34,03x,"Social sciences, journalism and information",0.091,0.243,25.9
+MX-00c32gy34,09x,Health and welfare,0.091,0.1235,45.5
+MX-00c32gy34,02x,Arts and humanities,0.086,0.2637,24.1
+MX-00c32gy34,01x,Education,0.066,0.1825,34.9
+MX-00c32gy34,08x,"Agriculture, forestry, fisheries and veterinary",0.051,0.1918,33.9
+MX-00c32gy34,10x,Services,0.037,0.257,12.7
+MX-00c32gy34,06x,ICT,0.036,0.2871,6.4
+MX-00c32gy34,00x,Generic programmes,0.008,0.2572,25.6
+MX-00dpnh189,07x,"Engineering, manufacturing and construction",0.27,0.2208,17.7
+MX-00dpnh189,05x,"Natural sciences, mathematics and statistics",0.154,0.2064,38.2
+MX-00dpnh189,04x,"Business, administration and law",0.114,0.257,12.7
+MX-00dpnh189,09x,Health and welfare,0.099,0.1235,45.5
+MX-00dpnh189,02x,Arts and humanities,0.086,0.2637,24.1
+MX-00dpnh189,03x,"Social sciences, journalism and information",0.081,0.243,25.9
+MX-00dpnh189,01x,Education,0.062,0.1825,34.9
+MX-00dpnh189,08x,"Agriculture, forestry, fisheries and veterinary",0.049,0.1918,33.9
+MX-00dpnh189,06x,ICT,0.04,0.2871,6.4
+MX-00dpnh189,10x,Services,0.037,0.257,12.7
+MX-00dpnh189,00x,Generic programmes,0.008,0.2572,25.6
+MX-00qfnf017,05x,"Natural sciences, mathematics and statistics",0.1678,0.2064,38.2
+MX-00qfnf017,08x,"Agriculture, forestry, fisheries and veterinary",0.1379,0.1918,33.9
+MX-00qfnf017,04x,"Business, administration and law",0.1279,0.257,12.7
+MX-00qfnf017,01x,Education,0.1259,0.1825,34.9
+MX-00qfnf017,03x,"Social sciences, journalism and information",0.1179,0.243,25.9
+MX-00qfnf017,02x,Arts and humanities,0.0999,0.2637,24.1
+MX-00qfnf017,09x,Health and welfare,0.0779,0.1235,45.5
+MX-00qfnf017,10x,Services,0.0749,0.257,12.7
+MX-00qfnf017,07x,"Engineering, manufacturing and construction",0.039,0.2208,17.7
+MX-00qfnf017,06x,ICT,0.018,0.2871,6.4
+MX-00qfnf017,00x,Generic programmes,0.013,0.2572,25.6
+MX-00v8fdc16,07x,"Engineering, manufacturing and construction",0.199,0.2208,17.7
+MX-00v8fdc16,04x,"Business, administration and law",0.147,0.257,12.7
+MX-00v8fdc16,05x,"Natural sciences, mathematics and statistics",0.136,0.2064,38.2
+MX-00v8fdc16,09x,Health and welfare,0.098,0.1235,45.5
+MX-00v8fdc16,02x,Arts and humanities,0.093,0.2637,24.1
+MX-00v8fdc16,03x,"Social sciences, journalism and information",0.088,0.243,25.9
+MX-00v8fdc16,01x,Education,0.071,0.1825,34.9
+MX-00v8fdc16,06x,ICT,0.062,0.2871,6.4
+MX-00v8fdc16,08x,"Agriculture, forestry, fisheries and veterinary",0.055,0.1918,33.9
+MX-00v8fdc16,10x,Services,0.043,0.257,12.7
+MX-00v8fdc16,00x,Generic programmes,0.008,0.2572,25.6
+MX-00z0kq074,07x,"Engineering, manufacturing and construction",0.295,0.2208,17.7
+MX-00z0kq074,05x,"Natural sciences, mathematics and statistics",0.148,0.2064,38.2
+MX-00z0kq074,04x,"Business, administration and law",0.122,0.257,12.7
+MX-00z0kq074,02x,Arts and humanities,0.086,0.2637,24.1
+MX-00z0kq074,03x,"Social sciences, journalism and information",0.081,0.243,25.9
+MX-00z0kq074,09x,Health and welfare,0.071,0.1235,45.5
+MX-00z0kq074,01x,Education,0.062,0.1825,34.9
+MX-00z0kq074,08x,"Agriculture, forestry, fisheries and veterinary",0.049,0.1918,33.9
+MX-00z0kq074,06x,ICT,0.043,0.2871,6.4
+MX-00z0kq074,10x,Services,0.036,0.257,12.7
+MX-00z0kq074,00x,Generic programmes,0.007,0.2572,25.6
+MX-01fh86n78,09x,Health and welfare,0.1948,0.1235,45.5
+MX-01fh86n78,07x,"Engineering, manufacturing and construction",0.1738,0.2208,17.7
+MX-01fh86n78,05x,"Natural sciences, mathematics and statistics",0.1409,0.2064,38.2
+MX-01fh86n78,04x,"Business, administration and law",0.1339,0.257,12.7
+MX-01fh86n78,03x,"Social sciences, journalism and information",0.1109,0.243,25.9
+MX-01fh86n78,02x,Arts and humanities,0.0869,0.2637,24.1
+MX-01fh86n78,01x,Education,0.0569,0.1825,34.9
+MX-01fh86n78,06x,ICT,0.041,0.2871,6.4
+MX-01fh86n78,10x,Services,0.031,0.257,12.7
+MX-01fh86n78,08x,"Agriculture, forestry, fisheries and veterinary",0.023,0.1918,33.9
+MX-01fh86n78,00x,Generic programmes,0.007,0.2572,25.6
+MX-01m296r74,07x,"Engineering, manufacturing and construction",0.2388,0.2208,17.7
+MX-01m296r74,04x,"Business, administration and law",0.1479,0.257,12.7
+MX-01m296r74,05x,"Natural sciences, mathematics and statistics",0.1299,0.2064,38.2
+MX-01m296r74,09x,Health and welfare,0.1109,0.1235,45.5
+MX-01m296r74,02x,Arts and humanities,0.0899,0.2637,24.1
+MX-01m296r74,03x,"Social sciences, journalism and information",0.0889,0.243,25.9
+MX-01m296r74,06x,ICT,0.0629,0.2871,6.4
+MX-01m296r74,01x,Education,0.0579,0.1825,34.9
+MX-01m296r74,10x,Services,0.034,0.257,12.7
+MX-01m296r74,08x,"Agriculture, forestry, fisheries and veterinary",0.032,0.1918,33.9
+MX-01m296r74,00x,Generic programmes,0.007,0.2572,25.6
+MX-01tmp8f25,07x,"Engineering, manufacturing and construction",0.209,0.2208,17.7
+MX-01tmp8f25,05x,"Natural sciences, mathematics and statistics",0.144,0.2064,38.2
+MX-01tmp8f25,04x,"Business, administration and law",0.135,0.257,12.7
+MX-01tmp8f25,09x,Health and welfare,0.112,0.1235,45.5
+MX-01tmp8f25,03x,"Social sciences, journalism and information",0.1,0.243,25.9
+MX-01tmp8f25,02x,Arts and humanities,0.089,0.2637,24.1
+MX-01tmp8f25,01x,Education,0.07,0.1825,34.9
+MX-01tmp8f25,08x,"Agriculture, forestry, fisheries and veterinary",0.052,0.1918,33.9
+MX-01tmp8f25,06x,ICT,0.041,0.2871,6.4
+MX-01tmp8f25,10x,Services,0.04,0.257,12.7
+MX-01tmp8f25,00x,Generic programmes,0.008,0.2572,25.6
+MX-021vseb03,09x,Health and welfare,0.1672,0.1235,45.5
+MX-021vseb03,05x,"Natural sciences, mathematics and statistics",0.1512,0.2064,38.2
+MX-021vseb03,04x,"Business, administration and law",0.1391,0.257,12.7
+MX-021vseb03,03x,"Social sciences, journalism and information",0.1331,0.243,25.9
+MX-021vseb03,01x,Education,0.0951,0.1825,34.9
+MX-021vseb03,02x,Arts and humanities,0.0941,0.2637,24.1
+MX-021vseb03,08x,"Agriculture, forestry, fisheries and veterinary",0.0771,0.1918,33.9
+MX-021vseb03,07x,"Engineering, manufacturing and construction",0.0581,0.2208,17.7
+MX-021vseb03,10x,Services,0.0531,0.257,12.7
+MX-021vseb03,06x,ICT,0.022,0.2871,6.4
+MX-021vseb03,00x,Generic programmes,0.01,0.2572,25.6
+MX-02kta5139,07x,"Engineering, manufacturing and construction",0.248,0.2208,17.7
+MX-02kta5139,04x,"Business, administration and law",0.149,0.257,12.7
+MX-02kta5139,05x,"Natural sciences, mathematics and statistics",0.131,0.2064,38.2
+MX-02kta5139,09x,Health and welfare,0.091,0.1235,45.5
+MX-02kta5139,02x,Arts and humanities,0.09,0.2637,24.1
+MX-02kta5139,03x,"Social sciences, journalism and information",0.087,0.243,25.9
+MX-02kta5139,06x,ICT,0.063,0.2871,6.4
+MX-02kta5139,01x,Education,0.061,0.1825,34.9
+MX-02kta5139,08x,"Agriculture, forestry, fisheries and veterinary",0.038,0.1918,33.9
+MX-02kta5139,10x,Services,0.035,0.257,12.7
+MX-02kta5139,00x,Generic programmes,0.007,0.2572,25.6
+MX-031f8kt38,07x,"Engineering, manufacturing and construction",0.241,0.2208,17.7
+MX-031f8kt38,05x,"Natural sciences, mathematics and statistics",0.145,0.2064,38.2
+MX-031f8kt38,04x,"Business, administration and law",0.13,0.257,12.7
+MX-031f8kt38,09x,Health and welfare,0.091,0.1235,45.5
+MX-031f8kt38,02x,Arts and humanities,0.089,0.2637,24.1
+MX-031f8kt38,03x,"Social sciences, journalism and information",0.088,0.243,25.9
+MX-031f8kt38,01x,Education,0.068,0.1825,34.9
+MX-031f8kt38,08x,"Agriculture, forestry, fisheries and veterinary",0.053,0.1918,33.9
+MX-031f8kt38,06x,ICT,0.047,0.2871,6.4
+MX-031f8kt38,10x,Services,0.04,0.257,12.7
+MX-031f8kt38,00x,Generic programmes,0.008,0.2572,25.6
+MX-032p1n739,04x,"Business, administration and law",0.1461,0.257,12.7
+MX-032p1n739,05x,"Natural sciences, mathematics and statistics",0.1421,0.2064,38.2
+MX-032p1n739,09x,Health and welfare,0.1331,0.1235,45.5
+MX-032p1n739,07x,"Engineering, manufacturing and construction",0.1241,0.2208,17.7
+MX-032p1n739,03x,"Social sciences, journalism and information",0.1121,0.243,25.9
+MX-032p1n739,02x,Arts and humanities,0.0941,0.2637,24.1
+MX-032p1n739,01x,Education,0.0831,0.1825,34.9
+MX-032p1n739,08x,"Agriculture, forestry, fisheries and veterinary",0.0651,0.1918,33.9
+MX-032p1n739,10x,Services,0.048,0.257,12.7
+MX-032p1n739,06x,ICT,0.043,0.2871,6.4
+MX-032p1n739,00x,Generic programmes,0.009,0.2572,25.6
+MX-03ayjn504,04x,"Business, administration and law",0.2098,0.257,12.7
+MX-03ayjn504,07x,"Engineering, manufacturing and construction",0.1678,0.2208,17.7
+MX-03ayjn504,03x,"Social sciences, journalism and information",0.1309,0.243,25.9
+MX-03ayjn504,09x,Health and welfare,0.0969,0.1235,45.5
+MX-03ayjn504,02x,Arts and humanities,0.0959,0.2637,24.1
+MX-03ayjn504,05x,"Natural sciences, mathematics and statistics",0.0949,0.2064,38.2
+MX-03ayjn504,06x,ICT,0.0739,0.2871,6.4
+MX-03ayjn504,01x,Education,0.0679,0.1825,34.9
+MX-03ayjn504,10x,Services,0.032,0.257,12.7
+MX-03ayjn504,08x,"Agriculture, forestry, fisheries and veterinary",0.023,0.1918,33.9
+MX-03ayjn504,00x,Generic programmes,0.007,0.2572,25.6
+MX-03efxn362,04x,"Business, administration and law",0.1568,0.257,12.7
+MX-03efxn362,07x,"Engineering, manufacturing and construction",0.1489,0.2208,17.7
+MX-03efxn362,05x,"Natural sciences, mathematics and statistics",0.1329,0.2064,38.2
+MX-03efxn362,09x,Health and welfare,0.1139,0.1235,45.5
+MX-03efxn362,03x,"Social sciences, journalism and information",0.1089,0.243,25.9
+MX-03efxn362,02x,Arts and humanities,0.0939,0.2637,24.1
+MX-03efxn362,01x,Education,0.0789,0.1825,34.9
+MX-03efxn362,08x,"Agriculture, forestry, fisheries and veterinary",0.0579,0.1918,33.9
+MX-03efxn362,06x,ICT,0.0539,0.2871,6.4
+MX-03efxn362,10x,Services,0.045,0.257,12.7
+MX-03efxn362,00x,Generic programmes,0.009,0.2572,25.6
+MX-03p2z7827,07x,"Engineering, manufacturing and construction",0.3026,0.2208,17.7
+MX-03p2z7827,04x,"Business, administration and law",0.1353,0.257,12.7
+MX-03p2z7827,05x,"Natural sciences, mathematics and statistics",0.1353,0.2064,38.2
+MX-03p2z7827,09x,Health and welfare,0.0972,0.1235,45.5
+MX-03p2z7827,02x,Arts and humanities,0.0862,0.2637,24.1
+MX-03p2z7827,03x,"Social sciences, journalism and information",0.0782,0.243,25.9
+MX-03p2z7827,06x,ICT,0.0591,0.2871,6.4
+MX-03p2z7827,01x,Education,0.0481,0.1825,34.9
+MX-03p2z7827,10x,Services,0.0281,0.257,12.7
+MX-03p2z7827,08x,"Agriculture, forestry, fisheries and veterinary",0.024,0.1918,33.9
+MX-03p2z7827,00x,Generic programmes,0.006,0.2572,25.6
+MX-03rzb4f20,07x,"Engineering, manufacturing and construction",0.2617,0.2208,17.7
+MX-03rzb4f20,05x,"Natural sciences, mathematics and statistics",0.1508,0.2064,38.2
+MX-03rzb4f20,04x,"Business, administration and law",0.1199,0.257,12.7
+MX-03rzb4f20,09x,Health and welfare,0.0929,0.1235,45.5
+MX-03rzb4f20,02x,Arts and humanities,0.0869,0.2637,24.1
+MX-03rzb4f20,03x,"Social sciences, journalism and information",0.0799,0.243,25.9
+MX-03rzb4f20,01x,Education,0.0639,0.1825,34.9
+MX-03rzb4f20,08x,"Agriculture, forestry, fisheries and veterinary",0.0519,0.1918,33.9
+MX-03rzb4f20,06x,ICT,0.045,0.2871,6.4
+MX-03rzb4f20,10x,Services,0.039,0.257,12.7
+MX-03rzb4f20,00x,Generic programmes,0.008,0.2572,25.6
+MX-03yvabt26,05x,"Natural sciences, mathematics and statistics",0.179,0.2064,38.2
+MX-03yvabt26,08x,"Agriculture, forestry, fisheries and veterinary",0.16,0.1918,33.9
+MX-03yvabt26,01x,Education,0.138,0.1825,34.9
+MX-03yvabt26,04x,"Business, administration and law",0.116,0.257,12.7
+MX-03yvabt26,03x,"Social sciences, journalism and information",0.115,0.243,25.9
+MX-03yvabt26,02x,Arts and humanities,0.101,0.2637,24.1
+MX-03yvabt26,10x,Services,0.083,0.257,12.7
+MX-03yvabt26,09x,Health and welfare,0.061,0.1235,45.5
+MX-03yvabt26,07x,"Engineering, manufacturing and construction",0.023,0.2208,17.7
+MX-03yvabt26,00x,Generic programmes,0.014,0.2572,25.6
+MX-03yvabt26,06x,ICT,0.01,0.2871,6.4
+MX-043xj7k26,04x,"Business, administration and law",0.1695,0.257,12.7
+MX-043xj7k26,07x,"Engineering, manufacturing and construction",0.1486,0.2208,17.7
+MX-043xj7k26,09x,Health and welfare,0.1386,0.1235,45.5
+MX-043xj7k26,05x,"Natural sciences, mathematics and statistics",0.1216,0.2064,38.2
+MX-043xj7k26,03x,"Social sciences, journalism and information",0.1176,0.243,25.9
+MX-043xj7k26,02x,Arts and humanities,0.0937,0.2637,24.1
+MX-043xj7k26,01x,Education,0.0698,0.1825,34.9
+MX-043xj7k26,06x,ICT,0.0578,0.2871,6.4
+MX-043xj7k26,10x,Services,0.0379,0.257,12.7
+MX-043xj7k26,08x,"Agriculture, forestry, fisheries and veterinary",0.0369,0.1918,33.9
+MX-043xj7k26,00x,Generic programmes,0.008,0.2572,25.6
+MX-04ctjby61,05x,"Natural sciences, mathematics and statistics",0.1618,0.2064,38.2
+MX-04ctjby61,04x,"Business, administration and law",0.1369,0.257,12.7
+MX-04ctjby61,08x,"Agriculture, forestry, fisheries and veterinary",0.1309,0.1918,33.9
+MX-04ctjby61,01x,Education,0.1239,0.1825,34.9
+MX-04ctjby61,03x,"Social sciences, journalism and information",0.1229,0.243,25.9
+MX-04ctjby61,02x,Arts and humanities,0.0999,0.2637,24.1
+MX-04ctjby61,10x,Services,0.0719,0.257,12.7
+MX-04ctjby61,09x,Health and welfare,0.0709,0.1235,45.5
+MX-04ctjby61,07x,"Engineering, manufacturing and construction",0.049,0.2208,17.7
+MX-04ctjby61,06x,ICT,0.02,0.2871,6.4
+MX-04ctjby61,00x,Generic programmes,0.012,0.2572,25.6
+MX-04ee58018,07x,"Engineering, manufacturing and construction",0.184,0.2208,17.7
+MX-04ee58018,04x,"Business, administration and law",0.142,0.257,12.7
+MX-04ee58018,05x,"Natural sciences, mathematics and statistics",0.141,0.2064,38.2
+MX-04ee58018,03x,"Social sciences, journalism and information",0.105,0.243,25.9
+MX-04ee58018,09x,Health and welfare,0.104,0.1235,45.5
+MX-04ee58018,02x,Arts and humanities,0.092,0.2637,24.1
+MX-04ee58018,01x,Education,0.077,0.1825,34.9
+MX-04ee58018,08x,"Agriculture, forestry, fisheries and veterinary",0.06,0.1918,33.9
+MX-04ee58018,10x,Services,0.044,0.257,12.7
+MX-04ee58018,06x,ICT,0.043,0.2871,6.4
+MX-04ee58018,00x,Generic programmes,0.008,0.2572,25.6
+MX-04hhneb29,04x,"Business, administration and law",0.2098,0.257,12.7
+MX-04hhneb29,03x,"Social sciences, journalism and information",0.1439,0.243,25.9
+MX-04hhneb29,05x,"Natural sciences, mathematics and statistics",0.1039,0.2064,38.2
+MX-04hhneb29,02x,Arts and humanities,0.1009,0.2637,24.1
+MX-04hhneb29,07x,"Engineering, manufacturing and construction",0.1009,0.2208,17.7
+MX-04hhneb29,01x,Education,0.0929,0.1825,34.9
+MX-04hhneb29,09x,Health and welfare,0.0749,0.1235,45.5
+MX-04hhneb29,06x,ICT,0.0599,0.2871,6.4
+MX-04hhneb29,08x,"Agriculture, forestry, fisheries and veterinary",0.0589,0.1918,33.9
+MX-04hhneb29,10x,Services,0.046,0.257,12.7
+MX-04hhneb29,00x,Generic programmes,0.008,0.2572,25.6
+MX-04mrrw205,04x,"Business, administration and law",0.1459,0.257,12.7
+MX-04mrrw205,05x,"Natural sciences, mathematics and statistics",0.1419,0.2064,38.2
+MX-04mrrw205,09x,Health and welfare,0.1329,0.1235,45.5
+MX-04mrrw205,07x,"Engineering, manufacturing and construction",0.1309,0.2208,17.7
+MX-04mrrw205,03x,"Social sciences, journalism and information",0.1229,0.243,25.9
+MX-04mrrw205,02x,Arts and humanities,0.0929,0.2637,24.1
+MX-04mrrw205,01x,Education,0.0839,0.1825,34.9
+MX-04mrrw205,08x,"Agriculture, forestry, fisheries and veterinary",0.0619,0.1918,33.9
+MX-04mrrw205,10x,Services,0.046,0.257,12.7
+MX-04mrrw205,06x,ICT,0.032,0.2871,6.4
+MX-04mrrw205,00x,Generic programmes,0.009,0.2572,25.6
+MX-04q0r6m34,07x,"Engineering, manufacturing and construction",0.175,0.2208,17.7
+MX-04q0r6m34,04x,"Business, administration and law",0.157,0.257,12.7
+MX-04q0r6m34,05x,"Natural sciences, mathematics and statistics",0.129,0.2064,38.2
+MX-04q0r6m34,09x,Health and welfare,0.126,0.1235,45.5
+MX-04q0r6m34,03x,"Social sciences, journalism and information",0.103,0.243,25.9
+MX-04q0r6m34,02x,Arts and humanities,0.093,0.2637,24.1
+MX-04q0r6m34,01x,Education,0.068,0.1825,34.9
+MX-04q0r6m34,06x,ICT,0.06,0.2871,6.4
+MX-04q0r6m34,08x,"Agriculture, forestry, fisheries and veterinary",0.042,0.1918,33.9
+MX-04q0r6m34,10x,Services,0.039,0.257,12.7
+MX-04q0r6m34,00x,Generic programmes,0.008,0.2572,25.6
+MX-054tbkd46,04x,"Business, administration and law",0.181,0.257,12.7
+MX-054tbkd46,09x,Health and welfare,0.135,0.1235,45.5
+MX-054tbkd46,03x,"Social sciences, journalism and information",0.122,0.243,25.9
+MX-054tbkd46,05x,"Natural sciences, mathematics and statistics",0.121,0.2064,38.2
+MX-054tbkd46,02x,Arts and humanities,0.099,0.2637,24.1
+MX-054tbkd46,01x,Education,0.086,0.1825,34.9
+MX-054tbkd46,07x,"Engineering, manufacturing and construction",0.074,0.2208,17.7
+MX-054tbkd46,06x,ICT,0.064,0.2871,6.4
+MX-054tbkd46,08x,"Agriculture, forestry, fisheries and veterinary",0.06,0.1918,33.9
+MX-054tbkd46,10x,Services,0.049,0.257,12.7
+MX-054tbkd46,00x,Generic programmes,0.009,0.2572,25.6
+MX-058cjye32,07x,"Engineering, manufacturing and construction",0.325,0.2208,17.7
+MX-058cjye32,04x,"Business, administration and law",0.136,0.257,12.7
+MX-058cjye32,05x,"Natural sciences, mathematics and statistics",0.134,0.2064,38.2
+MX-058cjye32,02x,Arts and humanities,0.086,0.2637,24.1
+MX-058cjye32,09x,Health and welfare,0.078,0.1235,45.5
+MX-058cjye32,03x,"Social sciences, journalism and information",0.07,0.243,25.9
+MX-058cjye32,06x,ICT,0.065,0.2871,6.4
+MX-058cjye32,01x,Education,0.047,0.1825,34.9
+MX-058cjye32,10x,Services,0.028,0.257,12.7
+MX-058cjye32,08x,"Agriculture, forestry, fisheries and veterinary",0.025,0.1918,33.9
+MX-058cjye32,00x,Generic programmes,0.006,0.2572,25.6
+MX-059sp8j34,07x,"Engineering, manufacturing and construction",0.4645,0.2208,17.7
+MX-059sp8j34,06x,ICT,0.0989,0.2871,6.4
+MX-059sp8j34,04x,"Business, administration and law",0.0949,0.257,12.7
+MX-059sp8j34,05x,"Natural sciences, mathematics and statistics",0.0779,0.2064,38.2
+MX-059sp8j34,09x,Health and welfare,0.0579,0.1235,45.5
+MX-059sp8j34,02x,Arts and humanities,0.0519,0.2637,24.1
+MX-059sp8j34,03x,"Social sciences, journalism and information",0.047,0.243,25.9
+MX-059sp8j34,10x,Services,0.04,0.257,12.7
+MX-059sp8j34,01x,Education,0.036,0.1825,34.9
+MX-059sp8j34,08x,"Agriculture, forestry, fisheries and veterinary",0.026,0.1918,33.9
+MX-059sp8j34,00x,Generic programmes,0.005,0.2572,25.6
+MX-05fj8cf83,07x,"Engineering, manufacturing and construction",0.2192,0.2208,17.7
+MX-05fj8cf83,04x,"Business, administration and law",0.1962,0.257,12.7
+MX-05fj8cf83,03x,"Social sciences, journalism and information",0.1091,0.243,25.9
+MX-05fj8cf83,05x,"Natural sciences, mathematics and statistics",0.1001,0.2064,38.2
+MX-05fj8cf83,02x,Arts and humanities,0.0941,0.2637,24.1
+MX-05fj8cf83,09x,Health and welfare,0.0851,0.1235,45.5
+MX-05fj8cf83,06x,ICT,0.0811,0.2871,6.4
+MX-05fj8cf83,01x,Education,0.0591,0.1825,34.9
+MX-05fj8cf83,10x,Services,0.03,0.257,12.7
+MX-05fj8cf83,08x,"Agriculture, forestry, fisheries and veterinary",0.02,0.1918,33.9
+MX-05fj8cf83,00x,Generic programmes,0.006,0.2572,25.6
+MX-05g1mh260,07x,"Engineering, manufacturing and construction",0.1592,0.2208,17.7
+MX-05g1mh260,05x,"Natural sciences, mathematics and statistics",0.1512,0.2064,38.2
+MX-05g1mh260,04x,"Business, administration and law",0.1331,0.257,12.7
+MX-05g1mh260,03x,"Social sciences, journalism and information",0.1071,0.243,25.9
+MX-05g1mh260,09x,Health and welfare,0.1011,0.1235,45.5
+MX-05g1mh260,02x,Arts and humanities,0.0921,0.2637,24.1
+MX-05g1mh260,01x,Education,0.0871,0.1825,34.9
+MX-05g1mh260,08x,"Agriculture, forestry, fisheries and veterinary",0.0771,0.1918,33.9
+MX-05g1mh260,10x,Services,0.0501,0.257,12.7
+MX-05g1mh260,06x,ICT,0.033,0.2871,6.4
+MX-05g1mh260,00x,Generic programmes,0.009,0.2572,25.6
+MX-05vss7635,04x,"Business, administration and law",0.2428,0.257,12.7
+MX-05vss7635,03x,"Social sciences, journalism and information",0.1668,0.243,25.9
+MX-05vss7635,07x,"Engineering, manufacturing and construction",0.1309,0.2208,17.7
+MX-05vss7635,02x,Arts and humanities,0.0989,0.2637,24.1
+MX-05vss7635,09x,Health and welfare,0.0919,0.1235,45.5
+MX-05vss7635,05x,"Natural sciences, mathematics and statistics",0.0769,0.2064,38.2
+MX-05vss7635,01x,Education,0.0749,0.1825,34.9
+MX-05vss7635,06x,ICT,0.0659,0.2871,6.4
+MX-05vss7635,10x,Services,0.029,0.257,12.7
+MX-05vss7635,08x,"Agriculture, forestry, fisheries and veterinary",0.016,0.1918,33.9
+MX-05vss7635,00x,Generic programmes,0.006,0.2572,25.6
+MX-05xwcq167,04x,"Business, administration and law",0.1708,0.257,12.7
+MX-05xwcq167,07x,"Engineering, manufacturing and construction",0.1558,0.2208,17.7
+MX-05xwcq167,05x,"Natural sciences, mathematics and statistics",0.1239,0.2064,38.2
+MX-05xwcq167,03x,"Social sciences, journalism and information",0.1229,0.243,25.9
+MX-05xwcq167,09x,Health and welfare,0.1009,0.1235,45.5
+MX-05xwcq167,02x,Arts and humanities,0.0939,0.2637,24.1
+MX-05xwcq167,01x,Education,0.0799,0.1825,34.9
+MX-05xwcq167,08x,"Agriculture, forestry, fisheries and veterinary",0.0519,0.1918,33.9
+MX-05xwcq167,06x,ICT,0.05,0.2871,6.4
+MX-05xwcq167,10x,Services,0.042,0.257,12.7
+MX-05xwcq167,00x,Generic programmes,0.008,0.2572,25.6

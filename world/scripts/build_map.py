@@ -55,7 +55,7 @@ def main():
             num((prox.get(r["id"]) or {}).get("conferences_2016_2025", "")),
         ])
     out = {
-        "built": "2026-12-25", "n": len(rows), "no_place": miss, "groups": names,
+        "built": "2026-12-29", "n": len(rows), "no_place": miss, "groups": names,
         "fields": ["id", "name", "short", "where", "country", "ed", "lat", "lng", "site", "town",
                    "papers", "top10", "profile", "ai", "age", "retractions", "tuition", "group",
                    "near", "stations", "pax", "conf"],

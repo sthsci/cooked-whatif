@@ -138,7 +138,8 @@ def derive():
              "iran, islamic republic of": "iran", "islamic republic of": "iran", "taiwan, province of china": "taiwan", "province of china": "taiwan",
              "united states of america": "united states", "uk": "united kingdom", "u.k.": "united kingdom", "usa": "united states", "u.s.a.": "united states",
              "p.r. china": "china", "pr china": "china", "peoples republic of china": "china", "people's republic of china": "china",
-             "hong kong sar": "hong kong", "macau sar": "macao", "macau": "macao", "czech republic": "czechia", "the netherlands": "netherlands",
+             "hong kong sar": "hong kong", "macau sar": "macau", "macao sar": "macau", "macao": "macau", "czech republic": "czechia", "ceska republika": "czechia",
+             "turkiye": "turkey", "korea (south)": "south korea", "the netherlands": "netherlands",
              "republic of singapore": "singapore", "kingdom of saudi arabia": "saudi arabia", "uae": "united arab emirates"}
     # towns that conference listings may call by an older or another name. Only the ones that help are kept: see below.
     MAYBE = {"bangalore": "bengaluru", "bombay": "mumbai", "calcutta": "kolkata", "madras": "chennai", "peking": "beijing",
@@ -154,7 +155,7 @@ def derive():
     have = {t for t, _ in towns}
     town_alias = {a: b for a, b in MAYBE.items() if b in have and a not in have}
     # a town whose country sits inside China's listings
-    in_china = {t for (t, c) in towns if c in ("hong kong", "macao")}
+    in_china = {t for (t, c) in towns if c in ("hong kong", "macau")}
     count, years = {}, {}
     for loc, year, _ in json.loads((WORK / "events.json").read_text()):
         parts = [fold(x) for x in str(loc).split(",") if fold(x)]
@@ -163,7 +164,7 @@ def derive():
         if len(parts) > 2 and alias.get(", ".join(parts[-2:])): country = alias[", ".join(parts[-2:])]
         town = re.sub(r"^(the )?city of |\s*\(.*\)$", "", town)
         town = town_alias.get(town, town)
-        if country == "china" and town in in_china: country = "hong kong" if town == "hong kong" else "macao"
+        if country == "china" and town in in_china: country = "hong kong" if town == "hong kong" else "macau"
         key = (town, country)
         if key not in towns and town in in_china: key = (town, "hong kong")
         if key in towns:
@@ -175,7 +176,7 @@ def derive():
             key = (fold(P[i]["where"]), fold(W[i]["country"]))
             w.writerow([i, near2[i], near10[i], pax[i], apname[i], count.get(key, 0)])
     print(f"{len(uni)} universities; {sum(1 for i, _ in uni if near2[i])} have a station within 2 km; "
-          f"{sum(1 for i, _ in uni if pax[i])} an airport within 100 km; {len(count)} towns held a conference")
+          f"{sum(1 for i, _ in uni if pax[i])} an airport within 100 km; {sum(count.values()):,} conferences in {len(count):,} of {len(towns):,} towns")
 
 
 if __name__ == "__main__":

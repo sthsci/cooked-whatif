@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT.parent / "world" / "scripts"))
 import pandas as pd
 import leiden_fields as L
 
-REG = {"US": "us", "CA": "ca", "MX": "la", "AU": "anz", "CN": "ea", "JP": "ea", "MY": "sa", "IN": "sa", "TH": "sa", "IL": "me"}      # the rest is Europe
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts")); from regions import region_of_student  # the same regions as the rest of the site
 CNAME = {"US": "US", "NL": "Netherlands", "CZ": "Czechia"}
 
 OUT = {"043mz5j54": "University of California, San Francisco", "04twxam07": "MD Anderson Cancer Center"}
@@ -113,7 +113,7 @@ def main():
         if r.ror not in why or r.ror in have or r.ror in OUT: continue
         d = json.load(urllib.request.urlopen(urllib.request.Request("https://api.ror.org/v2/organizations/" + r.ror, headers={"User-Agent": "cooked-whatif-site/1.0"}), timeout=60)); time.sleep(.2)
         g = d["locations"][0]["geonames_details"]; wd = next(e.get("preferred") or e["all"][0] for e in d["external_ids"] if e["type"] == "wikidata"); s = SHORT[r.ror]; cc = g["country_code"]
-        rows.append(dict(id=slug(s), name=NAME.get(r.ror, r.name), short=s, ror=r.ror, wikidata=wd, cc=cc, country=CNAME.get(cc, g["country_name"]), region=REG.get(cc, "eu"), lat=round(g["lat"], 5), lng=round(g["lng"], 5), by_research=False, by_icpc=False, by_cs=False, by_eee=False, by_tech=False, by_country=False))
+        rows.append(dict(id=slug(s), name=NAME.get(r.ror, r.name), short=s, ror=r.ror, wikidata=wd, cc=cc, country=CNAME.get(cc, g["country_name"]), region=region_of_student(cc), lat=round(g["lat"], 5), lng=round(g["lng"], 5), by_research=False, by_icpc=False, by_cs=False, by_eee=False, by_tech=False, by_country=False))
     o = pd.concat([u, pd.DataFrame(rows)], ignore_index=True).fillna(""); o["by_science"] = [x in why for x in o.ror]
     assert o.id.is_unique and o.ror.is_unique and o.short.is_unique and o.wikidata.is_unique
     o.to_csv(ROOT / "data" / "universities.csv", index=False); (ROOT / "data" / "third_round").mkdir(exist_ok=True)

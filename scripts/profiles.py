@@ -21,7 +21,9 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SUBJECTS = ["cs", "eee", "biology", "biochemistry", "chemistry", "physics", "materials", "pure-maths", "applied-maths"]
+sys.path.insert(0, str(ROOT / "scripts"))
+from regions import region_of  # noqa: E402
+SUBJECTS = ["cs", "statistics", "applied-maths", "pure-maths", "eee", "mechanical", "aerospace", "civil", "chemical-eng", "biomedical-eng", "industrial", "energy", "materials", "physics", "chemistry", "biology", "biochemistry"]
 FIELDS = ["cell-immunology", "t-cells", "b-cells", "nk-cells", "cell-cycle", "developmental-biology", "cancer-plasticity", "nanomedicine", "theoretical-physics", "particle-physics", "polymers", "optoelectronics", "nanocatalysis", "batteries", "mathematical-biology", "scientific-ml", "ai-research"]
 MEASURES = [  # key, name, unit in the table, decimals, what it is
     ("research", "Research volume", "papers", 0, "Papers from 2021–2024, as the Leiden Ranking counts them"),
@@ -51,10 +53,10 @@ def fold(s):
 
 def other_names(rows, folder):
     """Acronyms and names in other languages, from ROR."""
+    old = ROOT / "assets" / "find.js"          # the ones found before stay, so a folder need only hold the new universities
+    out = {r[0]: r[4] for r in json.loads(re.search(r"\[.*\]", old.read_text(), re.S).group(0)) if r[4]} if old.exists() else {}
     if not folder:
-        old = ROOT / "assets" / "find.js"
-        return {r[0]: r[4] for r in json.loads(re.search(r"\[.*\]", old.read_text(), re.S).group(0)) if r[4]} if old.exists() else {}
-    out = {}
+        return out
     for r in rows:
         f = Path(folder) / f"{r['ror'][-9:]}.json"
         if not r["ror"] or not f.exists():
@@ -111,14 +113,14 @@ def field(key):
 
 def leaders(unis, tag, n=10):
     """The home page's list: the ten highest retraction rates, of universities with at least 1,000 papers."""
-    row = lambda u, v: [u[0], u[1], u[2], u[0].split(":")[0], u[4] if u[3] == u[4] or u[3] in ("England", "Scotland", "Wales", "Northern Ireland") else f"{u[3]}, {u[4]}" if u[4] not in u[3] else u[3], v, u[15]]
+    row = lambda u, v: [u[0], u[1], u[2], region_of(u[0]), u[4] if u[3] == u[4] or u[3] in ("England", "Scotland", "Wales", "Northern Ireland") else f"{u[3]}, {u[4]}" if u[4] not in u[3] else u[3], v, u[15]]
     # the highest retraction rates first
     worst = sorted((u for u in unis if u[6][10] is not None and u[6][0] and u[6][0] >= 1000), key=lambda u: -u[6][10])
     out = {"retract": [row(u, u[6][10]) for u in worst[:n]]}
     # and the whole field behind them: the retraction rate against the share of highly cited papers,
     # both measured, for every university Leiden covers with at least 1,000 papers
     pts = [u for u in unis if u[6][1] is not None and u[6][10] is not None and "c" not in u[7] and u[6][0] and u[6][0] >= 1000]
-    out["scatter"] = [[u[0], u[1], u[0].split(":")[0], round(u[6][1], 1), round(u[6][10], 1)] for u in pts]
+    out["scatter"] = [[u[0], u[1], region_of(u[0]), round(u[6][1], 1), round(u[6][10], 1)] for u in pts]
     out["fields"] = []  # each research field and the place Claude thinks most brilliant
     for k in FIELDS:
         d = js(f"students/{k}/data.js"); u = max(d["places"], key=lambda u: u[10][0])
@@ -130,17 +132,17 @@ def coverage(unis, A):
     """For the methods page: what is measured, what is estimated and what is missing, by measure and region."""
     est = dict(research="p", impact="c", ai="f", hands_on="f", stem="f", health="f", arts="f", tuition="t")
     weight = {f["key"]: f.get("weight") if f["space"] else None for f in A["features"]}
-    eds = list(dict.fromkeys(u[0].split(":")[0] for u in unis))
+    eds = list(dict.fromkeys(region_of(u[0]) for u in unis))
     rows = []
     for j, (key, label, unit, _, what) in enumerate(MEASURES):
         cell = []
         for ed in eds:
-            us = [u for u in unis if u[0].startswith(ed + ":")]
+            us = [u for u in unis if region_of(u[0]) == ed]
             have = [u for u in us if u[6][j] is not None]
             e = sum(est[key] in u[7] for u in have) if key in est else 0
             cell.append([len(have) - e, e])
         rows.append([key, label, what, weight.get(key), cell])
-    return dict(eds=eds, sizes=[sum(u[0].startswith(e + ":") for u in unis) for e in eds], measures=rows, fidelity=A["fidelity"])
+    return dict(eds=eds, sizes=[sum(region_of(u[0]) == e for u in unis) for e in eds], measures=rows, fidelity=A["fidelity"])
 
 
 def num(v, nd):
@@ -166,7 +168,7 @@ def main():
         q = R[r["id"]]
         raw = [num(r["pubs"], 0), num(r["top10"], 1), num(r["fame"], 0), num(r["ai"], 3), num(r["physical"], 1), num(r["age"], 0), num(r["women"], 1),
                num(r["stem"], 1), num(r["health"], 1), num(r["arts_hums"], 1), num(q["rate_per_10000"], 1), num(A["tuition"]["usd"][i], 0)]
-        flags = ("p" if r["pubs_est"] == "True" else "") + ("c" if r["top10_est"] == "True" else "") + ("f" if "proxy" in r["field_source"] else "") + ("t" if A["tuition"]["basis"][i] == "c" else "")
+        flags = ("p" if r["pubs_est"] == "True" else "") + ("c" if r["top10_est"] == "True" else "") + ("f" if r["field_source"] in ("research proxy", "publications (estimate)") else "") + ("t" if A["tuition"]["basis"][i] == "c" else "")
         unis.append([r["id"], r["name"], r["short"] if r["short"] != r["name"] else "", r["where"], r["country"], num(r["founded"], 0), raw, flags,
                      km["memb"][i], [A["umap"]["xy"][2 * i], A["umap"]["xy"][2 * i + 1]], A["near"][i], A["abroad"][i], A["hype"]["z"][i],
                      [int(q["papers_2015_2024"] or 0), int(q["retracted"] or 0), num(q["range_low"], 1), num(q["range_high"], 1)] + [int(q[k] or 0) for k in ("in_retraction_watch", "copy", "mill", "data", "ethics", "error")],
@@ -174,7 +176,7 @@ def main():
     tag = {u[0]: u[15] for u in unis}
     ror_of = {r["id"]: r["ror"] for r in csv.DictReader(open(ROOT / "students" / "data" / "universities.csv"))}
     by_slug = {k: tag[by_ror[v]] for k, v in ror_of.items() if v in by_ror}
-    out = dict(measures=MEASURES, groups=[[g["name"], g["desc"], g["n"]] for g in km["groups"]], subjects=[s[0] for s in subs], unis=unis)
+    out = dict(measures=MEASURES, groups=[[g["name"], g["desc"], g["n"]] for g in km["groups"]], subjects=[s[0] for s in subs], ed=[region_of(u[0]) for u in unis], unis=unis)
     (ROOT / "university").mkdir(exist_ok=True)
     (ROOT / "university" / "data.js").write_text("window.PROFILES = " + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n")
     order = sorted(range(len(rows)), key=lambda i: -(float(rows[i]["pubs"] or 0)))

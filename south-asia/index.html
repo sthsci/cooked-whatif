@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
 <script src="../assets/figure.js?v=86c174cb"></script>
-<script src="../assets/nav.js?v=3ac44f2a"></script>
+<script src="../assets/nav.js?v=7cf0ecba"></script>
 <style>
 :root {
   color-scheme: light;
@@ -170,6 +170,7 @@ html[data-access="on"] .res:has(#famHeat, #rankHeat) { grid-column: 1 / -1; }
 .card ul.subj li { display: grid; grid-template-columns: 1fr 34px 36px 34px; gap: 6px; align-items: center; padding: 2px 0; font-variant-numeric: tabular-nums; font-size: 12.5px; }
 .card ul.subj .nm { position: relative; z-index: 0; padding: 1px 0 1px 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card ul.subj .nm::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--w) * 100%); background: var(--chip); border-radius: 3px; z-index: -1; }
+.card ul.subj.hat .nm::before { background: var(--hatch-soft); }
 .card ul.subj .sh, .card ul.subj .ai, .card ul.subj .py { text-align: right; color: var(--ink-2); }
 .card a { color: inherit; }
 .cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 8px 36px; }
@@ -227,17 +228,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/south-asia.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The map of 3,424 universities, with those of this edition in colour">
+<meta property="og:image:alt" content="The map of 3,793 universities, with those of this edition in colour">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="AI Exposure of Universities in South and Southeast Asia">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_publication_date" content="2026/12/29">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=3ac44f2a"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=3ac44f2a">
-<script src="../assets/motion.js?v=3ac44f2a" defer></script>
-<script src="../assets/savechart.js?v=3ac44f2a" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Exposure of Universities in South and Southeast Asia","description":"How exposed to AI is your university? 564 universities in South and Southeast Asia, placed by the AI exposure of their fields (estimated from research output), fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/south-asia/","version":"2026.12","dateModified":"2026-12-27","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://data.gov.sg","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,424 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/south-asia","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=7cf0ecba"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=7cf0ecba">
+<script src="../assets/motion.js?v=7cf0ecba" defer></script>
+<script src="../assets/savechart.js?v=7cf0ecba" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Exposure of Universities in South and Southeast Asia","description":"How exposed to AI is your university? 564 universities in South and Southeast Asia, placed by the AI exposure of their fields (estimated from research output), fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/south-asia/","version":"2026.12","dateModified":"2026-12-29","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://data.gov.sg","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,793 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/south-asia","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -1248,7 +1249,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div class="dl">${order.map(d => { const v = val(p, d.key); const on = axes.includes(d.key); const r = pctRank(d.key, v); const m = p.missing.has(d.key);
         return `<span class="k${on ? " on" : ""}" title="${esc(d.long)}">${esc(d.label)}</span><span class="v">${m ? "n/a" : d.fmt(v)}${d.est && !m ? `<sup title="estimated from research output" style="color:var(--ink-3);margin-left:3px;font-size:9.5px">est.</sup>` : ""}</span><span class="bar${on ? " on" : ""}" title="higher than ${Math.round(r * 100)}% of universities">${m ? "" : `<i style="left:calc(${(r * 100).toFixed(1)}% - 1px)"></i>`}</span>`; }).join("")}</div>
       <div class="sec"><span>Biggest broad fields <span title="estimated from research output" style="font-weight:400">(est.)</span></span><span>share · AI · hands-on</span></div>
-      <ul class="subj">${subj}</ul>
+      <ul class="subj hat">${subj}</ul>
       <div class="sec"><span>Closest on the Bonsai tree</span><span></span></div>
       <div class="note" style="color:var(--ink-2)">${(AN.near[p.id] || []).map(id => esc((BY_ID.get(id) || {}).short || id)).join(" · ")}</div>
       ${leagueHTML(p)}

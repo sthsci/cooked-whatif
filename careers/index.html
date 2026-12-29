@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Career paths: where a PhD leads, in five fields (pilot)</title>
 <meta name="description" content="Where PhDs in mathematics, computing, theoretical physics, experimental physics and the life sciences were ten years on: who has a faculty or group-leader post, how long it took, and who works for a company. Counts over groups from public ORCID and INSPIRE records. Built with Claude as a test.">
-<script src="../assets/nav.js?v=3ac44f2a"></script>
+<script src="../assets/nav.js?v=7cf0ecba"></script>
 <style>
 :root {
   color-scheme: light;
@@ -181,13 +181,13 @@ table.off { margin-bottom: 9px; } table.off tr.on td { font-weight: 700; backgro
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Career paths: where a PhD leads, in five fields (pilot)">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_publication_date" content="2026/12/29">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=3ac44f2a"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=3ac44f2a">
-<script src="../assets/motion.js?v=3ac44f2a" defer></script>
-<script src="../assets/savechart.js?v=3ac44f2a" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Career paths: where a PhD leads, in five fields (pilot)","description":"Where PhDs in mathematics, computing, theoretical physics, experimental physics and the life sciences were ten years on: who has a faculty or group-leader post, how long it took, and who works for a company. Counts over groups from public ORCID and INSPIRE records. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/careers/","version":"2026.12","dateModified":"2026-12-27","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2205.01833","https://orcid.org","https://doi.org/10.5281/zenodo.6347574","https://inspirehep.net"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,424 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/careers","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=7cf0ecba"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=7cf0ecba">
+<script src="../assets/motion.js?v=7cf0ecba" defer></script>
+<script src="../assets/savechart.js?v=7cf0ecba" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Career paths: where a PhD leads, in five fields (pilot)","description":"Where PhDs in mathematics, computing, theoretical physics, experimental physics and the life sciences were ten years on: who has a faculty or group-leader post, how long it took, and who works for a company. Counts over groups from public ORCID and INSPIRE records. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/careers/","version":"2026.12","dateModified":"2026-12-29","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2205.01833","https://orcid.org","https://doi.org/10.5281/zenodo.6347574","https://inspirehep.net"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,793 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/careers","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -320,8 +320,8 @@ table.off { margin-bottom: 9px; } table.off tr.on td { font-weight: 700; backgro
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-<script src="fields.js?v=8d19869b"></script>
-<script src="paths.js?v=9a72c157"></script>
+<script src="fields.js?v=909c904c"></script>
+<script src="paths.js?v=8becf227"></script>
 <script>
 (function () {
   "use strict";
@@ -566,7 +566,7 @@ table.off { margin-bottom: 9px; } table.off tr.on td { font-weight: 700; backgro
     const el = document.getElementById("fPanel");
     if (!f) { el.innerHTML = ""; return; }
     const self = css("--ink"), none = f.n - f.with_post - f.left_after_phd;
-    const regionParts = obj => ORDER.filter(k => obj[k]).map(k => ({ label: k === f.region ? `Elsewhere in ${label(k) === "US" ? "the US" : label(k) === "UK" ? "the UK" : label(k) === "EU" ? "the EU" : label(k)}` : label(k), v: obj[k], c: colour(k), k }));
+    const regionParts = obj => ORDER.filter(k => obj[k]).map(k => ({ label: k === f.region ? `Elsewhere in ${k === "me" ? "the Middle East" : label(k)}` : label(k), v: obj[k], c: colour(k), k }));
     const post = [{ label: `${f.name} itself`, v: f.post_stay, c: self, k: "self" }, ...regionParts(f.post_regions),
       { label: "No postdoc seen", v: none, c: css("--outcome"), k: "none" }, { label: "Stopped publishing after the PhD", v: f.left_after_phd, c: css("--outcome"), k: "left" }];
     const pi = [{ label: `${f.name} itself`, v: f.pi_stay, c: self, k: "self" }, ...regionParts(f.pi_regions),
@@ -757,6 +757,6 @@ table.off { margin-bottom: 9px; } table.off tr.on td { font-weight: 700; backgro
   let rt; window.addEventListener("resize", () => { if (!drawn || document.getElementById("deep").hidden) return; clearTimeout(rt); rt = setTimeout(() => { draw(); focusPanel(); }, 150); });
 })();
 </script>
-<script src="view.js?v=0b3933bf"></script>
+<script src="view.js?v=c1c00c9d"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@ consumption (PA.NUS.PRVT.PP), for the first calendar year of the fee's academic 
 latest; a country missing a year falls back to 2025, then 2024). Fees for 2026/27 therefore use 2025 factors, which
 overstates them in countries with high inflation (Turkey, Iran). Taiwan is not in the World Bank's data: its factor is the ADB's ICP 2021 GDP-level PPP relative to
 Hong Kong (NT$2.45 = HK$1; icp.adb.org, "2021 ICP Economy results: Taipei,China") times Hong Kong's 2021 household PPP.
-A fee of zero is zero everywhere; a non-zero fee with no factor (Syria, Yemen) is left out. Two universities charge
+A fee of zero is zero everywhere; a non-zero fee with no factor (Syria, Yemen, Eswatini, Liechtenstein, Monaco) is left out. Two universities charge
 part of the fee in a second currency (EXTRA); it is added after conversion to the national currency.
 """
 import re
@@ -23,7 +23,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "sources" / "tuition"
-REGIONS = ["us", "uk", "eu", "ca_anz", "ea", "sa", "me"]
+REGIONS = ["us", "uk", "eu", "eu_new", "ca_anz", "mx", "ea", "sa", "me", "af"]
 EURO = ["Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Estonia", "Finland", "France", "Germany", "Greece", "Ireland",
         "Italy", "Latvia", "Lithuania", "Luxembourg", "Malta", "Netherlands", "Portugal", "Slovakia", "Slovenia", "Spain"]
 COUNTRY = {  # name in world.csv: (ISO3, the currency of the World Bank's PPP factor)
@@ -40,6 +40,14 @@ COUNTRY = {  # name in world.csv: (ISO3, the currency of the World Bank's PPP fa
     "Syria": ("SYR", "SYP"), "Taiwan": ("TWN", "TWD"), "Thailand": ("THA", "THB"), "Turkey": ("TUR", "TRY"),
     "United Arab Emirates": ("ARE", "AED"), "United Kingdom": ("GBR", "GBP"), "United States": ("USA", "USD"),
     "Vietnam": ("VNM", "VND"), "Yemen": ("YEM", "YER"),
+    "Albania": ("ALB", "ALL"), "Andorra": ("AND", "EUR"), "Armenia": ("ARM", "AMD"), "Azerbaijan": ("AZE", "AZN"), "Belarus": ("BLR", "BYN"),
+    "Bosnia and Herzegovina": ("BIH", "BAM"), "Georgia": ("GEO", "GEL"), "Iceland": ("ISL", "ISK"), "Kosovo": ("XKX", "EUR"), "Liechtenstein": ("LIE", "CHF"),
+    "Moldova": ("MDA", "MDL"), "Monaco": ("MCO", "EUR"), "Montenegro": ("MNE", "EUR"), "North Macedonia": ("MKD", "MKD"), "Norway": ("NOR", "NOK"),
+    "Russia": ("RUS", "RUB"), "San Marino": ("SMR", "EUR"), "Serbia": ("SRB", "RSD"), "Switzerland": ("CHE", "CHF"), "Ukraine": ("UKR", "UAH"),
+    "Mexico": ("MEX", "MXN"), "Algeria": ("DZA", "DZD"), "Botswana": ("BWA", "BWP"), "Cameroon": ("CMR", "XAF"), "Eswatini": ("SWZ", "SZL"), "Ethiopia": ("ETH", "ETB"),
+    "Ghana": ("GHA", "GHS"), "Kenya": ("KEN", "KES"), "Libya": ("LBY", "LYD"), "Malawi": ("MWI", "MWK"), "Mauritius": ("MUS", "MUR"), "Morocco": ("MAR", "MAD"),
+    "Namibia": ("NAM", "NAD"), "Nigeria": ("NGA", "NGN"), "Rwanda": ("RWA", "RWF"), "Senegal": ("SEN", "XOF"), "South Africa": ("ZAF", "ZAR"), "Tanzania": ("TZA", "TZS"),
+    "Togo": ("TGO", "XOF"), "Tunisia": ("TUN", "TND"), "Uganda": ("UGA", "UGX"),
 }
 ISO3 = {"Austria": "AUT", "Belgium": "BEL", "Bulgaria": "BGR", "Croatia": "HRV", "Cyprus": "CYP", "Estonia": "EST",
         "Finland": "FIN", "France": "FRA", "Germany": "DEU", "Greece": "GRC", "Ireland": "IRL", "Italy": "ITA", "Latvia": "LVA",

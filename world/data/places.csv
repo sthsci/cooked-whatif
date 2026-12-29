@@ -197,6 +197,18 @@ eu:BG0022,42.1627,24.7451,Plovdiv,http://uard.bg/,wikidata
 eu:BG0006,43.2090,27.9235,Varna,http://www.ue-varna.bg/,wikidata
 eu:BG0027,42.6503,23.3525,Sofia,https://www.unwe.bg/,wikidata
 eu:BG0008,43.2122,27.9211,Varna,https://www.mu-varna.bg,wikidata
+eu:CH-02s376052,46.5203,6.5656,Lausanne,https://www.epfl.ch/,wikidata
+eu:CH-05a28rw58,47.3764,8.5479,Zurich,https://ethz.ch,wikidata
+eu:CH-02s6k3f65,47.5585,7.5835,Basel,https://www.unibas.ch,wikidata
+eu:CH-02k7v4d05,46.9500,7.4370,Bern,https://www.unibe.ch,wikidata
+eu:CH-022fs9h90,46.8062,7.1517,Fribourg,https://www.unifr.ch,wikidata
+eu:CH-01swzsf04,46.1990,6.1445,Geneva,https://www.unige.ch/,wikidata
+eu:CH-019whta54,46.5225,6.5794,Lausanne,https://www.unil.ch,wikidata
+eu:CH-00kgrkn83,47.0494,8.3122,Lucerne,https://www.unilu.ch,wikidata
+eu:CH-00vasag41,46.9939,6.9387,Neuchâtel,https://unine.ch,wikidata
+eu:CH-0561a3s31,47.4317,9.3747,Saint Gallen,https://www.unisg.ch/,wikidata
+eu:CH-02crff812,47.3747,8.5483,Zurich,https://uzh.ch/de.html,wikidata
+eu:CH-03c4atk17,46.0108,8.9582,Lugano,https://www.usi.ch/,wikidata
 eu:CY0003,34.6766,33.0442,Limassol,http://www.cut.ac.cy/en/,wikidata
 eu:CY0006,35.1602,33.3390,Nicosia,https://euc.ac.cy/,wikidata
 eu:CY0005,35.1795,33.3779,Nicosia,http://www.frederick.ac.cy,wikidata
@@ -338,7 +350,7 @@ eu:EE0004,58.3940,26.6847,Tartu,http://www.emu.ee/,wikidata
 eu:EE0003,59.4388,24.7717,Tallinn,https://www.tlu.ee/,wikidata
 eu:EE0002,59.3953,24.6718,Tallinn,https://taltech.ee/,wikidata
 eu:EE0001,58.3811,26.7199,Tartu,https://ut.ee,wikidata
-eu:ES0050,40.4519,-3.9844,Villanueva de la Cañada,,wikidata
+eu:ES0050,40.4519,-3.9844,Villanueva de la Cañada,https://www.uax.com,wikidata
 eu:ES0016,41.5003,2.1078,Cerdanyola del Vallès,https://www.uab.cat,wikidata
 eu:ES0038,40.5453,-3.6961,Madrid,https://www.uam.es,wikidata
 eu:ES0052,40.4467,-4.0050,Villanueva de la Cañada,https://www.ucjc.edu/,wikidata
@@ -914,6 +926,172 @@ eu:SK0004,48.3833,17.5892,Trnava,http://www.ucm.sk/,wikidata
 eu:SK0027,48.5730,19.1165,Zvolen,http://www.tuzvo.sk,wikidata
 eu:SK0015,48.3797,17.5868,Trnava,https://www.truni.sk/,wikidata
 eu:SK0019,49.2228,18.7400,Žilina,https://www.uniza.sk/,wikidata
+eu:ME0001,42.4419,19.2426,Podgorica,https://www.ucg.ac.me,wikidata
+eu:NO0009,59.9484,10.7686,Oslo,https://www.bi.no/,wikidata
+eu:NO0074,60.8812,11.5365,Elverum,https://www.inn.no/,wikidata
+eu:NO0043,59.9111,10.7460,Oslo,https://www.kristiania.no,wikidata
+eu:NO0025,62.7366,7.1093,Molde,https://www.himolde.no,wikidata
+eu:NO0018,67.2892,14.5605,Bodø,https://www.nord.no/,wikidata
+eu:NO0011,60.4229,5.3026,Bergen,https://www.nhh.no,wikidata
+eu:NO0005,59.6663,10.7679,Ås,https://www.nmbu.no,wikidata
+eu:NO0069,59.9211,10.7336,Oslo,https://www.oslomet.no,wikidata
+eu:NO0004,63.4195,10.4021,Trondheim,https://www.ntnu.edu,wikidata
+eu:NO0007,58.1638,8.0030,Kristiansand,https://www.uia.no,wikidata
+eu:NO0002,60.3879,5.3218,Bergen,https://www4.uib.no/,wikidata
+eu:NO0001,59.9400,10.7218,Oslo,https://www.uio.no/,wikidata
+eu:NO0070,59.6645,9.6442,Kongsberg,https://www.usn.no,wikidata
+eu:NO0006,58.9373,5.6972,Stavanger,https://www.uis.no,wikidata
+eu:NO0003,69.6798,18.9710,Tromsø,https://uit.no,wikidata
+eu:NO0072,59.9366,10.7057,Oslo,https://www.vid.no,wikidata
+eu:NO0035,62.1479,6.0826,Volda,https://www.hivolda.no,wikidata
+eu:NO0073,60.3691,5.3496,Bergen,https://www.hvl.no/,wikidata
+eu:RS0014,45.2448,19.8180,Novi Sad,https://www.privrednaakademija.edu.rs,wikidata
+eu:RS0013,44.8217,20.4629,Belgrade,https://unt.edu.rs,wikidata
+eu:RS0012,44.7822,20.4791,Belgrade,https://eng.singidunum.ac.rs/,wikidata
+eu:RS0001,44.8179,20.4507,Belgrade,http://www.bg.ac.rs/en/,wikidata
+eu:RS0004,44.0234,20.9220,Kragujevac,https://en.kg.ac.rs/,wikidata
+eu:RS0003,43.3228,21.8934,Niš,https://www.ni.ac.rs/,wikidata
+eu:RS0002,45.2475,19.8540,Novi Sad,https://www.uns.ac.rs,wikidata
+eu:XK0001,42.6588,21.1610,Prishtina,https://www.uni-pr.edu,wikidata
+eu:XK0002,42.2060,20.7253,Prizren,,wikidata
+eu:AZ-000y2g343,40.3677,49.8321,Baku,https://unec.edu.az,wikidata
+eu:UA-0027cag10,49.8339,24.0533,Lviv,https://new.meduniv.lviv.ua,wikidata
+eu:IT-0031wrj91,43.8028,11.2828,Florence,https://www.eui.eu/home,wikidata
+eu:IT-004fze387,45.6795,13.7750,Trieste,https://www.sissa.it/,wikidata
+eu:GB-00a0jsq62,51.5210,-0.1304,London,http://www.lshtm.ac.uk/,wikidata
+eu:RU-00a45v709,56.5003,84.9820,Tomsk,https://tpu.ru,ror
+eu:RU-00em04n91,55.8575,37.6919,Moscow,http://www.mgsu.ru/,wikidata
+eu:CY-00excyz84,35.1457,33.9071,Famagusta,https://www.emu.edu.tr/,wikidata
+eu:RU-00fycgp36,56.8328,60.5765,Yekaterinburg,https://usma.ru/,wikidata
+eu:RU-00hs7dr46,56.8441,60.6543,Yekaterinburg,http://urfu.ru,wikidata
+eu:GB-00hswnk62,54.5842,-5.9347,Belfast,https://www.qub.ac.uk,wikidata
+eu:RU-00pb8h375,55.7658,37.6847,Moscow,https://www.bmstu.ru/,wikidata
+eu:UA-00qk1f078,48.4331,35.0433,Dnipro,https://www.dnu.dp.ua/,wikidata
+eu:AM-00s8vne50,40.1816,44.5265,Yerevan,https://www.ysu.am,wikidata
+eu:UA-00syn5v21,50.4497,30.4608,Kyiv,https://www.kpi.ua,wikidata
+eu:RU-00v0z9322,55.9294,37.5214,Dolgoprudny,https://mipt.ru/en/,wikidata
+eu:AD-00w7mf142,42.4650,1.4906,Sant Julià de Lòria,https://www.uda.ad,wikidata
+eu:RU-00x5je630,47.2372,39.7122,Rostov-on-Don,https://donstu.ru/,wikidata
+eu:UA-00yp5c433,50.0000,36.2500,Kharkiv,https://www.kpi.kharkov.ua/ukr,wikidata
+eu:RU-010pmpe69,55.7025,37.5306,Moscow,https://msu.ru/en/,wikidata
+eu:RU-013pk4y14,55.7903,49.1426,Kazan,https://kazangmu.ru/,wikidata
+eu:DE-015qjqf64,52.3705,9.7332,Hanover,https://www.tiho-hannover.de/,ror
+eu:RU-017kqpz20,64.5500,40.5167,Arkhangelsk,https://narfu.ru/,wikidata
+eu:RU-018159086,55.6469,37.4919,Moscow,https://rsmu.ru/,wikidata
+eu:NL-018dfmf50,50.8790,5.9593,Heerlen,https://www.ou.nl,wikidata
+eu:RU-019vsm959,55.7275,37.6075,Moscow,https://en.misis.ru/,wikidata
+eu:UA-019z71x08,50.4564,30.4408,Kyiv,https://kneu.edu.ua/,wikidata
+eu:RU-01ae6h598,54.8186,56.0583,Ufa,http://www.rusoil.net/default.aspx?lang=2,wikidata
+eu:RU-01bb1zm18,56.2986,43.9813,Nizhny Novgorod,http://eng.unn.ru/,wikidata
+eu:FR-01c7wz417,45.7923,4.7083,Lyon,https://www.vetagro-sup.fr/,wikidata
+eu:FR-01cbtr271,45.7842,4.8694,Lyon,https://www.cpe.fr/,wikidata
+eu:IS-01db6h964,64.1406,-21.9494,Reykjavik,https://www.hi.is,wikidata
+eu:FR-01dkyve95,48.8627,2.2819,Paris,https://www.institut-agro.fr/,wikidata
+eu:RU-01e5ckr65,59.9339,30.3194,St Petersburg,https://www.herzen.spb.ru,wikidata
+eu:UA-01f74x078,50.4403,30.4299,Kyiv,https://nau.edu.ua,wikidata
+eu:RU-01hnrbb29,55.8007,37.5293,Moscow,https://www.fa.ru/,wikidata
+eu:LI-01qjrx392,47.1498,9.5162,Vaduz,https://www.uni.li,wikidata
+eu:UA-01s7y5e82,49.8405,24.0225,Lviv,https://lnu.edu.ua/,wikidata
+eu:UA-01t5m8p03,50.4528,30.5016,Kyiv,https://kubg.edu.ua,wikidata
+eu:RU-01t6bjk79,55.7596,37.5844,Moscow,https://rmanpo.ru/,wikidata
+eu:RU-01tv9ph92,47.2247,39.7286,Rostov-on-Don,https://sfedu.ru/,wikidata
+eu:UA-01w60n236,50.8922,34.8417,Sumy,https://sumdu.edu.ua/int/en/,wikidata
+eu:AT-01w6qp003,48.2553,16.4314,Vienna,https://www.vetmeduni.ac.at,wikidata
+eu:UA-01x3jjv63,48.6242,22.2947,Uzhhorod,https://en.wikipedia.org/wiki/Uzhhorod_National_University,ror
+eu:RU-01yecy831,56.4729,84.9493,Tomsk,https://www.ssmu.ru,wikidata
+eu:GB-01yp9g959,55.1478,-6.6722,Coleraine,https://www.ulster.ac.uk,wikidata
+eu:RU-01yqewm58,45.0194,39.0308,Krasnodar,https://www.kubsu.ru/,wikidata
+eu:RU-01zzkcm34,52.2628,104.2619,Irkutsk,https://www.istu.edu,wikidata
+eu:BY-021036w13,53.8939,27.5469,Minsk,https://bsu.by,wikidata
+eu:RU-023bq8521,59.9711,30.3201,St Petersburg,https://etu.ru/,wikidata
+eu:AL-023p15505,41.3135,19.4342,Durrës,https://uamd.edu.al,wikidata
+eu:RU-023znxa73,59.9419,30.2989,St Petersburg,https://spbu.ru/,wikidata
+eu:IT-025602r80,43.7203,10.4029,Pisa,https://www.santannapisa.it,wikidata
+eu:FR-025s1b152,50.6333,3.0461,Lille,https://www.univ-catholille.fr,wikidata
+eu:RU-0262qgk29,54.1879,45.1819,Saransk,https://mrsu.ru/ru/,wikidata
+eu:RU-029njb796,58.0075,56.1867,Perm,http://en.psu.ru/,wikidata
+eu:UA-02aaqv166,50.4419,30.5113,Kyiv,https://knu.ua,wikidata
+eu:RU-02b4gv182,55.8345,37.5502,Moscow,http://www.eng.timacad.ru/,wikidata
+eu:MD-02b82hk77,47.0307,28.8240,Chisinau,http://www.utm.md/en,wikidata
+eu:SM-02c8cxz64,43.9364,12.4460,City of San Marino,https://www.unirsm.sm,wikidata
+eu:UA-02cyra061,50.4698,30.4490,Kyiv,https://www.nuozu.edu.ua/,wikidata
+eu:RU-02dn9h927,55.6511,37.5050,Moscow,https://www.rudn.ru,wikidata
+eu:RU-02he2nc27,56.4695,84.9475,Tomsk,http://www.tsu.ru/,wikidata
+eu:BA-02hhwgd43,43.8667,18.4167,Sarajevo,https://unsa.ba,wikidata
+eu:MC-02kb5sz66,43.7345,7.4179,Monaco,https://www.monaco.edu/,wikidata
+eu:RU-02w1g0f30,54.7211,55.9445,Ufa,http://bashgmu.ru/,wikidata
+eu:MK-02wk2vx54,42.0004,21.4434,Skopje,https://www.ukim.edu.mk,wikidata
+eu:RU-02wnaj108,54.7208,55.9334,Ufa,https://uust.ru,wikidata
+eu:CY-02x8svs93,35.2267,33.3237,Nicosia,http://www.neu.edu.tr/en,wikidata
+eu:RU-02x91aj62,60.0062,30.3767,St Petersburg,https://www.spbstu.ru/,wikidata
+eu:RU-02yqqv993,55.7281,37.5750,Moscow,https://www.sechenov.ru/,wikidata
+eu:RU-02z5czc07,53.1871,50.0940,Samara,http://www.samsmu.ru,wikidata
+eu:RU-033zpbv42,55.8098,37.5001,Moscow,https://mai.ru,wikidata
+eu:RU-035k4m812,59.9572,30.3508,St Petersburg,https://www.vmeda.org,wikidata
+eu:RU-036yvre49,55.3510,86.0930,Kemerovo,http://www.kemsu.ru/Page/Main,wikidata
+eu:RU-03a9mf398,55.6580,37.4784,Moscow,https://mpgu.su/,wikidata
+eu:UA-03aph1990,47.8180,35.1845,Zaporizhzhya,https://zp.edu.ua,wikidata
+eu:IT-03aydme10,43.7196,10.4002,Pisa,https://www.sns.it,wikidata
+eu:FR-03e8rf594,44.1326,4.0895,Alès,https://www.imt-mines-ales.fr,wikidata
+eu:UA-03edafd86,50.4428,30.5152,Kyiv,https://nmuofficial.com,wikidata
+eu:RU-03f9nc143,55.7000,37.3600,Skolkovo,https://www.skoltech.ru/,wikidata
+eu:UA-03ftejk10,50.0044,36.2283,Kharkiv,https://karazin.ua,wikidata
+eu:AL-03g9v2404,41.3178,19.8219,Tirana,https://unitir.edu.al,wikidata
+eu:RU-03paz2a60,55.7812,37.7116,Moscow,https://mospolytech.ru/,wikidata
+eu:AT-03pt86f80,47.2631,11.3842,Innsbruck,https://www.i-med.ac.at/,wikidata
+eu:UA-03r6hpz93,50.4658,30.6381,Kyiv,https://knute.edu.ua/,wikidata
+eu:RU-03sfk2504,55.1596,61.3717,Chelyabinsk,https://www.susu.ru,wikidata
+eu:RU-03shav252,55.7859,49.1451,Kazan,https://www.kstu.ru/,wikidata
+eu:GB-03svjbs84,53.4086,-2.9699,Liverpool,https://www.lstmed.ac.uk,wikidata
+eu:MD-03xww6m08,47.0340,28.8176,Chisinau,http://usmf.md/en/,wikidata
+eu:AL-03y2x8717,41.3167,19.8217,Tirana,http://umed.edu.al,wikidata
+eu:RU-0412y9z21,43.0292,131.8919,Vladivostok,https://www.dvfu.ru/,wikidata
+eu:RU-041szz343,48.7136,44.5281,Volgograd,https://www.vstu.ru/,wikidata
+eu:RU-0421w8947,54.7246,20.5280,Kaliningrad,https://kantiana.ru/,wikidata
+eu:GB-043jzw605,51.4899,-0.1745,London,http://www.icr.ac.uk/,wikidata
+eu:UA-0441cbj57,50.3839,30.5056,Kyiv,http://nubip.edu.ua/,wikidata
+eu:RU-044cm3z84,50.5941,36.5769,Belgorod,http://www.bsu.edu.ru/en/,wikidata
+eu:UA-044n25186,48.2969,25.9244,Chernivtsi,https://www.chnu.edu.ua,wikidata
+eu:MD-0475kvb92,47.0186,28.8236,Chisinau,https://usm.md,wikidata
+eu:UA-047988g19,49.5531,25.5624,Ternopil,https://www.wunu.edu.ua,wikidata
+eu:RU-04bgrkn57,55.7520,37.6178,Moscow,https://rosunimed.ru,ror
+eu:RU-04g525b43,59.9386,30.3141,St Petersburg,https://1spbgmu.ru,ror
+eu:RU-04kayk232,59.9386,30.3141,St Petersburg,https://www.szgmu.ru,ror
+eu:RU-04m4wwh75,53.3500,83.7830,Barnaul,http://www.asu.ru/en/,wikidata
+eu:CY-04mk5mk38,35.1728,33.3540,Nicosia,https://ciu.edu.tr/,ror
+eu:RU-04pbtsc74,55.7278,37.6281,Moscow,https://www.rea.ru/,wikidata
+eu:RU-04q6a0352,48.7069,44.5150,Volgograd,https://www.volgmed.ru/,wikidata
+eu:RU-04t2ss102,54.8429,83.0970,Novosibirsk,https://www.nsu.ru/n,wikidata
+eu:RU-04txgxn49,59.9575,30.3080,St Petersburg,https://en.itmo.ru/,wikidata
+eu:RU-04w8z7f34,55.6497,37.6644,Moscow,https://eng.mephi.ru/,wikidata
+eu:RU-04xnm9a92,55.6650,37.4781,Moscow,https://www.ranepa.ru/,wikidata
+eu:LT-04y7eh037,54.8983,23.9139,Kaunas,https://www.vdu.lt,wikidata
+eu:RU-04zn7jb34,55.6716,37.4902,Moscow,https://mgimo.ru,wikidata
+eu:GE-051qn8h41,41.7098,44.7855,Tbilisi,https://iliauni.edu.ge/,wikidata
+eu:RU-05256ym39,55.7908,49.1219,Kazan,https://kpfu.ru,wikidata
+eu:UA-052pe2w94,48.4666,35.0407,Dnipro,https://ust.edu.ua,ror
+eu:UA-0542q3127,49.8356,24.0147,Lviv,http://www.lp.edu.ua/en,wikidata
+eu:RU-0543j5e78,51.6559,39.2061,Voronezh,http://www.vsu.ru/#gsc.tab=0,wikidata
+eu:AZ-054gw3b40,40.3730,49.8114,Baku,http://bsu.edu.az/en/,wikidata
+eu:RU-055f7t516,55.7612,37.6352,Moscow,https://www.hse.ru/,wikidata
+eu:UA-0576vga12,48.9152,24.7012,Ivano-Frankivsk,https://cnu.edu.ua,wikidata
+eu:FR-05a1dws80,45.4279,4.4038,Saint-Etienne,https://www.mines-stetienne.fr,wikidata
+eu:RU-05c0ns027,58.0081,56.2403,Perm,http://pstu.ru/en/,wikidata
+eu:GB-05cncd958,52.0733,-0.6278,Cranfield,https://www.cranfield.ac.uk,wikidata
+eu:IS-05d2kyx68,64.1236,-21.9269,Reykjavik,https://www.ru.is,wikidata
+eu:GE-05fd1hd85,41.7100,44.7783,Tbilisi,https://www.tsu.ge/,wikidata
+eu:RU-05fw97k56,56.0042,92.7725,Krasnoyarsk,http://www.sfu-kras.ru/en,wikidata
+eu:RU-05g1k4d79,45.0408,41.9103,Stavropol,http://eng.ncfu.ru/,wikidata
+eu:RU-05gba0366,55.7878,37.6081,Moscow,https://www.miit.ru,wikidata
+eu:RU-05ggagb37,53.2120,50.1776,Samara,https://www.ssau.ru,wikidata
+eu:UA-05h1pdj54,50.4547,30.5238,Kyiv,https://naps.gov.ua,ror
+eu:RU-05jcsqx24,51.5388,46.0102,Saratov,https://www.sgu.ru/en,wikidata
+eu:RU-05mm0yv21,56.3261,44.0075,Nizhny Novgorod,https://mininuniver.ru,wikidata
+eu:FR-05r0ccb59,45.7789,4.9229,Vaulx-en-Velin,https://www.entpe.fr,wikidata
+eu:RU-05sa6gg87,55.7522,37.6156,Moscow,https://mpei.ru,ror
+eu:RU-05t58bx13,53.2089,50.1259,Samara,https://samgtu.com/,wikidata
+eu:RU-05vehv290,57.1597,65.5306,Tyumen,https://www.utmn.ru/,wikidata
+eu:RU-05w13qg40,55.7790,37.5955,Moscow,https://www.muctr.ru/,wikidata
 us:100663,33.5000,-86.8075,Birmingham,http://www.uab.edu,wikidata
 us:100706,34.7250,-86.6400,Huntsville,http://www.uah.edu,wikidata
 us:100724,32.3640,-86.2950,Montgomery,http://www.alasu.edu,wikidata
@@ -1683,6 +1861,38 @@ ca:ca068,46.5036,-84.2989,Sault Ste. Marie,http://www.algomau.ca/,wikidata
 ca:ca069,46.8142,-71.2225,Québec,http://www.enap.ca/,wikidata
 ca:ca070,46.8139,-71.2229,Québec,https://www.teluq.ca/,wikidata
 ca:ca071,45.5167,-73.5676,Québec,https://inrs.ca/,wikidata
+na:MX-000917t60,22.1528,-100.9780,San Luis Potosí City,http://www.uaslp.mx/,wikidata
+na:MX-0079gpv38,19.2839,-99.6781,Toluca,https://www.uaemex.mx,wikidata
+na:MX-00c32gy34,29.0830,-110.9620,Hermosillo,https://www.unison.mx/,wikidata
+na:MX-00dpnh189,26.9457,-101.4160,Saltillo,https://www.uadec.mx,wikidata
+na:MX-00qfnf017,19.4641,-98.9041,Montecillo,https://www.colpos.mx/,wikidata
+na:MX-00v8fdc16,20.5910,-100.4101,Querétaro City,http://www.uaq.mx/,wikidata
+na:MX-00z0kq074,19.6914,-101.2070,Morelia,https://www.umich.mx,wikidata
+na:MX-01fh86n78,25.7272,-100.3103,San Nicolás de los Garza,https://www.uanl.mx/,wikidata
+na:MX-01m296r74,22.7731,-102.5751,Zacatecas City,https://www.uaz.edu.mx,wikidata
+na:MX-01tmp8f25,19.3289,-99.1872,Mexico City,http://www.unam.mx,wikidata
+na:MX-021vseb03,19.3011,-98.2416,Tlaxcala City,https://uatx.mx,wikidata
+na:MX-02kta5139,19.2867,-99.1369,Mexico City,http://www.uam.mx/,wikidata
+na:MX-031f8kt38,20.1281,-98.7344,Pachuca,http://www.uaeh.edu.mx/,wikidata
+na:MX-032p1n739,20.9697,-89.6231,Mérida,http://www.uady.mx/,wikidata
+na:MX-03ayjn504,25.6514,-100.2907,Monterrey,https://tec.mx/,wikidata
+na:MX-03efxn362,19.5312,-96.9159,Xalapa,https://www.uv.mx,ror
+na:MX-03p2z7827,19.0007,-98.2005,Puebla City,http://www.buap.mx/,wikidata
+na:MX-03rzb4f20,18.9261,-99.2308,Cuernavaca,https://www.uaem.mx,ror
+na:MX-03yvabt26,19.3217,-99.1923,Xalapa,http://www.inecol.edu.mx,wikidata
+na:MX-043xj7k26,20.6750,-103.3590,Guadalajara,https://www.udg.mx,wikidata
+na:MX-04ctjby61,19.4896,-98.8936,Texcoco,https://chapingo.mx,wikidata
+na:MX-04ee58018,18.0083,-92.9250,Villahermosa,https://www.ujat.mx/,wikidata
+na:MX-04hhneb29,23.7325,-99.1447,Ciudad Victoria,https://www.uat.edu.mx/,wikidata
+na:MX-04mrrw205,28.6552,-106.0873,Chihuahua City,https://uach.mx/,wikidata
+na:MX-04q0r6m34,19.3858,-99.1608,Mexico City,https://uacm.edu.mx/,wikidata
+na:MX-054tbkd46,17.5368,-99.4956,Chilpancingo,https://www.uagro.mx,wikidata
+na:MX-058cjye32,21.0173,-101.2531,Guanajuato City,https://www.ugto.mx,wikidata
+na:MX-059sp8j34,19.5006,-99.1397,Mexico City,https://www.ipn.mx/,wikidata
+na:MX-05fj8cf83,31.7412,-106.4450,Ciudad Juárez,https://www.uacj.mx/,wikidata
+na:MX-05g1mh260,24.8256,-107.3814,Culiacán,https://www.uas.edu.mx,wikidata
+na:MX-05vss7635,19.3711,-99.2636,Mexico City,https://ibero.mx,wikidata
+na:MX-05xwcq167,32.6634,-115.4690,Mexicali,https://www.uabc.mx/,wikidata
 anz:PRV12002,-35.2778,149.1205,Canberra,https://www.anu.edu.au/,wikidata
 anz:PRV12003,-35.2389,149.0875,Canberra,https://www.canberra.edu.au/,wikidata
 anz:PRV12008,-27.3780,153.0890,North Sydney,http://www.acu.edu.au/,wikidata
@@ -2422,6 +2632,114 @@ ea:CN-04w5etv87,30.6300,104.0715,Chengdu,http://www.cib.cas.cn/,wikidata
 ea:CN-042pgcv68,39.9377,116.4194,Beijing,http://www.cacms.ac.cn/,wikidata
 ea:CN-01wck0s05,30.3264,120.1508,Hangzhou,https://www.hzcu.edu.cn/,wikidata
 ea:CN-0459pv085,23.0894,113.3550,Guangzhou,https://www.gdufe.edu.cn,wikidata
+ea:JP-001xjdh50,34.8186,135.6458,Osaka,https://www.kmu.ac.jp,wikidata
+ea:JP-001yc7927,34.7184,135.3790,Nishinomiya,https://www.hyo-med.ac.jp,wikidata
+ea:JP-005qv5373,34.1897,135.1818,Wakayama,https://www.wakayama-med.ac.jp/,wikidata
+ea:JP-00965ax52,35.0494,135.7819,Kyoto,https://www.kit.ac.jp,wikidata
+ea:JP-00bx6dj65,35.6956,139.7414,Tokyo,http://www.hosei.ac.jp/english/index.html,wikidata
+ea:JP-00d8gp927,34.9742,135.9513,Ōtsu,http://www.shiga-med.ac.jp/e/,wikidata
+ea:JP-00f2txz25,35.6426,139.7256,Tokyo,https://www.kitasato-u.ac.jp/,wikidata
+ea:JP-00k5j5c86,35.6936,139.7120,Tokyo,http://www.tokyo-med.ac.jp/english/,wikidata
+ea:JP-00krab219,35.7211,139.7590,Tokyo,http://college.nms.ac.jp/,wikidata
+ea:JP-00msqp585,36.0769,136.2117,Fukui-shi,http://www.u-fukui.ac.jp,wikidata
+ea:JP-00ndx3g44,34.7689,137.7428,Hamamatsu,https://www.hama-med.ac.jp/,wikidata
+ea:JP-00ntfnx83,35.7092,139.7193,Tokyo,https://www.waseda.jp/top/,wikidata
+ea:JP-00p4k0j84,33.5957,130.2178,Fukuoka,http://www.kyushu-u.ac.jp/english/,wikidata
+ea:JP-00qg0kr10,35.6840,139.4786,Tokyo,http://www.tuat.ac.jp/en/,wikidata
+ea:JP-00sjd5653,36.4010,140.4433,Mito,https://www.ibaraki.ac.jp/,wikidata
+ea:JP-00ws30h19,35.6167,139.3772,Tokyo,https://www.tmu.ac.jp,wikidata
+ea:JP-00xy44n04,38.2464,140.3494,Yamagata,http://www.yamagata-u.ac.jp/,wikidata
+ea:JP-00ys1hz88,37.4253,138.7782,Nagaoka,http://www.nagaokaut.ac.jp/e/,wikidata
+ea:JP-010hz0g26,36.3997,139.8605,Shimotsuke,https://www.jichi.ac.jp/,wikidata
+ea:JP-012eh0r35,37.6893,140.4704,Fukushima,https://www.fmu.ac.jp,wikidata
+ea:JP-0135d1r83,35.3341,139.6176,Yokohama,https://www.yokohama-cu.ac.jp/,wikidata
+ea:JP-0151bmh98,34.6788,135.0521,Kobe,http://www.u-hyogo.ac.jp/,wikidata
+ea:JP-01529vy56,34.7463,136.5227,Tsu,http://www.mie-u.ac.jp/en/,wikidata
+ea:JP-01692sz90,35.7022,139.7597,Tokyo,http://www.juntendo.ac.jp/english/,wikidata
+ea:JP-017hkng22,33.8499,132.7715,Matsuyama,http://www.ehime-u.ac.jp/english/,wikidata
+ea:JP-0188yz413,35.6895,139.6917,Tokyo,http://www.kyorin-u.ac.jp/English/,ror
+ea:JP-0197nmd03,35.0326,135.7240,Kyoto,http://www.ritsumei.ac.jp/eng/,wikidata
+ea:JP-01cdrde68,35.6624,139.7084,Tokyo,http://unu.edu/,wikidata
+ea:JP-01dq60k83,38.2542,140.8736,Sendai,http://www.tohoku.ac.jp/en/,wikidata
+ea:JP-01fxdkm29,35.0297,135.7607,Kyoto,https://www.doshisha.ac.jp/en/,wikidata
+ea:JP-01gaw2478,35.7601,139.7144,Tokyo,https://www.teikyo-u.ac.jp/,wikidata
+ea:JP-01h7cca57,43.0556,141.3317,Sapporo,https://web.sapmed.ac.jp/,wikidata
+ea:JP-01hjzeq58,35.6311,140.0966,Chiba,https://www.chiba-u.ac.jp/,wikidata
+ea:JP-01hvx5h04,34.6938,135.5011,Osaka,https://www.omu.ac.jp,ror
+ea:JP-01jaaym28,35.4864,133.0682,Matsue,https://www.shimane-u.ac.jp/en/,wikidata
+ea:JP-01nyv7k26,33.1755,131.6132,Ōita,https://www.oita-u.ac.jp/,wikidata
+ea:JP-01p7qe739,35.6645,139.6848,Tokyo,https://www.u-tokai.ac.jp,wikidata
+ea:JP-01w6wtk13,34.9642,138.4319,Shizuoka,http://www.shizuoka.ac.jp/,wikidata
+ea:JP-01xxp6985,33.5492,133.4863,Kochi,https://www.kochi-u.ac.jp/,wikidata
+ea:JP-01y2kdt21,34.8519,135.6256,Takatsuki,https://www.ompu.ac.jp,wikidata
+ea:JP-020p3h829,33.8787,130.7120,Kitakyushu,http://www.uoeh-u.ac.jp/index_e.html,wikidata
+ea:JP-020wjcq07,35.6603,139.7944,Tokyo,https://www.shibaura-it.ac.jp/,wikidata
+ea:JP-02278tr80,33.8942,130.8392,Kitakyushu,https://www.kyutech.ac.jp,wikidata
+ea:JP-0244rem06,36.2501,137.9789,Matsumoto,https://www.shinshu-u.ac.jp/,wikidata
+ea:JP-024exxj48,35.4641,136.7389,Gifu,http://www.gifu-u.ac.jp/en/,wikidata
+ea:JP-024yc3q36,35.5150,134.1717,Tottori-shi,http://www.tottori-u.ac.jp/english/,wikidata
+ea:JP-028vxwa22,35.0228,135.7702,Kyoto,http://www.kpu-m.ac.jp/doc/english/,wikidata
+ea:JP-02956yf07,36.1037,140.1021,Tsukuba,https://www.tsukuba.ac.jp,wikidata
+ea:JP-02cgss904,32.8139,130.7281,Kumamoto,https://www.kumamoto-u.ac.jp,wikidata
+ea:JP-02e16g702,43.0747,141.3408,Sapporo,https://www.global.hokudai.ac.jp/,wikidata
+ea:JP-02evnh647,35.8647,139.6072,Saitama,http://en.saitama-u.ac.jp/,wikidata
+ea:JP-02h6cs343,35.1931,137.0496,Nagakute,https://www.aichi-med-u.ac.jp/,wikidata
+ea:JP-02hcx7n63,35.5710,139.7250,Tokyo,https://global.toho-u.ac.jp,wikidata
+ea:JP-02hwp6a56,36.5464,136.7088,Kanazawa,http://www.kanazawa-u.ac.jp/,wikidata
+ea:JP-02kn6nx58,35.6492,139.7428,Tokyo,https://www.keio.ac.jp,wikidata
+ea:JP-02kpeqv85,35.0262,135.7808,Kyoto,http://www.kyoto-u.ac.jp/en,wikidata
+ea:JP-02pc6pc55,34.6888,133.9196,Okayama,http://www.okayama-u.ac.jp/index_e.html,wikidata
+ea:JP-02qf2tx24,34.7679,135.3466,Nishinomiya,https://www.kwansei.ac.jp/,wikidata
+ea:JP-02qg15b79,26.4619,127.8311,Onna,https://www.oist.jp,wikidata
+ea:JP-02rqvrp93,35.6975,139.7616,Tokyo,https://www.meiji.ac.jp/,wikidata
+ea:JP-02syg0q74,40.5891,140.4725,Hirosaki,https://www.hirosaki-u.ac.jp/,wikidata
+ea:JP-02x73b849,35.6558,139.5440,Tokyo,http://www.uec.ac.jp/eng/,wikidata
+ea:JP-02z1n9q24,26.2508,127.7650,Okinawa,http://www.u-ryukyu.ac.jp/,wikidata
+ea:JP-035t8zc32,34.8192,135.5267,Osaka,https://www.osaka-u.ac.jp,wikidata
+ea:JP-039ygjf22,35.6628,139.7507,Tokyo,http://www.jikei.ac.jp/eng/,wikidata
+ea:JP-03cxys317,34.1473,131.4685,Yamaguchi,https://www.yamaguchi-u.ac.jp/,wikidata
+ea:JP-03frj4r98,36.4445,136.5926,Nomi Shi,https://jaist.ac.jp,wikidata
+ea:JP-03hv1ad10,39.7280,140.1340,Akita,http://www.akita-u.ac.jp/eng/,wikidata
+ea:JP-03kjjhe36,35.6980,139.7207,Tokyo,https://www.twmu.ac.jp,wikidata
+ea:JP-03qvqb743,35.7081,139.7490,Hachiōji,https://www.chuo-u.ac.jp,wikidata
+ea:JP-03ss88z23,31.5718,130.5452,Kagoshima,https://www.kagoshima-u.ac.jp,wikidata
+ea:JP-03t78wx29,34.3822,132.4581,Hiroshima,http://www.hiroshima-u.ac.jp/index.html,wikidata
+ea:JP-03tgsfw79,34.7281,135.2347,Kobe,http://www.kobe-u.ac.jp/en/alumni/index.html,wikidata
+ea:JP-03xg1f311,34.7740,135.5100,Suita,http://www.kansai-u.ac.jp/English/,wikidata
+ea:JP-03zyp6p76,35.4740,139.5900,Yokohama,https://www.ynu.ac.jp,wikidata
+ea:JP-043axf581,35.6005,139.5490,Kawasaki,https://www.marianna-u.ac.jp,wikidata
+ea:JP-0445phv87,36.6990,137.1876,Toyama,https://www.u-toyama.ac.jp/,wikidata
+ea:JP-0447kww10,31.9339,131.4189,Miyazaki,http://www.miyazaki-u.ac.jp/,wikidata
+ea:JP-044vy1d05,34.0701,134.5599,Tokushima,https://www.tokushima-u.ac.jp/,wikidata
+ea:JP-045ysha14,34.5042,135.7936,Kashihara-shi,http://www.naramed-u.ac.jp/university/english/index.html,wikidata
+ea:JP-046f6cx68,35.0710,137.0010,Toyoake,https://www.fujita-hu.ac.jp,wikidata
+ea:JP-046fm7598,36.4303,139.0451,Maebashi,http://www.gunma-u.ac.jp/,wikidata
+ea:JP-04chrp450,35.1525,136.9686,Nagoya,http://en.nagoya-u.ac.jp/,wikidata
+ea:JP-04cybtr86,39.7054,141.1507,Morioka,https://www.iwate-med.ac.jp/,wikidata
+ea:JP-04ezg6d83,34.7017,137.4086,Toyohashi,http://www.tut.ac.jp/english/,wikidata
+ea:JP-04f4wg107,33.2422,130.2911,Saga,http://www.saga-u.ac.jp/english/,wikidata
+ea:JP-04j7mzp05,34.3432,134.0377,Takamatsu,https://www.kagawa-u.ac.jp/,wikidata
+ea:JP-04mzk4q39,35.6096,139.7020,Tokyo,http://www.showa-u.ac.jp/en/index.html,wikidata
+ea:JP-04nt8b154,33.5503,130.3661,Fukuoka,http://www.fukuoka-u.ac.jp/english/,wikidata
+ea:JP-04wn7wc95,35.1394,136.9352,Nagoya,http://www.nagoya-cu.ac.jp/english/,wikidata
+ea:JP-04ww21r56,37.8677,138.9426,Niigata,https://www.niigata-u.ac.jp/,wikidata
+ea:JP-04zb31v77,35.9394,139.3053,Morohongō,https://www.saitama-med.ac.jp/,wikidata
+ea:JP-0516ah480,35.2765,139.5773,Hayama,https://www.soken.ac.jp/en/,ror
+ea:JP-0535cbe18,36.6556,136.6461,Kanazawa,http://www.kanazawa-med.ac.jp/English/public_html/,wikidata
+ea:JP-053d3tv41,36.8702,140.0692,Ōtawara,https://www.iuhw.ac.jp/,wikidata
+ea:JP-055yf1005,35.1564,136.9248,Nagoya,https://www.nitech.ac.jp,wikidata
+ea:JP-057xtrt18,33.3287,130.5111,Kurume,https://english.kurume-u.ac.jp/,wikidata
+ea:JP-057zh3y96,35.7134,139.7623,Tokyo,https://www.u-tokyo.ac.jp,wikidata
+ea:JP-058h74p94,32.7860,129.8651,Nagasaki,http://www.nagasaki-u.ac.jp/en/,wikidata
+ea:JP-059x21724,35.6784,138.5728,Kofu,https://www.yamanashi.ac.jp/,wikidata
+ea:JP-059z11218,34.6320,133.8114,Kurashiki,http://www.kawasaki-m.ac.jp/med/en/,wikidata
+ea:JP-05aevyc10,34.6961,133.9269,Okayama,https://www.ous.ac.jp,wikidata
+ea:JP-05bhada84,34.7322,135.7325,Ikoma,https://www.naist.jp,wikidata
+ea:JP-05dqf9946,35.6066,139.6838,Tokyo,https://www.isct.ac.jp,wikidata
+ea:JP-05jk51a88,35.6910,139.7376,Tokyo,https://www.nihon-u.ac.jp/,wikidata
+ea:JP-05k27ay38,36.4729,139.8234,Mibu,https://www.dokkyomed.ac.jp,wikidata
+ea:JP-05kt9ap64,34.6514,135.5867,Osaka,https://www.kindai.ac.jp/,wikidata
+ea:JP-05sj3n476,35.6994,139.7413,Tokyo,https://www.tus.ac.jp/en/,wikidata
 sa:sa-00sge8677,23.7732,90.4246,Dhaka,http://www.bracu.ac.bd/,wikidata
 sa:sa-03k5zb271,24.7220,90.4267,Mymensingh,https://www.bau.edu.bd/,wikidata
 sa:sa-042mrsz23,23.7389,90.3948,Dhaka,https://bmu.ac.bd/,wikidata
@@ -2995,7 +3313,6 @@ me:TR-03n7yzv56,37.8547,27.8547,Aydin,http://www.adu.edu.tr/,wikidata
 me:TR-03a1crh56,38.8083,30.5355,Afyonkarahisar,http://www.aku.edu.tr/,wikidata
 me:TR-054y2mb78,39.7178,43.0271,Ağrı,http://www.agri.edu.tr/,wikidata
 me:IR-01rws6r75,31.2974,48.6504,Ahvāz,http://ajums.ac.ir/,wikidata
-me:EG-00cb9w016,30.0770,31.2850,Cairo,https://www.asu.edu.eg/,wikidata
 me:AE-01j1rma10,25.4122,55.5067,Ajman,http://www.ajman.ac.ae/,wikidata
 me:TR-01m59r132,36.8950,30.6511,Antalya,http://www.akdeniz.edu.tr/,wikidata
 me:TR-026db3d50,38.3260,33.9761,Aksaray,http://www.aksaray.edu.tr/,wikidata
@@ -3003,15 +3320,12 @@ me:AE-023abrt21,24.2388,55.6790,Al Ain,http://aau.ac.ae/en/,wikidata
 me:JO-028jh2126,32.3356,36.2395,Al Mafraq,http://www.aabu.edu.jo/,wikidata
 me:SA-0403jak37,20.1772,41.6340,Al Bahah,https://bu.edu.sa/,wikidata
 me:TR-01zxaph45,36.5252,32.0823,Alanya,https://www.alanya.edu.tr/,wikidata
-me:EG-05fnp1145,30.0583,31.3126,Cairo,http://www.azhar.edu.eg,wikidata
 me:JO-00qedmt22,32.0241,35.7168,Salt,http://www.bau.edu.jo/,wikidata
 me:IR-03hh69c20,35.8426,51.0070,Karaj,https://www.abzums.ac.ir/,wikidata
-me:EG-00mzz1w90,31.2019,29.9053,Alexandria,https://alexu.edu.eg,wikidata
 me:IQ-04hsvhf62,32.0259,44.3462,Najaf,http://atu.edu.iq/,ror
 me:IR-013cdqc34,35.7683,51.3925,Tehran,http://www.alzahra.ac.ir/,wikidata
 me:JO-04a5b0p13,31.8326,35.8927,Amman,http://www.zuj.edu.jo,wikidata
 me:TR-00sbx0y13,40.6535,35.8053,Amasya,http://www.amasya.edu.tr/,wikidata
-me:EG-0176yqn58,30.0199,31.5003,Cairo,https://www.aucegypt.edu/,wikidata
 me:LB-04pznsd21,33.9000,35.4823,Beirut,https://www.aub.edu.lb,wikidata
 me:AE-001g2fj96,25.3097,55.4906,Sharjah,https://www.aus.edu/,wikidata
 me:KW-02gqgne03,29.1650,48.0990,Al ‘Uqaylah,http://www.aum.edu.kw/,wikidata
@@ -3021,13 +3335,10 @@ me:TR-01wntqw50,39.9367,32.8303,Ankara,https://www.ankara.edu.tr/,wikidata
 me:TR-05ryemn72,39.9710,32.8183,Ankara,http://www.ybu.edu.tr,wikidata
 me:PS-0046mja08,32.2203,35.2444,Nablus,http://www.najah.edu/,wikidata
 me:JO-01ah6nb52,31.9552,35.9450,Amman,http://www.asu.edu.jo,ror
-me:EG-0004vyj87,31.2645,29.9989,Alexandria,https://aast.edu/,wikidata
 me:IR-00ngrq502,34.0802,49.6773,Arak,http://www.araku.ac.ir,wikidata
 me:IR-04n4dcv16,38.2140,48.2970,Ardabil,https://arums.ac.ir,wikidata
 me:IL-03nz8qe97,32.1039,35.2078,Ariel,http://www.ariel.ac.il/,wikidata
 me:TR-02wcpmn42,41.1852,41.8337,Artvin,http://www.artvin.edu.tr/,wikidata
-me:EG-01jaj8n65,27.1878,31.1703,Asyut,https://www.aun.edu.eg,wikidata
-me:EG-048qnr849,23.9989,32.8599,Aswān,http://www.aswu.edu.eg,wikidata
 me:TR-03je5c526,39.8988,41.2486,Erzurum,http://www.atauni.edu.tr/,wikidata
 me:TR-04pd3v454,39.8135,32.7237,Ankara,http://www.atilim.edu.tr/,wikidata
 me:IR-05pg2cw06,37.8124,45.9489,Tabriz,http://www.azaruniv.edu,wikidata
@@ -3044,44 +3355,35 @@ me:TR-051tsqh55,37.7889,41.0650,Batman,http://www.batman.edu.tr/,wikidata
 me:TR-050ed7z50,40.2501,40.2307,Bayburt,http://www.bayburt.edu.tr/,wikidata
 me:LB-02jya5567,33.8733,35.4969,Beirut,https://www.bau.edu.lb/,wikidata
 me:IL-05tkyf982,31.2622,34.8015,Beersheba,http://www.bgu.ac.il,wikidata
-me:EG-03tn5ee41,30.4711,31.1817,Banhā,https://www.bu.edu.eg,wikidata
-me:EG-05pn4yv70,29.0814,31.1006,Banī Suwayf,https://www.bsu.edu.eg/,wikidata
 me:TR-04z60tq39,41.0183,28.9361,Istanbul,http://www.bezmialem.edu.tr,wikidata
 me:TR-00dzfx204,40.1893,29.9691,Bilecik,https://www.bilecik.edu.tr/,wikidata
 me:TR-02vh8a032,39.8673,32.7508,Ankara,http://www.bilkent.edu.tr,wikidata
 me:TR-03hx84x94,38.8852,40.5057,Bingöl,http://www.bingol.edu.tr/,wikidata
 me:IR-01h2hg078,32.8663,59.2211,Birjand,http://www.bums.ac.ir,ror
 me:TR-03z9tma90,41.0836,29.0506,Istanbul,https://bogazici.edu.tr/,wikidata
-me:EG-0066fxv63,30.1178,31.6064,Cairo,https://www.bue.edu.eg/,wikidata
 me:IR-04ka8rx28,34.7992,48.5146,Hamadan,http://www.basu.ac.ir/,ror
 me:TR-01dvabv26,41.4514,31.7622,Zonguldak,http://www.beun.edu.tr/,wikidata
 me:TR-04xk0dc21,37.7167,30.2833,Burdur,https://www.mehmetakif.edu.tr/,wikidata
 me:TR-03rdpn141,40.2266,28.8743,Bursa,http://www.btu.edu.tr/,wikidata
 me:TR-03tg3eb07,40.2189,28.8700,Bursa,http://www.uludag.edu.tr,wikidata
-me:EG-03q21mh05,30.0276,31.2101,Giza,http://www.cu.edu.eg,wikidata
 me:TR-05rsv8p09,40.1137,26.4087,Çanakkale,http://www.comu.edu.tr,wikidata
 me:TR-056wqre19,39.8191,32.5644,Ankara,http://www.cankaya.edu.tr,wikidata
 me:TR-011y7xt38,40.5959,33.6075,Çankırı,http://www.karatekin.edu.tr,wikidata
 me:TR-053f2w588,38.6775,27.3079,Manisa,http://cbu.edu.tr/,wikidata
 me:TR-05wxkj555,37.0513,35.3587,Adana,http://www.cu.edu.tr,wikidata
 me:TR-04f81fm77,39.7069,37.0295,Sivas,http://www.cumhuriyet.edu.tr/,wikidata
-me:EG-03svthf85,31.0372,30.4594,Damanhur,https://damanhour.edu.eg/,wikidata
 me:SY-03m098d13,33.5114,36.2914,Damascus,https://damascusuniversity.edu.sy/,wikidata
-me:EG-035h3r191,31.4240,31.6500,Damietta,http://www.du.edu.eg/en,wikidata
 me:TR-0257dtg16,37.9192,40.2681,Diyarbakır,http://www.dicle.edu.tr/,wikidata
 me:TR-00dbd8b73,38.4306,27.1372,Izmir,http://www.deu.edu.tr/,wikidata
 me:TR-04175wc52,40.9044,31.1809,Düzce,http://www.duzce.edu.tr/,wikidata
 me:TR-02eaafc18,38.4539,27.2117,Izmir,https://www.ege.edu.tr,wikidata
-me:EG-02x66tk73,30.8600,29.5636,Alexandria,https://ejust.edu.eg/,wikidata
 me:TR-047g8vk19,38.7058,35.5360,Kayseri,http://www.erciyes.edu.tr/,wikidata
 me:TR-02h1e8605,39.7587,39.5064,Erzincan,http://www.ebyu.edu.tr/,wikidata
 me:TR-038pb1155,39.9097,41.2756,Erzurum,http://www.erzurum.edu.tr/,wikidata
 me:TR-01dzjez04,39.7503,30.4901,Eskişehir,http://www.ogu.edu.tr/,wikidata
 me:TR-00gcgqv39,39.8159,30.5315,Eskişehir,https://www.eskisehir.edu.tr/,wikidata
-me:EG-023gzwx10,29.3211,30.8356,Al Fayyum,http://www.fayoum.edu.eg/English/,wikidata
 me:IR-00g6ka752,36.3076,59.5287,Mashhad,http://en.um.ac.ir/,wikidata
 me:TR-05teb7b63,38.6797,39.2017,Elâzığ,https://www.firat.edu.tr,wikidata
-me:EG-03s8c2x09,30.0260,31.4911,Cairo,http://www.fue.edu.eg/,wikidata
 me:TR-054xkpr46,39.9394,32.8201,Ankara,http://www.gazi.edu.tr/,wikidata
 me:TR-020vvc407,37.0353,37.3124,Gaziantep,https://www.gantep.edu.tr/,wikidata
 me:TR-01sdnnq10,40.8081,29.3567,Gebze,http://www.gtu.edu.tr,wikidata
@@ -3095,8 +3397,6 @@ me:TR-04kwvgz42,39.8672,32.7344,Ankara,http://www.hacettepe.edu.tr/,wikidata
 me:QA-03eyq4y97,25.3141,51.4323,Doha,http://hbku.edu.qa/,wikidata
 me:IR-02ekfbp48,34.7894,48.4883,Hamadan,http://www.umsha.ac.ir,wikidata
 me:TR-057qfs197,37.1683,38.9947,Sanliurfa,http://www.harran.edu.tr/,wikidata
-me:EG-00h55v928,29.8667,31.3167,Cairo,https://www.helwan.edu.eg/,wikidata
-me:EG-02pyw9g57,30.0626,31.2497,Cairo,http://www.csi.edu.eg//,ror
 me:TR-01x8m3269,40.5707,34.9810,Çorum,http://www.hitit.edu.tr,wikidata
 me:TR-05jstgx72,39.8150,44.0769,Iğdır,http://www.igdir.edu.tr/,wikidata
 me:IR-01r277z15,33.6657,46.3883,Īlām,http://www.ilam.ac.ir/en/,wikidata
@@ -3137,7 +3437,6 @@ me:JO-03y8mtb59,32.4789,35.9850,Irbid,http://www.just.edu.jo,wikidata
 me:SA-02zsyt821,29.7907,40.0450,Sakakah,https://www.ju.edu.sa,wikidata
 me:IR-0433abe34,35.7626,51.4128,Tehran,http://www.kntu.ac.ir,wikidata
 me:TR-04v302n28,40.5845,43.0716,Kars,https://www.kafkas.edu.tr/,wikidata
-me:EG-04a97mm30,31.0983,30.9500,Kafr ash Shaykh,http://www.kfs.edu.eg/,wikidata
 me:TR-03gn5cg19,37.5856,36.8212,Kahramanmaraş,http://www.ksu.edu.tr,wikidata
 me:TR-04wy7gp54,41.2134,32.6536,Karabük,http://www.karabuk.edu.tr/,wikidata
 me:TR-03z8fyr40,40.9924,39.7684,Trabzon,http://www.ktu.edu.tr/,wikidata
@@ -3168,16 +3467,13 @@ me:IR-051bats05,33.4780,48.4200,Khorramabad,http://www.lu.ac.ir/,wikidata
 me:IR-035t7rn63,33.4878,48.3558,Khorramabad,http://www.lums.ac.ir/,ror
 me:SA-01mcrnj60,25.8697,45.4117,Riyadh,http://www.mu.edu.sa/,wikidata
 me:TR-004dg2369,40.9597,29.1942,Istanbul,http://www.maltepe.edu.tr/,wikidata
-me:EG-01k8vtd75,31.0364,31.3807,Al Mansurah,https://www.mans.edu.eg,ror
 me:TR-0396cd675,37.3352,40.7066,Mardin,http://www.artuklu.edu.tr,wikidata
 me:TR-02kswqa67,40.9861,29.0536,Istanbul,https://www.marmara.edu.tr,wikidata
 me:IR-04sfka033,36.2814,59.5370,Mashhad,http://www.mums.ac.ir/,wikidata
 me:IR-02wkcrp04,36.5658,53.0597,Sari,http://www.mazums.ac.ir,wikidata
-me:EG-05sjrb944,30.5656,31.0128,Shibīn al Kawm,http://mu.menofia.edu.eg,wikidata
 me:TR-04nqdwb39,36.7861,34.5258,Mersin,http://www.mersin.edu.tr/,wikidata
 me:TR-014weej12,39.8857,32.7840,Ankara,http://www.metu.edu.tr,wikidata
 me:IQ-02fvkg758,33.3195,44.3655,Baghdad,https://www.mtu.edu.iq/,wikidata
-me:EG-02hcv4z63,28.1244,30.7342,Minya,https://www.minia.edu.eg/Minia/,wikidata
 me:TR-05n2cz176,37.1647,28.3741,Muğla,http://www.mu.edu.tr,wikidata
 me:TR-009axq942,38.7703,41.4265,Muş,http://www.alparslan.edu.tr,wikidata
 me:TR-056hcgc41,36.3358,36.1990,Antakya,http://www.mku.edu.tr/,wikidata
@@ -3189,13 +3485,11 @@ me:TR-013s3zh21,37.8798,32.4852,Konya,http://www.konya.edu.tr/,wikidata
 me:TR-019jds967,38.6752,34.7422,Nevşehir,http://www.nevsehir.edu.tr,wikidata
 me:TR-03ejnre35,37.9413,34.6244,Niğde,http://www.nigde.edu.tr/,wikidata
 me:TR-04tah3159,41.1194,29.0090,Istanbul,http://www.nisantasi.edu.tr/,wikidata
-me:EG-05y06tg49,29.9762,30.9485,Giza,https://o6u.edu.eg/,wikidata
 me:TR-04r0hn449,40.9763,37.9697,Ordu,http://www.odu.edu.tr,wikidata
 me:TR-03h8sa373,37.0410,36.2208,Osmaniye,http://www.osmaniye.edu.tr,wikidata
 me:TR-01etz1309,37.7392,29.1028,Denizli,http://pau.edu.tr/pau/,wikidata
 me:IR-00wqczk30,35.6919,51.3963,Tehran,http://fa.pasteur.ac.ir,wikidata
 me:IR-031699d98,35.8008,51.5025,Tehran,http://www.pnu.ac.ir/,wikidata
-me:EG-01vx5yq44,31.2414,32.3168,Port Said,http://www.psu.edu.eg/,wikidata
 me:SA-04jt46d36,24.1470,47.2720,Al Kharj,http://www.psau.edu.sa/,wikidata
 me:SA-05b0cyh02,24.8470,46.7261,Riyadh,http://www.pnu.edu.sa/,wikidata
 me:SA-01wsfe280,26.3487,43.7669,Buraidah,http://www.qu.edu.sa/,wikidata
@@ -3225,18 +3519,13 @@ me:IR-04bxa3v83,29.5831,52.5802,Shiraz,http://www.sutech.ac.ir/,wikidata
 me:TR-05ptwtz25,37.9361,41.9404,Siirt,http://www.siirt.edu.tr/,wikidata
 me:TR-004ah3r71,42.0080,35.0904,Sinop,http://www.sinop.edu.tr/,wikidata
 me:TR-025y36b60,39.9367,32.8303,Ankara,http://www.asbu.edu.tr/,wikidata
-me:EG-02wgx3e98,26.4575,31.6680,Sohag,https://www.sohag-univ.edu.eg,wikidata
-me:EG-00jxshx33,26.1921,32.7452,Qina,http://www.svu.edu.eg,wikidata
 me:LB-044fxjq88,33.8896,35.5093,Beirut,https://usj.edu.lb/,wikidata
-me:EG-02m82p074,30.6228,32.2750,Ismailia,http://scuegypt.edu.eg/,wikidata
-me:EG-00ndhrx30,29.9978,32.4984,Suez,http://www.suezuniv.edu.eg,wikidata
 me:IQ-05v9vy052,35.5368,45.4722,Sulaymaniyah,http://spu.edu.krd/,wikidata
 me:TR-04fjtte88,37.8290,30.5290,Isparta,http://www.sdu.edu.tr,wikidata
 me:OM-04wq8zb47,23.6004,58.1691,Muscat,http://www.squ.edu.om,wikidata
 me:IR-04krpx645,38.0561,46.3253,Tabriz,http://www.tbzmed.ac.ir/,wikidata
 me:SA-01xv1nn60,24.4809,39.5471,Medina,http://www.taibahu.edu.sa/,wikidata
 me:SA-014g1a453,21.4328,40.4939,Ta'if,http://web.tu.edu.sa/,wikidata
-me:EG-016jp5b92,30.7922,30.9992,Tanta,https://www.tanta.edu.eg,wikidata
 me:IR-03mwgfy56,35.7212,51.3818,Tehran,https://www.modares.ac.ir,wikidata
 me:TR-0397szj42,36.9549,34.8494,Tarsus,http://www.tarsus.edu.tr/,wikidata
 me:IL-03qryx823,32.7775,35.0217,Haifa,https://technion.ac.il,wikidata
@@ -3276,7 +3565,6 @@ me:IR-05fp9g671,36.6994,52.6461,Bābolsar,http://www.umz.ac.ir/,wikidata
 me:IR-045zrcm98,38.2097,48.2993,Ardabil,http://www.uma.ac.ir/,wikidata
 me:IQ-039cf4q47,36.3765,43.1422,Mosul,http://www.uomosul.edu.iq/,wikidata
 me:OM-01pxe3r04,22.9108,57.6722,Nizwá,https://www.unizwa.edu.om/,wikidata
-me:EG-05p2q6194,30.3694,30.4975,Sadat,http://www.usc.edu.eg/en,wikidata
 me:YE-05bj7sh33,15.3500,44.2000,Aden,https://ust.edu.ye,wikidata
 me:IR-00yqvtm78,36.3922,54.9406,Shahrud,http://www.shahroodut.ac.ir,wikidata
 me:AE-00engpz63,25.2875,55.4769,Sharjah,http://www.sharjah.ac.ae/,wikidata
@@ -3301,125 +3589,206 @@ me:TR-025mx2575,40.9722,29.1522,Istanbul,https://yeditepe.edu.tr/en,wikidata
 me:TR-0547yzj13,41.0517,29.0104,Istanbul,http://www.yildiz.edu.tr/,wikidata
 me:TR-04qvdf239,39.7749,34.7979,Yozgat,http://www.bozok.edu.tr/,wikidata
 me:TR-041jyzp61,38.5664,43.2882,Van,http://www.yyu.edu.tr,wikidata
-me:EG-053g6we49,30.5894,31.4823,Zagazig,http://www.zu.edu.eg/,wikidata
 me:IR-03r42d171,29.4479,60.8506,Zahedan,https://zaums.ac.ir,wikidata
-ea:JP-001xjdh50,34.8186,135.6458,Osaka,https://www.kmu.ac.jp,wikidata
-ea:JP-001yc7927,34.7184,135.3790,Nishinomiya,https://www.hyo-med.ac.jp,wikidata
-ea:JP-005qv5373,34.1897,135.1818,Wakayama,https://www.wakayama-med.ac.jp/,wikidata
-ea:JP-00965ax52,35.0494,135.7819,Kyoto,https://www.kit.ac.jp,wikidata
-ea:JP-00bx6dj65,35.6956,139.7414,Tokyo,http://www.hosei.ac.jp/english/index.html,wikidata
-ea:JP-00d8gp927,34.9742,135.9513,Ōtsu,http://www.shiga-med.ac.jp/e/,wikidata
-ea:JP-00f2txz25,35.6426,139.7256,Tokyo,https://www.kitasato-u.ac.jp/,wikidata
-ea:JP-00k5j5c86,35.6936,139.7120,Tokyo,http://www.tokyo-med.ac.jp/english/,wikidata
-ea:JP-00krab219,35.7211,139.7590,Tokyo,http://college.nms.ac.jp/,wikidata
-ea:JP-00msqp585,36.0769,136.2117,Fukui-shi,http://www.u-fukui.ac.jp,wikidata
-ea:JP-00ndx3g44,34.7689,137.7428,Hamamatsu,https://www.hama-med.ac.jp/,wikidata
-ea:JP-00ntfnx83,35.7092,139.7193,Tokyo,https://www.waseda.jp/top/,wikidata
-ea:JP-00p4k0j84,33.5957,130.2178,Fukuoka,http://www.kyushu-u.ac.jp/english/,wikidata
-ea:JP-00qg0kr10,35.6840,139.4786,Tokyo,http://www.tuat.ac.jp/en/,wikidata
-ea:JP-00sjd5653,36.4010,140.4433,Mito,https://www.ibaraki.ac.jp/,wikidata
-ea:JP-00ws30h19,35.6167,139.3772,Tokyo,https://www.tmu.ac.jp,wikidata
-ea:JP-00xy44n04,38.2464,140.3494,Yamagata,http://www.yamagata-u.ac.jp/,wikidata
-ea:JP-00ys1hz88,37.4253,138.7782,Nagaoka,http://www.nagaokaut.ac.jp/e/,wikidata
-ea:JP-010hz0g26,36.3997,139.8605,Shimotsuke,https://www.jichi.ac.jp/,wikidata
-ea:JP-012eh0r35,37.6893,140.4704,Fukushima,https://www.fmu.ac.jp,wikidata
-ea:JP-0135d1r83,35.3341,139.6176,Yokohama,https://www.yokohama-cu.ac.jp/,wikidata
-ea:JP-0151bmh98,34.6788,135.0521,Kobe,http://www.u-hyogo.ac.jp/,wikidata
-ea:JP-01529vy56,34.7463,136.5227,Tsu,http://www.mie-u.ac.jp/en/,wikidata
-ea:JP-01692sz90,35.7022,139.7597,Tokyo,http://www.juntendo.ac.jp/english/,wikidata
-ea:JP-017hkng22,33.8499,132.7715,Matsuyama,http://www.ehime-u.ac.jp/english/,wikidata
-ea:JP-0188yz413,,,Tokyo,http://www.kyorin-u.ac.jp/English/,ror
-ea:JP-0197nmd03,35.0326,135.7240,Kyoto,http://www.ritsumei.ac.jp/eng/,wikidata
-ea:JP-01cdrde68,35.6624,139.7084,Tokyo,http://unu.edu/,wikidata
-ea:JP-01dq60k83,38.2542,140.8736,Sendai,http://www.tohoku.ac.jp/en/,wikidata
-ea:JP-01fxdkm29,35.0297,135.7607,Kyoto,https://www.doshisha.ac.jp/en/,wikidata
-ea:JP-01gaw2478,35.7601,139.7144,Tokyo,https://www.teikyo-u.ac.jp/,wikidata
-ea:JP-01h7cca57,43.0556,141.3317,Sapporo,https://web.sapmed.ac.jp/,wikidata
-ea:JP-01hjzeq58,35.6311,140.0966,Chiba,https://www.chiba-u.ac.jp/,wikidata
-ea:JP-01hvx5h04,,,Osaka,https://www.omu.ac.jp,ror
-ea:JP-01jaaym28,35.4864,133.0682,Matsue,https://www.shimane-u.ac.jp/en/,wikidata
-ea:JP-01nyv7k26,33.1755,131.6132,Ōita,https://www.oita-u.ac.jp/,wikidata
-ea:JP-01p7qe739,35.6645,139.6848,Tokyo,https://www.u-tokai.ac.jp,wikidata
-ea:JP-01w6wtk13,34.9642,138.4319,Shizuoka,http://www.shizuoka.ac.jp/,wikidata
-ea:JP-01xxp6985,33.5492,133.4863,Kochi,https://www.kochi-u.ac.jp/,wikidata
-ea:JP-01y2kdt21,34.8519,135.6256,Takatsuki,https://www.ompu.ac.jp,wikidata
-ea:JP-020p3h829,33.8787,130.7120,Kitakyushu,http://www.uoeh-u.ac.jp/index_e.html,wikidata
-ea:JP-020wjcq07,35.6603,139.7944,Tokyo,https://www.shibaura-it.ac.jp/,wikidata
-ea:JP-02278tr80,33.8942,130.8392,Kitakyushu,https://www.kyutech.ac.jp,wikidata
-ea:JP-0244rem06,36.2501,137.9789,Matsumoto,https://www.shinshu-u.ac.jp/,wikidata
-ea:JP-024exxj48,35.4641,136.7389,Gifu,http://www.gifu-u.ac.jp/en/,wikidata
-ea:JP-024yc3q36,35.5150,134.1717,Tottori-shi,http://www.tottori-u.ac.jp/english/,wikidata
-ea:JP-028vxwa22,35.0228,135.7702,Kyoto,http://www.kpu-m.ac.jp/doc/english/,wikidata
-ea:JP-02956yf07,36.1037,140.1021,Tsukuba,https://www.tsukuba.ac.jp,wikidata
-ea:JP-02cgss904,32.8139,130.7281,Kumamoto,https://www.kumamoto-u.ac.jp,wikidata
-ea:JP-02e16g702,43.0747,141.3408,Sapporo,https://www.global.hokudai.ac.jp/,wikidata
-ea:JP-02evnh647,35.8647,139.6072,Saitama,http://en.saitama-u.ac.jp/,wikidata
-ea:JP-02h6cs343,35.1931,137.0496,Nagakute,https://www.aichi-med-u.ac.jp/,wikidata
-ea:JP-02hcx7n63,35.5710,139.7250,Tokyo,https://global.toho-u.ac.jp,wikidata
-ea:JP-02hwp6a56,36.5464,136.7088,Kanazawa,http://www.kanazawa-u.ac.jp/,wikidata
-ea:JP-02kn6nx58,35.6492,139.7428,Tokyo,https://www.keio.ac.jp,wikidata
-ea:JP-02kpeqv85,35.0262,135.7808,Kyoto,http://www.kyoto-u.ac.jp/en,wikidata
-ea:JP-02pc6pc55,34.6888,133.9196,Okayama,http://www.okayama-u.ac.jp/index_e.html,wikidata
-ea:JP-02qf2tx24,34.7679,135.3466,Nishinomiya,https://www.kwansei.ac.jp/,wikidata
-ea:JP-02qg15b79,26.4619,127.8311,Onna,https://www.oist.jp,wikidata
-ea:JP-02rqvrp93,35.6975,139.7616,Tokyo,https://www.meiji.ac.jp/,wikidata
-ea:JP-02syg0q74,40.5891,140.4725,Hirosaki,https://www.hirosaki-u.ac.jp/,wikidata
-ea:JP-02x73b849,35.6558,139.5440,Tokyo,http://www.uec.ac.jp/eng/,wikidata
-ea:JP-02z1n9q24,26.2508,127.7650,Okinawa,http://www.u-ryukyu.ac.jp/,wikidata
-ea:JP-035t8zc32,34.8192,135.5267,Osaka,https://www.osaka-u.ac.jp,wikidata
-ea:JP-039ygjf22,35.6628,139.7507,Tokyo,http://www.jikei.ac.jp/eng/,wikidata
-ea:JP-03cxys317,34.1473,131.4685,Yamaguchi,https://www.yamaguchi-u.ac.jp/,wikidata
-ea:JP-03frj4r98,36.4445,136.5926,Nomi Shi,https://jaist.ac.jp,wikidata
-ea:JP-03hv1ad10,39.7280,140.1340,Akita,http://www.akita-u.ac.jp/eng/,wikidata
-ea:JP-03kjjhe36,35.6980,139.7207,Tokyo,https://www.twmu.ac.jp,wikidata
-ea:JP-03qvqb743,35.7081,139.7490,Hachiōji,https://www.chuo-u.ac.jp,wikidata
-ea:JP-03ss88z23,31.5718,130.5452,Kagoshima,https://www.kagoshima-u.ac.jp,wikidata
-ea:JP-03t78wx29,34.3822,132.4581,Hiroshima,http://www.hiroshima-u.ac.jp/index.html,wikidata
-ea:JP-03tgsfw79,34.7281,135.2347,Kobe,http://www.kobe-u.ac.jp/en/alumni/index.html,wikidata
-ea:JP-03xg1f311,34.7740,135.5100,Suita,http://www.kansai-u.ac.jp/English/,wikidata
-ea:JP-03zyp6p76,35.4740,139.5900,Yokohama,https://www.ynu.ac.jp,wikidata
-ea:JP-043axf581,35.6005,139.5490,Kawasaki,https://www.marianna-u.ac.jp,wikidata
-ea:JP-0445phv87,36.6990,137.1876,Toyama,https://www.u-toyama.ac.jp/,wikidata
-ea:JP-0447kww10,31.9339,131.4189,Miyazaki,http://www.miyazaki-u.ac.jp/,wikidata
-ea:JP-044vy1d05,34.0701,134.5599,Tokushima,https://www.tokushima-u.ac.jp/,wikidata
-ea:JP-045ysha14,34.5042,135.7936,Kashihara-shi,http://www.naramed-u.ac.jp/university/english/index.html,wikidata
-ea:JP-046f6cx68,35.0710,137.0010,Toyoake,https://www.fujita-hu.ac.jp,wikidata
-ea:JP-046fm7598,36.4303,139.0451,Maebashi,http://www.gunma-u.ac.jp/,wikidata
-ea:JP-04chrp450,35.1525,136.9686,Nagoya,http://en.nagoya-u.ac.jp/,wikidata
-ea:JP-04cybtr86,39.7054,141.1507,Morioka,https://www.iwate-med.ac.jp/,wikidata
-ea:JP-04ezg6d83,34.7017,137.4086,Toyohashi,http://www.tut.ac.jp/english/,wikidata
-ea:JP-04f4wg107,33.2422,130.2911,Saga,http://www.saga-u.ac.jp/english/,wikidata
-ea:JP-04j7mzp05,34.3432,134.0377,Takamatsu,https://www.kagawa-u.ac.jp/,wikidata
-ea:JP-04mzk4q39,35.6096,139.7020,Tokyo,http://www.showa-u.ac.jp/en/index.html,wikidata
-ea:JP-04nt8b154,33.5503,130.3661,Fukuoka,http://www.fukuoka-u.ac.jp/english/,wikidata
-ea:JP-04wn7wc95,35.1394,136.9352,Nagoya,http://www.nagoya-cu.ac.jp/english/,wikidata
-ea:JP-04ww21r56,37.8677,138.9426,Niigata,https://www.niigata-u.ac.jp/,wikidata
-ea:JP-04zb31v77,35.9394,139.3053,Morohongō,https://www.saitama-med.ac.jp/,wikidata
-ea:JP-0516ah480,,,Hayama,https://www.soken.ac.jp/en/,ror
-ea:JP-0535cbe18,36.6556,136.6461,Kanazawa,http://www.kanazawa-med.ac.jp/English/public_html/,wikidata
-ea:JP-053d3tv41,36.8702,140.0692,Ōtawara,https://www.iuhw.ac.jp/,wikidata
-ea:JP-055yf1005,35.1564,136.9248,Nagoya,https://www.nitech.ac.jp,wikidata
-ea:JP-057xtrt18,33.3287,130.5111,Kurume,https://english.kurume-u.ac.jp/,wikidata
-ea:JP-057zh3y96,35.7134,139.7623,Tokyo,https://www.u-tokyo.ac.jp,wikidata
-ea:JP-058h74p94,32.7860,129.8651,Nagasaki,http://www.nagasaki-u.ac.jp/en/,wikidata
-ea:JP-059x21724,35.6784,138.5728,Kofu,https://www.yamanashi.ac.jp/,wikidata
-ea:JP-059z11218,34.6320,133.8114,Kurashiki,http://www.kawasaki-m.ac.jp/med/en/,wikidata
-ea:JP-05aevyc10,34.6961,133.9269,Okayama,https://www.ous.ac.jp,wikidata
-ea:JP-05bhada84,34.7322,135.7325,Ikoma,https://www.naist.jp,wikidata
-ea:JP-05dqf9946,35.6066,139.6838,Tokyo,https://www.isct.ac.jp,wikidata
-ea:JP-05jk51a88,35.6910,139.7376,Tokyo,https://www.nihon-u.ac.jp/,wikidata
-ea:JP-05k27ay38,36.4729,139.8234,Mibu,https://www.dokkyomed.ac.jp,wikidata
-ea:JP-05kt9ap64,34.6514,135.5867,Osaka,https://www.kindai.ac.jp/,wikidata
-ea:JP-05sj3n476,35.6994,139.7413,Tokyo,https://www.tus.ac.jp/en/,wikidata
-eu:CH-00kgrkn83,47.0494,8.3122,Lucerne,https://www.unilu.ch,wikidata
-eu:CH-00vasag41,46.9939,6.9387,Neuchâtel,https://unine.ch,wikidata
-eu:CH-019whta54,46.5225,6.5794,Lausanne,https://www.unil.ch,wikidata
-eu:CH-01swzsf04,46.1990,6.1445,Geneva,https://www.unige.ch/,wikidata
-eu:CH-022fs9h90,46.8062,7.1517,Fribourg,https://www.unifr.ch,wikidata
-eu:CH-02crff812,47.3747,8.5483,Zurich,https://uzh.ch/de.html,wikidata
-eu:CH-02k7v4d05,46.9500,7.4370,Bern,https://www.unibe.ch,wikidata
-eu:CH-02s376052,46.5203,6.5656,Lausanne,https://www.epfl.ch/,wikidata
-eu:CH-02s6k3f65,47.5585,7.5835,Basel,https://www.unibas.ch,wikidata
-eu:CH-03c4atk17,46.0108,8.9582,Lugano,https://www.usi.ch/,wikidata
-eu:CH-0561a3s31,47.4317,9.3747,Saint Gallen,https://www.unisg.ch/,wikidata
-eu:CH-05a28rw58,47.3764,8.5479,Zurich,https://ethz.ch,wikidata
+me:EG-00cb9w016,30.0770,31.2850,Cairo,https://www.asu.edu.eg/,wikidata
+me:EG-05fnp1145,30.0583,31.3126,Cairo,http://www.azhar.edu.eg,wikidata
+me:EG-00mzz1w90,31.2019,29.9053,Alexandria,https://alexu.edu.eg,wikidata
+me:EG-0176yqn58,30.0199,31.5003,Cairo,https://www.aucegypt.edu/,wikidata
+me:EG-0004vyj87,31.2645,29.9989,Alexandria,https://aast.edu/,wikidata
+me:EG-01jaj8n65,27.1878,31.1703,Asyut,https://www.aun.edu.eg,wikidata
+me:EG-048qnr849,23.9989,32.8599,Aswān,http://www.aswu.edu.eg,wikidata
+me:EG-03tn5ee41,30.4711,31.1817,Banhā,https://www.bu.edu.eg,wikidata
+me:EG-05pn4yv70,29.0814,31.1006,Banī Suwayf,https://www.bsu.edu.eg/,wikidata
+me:EG-0066fxv63,30.1178,31.6064,Cairo,https://www.bue.edu.eg/,wikidata
+me:EG-03q21mh05,30.0276,31.2101,Giza,http://www.cu.edu.eg,wikidata
+me:EG-03svthf85,31.0372,30.4594,Damanhur,https://damanhour.edu.eg/,wikidata
+me:EG-035h3r191,31.4240,31.6500,Damietta,http://www.du.edu.eg/en,wikidata
+me:EG-02x66tk73,30.8600,29.5636,Alexandria,https://ejust.edu.eg/,wikidata
+me:EG-023gzwx10,29.3211,30.8356,Al Fayyum,http://www.fayoum.edu.eg/English/,wikidata
+me:EG-03s8c2x09,30.0260,31.4911,Cairo,http://www.fue.edu.eg/,wikidata
+me:EG-00h55v928,29.8667,31.3167,Cairo,https://www.helwan.edu.eg/,wikidata
+me:EG-02pyw9g57,30.0626,31.2497,Cairo,http://www.csi.edu.eg//,ror
+me:EG-04a97mm30,31.0983,30.9500,Kafr ash Shaykh,http://www.kfs.edu.eg/,wikidata
+me:EG-01k8vtd75,31.0364,31.3807,Al Mansurah,https://www.mans.edu.eg,ror
+me:EG-05sjrb944,30.5656,31.0128,Shibīn al Kawm,http://mu.menofia.edu.eg,wikidata
+me:EG-02hcv4z63,28.1244,30.7342,Minya,https://www.minia.edu.eg/Minia/,wikidata
+me:EG-05y06tg49,29.9762,30.9485,Giza,https://o6u.edu.eg/,wikidata
+me:EG-01vx5yq44,31.2414,32.3168,Port Said,http://www.psu.edu.eg/,wikidata
+me:EG-02wgx3e98,26.4575,31.6680,Sohag,https://www.sohag-univ.edu.eg,wikidata
+me:EG-00jxshx33,26.1921,32.7452,Qina,http://www.svu.edu.eg,wikidata
+me:EG-02m82p074,30.6228,32.2750,Ismailia,http://scuegypt.edu.eg/,wikidata
+me:EG-00ndhrx30,29.9978,32.4984,Suez,http://www.suezuniv.edu.eg,wikidata
+me:EG-016jp5b92,30.7922,30.9992,Tanta,https://www.tanta.edu.eg,wikidata
+me:EG-05p2q6194,30.3694,30.4975,Sadat,http://www.usc.edu.eg/en,wikidata
+me:EG-053g6we49,30.5894,31.4823,Zagazig,http://www.zu.edu.eg/,wikidata
+af:CV-001fphc23,14.9229,-23.5484,Praia,http://www.unicv.edu.cv/,wikidata
+af:TG-001pma463,9.5306,1.2083,Kara,https://univkara.tg,wikidata
+af:MA-001q4kn48,33.5400,-7.6000,Casablanca,http://www.univh2c.ma/,wikidata
+af:RW-00286hs46,-2.6157,29.7429,Butare,http://www.ur.ac.rw/,wikidata
+af:GN-002g4yr42,9.5444,-13.6764,Conakry,https://uganc.edu.gn,wikidata
+af:ZA-003hsr719,-25.6173,28.0165,Pretoria,https://www.smu.ac.za,wikidata
+af:BI-003vfy751,-3.3789,29.3844,Bujumbura,http://www.ub.edu.bi/,wikidata
+af:AO-0057ag334,-8.9419,13.2803,Luanda,https://www.uan.ao/,wikidata
+af:NG-005bw2d06,4.9072,6.9171,Port Harcourt,https://www.uniport.edu.ng,wikidata
+af:NG-006er0w72,13.1246,5.1994,Sokoto,https://www.udusok.edu.ng,wikidata
+af:MA-006sgpv47,30.4062,-9.5461,Agadir,https://www.uiz.ac.ma,wikidata
+af:NG-007e69832,8.9803,7.1803,Abuja,https://www.uniabuja.edu.ng,wikidata
+af:NG-009kx9832,9.9692,8.8840,Jos,https://www.unijos.edu.ng,wikidata
+af:TZ-009n8zh45,-6.2147,35.8247,Dodoma,https://www.udom.ac.tz,wikidata
+af:ZA-009xwd568,-29.1044,26.1752,Bloemfontein,https://www.ufs.ac.za,wikidata
+af:GH-00cb23x68,6.6787,-1.5606,Kumasi,https://www.knust.edu.gh/,wikidata
+af:TN-00dmpgj58,35.8348,10.6277,Sousse,http://www.uc.rnu.tn/index.php?option=com_content&task=blogcategory&id=38&Itemid=189&lang=en,wikidata
+af:NG-00e16h982,7.7616,4.6012,Osogbo,https://uniosun.edu.ng/,wikidata
+af:SO-00etaks59,11.2842,49.1816,Bosaso,https://uohs.edu.so,ror
+af:NG-00frr1n84,6.6699,3.1574,Ota,https://www.covenantuniversity.edu.ng,wikidata
+af:ZA-00g0p6g84,-25.7536,28.2297,Pretoria,https://www.up.ac.za,wikidata
+af:ZA-00h2vm590,-33.9333,18.6333,Cape Town,https://www.uwc.ac.za,wikidata
+af:TZ-00jdryp44,-6.8514,37.6572,Morogoro,https://www.sua.ac.tz,wikidata
+af:DZ-00jsjm362,34.9196,-1.3017,Tlemcen,https://www.univ-tlemcen.dz/,wikidata
+af:NG-00k0k7y87,6.8940,3.7187,Ilishan,https://www.babcock.edu.ng/,wikidata
+af:TN-00nhtcg76,35.7634,10.8290,Monastir,http://www.um.rnu.tn/,wikidata
+af:MR-00pt67k84,18.1611,-15.9929,Nouakchott,https://www.univ-nkc.mr,wikidata
+af:MA-00r8w8f84,33.9983,-6.8438,Rabat,http://www.um5.ac.ma,wikidata
+af:ET-00ssp9h11,6.0653,37.5601,Arba Minch,https://www.amu.edu.et/,wikidata
+af:BF-00t5e2y66,12.3772,-1.5008,Ouagadougou,https://www.ujkz.bf,wikidata
+af:LY-00taa2s29,32.8490,13.2237,Tripoli,https://www.uot.edu.ly,wikidata
+af:CG-00tt5kf04,-4.2763,15.2480,Brazzaville,https://www.umng.cg,wikidata
+af:TG-00wc07928,6.1737,1.2159,Lomé,https://univ-lome.tg/,wikidata
+af:GH-00y1ekh28,5.3380,-0.6254,Winneba,https://www.uew.edu.gh/,wikidata
+af:ET-0106a2j17,6.8310,37.7510,Sodo,https://www.wsu.edu.et,wikidata
+af:ZA-010f1sq29,-26.6935,27.0931,Potchefstroom,https://www.nwu.ac.za,wikidata
+af:NG-0127mpp72,5.0537,7.8948,Uyo,https://uniuyo.edu.ng,wikidata
+af:TD-013gpqv08,12.1047,15.0444,N'Djamena,https://www.universite-ndjamena.td,wikidata
+af:KE-015h5sy57,-1.0951,37.0146,Nairobi,https://www.jkuat.ac.ke/,wikidata
+af:ET-01670bg46,11.5972,37.3958,Bahir Dar,https://bdu.edu.et/,wikidata
+af:NG-016na8197,11.8049,13.1970,Maiduguri,http://www.unimaid.edu.ng/,wikidata
+af:ZA-016sewp10,-33.3136,26.5197,Makhanda,https://www.ru.ac.za/,wikidata
+af:NA-016xje988,-22.6111,17.0575,Windhoek,http://www.unam.edu.na/,wikidata
+af:UG-017g82c94,0.2950,32.6042,Kampala,https://www.kiu.ac.ug,wikidata
+af:ZA-017p87168,-23.8861,29.7381,Polokwane,https://www.ul.ac.za,wikidata
+af:DZ-017wv6808,36.3414,6.6181,Constantine,https://www.umc.edu.dz,wikidata
+af:ZA-0184vwv17,-32.7875,26.8475,Alice,http://ufh.ac.za,wikidata
+af:NG-019apvn83,11.1500,7.6500,Zaria,https://abu.edu.ng/,wikidata
+af:NG-019vfke14,10.3298,9.8454,Bauchi,https://atbu.edu.ng/,wikidata
+af:UG-01bkn5154,-0.6168,30.6568,Mbarara,https://www.must.ac.ug,wikidata
+af:MA-01ejxf797,34.6501,-1.8989,Oujda,https://www.ump.ma,wikidata
+af:BW-01encsj80,-24.6667,25.9333,Gaborone,https://www.ub.bw/,wikidata
+af:NG-01jhpwy79,6.3333,8.1000,Abakaliki,https://ebsu.edu.ng/,wikidata
+af:NG-01kr7aq59,4.7982,6.9804,Port Harcourt,https://rsu.edu.ng/,wikidata
+af:ET-01ktt8y73,11.1841,39.6170,Dessie,https://wu.edu.et,wikidata
+af:NG-01pvx8v81,7.3037,5.1388,Akure,https://www.futa.edu.ng/,wikidata
+af:GH-01r22mr83,5.6508,-0.1895,Accra,https://www.ug.edu.gh/,wikidata
+af:NG-01sn1yx84,6.8673,7.4085,Nsukka,https://www.unn.edu.ng/,wikidata
+af:NG-01za8fg18,6.4651,3.2009,Ikeja,https://lasu.edu.ng/,wikidata
+af:CF-020q46z35,4.3756,18.5633,Bangui,https://www.univ-bangui.org/,wikidata
+af:TN-022efad20,33.8533,10.1018,Gabès,http://www.univgb.rnu.tn,wikidata
+af:CM-022zbs961,3.8570,11.5013,Yaoundé,https://uy1.uninet.cm/,wikidata
+af:ML-023rbaw78,12.6167,-7.9856,Bamako,http://usttb.edu.ml,wikidata
+af:TZ-027pr6c67,-6.8078,39.2733,Dar es Salaam,http://www.muhas.ac.tz/,wikidata
+af:TN-029cgt552,36.8292,10.1463,Tunis,https://utm.rnu.tn/utm/fr/,wikidata
+af:ET-02bzfxf13,11.8537,38.0428,Debre Tabor,http://www.dtu.edu.et/,wikidata
+af:NG-02c4zkr79,7.7212,5.2575,Ado-Ekiti,http://www.eksu.edu.ng/,wikidata
+af:ET-02ccba128,8.5645,39.2921,Adama,https://www.astu.edu.et/,wikidata
+af:DZ-02dveg925,36.7628,3.4743,Boumerdès,https://www.univ-boumerdes.dz,wikidata
+af:SS-02f1kft51,4.8410,31.5899,Juba,https://uoj.edu.ss,wikidata
+af:SD-02jbayz55,15.6121,32.5421,Khartoum,https://www.uofk.edu,wikidata
+af:DZ-02kb89c09,36.7146,3.1982,Algiers,https://www.usthb.dz,wikidata
+af:ZW-02kesvt12,-20.1650,28.6420,Bulawayo,https://www.nust.ac.zw,wikidata
+af:MA-02m8tb249,32.3358,-6.3694,Beni Mellal,https://www.usms.ac.ma,wikidata
+af:DZ-02nbj1r55,35.7368,-0.5541,Oran,https://www.univ-usto.dz/,wikidata
+af:TN-02q1spa57,36.7976,10.1620,Tunis,http://www.utunis.rnu.tn/,wikidata
+af:NG-02q5h6807,7.4667,4.5667,Ikole-Ekiti,https://fuoye.edu.ng,wikidata
+af:NG-02r6pfc06,6.2459,7.1199,Awka,https://unizik.edu.ng,wikidata
+af:DZ-02rzqza52,36.1961,5.3603,Sétif,https://www.univ-setif.dz,wikidata
+af:ZA-02svzjn28,-32.3002,28.2047,Mthatha,https://www.wsu.ac.za,wikidata
+af:MG-02w4gwv87,-18.9152,47.5558,Antananarivo,http://www.univ-antananarivo.mg/,wikidata
+af:MA-02wj89n04,34.2463,-6.5853,Kenitra,https://www.uit.ac.ma,wikidata
+af:KE-02y9nww90,-1.2797,36.8165,Nairobi,http://www.uonbi.ac.ke/,wikidata
+af:CM-02zr5jr81,4.0559,9.7337,Douala,https://www.univ-douala.cm,wikidata
+af:SL-02zy6dj62,7.9553,-11.7410,Bo,https://njala.edu.sl,wikidata
+af:ZA-0303y7a51,-29.8514,31.0072,Durban,http://www.dut.ac.za/,wikidata
+af:CM-031ahrf94,5.9300,10.1700,Bamenda,https://uniba.cm/,wikidata
+af:NG-032kdwk38,8.4820,4.6716,Ilorin,https://www.unilorin.edu.ng,wikidata
+af:MZ-0331kj160,-25.9735,32.5851,Maputo,https://www.up.ac.mz/,wikidata
+af:ZA-0338xea48,-22.9756,30.4444,Thohoyandou,https://www.univen.ac.za,wikidata
+af:MA-036kgyt43,33.2264,-8.4872,El Jadida,https://www.ucd.ac.ma,wikidata
+af:DZ-0378szg41,35.2500,-0.6500,Sidi Bel Abbes,https://www.univ-sba.dz,wikidata
+af:ZA-037mrss42,-25.7322,28.1617,Pretoria,https://tut.ac.za,wikidata
+af:ET-038b8e254,9.0466,38.7587,Addis Ababa,https://www.aau.edu.et/,wikidata
+af:GM-038tkkk06,13.4572,-16.6856,Banjul,https://www.utg.edu.gm/,wikidata
+af:MA-03c4shz64,35.5610,-5.3645,Tétouan,https://www.uae.ac.ma/,wikidata
+af:MA-03cdvht47,33.0291,-7.6157,Settat,https://www.uh1.ac.ma/,wikidata
+af:UG-03dmz0111,0.3350,32.5675,Kampala,https://mak.ac.ug,wikidata
+af:GA-03f0njg03,-1.6304,13.5523,Franceville,http://univ-masuku.org/,wikidata
+af:LY-03fh7t044,32.1167,20.0667,Benghazi,https://uob.edu.ly/,wikidata
+af:DZ-03g41pw14,36.5056,2.8795,Blida,https://www.univ-blida.dz,wikidata
+af:ZM-03gh19d69,-15.3947,28.3322,Lusaka,https://www.unza.zm/,wikidata
+af:CM-03gq1d339,7.4216,13.5407,Ngaoundéré,http://www.univ-ndere.cm/,wikidata
+af:BJ-03gzr6j88,6.4410,2.3523,Cotonou,https://uac.bj,wikidata
+af:CI-03haqmz43,5.3456,-3.9861,Abidjan,https://univ-fhb.edu.ci/,wikidata
+af:ZA-03p74gp79,-33.9575,18.4606,Cape Town,https://uct.ac.za,wikidata
+af:ZA-03r1jm528,-34.0084,25.6778,Gqeberha,https://www.mandela.ac.za,wikidata
+af:ZA-03rp50x72,-26.1908,28.0303,Johannesburg,https://www.wits.ac.za,wikidata
+af:NG-03rsm0k65,7.6709,5.3071,Ado-Ekiti,https://www.abuad.edu.ng,wikidata
+af:DZ-03sf55932,36.9144,7.7427,Annaba,https://www.univ-annaba.dz,wikidata
+af:ZA-03v8ter60,-28.8580,31.8411,Empangeni,http://www.unizulu.ac.za/,wikidata
+af:NG-03wx2rr30,7.4433,3.9003,Ibadan,https://ui.edu.ng/,wikidata
+af:MA-03xc55g68,32.2183,-7.9357,Ben Guerir,https://www.um6p.ma/,wikidata
+af:DZ-03yb2hp88,36.7503,5.0407,Béjaïa,https://www.univ-bejaia.dz/,wikidata
+af:CM-041kdhz15,4.1472,9.2856,Buea,https://www.ubuea.cm,wikidata
+af:LR-0440cy367,6.2992,-10.7947,Monrovia,https://ul.edu.lr/new/,wikidata
+af:GQ-045m93336,3.7468,8.7752,Malabo,https://en.wikipedia.org/wiki/National_University_of_Equatorial_Guinea,wikidata
+af:SL-045rztm55,8.4922,-13.2094,Freetown,https://usl.edu.sl,wikidata
+af:SC-0461r7q95,-4.7404,55.5164,Anse Royale,https://unisey.ac.sc/,wikidata
+af:TZ-0479aed98,-6.7816,39.2057,Dar es Salaam,https://www.udsm.ac.tz,wikidata
+af:ZA-048cwvf49,-25.7672,28.1994,Pretoria,https://www.unisa.ac.za/,wikidata
+af:GH-0492nfe34,5.1036,-1.2825,Cape Coast,https://ucc.edu.gh/,wikidata
+af:NG-049pzty39,11.9806,8.4794,Kano,http://www.buk.edu.ng/,wikidata
+af:ET-04bpyvy69,13.4800,39.4850,Mekelle,https://www.mu.edu.et/,wikidata
+af:MA-04cnscd67,33.8950,-5.5547,Meknes,https://www.umi.ac.ma/,wikidata
+af:TN-04d4sd432,34.7371,10.7436,Sfax,https://univ-sfax.tn,wikidata
+af:MA-04efg9a07,34.0336,-4.9778,Fes,https://www.usmba.ac.ma/,wikidata
+af:NG-04gw4zv66,8.1230,5.0828,Omu-Aran,https://lmu.edu.ng/,wikidata
+af:DZ-04hrbe508,35.5410,6.1489,Batna,https://www.univ-batna.dz/,wikidata
+af:LS-04j4j0a75,-29.4506,27.7231,Maseru,https://www.nul.ls,wikidata
+af:SN-04je6yw13,14.6870,-17.4633,Dakar,https://www.ucad.sn/,wikidata
+af:NG-04mznrw11,6.3337,5.6002,Benin City,http://www.uniben.edu/,wikidata
+af:NG-04ntynb59,6.3102,7.5254,Enugu,https://www.esut.edu.ng/,wikidata
+af:KE-04p6eac84,0.2834,35.2950,Eldoret,https://mu.ac.ke/,wikidata
+af:ZA-04qzfn040,-29.8675,30.9808,Durban,https://www.ukzn.ac.za,wikidata
+af:ET-04r15fz20,7.0511,38.4970,Hawassa,https://hu.edu.et/,wikidata
+af:ET-04sbsx707,10.3325,37.7413,Debre Markos,http://www.dmu.edu.et/,wikidata
+af:NG-04snhqa82,7.5183,4.5228,Ile-Ife,https://oauife.edu.ng,wikidata
+af:NG-04ty8dh37,6.5167,3.3861,Abraka,https://www.delsu.edu.ng/,wikidata
+af:MW-04vtx5s55,-15.3791,35.3256,Zomba,http://www.unima.mw/,wikidata
+af:DJ-04wk53b95,11.5381,43.1170,Djibouti,https://www.univ.edu.dj/,wikidata
+af:MA-04xf6nm78,31.6641,-8.0008,Marrakesh,https://www.uca.ma/,wikidata
+af:ZA-04z6c2n17,-26.1833,27.9989,Johannesburg,https://www.uj.ac.za/,wikidata
+af:ZW-04ze6rb18,-17.7839,31.0531,Harare,http://www.uz.ac.zw/,wikidata
+af:TN-0503ejf32,36.8160,10.0594,Manouba,http://www.uma.rnu.tn/index.php?code=5,wikidata
+af:NG-050850526,5.4807,7.5457,Umuahia,https://mouau.edu.ng/,wikidata
+af:NG-050s1zm26,7.2298,3.4393,Abeokuta,http://www.funaab.edu.ng,wikidata
+af:CM-051sa4h84,10.3500,14.1900,Maroua,http://www.univ-maroua.cm,wikidata
+af:GH-052nhnq73,9.3738,-0.8843,Tamale,https://www.uds.edu.gh,wikidata
+af:GH-054tfvs49,6.6033,0.4759,Ho,https://www.uhas.edu.gh/,wikidata
+af:DZ-055rz8d64,35.7445,4.5519,M'Sila,https://www.univ-msila.dz,wikidata
+af:CM-0566t4z20,5.4471,10.0632,Dschang,https://www.univ-dschang.org,wikidata
+af:NG-0568y3j03,9.5836,6.5463,Minna,https://www.futminna.edu.ng,wikidata
+af:ZA-056e9h402,-33.9322,18.6403,Cape Town,http://www.cput.ac.za/,wikidata
+af:TN-057x6za15,36.8706,10.3344,Tunis,http://www.ucar.rnu.tn/,wikidata
+af:ET-0595gz585,12.6147,37.4522,Gondar,https://uog.edu.et/,wikidata
+af:DZ-059et2b68,35.6381,-0.6153,Oran,https://univ-oran1.dz,wikidata
+af:ET-059yk7s89,9.4250,42.0333,Dire Dawa,https://www.haramaya.edu.et,wikidata
+af:ZA-05bk57929,-33.9328,18.8642,Stellenbosch,https://www.sun.ac.za,wikidata
+af:MU-05cyprz33,-20.2339,57.4970,Moka,https://www.uom.ac.mu,wikidata
+af:ET-05eer8g02,7.6850,36.8314,Jimma,https://ju.edu.et/,wikidata
+af:DZ-05fr5y859,34.8464,5.7504,Biskra,https://univ-biskra.dz,wikidata
+af:NG-05jt4c572,6.9338,3.8697,Ago-Iwoye,https://www.oouagoiwoye.edu.ng,wikidata
+af:SZ-05nv2rz39,-26.4824,31.3124,Kwaluseni,http://www.uniswa.sz/,wikidata
+af:KE-05p2z3x69,-1.1797,36.9333,Nairobi,http://www.ku.ac.ke/,wikidata
+af:NG-05qderh61,4.9527,8.3406,Calabar,http://www.unical.edu.ng/,wikidata
+af:NG-05rk03822,6.5167,3.3861,Lagos,http://www.unilag.edu.ng/,wikidata
+af:CD-05rrz2q74,-4.4194,15.3097,Kinshasa,https://www.unikin.ac.cd,wikidata
+af:DZ-05t0zwy08,36.7233,3.1508,Algiers,http://www.enp.edu.dz/,wikidata
+af:NE-05tj8pb04,13.5014,2.0985,Niamey,https://www.uam.edu.ne,wikidata
+af:NG-05xzf9508,5.3939,6.9860,Owerri,https://futo.edu.ng,wikidata

@@ -13,8 +13,10 @@ import time
 import urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "sources" / "eter"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import eter  # noqa: E402
+
+OUT = eter.SRC / "eter"
 URL = "https://eter-project.com/heidb/api/4.0/HEIs/query"
 UA = {"User-Agent": "eu-university-ai-explorer/0.1 (open data visualisation project)", "Content-Type": "application/json"}
 EU27 = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV",
@@ -51,7 +53,7 @@ def fetch(year, country):
 
 def main():
     args = sys.argv[1:]
-    countries = [a for a in args if not a.isdigit()] or EU27 + ["CH"]   # Switzerland is on this page too
+    countries = [a for a in args if not a.isdigit()] or (list(eter.COUNTRY) if eter.MORE else EU27 + ["CH"])   # Switzerland is on this page too
     years = [int(a) for a in args if a.isdigit()] or [2021, 2022, 2023]
     OUT.mkdir(parents=True, exist_ok=True)
     for year in years:

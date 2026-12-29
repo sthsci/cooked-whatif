@@ -13,6 +13,7 @@ output is committed. Rerunning it on a newer map gives another animal, or none.
     python3 scripts/logo.py          # needs numpy, scipy, contourpy, Pillow, and Chrome for the PNG icons
     python3 scripts/logo.py --mark      # only copies the finished drawing into assets/nav.js
     python3 scripts/logo.py --colours   # draws every file again from the stored outline, after a change of colours
+    python3 scripts/logo.py --groups    # gives every dot of the home page's map its present profile group; run after world/scripts/embed_world.py
 
 Writes assets/brand/: dodo.svg, dodo-dark.svg, dodo-mono.svg, favicon.svg, icon-*.png and dodo-map.js (the turned map
 itself, for the home page), and puts the drawing into assets/nav.js.
@@ -68,6 +69,16 @@ def outline(p, n=600, r=1.5):
 def x(v): return (v + 1.0) * K
 def y(v): return (.97 - v) * K
 def pts(*a): return " ".join(f"{x(u):.1f} {y(v):.1f}" for u, v in a)
+
+
+def regroup():
+    """The dots stay where they were; which profile group each university is in changes whenever the groups are made again."""
+    f = OUT / "dodo-map.js"; text = f.read_text(); head, d = text[:text.index("window.DODO")], json.loads(re.search(r"window\.DODO = (\{.*\});", text, re.S).group(1))
+    now = {r["id"]: r["km_group_name"] for r in csv.DictReader(open(ROOT / "world" / "data" / "atlas.csv"))}
+    names = list(dict.fromkeys(now.values())); ids = (OUT / "dodo-ids.txt").read_text().split()        # the universities of the dots, in their order
+    assert len(ids) == len(d["g"]) and len(names) < 10
+    d["groups"], d["g"] = names, "".join(str(names.index(now[i])) for i in ids)
+    f.write_text(head + "window.DODO = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n"); print(len(ids), "dots,", names)
 
 
 def closed_curve(s, n=30):
@@ -183,6 +194,8 @@ def files(d):
 
 
 if __name__ == "__main__":
+    if "--groups" in sys.argv:
+        sys.exit(regroup())
     if {"--mark", "--colours"} & set(sys.argv):
         text = (OUT / "dodo-map.js").read_text()
         d = json.loads(text[text.index("window.DODO = ") + 14:text.rindex(";")])["parts"]

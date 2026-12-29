@@ -1,8 +1,8 @@
 """
 One subject of the students channel: Claude's ratings, the measured record, and how the two compare.
 
-    python3 scripts/build.py cs|eee      # -> <subject>/data.js, <subject>/data/students.csv, <subject>/index.html
-    python3 scripts/build.py hub         # -> hub.js (all subjects side by side; run after the subjects)
+    python3 scripts/build.py cs|eee|…    # -> <subject>/data.js, <subject>/data/students.csv, <subject>/index.html
+    python3 scripts/build.py hub         # -> hub.js (all subjects side by side), and the row of links on every page; run after the subjects
 
 Ratings: independent runs of Claude Opus 5.6 (<subject>/data/ratings/, brief in rater_prompt.md), averaged.
 Spaces: "claude" = the aspects, z-scored; "character" = the same with the first principal component (the overall level) taken
@@ -17,7 +17,7 @@ sys.dont_write_bytecode = True
 import warnings
 from pathlib import Path
 import numpy as np, pandas as pd
-from subjects import SUBJECTS, LOG, SHARE
+from subjects import SUBJECTS, LOG, SHARE, ready
 from fields import switch
 warnings.filterwarnings("ignore")
 
@@ -109,7 +109,7 @@ def subject(key):
              know_jobs=round(float(M.know.corr(M[C["jobs"]])), 2), know_cracked=round(float(M.know.corr(M.cracked)), 2), papers=int(raw.volume.sum()), low=int((M.know < 30).sum()), companies=len(comp), focus=[[a, f, rk(M[a], facts[f])] for a, f in F["pairs"]],
              teamwork={k: [round(float(M.teamwork[u.region == k].mean()), 1), int((u.region == k).sum())] for k in sorted(set(u.region))},
              tech=dict(people=[int(ct.people[k]) for k in tot], past=[int(ct.with_a_past[k]) for k in tot], cpeople={k: int(ct.people[k]) for k, *_ in comp}, cpast={k: int(ct.with_a_past[k]) for k, *_ in comp}, linkedin=LINKEDIN,
-                       jobs=rk(M[C["jobs"]], num["subject_" + key]), jobs_by={k: rk(M[C["jobs"]][u.region == k], num["subject_" + key][u.region == k]) for k in ("us", "uk", "eu", "ea")}),
+                       jobs=rk(M[C["jobs"]], num["subject_" + key]), jobs_by={k: rk(M[C["jobs"]][u.region == k], num["subject_" + key][u.region == k]) for k in ("na", "eu", "ea")}),
              groups=[dict(name=nm, n=int((gi == i).sum()), refit=round(float(keep[gi == i].mean()), 2), means=r1(ch.values[gi == i].mean(0)), regions={k: int(v) for k, v in u.region[gi == i].value_counts().items()}) for i, nm in enumerate(order)])
     if key == "cs":
         chart = pd.read_csv(D / "sources" / "charts_read_off.csv").set_index("id"); S["contests_icpc"] = rk(M.contests, e.icpc)
@@ -147,11 +147,16 @@ def page(key):
 def hub():
     from texts import TEXT
     out = {}; u = None; shared = set.intersection(*[{"jobs" if a == C["jobs"] else a for a, _ in C["aspects"]} for C in SUBJECTS.values()])
-    for key, C in SUBJECTS.items():
-        u, A, X, M = ratings(key); out[key] = dict(name=C["name"], short=C["short"], jobs=C["jobs"], checked=TEXT[key]["checked"], special=[l for a, l in C["aspects"] if a in C["focus"]["aspects"]], companies=int(sum(g in C["companies"] for g in pd.read_csv(SRC / "company_totals.csv", keep_default_na=False).group)), aspects=dict(C["aspects"]), m={a: [round(float(v), 1) for v in M[a]] for a in A + ["know"] if a in shared or a in (C["jobs"], "know")})
+    for key, C in ((k, SUBJECTS[k]) for k in ready()):
+        u, A, X, M = ratings(key); out[key] = dict(name=C["name"], group=C["group"], short=C["short"], jobs=C["jobs"], checked=TEXT[key]["checked"], special=[l for a, l in C["aspects"] if a in C["focus"]["aspects"]], companies=int(sum(g in C["companies"] for g in pd.read_csv(SRC / "company_totals.csv", keep_default_na=False).group)), aspects=dict(C["aspects"]), m={a: [round(float(v), 1) for v in M[a]] for a in A + ["know"] if a in shared or a in (C["jobs"], "know")})
     D = dict(subjects=out, unis=[[i, r.short, r["name"], r.country, r.region] for i, r in u.iterrows()])
     (ROOT / "hub.js").write_text("/* built by scripts/build.py */\nwindow.HUB = " + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + ";\n"); print("hub", list(out), len(u))
 
 
 if __name__ == "__main__":
-    hub() if sys.argv[1] == "hub" else subject(sys.argv[1])
+    if sys.argv[1] == "hub":
+        for k in ready():      # a new subject belongs in the row of links on every page
+            page(k)
+        hub()
+    else:
+        subject(sys.argv[1])

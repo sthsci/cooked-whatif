@@ -342,8 +342,8 @@ Rules:
 
 def switch(cur, up):
     """The row of links on every subject page: the overview, the other pages of its kind, and the way to the other kind."""
-    from subjects import SUBJECTS
-    mine, other = (SUBJECTS, ("other", "#fields", "Research fields →")) if cur in SUBJECTS else ({k: d for k, d in FIELDS.items() if k == cur or (HERE / k / "index.html").exists()}, ("other", "#subjects", "Students by subject →"))
+    from subjects import SUBJECTS, ready
+    mine, other = ({k: SUBJECTS[k] for k in ready(cur)}, ("other", "#fields", "Research fields →")) if cur in SUBJECTS else ({k: d for k, d in FIELDS.items() if k == cur or (HERE / k / "index.html").exists()}, ("other", "#subjects", "Students by subject →"))
     L = [("hub", "", "All subjects")] + [(k, k + "/", d["name"]) for k, d in mine.items()] + [other]
     return "".join(f'<a href="{up}{p}"{" aria-current=page" if k == cur else ""} data-k="{k}">{l}</a>' for k, p, l in L)
 

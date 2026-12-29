@@ -15,3 +15,6 @@ world/data/bonsai_output/intermediate_*/
 world/data/bonsai_output/preprocessed/
 world/data/bonsai_output/zscorefiltered_*/
 world/data/bonsai_output/spr_intermediates/
+europe/leiden/data/sources/raw/
+north-america/leiden/data/sources/raw/
+africa/leiden/data/sources/raw/

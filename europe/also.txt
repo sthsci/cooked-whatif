@@ -1,0 +1,26 @@
+# ROR ids of universities in the Leiden Ranking that the UK and EU editions' national tables leave out
+03pt86f80 Medical University of Innsbruck
+01w6qp003 University of Veterinary Medicine Vienna
+015qjqf64 University of Veterinary Medicine Hannover
+02x8svs93 Near East University
+00excyz84 Eastern Mediterranean University
+04mk5mk38 Cyprus International University
+01dkyve95 L'Institut Agro
+01c7wz417 VetAgro Sup
+025s1b152 Université Catholique de Lille
+05a1dws80 Mines Saint-Étienne
+03e8rf594 IMT Mines Alès
+05r0ccb59 ENTPE
+01cbtr271 CPE Lyon
+00hswnk62 Queen's University Belfast
+01yp9g959 Ulster University
+05cncd958 Cranfield University
+00a0jsq62 London School of Hygiene & Tropical Medicine
+03svjbs84 Liverpool School of Tropical Medicine
+043jzw605 The Institute of Cancer Research
+025602r80 Sant'Anna School of Advanced Studies
+004fze387 SISSA
+03aydme10 Scuola Normale Superiore
+0031wrj91 European University Institute
+04y7eh037 Vytautas Magnus University
+018dfmf50 Open University of the Netherlands

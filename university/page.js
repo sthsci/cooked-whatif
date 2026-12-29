@@ -4,12 +4,12 @@
   "use strict";
   const D = window.PROFILES, M = D.measures, N = D.unis.length, view = document.getElementById("view"), head = document.getElementById("head"), plain = head.innerHTML;
   const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-  const U = D.unis.map((a, i) => ({ i, id: a[0], name: a[1], short: a[2], where: a[3], country: a[4], founded: a[5], raw: a[6], flag: a[7], memb: a[8], xy: a[9], near: a[10], abroad: a[11], hype: a[12], ret: a[13], rated: a[14], b: a[15], ed: a[0].split(":")[0], src: a[0].slice(a[0].indexOf(":") + 1) }));
+  const U = D.unis.map((a, i) => ({ i, id: a[0], name: a[1], short: a[2], where: a[3], country: a[4], founded: a[5], raw: a[6], flag: a[7], memb: a[8], xy: a[9], near: a[10], abroad: a[11], hype: a[12], ret: a[13], rated: a[14], b: a[15], ed: D.ed[i], src: "eu na af".includes(D.ed[i]) ? a[0] : a[0].slice(a[0].indexOf(":") + 1) }));
   const BY = new Map(U.map(u => [u.id, u]));
   const K = Object.fromEntries(M.map((m, j) => [m[0], j]));
   const LOG = new Set(["research", "profile", "age", "retract"]), RANKED = new Set(["research", "impact", "profile", "age"]);
-  const PAGE = { uk: "../universities/", eu: "../eu/", us: "../us/", ca: "../canada/", anz: "../anz/", ea: "../east-asia/", sa: "../south-asia/", me: "../middle-east/" };
-  const THE = { uk: "the UK", eu: "continental Europe", us: "the US", ca: "Canada", anz: "Australia and New Zealand", ea: "East Asia", sa: "South and Southeast Asia", me: "the Middle East" };
+  const PAGE = { eu: "../europe/", na: "../north-america/", af: "../africa/", anz: "../anz/", ea: "../east-asia/", sa: "../south-asia/", me: "../middle-east/" };
+  const THE = { eu: "Europe", na: "North America", af: "Africa", anz: "Australia and New Zealand", ea: "East Asia", sa: "South and Southeast Asia", me: "the Middle East" };
   const BOX = [0, 1].flatMap(k => { const a = U.map(u => u.xy[k]); return [Math.min(...a), Math.max(...a)]; });  // the map's extent
   let S = null;  // window.SiteNav, once the shell is up
   const nf = (v, d = 0) => v.toLocaleString("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -144,7 +144,7 @@
         return `${us.length > 1 ? `<p class="note" style="margin-top:12px"><b>${S.esc(x.short || x.name)}</b></p>` : ""}<div class="bars" style="--c:var(--k-rated)"><div><span>${s.aspects[0]}</span><i style="width:${br}%"></i><b>${Math.round(br)}</b></div>${top.map(([j, m]) => `<div><span>${s.aspects[j]}</span><i style="width:${m}%"></i><b>${Math.round(m)}</b></div>`).join("")}</div>`; }).join("")}
         <p class="note"><a href="../students/${s.key}/#${s.field ? "p" : "u"}=${xs[0].rated[k][0]}${xs[1] ? `&v=${xs[1].rated[k][0]}` : ""}">All aspects, checked against ${s.field ? "papers" : "facts"} →</a></p></div>`;
     }).join("");
-    return cards && `<section><h2>How Claude rates its people ${S.kindTag("rated")}</h2><p class="sub">Nine student subjects and seventeen research fields, where we have them. These are a language model's impressions, not measurements.</p><div class="rated two">${one(false)}${one(true)}</div><details class="more-rated"><summary>The three strongest aspects in each subject</summary><div class="rated">${cards}</div></details></section>`;
+    return cards && `<section><h2>How Claude rates its people ${S.kindTag("rated")}</h2><p class="sub">17 student subjects and seventeen research fields, where we have them. These are a language model's impressions, not measurements.</p><div class="rated two">${one(false)}${one(true)}</div><details class="more-rated"><summary>The three strongest aspects in each subject</summary><div class="rated">${cards}</div></details></section>`;
   }
 
   function further(u) {
@@ -162,12 +162,12 @@
   const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const text = U.map(u => fold(`${u.name} ${u.short} ${u.where} ${u.country}`));
   function table(keep) {
-    document.title = "University profiles: 3,424 universities, measure by measure";
+    document.title = "University profiles: 3,793 universities, measure by measure";
     if (!keep) {
       head.className = ""; head.innerHTML = plain;
-      const lede = head.querySelector(".lede"); lede.insertAdjacentHTML("afterend", `<div class="tags">${S.kindTag("measured")}${S.kindTag("modelled")}<span class="tag">${S.ICON.place}3,424 universities, eight regions</span><span class="tag">${S.ICON.edition}Edition ${S.EDITION}</span><a class="tag" href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/world.csv">${S.ICON.data}Open data (CSV)</a><button type="button" class="tag" data-cite>${S.ICON.cite}Cite and sources</button></div>`);
+      const lede = head.querySelector(".lede"); lede.insertAdjacentHTML("afterend", `<div class="tags">${S.kindTag("measured")}${S.kindTag("modelled")}<span class="tag">${S.ICON.place}3,793 universities, seven regions</span><span class="tag">${S.ICON.edition}Edition ${S.EDITION}</span><a class="tag" href="https://github.com/sthsci/cooked-whatif/blob/main/world/data/world.csv">${S.ICON.data}Open data (CSV)</a><button type="button" class="tag" data-cite>${S.ICON.cite}Cite and sources</button></div>`);
       view.innerHTML = `<div class="ctl"><label>Search<input type="search" id="q" placeholder="Name or place" value=""></label>
-        <label>Region<select id="r"><option value="">All eight regions</option>${Object.entries(S.REGIONS).map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
+        <label>Region<select id="r"><option value="">All seven regions</option>${Object.entries(S.REGIONS).map(([k, n]) => `<option value="${k}">${n}</option>`).join("")}</select></label>
         <label>Country<select id="c"></select></label>
         <label>Profile group<select id="g"><option value="">All seven groups</option>${D.groups.map((g, i) => `<option value="${i}">${g[0]}</option>`).join("")}</select></label>
         <label>Sort by<select id="s">${M.map(m => `<option value="${m[0]}">${m[1]}</option>`).join("")}</select></label></div>
@@ -188,7 +188,7 @@
     const ranks = rows.map((u, i) => { if (u.raw[j] !== prev) { rk = i + 1; prev = u.raw[j]; } return u.raw[j] == null ? "–" : nf(rk); });  // equal values share a rank
     view.querySelector("tbody").innerHTML = rows.slice(from, from + PER).map((u, i) => `<tr><td class="rk">${ranks[from + i]}</td><td class="l"><a class="u" href="${link(u)}">${S.badge(u)}<span><span>${S.esc(u.name)}</span><small>${S.esc(place(u))}</small></span></a></td>${cols.map(k => { const z = K[k], w = u.raw[z]; return `<td class="${k === T.sort ? "on" : ""}${w == null ? " na" : ""}">${est(u, z) ? `<span class="est" title="${est(u, z)}">est.</span>` : ""}${val(z, w)}</td>`; }).join("")}</tr>`).join("") || `<tr><td class="l" colspan="8">No university fits. <button type="button" class="tag" id="clear">Clear the filters</button></td></tr>`;
     view.querySelector(".pager").innerHTML = `<button type="button" data-p="-1"${T.p === 1 ? " disabled" : ""}>← Previous</button><span>${rows.length ? `${nf(from + 1)}–${nf(Math.min(rows.length, from + PER))} of ${nf(rows.length)}` : "0"}</span><button type="button" data-p="1"${T.p === pages ? " disabled" : ""}>Next →</button>`;
-    $("what").innerHTML = `<b>${M[j][1]}.</b> ${M[j][4]}. The rank only says who has more of it, not who is better. ${rows.some(u => est(u, j)) ? "“est.” marks an estimate. " : ""}Japan, Switzerland, Norway, Russia, Latin America and most of Africa are not in the regional editions yet.`;
+    $("what").innerHTML = `<b>${M[j][1]}.</b> ${M[j][4]}. The rank only says who has more of it, not who is better. ${rows.some(u => est(u, j)) ? "“est.” marks an estimate. " : ""}Latin America south of Mexico, and Central Asia, are not covered yet.`;
     const cl = $("clear"); if (cl) cl.onclick = () => { Object.assign(T, { r: "", c: "", g: "", q: "", p: 1 }); $("q").value = ""; write(); table(true); };
   }
   view.addEventListener("click", e => {

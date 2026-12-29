@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>High-Dimensional Universities</title>
-<meta name="description" content="How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
+<meta name="description" content="How exposed to AI is your degree? An open analysis of 3,793 universities in seven regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
 <script src="assets/figure.js?v=86c174cb"></script>
-<script src="assets/nav.js?v=3ac44f2a"></script>
+<script src="assets/nav.js?v=7cf0ecba"></script>
 <style>
 :root {
   color-scheme: light;
@@ -71,6 +71,7 @@ details.lon summary:hover { color: var(--ink); }
 .ed p { margin: 0; color: var(--ink-2); font-size: 13.5px; line-height: 1.45; }
 .ed svg { width: 100%; height: auto; display: block; background: var(--surface); border-radius: 8px; border: 1px solid var(--grid); }
 .ed svg text { font-family: var(--font); }
+.ed canvas.half { width: 100%; aspect-ratio: 420 / 220; display: block; background: var(--surface); border-radius: 8px; border: 1px solid var(--grid); }
 .ed .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
 .ed .links a { text-decoration: none; font-weight: 600; font-size: 12.5px; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; }
 .ed .links a.go { background: var(--ink); color: var(--bg); border-color: var(--ink); }
@@ -142,7 +143,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
 <meta property="og:title" content="High-Dimensional Universities">
-<meta property="og:description" content="How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner.">
+<meta property="og:description" content="How exposed to AI is your degree? An open analysis of 3,793 universities in seven regions: research, AI exposure, pay, fees and retractions on one map, with no single winner.">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/home.png">
 <meta property="og:image:width" content="1200">
@@ -151,14 +152,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="High-Dimensional Universities">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_publication_date" content="2026/12/29">
 <meta name="citation_doi" content="10.5281/zenodo.25598877">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="assets/paint.js?v=3ac44f2a"></script>
-<link rel="stylesheet" href="assets/brand.css?v=3ac44f2a">
-<script src="assets/motion.js?v=3ac44f2a" defer></script>
-<script src="assets/savechart.js?v=3ac44f2a" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,424 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-27","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
+<script src="assets/paint.js?v=7cf0ecba"></script>
+<link rel="stylesheet" href="assets/brand.css?v=7cf0ecba">
+<script src="assets/motion.js?v=7cf0ecba" defer></script>
+<script src="assets/savechart.js?v=7cf0ecba" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,793 universities in seven regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-29","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -167,7 +168,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <header class="hero">
     <div class="intro">
       <h1><span class="w">High-Dimensional</span> <span class="w">Universities</span></h1>
-      <p class="lede"><b>How exposed to AI is your degree?</b> An open analysis of <span id="leadN">3,424</span> universities in eight regions: how much of their graduates' typical work AI can already do, alongside research, pay, fees, retractions and more. No single winner: you choose what counts.</p>
+      <p class="lede"><b>How exposed to AI is your degree?</b> An open analysis of <span id="leadN">3,793</span> universities in seven regions: how much of their graduates' typical work AI can already do, alongside research, pay, fees, retractions and more. No single winner: you choose what counts.</p>
       <button type="button" class="search" data-find><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.7"/><path d="m10.7 10.7 3.8 3.8"/></svg>Find a university<kbd aria-hidden="true">/</kbd></button>
       <div class="cta"><a class="go" href="world/atlas.html">Explore the map</a><a href="world/map.html">See them on the world map</a><a href="university/">Browse the table</a><a href="universities/number-one.html">Make yours #1</a></div>
     </div>
@@ -181,8 +182,8 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   </header>
 
   <dl class="facts" aria-label="Key figures">
-    <div><dt>universities, each with its own page</dt><dd data-count="3424">3,424</dd></div>
-    <div><dt>regions, from the UK to the Middle East</dt><dd data-count="8">8</dd></div>
+    <div><dt>universities, each with its own page</dt><dd data-count="3793">3,793</dd></div>
+    <div><dt>regions, from Europe to Africa</dt><dd data-count="7">7</dd></div>
     <div><dt>measures shared by every university</dt><dd data-count="11">11</dd></div>
     <div><dt>of papers checked for retractions, 2015–2024</dt><dd data-count="56.6" data-nd="1" data-after="&nbsp;million">56.6 million</dd></div>
     <div><dt>national research organisations alongside</dt><dd data-count="107">107</dd></div>
@@ -193,74 +194,78 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     <div class="board" id="board">
       <p class="what" id="boardWhat"></p>
       <figure class="plot">
-        <svg id="pvRetract" viewBox="0 0 760 400" role="img" aria-label="A scatter plot of 1,539 universities: the share of their papers among the world's 10% most cited across the bottom, their retractions per 10,000 papers up the side on a logarithmic scale. The cloud is wide at every level of citation impact and the two measures are unrelated; the ten highest rates sit near the middle of the impact range, far above the rest in rate."></svg>
+        <svg id="pvRetract" viewBox="0 0 760 400" role="img" aria-label="A scatter plot of 1,652 universities: the share of their papers among the world's 10% most cited across the bottom, their retractions per 10,000 papers up the side on a logarithmic scale. The cloud is wide at every level of citation impact and the two measures are unrelated; the ten highest rates sit near the middle of the impact range, far above the rest in rate."></svg>
         <div class="tip" id="pvTip" role="status" aria-live="polite"></div>
-        <figcaption>Each mark is one of 1,539 universities with at least 1,000 papers that the Leiden Ranking covers; the ten highest rates are drawn larger, and named where there is room. The two measures are unrelated (Spearman ρ −0.01, p 0.7): the fifty highest rates sit at the same median share of highly cited papers as everyone else, 9.9% against 10.0%. Hover for a name; click to open its page.</figcaption>
+        <figcaption>Each mark is one of 1,652 universities with at least 1,000 papers that the Leiden Ranking covers; the ten highest rates are drawn larger, and named where there is room. The two measures are unrelated (Spearman ρ 0.00, p 0.9): the fifty highest rates sit at the same median share of highly cited papers as everyone else, 9.9% against 9.8%. Hover for a name; click to open its page.</figcaption>
       </figure>
       <div class="leg" id="pvLeg"></div>
       <p class="notice" id="boardNote"><b>Imperial has its old logo on this site, and only the old one. On purpose.</b> The new one, from 2024, is ugly in our opinion. <a href="imperial/new-logo.html">See what the numbers say</a>. All logos belong to their universities; <a href="methods/#logos">where they come from</a>.</p>
-      <div class="more"><span>Norway, Russia, Latin America and Africa outside Egypt are not in the regional editions yet.</span><a id="boardMore" href="university/">See all 3,424 →</a></div>
+      <div class="more"><span>Latin America south of Mexico, and Central Asia, are not covered yet.</span><a id="boardMore" href="university/">See all 3,793 →</a></div>
     </div>
   </section>
 
   <section class="group" id="regions">
-    <div class="ghead"><h2>Eight regions</h2><p>Each university as the sum of its graduates' fields of study, with fame, research and about 20 more measures: PCA, UMAP, a Bonsai tree and the world rankings. Switzerland's 12 universities sit with the EU-27, and Japan's 108 with East Asia, on their region's own map as well as the world pages.</p></div>
+    <div class="ghead"><h2>Seven regions</h2><p>Each university as the sum of its graduates' fields of study, with fame, research and more measures: PCA, UMAP, a Bonsai tree and the world rankings. Four older pages look closer at one place, with figures only that place publishes, such as graduate pay.</p></div>
     <div class="editions">
       <article class="ed">
-        <span class="kick">149 universities</span>
-        <h3>United Kingdom</h3>
-        <svg id="pvUnis" viewBox="0 0 420 220" role="img" aria-label="Preview: UK universities by AI exposure and fame"></svg>
-        <p>Each university as the sum of its courses, from LEO graduate pay, the NSS and REF 2021.</p>
-        <div class="links"><a class="go" href="universities/">Open the map</a><a href="universities/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+        <span class="kick" id="k-eu">Universities</span>
+        <h3>Europe</h3>
+        <canvas class="half" data-ed="eu" role="img" aria-label="A halftone map of Europe: more ink where there are more universities"></canvas>
+        <p>The UK, the EU, Switzerland, the Nordic countries, the Balkans, Ukraine, Russia and the Caucasus.</p>
+        <div class="links"><a class="go" href="europe/">Open the page</a><a href="europe/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kEU">28 countries</span>
-        <h3>EU + Switzerland</h3>
-        <svg id="pvEU" viewBox="0 0 420 220" role="img" aria-label="Preview: EU and Swiss universities by AI exposure and fame"></svg>
-        <p>From ETER, the European Tertiary Education Register: graduates by field, research and internationalisation, for the 27 EU countries and Switzerland alike.</p>
-        <div class="links"><a class="go" href="eu/">Open the map</a><a href="eu/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+        <span class="kick" id="k-na">Universities</span>
+        <h3>North America</h3>
+        <canvas class="half" data-ed="na" role="img" aria-label="A halftone map of the United States, Canada and Mexico: more ink where there are more universities"></canvas>
+        <p>The United States, Canada and Mexico on one map.</p>
+        <div class="links"><a class="go" href="north-america/">Open the page</a><a href="north-america/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kUS">50 states</span>
-        <h3>United States</h3>
-        <svg id="pvUS" viewBox="0 0 420 220" role="img" aria-label="Preview: US universities by AI exposure and fame"></svg>
-        <p>From IPEDS and the College Scorecard: graduates by field, pay, selectivity and graduation rates.</p>
-        <div class="links"><a class="go" href="us/">Open the map</a><a href="us/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+        <span class="kick" id="k-af">Universities</span>
+        <h3>Africa</h3>
+        <canvas class="half" data-ed="af" role="img" aria-label="A halftone map of Africa: more ink where there are more universities"></canvas>
+        <p>From Morocco to South Africa. No open data on graduates by subject, so AI exposure is estimated from each university's research.</p>
+        <div class="links"><a class="go" href="africa/">Open the page</a><a href="africa/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
       </article>
       <article class="ed">
-        <span class="kick" id="kCA">Ten provinces</span>
-        <h3>Canada</h3>
-        <svg id="pvCA" viewBox="0 0 420 220" role="img" aria-label="Preview: Canadian universities by AI exposure and fame"></svg>
-        <p>From Statistics Canada: graduates by field, research and international students.</p>
-        <div class="links"><a class="go" href="canada/">Open the map</a><a href="canada/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-      </article>
-      <article class="ed">
-        <span class="kick" id="kANZ">Universities</span>
-        <h3>Australia &amp; New Zealand</h3>
-        <svg id="pvANZ" viewBox="0 0 420 220" role="img" aria-label="Preview: Australian and New Zealand universities by AI exposure and fame"></svg>
-        <p>From Australia's award completions and New Zealand's Ministry of Education and TEC.</p>
-        <div class="links"><a class="go" href="anz/">Open the map</a><a href="anz/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-      </article>
-      <article class="ed">
-        <span class="kick" id="kEA">Universities</span>
-        <h3>East Asia</h3>
-        <svg id="pvEA" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in mainland China, Japan, Taiwan, South Korea, Hong Kong and Macau by AI exposure and fame"></svg>
-        <p>Mainland China, Japan, Taiwan, South Korea, Hong Kong and Macau; graduates by field where published, estimated from research elsewhere, as for Japan and mainland China.</p>
-        <div class="links"><a class="go" href="east-asia/">Open the map</a><a href="east-asia/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-      </article>
-      <article class="ed">
-        <span class="kick" id="kSA">Universities</span>
-        <h3>South &amp; Southeast Asia</h3>
-        <svg id="pvSA" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in South and Southeast Asia by AI exposure and fame"></svg>
-        <p>Thirteen countries from India to the Philippines; AI exposure estimated from each university's research output.</p>
-        <div class="links"><a class="go" href="south-asia/">Open the map</a><a href="south-asia/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
-      </article>
-      <article class="ed">
-        <span class="kick" id="kME">Universities</span>
+        <span class="kick" id="k-me">Universities</span>
         <h3>Middle East</h3>
-        <svg id="pvME" viewBox="0 0 420 220" role="img" aria-label="Preview: universities in the Middle East by AI exposure and fame"></svg>
-        <p>Turkey from YÖK's graduates by faculty; Iran, Israel, Egypt, the Gulf and the Levant estimated from research.</p>
-        <div class="links"><a class="go" href="middle-east/">Open the map</a><a href="middle-east/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+        <canvas class="half" data-ed="me" role="img" aria-label="A halftone map of the Middle East: more ink where there are more universities"></canvas>
+        <p>Turkey from YÖK's graduates by faculty; Iran, Israel, the Gulf and the Levant estimated from research.</p>
+        <div class="links"><a class="go" href="middle-east/">Open the page</a><a href="middle-east/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="k-sa">Universities</span>
+        <h3>South &amp; Southeast Asia</h3>
+        <canvas class="half" data-ed="sa" role="img" aria-label="A halftone map of South and Southeast Asia: more ink where there are more universities"></canvas>
+        <p>Thirteen countries from India to the Philippines; AI exposure estimated from each university's research output.</p>
+        <div class="links"><a class="go" href="south-asia/">Open the page</a><a href="south-asia/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="k-ea">Universities</span>
+        <h3>East Asia</h3>
+        <canvas class="half" data-ed="ea" role="img" aria-label="A halftone map of mainland China, Japan, Taiwan, South Korea, Hong Kong and Macau: more ink where there are more universities"></canvas>
+        <p>Mainland China, Japan, Taiwan, South Korea, Hong Kong and Macau; graduates by field where published, estimated from research elsewhere, as for Japan and mainland China.</p>
+        <div class="links"><a class="go" href="east-asia/">Open the page</a><a href="east-asia/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick" id="k-anz">Universities</span>
+        <h3>Australia &amp; New Zealand</h3>
+        <canvas class="half" data-ed="anz" role="img" aria-label="A halftone map of Australia and New Zealand: more ink where there are more universities"></canvas>
+        <p>From Australia's award completions and New Zealand's Ministry of Education and TEC.</p>
+        <div class="links"><a class="go" href="anz/">Open the page</a><a href="anz/#view=tree&amp;x=ai&amp;y=fame&amp;c=family">Bonsai tree</a></div>
+      </article>
+      <article class="ed">
+        <span class="kick">A closer look</span>
+        <h3>Four places with more data</h3>
+        <div class="mock" aria-hidden="true">
+          <span class="mk">Only on these pages</span>
+          <b>Graduate pay, student satisfaction, selectivity</b>
+          <span>From LEO and the NSS in the UK, and the College Scorecard in the US.</span>
+        </div>
+        <p>The United Kingdom, the EU with Switzerland, the United States and Canada, each on a map of its own.</p>
+        <div class="links"><a class="go" href="universities/">United Kingdom</a><a href="eu/">EU + Switzerland</a><a href="us/">United States</a><a href="canada/">Canada</a></div>
       </article>
     </div>
   </section>
@@ -280,7 +285,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         <div class="links"><a class="go" href="universities/number-one.html">Make it #1</a></div>
       </article>
       <article class="ed">
-        <span class="kick">3,424 universities</span>
+        <span class="kick">3,793 universities</span>
         <h3>Design the world's #1</h3>
         <div class="mock" aria-hidden="true">
           <span class="mk">My ranking · for example</span>
@@ -298,11 +303,11 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         <div class="links"><a class="go" href="research/">Open the chart</a><a href="world/atlas.html#m=research">On the atlas</a></div>
       </article>
       <article class="ed">
-        <span class="kick">3,046 universities</span>
+        <span class="kick">3,401 universities</span>
         <h3>Retraction index</h3>
         <div class="mock" aria-hidden="true">
           <span class="mk">Retracted per 10,000 papers</span>
-          <b>EU 4.5 · US 5.2 · UK 6.3 · East Asia 26</b>
+          <b>Europe 5.1 · North America 5.0 · Africa 22 · East Asia 26</b>
           <span>Articles and reviews published 2015–2024.</span>
         </div>
         <p>How many of each university's papers were withdrawn, and why: plagiarism, paper mills, fake data, ethics or honest error.</p>
@@ -315,7 +320,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     <div class="ghead"><h2>Students, researchers and careers</h2><p>What Claude thinks of the people in a subject, checked against what can be counted, and where a PhD leads in five fields.</p></div>
     <div class="editions">
       <article class="ed">
-        <span class="kick">Nine subjects · 345 universities</span>
+        <span class="kick">17 subjects · 345 universities</span>
         <h3>How Claude rates the world's students</h3>
         <div class="mock" aria-hidden="true">
           <span class="mk">One opinion · for example</span>
@@ -390,6 +395,9 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <section class="group" id="news">
     <div class="ghead"><h2>What's new</h2><p>And how many people come: the <a href="visitors/">visitors page</a> has visits per day, where the views go and which pages get opened, counted without cookies or names.</p></div>
     <ul class="news">
+      <li><time datetime="2026-12-29">29 December 2026</time><span>The pictures are now printed in halftone, as in an old newspaper: on the <a href="world/map.html">world map</a>, the region cards and the dodo, more ink means more universities. Zoom into the map and each university has its own dot. Hatching now means one thing on every page: the figure is <a href="methods/#gaps">estimated</a>.</span></li>
+      <li><time datetime="2026-12-29">29 December 2026</time><span>The world map is now drawn in seven regions. <a href="europe/">Europe</a> brings together the UK, the EU and Switzerland with Norway, Iceland, Russia, Ukraine and the rest of the continent: 48 countries and 1,093 universities. <a href="north-america/">North America</a> is the US, Canada and Mexico, and <a href="africa/">Africa</a> is new, with 202 universities in 50 countries. That makes 3,793 universities in all, 369 more than before; the pages on the UK, the EU, the US and Canada are still there.</span></li>
+      <li><time datetime="2026-12-29">29 December 2026</time><span>Claude now rates students in 17 subjects of science and engineering, up from nine: <a href="students/mechanical/">mechanical</a>, <a href="students/civil/">civil</a>, <a href="students/chemical-eng/">chemical</a>, <a href="students/aerospace/">aerospace</a>, <a href="students/biomedical-eng/">biomedical</a>, <a href="students/industrial/">industrial</a> and <a href="students/energy/">energy and nuclear engineering</a>, and <a href="students/statistics/">statistics</a>.</span></li>
       <li><time datetime="2026-12-26">26 December 2026</time><span>The <a href="visitors/">visitors page</a> now draws a world map of roughly where people are, from the time zone a browser reports and nothing else, and a dodo in the corner asks for a comment once you have read a while.</span></li>
       <li><time datetime="2026-12-26">26 December 2026</time><span>The <a href="retractions/">retraction index</a> now shows how concentrated a university’s retractions are: what share of them its five most-retracted authors are on, against the share usual at that size. Nobody is named, and no figure there belongs to a person; a floor of 20 papers and 10 authors keeps it that way.</span></li>
       <li><time datetime="2026-12-26">26 December 2026</time><span>The home page now carries one chart in place of its lists: all 1,539 universities with enough papers to measure, their <a href="retractions/">retraction rate</a> against their share of highly cited papers, the ten highest rates drawn larger. The two turn out to be unrelated. The lists that were there are still on <a href="university/">every university’s page</a> and in the <a href="students/cs/">student subjects</a>.</span></li>
@@ -401,7 +409,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       <li><time datetime="2026-12-25">25 December 2026</time><span>Every chart on the site can now be saved as a picture: the Save button in its corner writes a PNG or an SVG, made in your own browser.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>The <a href="world/map.html">world map</a> now shows what each place has within reach: research, railway stations, air passengers and conferences, and whether strong universities really sit next to each other.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Two more research fields: <a href="students/cancer-plasticity/">cancer cell plasticity</a>, where you look for the drug schedule that leaves the fewest cells, and <a href="students/ai-research/">AI and machine learning</a>, where a bigger model turns out to beat a smaller one.</span></li>
-      <li><time datetime="2026-12-25">25 December 2026</time><span><a href="world/map.html">Where the universities are</a>: all 3,424 on the world map, each with a link to its own website, and the cities with the most research.</span></li>
+      <li><time datetime="2026-12-25">25 December 2026</time><span><a href="world/map.html">Where the universities are</a>: all of them on the world map, each with a link to its own website, and the cities with the most research.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Six more research fields, each with a model to play with: <a href="students/particle-physics/">particle physics</a>, <a href="students/polymers/">polymers</a>, <a href="students/optoelectronics/">OLEDs and other light devices</a>, <a href="students/nanocatalysis/">nanocatalysis</a>, <a href="students/batteries/">batteries</a> and <a href="students/scientific-ml/">machine learning for science</a>.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Seven more student subjects, at 345 universities: <a href="students/biology/">biology</a>, <a href="students/biochemistry/">biochemistry</a>, <a href="students/chemistry/">chemistry</a>, <a href="students/physics/">physics</a>, <a href="students/materials/">materials science</a>, <a href="students/pure-maths/">pure</a> and <a href="students/applied-maths/">applied mathematics</a>.</span></li>
       <li><time datetime="2026-12-25">25 December 2026</time><span>Universities now have <a href="methods/#logos">their own logos</a>, wherever a free one exists. Imperial has its real old one, in both its blues, on purpose.</span></li>
@@ -423,11 +431,9 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       <details class="data"><summary>Data sources and licences</summary><p><b>Data.</b> DfE LEO graduate outcomes 2022-23; OfS NSS 2026; REF 2021; ONS ASHE 2026; ETER, the European Tertiary Education Register (CC BY 4.0); Eurostat; IPEDS and the College Scorecard (US Department of Education); Statistics Canada (Statistics Canada Open Licence); Australia's Department of Education and TEQSA; New Zealand's Ministry of Education (Education Counts) and Tertiary Education Commission; Taiwan's Ministry of Education; South Korea's Ministry of Education and KEDI (data.go.kr); Hong Kong's University Grants Committee; Turkey's Council of Higher Education (YÖK); Malaysia's Ministry of Higher Education; Singapore's Ministry of Education (data.gov.sg); CWTS Leiden Ranking (CC0); OpenAlex (CC0); Microsoft Research <i>Working with AI</i> (CC BY 4.0); university course listings; Wikipedia and Wikidata. Code and data: <a href="https://github.com/sthsci/cooked-whatif">github.com/sthsci/cooked-whatif</a>.</p></details>
     </div>
   </section>
-  <footer>This site started from the charts “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e, and was built with Claude (Opus 5.5 and 5.6) as a test. Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the TEC, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's UGC, YÖK, Malaysia's or Singapore's education ministries, @lesliedqbb or @Ananth7e.</footer>
+  <footer>This site started from the charts “你的大学要凉了吗？” by @lesliedqbb and “How cooked is your job?” by @Ananth7e, the halftone and hatching follow an idea by @profpicsou, and it was built with Claude (Opus 5.5 and 5.6) as a test. Not affiliated with or endorsed by any university, the DfE, the OfS, UKRI, the ETER consortium, Eurostat, the European Commission, the US Department of Education, Statistics Canada, Australia's Department of Education, TEQSA, New Zealand's Ministry of Education, the TEC, Taiwan's or South Korea's Ministry of Education, KEDI, Hong Kong's UGC, YÖK, Malaysia's or Singapore's education ministries, @lesliedqbb or @Ananth7e.</footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="universities/data.js?v=fe4fc3e3"></script>
-<script>window.COOKED = null;</script>
 <script src="imperial/data.js?v=40cb3aad"></script>
 <script>window.ED_IMP = window.COOKED; window.COOKED = null;</script>
 <script src="oxford/data.js?v=aa021524"></script>
@@ -436,18 +442,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script>window.ED_CAM = window.COOKED; window.COOKED = null;</script>
 <script src="london/data.js?v=fbada1fd"></script>
 <script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
-<script src="eu/preview.js?v=58f23b0a"></script>
-<script src="us/preview.js?v=c7193b31"></script>
-<script src="canada/preview.js?v=6f8867b5"></script>
-<script src="anz/preview.js?v=045e80c8"></script>
-<script src="world/atlas-preview.js?v=d682745d"></script>
-<script src="assets/brand/dodo-map.js?v=9c45d384"></script>
+<script src="assets/region-previews.js?v=9dbc39a7"></script>
+<script src="visitors/coast.js?v=ca5b9053"></script>
+<script src="assets/halftone.js?v=2d134b3c"></script>
+<script src="world/atlas-preview.js?v=787138d1"></script>
+<script src="assets/brand/dodo-map.js?v=d96ee347"></script>
 <script src="assets/logos/list.js?v=2b4384eb"></script>
-<script src="assets/home.js?v=0c9c310c"></script>
-<script src="east-asia/preview.js?v=21bd5de4"></script>
-<script src="south-asia/preview.js?v=2ff1a9e5"></script>
-<script src="middle-east/preview.js?v=c3bec005"></script>
-<script src="research/preview.js?v=7729918b"></script>
+<script src="assets/home.js?v=2d8aef82"></script>
+<script src="research/preview.js?v=53730374"></script>
 <script>
 (function () {
   "use strict";
@@ -496,7 +498,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     ["body", "face", "bill", "hook", "toes", "tail", "wing", "white", "line"].forEach(q => { part[q] = css("--dodo-" + q); });
     const path = Object.fromEntries(Object.entries(D.parts).map(([q, d]) => [q, new Path2D(d)]));
     const short = A.groups.map(gr => gr.name.replace(/ (universities|colleges)$/, "").replace(" and ", " & "));
-    const G = [...D.g].map(Number), r = (W < 480 ? 1.9 : 2.5) * (Pt.on ? 1.25 : 1), font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
+    const at = D.groups.map(q => A.groups.findIndex(gr => gr.name === q)), G = [...D.g].map(q => at[+q]), r = (W < 480 ? 1.9 : 2.5) * (Pt.on ? 1.25 : 1), font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
     const order = d3.range(n).sort((a, b) => A.groups[G[b]].n - A.groups[G[a]].n);  // big groups first
     const X = new Float64Array(n), Y = new Float64Array(n), M = [1, 0, 0, 1, 0, 0];  // M: the drawing's own coordinates to the canvas, turned like the dots
     let del = null, anchor = null, frame = 0, last = 0;
@@ -513,15 +515,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       // each group's name sits on the member nearest the middle of its group
       anchor = A.groups.map((_, gi) => { const ids = order.filter(i => G[i] === gi), mx = d3.median(ids, i => X[i]), my = d3.median(ids, i => Y[i]); return ids[d3.minIndex(ids, i => (X[i] - mx) ** 2 + (Y[i] - my) ** 2)]; });
     }
-    const PI2 = 2 * Math.PI, R = 46;
+    const PI2 = 2 * Math.PI, R = 46, skin = Halftone.bird(D, part, D.xy, k * dpr);   // the halftone of the parts no university covers
     function paint() {
       g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, Ht);
       const a = Math.max(0, (H.t - .55) / .45), hi = H.hi;
       const bird = () => g.setTransform(...M.map(v => v * dpr)), flat = () => g.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (a > 0) {
-        bird(); g.globalAlpha = a * .13; g.fillStyle = part.body; g.fill(path.body);
-        g.globalAlpha = a * (hi == null ? .9 : .35); g.fillStyle = part.tail; g.fill(path.tail);
-        g.strokeStyle = part.toes; g.lineWidth = 4.4; g.lineCap = "round"; g.stroke(path.toes); flat();
+        bird(); g.globalAlpha = a * (hi == null ? .9 : .35);
+        g.strokeStyle = part.toes; g.lineWidth = 4.4; g.lineCap = "round"; g.stroke(path.toes); g.globalAlpha = a * (hi == null ? 1 : .35); g.drawImage(skin, -13, -3, 119, 104); flat();
       }
       const dot = i => {
         let x = X[i], y = Y[i];
@@ -534,8 +535,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       if (a > 0) {
         bird(); const f = hi == null ? 1 : .3;
         g.globalAlpha = a * .45 * f; g.fillStyle = part.face; g.fill(path.face); g.fillStyle = part.wing; g.fill(path.wing);
-        g.globalAlpha = a * f; g.fillStyle = part.bill; g.fill(path.bill); g.fillStyle = part.hook; g.fill(path.hook);
-        g.strokeStyle = part.line; g.lineWidth = 1.4; g.stroke(path.mouth);
+        g.globalAlpha = a * f; g.strokeStyle = part.line; g.lineWidth = 1.4; g.stroke(path.mouth);
         g.fillStyle = part.white; g.beginPath(); g.arc(D.eye[0], D.eye[1], 4.4, 0, PI2); g.fill();
         // the eye follows the pointer a little
         const px = H.push > 0 ? (H.mx - W / 2) / W * 3 : .7, py = H.push > 0 ? (H.my - Ht / 2) / Ht * 2.4 : 0;
@@ -563,7 +563,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     }
     const kick = () => { if (!frame) { last = last || performance.now(); frame = requestAnimationFrame(step); } };
     const CAP = [`Each dot is one of ${fmt(n)} universities, placed near the ones most like it on eleven shared measures (UMAP) and marked by profile group.${n < A.pts.length ? ` The shape was traced once, so it keeps that edition's universities; the site now holds ${fmt(A.pts.length)}.` : ""} Hover a group, or click to open it in the atlas.`,
-      `The same map, turned by 120 degrees. A map like this has no up or down, and this one turns out to be a dodo: medical universities make the leg, STEM-leaning ones the head. <a href="methods/#logo" style="color:var(--link)">Why a dodo?</a>`];
+      `The same map, turned by 120 degrees. A map like this has no up or down, and this one turns out to be a dodo: medical universities make the leg, STEM-leaning ones the head. The faint halftone between them is only shading. <a href="methods/#logo" style="color:var(--link)">Why a dodo?</a>`];
     H.go = want => { H.want = want; cap.innerHTML = CAP[want]; tip.hidden = true; H.hi = null; if (still.matches) { H.t = want; place(); settle(); paint(); } else { last = performance.now(); kick(); } };
     const links = () => keyBox.querySelectorAll("a");
     const focusGroup = hi => { if (hi === H.hi) return; H.hi = hi; if (still.matches) paint(); else kick(); links().forEach(a => a.classList.toggle("on", +a.dataset.g === hi)); };
@@ -688,57 +688,11 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 
   function draw() {
     hero();
-    if (window.UNIS) {
-      const pts = UNIS.universities.filter(u => u.dims.fame > 0).map(u => ({ x: u.dims.ai, y: u.dims.fame, label: u.short, colour: u.dims.russell === "Russell Group" ? css("--ug") : css("--f-com") }));
-      const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4).concat(pts.slice().sort((a, b) => a.x - b.x).slice(0, 1));
-      preview("#pvUnis", pts, "x", "y", { logY: true, yLabel: "↑ fame", labels: lab });
-    }
-    if (window.ED_EU) {
-      const rc = { W: "--ug", N: "--pgt", S: "--mres", E: "--pgr" };
-      const pts = ED_EU.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
-      const lab = pts.slice().sort((a, b) => b.y - a.y).slice(ED_EU.fame === "pageviews" ? 0 : 1, 5);  // with sitelinks, the very top is an outlier (see the EU notes)
-      preview("#pvEU", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: ED_EU.fame === "pageviews" ? "↑ fame (Wikipedia views)" : "↑ fame (Wikipedia languages)", labels: lab });
-      document.querySelector("#kEU").textContent = `${ED_EU.n} universities · 28 countries`;
-    }
-    if (window.ED_US) {
-      const rc = { NE: "--ug", MW: "--pgt", S: "--mres", W: "--pgr" };
-      const pts = ED_US.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
-      const lab = pts.slice().sort((a, b) => b.y - a.y).slice(0, 4);
-      preview("#pvUS", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: lab });
-      document.querySelector("#kUS").textContent = `${ED_US.n} universities · 50 states`;
-    }
-    if (window.ED_CA) {
-      const rc = { ON: "--ug", QC: "--pgt", BC: "--pgr", PR: "--mres", AT: "--f-com" };
-      const pts = ED_CA.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
-      preview("#pvCA", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
-      document.querySelector("#kCA").textContent = `${ED_CA.n} universities · ten provinces`;
-    }
-    if (window.ED_ANZ) {
-      const rc = { NSW: "--ug", ACT: "--ug", VIC: "--pgt", TAS: "--pgt", QLD: "--pgr", NT: "--pgr", WA: "--mres", SA: "--mres", NZ: "--f-com" };
-      const pts = ED_ANZ.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
-      preview("#pvANZ", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 4) });
-      const nz = ED_ANZ.pts.filter(p => p[2] === "NZ").length;
-      document.querySelector("#kANZ").textContent = `${ED_ANZ.n - nz} + ${nz} universities`;
-    }
-    if (window.ED_EA) {
-      const rc = { TW: "--ug", KR: "--pgt", HK: "--pgr", CN: "--mres", JP: "--g4", MO: "--f-bus" };
-      const pts = ED_EA.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
-      preview("#pvEA", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
-      document.querySelector("#kEA").textContent = `${ED_EA.n} universities · six systems`;
-    }
-    if (window.ED_SA) {
-      const rc = { IN: "--ug", PK: "--pgt", SAO: "--mres", SGMY: "--pgr", ID: "--f-bus", SEO: "--g4" };
-      const pts = ED_SA.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
-      preview("#pvSA", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
-      document.querySelector("#kSA").textContent = `${ED_SA.n} universities · 13 countries`;
-    }
-    if (window.ED_ME) {
-      const rc = { TR: "--ug", IR: "--pgt", IL: "--pgr", GULF: "--f-bus", LEV: "--g4", EG: "--fam6" };
-      const pts = ED_ME.pts.map(([x, y, r, label]) => ({ x, y, label, kind: rc[r], colour: css(rc[r]) }));
-      preview("#pvME", pts, "x", "y", { logY: true, kinds: [...new Set(Object.values(rc))], yLabel: "↑ fame (Wikipedia languages)", labels: pts.slice().sort((a, b) => b.y - a.y).slice(0, 10) });
-      const tr = ED_ME.pts.filter(p => p[2] === "TR").length;
-      document.querySelector("#kME").textContent = `${ED_ME.n} universities, ${tr} in Turkey`;
-    }
+    Object.entries(window.REGION_PREVIEWS || {}).forEach(([k, R]) => {
+      const cv = document.querySelector(`.half[data-ed="${k}"]`), w = cv.clientWidth || 300, h = Math.round(w * 220 / 420);
+      Halftone.map(cv, w, h, { project: Halftone.fit(R.box, w, h), points: R.pts, ink: css("--" + k), blur: w / 34, cell: w < 300 ? 3.6 : 4.2 });
+      document.getElementById("k-" + k).textContent = `${R.n.toLocaleString("en-GB")} universities · ${R.countries === 6 ? "six places" : R.countries === 2 ? "two countries" : R.countries === 3 ? "three countries" : `${R.countries} countries`}`;
+    });
     if (window.ED_RES) {
       // universities as grey dots, research organisations as diamonds coloured by region
       const svg = d3.select("#pvRes"); svg.selectAll("*").remove();
@@ -746,7 +700,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       const unis = ED_RES.unis.filter(d => d[0] >= 2), orgs = ED_RES.orgs, all = [...unis, ...orgs];
       const xs = d3.scaleLinear().domain([2, d3.max(all, d => d[0]) + 0.08]).range([m.l, W - m.r]);
       const ys = d3.scaleLinear().domain([0, d3.max(all, d => d[1]) * 1.04]).range([H - m.b, m.t]);
-      const rcol = { uk: "--uk", eu: "--eu", us: "--us", ca: "--ca", anz: "--anz", ea: "--ea", sa: "--sa", me: "--me", other: "--f-com" };
+      const rcol = { eu: "--eu", na: "--na", anz: "--anz", ea: "--ea", sa: "--sa", me: "--me", af: "--af", other: "--f-com" };
       svg.append("text").attr("x", W - m.r).attr("y", H - 6).attr("text-anchor", "end").attr("font-size", 10.5).attr("fill", css("--ink-3")).text("more papers (log scale) →");
       svg.append("text").attr("x", m.l + 2).attr("y", m.t - 3).attr("font-size", 10.5).attr("fill", css("--ink-3")).text("↑ share in the world's 10% most cited");
       unis.forEach(d => svg.append("circle").attr("cx", xs(d[0])).attr("cy", ys(d[1])).attr("r", 1.6).attr("fill", css("--ink-3")).attr("fill-opacity", 0.4));

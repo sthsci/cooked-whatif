@@ -2,6 +2,7 @@
 Build data/universities.csv (one row per EU university) and data/fields.csv.
 
     python3 scripts/build_table.py
+    ETER_SET=europe python3 scripts/build_table.py   # Norway, Serbia, Kosovo and Montenegro -> europe/eter/data/
 
 Inputs (data/sources/): ETER institution data (eter/), Eurostat graduates by detailed field (educ_uoe_grad02),
 Microsoft AI applicability scores (shared with the UK edition), Wikidata links (with language-edition counts), and
@@ -27,12 +28,12 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "data" / "sources"
-UKSRC = ROOT.parent / "universities" / "data" / "sources"
-sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import eter  # noqa: E402
 import fields as fd  # noqa: E402
+
+ROOT, SRC = eter.ROOT, eter.SRC
+UKSRC = eter.TOP / "universities" / "data" / "sources"
 
 FOE = [f"{i:02d}" for i in range(11)]
 MIN_GRADS, MIN_PUBS = 500, 1500
@@ -46,7 +47,7 @@ field_ai = {c: sum(w * occ_ai[k] for k, w in fd.mix(c).items()) for c in fd.FIEL
 field_ph = {c: sum(w * occ_ph[k] for k, w in fd.mix(c).items()) for c in fd.FIELD}
 
 # ---------------------------------------------------------------- Eurostat: each country's graduates by detailed field
-es = json.load(open(SRC / "eurostat_educ_uoe_grad02_2022.json"))
+es = json.load(open(eter.TOP / "eu" / "data" / "sources" / "eurostat_educ_uoe_grad02_2022.json"))
 dims, size = es["id"], es["size"]
 idx = {d: es["dimension"][d]["category"]["index"] for d in dims}
 labels = es["dimension"]["iscedf13"]["category"]["label"]
@@ -124,6 +125,9 @@ SHORT = {  # well-known short names; everything else is derived from the English
     "University of Chemistry and Technology, Prague": "UCT Prague", "Ruhr-University Bochum": "Bochum",
     "Brandenburg University of Technology (BTU) Cottbus – Senftenberg": "BTU Cottbus", "Bauhaus-Universität Weimar": "Bauhaus Weimar",
     "Károli Gáspár University of the Reformed Church in Hungary": "Károli Gáspár", "Radboud University Nijmegen": "Radboud",
+    "University of Tromso - Norway's Arctic University": "Tromsø", "Molde University College, Specialized University in Logistics": "Molde",
+    "Kristiania University College": "Kristiania", 'University of Prishtina "Hasan Prishtina"': "Prishtina", 'University of Prizren "Ukshin Hoti"': "Prizren",
+    "Economics Academy Novi Sad": "EA Novi Sad", "Nikola Tesla - Union University Belgrade": "Union Nikola Tesla", "VID Specialized University": "VID",
     "Graz University of Technology": "TU Graz", "Delft University of Technology": "TU Delft", "Eindhoven University of Technology": "TU Eindhoven",
     "Vienna University of Economics and Business": "WU Vienna", "Stockholm School of Economics": "SSE",
 }
@@ -250,6 +254,7 @@ ALIAS = {
     "University North": "HR0037", "Universidad Loyola": "ES0080", "Universidad Europea": "ES0059",
     "Wroclaw University of Economics and Business": "PL0187", "Technical University in Zvolen": "SK0027",
     "PK Krakow University of Technology": "PL0137", "National Institute of Applied Sciences, Strasbourg (INSA Strasbourg)": "FR0148",
+    "University of Prishtina": "XK0001",
     # Leiden Ranking names
     "Université de Lille (EPE)": "FR0704", "Nantes Université (EPE)": "FR0651", "Université de Rennes (EPE)": "FR0625",
     "University of Montpellier (EPE)": "FR0614", "University of Rennes 2": "FR0063", "University of Paris III - Sorbonne Nouvelle": "FR0176",

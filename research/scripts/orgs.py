@@ -15,6 +15,9 @@ Types: society   research society or association of institutes (Max Planck, Helm
        intergov  intergovernmental research organisation (CERN, EMBL, JRC)
 """
 
+import sys
+from pathlib import Path
+
 TYPES = {
     "society": "Research society",
     "academy": "Academy of sciences",
@@ -23,21 +26,9 @@ TYPES = {
     "intergov": "Intergovernmental",
 }
 
-# region keys follow the site's editions; "other" is everywhere else, including intergovernmental bodies
-REGION = {
-    "GB": "uk", "US": "us", "CA": "ca", "AU": "anz", "NZ": "anz",
-    "CN": "ea", "JP": "ea", "KR": "ea", "TW": "ea", "HK": "ea",
-    "IN": "sa", "SG": "sa", "ID": "sa", "VN": "sa", "TH": "sa", "MY": "sa", "PK": "sa", "BD": "sa", "LK": "sa",
-    "IR": "me", "TR": "me", "IL": "me", "SA": "me", "EG": "me", "AE": "me", "QA": "me", "JO": "me",
-}
-EU27 = set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split())
-
-
-def region(cc):
-    if cc in EU27:
-        return "eu"
-    return REGION.get(cc, "other")
-
+# regions as everywhere on the site; "other" is everywhere else, including intergovernmental bodies
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from regions import region_of_country as region  # noqa: E402
 
 # key, name, short, country, type, description, OpenAlex search (if different from the name)
 ORGS = [

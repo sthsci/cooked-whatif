@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How exposed to AI are universities in the Middle East?</title>
-<meta name="description" content="How exposed to AI are universities in the Middle East? 317 universities in Turkey, Iran, Israel, Egypt and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
+<meta name="description" content="How exposed to AI are universities in the Middle East? 286 universities in Turkey, Iran, Israel and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
 <script src="../assets/figure.js?v=86c174cb"></script>
-<script src="../assets/nav.js?v=3ac44f2a"></script>
+<script src="../assets/nav.js?v=7cf0ecba"></script>
 <style>
 :root {
   color-scheme: light;
@@ -170,6 +170,7 @@ html[data-access="on"] .res:has(#famHeat, #rankHeat) { grid-column: 1 / -1; }
 .card ul.subj li { display: grid; grid-template-columns: 1fr 34px 36px 34px; gap: 6px; align-items: center; padding: 2px 0; font-variant-numeric: tabular-nums; font-size: 12.5px; }
 .card ul.subj .nm { position: relative; z-index: 0; padding: 1px 0 1px 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .card ul.subj .nm::before { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--w) * 100%); background: var(--chip); border-radius: 3px; z-index: -1; }
+.card ul.subj.hat .nm::before { background: var(--hatch-soft); }
 .card ul.subj .sh, .card ul.subj .ai, .card ul.subj .py { text-align: right; color: var(--ink-2); }
 .card a { color: inherit; }
 .cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 8px 36px; }
@@ -222,22 +223,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
 <meta property="og:title" content="How exposed to AI are universities in the Middle East?">
-<meta property="og:description" content="How exposed to AI are universities in the Middle East? 317 universities in Turkey, Iran, Israel, Egypt and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame…">
+<meta property="og:description" content="How exposed to AI are universities in the Middle East? 286 universities in Turkey, Iran, Israel and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame…">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/middle-east/">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/middle-east.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The map of 3,424 universities, with those of this edition in colour">
+<meta property="og:image:alt" content="The map of 3,793 universities, with those of this edition in colour">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="How exposed to AI are universities in the Middle East?">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_publication_date" content="2026/12/29">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=3ac44f2a"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=3ac44f2a">
-<script src="../assets/motion.js?v=3ac44f2a" defer></script>
-<script src="../assets/savechart.js?v=3ac44f2a" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How exposed to AI are universities in the Middle East?","description":"How exposed to AI are universities in the Middle East? 317 universities in Turkey, Iran, Israel, Egypt and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/middle-east/","version":"2026.12","dateModified":"2026-12-27","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://istatistik.yok.gov.tr","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,424 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/middle-east","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=7cf0ecba"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=7cf0ecba">
+<script src="../assets/motion.js?v=7cf0ecba" defer></script>
+<script src="../assets/savechart.js?v=7cf0ecba" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"How exposed to AI are universities in the Middle East?","description":"How exposed to AI are universities in the Middle East? 286 universities in Turkey, Iran, Israel and the Arab states of West Asia, placed by the AI exposure of their fields of study, fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/middle-east/","version":"2026.12","dateModified":"2026-12-29","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://istatistik.yok.gov.tr","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,793 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/middle-east","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -246,7 +247,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <div>
       <h1>How exposed to AI is <br>your university?</h1>
-      <p class="lede">317 universities: every one in Turkey (120), Iran (80), the Arab states of West Asia (78), Egypt (31) and Israel (8) that the CWTS Leiden Ranking 2026 lists. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 8 more measures of research and field mix. Then PCA, UMAP and a Bonsai tree sort out which universities really resemble each other, across borders. <b>Only Turkey publishes graduates by university and field of study.</b> For the other 197 universities the field mix is <b>estimated from their research output</b>: those are drawn as hollow marks and labelled “estimated”.</p>
+      <p class="lede">286 universities: every one in Turkey (120), Iran (80), the Arab states of West Asia (78) and Israel (8) that the CWTS Leiden Ranking 2026 lists. Every university is placed by how much of its graduates' typical work AI can already do, how famous it is, and 8 more measures of research and field mix. Then PCA, UMAP and a Bonsai tree sort out which universities really resemble each other, across borders. <b>Only Turkey publishes graduates by university and field of study.</b> For the other 166 universities the field mix is <b>estimated from their research output</b>: those are drawn as hollow marks and labelled “estimated”.</p>
     </div>
   </header>
 
@@ -267,7 +268,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <div class="filters" role="group" aria-label="Filters">
     <div class="chips" id="levelChips"></div>
     <select id="field" aria-label="Group"></select>
-    <input id="search" type="search" placeholder="Search in English, Turkish, Arabic, Persian or Hebrew, e.g. Ankara, Tehran, القاهرة" aria-label="Search universities" autocomplete="off">
+    <input id="search" type="search" placeholder="Search in English, Turkish, Arabic, Persian or Hebrew, e.g. Ankara, Tehran, بغداد" aria-label="Search universities" autocomplete="off">
     <label class="toggle" id="treeOpts" hidden><input type="checkbox" id="treeLengths"> Branch lengths (Bonsai distances)</label>
   </div>
 
@@ -370,14 +371,14 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <section class="method">
     <h2>Notes</h2>
     <ul>
-      <li><b>Universities.</b> Every university in Turkey, Iran, Israel, Egypt and the Arab states of West Asia (Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman, Bahrain, Yemen, Iraq, Jordan, Lebanon, Syria and Palestine) in the CWTS Leiden Ranking Open Edition 2026: 317 in all. Turkey 120, Iran 80, Egypt 31, Saudi Arabia 23, Iraq 23, Jordan 9, Israel 8, the United Arab Emirates 7, Lebanon 5, Kuwait, Qatar, Oman and Yemen 2 each, and Bahrain, Palestine and Syria 1 each. Leiden lists only universities with enough papers in the Web of Science, so this is the region's research universities, not all of its universities. Cyprus is in the <a href="../eu/">EU edition</a>. Helwan University appears in Leiden under its new name, Capital University – Egypt. The location is the Turkish province in YÖK's data and, elsewhere, the city in Wikidata.</li>
+      <li><b>Universities.</b> Every university in Turkey, Iran, Israel and the Arab states of West Asia (Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman, Bahrain, Yemen, Iraq, Jordan, Lebanon, Syria and Palestine) in the CWTS Leiden Ranking Open Edition 2026: 286 in all. Turkey 120, Iran 80, Saudi Arabia 23, Iraq 23, Jordan 9, Israel 8, the United Arab Emirates 7, Lebanon 5, Kuwait, Qatar, Oman and Yemen 2 each, and Bahrain, Palestine and Syria 1 each. Leiden lists only universities with enough papers in the Web of Science, so this is the region's research universities, not all of its universities. Egypt is on the <a href="../africa/">Africa page</a> and Cyprus on the <a href="../europe/">Europe page</a>. The location is the Turkish province in YÖK's data and, elsewhere, the city in Wikidata.</li>
       <li><b>Field mix: graduates (Turkey).</b> YÖK's higher-education statistics for 2023–2024: table 12, graduates by university and academic unit (faculty, school or conservatoire) and sex, and table 17, the country's bachelor's graduates by ISCED-F detailed field. Each unit is put onto ISCED-F by hand: a medical school is medicine, a law faculty is law, and a faculty that teaches several fields (engineering, economics and administrative sciences, arts and sciences, health sciences) is split in the national proportions of table 17. Vocational schools (meslek yüksekokulu), which award two-year associate degrees, are left out, and so are the open-education faculties of Anadolu, Atatürk and İstanbul universities (212,000 mostly distance-learning graduates, both associate and bachelor's), so that they do not swamp those universities' campus graduates. That leaves 375,000 graduates of bachelor's-level units; 182 of them, in five unusual units, are spread like all of Turkey's graduates. Master's and doctoral graduates are not in these tables.</li>
-      <li><b>Field mix: estimated from research (everywhere else, marked “estimated”).</b> No open data on graduates by university and field of study was found for Iran, Israel, Egypt or the Arab states. (Israel's Central Bureau of Statistics publishes degrees by field for the country only.) For these 197 universities the field mix is estimated from research output: the university's papers 2021–2024 in Leiden's five main fields, spread over the 11 ISCED-F broad fields of study by a matrix fitted on universities whose graduates are known, plus a few name keywords (“University of Medical Sciences”, technology, teacher education, agriculture, theology and so on). Tested on 946 universities with real graduate data in the EU, US, Canada and East Asia, each predicted from a model fitted without its own edition, the estimate tracks real AI exposure with Pearson r 0.71 (rank correlation 0.34; 0.83 and 0.68 in East Asia alone), the hands-on share with r 0.72, the STEM share 0.77, the health share 0.82, the business share 0.57 and the arts and humanities share only 0.21. In Turkey, where both are known, the estimate tracks the graduate-based AI exposure with r 0.66 (rank correlation 0.53). So it tells a medical, technical or comprehensive university apart, but ranks similar comprehensive universities only roughly. Bonsai is given wide error bars on these values (see below), and the card shows broad fields only.</li>
+      <li><b>Field mix: estimated from research (everywhere else, marked “estimated”).</b> No open data on graduates by university and field of study was found for Iran, Israel or the Arab states. (Israel's Central Bureau of Statistics publishes degrees by field for the country only.) For these 166 universities the field mix is estimated from research output: the university's papers 2021–2024 in Leiden's five main fields, spread over the 11 ISCED-F broad fields of study by a matrix fitted on universities whose graduates are known, plus a few name keywords (“University of Medical Sciences”, technology, teacher education, agriculture, theology and so on). Tested on 946 universities with real graduate data in the EU, US, Canada and East Asia, each predicted from a model fitted without its own edition, the estimate tracks real AI exposure with Pearson r 0.71 (rank correlation 0.34; 0.83 and 0.68 in East Asia alone), the hands-on share with r 0.72, the STEM share 0.77, the health share 0.82, the business share 0.57 and the arts and humanities share only 0.21. In Turkey, where both are known, the estimate tracks the graduate-based AI exposure with r 0.66 (rank correlation 0.53). So it tells a medical, technical or comprehensive university apart, but ranks similar comprehensive universities only roughly. Bonsai is given wide error bars on these values (see below), and the card shows broad fields only.</li>
       <li><b>AI exposure</b> is built in two steps. First, each ISCED-F field gets the EU edition's assumed mix of typical jobs for its graduates, scored with Microsoft Research's AI applicability score. Second, a university's score is the graduate-weighted average over its fields (estimated fields, outside Turkey). In Turkey, scoring from broad fields alone keeps the universities' order with Spearman ρ 0.87. The score measures how much of a job's work AI chatbots already do, not what will happen to the job.</li>
-      <li><b>Women and size</b> (bachelor's-level graduates) are known for Turkey only, so they are shown, but left out of PCA, UMAP and Bonsai, and universities without them are hidden when either is on an axis. In Turkey, the share of women among graduates agrees with their share among students in 2024–2025 (r 0.86). <b>Research</b>: papers and highly cited papers are from the CWTS Leiden Ranking Open Edition 2026 for every university (full counting for papers, fractional counting for the top-10% share, 2021–2024). <b>Fame</b> is <span id="fameNote">the number of Wikipedia language editions with an article on the university</span>. <b>Age</b> is years since the founding year in Wikidata, which for some universities is a predecessor's founding (Al-Azhar's, 970).</li>
+      <li><b>Women and size</b> (bachelor's-level graduates) are known for Turkey only, so they are shown, but left out of PCA, UMAP and Bonsai, and universities without them are hidden when either is on an axis. In Turkey, the share of women among graduates agrees with their share among students in 2024–2025 (r 0.86). <b>Research</b>: papers and highly cited papers are from the CWTS Leiden Ranking Open Edition 2026 for every university (full counting for papers, fractional counting for the top-10% share, 2021–2024). <b>Fame</b> is <span id="fameNote">the number of Wikipedia language editions with an article on the university</span>. <b>Age</b> is years since the founding year in Wikidata, which for some universities is a predecessor's founding (Istanbul University's, 1453).</li>
       <li><b>Rankings</b> (THE World University Rankings 2027, ARWU 2025 and the CWTS Leiden Ranking Open Edition 2026) are compared with the analysis but never used in PCA, UMAP or Bonsai. The world position orders the universities here by the geometric mean of their THE and ARWU positions (or whichever one places them); Leiden orders them by number of highly cited papers (2021–2024, fractional counting, core publications). “Predicted” positions come from a ridge regression on the 10 standardised measures, scored out of sample (20-fold cross-validation): each prediction comes from a model that never saw that university.</li>
-      <li><b>Does the data source drive the picture?</b> Partly, because it coincides with a country: graduates are known only in Turkey. Field source explains 1% of the variation in PCA 1, 26% in PCA 2 and 23% in PCA 3; the measures it splits most are arts hums (41%), stem (20%), top10 (17%). Estimated field mixes are smoother than real ones (a research profile never puts all of a university in one field), so estimated universities sit closer together on the field measures than real ones would. Region explains 16% of PCA 1 and 31% of PCA 2. Use the field-data chips above the chart to see either group alone.</li>
-      <li>Every measure is trimmed at its 1st and 99th percentiles before standardising, so a few extreme values do not dominate. Two missing founding years are filled with the median for PCA and UMAP, and given very wide error bars for Bonsai. Bonsai's error bars on the field measures and AI exposure of estimated universities are the share of the variation the estimate failed to predict in its test (for example 0.71 standard deviations for AI exposure), so the tree leans on research, fame and age for them.</li>
+      <li><b>Does the data source drive the picture?</b> Partly, because it coincides with a country: graduates are known only in Turkey. Field source explains 0% of the variation in PCA 1, 28% in PCA 2 and 21% in PCA 3; the measures it splits most are arts & humanities share (40%), STEM share (18%), highly cited papers (15%). Estimated field mixes are smoother than real ones (a research profile never puts all of a university in one field), so estimated universities sit closer together on the field measures than real ones would. Region explains 15% of PCA 1 and 33% of PCA 2. Use the field-data chips above the chart to see either group alone.</li>
+      <li>Every measure is trimmed at its 1st and 99th percentiles before standardising, so a few extreme values do not dominate. One missing founding year is filled with the median for PCA and UMAP, and given a very wide error bar for Bonsai. Bonsai's error bars on the field measures and AI exposure of estimated universities are the share of the variation the estimate failed to predict in its test (for example 0.71 standard deviations for AI exposure), so the tree leans on research, fame and age for them.</li>
     </ul>
   </section>
 
@@ -401,7 +402,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         data-theme="preferred_color_scheme" data-lang="en" data-loading="lazy"
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="data.js?v=5ecf7529"></script>
+<script src="data.js?v=61f6152a"></script>
 <script>
 (function () {
   "use strict";
@@ -455,8 +456,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     { key: "family", label: "Bonsai family", long: "Bonsai family", basis: "Analysis", cat: true,
       cats: [], desc: "Groups of universities that sit close together on the Bonsai tree. The tree is cut top-down into six clades of at least five universities; smaller side branches form one “Small branches” group. Numbered from lowest to highest average AI exposure.", src: "Bonsai tree" },
     { key: "region", label: "Region", long: "Region", basis: "Data", cat: true,
-      cats: [["TR", "--fam1", "Turkey"], ["IR", "--fam2", "Iran"], ["IL", "--fam3", "Israel"], ["GULF", "--fam4", "Arabian Peninsula (Gulf states and Yemen)"], ["LEV", "--fam5", "Iraq and the Levant"], ["EG", "--fam6", "Egypt"]],
-      desc: "Where the university is: Turkey, Iran, Israel, Egypt, the Arabian Peninsula (Saudi Arabia, the UAE, Qatar, Kuwait, Oman, Bahrain and Yemen) or Iraq and the Levant (Iraq, Jordan, Lebanon, Syria and Palestine).", src: "Leiden Ranking registry" },
+      cats: [["TR", "--fam1", "Turkey"], ["IR", "--fam2", "Iran"], ["IL", "--fam3", "Israel"], ["GULF", "--fam4", "Arabian Peninsula (Gulf states and Yemen)"], ["LEV", "--fam5", "Iraq and the Levant"]],
+      desc: "Where the university is: Turkey, Iran, Israel, the Arabian Peninsula (Saudi Arabia, the UAE, Qatar, Kuwait, Oman, Bahrain and Yemen) or Iraq and the Levant (Iraq, Jordan, Lebanon, Syria and Palestine).", src: "Leiden Ranking registry" },
     { key: "field", label: "Field data", long: "Field data: graduates or estimated from research", basis: "Data", cat: true,
       cats: [["Graduates", "--f-eng", "Graduates by field (Turkey, YÖK)"], ["Estimated", "--f-bus", "Estimated from research output"]],
       desc: "Where the university's field mix comes from: real graduates by field of study (Turkey, from YÖK), or an estimate from its research output in Leiden's five main fields (everywhere else). The estimate tracks real AI exposure with r 0.71 in a test on 946 universities, and ranks similar universities only roughly.", src: "YÖK 2023–2024; research proxy on CWTS Leiden Ranking 2026" },
@@ -609,7 +610,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const chipsEl = document.getElementById("levelChips");
   const symIcon = FK.icon;
   const levelIcon = lv => symIcon(LEVEL_SHAPE[lv], "var(--ink-2)", lv === "P");
-  LEVELS.forEach(lv => {
+  if (LEVELS.length > 1) LEVELS.forEach(lv => {
     const b = document.createElement("button");
     b.className = "chip"; b.type = "button"; b.dataset.k = lv; b.setAttribute("aria-pressed", "true");
     b.innerHTML = `${levelIcon(lv)}${LEVEL_NAME[lv]} <span class="n">${P.filter(p => p.level === lv).length}</span>`;
@@ -1148,7 +1149,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       .attr("opacity", d => inFilter(d.p) && emphasised(d.p) ? 1 : 0.15);
     const fs = fsz(narrow ? 8.5 : 10), lr = R + 10;
     const dens = ST().labels;
-    // 317 leaves cannot all be labelled: keep the most famous leaf in each slot the font size allows
+    // these many leaves cannot all be labelled: keep the most famous leaf in each slot the font size allows
     const gapA = (fs * 1.15) / (R + 10), taken = [];
     const fits = d => { if (taken.some(a => Math.min(Math.abs(a - d.a), 2 * Math.PI - Math.abs(a - d.a)) < gapA)) return false; taken.push(d.a); return true; };
     const always = d => d.p === state.pinned || d.p === state.hover;
@@ -1238,8 +1239,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       <div class="dept">${esc([p.city, p.control, p.local].filter(Boolean).join(" · "))}${wl ? ` · <a href="${wl}" target="_blank" rel="noopener">Wikipedia ↗</a>` : ""}</div>
       <div class="dl">${order.map(d => { const v = val(p, d.key); const on = axes.includes(d.key); const r = pctRank(d.key, v); const m = p.missing.has(d.key);
         return `<span class="k${on ? " on" : ""}" title="${esc(d.long)}">${esc(d.label)}</span><span class="v">${m ? "n/a" : d.fmt(v)}</span><span class="bar${on ? " on" : ""}" title="higher than ${Math.round(r * 100)}% of universities">${m ? "" : `<i style="left:calc(${(r * 100).toFixed(1)}% - 1px)"></i>`}</span>`; }).join("")}</div>
-      <div class="sec"><span>${p.est ? "Estimated broad fields" : "Biggest fields"}</span><span>share · AI · hands-on</span></div>
-      <ul class="subj">${subj}</ul>
+      <div class="sec"><span>${p.est ? "Broad fields, estimated" : "Biggest fields"}</span><span>share · AI · hands-on</span></div>
+      <ul class="subj${p.est ? " hat" : ""}">${subj}</ul>
       <div class="sec"><span>Closest on the Bonsai tree</span><span></span></div>
       <div class="note" style="color:var(--ink-2)">${(AN.near[p.id] || []).map(id => esc((BY_ID.get(id) || {}).short || id)).join(" · ")}</div>
       ${leagueHTML(p)}

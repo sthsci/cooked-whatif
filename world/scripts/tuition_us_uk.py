@@ -35,7 +35,7 @@ def main(ic_csv):
     chg = num(ic["CHG2AY3"])
     avg = num(ic["TUITION2"]) + num(ic["FEE2"])
     rows = []
-    for _, u in w[w.ed == "us"].iterrows():
+    for _, u in w[w.id.str.startswith("us:")].iterrows():
         k = str(int(float(u.src_id)))
         v, how = (chg.get(k), "published in-state tuition and fees, full-time first-time undergraduates (CHG2AY3)")
         if pd.isna(v):
@@ -44,7 +44,7 @@ def main(ic_csv):
                          sector="", source="IPEDS IC2023_AY", source_url="https://nces.ed.gov/ipeds/datacenter/data/IC2023_AY.zip", note=how))
     pd.DataFrame(rows).to_csv(OUT / "us.csv", index=False)
     rows = []
-    for _, u in w[w.ed == "uk"].iterrows():
+    for _, u in w[w.id.str.startswith("uk:")].iterrows():
         fee, src, url, note = UK[u["where"]]
         rows.append(dict(id=u.id, tuition_local=fee, currency="GBP", year="2026/27", basis="regulated", sector="public",
                          source=src, source_url=url, note=note))

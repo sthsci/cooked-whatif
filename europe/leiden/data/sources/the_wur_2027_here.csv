@@ -1,0 +1,424 @@
+rank,name,url,country
+1,University of Oxford,/world-university-rankings/university-oxford,GB
+5,University of Cambridge,/world-university-rankings/university-cambridge,GB
+8,Imperial College London,/world-university-rankings/imperial-college-london,GB
+=17,UCL,/world-university-rankings/ucl,GB
+25,Technical University of Munich,/world-university-rankings/technical-university-munich,DE
+=29,University of Edinburgh,/world-university-rankings/university-edinburgh,GB
+40,King’s College London,/world-university-rankings/kings-college-london,GB
+41,LMU Munich,/world-university-rankings/lmu-munich,DE
+=45,Universität Heidelberg,/world-university-rankings/universitat-heidelberg,DE
+47,London School of Economics and Political Science,/world-university-rankings/london-school-economics-and-political-science,GB
+50,Delft University of Technology,/world-university-rankings/delft-university-technology,NL
+57,Paris Sciences et Lettres – PSL Research University Paris,/world-university-rankings/paris-sciences-et-lettres-psl-research-university-paris,FR
+60,University of Manchester,/world-university-rankings/university-manchester,GB
+=62,University of Amsterdam,/world-university-rankings/university-amsterdam,NL
+=66,Wageningen University & Research,/world-university-rankings/wageningen-university-research,NL
+69,Leiden University,/world-university-rankings/leiden-university,NL
+=75,Institut Polytechnique de Paris,/world-university-rankings/institut-polytechnique-de-paris,FR
+78,Université Paris-Saclay,/world-university-rankings/universite-paris-saclay,FR
+82,University of Bristol,/world-university-rankings/university-bristol,GB
+83,University of Glasgow,/world-university-rankings/university-glasgow,GB
+87,University of Groningen,/world-university-rankings/university-groningen,NL
+89,University of Bonn,/world-university-rankings/university-bonn,DE
+90,RWTH Aachen University,/world-university-rankings/rwth-aachen-university,DE
+91,Humboldt University of Berlin,/world-university-rankings/humboldt-university-berlin,DE
+94,Charité – Universitätsmedizin Berlin,/world-university-rankings/charite-universitatsmedizin-berlin,DE
+95,University of Vienna,/world-university-rankings/university-vienna,AT
+=97,University of Birmingham,/world-university-rankings/university-birmingham,GB
+=101,University of Tübingen,/world-university-rankings/university-tubingen,DE
+=104,University of Sheffield,/world-university-rankings/university-sheffield,GB
+109,Erasmus University Rotterdam,/world-university-rankings/erasmus-university-rotterdam,NL
+=111,University of Bologna,/world-university-rankings/university-bologna,IT
+=113,Free University of Berlin,/world-university-rankings/free-university-berlin,DE
+=113,University of Leeds,/world-university-rankings/university-leeds,GB
+=113,University of Warwick,/world-university-rankings/university-warwick,GB
+=129,Queen Mary University of London,/world-university-rankings/queen-mary-university-london,GB
+=129,University of Hamburg,/world-university-rankings/university-hamburg,DE
+=133,Maastricht University,/world-university-rankings/maastricht-university,NL
+=133,University of Göttingen,/world-university-rankings/university-gottingen,DE
+=136,University of Southampton,/world-university-rankings/university-southampton,GB
+=139,University of Freiburg,/world-university-rankings/university-freiburg,DE
+=143,Karlsruhe Institute of Technology,/world-university-rankings/karlsruhe-institute-technology,DE
+=147,Sapienza University of Rome,/world-university-rankings/sapienza-university-rome,IT
+=147,Scuola Normale Superiore di Pisa,/world-university-rankings/scuola-normale-superiore-di-pisa,IT
+=154,Newcastle University,/world-university-rankings/newcastle-university,GB
+=154,University of Liverpool,/world-university-rankings/university-liverpool,GB
+=157,Durham University,/world-university-rankings/durham-university,GB
+=157,Politecnico di Milano,/world-university-rankings/politecnico-di-milano,IT
+=157,University of Exeter,/world-university-rankings/university-exeter,GB
+=157,University of Nottingham,/world-university-rankings/university-nottingham,GB
+=161,Radboud University Nijmegen,/world-university-rankings/radboud-university-nijmegen,NL
+=163,University of Cologne,/world-university-rankings/university-cologne,DE
+=168,TU Dresden,/world-university-rankings/tu-dresden,DE
+=168,University of York,/world-university-rankings/university-york,GB
+=171,Technical University of Berlin,/world-university-rankings/technical-university-berlin,DE
+=176,Vrije Universiteit Amsterdam,/world-university-rankings/vrije-universiteit-amsterdam,NL
+=180,Eindhoven University of Technology,/world-university-rankings/eindhoven-university-technology,NL
+=180,Medical University of Vienna,/world-university-rankings/medical-university-vienna,AT
+182,University of Würzburg,/world-university-rankings/university-wurzburg,DE
+=183,Lancaster University,/world-university-rankings/lancaster-university,GB
+=185,University of St Andrews,/world-university-rankings/university-st-andrews,GB
+193,Goethe University Frankfurt,/world-university-rankings/goethe-university-frankfurt,DE
+=194,University of Münster,/world-university-rankings/university-munster,DE
+=196,Queen’s University Belfast,/world-university-rankings/queens-university-belfast,GB
+=201,Université Paris Cité,/world-university-rankings/universite-paris-cite,FR
+=201,University of Erlangen-Nuremberg,/world-university-rankings/university-erlangen-nuremberg,DE
+=201,University of Twente,/world-university-rankings/university-twente,NL
+=209,University of Leicester,/world-university-rankings/university-leicester,GB
+217,Friedrich Schiller University Jena,/world-university-rankings/friedrich-schiller-university-jena,DE
+=219,University of Reading,/world-university-rankings/university-reading,GB
+221,Medical University of Graz,/world-university-rankings/medical-university-graz,AT
+=224,University of Mannheim,/world-university-rankings/university-mannheim,DE
+=224,University of Padua,/world-university-rankings/university-padua,IT
+=231,EURECOM,/world-university-rankings/eurecom,FR
+233,University of Aberdeen,/world-university-rankings/university-aberdeen,GB
+=237,University of Surrey,/world-university-rankings/university-surrey,GB
+=239,Medical University of Innsbruck,/world-university-rankings/medical-university-innsbruck,AT
+=239,Ulm University,/world-university-rankings/ulm-university,DE
+=247,University of Potsdam,/world-university-rankings/university-potsdam,DE
+=247,Vita-Salute San Raffaele University,/world-university-rankings/vita-salute-san-raffaele-university,IT
+=257,Cardiff University,/world-university-rankings/cardiff-university,GB
+=257,Sant’Anna School of Advanced Studies – Pisa,/world-university-rankings/santanna-school-advanced-studies-pisa,IT
+=261,Ruhr University Bochum,/world-university-rankings/ruhr-university-bochum,DE
+=267,Humanitas University,/world-university-rankings/humanitas-university,IT
+=269,Central European University,/world-university-rankings/central-european-university,AT
+=273,University of Sussex,/world-university-rankings/university-sussex,GB
+=275,University of Konstanz,/world-university-rankings/university-konstanz,DE
+=284,Heinrich Heine University Düsseldorf,/world-university-rankings/heinrich-heine-university-dusseldorf,DE
+=284,Technical University of Darmstadt,/world-university-rankings/technical-university-darmstadt,DE
+=284,University of Bath,/world-university-rankings/university-bath,GB
+=292,University of Duisburg-Essen,/world-university-rankings/university-duisburg-essen,DE
+=296,Johannes Gutenberg University of Mainz,/world-university-rankings/johannes-gutenberg-university-mainz,DE
+301–325,TU Wien,/world-university-rankings/tu-wien,AT
+301–325,Università Cattolica del Sacro Cuore,/world-university-rankings/universita-cattolica-del-sacro-cuore,IT
+301–325,University of Bayreuth,/world-university-rankings/university-bayreuth,DE
+301–325,University of East Anglia,/world-university-rankings/university-east-anglia,GB
+301–325,University of Innsbruck,/world-university-rankings/university-innsbruck,AT
+301–325,University of Stuttgart,/world-university-rankings/university-stuttgart,DE
+326–350,"Birkbeck, University of London",/world-university-rankings/birkbeck-university-london,GB
+326–350,"City St George’s, University of London",/world-university-rankings/city-st-georgesuniversity-oflondon,GB
+326–350,École Normale Supérieure de Lyon,/world-university-rankings/ecole-normale-superieure-de-lyon,FR
+326–350,Loughborough University,/world-university-rankings/loughborough-university,GB
+326–350,Tilburg University,/world-university-rankings/tilburg-university,NL
+326–350,University of Dundee,/world-university-rankings/university-dundee,GB
+326–350,University of Rome II – Tor Vergata,/world-university-rankings/university-rome-ii-tor-vergata,IT
+351–375,Leibniz University Hannover,/world-university-rankings/leibniz-university-hannover,DE
+351–375,Swansea University,/world-university-rankings/swansea-university,GB
+351–375,University of Bremen,/world-university-rankings/university-bremen,DE
+351–375,University of Essex,/world-university-rankings/university-essex,GB
+351–375,University of Florence,/world-university-rankings/university-florence,IT
+351–375,University of Milan,/world-university-rankings/university-milan,IT
+351–375,University of Strathclyde,/world-university-rankings/university-strathclyde,GB
+351–375,University of Trento,/world-university-rankings/university-trento,IT
+376–400,Constructor University,/world-university-rankings/constructor-university,DE
+376–400,University of Hohenheim,/world-university-rankings/university-hohenheim,DE
+376–400,University of Marburg,/world-university-rankings/university-marburg,DE
+376–400,University of Naples Federico II,/world-university-rankings/university-naples-federico-ii,IT
+376–400,University of Siena,/world-university-rankings/university-siena,IT
+376–400,University of Turin,/world-university-rankings/university-turin,IT
+401–450,Aston University,/world-university-rankings/aston-university,GB
+401–450,Brunel University of London,/world-university-rankings/brunel-university-london,GB
+401–450,Free University of Bozen-Bolzano,/world-university-rankings/free-university-bozen-bolzano,IT
+401–450,Graz University of Technology,/world-university-rankings/graz-university-technology,AT
+401–450,Institut Agro,/world-university-rankings/institut-agro,FR
+401–450,Johannes Kepler University of Linz,/world-university-rankings/johannes-kepler-university-linz,AT
+401–450,Justus Liebig University Giessen,/world-university-rankings/justus-liebig-university-giessen,DE
+401–450,Marche Polytechnic University,/world-university-rankings/marche-polytechnic-university,IT
+401–450,Montpellier University,/world-university-rankings/montpellier-university,FR
+401–450,Moscow Institute of Physics and Technology (MIPT),/world-university-rankings/moscow-institute-physics-and-technology-mipt,RU
+401–450,Polytechnic University of Turin,/world-university-rankings/polytechnic-university-turin,IT
+401–450,"Royal Holloway, University of London",/world-university-rankings/royal-holloway-university-london,GB
+401–450,Saarland University,/world-university-rankings/saarland-university,DE
+401–450,SOAS University of London,/world-university-rankings/soas-university-london,GB
+401–450,Université Grenoble Alpes,/world-university-rankings/universite-grenoble-alpes,FR
+401–450,University of Brescia,/world-university-rankings/university-brescia,IT
+401–450,University of Genoa,/world-university-rankings/university-genoa,IT
+401–450,University of Kiel,/world-university-rankings/university-kiel,DE
+401–450,University of Pavia,/world-university-rankings/university-pavia,IT
+401–450,University of Pisa,/world-university-rankings/university-pisa,IT
+401–450,University of Portsmouth,/world-university-rankings/university-portsmouth,GB
+451–500,Ca’ Foscari University of Venice,/world-university-rankings/ca-foscari-university-venice,IT
+451–500,Campus Bio-Medico University of Rome,/world-university-rankings/campus-bio-medico-university-rome,IT
+451–500,Heriot-Watt University,/world-university-rankings/heriot-watt-university,GB
+451–500,IMT Atlantique,/world-university-rankings/imt-atlantique,FR
+451–500,Northumbria University,/world-university-rankings/northumbria-university,GB
+451–500,TU Dortmund University,/world-university-rankings/tu-dortmund-university,DE
+451–500,University of Huddersfield,/world-university-rankings/university-huddersfield,GB
+451–500,University of Kent,/world-university-rankings/university-kent,GB
+451–500,University of Milan-Bicocca,/world-university-rankings/university-milan-bicocca,IT
+451–500,University of Regensburg,/world-university-rankings/university-regensburg,DE
+451–500,Verona University,/world-university-rankings/verona-university,IT
+501–550,Bangor University,/world-university-rankings/bangor-university,GB
+501–550,Bournemouth University,/world-university-rankings/bournemouth-university,GB
+501–550,Cyprus University of Technology,/world-university-rankings/cyprus-university-technology,CY
+501–550,Leuphana University of Lüneburg,/world-university-rankings/leuphana-university-luneburg,DE
+501–550,Near East University,/world-university-rankings/near-east-university,CY
+501–550,University of Cyprus,/world-university-rankings/university-cyprus,CY
+501–550,University of Graz,/world-university-rankings/university-graz,AT
+501–550,University of Greifswald,/world-university-rankings/university-greifswald,DE
+501–550,University of Iceland,/world-university-rankings/university-iceland,IS
+501–550,University of Nicosia,/world-university-rankings/university-nicosia,CY
+501–550,University of Siegen,/world-university-rankings/university-siegen,DE
+501–550,University of Stirling,/world-university-rankings/university-stirling,GB
+501–550,University of Toulouse,/world-university-rankings/university-toulouse,FR
+551–600,Bauman Moscow State Technical University,/world-university-rankings/bauman-moscow-state-technical-university,RU
+551–600,"Goldsmiths, University of London",/world-university-rankings/goldsmiths-university-london,GB
+551–600,Hamburg University of Technology,/world-university-rankings/hamburg-university-technology,DE
+551–600,Liverpool John Moores University,/world-university-rankings/liverpool-john-moores-university,GB
+551–600,Manchester Metropolitan University,/world-university-rankings/manchester-metropolitan-university,GB
+551–600,Polytechnic University of Bari,/world-university-rankings/polytechnic-university-bari,IT
+551–600,Royal Veterinary College,/world-university-rankings/royal-veterinary-college,GB
+551–600,Sciences Po,/world-university-rankings/sciences-po,FR
+551–600,University of Bordeaux,/world-university-rankings/university-bordeaux,FR
+551–600,University of Catania,/world-university-rankings/university-catania,IT
+551–600,University of Hull,/world-university-rankings/university-hull,GB
+551–600,University of Klagenfurt,/world-university-rankings/university-klagenfurt,AT
+551–600,University of Messina,/world-university-rankings/university-messina,IT
+551–600,University of Modena and Reggio Emilia,/world-university-rankings/university-modena-and-reggio-emilia,IT
+551–600,University of Palermo,/world-university-rankings/university-palermo,IT
+551–600,University of Plymouth,/world-university-rankings/university-plymouth,GB
+551–600,University of Trieste,/world-university-rankings/university-trieste,IT
+601–650,Anglia Ruskin University (ARU),/world-university-rankings/anglia-ruskin-university-aru,GB
+601–650,Coventry University,/world-university-rankings/coventry-university,GB
+601–650,Edinburgh Napier University,/world-university-rankings/edinburgh-napier-university,GB
+601–650,European University of Lefke,/world-university-rankings/european-university-lefke,CY
+601–650,Gabriele d‘Annunzio University,/world-university-rankings/gabriele-dannunzio-university,IT
+601–650,HSE University,/world-university-rankings/hse-university,RU
+601–650,Keele University,/world-university-rankings/keele-university,GB
+601–650,Middlesex University,/world-university-rankings/middlesex-university,GB
+601–650,Nottingham Trent University,/world-university-rankings/nottingham-trent-university,GB
+601–650,Paderborn University,/world-university-rankings/paderborn-university,DE
+601–650,RPTU University Kaiserslautern-Landau,/world-university-rankings/rptu-university-kaiserslautern-landau,DE
+601–650,University of Bradford,/world-university-rankings/university-bradford,GB
+601–650,University of Cassino and Southern Lazio (Unicas),/world-university-rankings/university-cassino-and-southern-lazio-unicas,IT
+601–650,University of Greenwich,/world-university-rankings/university-greenwich,GB
+601–650,University of Passau,/world-university-rankings/university-passau,DE
+601–650,University of Wuppertal,/world-university-rankings/university-wuppertal,DE
+651–700,BOKU University,/world-university-rankings/boku-university,AT
+651–700,Centrale Nantes,/world-university-rankings/centrale-nantes,FR
+651–700,Cyprus International University,/world-university-rankings/cyprus-international-university,CY
+651–700,École des Mines de Saint-Étienne,/world-university-rankings/ecole-des-mines-de-saint-etienne,FR
+651–700,École Nationale des Travaux Publics de l’État (ENTPE),/world-university-rankings/ecole-nationale-des-travaux-publics-de-letat-entpe,FR
+651–700,Otto von Guericke University of Magdeburg,/world-university-rankings/otto-von-guericke-university-magdeburg,DE
+651–700,TU Braunschweig,/world-university-rankings/tu-braunschweig,DE
+651–700,Ulster University,/world-university-rankings/ulster-university,GB
+651–700,University of Bari Aldo Moro,/world-university-rankings/university-bari-aldo-moro,IT
+651–700,University of Calabria,/world-university-rankings/university-calabria,IT
+651–700,University of Ferrara,/world-university-rankings/university-ferrara,IT
+651–700,University of Lille,/world-university-rankings/university-lille,FR
+651–700,University of Salerno,/world-university-rankings/university-salerno,IT
+651–700,UWE Bristol (University of the West of England),/world-university-rankings/uwe-bristol-university-west-england,GB
+701–800,Aberystwyth University,/world-university-rankings/aberystwyth-university,GB
+701–800,Azerbaijan State University of Economics,/world-university-rankings/azerbaijan-state-university-economics,AZ
+701–800,Claude Bernard University Lyon 1,/world-university-rankings/claude-bernard-university-lyon-1,FR
+701–800,De Montfort University,/world-university-rankings/de-montfort-university,GB
+701–800,Eastern Mediterranean University,/world-university-rankings/eastern-mediterranean-university,CY
+701–800,European University Cyprus,/world-university-rankings/european-university-cyprus,CY
+701–800,London South Bank University,/world-university-rankings/london-south-bank-university,GB
+701–800,Nantes Université,/world-university-rankings/nantes-universite,FR
+701–800,Oxford Brookes University,/world-university-rankings/oxford-brookes-university,GB
+701–800,Paris Lodron Universität Salzburg,/world-university-rankings/paris-lodron-universitat-salzburg,AT
+701–800,SRUC (Scotland’s Rural College),/world-university-rankings/sruc-scotlands-rural-college,GB
+701–800,Teesside University,/world-university-rankings/teesside-university,GB
+701–800,Tomsk State University,/world-university-rankings/tomsk-state-university,RU
+701–800,Université Côte d’Azur,/world-university-rankings/universite-cote-dazur,FR
+701–800,University of Brighton,/world-university-rankings/university-brighton,GB
+701–800,University of Cagliari,/world-university-rankings/university-cagliari,IT
+701–800,University of Hertfordshire,/world-university-rankings/university-hertfordshire,GB
+701–800,University of Insubria,/world-university-rankings/university-insubria,IT
+701–800,University of L’Aquila,/world-university-rankings/university-laquila,IT
+701–800,University of Lincoln,/world-university-rankings/university-lincoln,GB
+701–800,University of Perugia,/world-university-rankings/university-perugia,IT
+701–800,University of Tuscia,/world-university-rankings/university-tuscia,IT
+801–1000,Amedeo Avogadro University of Eastern Piedmont,/world-university-rankings/amedeo-avogadro-university-eastern-piedmont,IT
+801–1000,Arts et Métiers,/world-university-rankings/arts-et-metiers,FR
+801–1000,Birmingham City University,/world-university-rankings/birmingham-city-university,GB
+801–1000,Brandenburg University of Technology Cottbus-Senftenberg (BTU),/world-university-rankings/brandenburg-university-technology-cottbus-senftenberg-btu,DE
+801–1000,École Centrale de Lyon,/world-university-rankings/ecole-centrale-de-lyon,FR
+801–1000,Empress Catherine II Saint Petersburg Mining University,/world-university-rankings/empress-catherine-ii-saint-petersburg-mining-university,RU
+801–1000,Glasgow Caledonian University,/world-university-rankings/glasgow-caledonian-university,GB
+801–1000,IMT Nord Europe,/world-university-rankings/imt-nord-europe,FR
+801–1000,Leeds Beckett University,/world-university-rankings/leeds-beckett-university,GB
+801–1000,London Metropolitan University,/world-university-rankings/london-metropolitan-university,GB
+801–1000,Marie and Louis Pasteur University,/world-university-rankings/marie-and-louis-pasteur-university,FR
+801–1000,Montanuniversität Leoben,/world-university-rankings/montanuniversitat-leoben,AT
+801–1000,National Institute of Applied Sciences of Lyon (INSA Lyon),/world-university-rankings/national-institute-applied-sciences-lyon-insa-lyon,FR
+801–1000,National Research Nuclear University MEPhI,/world-university-rankings/national-research-nuclear-university-mephi,RU
+801–1000,Panthéon-Sorbonne University – Paris 1,/world-university-rankings/pantheon-sorbonne-university-paris-1,FR
+801–1000,Parthenope University of Naples,/world-university-rankings/parthenope-university-naples,IT
+801–1000,Reykjavík University,/world-university-rankings/reykjavik-university,IS
+801–1000,Robert Gordon University,/world-university-rankings/robert-gordon-university,GB
+801–1000,RUDN University,/world-university-rankings/rudn-university,RU
+801–1000,Sheffield Hallam University,/world-university-rankings/sheffield-hallam-university,GB
+801–1000,The Open University,/world-university-rankings/open-university,GB
+801–1000,Università degli Studi del Molise,/world-university-rankings/universita-degli-studi-del-molise,IT
+801–1000,Université Bourgogne Europe,/world-university-rankings/university-burgundy,FR
+801–1000,University of Derby,/world-university-rankings/university-derby,GB
+801–1000,University of East London,/world-university-rankings/university-east-london,GB
+801–1000,University of Foggia,/world-university-rankings/university-foggia,IT
+801–1000,University of Hagen,/world-university-rankings/university-hagen,DE
+801–1000,University of Parma,/world-university-rankings/university-parma,IT
+801–1000,University of Rennes 1,/world-university-rankings/university-rennes-1,FR
+801–1000,University of Roehampton,/world-university-rankings/university-roehampton,GB
+801–1000,University of Rome III,/world-university-rankings/university-rome-iii,IT
+801–1000,University of Salento,/world-university-rankings/university-salento,IT
+801–1000,University of Salford,/world-university-rankings/university-salford,GB
+801–1000,University of the West of Scotland,/world-university-rankings/university-west-scotland,GB
+801–1000,University of Udine,/world-university-rankings/university-udine,IT
+801–1000,University of Westminster,/world-university-rankings/university-westminster,GB
+801–1000,University of Wolverhampton,/world-university-rankings/university-wolverhampton,GB
+801–1000,Ural Federal University,/world-university-rankings/ural-federal-university,RU
+801–1000,Vilnius University,/world-university-rankings/vilnius-university,LT
+1001–1200,Cardiff Metropolitan University,/world-university-rankings/cardiff-metropolitan-university,GB
+1001–1200,Clausthal University of Technology,/world-university-rankings/clausthal-university-technology,DE
+1001–1200,Edge Hill University,/world-university-rankings/edge-hill-university,GB
+1001–1200,Innopolis University,/world-university-rankings/innopolis-university,RU
+1001–1200,ITMO University,/world-university-rankings/itmo-university,RU
+1001–1200,Kaunas University of Technology,/world-university-rankings/kaunas-university-technology,LT
+1001–1200,Kazan Federal University,/world-university-rankings/kazan-federal-university,RU
+1001–1200,Kingston University,/world-university-rankings/kingston-university,GB
+1001–1200,Lithuanian University of Health Sciences,/world-university-rankings/lithuanian-university-health-sciences,LT
+1001–1200,Moscow Technical University of Communications and Informatics,/world-university-rankings/moscow-technical-university-communications-and-informatics,RU
+1001–1200,National University of Science and Technology (MISiS),/world-university-rankings/national-university-science-and-technology-misis,RU
+1001–1200,National Veterinary School of Alfort (EnvA),/world-university-rankings/national-veterinary-school-alfort-enva,FR
+1001–1200,Peter the Great St Petersburg Polytechnic University,/world-university-rankings/peter-great-st-petersburg-polytechnic-university,RU
+1001–1200,Siberian Federal University,/world-university-rankings/siberian-federal-university,RU
+1001–1200,Tomsk Polytechnic University,/world-university-rankings/tomsk-polytechnic-university,RU
+1001–1200,Université de Bretagne Occidentale,/world-university-rankings/universite-de-bretagne-occidentale,FR
+1001–1200,University of Angers,/world-university-rankings/university-angers,FR
+1001–1200,University of Camerino (Unicam),/world-university-rankings/university-camerino-unicam,IT
+1001–1200,University of Clermont Auvergne,/world-university-rankings/university-clermont-auvergne,FR
+1001–1200,University of Gloucestershire,/world-university-rankings/university-gloucestershire,GB
+1001–1200,University of Lancashire,/world-university-rankings/university-lancashire,GB
+1001–1200,University of Sannio,/world-university-rankings/university-sannio,IT
+1001–1200,University of Sassari,/world-university-rankings/university-sassari,IT
+1001–1200,University of Savoie Mont Blanc,/world-university-rankings/university-savoie-mont-blanc,FR
+1001–1200,University of Technology of Compiègne,/world-university-rankings/university-technology-compiegne,FR
+1001–1200,University of Tours,/world-university-rankings/university-tours,FR
+1001–1200,York St John University,/world-university-rankings/york-st-john-university,GB
+1201–1400,Canterbury Christ Church University,/world-university-rankings/canterbury-christ-church-university,GB
+1201–1400,CY Cergy Paris University,/world-university-rankings/cy-cergy-paris-university,FR
+1201–1400,I. Horbachevsky Ternopil National Medical University,/world-university-rankings/i-horbachevsky-ternopil-national-medical-university,UA
+1201–1400,Novosibirsk State University,/world-university-rankings/novosibirsk-state-university,RU
+1201–1400,"Paul-Valéry University, Montpellier 3",/world-university-rankings/paul-valery-university-montpellier-3,FR
+1201–1400,Sechenov University,/world-university-rankings/sechenov-university,RU
+1201–1400,Sumy State University,/world-university-rankings/sumy-state-university,UA
+1201–1400,Université d’Orléans,/world-university-rankings/universite-dorleans,FR
+1201–1400,University of Bedfordshire,/world-university-rankings/university-bedfordshire,GB
+1201–1400,University of Greater Manchester,/world-university-rankings/university-greater-manchester,GB
+1201–1400,University of Staffordshire,/world-university-rankings/university-staffordshire,GB
+1201–1400,University of Teramo,/world-university-rankings/university-teramo,IT
+1201–1400,University of Winchester,/world-university-rankings/university-winchester,GB
+1401–1600,Financial University under the Government of the Russian Federation,/world-university-rankings/financial-university-under-government-russian-federation,RU
+1401–1600,Ilia State University,/world-university-rankings/ilia-state-university,GE
+1401–1600,Immanuel Kant Baltic Federal University,/world-university-rankings/immanuel-kant-baltic-federal-university,RU
+1401–1600,Liverpool Hope University,/world-university-rankings/liverpool-hope-university,GB
+1401–1600,Pirogov Russian National Research Medical University,/world-university-rankings/pirogov-russian-national-research-medical-university,RU
+1401–1600,Université de Poitiers,/world-university-rankings/universite-de-poitiers,FR
+1401–1600,Université Polytechnique Hauts-de-France,/world-university-rankings/universite-polytechnique-hauts-de-france,FR
+1401–1600,Université Sorbonne Nouvelle,/world-university-rankings/universite-sorbonne-nouvelle,FR
+1401–1600,University of Rouen Normandie,/world-university-rankings/university-rouen-normandie,FR
+1401–1600,University of South Wales,/world-university-rankings/university-south-wales,GB
+1401–1600,University of Sunderland,/world-university-rankings/university-sunderland,GB
+1401–1600,University of Technology of Troyes,/world-university-rankings/university-technology-troyes,FR
+1401–1600,University of the Arts London,/world-university-rankings/university-arts-london,GB
+1401–1600,University of Urbino Carlo Bo,/world-university-rankings/university-urbino-carlo-bo,IT
+1401–1600,University of West London,/world-university-rankings/university-west-london,GB
+1401–1600,VILNIUS TECH (Vilnius Gediminas Technical University),/world-university-rankings/vilnius-tech-vilnius-gediminas-technical-university,LT
+1401–1600,Vytautas Magnus University,/world-university-rankings/vytautas-magnus-university,LT
+1601–1800,Baku State University,/world-university-rankings/baku-state-university,AZ
+1601–1800,Kharkiv National Medical University,/world-university-rankings/kharkiv-national-medical-university,UA
+1601–1800,"National Institute of Applied Sciences, Strasbourg (INSA Strasbourg)",/world-university-rankings/national-institute-applied-sciences-strasbourg-insa-strasbourg,FR
+1601–1800,National Research University of Electronic Technology (MIET),/world-university-rankings/national-research-university-electronic-technology-miet,RU
+1601–1800,Paris Nanterre University,/world-university-rankings/paris-nanterre-university,FR
+1601–1800,Southern Federal University,/world-university-rankings/southern-federal-university,RU
+1601–1800,University of Chester,/world-university-rankings/university-chester,GB
+1601–1800,University of La Rochelle,/world-university-rankings/university-la-rochelle,FR
+1601–1800,University of Macerata (UNIMC),/world-university-rankings/university-macerata-unimc,IT
+1601–1800,University of Northampton,/world-university-rankings/university-northampton,GB
+1601–1800,University of Pau and Pays de l’Adour,/world-university-rankings/university-pau-and-pays-de-ladour,FR
+1601–1800,University of Worcester,/world-university-rankings/university-worcester,GB
+1801–2000,Almazov National Medical Research Centre,/world-university-rankings/almazov-national-medical-research-centre,RU
+1801–2000,Altai State University,/world-university-rankings/altai-state-university,RU
+1801–2000,Azerbaijan State Oil and Industry University,/world-university-rankings/azerbaijan-state-oil-and-industry-university,AZ
+1801–2000,Bashkir State Medical University,/world-university-rankings/bashkir-state-medical-university,RU
+1801–2000,Dnipro University of Technology,/world-university-rankings/dnipro-university-technology,UA
+1801–2000,Far Eastern Federal University,/world-university-rankings/far-eastern-federal-university,RU
+1801–2000,Kazan State Medical University,/world-university-rankings/kazan-state-medical-university,RU
+1801–2000,Kharkiv Aviation Institute,/world-university-rankings/kharkiv-aviation-institute,UA
+1801–2000,Kyiv National University of Construction and Architecture,/world-university-rankings/kyiv-national-university-construction-and-architecture,UA
+1801–2000,Lobachevsky State University of Nizhni Novgorod,/world-university-rankings/lobachevsky-state-university-nizhni-novgorod,RU
+1801–2000,Lviv Polytechnic National University,/world-university-rankings/lviv-polytechnic-national-university,UA
+1801–2000,Moscow Aviation Institute,/world-university-rankings/moscow-aviation-institute,RU
+1801–2000,Moscow Polytechnic University,/world-university-rankings/moscow-polytechnic-university,RU
+1801–2000,Moscow Power Engineering Institute,/world-university-rankings/moscow-power-engineering-institute,RU
+1801–2000,National University “Kyiv Aviation Institute”,/world-university-rankings/national-university-kyiv-aviation-institute,UA
+1801–2000,Pavlov First Saint Petersburg State Medical University,/world-university-rankings/pavlov-first-saint-petersburg-state-medical-university,RU
+1801–2000,Plekhanov Russian University of Economics,/world-university-rankings/plekhanov-russian-university-economics,RU
+1801–2000,Russian Presidential Academy of National Economy and Public Administration,/world-university-rankings/russian-presidential-academy-national-economy-and-public-administration,RU
+1801–2000,Russian State Agrarian University – Moscow Timiryazev Agricultural Academy,/world-university-rankings/russian-state-agrarian-university-moscow-timiryazev-agricultural-academy,RU
+1801–2000,Saints Cyril and Methodius University in Skopje,/world-university-rankings/saints-cyril-and-methodius-university-skopje,MK
+1801–2000,Samara State Medical University,/world-university-rankings/samara-state-medical-university,RU
+1801–2000,St Petersburg Electrotechnical University (LETI),/world-university-rankings/st-petersburg-electrotechnical-university-leti,RU
+1801–2000,Taras Shevchenko National University of Kyiv,/world-university-rankings/taras-shevchenko-national-university-kyiv,UA
+1801–2000,University of Sarajevo,/world-university-rankings/university-sarajevo,BA
+1801–2000,V.N. Karazin Kharkiv National University,/world-university-rankings/vn-karazin-kharkiv-national-university,UA
+2001+,Azerbaijan Medical University,/world-university-rankings/azerbaijan-medical-university,AZ
+2001+,Azerbaijan Technical University (AzTU),/world-university-rankings/azerbaijan-technical-university-aztu,AZ
+2001+,Belarusian State Medical University,/world-university-rankings/belarusian-state-medical-university,BY
+2001+,Belarusian State University,/world-university-rankings/belarusian-state-university,BY
+2001+,Belgorod State National Research University,/world-university-rankings/belgorod-state-national-research-university,RU
+2001+,Bogomolets National Medical University,/world-university-rankings/bogomolets-national-medical-university,UA
+2001+,Chelyabinsk State University,/world-university-rankings/chelyabinsk-state-university,RU
+2001+,Don State Technical University,/world-university-rankings/don-state-technical-university,RU
+2001+,Georgian Technical University,/world-university-rankings/georgian-technical-university,GE
+2001+,Gubkin Russian State University of Oil and Gas,/world-university-rankings/gubkin-russian-state-university-oil-and-gas,RU
+2001+,Herzen State Pedagogical University of Russia,/world-university-rankings/herzen-state-pedagogical-university-russia,RU
+2001+,Irkutsk National Research Technical University,/world-university-rankings/irkutsk-national-research-technical-university,RU
+2001+,Irkutsk State University,/world-university-rankings/irkutsk-state-university,RU
+2001+,Ivane Javakhishvili Tbilisi State University,/world-university-rankings/ivane-javakhishvili-tbilisi-state-university,GE
+2001+,Ivan Franko National University of Lviv,/world-university-rankings/ivan-franko-national-university-lviv,UA
+2001+,Ivanovo State University of Chemistry and Technology,/world-university-rankings/ivanovo-state-university-chemistry-and-technology,RU
+2001+,Jean Moulin University – Lyon 3,/world-university-rankings/jean-moulin-university-lyon-3,FR
+2001+,Kazan National Research Technological University,/world-university-rankings/kazan-national-research-technological-university,RU
+2001+,Kazan State Power Engineering University,/world-university-rankings/kazan-state-power-engineering-university,RU
+2001+,Kemerovo State University,/world-university-rankings/kemerovo-state-university,RU
+2001+,Kharkiv National University of Radio Electronics,/world-university-rankings/kharkiv-national-university-radio-electronics,UA
+2001+,Mendeleev University of Chemical Technology,/world-university-rankings/mendeleev-university-chemical-technology,RU
+2001+,MIREA – Russian Technological University,/world-university-rankings/mirea-russian-technological-university,RU
+2001+,"National Pirogov Memorial Medical University, Vinnytsya",/world-university-rankings/national-pirogov-memorial-medical-university-vinnytsya,UA
+2001+,National Technical University Kharkiv Polytechnic Institute,/world-university-rankings/national-technical-university-kharkiv-polytechnic-institute,UA
+2001+,National Technical University of Ukraine – Igor Sikorsky Kyiv Polytechnic Institute,/world-university-rankings/national-technical-university-ukraine-igor-sikorsky-kyiv-polytechnic,UA
+2001+,National University of Life and Environmental Sciences of Ukraine,/world-university-rankings/national-university-life-and-environmental-sciences-ukraine,UA
+2001+,Nizhny Novgorod State Technical University n.a. R.E. Alekseev,/world-university-rankings/nizhny-novgorod-state-technical-university-na-re-alekseev,RU
+2001+,North-Caucasus Federal University,/world-university-rankings/north-caucasus-federal-university,RU
+2001+,North-Eastern Federal University,/world-university-rankings/north-eastern-federal-university,RU
+2001+,Novosibirsk State Technical University,/world-university-rankings/novosibirsk-state-technical-university,RU
+2001+,Ogarev Mordovia State University,/world-university-rankings/ogarev-mordovia-state-university,RU
+2001+,Oles Honchar Dnipro National University,/world-university-rankings/oles-honchar-dnipro-national-university,UA
+2001+,O.M. Beketov National University of Urban Economy in Kharkiv,/world-university-rankings/om-beketov-national-university-urban-economy-kharkiv,UA
+2001+,Penza State University,/world-university-rankings/penza-state-university,RU
+2001+,Perm State University,/world-university-rankings/perm-state-university,RU
+2001+,Petrozavodsk State University,/world-university-rankings/petrozavodsk-state-university,RU
+2001+,Privolzhsky Research Medical University,/world-university-rankings/privolzhsky-research-medical-university,RU
+2001+,Russian State University for the Humanities,/world-university-rankings/russian-state-university-humanities,RU
+2001+,Russian University of Transport (MIIT),/world-university-rankings/russian-university-transport-miit,RU
+2001+,Samara National Research University (Samara University),/world-university-rankings/samara-national-research-university-samara-university,RU
+2001+,Samara State Technical University,/world-university-rankings/samara-state-technical-university,RU
+2001+,Siberian State Medical University,/world-university-rankings/siberian-state-medical-university,RU
+2001+,Tomsk State University of Control Systems and Radioelectronics,/world-university-rankings/tomsk-state-university-control-systems-and-radioelectronics,RU
+2001+,Ufa State Petroleum Technological University,/world-university-rankings/ufa-state-petroleum-technological-university,RU
+2001+,Ufa University of Science and Technology,/world-university-rankings/ufa-university-science-and-technology,RU
+2001+,Ukrainian State University of Science and Technologies,/world-university-rankings/ukrainian-state-university-science-and-technologies,UA
+2001+,University of East Sarajevo,/world-university-rankings/university-east-sarajevo,BA
+2001+,University of Tirana,/world-university-rankings/university-tirana,AL
+2001+,Uzhhorod National University,/world-university-rankings/uzhhorod-national-university,UA
+2001+,Vasyl Stefanyk Carpathian National University,/world-university-rankings/vasyl-stefanyk-carpathian-national-university,UA
+2001+,Volgograd State Medical University,/world-university-rankings/volgograd-state-medical-university,RU
+2001+,Volgograd State Technical University,/world-university-rankings/volgograd-state-technical-university,RU
+2001+,Volgograd State University,/world-university-rankings/volgograd-state-university,RU
+2001+,West Ukrainian National University,/world-university-rankings/west-ukrainian-national-university,UA
+2001+,Yerevan State University,/world-university-rankings/yerevan-state-university,AM
+2001+,Yuriy Fedkovych Chernivtsi National University,/world-university-rankings/yuriy-fedkovych-chernivtsi-national-university,UA
+2001+,Zaporizhzhia State Medical and Pharmaceutical University,/world-university-rankings/zaporizhzhia-state-medical-and-pharmaceutical-university,UA

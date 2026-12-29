@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Every university on one map: PCA, UMAP, t-SNE and Bonsai</title>
-<meta name="description" content="All 3,424 universities of this site's eight regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
-<script src="../assets/nav.js?v=3ac44f2a"></script>
+<meta name="description" content="All 3,793 universities of this site's seven regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
+<script src="../assets/nav.js?v=7cf0ecba"></script>
 <style>
 :root {
   color-scheme: light;
@@ -61,7 +61,7 @@ html[data-access="on"] .grad b { height: 20px; border-radius: 0; clip-path: poly
 .plotwrap { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; touch-action: none; }
 #plot { display: block; width: 100%; cursor: crosshair; user-select: none; -webkit-user-select: none; }
 #plot text { font-family: var(--font); }
-.tools { position: absolute; top: 10px; right: 10px; display: flex; gap: 6px; }
+.tools { position: absolute; top: 8px; right: 66px; display: flex; gap: 6px; }
 .tools button { border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 88%, transparent); color: var(--ink-2); border-radius: 999px; padding: 4px 11px; font: 12.5px var(--font); cursor: pointer; backdrop-filter: blur(4px); }
 .tools button[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-3); font-weight: 600; }
 .axcap { position: absolute; left: 14px; bottom: 10px; right: 120px; font-size: 12px; color: var(--ink-3); pointer-events: none; }
@@ -93,8 +93,8 @@ html[data-access="on"] .grad b { height: 20px; border-radius: 0; clip-path: poly
 .card .nb a { color: var(--accent); }
 .card .fn { color: var(--ink-3); font-size: 11.5px; margin-top: 5px; }
 .ed { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; color: #fff; vertical-align: 1px; }
-.ed.uk { background: var(--uk); } .ed.eu { background: var(--eu); } .ed.us { background: var(--us); }
-.ed.ca { background: var(--ca); } .ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); } .ed.sa { background: var(--sa); } .ed.me { background: var(--me); }
+.ed.eu { background: var(--eu); } .ed.na { background: var(--na); } .ed.af { background: var(--af); }
+.ed.anz { background: var(--anz); } .ed.ea { background: var(--ea); } .ed.sa { background: var(--sa); } .ed.me { background: var(--me); }
 .ed.other { background: var(--other); color: var(--on-other); }
 .tb { display: inline-block; font-size: 10.5px; font-weight: 650; padding: 0 6px; border-radius: 4px; border: 1px solid var(--ink); color: var(--ink); vertical-align: 1px; white-space: nowrap; }
 .card .ds { margin-top: 8px; color: var(--ink-2); }
@@ -166,22 +166,22 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
 <meta property="og:title" content="Every university on one map: PCA, UMAP, t-SNE and Bonsai">
-<meta property="og:description" content="All 3,424 universities of this site&#x27;s eight regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees.">
+<meta property="og:description" content="All 3,793 universities of this site&#x27;s seven regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees.">
 <meta property="og:url" content="https://sthsci.github.io/cooked-whatif/world/atlas.html">
 <meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/atlas.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A map of 3,424 dots, one for each university, coloured by region">
+<meta property="og:image:alt" content="A map of 3,793 dots, one for each university, coloured by region">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="Every university on one map: PCA, UMAP, t-SNE and Bonsai">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_publication_date" content="2026/12/29">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=3ac44f2a"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=3ac44f2a">
-<script src="../assets/motion.js?v=3ac44f2a" defer></script>
-<script src="../assets/savechart.js?v=3ac44f2a" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Every university on one map: PCA, UMAP, t-SNE and Bonsai","description":"All 3,424 universities of this site's eight regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/atlas.html","version":"2026.12","dateModified":"2026-12-27","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://www.jmlr.org/papers/v9/vandermaaten08a.html","https://doi.org/10.1214/10-AOAS439","https://doi.org/10.1002/wics.1246"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,424 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
+<script src="../assets/paint.js?v=7cf0ecba"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=7cf0ecba">
+<script src="../assets/motion.js?v=7cf0ecba" defer></script>
+<script src="../assets/savechart.js?v=7cf0ecba" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Every university on one map: PCA, UMAP, t-SNE and Bonsai","description":"All 3,793 universities of this site's seven regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/atlas.html","version":"2026.12","dateModified":"2026-12-29","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://www.jmlr.org/papers/v9/vandermaaten08a.html","https://doi.org/10.1214/10-AOAS439","https://doi.org/10.1002/wics.1246"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,793 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -190,7 +190,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   <header>
     <span class="kicker">All regions together</span>
     <h1>Every university on one map</h1>
-    <p class="lede"><b id="nAll">3,424</b> universities from the eight regions of this site, placed by eleven measures: research, citations, global profile, AI exposure, hands-on work, age, women graduates, the STEM, health and arts shares, and <a href="../retractions/">how often their papers are retracted</a>. Tuition is on every card too, but does not decide who sits near whom. PCA, UMAP and t-SNE each fold those eleven dimensions into two in their own way; Bonsai grows them into a tree instead. Switch between them and watch the universities move. Two more views need no folding: Research places them by research alone, next to <a href="../research/">national research organisations</a> such as CAS, CNRS, the Max Planck Society and NIH, and Fame &amp; fees sets what each charges against how much better or less known it is than the universities most like it.</p>
+    <p class="lede"><b id="nAll">3,793</b> universities from the seven regions of this site, placed by eleven measures: research, citations, global profile, AI exposure, hands-on work, age, women graduates, the STEM, health and arts shares, and <a href="../retractions/">how often their papers are retracted</a>. Tuition is on every card too, but does not decide who sits near whom. PCA, UMAP and t-SNE each fold those eleven dimensions into two in their own way; Bonsai grows them into a tree instead. Switch between them and watch the universities move. Two more views need no folding: Research places them by research alone, next to <a href="../research/">national research organisations</a> such as CAS, CNRS, the Max Planck Society and NIH, and Fame &amp; fees sets what each charges against how much better or less known it is than the universities most like it.</p>
   </header>
 
   <div class="bar">
@@ -201,7 +201,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   </div>
   <div class="legend" id="legend"></div>
   <div class="plotwrap" id="plotwrap">
-    <div class="mload" role="status"><i aria-hidden="true"></i>Placing 3,424 universities…</div>
+    <div class="mload" role="status"><i aria-hidden="true"></i>Placing 3,793 universities…</div>
     <svg id="plot" role="img" aria-label="Scatter plot of every university, placed by similarity across eleven measures"></svg>
     <div class="tools">
       <button type="button" id="arrBtn" aria-pressed="true" title="Show how each measure points (PCA)">Arrows</button>
@@ -278,20 +278,19 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="data.js?v=df7e008b"></script>
-<script src="atlas.js?v=e92c2565"></script>
-<script src="atlas-bonsai.js?v=84a3ea58"></script>
-<script src="../research/orgs.js?v=d7fc433a"></script>
+<script src="data.js?v=fcb0bab2"></script>
+<script src="atlas.js?v=a31865e5"></script>
+<script src="atlas-bonsai.js?v=94918197"></script>
+<script src="../research/orgs.js?v=bf2a70b8"></script>
 <script>
 (function () {
   const W = window.WORLD, A = window.ATLAS, B = window.ATLAS_BONSAI, ORGS = window.ORGS || [], OMETA = window.ORGS_META || {};
   const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
   const nf = d3.format(","), pf = d3.format(".0%");
   const ED = {
-    uk: { name: "UK", long: "the UK", page: "../universities/" },
-    eu: { name: "EU", long: "the EU", page: "../eu/" },
-    us: { name: "US", long: "the US", page: "../us/" },
-    ca: { name: "Canada", long: "Canada", page: "../canada/" },
+    eu: { name: "Europe", long: "Europe", page: "../europe/" },
+    na: { name: "N America", long: "North America", page: "../north-america/" },
+    af: { name: "Africa", long: "Africa", page: "../africa/" },
     anz: { name: "Aus & NZ", long: "Australia & New Zealand", page: "../anz/" },
     ea: { name: "East Asia", long: "East Asia", page: "../east-asia/" },
     sa: { name: "S & SE Asia", long: "South & Southeast Asia", page: "../south-asia/" },
@@ -993,7 +992,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       const gap = document.createElement("span"); gap.className = "gap"; box.appendChild(gap);
     }
     box.appendChild(lt("Regions"));
-    EDS.forEach(k => box.appendChild(chip(ED[k].long.replace(/^the /, "").replace(/^UK$/, "UK"), W.counts[k], state.c === "region" ? "--" + k : null, !state.hideEd.has(k), toggle(state.hideEd, k, EDS), "", state.c === "group" ? null : k)));
+    EDS.forEach(k => box.appendChild(chip(ED[k].long.replace(/^the /, ""), W.counts[k], state.c === "region" ? "--" + k : null, !state.hideEd.has(k), toggle(state.hideEd, k, EDS), "", state.c === "group" ? null : k)));
     if (state.c !== "region" && state.c !== "group") {
       const j = rankOf.j, s = rankOf.sorted, q = p => s[Math.min(s.length - 1, Math.round(p * (s.length - 1)))].raw[j];
       const g = document.createElement("span"); g.className = "grad";

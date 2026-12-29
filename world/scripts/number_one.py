@@ -1,6 +1,6 @@
 """
 "Make your university #1", world edition: the smallest change to a real league table's recipe that puts a university
-top among all 3,424 universities of the regional editions (the World #1 pool, data/world.csv).
+top among all 3,793 universities of the regional editions (the World #1 pool, data/world.csv).
 
 Same method and solver as the UK, EU and US editions (../../universities/scripts/number_one.py):
 1. Rebuild each table (THE World University Rankings 2027, ARWU 2025, Leiden Ranking Open Edition 2026) as a recipe:
@@ -15,7 +15,7 @@ THE and ARWU positions are their world positions, the same editions for every re
 and ARWU 2025 lists (data/sources/*_uk.csv), matched by name, as the other regions' were. Leiden publishes no single
 ranking, so its position is by number of highly cited papers among the universities here, as in the other editions.
 
-Measures are z-scored across all 3,424 universities and capped at 4 standard deviations; a missing value counts as
+Measures are z-scored across all 3,793 universities and capped at 4 standard deviations; a missing value counts as
 average (the UK edition has no business share; 22 universities have no research figures).
 
     python3 -I scripts/number_one.py      # writes number-one-data.js (about four minutes on 12 cores)
@@ -25,6 +25,7 @@ import importlib.util
 import json
 import os
 import re
+import sys
 import time
 import unicodedata
 from multiprocessing import Pool
@@ -32,13 +33,14 @@ from pathlib import Path
 
 import numpy as np
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent / "scripts"))
+from regions import REGIONS  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 TOP = ROOT.parent
 UK_SCRIPT = TOP / "universities" / "scripts" / "number_one.py"
 Z_CAP = 4.0
-EDDIR = {"uk": "universities", "eu": "eu", "us": "us", "ca": "canada", "anz": "anz", "ea": "east-asia", "sa": "south-asia", "me": "middle-east"}
-REGION = {"uk": "the UK", "eu": "continental Europe", "us": "the US", "ca": "Canada", "anz": "Australia and New Zealand",
-          "ea": "East Asia", "sa": "South and Southeast Asia", "me": "the Middle East", }
+REGION = {k: v[1] for k, v in REGIONS.items()}
 THE_COUNTRIES = {"Netherlands", "United States", "United Kingdom", "United Arab Emirates", "Philippines"}
 
 # key, dims field, transform, sign, label, word for the ranking's name, kind
@@ -112,28 +114,16 @@ def rank_value(r):
     return float(r)
 
 
-def edition(ed):
-    """The edition's own table of universities. Switzerland is part of the EU edition and Japan of the East Asia
-    one, so their universities come through those two files."""
-    f = TOP / EDDIR[ed] / "data.js"
-    if not f.exists():
-        return {}
-    t = f.read_text(encoding="utf-8")
-    return {u["id"]: u for u in json.loads(t[t.index("{"): t.rindex("}") + 1])["universities"]}
-
-
-def printed_ranks(ed, ids):
-    """The positions as THE and ARWU print them ('=45', '201–250'), by the edition's own id."""
-    if ed == "uk":
+def printed_ranks(folder, ids):
+    """The positions as THE and ARWU print them ('=45', '201–250'), by the table's own id; world/scripts/build_world.py
+    keeps them in world.csv."""
+    if folder == "universities":
         the = {norm(r["name"]): r["rank"] for r in csv.DictReader(open(ROOT / "data" / "sources" / "the_wur_2027_uk.csv", encoding="utf-8"))}
         arwu = {norm(r["name"]): r["rank"] for r in csv.DictReader(open(ROOT / "data" / "sources" / "arwu_2025_uk.csv", encoding="utf-8"))}
         look = lambda table, name: table.get(norm(UK_ALIAS.get(name, name))) or table.get(norm(name))  # the alias, else the name
         return {i: (look(the, name), look(arwu, name)) for i, name in ids.items()}
-    f = TOP / EDDIR[ed] / "data" / "universities.csv"
-    if not f.exists():
-        return {i: (None, None) for i in ids}
-    rows = {r["id"]: r for r in csv.DictReader(open(f, encoding="utf-8"))}
-    return {i: ((rows[i].get("rank_the") or None) if i in rows else None, (rows[i].get("rank_arwu") or None) if i in rows else None) for i in ids}
+    rows = {r["id"]: r for r in csv.DictReader(open(TOP / folder / "data" / "universities.csv", encoding="utf-8"))}
+    return {i: (rows[i].get("rank_the") or None, rows[i].get("rank_arwu") or None) for i in ids}
 
 
 def where(country):
@@ -143,19 +133,13 @@ def where(country):
 def load():
     W = list(csv.DictReader(open(ROOT / "data" / "world.csv", encoding="utf-8")))
     num = lambda x: float(x) if x not in ("", None, "nan") else None
-    eds = {ed: edition(ed) for ed in EDDIR}
-    printed = {}
-    for ed in EDDIR:
-        ids = {r["src_id"]: r["name"] for r in W if r["ed"] == ed}
-        printed.update({(ed, k): v for k, v in printed_ranks(ed, ids).items()})
     U = []
     for r in W:
-        src = eds[r["ed"]].get(r["src_id"], {"dims": {}})
-        the, arwu = printed[(r["ed"], r["src_id"])]
+        the, arwu = r["rank_the"] or None, r["rank_arwu"] or None
         lp, lpp = num(r["leiden_p"]), num(r["leiden_pp10"])
         dims = dict(fame=num(r["fame"]), pubs=num(r["pubs"]), top10=num(r["top10"]), ai=num(r["ai"]), physical=num(r["physical"]),
                     women=num(r["women"]), stem=num(r["stem"]), arts_hums=num(r["arts_hums"]), health=num(r["health"]),
-                    business=src["dims"].get("business"), age=num(r["age"]), founded=num(r["founded"]),
+                    business=num(r["business"]), age=num(r["age"]), founded=num(r["founded"]),
                     rank_the=rank_value(the), rank_arwu=rank_value(arwu), leiden_top10=lp * lpp / 100 if lp and lpp is not None else None)
         U.append(dict(id=r["id"], ed=r["ed"], name=r["name"], short=r["short"], country=r["country"], where=r["where"],
                       the=the, arwu=arwu, dims=dims))
@@ -187,13 +171,10 @@ def groups(U):
     d = lambda k: np.array([np.nan if u["dims"].get(k) is None else u["dims"][k] for u in U], float)
     stem, health, arts, bus, founded = d("stem"), d("health"), d("arts_hums"), d("business"), d("founded")
     leiden = [u["dims"].get("leiden_top10") is not None for u in U]
-    asia = lambda u: u["ed"] in ("ea", "sa") or (u["ed"] == "me" and u["country"] != "Egypt")
     facets = {
-        "region": {"in " + REGION[e]: [i for i in range(n) if U[i]["ed"] == e] for e in EDDIR},
-        "continent": {"in Europe": [i for i in range(n) if U[i]["ed"] in ("uk", "eu")],
-                      "in North America": [i for i in range(n) if U[i]["ed"] in ("us", "ca")],
-                      "in Asia": [i for i in range(n) if asia(U[i])],
-                      "outside Europe and North America": [i for i in range(n) if U[i]["ed"] not in ("uk", "eu", "us", "ca")]},
+        "region": {"in " + REGION[e]: [i for i in range(n) if U[i]["ed"] == e] for e in REGION},
+        "continent": {"in Asia": [i for i in range(n) if U[i]["ed"] in ("ea", "sa", "me")],
+                      "outside Europe and North America": [i for i in range(n) if U[i]["ed"] not in ("eu", "na")]},
         "country": {where(c): [i for i in range(n) if U[i]["country"] == c] for c in sorted({u["country"] for u in U})},
         # states, provinces and nations (England, California, Ontario, Tamil Nadu, Beijing...); the same as a country where
         # the edition gives only the country, and then dropped as a duplicate below
@@ -303,7 +284,7 @@ def main():
 
     printed = {"the": [u["the"] for u in U], "arwu": [u["arwu"] for u in U]}
     blob = dict(
-        built="2026-12-25", edition="world", cap=CAP, margin=MARGIN, z_cap=Z_CAP, levels=LEVELS,
+        built="2026-12-29", edition="world", cap=CAP, margin=MARGIN, z_cap=Z_CAP, levels=LEVELS,
         measures=[dict(key=m[0], label=m[4], word=m[5], kind=m[6]) for m in MEASURES],
         unis=[dict(id=u["id"], ed=u["ed"], name=u["name"], short=u["short"], country=u["country"]) for u in U],
         z=[[round(float(x), 3) for x in row] for row in Z],

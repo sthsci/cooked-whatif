@@ -44,13 +44,9 @@ NAME = {"maths": "Mathematics", "computing": "Computing", "theory": "Theoretical
         "life": "Life sciences"}
 KINDS = ["lead", "postdoc", "acad", "company", "public"]
 
-REG = ["uk", "eu", "us", "anz", "ca", "sa", "ea", "me", "other"]
-REGION = {"GB": "uk", "US": "us", "CA": "ca", "AU": "anz", "NZ": "anz"}
-REGION |= dict.fromkeys("CN JP KR TW HK MO MN".split(), "ea")
-REGION |= dict.fromkeys("IN SG ID VN TH MY PK BD LK PH NP MM KH LA BN BT MV AF".split(), "sa")
-REGION |= dict.fromkeys("IR TR IL SA EG AE QA JO LB KW OM BH IQ SY PS YE".split(), "me")
-REGION |= dict.fromkeys("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split(), "eu")
-region = lambda cc: REGION.get((cc or "").upper(), "other")
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from regions import region_of_country as region  # noqa: E402
+REG = ["eu", "na", "anz", "sa", "ea", "me", "af", "other"]
 
 SUB = [   # the life sciences by the words of the PhD; the first that matches
     ("immunology", "Immunology", r"immun"), ("neuro", "Neuroscience", r"neuro|brain"),

@@ -1,12 +1,12 @@
 # Run started at:
-start_time: 09.12.26_17:19:48
+start_time: 29.12.26_18:04:03
 
 # Bonsai run-configurations
 
 ###################################### Input-output configurations ###################################################
 
 # dataset [str, required]: Identifier of dataset.
-dataset: me_universities
+dataset: middle_east_universities
 
 # data_folder [str, default='']:
 # Path (absolute or relative to "bonsai-development") to folder where input data can be found. This folder
