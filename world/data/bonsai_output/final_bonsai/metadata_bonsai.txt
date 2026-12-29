@@ -1,2 +1,2 @@
 ,nGenes,nCells,reconsTime,zscoreCutoff,coresUsed,finalLoglik,trueLoglik,fullLoglik,remainingRootChildren
-metadata,11,3793,1148.3400399684906,-1.0,4,40169.74103500263,,,2
+metadata,11,3793,8014.099086999893,-1.0,4,40316.98600300526,,,2

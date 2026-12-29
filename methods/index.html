@@ -277,7 +277,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     const ai = D.measures.find(m => m[0] === "ai")[4], most = Math.max(...D.sizes);          // AI exposure comes from the subject mix, so it is estimated where the mix is
     $("mix").innerHTML = D.eds.map((e, i) => [e, ...ai[i]]).sort((a, b) => b[1] + b[2] - a[1] - a[2]).map(([e, m, x]) => `<div class="r" style="--c:var(--${e})"><span>${R[e]}</span><div class="b" aria-hidden="true">${m ? `<i style="width:${100 * m / most}%"></i>` : ""}${x ? `<i class="e" style="width:${100 * x / most}%"></i>` : ""}</div><span>${[m ? nf(m) + " measured" : "", x ? nf(x) + " estimated" : ""].filter(Boolean).join(", ")}</span></div>`).join("");
     const f = D.fidelity, pc = v => Math.round(100 * v) + "%";
-    $("keep").innerHTML = [["t-SNE", pc(f.tsne.knn), f.tsne.trust.toFixed(2), "0.62"], ["Bonsai tree, along its branches", "39%", "0.90", "0.72"], ["UMAP", pc(f.umap.knn), f.umap.trust.toFixed(2), "0.59"], ["PCA, first two components", pc(f.pca.knn), f.pca.trust.toFixed(2), "0.71"]]
+    $("keep").innerHTML = [["t-SNE", pc(f.tsne.knn), f.tsne.trust.toFixed(2), "0.62"], ["Bonsai tree, along its branches", "40%", "0.90", "0.71"], ["UMAP", pc(f.umap.knn), f.umap.trust.toFixed(2), "0.59"], ["PCA, first two components", pc(f.pca.knn), f.pca.trust.toFixed(2), "0.71"]]
       .map(r => `<tr>${r.map((c, i) => `<td>${i ? c : `<b>${c}</b>`}</td>`).join("")}</tr>`).join("");
   }
 
