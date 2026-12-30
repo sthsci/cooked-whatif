@@ -361,3 +361,46 @@ dialog.dlg::backdrop { background: rgba(10, 17, 30, .45); }
 @media (prefers-reduced-motion: no-preference) { .countbar { animation: dodoin .3s ease-out both; } }
 @media (max-width: 560px) { .countbar { left: 12px; right: 12px; bottom: 12px; width: auto; } }
 @media print { .countbar { display: none; } }
+
+/* ================================================================ the editorial pass
+   A journal, not a dashboard: paper under the type, a rule where a section starts, prose in the
+   headline face at a reading measure, data loud and the controls quiet. */
+html:root {
+  --paper-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23g)' opacity='.035'/></svg>");
+  --rule: color-mix(in srgb, var(--ink) 55%, transparent);
+}
+body { background-image: var(--paper-grain); background-size: 180px 180px; background-attachment: fixed; }
+
+/* prose in the headline face, at a measure the eye can follow */
+.wrap > header .lede, .wrap .lede { font-family: var(--display); font-size: 19px; line-height: 1.55; max-width: 66ch; }
+.wrap > header .kicker, .kicker, .kick { font-variant-caps: all-small-caps; letter-spacing: .11em; font-size: 13.5px; }
+.wrap h2, .ghead h2 { letter-spacing: -.008em; }
+
+/* a section opens on a rule, as a column does */
+.wrap .group > .ghead, .wrap section > .ghead { border-top: 2px solid var(--rule); padding-top: 13px; }
+.wrap .group > .ghead > h2, .wrap section > .ghead > h2 { margin-top: 0; }
+
+/* figures carry their number, and their caption is set in the headline face */
+.wrap { counter-reset: fig; }
+.wrap figure > figcaption { font-family: var(--display); }
+.wrap figure > figcaption::before { counter-increment: fig; content: "Fig. " counter(fig) " · "; font-variant-caps: all-small-caps;
+  letter-spacing: .07em; font-weight: 650; color: var(--ink-3); font-family: var(--display); }
+
+/* cards: a hairline and a lift, no cushion of shadow */
+.wrap .ed, .wrap .card, .wrap .panel { box-shadow: none; border-color: var(--line); }
+.wrap .ed { transition: transform .18s ease, border-color .18s ease; }
+.wrap .ed:hover { transform: translateY(-2px); border-color: var(--rule); }
+@media (prefers-reduced-motion: reduce) { .wrap .ed { transition: none; } .wrap .ed:hover { transform: none; } }
+
+/* the controls step back: the labels in small capitals, the boxes on hairlines, the data in front */
+.wrap .axes > label > span, .wrap .filters > label > span, .wrap .pick > label > span { font-variant-caps: all-small-caps; letter-spacing: .09em; color: var(--ink-3); }
+.wrap .axes > label > span b, .wrap .filters > label > span b { font-weight: 650; color: var(--ink-2); }
+.wrap :is(.axes, .filters, .presets) select, .wrap :is(.axes, .filters) input[type="search"] {
+  border-radius: 7px; border-color: var(--line); background-color: var(--surface); box-shadow: none; }
+.wrap .presets .lbl { font-variant-caps: all-small-caps; letter-spacing: .09em; color: var(--ink-3); }
+.wrap .presets > button, .wrap .presets > a { border-radius: 7px; }
+.wrap :is(.axes, .filters, .presets) { border-top: 1px solid var(--grid); padding-top: 10px; }
+
+/* a chart sits in its own frame, as a plate does */
+.wrap figure.res, .wrap figure.plot { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 14px 16px 12px; }
+.wrap figure.res > figcaption, .wrap figure.plot > figcaption { margin-bottom: 10px; }
