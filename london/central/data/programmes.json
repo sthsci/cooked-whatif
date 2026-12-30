@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "slug": "london-central",
+  "uni": "Royal Central School of Speech and Drama",
+  "short": "Central",
+  "groups": [
+   "Royal Central School of Speech and Drama"
+  ],
+  "groupLabel": "Royal Central School of Speech and Drama",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "central",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of Central's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 0,
+   "PGT": 0,
+   "MRES": 1,
+   "PGR": 0
+  },
+  "subjects": {
+   "CAH25-02": "Performing arts"
+  }
+ },
+ "programmes": [
+  {
+   "id": "central-performing-arts",
+   "title": "Performing arts at Central",
+   "awards": [
+    "100% of graduates"
+   ],
+   "dept": "Royal Central School of Speech and Drama",
+   "depts": [
+    "Royal Central School of Speech and Drama"
+   ],
+   "faculty": "Royal Central School of Speech and Drama",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "central-performing-arts"
+   ],
+   "x": 0.2102,
+   "y": 28200,
+   "mix": [
+    [
+     "actor",
+     0.18
+    ],
+    [
+     "musician",
+     0.15
+    ],
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "retail",
+     0.15
+    ],
+    [
+     "producer",
+     0.08
+    ],
+    [
+     "admin",
+     0.08
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "ta",
+     0.05
+    ],
+    [
+     "marketing",
+     0.05
+    ],
+    [
+     "writer",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH25-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 1.0,
+   "inst": "Central"
+  }
+ ]
+}

@@ -1,0 +1,971 @@
+{
+ "meta": {
+  "slug": "london-goldsmiths",
+  "uni": "Goldsmiths, University of London",
+  "short": "Goldsmiths",
+  "groups": [
+   "Goldsmiths, University of London"
+  ],
+  "groupLabel": "Goldsmiths, University of London",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "goldsmiths",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of Goldsmiths's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 1,
+   "PGT": 6,
+   "MRES": 5,
+   "PGR": 1
+  },
+  "subjects": {
+   "CAH04-01": "Psychology",
+   "CAH11-01": "Computing",
+   "CAH15-01": "Sociology, social policy and anthropology",
+   "CAH15-02": "Economics",
+   "CAH15-03": "Politics",
+   "CAH15-04": "Health and social care",
+   "CAH17-01": "Business and management",
+   "CAH19-01": "English studies",
+   "CAH20-01": "History and archaeology",
+   "CAH22-01": "Education and teaching",
+   "CAH24-01": "Media, journalism and communications",
+   "CAH25-01": "Creative arts and design",
+   "CAH25-02": "Performing arts"
+  }
+ },
+ "programmes": [
+  {
+   "id": "goldsmiths-psychology",
+   "title": "Psychology at Goldsmiths",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "goldsmiths-psychology"
+   ],
+   "x": 0.2254,
+   "y": 31000,
+   "mix": [
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "care_worker",
+     0.1
+    ],
+    [
+     "teacher",
+     0.09
+    ],
+    [
+     "psych",
+     0.08
+    ],
+    [
+     "hr",
+     0.08
+    ],
+    [
+     "counsellor",
+     0.07
+    ],
+    [
+     "ta",
+     0.07
+    ],
+    [
+     "social_worker",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "marketing",
+     0.06
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH04-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.104,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-sociology-social-policy-and-anthropology",
+   "title": "Sociology, social policy and anthropology at Goldsmiths",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "goldsmiths-sociology-social-policy-and-anthropology"
+   ],
+   "x": 0.243,
+   "y": 30300,
+   "mix": [
+    [
+     "admin",
+     0.14
+    ],
+    [
+     "social_worker",
+     0.1
+    ],
+    [
+     "youth_worker",
+     0.08
+    ],
+    [
+     "care_worker",
+     0.08
+    ],
+    [
+     "teacher",
+     0.08
+    ],
+    [
+     "policy",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "police",
+     0.06
+    ],
+    [
+     "ta",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.104,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-performing-arts",
+   "title": "Performing arts at Goldsmiths",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "goldsmiths-performing-arts"
+   ],
+   "x": 0.2102,
+   "y": 26400,
+   "mix": [
+    [
+     "actor",
+     0.18
+    ],
+    [
+     "musician",
+     0.15
+    ],
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "retail",
+     0.15
+    ],
+    [
+     "producer",
+     0.08
+    ],
+    [
+     "admin",
+     0.08
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "ta",
+     0.05
+    ],
+    [
+     "marketing",
+     0.05
+    ],
+    [
+     "writer",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH25-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0999,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-creative-arts-and-design",
+   "title": "Creative arts and design at Goldsmiths",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "goldsmiths-creative-arts-and-design"
+   ],
+   "x": 0.241,
+   "y": 28800,
+   "mix": [
+    [
+     "graphic",
+     0.18
+    ],
+    [
+     "retail",
+     0.15
+    ],
+    [
+     "artist",
+     0.1
+    ],
+    [
+     "product_design",
+     0.1
+    ],
+    [
+     "fashion",
+     0.07
+    ],
+    [
+     "photographer",
+     0.07
+    ],
+    [
+     "admin",
+     0.07
+    ],
+    [
+     "ux",
+     0.06
+    ],
+    [
+     "teacher",
+     0.06
+    ],
+    [
+     "marketing",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH25-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0985,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-computing",
+   "title": "Computing at Goldsmiths",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "goldsmiths-computing"
+   ],
+   "x": 0.2871,
+   "y": 38700,
+   "mix": [
+    [
+     "swe",
+     0.45
+    ],
+    [
+     "sys_arch",
+     0.08
+    ],
+    [
+     "it_support",
+     0.08
+    ],
+    [
+     "cyber",
+     0.07
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "ux",
+     0.05
+    ],
+    [
+     "product_mgr",
+     0.05
+    ],
+    [
+     "ml_eng",
+     0.05
+    ],
+    [
+     "data_sci",
+     0.04
+    ],
+    [
+     "admin",
+     0.03
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH11-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0971,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-english-studies",
+   "title": "English studies at Goldsmiths",
+   "awards": [
+    "9% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "goldsmiths-english-studies"
+   ],
+   "x": 0.2812,
+   "y": 27000,
+   "mix": [
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "ta",
+     0.06
+    ],
+    [
+     "editor",
+     0.06
+    ],
+    [
+     "pr",
+     0.06
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "journalist",
+     0.04
+    ],
+    [
+     "writer",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH19-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0862,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-history-and-archaeology",
+   "title": "History and archaeology at Goldsmiths",
+   "awards": [
+    "9% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "goldsmiths-history-and-archaeology"
+   ],
+   "x": 0.2637,
+   "y": 29600,
+   "mix": [
+    [
+     "admin",
+     0.1546
+    ],
+    [
+     "teacher",
+     0.1443
+    ],
+    [
+     "archivist",
+     0.1031
+    ],
+    [
+     "retail",
+     0.1031
+    ],
+    [
+     "policy",
+     0.0825
+    ],
+    [
+     "marketing",
+     0.0722
+    ],
+    [
+     "lawyer",
+     0.0515
+    ],
+    [
+     "consultant",
+     0.0515
+    ],
+    [
+     "police",
+     0.0515
+    ],
+    [
+     "editor",
+     0.0412
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0862,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-media-journalism-and-communications",
+   "title": "Media, journalism and communications at Goldsmiths",
+   "awards": [
+    "8% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "goldsmiths-media-journalism-and-communications"
+   ],
+   "x": 0.3087,
+   "y": 32800,
+   "mix": [
+    [
+     "producer",
+     0.15
+    ],
+    [
+     "marketing",
+     0.15
+    ],
+    [
+     "journalist",
+     0.12
+    ],
+    [
+     "pr",
+     0.12
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "admin",
+     0.08
+    ],
+    [
+     "editor",
+     0.06
+    ],
+    [
+     "photographer",
+     0.06
+    ],
+    [
+     "graphic",
+     0.05
+    ],
+    [
+     "writer",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH24-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0766,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-politics",
+   "title": "Politics at Goldsmiths",
+   "awards": [
+    "7% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "goldsmiths-politics"
+   ],
+   "x": 0.2944,
+   "y": 29900,
+   "mix": [
+    [
+     "policy",
+     0.18
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "pr",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.06
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "lawyer",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "teacher",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-03",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0684,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-education-and-teaching",
+   "title": "Education and teaching at Goldsmiths",
+   "awards": [
+    "5% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "goldsmiths-education-and-teaching"
+   ],
+   "x": 0.1825,
+   "y": 26600,
+   "mix": [
+    [
+     "primary_teacher",
+     0.4
+    ],
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "ta",
+     0.15
+    ],
+    [
+     "early_years",
+     0.12
+    ],
+    [
+     "youth_worker",
+     0.05
+    ],
+    [
+     "admin",
+     0.05
+    ],
+    [
+     "care_worker",
+     0.05
+    ],
+    [
+     "lecturer",
+     0.03
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH22-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0534,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-economics",
+   "title": "Economics at Goldsmiths",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "goldsmiths-economics"
+   ],
+   "x": 0.285,
+   "y": 55180,
+   "mix": [
+    [
+     "fin_an",
+     0.2
+    ],
+    [
+     "accountant",
+     0.12
+    ],
+    [
+     "consultant",
+     0.12
+    ],
+    [
+     "economist",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "bizdev",
+     0.06
+    ],
+    [
+     "admin",
+     0.06
+    ],
+    [
+     "risk",
+     0.05
+    ],
+    [
+     "marketing",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [
+    "CAH15-02"
+   ],
+   "share": 0.0438,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-business-and-management",
+   "title": "Business and management at Goldsmiths",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "goldsmiths-business-and-management"
+   ],
+   "x": 0.257,
+   "y": 35246,
+   "mix": [
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "accountant",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.08
+    ],
+    [
+     "bizdev",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "consultant",
+     0.07
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "supply",
+     0.06
+    ],
+    [
+     "marketing_mgr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH17-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [
+    "CAH17-01"
+   ],
+   "share": 0.0328,
+   "inst": "Goldsmiths"
+  },
+  {
+   "id": "goldsmiths-health-and-social-care",
+   "title": "Health and social care at Goldsmiths",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "Goldsmiths, University of London",
+   "depts": [
+    "Goldsmiths, University of London"
+   ],
+   "faculty": "Goldsmiths, University of London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "goldsmiths-health-and-social-care"
+   ],
+   "x": 0.1842,
+   "y": 33600,
+   "mix": [
+    [
+     "care_worker",
+     0.2
+    ],
+    [
+     "social_worker",
+     0.12
+    ],
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "care_manager",
+     0.1
+    ],
+    [
+     "youth_worker",
+     0.08
+    ],
+    [
+     "ta",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "health_mgr",
+     0.07
+    ],
+    [
+     "nurse",
+     0.05
+    ],
+    [
+     "counsellor",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-04",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0315,
+   "inst": "Goldsmiths"
+  }
+ ]
+}

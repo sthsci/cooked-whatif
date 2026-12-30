@@ -1,0 +1,1131 @@
+{
+ "meta": {
+  "slug": "london-kcl",
+  "uni": "King's College London",
+  "short": "KCL",
+  "groups": [
+   "King's College London"
+  ],
+  "groupLabel": "King's College London",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "kcl",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of KCL's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 4,
+   "PGT": 3,
+   "MRES": 4,
+   "PGR": 5
+  },
+  "subjects": {
+   "CAH01-01": "Medicine and dentistry",
+   "CAH02-02": "Pharmacology, toxicology and pharmacy",
+   "CAH02-04": "Nursing and midwifery",
+   "CAH02-05": "Medical sciences",
+   "CAH02-06": "Allied health",
+   "CAH07-01": "Physics and astronomy",
+   "CAH09-01": "Mathematical sciences",
+   "CAH11-01": "Computing",
+   "CAH15-03": "Politics",
+   "CAH16-01": "Law",
+   "CAH17-01": "Business and management",
+   "CAH19-01": "English studies",
+   "CAH19-04": "Languages and area studies",
+   "CAH20-01": "History and archaeology",
+   "CAH20-02": "Philosophy and religious studies",
+   "CAH26-01": "Geography, earth and environmental studies"
+  }
+ },
+ "programmes": [
+  {
+   "id": "kcl-medicine-and-dentistry",
+   "title": "Medicine and dentistry at KCL",
+   "awards": [
+    "17% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "kcl-medicine-and-dentistry"
+   ],
+   "x": 0.1328,
+   "y": 53300,
+   "mix": [
+    [
+     "gp",
+     0.45
+    ],
+    [
+     "specialist",
+     0.28
+    ],
+    [
+     "dentist",
+     0.12
+    ],
+    [
+     "surgeon",
+     0.1
+    ],
+    [
+     "med_sci",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH01-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1735,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-nursing-and-midwifery",
+   "title": "Nursing and midwifery at KCL",
+   "awards": [
+    "13% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "kcl-nursing-and-midwifery"
+   ],
+   "x": 0.1201,
+   "y": 37300,
+   "mix": [
+    [
+     "nurse",
+     0.8
+    ],
+    [
+     "midwife",
+     0.12
+    ],
+    [
+     "health_mgr",
+     0.04
+    ],
+    [
+     "care_worker",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH02-04",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1289,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-medical-sciences",
+   "title": "Medical sciences at KCL",
+   "awards": [
+    "9% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "kcl-medical-sciences"
+   ],
+   "x": 0.1801,
+   "y": 45300,
+   "mix": [
+    [
+     "med_sci",
+     0.22
+    ],
+    [
+     "lab_tech",
+     0.18
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "admin",
+     0.09
+    ],
+    [
+     "gp",
+     0.08
+    ],
+    [
+     "sonographer",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "teacher",
+     0.05
+    ],
+    [
+     "data_an",
+     0.05
+    ],
+    [
+     "retail",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH02-05",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0887,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-history-and-archaeology",
+   "title": "History and archaeology at KCL",
+   "awards": [
+    "7% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "kcl-history-and-archaeology"
+   ],
+   "x": 0.2637,
+   "y": 36900,
+   "mix": [
+    [
+     "admin",
+     0.1546
+    ],
+    [
+     "teacher",
+     0.1443
+    ],
+    [
+     "archivist",
+     0.1031
+    ],
+    [
+     "retail",
+     0.1031
+    ],
+    [
+     "policy",
+     0.0825
+    ],
+    [
+     "marketing",
+     0.0722
+    ],
+    [
+     "lawyer",
+     0.0515
+    ],
+    [
+     "consultant",
+     0.0515
+    ],
+    [
+     "police",
+     0.0515
+    ],
+    [
+     "editor",
+     0.0412
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0721,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-english-studies",
+   "title": "English studies at KCL",
+   "awards": [
+    "6% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "kcl-english-studies"
+   ],
+   "x": 0.2812,
+   "y": 32500,
+   "mix": [
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "ta",
+     0.06
+    ],
+    [
+     "editor",
+     0.06
+    ],
+    [
+     "pr",
+     0.06
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "journalist",
+     0.04
+    ],
+    [
+     "writer",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH19-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0595,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-philosophy-and-religious-studies",
+   "title": "Philosophy and religious studies at KCL",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "kcl-philosophy-and-religious-studies"
+   ],
+   "x": 0.2675,
+   "y": 38700,
+   "mix": [
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "policy",
+     0.08
+    ],
+    [
+     "marketing",
+     0.07
+    ],
+    [
+     "lawyer",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "fin_an",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "hr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0402,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-politics",
+   "title": "Politics at KCL",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "kcl-politics"
+   ],
+   "x": 0.2944,
+   "y": 42700,
+   "mix": [
+    [
+     "policy",
+     0.18
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "pr",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.06
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "lawyer",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "teacher",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-03",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0391,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-pharmacology-toxicology-and-pharmacy",
+   "title": "Pharmacology, toxicology and pharmacy at KCL",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "kcl-pharmacology-toxicology-and-pharmacy"
+   ],
+   "x": 0.2487,
+   "y": 44200,
+   "mix": [
+    [
+     "pharmacist",
+     0.55
+    ],
+    [
+     "med_sci",
+     0.12
+    ],
+    [
+     "regulatory",
+     0.08
+    ],
+    [
+     "clin_res",
+     0.07
+    ],
+    [
+     "lab_tech",
+     0.07
+    ],
+    [
+     "data_an",
+     0.06
+    ],
+    [
+     "retail",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH02-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0352,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-geography-earth-and-environmental-studies",
+   "title": "Geography, earth and environmental studies at KCL",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "kcl-geography-earth-and-environmental-studies"
+   ],
+   "x": 0.2518,
+   "y": 41100,
+   "mix": [
+    [
+     "env_sci",
+     0.15
+    ],
+    [
+     "teacher",
+     0.1
+    ],
+    [
+     "admin",
+     0.1
+    ],
+    [
+     "geosci",
+     0.08
+    ],
+    [
+     "planner",
+     0.08
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "fin_an",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH26-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0352,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-languages-and-area-studies",
+   "title": "Languages and area studies at KCL",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "kcl-languages-and-area-studies"
+   ],
+   "x": 0.3168,
+   "y": 35000,
+   "mix": [
+    [
+     "teacher",
+     0.14
+    ],
+    [
+     "admin",
+     0.14
+    ],
+    [
+     "translator",
+     0.12
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "policy",
+     0.07
+    ],
+    [
+     "bizdev",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "pr",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH19-04",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0341,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-computing",
+   "title": "Computing at KCL",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "kcl-computing"
+   ],
+   "x": 0.2871,
+   "y": 70100,
+   "mix": [
+    [
+     "swe",
+     0.45
+    ],
+    [
+     "sys_arch",
+     0.08
+    ],
+    [
+     "it_support",
+     0.08
+    ],
+    [
+     "cyber",
+     0.07
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "ux",
+     0.05
+    ],
+    [
+     "product_mgr",
+     0.05
+    ],
+    [
+     "ml_eng",
+     0.05
+    ],
+    [
+     "data_sci",
+     0.04
+    ],
+    [
+     "admin",
+     0.03
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH11-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.033,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-allied-health",
+   "title": "Allied health at KCL",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "kcl-allied-health"
+   ],
+   "x": 0.1235,
+   "y": 39500,
+   "mix": [
+    [
+     "physio",
+     0.25
+    ],
+    [
+     "ot",
+     0.15
+    ],
+    [
+     "radiographer",
+     0.15
+    ],
+    [
+     "paramedic",
+     0.15
+    ],
+    [
+     "speech",
+     0.08
+    ],
+    [
+     "sonographer",
+     0.07
+    ],
+    [
+     "dietitian",
+     0.05
+    ],
+    [
+     "health_mgr",
+     0.05
+    ],
+    [
+     "care_worker",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH02-06",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0297,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-mathematical-sciences",
+   "title": "Mathematical sciences at KCL",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "kcl-mathematical-sciences"
+   ],
+   "x": 0.265,
+   "y": 52600,
+   "mix": [
+    [
+     "fin_an",
+     0.12
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "teacher",
+     0.12
+    ],
+    [
+     "actuary",
+     0.1
+    ],
+    [
+     "swe",
+     0.1
+    ],
+    [
+     "accountant",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "admin",
+     0.07
+    ],
+    [
+     "statistician",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH09-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0297,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-law",
+   "title": "Law at KCL",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "kcl-law"
+   ],
+   "x": 0.198,
+   "y": 71200,
+   "mix": [
+    [
+     "lawyer",
+     0.35
+    ],
+    [
+     "paralegal",
+     0.15
+    ],
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "regulatory",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "retail",
+     0.05
+    ],
+    [
+     "fin_an",
+     0.04
+    ],
+    [
+     "police",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH16-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0281,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-physics-and-astronomy",
+   "title": "Physics and astronomy at KCL",
+   "awards": [
+    "2% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "kcl-physics-and-astronomy"
+   ],
+   "x": 0.2738,
+   "y": 40900,
+   "mix": [
+    [
+     "swe",
+     0.15
+    ],
+    [
+     "physicist",
+     0.12
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "teacher",
+     0.1
+    ],
+    [
+     "fin_an",
+     0.07
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "electronics",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "admin",
+     0.06
+    ],
+    [
+     "aero",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH07-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.022,
+   "inst": "KCL"
+  },
+  {
+   "id": "kcl-business-and-management",
+   "title": "Business and management at KCL",
+   "awards": [
+    "2% of graduates"
+   ],
+   "dept": "King's College London",
+   "depts": [
+    "King's College London"
+   ],
+   "faculty": "King's College London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "kcl-business-and-management"
+   ],
+   "x": 0.257,
+   "y": 51500,
+   "mix": [
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "accountant",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.08
+    ],
+    [
+     "bizdev",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "consultant",
+     0.07
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "supply",
+     0.06
+    ],
+    [
+     "marketing_mgr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH17-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0204,
+   "inst": "KCL"
+  }
+ ]
+}

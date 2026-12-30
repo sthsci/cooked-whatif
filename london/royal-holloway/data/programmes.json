@@ -1,0 +1,1193 @@
+{
+ "meta": {
+  "slug": "london-royal-holloway",
+  "uni": "Royal Holloway, University of London",
+  "short": "Royal Holloway",
+  "groups": [
+   "Royal Holloway, University of London"
+  ],
+  "groupLabel": "Royal Holloway, University of London",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "royal-holloway",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of Royal Holloway's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 5,
+   "PGT": 6,
+   "MRES": 5,
+   "PGR": 0
+  },
+  "subjects": {
+   "CAH03-01": "Biosciences",
+   "CAH04-01": "Psychology",
+   "CAH07-01": "Physics and astronomy",
+   "CAH09-01": "Mathematical sciences",
+   "CAH11-01": "Computing",
+   "CAH15-01": "Sociology, social policy and anthropology",
+   "CAH15-02": "Economics",
+   "CAH15-03": "Politics",
+   "CAH16-01": "Law",
+   "CAH17-01": "Business and management",
+   "CAH19-01": "English studies",
+   "CAH19-04": "Languages and area studies",
+   "CAH20-01": "History and archaeology",
+   "CAH24-01": "Media, journalism and communications",
+   "CAH25-02": "Performing arts",
+   "CAH26-01": "Geography, earth and environmental studies"
+  }
+ },
+ "programmes": [
+  {
+   "id": "royal-holloway-history-and-archaeology",
+   "title": "History and archaeology at Royal Holloway",
+   "awards": [
+    "13% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "royal-holloway-history-and-archaeology"
+   ],
+   "x": 0.2637,
+   "y": 32800,
+   "mix": [
+    [
+     "admin",
+     0.1546
+    ],
+    [
+     "teacher",
+     0.1443
+    ],
+    [
+     "archivist",
+     0.1031
+    ],
+    [
+     "retail",
+     0.1031
+    ],
+    [
+     "policy",
+     0.0825
+    ],
+    [
+     "marketing",
+     0.0722
+    ],
+    [
+     "lawyer",
+     0.0515
+    ],
+    [
+     "consultant",
+     0.0515
+    ],
+    [
+     "police",
+     0.0515
+    ],
+    [
+     "editor",
+     0.0412
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1257,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-business-and-management",
+   "title": "Business and management at Royal Holloway",
+   "awards": [
+    "11% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "royal-holloway-business-and-management"
+   ],
+   "x": 0.257,
+   "y": 35800,
+   "mix": [
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "accountant",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.08
+    ],
+    [
+     "bizdev",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "consultant",
+     0.07
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "supply",
+     0.06
+    ],
+    [
+     "marketing_mgr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH17-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1081,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-geography-earth-and-environmental-studies",
+   "title": "Geography, earth and environmental studies at Royal Holloway",
+   "awards": [
+    "9% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "royal-holloway-geography-earth-and-environmental-studies"
+   ],
+   "x": 0.2518,
+   "y": 33200,
+   "mix": [
+    [
+     "env_sci",
+     0.15
+    ],
+    [
+     "teacher",
+     0.1
+    ],
+    [
+     "admin",
+     0.1
+    ],
+    [
+     "geosci",
+     0.08
+    ],
+    [
+     "planner",
+     0.08
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "fin_an",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH26-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0933,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-psychology",
+   "title": "Psychology at Royal Holloway",
+   "awards": [
+    "9% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "royal-holloway-psychology"
+   ],
+   "x": 0.2254,
+   "y": 31800,
+   "mix": [
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "care_worker",
+     0.1
+    ],
+    [
+     "teacher",
+     0.09
+    ],
+    [
+     "psych",
+     0.08
+    ],
+    [
+     "hr",
+     0.08
+    ],
+    [
+     "counsellor",
+     0.07
+    ],
+    [
+     "ta",
+     0.07
+    ],
+    [
+     "social_worker",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "marketing",
+     0.06
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH04-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0894,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-biosciences",
+   "title": "Biosciences at Royal Holloway",
+   "awards": [
+    "8% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "royal-holloway-biosciences"
+   ],
+   "x": 0.2285,
+   "y": 33000,
+   "mix": [
+    [
+     "lab_tech",
+     0.14
+    ],
+    [
+     "biologist",
+     0.12
+    ],
+    [
+     "med_sci",
+     0.1
+    ],
+    [
+     "teacher",
+     0.1
+    ],
+    [
+     "admin",
+     0.1
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "ecologist",
+     0.05
+    ],
+    [
+     "env_sci",
+     0.05
+    ],
+    [
+     "clin_res",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH03-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0776,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-english-studies",
+   "title": "English studies at Royal Holloway",
+   "awards": [
+    "7% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "royal-holloway-english-studies"
+   ],
+   "x": 0.2812,
+   "y": 31800,
+   "mix": [
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "ta",
+     0.06
+    ],
+    [
+     "editor",
+     0.06
+    ],
+    [
+     "pr",
+     0.06
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "journalist",
+     0.04
+    ],
+    [
+     "writer",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH19-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0747,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-economics",
+   "title": "Economics at Royal Holloway",
+   "awards": [
+    "7% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "royal-holloway-economics"
+   ],
+   "x": 0.285,
+   "y": 44900,
+   "mix": [
+    [
+     "fin_an",
+     0.2
+    ],
+    [
+     "accountant",
+     0.12
+    ],
+    [
+     "consultant",
+     0.12
+    ],
+    [
+     "economist",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "bizdev",
+     0.06
+    ],
+    [
+     "admin",
+     0.06
+    ],
+    [
+     "risk",
+     0.05
+    ],
+    [
+     "marketing",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0658,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-performing-arts",
+   "title": "Performing arts at Royal Holloway",
+   "awards": [
+    "6% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "royal-holloway-performing-arts"
+   ],
+   "x": 0.2102,
+   "y": 29200,
+   "mix": [
+    [
+     "actor",
+     0.18
+    ],
+    [
+     "musician",
+     0.15
+    ],
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "retail",
+     0.15
+    ],
+    [
+     "producer",
+     0.08
+    ],
+    [
+     "admin",
+     0.08
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "ta",
+     0.05
+    ],
+    [
+     "marketing",
+     0.05
+    ],
+    [
+     "writer",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH25-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0619,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-politics",
+   "title": "Politics at Royal Holloway",
+   "awards": [
+    "5% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "royal-holloway-politics"
+   ],
+   "x": 0.2944,
+   "y": 36500,
+   "mix": [
+    [
+     "policy",
+     0.18
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "pr",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.06
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "lawyer",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "teacher",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-03",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0462,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-computing",
+   "title": "Computing at Royal Holloway",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "royal-holloway-computing"
+   ],
+   "x": 0.2871,
+   "y": 47800,
+   "mix": [
+    [
+     "swe",
+     0.45
+    ],
+    [
+     "sys_arch",
+     0.08
+    ],
+    [
+     "it_support",
+     0.08
+    ],
+    [
+     "cyber",
+     0.07
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "ux",
+     0.05
+    ],
+    [
+     "product_mgr",
+     0.05
+    ],
+    [
+     "ml_eng",
+     0.05
+    ],
+    [
+     "data_sci",
+     0.04
+    ],
+    [
+     "admin",
+     0.03
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH11-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0413,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-languages-and-area-studies",
+   "title": "Languages and area studies at Royal Holloway",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "royal-holloway-languages-and-area-studies"
+   ],
+   "x": 0.3168,
+   "y": 33900,
+   "mix": [
+    [
+     "teacher",
+     0.14
+    ],
+    [
+     "admin",
+     0.14
+    ],
+    [
+     "translator",
+     0.12
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "policy",
+     0.07
+    ],
+    [
+     "bizdev",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "pr",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH19-04",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0393,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-sociology-social-policy-and-anthropology",
+   "title": "Sociology, social policy and anthropology at Royal Holloway",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "royal-holloway-sociology-social-policy-and-anthropology"
+   ],
+   "x": 0.243,
+   "y": 28100,
+   "mix": [
+    [
+     "admin",
+     0.14
+    ],
+    [
+     "social_worker",
+     0.1
+    ],
+    [
+     "youth_worker",
+     0.08
+    ],
+    [
+     "care_worker",
+     0.08
+    ],
+    [
+     "teacher",
+     0.08
+    ],
+    [
+     "policy",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "police",
+     0.06
+    ],
+    [
+     "ta",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0305,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-mathematical-sciences",
+   "title": "Mathematical sciences at Royal Holloway",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "royal-holloway-mathematical-sciences"
+   ],
+   "x": 0.265,
+   "y": 44900,
+   "mix": [
+    [
+     "fin_an",
+     0.12
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "teacher",
+     0.12
+    ],
+    [
+     "actuary",
+     0.1
+    ],
+    [
+     "swe",
+     0.1
+    ],
+    [
+     "accountant",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "admin",
+     0.07
+    ],
+    [
+     "statistician",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH09-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0295,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-law",
+   "title": "Law at Royal Holloway",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "royal-holloway-law"
+   ],
+   "x": 0.198,
+   "y": 38288,
+   "mix": [
+    [
+     "lawyer",
+     0.35
+    ],
+    [
+     "paralegal",
+     0.15
+    ],
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "regulatory",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "retail",
+     0.05
+    ],
+    [
+     "fin_an",
+     0.04
+    ],
+    [
+     "police",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH16-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [
+    "CAH16-01"
+   ],
+   "share": 0.0255,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-physics-and-astronomy",
+   "title": "Physics and astronomy at Royal Holloway",
+   "awards": [
+    "2% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "royal-holloway-physics-and-astronomy"
+   ],
+   "x": 0.2738,
+   "y": 37200,
+   "mix": [
+    [
+     "swe",
+     0.15
+    ],
+    [
+     "physicist",
+     0.12
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "teacher",
+     0.1
+    ],
+    [
+     "fin_an",
+     0.07
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "electronics",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "admin",
+     0.06
+    ],
+    [
+     "aero",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH07-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0236,
+   "inst": "Royal Holloway"
+  },
+  {
+   "id": "royal-holloway-media-journalism-and-communications",
+   "title": "Media, journalism and communications at Royal Holloway",
+   "awards": [
+    "2% of graduates"
+   ],
+   "dept": "Royal Holloway, University of London",
+   "depts": [
+    "Royal Holloway, University of London"
+   ],
+   "faculty": "Royal Holloway, University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "royal-holloway-media-journalism-and-communications"
+   ],
+   "x": 0.3087,
+   "y": 31600,
+   "mix": [
+    [
+     "producer",
+     0.15
+    ],
+    [
+     "marketing",
+     0.15
+    ],
+    [
+     "journalist",
+     0.12
+    ],
+    [
+     "pr",
+     0.12
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "admin",
+     0.08
+    ],
+    [
+     "editor",
+     0.06
+    ],
+    [
+     "photographer",
+     0.06
+    ],
+    [
+     "graphic",
+     0.05
+    ],
+    [
+     "writer",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH24-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0226,
+   "inst": "Royal Holloway"
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "meta": {
+  "slug": "london-st-georges",
+  "uni": "St George's, University of London",
+  "short": "St George's",
+  "groups": [
+   "St George's, University of London"
+  ],
+  "groupLabel": "St George's, University of London",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "st-georges",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of St George's's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 0,
+   "PGT": 0,
+   "MRES": 0,
+   "PGR": 4
+  },
+  "subjects": {
+   "CAH01-01": "Medicine and dentistry",
+   "CAH02-04": "Nursing and midwifery",
+   "CAH02-05": "Medical sciences",
+   "CAH02-06": "Allied health"
+  }
+ },
+ "programmes": [
+  {
+   "id": "st-george-s-allied-health",
+   "title": "Allied health at St George's",
+   "awards": [
+    "41% of graduates"
+   ],
+   "dept": "St George's, University of London",
+   "depts": [
+    "St George's, University of London"
+   ],
+   "faculty": "St George's, University of London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "st-george-s-allied-health"
+   ],
+   "x": 0.1235,
+   "y": 40900,
+   "mix": [
+    [
+     "physio",
+     0.25
+    ],
+    [
+     "ot",
+     0.15
+    ],
+    [
+     "radiographer",
+     0.15
+    ],
+    [
+     "paramedic",
+     0.15
+    ],
+    [
+     "speech",
+     0.08
+    ],
+    [
+     "sonographer",
+     0.07
+    ],
+    [
+     "dietitian",
+     0.05
+    ],
+    [
+     "health_mgr",
+     0.05
+    ],
+    [
+     "care_worker",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH02-06",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.4111,
+   "inst": "St George's"
+  },
+  {
+   "id": "st-george-s-medicine-and-dentistry",
+   "title": "Medicine and dentistry at St George's",
+   "awards": [
+    "30% of graduates"
+   ],
+   "dept": "St George's, University of London",
+   "depts": [
+    "St George's, University of London"
+   ],
+   "faculty": "St George's, University of London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "st-george-s-medicine-and-dentistry"
+   ],
+   "x": 0.1328,
+   "y": 54800,
+   "mix": [
+    [
+     "gp",
+     0.45
+    ],
+    [
+     "specialist",
+     0.28
+    ],
+    [
+     "dentist",
+     0.12
+    ],
+    [
+     "surgeon",
+     0.1
+    ],
+    [
+     "med_sci",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH01-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.3002,
+   "inst": "St George's"
+  },
+  {
+   "id": "st-george-s-medical-sciences",
+   "title": "Medical sciences at St George's",
+   "awards": [
+    "25% of graduates"
+   ],
+   "dept": "St George's, University of London",
+   "depts": [
+    "St George's, University of London"
+   ],
+   "faculty": "St George's, University of London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "st-george-s-medical-sciences"
+   ],
+   "x": 0.1801,
+   "y": 39400,
+   "mix": [
+    [
+     "med_sci",
+     0.22
+    ],
+    [
+     "lab_tech",
+     0.18
+    ],
+    [
+     "clin_res",
+     0.1
+    ],
+    [
+     "admin",
+     0.09
+    ],
+    [
+     "gp",
+     0.08
+    ],
+    [
+     "sonographer",
+     0.07
+    ],
+    [
+     "regulatory",
+     0.07
+    ],
+    [
+     "teacher",
+     0.05
+    ],
+    [
+     "data_an",
+     0.05
+    ],
+    [
+     "retail",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH02-05",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.2517,
+   "inst": "St George's"
+  },
+  {
+   "id": "st-george-s-nursing-and-midwifery",
+   "title": "Nursing and midwifery at St George's",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "St George's, University of London",
+   "depts": [
+    "St George's, University of London"
+   ],
+   "faculty": "St George's, University of London",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "st-george-s-nursing-and-midwifery"
+   ],
+   "x": 0.1201,
+   "y": 46000,
+   "mix": [
+    [
+     "nurse",
+     0.8
+    ],
+    [
+     "midwife",
+     0.12
+    ],
+    [
+     "health_mgr",
+     0.04
+    ],
+    [
+     "care_worker",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH02-04",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.037,
+   "inst": "St George's"
+  }
+ ]
+}

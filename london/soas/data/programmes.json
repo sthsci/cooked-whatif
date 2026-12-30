@@ -1,0 +1,689 @@
+{
+ "meta": {
+  "slug": "london-soas",
+  "uni": "SOAS University of London",
+  "short": "SOAS",
+  "groups": [
+   "SOAS University of London"
+  ],
+  "groupLabel": "SOAS University of London",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "soas",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of SOAS's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 0,
+   "PGT": 5,
+   "MRES": 4,
+   "PGR": 0
+  },
+  "subjects": {
+   "CAH15-01": "Sociology, social policy and anthropology",
+   "CAH15-02": "Economics",
+   "CAH15-03": "Politics",
+   "CAH16-01": "Law",
+   "CAH17-01": "Business and management",
+   "CAH19-01": "English studies",
+   "CAH19-04": "Languages and area studies",
+   "CAH20-01": "History and archaeology",
+   "CAH20-02": "Philosophy and religious studies"
+  }
+ },
+ "programmes": [
+  {
+   "id": "soas-languages-and-area-studies",
+   "title": "Languages and area studies at SOAS",
+   "awards": [
+    "25% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "soas-languages-and-area-studies"
+   ],
+   "x": 0.3168,
+   "y": 29900,
+   "mix": [
+    [
+     "teacher",
+     0.14
+    ],
+    [
+     "admin",
+     0.14
+    ],
+    [
+     "translator",
+     0.12
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "policy",
+     0.07
+    ],
+    [
+     "bizdev",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "pr",
+     0.05
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH19-04",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.2451,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-law",
+   "title": "Law at SOAS",
+   "awards": [
+    "15% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "soas-law"
+   ],
+   "x": 0.198,
+   "y": 33200,
+   "mix": [
+    [
+     "lawyer",
+     0.35
+    ],
+    [
+     "paralegal",
+     0.15
+    ],
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "regulatory",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "retail",
+     0.05
+    ],
+    [
+     "fin_an",
+     0.04
+    ],
+    [
+     "police",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH16-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1462,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-history-and-archaeology",
+   "title": "History and archaeology at SOAS",
+   "awards": [
+    "14% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "soas-history-and-archaeology"
+   ],
+   "x": 0.2637,
+   "y": 33600,
+   "mix": [
+    [
+     "admin",
+     0.1546
+    ],
+    [
+     "teacher",
+     0.1443
+    ],
+    [
+     "archivist",
+     0.1031
+    ],
+    [
+     "retail",
+     0.1031
+    ],
+    [
+     "policy",
+     0.0825
+    ],
+    [
+     "marketing",
+     0.0722
+    ],
+    [
+     "lawyer",
+     0.0515
+    ],
+    [
+     "consultant",
+     0.0515
+    ],
+    [
+     "police",
+     0.0515
+    ],
+    [
+     "editor",
+     0.0412
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1423,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-politics",
+   "title": "Politics at SOAS",
+   "awards": [
+    "12% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "soas-politics"
+   ],
+   "x": 0.2944,
+   "y": 31000,
+   "mix": [
+    [
+     "policy",
+     0.18
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "pr",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.06
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "lawyer",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "teacher",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-03",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1225,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-economics",
+   "title": "Economics at SOAS",
+   "awards": [
+    "11% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "soas-economics"
+   ],
+   "x": 0.285,
+   "y": 43300,
+   "mix": [
+    [
+     "fin_an",
+     0.2
+    ],
+    [
+     "accountant",
+     0.12
+    ],
+    [
+     "consultant",
+     0.12
+    ],
+    [
+     "economist",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "bizdev",
+     0.06
+    ],
+    [
+     "admin",
+     0.06
+    ],
+    [
+     "risk",
+     0.05
+    ],
+    [
+     "marketing",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1067,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-sociology-social-policy-and-anthropology",
+   "title": "Sociology, social policy and anthropology at SOAS",
+   "awards": [
+    "9% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "soas-sociology-social-policy-and-anthropology"
+   ],
+   "x": 0.243,
+   "y": 30700,
+   "mix": [
+    [
+     "admin",
+     0.14
+    ],
+    [
+     "social_worker",
+     0.1
+    ],
+    [
+     "youth_worker",
+     0.08
+    ],
+    [
+     "care_worker",
+     0.08
+    ],
+    [
+     "teacher",
+     0.08
+    ],
+    [
+     "policy",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "police",
+     0.06
+    ],
+    [
+     "ta",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.087,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-business-and-management",
+   "title": "Business and management at SOAS",
+   "awards": [
+    "5% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "soas-business-and-management"
+   ],
+   "x": 0.257,
+   "y": 30232,
+   "mix": [
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "accountant",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.08
+    ],
+    [
+     "bizdev",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "consultant",
+     0.07
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "supply",
+     0.06
+    ],
+    [
+     "marketing_mgr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH17-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [
+    "CAH17-01"
+   ],
+   "share": 0.0474,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-philosophy-and-religious-studies",
+   "title": "Philosophy and religious studies at SOAS",
+   "awards": [
+    "5% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "soas-philosophy-and-religious-studies"
+   ],
+   "x": 0.2675,
+   "y": 27700,
+   "mix": [
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "policy",
+     0.08
+    ],
+    [
+     "marketing",
+     0.07
+    ],
+    [
+     "lawyer",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "fin_an",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "hr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0474,
+   "inst": "SOAS"
+  },
+  {
+   "id": "soas-english-studies",
+   "title": "English studies at SOAS",
+   "awards": [
+    "3% of graduates"
+   ],
+   "dept": "SOAS University of London",
+   "depts": [
+    "SOAS University of London"
+   ],
+   "faculty": "SOAS University of London",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "soas-english-studies"
+   ],
+   "x": 0.2812,
+   "y": 27200,
+   "mix": [
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "ta",
+     0.06
+    ],
+    [
+     "editor",
+     0.06
+    ],
+    [
+     "pr",
+     0.06
+    ],
+    [
+     "customer_service",
+     0.06
+    ],
+    [
+     "journalist",
+     0.04
+    ],
+    [
+     "writer",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH19-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0316,
+   "inst": "SOAS"
+  }
+ ]
+}

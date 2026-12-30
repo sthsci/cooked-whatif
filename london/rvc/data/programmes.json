@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "slug": "london-rvc",
+  "uni": "Royal Veterinary College",
+  "short": "RVC",
+  "groups": [
+   "Royal Veterinary College"
+  ],
+  "groupLabel": "Royal Veterinary College",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "rvc",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of RVC's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 2,
+   "PGT": 0,
+   "MRES": 0,
+   "PGR": 1
+  },
+  "subjects": {
+   "CAH03-01": "Biosciences",
+   "CAH05-01": "Veterinary sciences",
+   "CAH06-01": "Agriculture, food and related studies"
+  }
+ },
+ "programmes": [
+  {
+   "id": "rvc-veterinary-sciences",
+   "title": "Veterinary sciences at RVC",
+   "awards": [
+    "70% of graduates"
+   ],
+   "dept": "Royal Veterinary College",
+   "depts": [
+    "Royal Veterinary College"
+   ],
+   "faculty": "Royal Veterinary College",
+   "url": "",
+   "level": "PGR",
+   "ids": [
+    "rvc-veterinary-sciences"
+   ],
+   "x": 0.1467,
+   "y": 44900,
+   "mix": [
+    [
+     "vet",
+     0.8
+    ],
+    [
+     "vet_nurse",
+     0.08
+    ],
+    [
+     "lab_tech",
+     0.05
+    ],
+    [
+     "med_sci",
+     0.04
+    ],
+    [
+     "farm",
+     0.03
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH05-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.6957,
+   "inst": "RVC"
+  },
+  {
+   "id": "rvc-agriculture-food-and-related-studies",
+   "title": "Agriculture, food and related studies at RVC",
+   "awards": [
+    "20% of graduates"
+   ],
+   "dept": "Royal Veterinary College",
+   "depts": [
+    "Royal Veterinary College"
+   ],
+   "faculty": "Royal Veterinary College",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "rvc-agriculture-food-and-related-studies"
+   ],
+   "x": 0.1918,
+   "y": 32500,
+   "mix": [
+    [
+     "farm",
+     0.2
+    ],
+    [
+     "food_sci",
+     0.15
+    ],
+    [
+     "plant_sci",
+     0.1
+    ],
+    [
+     "env_sci",
+     0.1
+    ],
+    [
+     "supply",
+     0.08
+    ],
+    [
+     "admin",
+     0.08
+    ],
+    [
+     "bizdev",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "ecologist",
+     0.05
+    ],
+    [
+     "vet_nurse",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH06-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.2011,
+   "inst": "RVC"
+  },
+  {
+   "id": "rvc-biosciences",
+   "title": "Biosciences at RVC",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "Royal Veterinary College",
+   "depts": [
+    "Royal Veterinary College"
+   ],
+   "faculty": "Royal Veterinary College",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "rvc-biosciences"
+   ],
+   "x": 0.2285,
+   "y": 32530,
+   "mix": [
+    [
+     "lab_tech",
+     0.14
+    ],
+    [
+     "biologist",
+     0.12
+    ],
+    [
+     "med_sci",
+     0.1
+    ],
+    [
+     "teacher",
+     0.1
+    ],
+    [
+     "admin",
+     0.1
+    ],
+    [
+     "data_an",
+     0.07
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "ecologist",
+     0.05
+    ],
+    [
+     "env_sci",
+     0.05
+    ],
+    [
+     "clin_res",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH03-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [
+    "CAH03-01"
+   ],
+   "share": 0.1033,
+   "inst": "RVC"
+  }
+ ]
+}

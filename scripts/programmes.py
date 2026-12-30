@@ -407,6 +407,9 @@ UOL = ["University College London", "King's College London", "London School of E
        "City St George's, University of London", "St George's, University of London", "Royal Holloway, University of London",
        "Goldsmiths, University of London", "Birkbeck, University of London", "SOAS University of London", "Royal Veterinary College",
        "Royal Central School of Speech and Drama"]
+# the key each member's own page sits under (london/<key>/), in the order of UOL; the same keys as assets/nav.js
+MEMBER_KEYS = ["ucl", "kcl", "lse", "qmul", "city-st-georges", "st-georges", "royal-holloway",
+               "goldsmiths", "birkbeck", "soas", "rvc", "central"]
 FAMILY_SLOT = {}  # subject family -> one of the four colour slots the page draws
 for s in SUBJ.index:
     if s in sj.HEALTH:
@@ -417,6 +420,36 @@ for s in SUBJ.index:
         FAMILY_SLOT[s] = "MRES"
     else:
         FAMILY_SLOT[s] = "PGT"
+
+
+def member_rows(name, min_share=0.02):
+    """One member institution's subject groups, as programmes."""
+    uk = UNIS.index[UNIS.name == name]
+    assert len(uk) == 1, name
+    uk = uk[0]
+    short = UNIS.loc[uk, "short"]
+    progs = []
+    for r in USUBJ[(USUBJ.ukprn == uk) & (USUBJ.share >= min_share)].itertuples():
+        p = programme(slug(f"{short} {r.subject}"), f"{r.subject} at {short}", f"{round(r.share * 100)}% of graduates", "UG", name, name,
+                      "", {r.cah2: 1.0}, "LEO subject group", uk)
+        p["level"] = FAMILY_SLOT[r.cah2]
+        p["share"] = round(float(r.share), 4)
+        p["inst"] = short
+        progs.append(p)
+    return uk, short, progs
+
+
+LEVELS = {"UG": "Science & engineering", "PGT": "Social sciences, law & business", "MRES": "Arts & humanities", "PGR": "Medicine & health"}
+LEVELS_SHORT = {"UG": "Science", "PGT": "Social", "MRES": "Arts", "PGR": "Health"}
+
+
+def build_member(key, name, min_share=0.02):
+    """A page of its own for one member of the University of London: it is a university in its own right."""
+    uk, short, progs = member_rows(name, min_share)
+    meta = dict(slug=f"london-{key}", uni=name, short=short, groups=[name], groupLabel=name, site="",
+                levels=LEVELS, levelShort=LEVELS_SHORT, member=key,
+                source=f"DfE LEO graduate outcomes 2022-23: every subject group with at least {round(min_share * 100)}% of {short}'s graduates")
+    write(f"london/{key}", meta, progs)
 
 
 def build_london(min_share=0.02):
@@ -450,3 +483,5 @@ if __name__ == "__main__":
         build_oxford()
     if which in ("london", "all"):
         build_london()
+        for key, name in zip(MEMBER_KEYS, UOL):
+            build_member(key, name)

@@ -7,6 +7,8 @@ so all programme pages share one design and one set of fixes. Only the words and
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+MEMBER_KEYS = ["ucl", "kcl", "lse", "qmul", "city-st-georges", "st-georges", "royal-holloway",
+               "goldsmiths", "birkbeck", "soas", "rvc", "central"]   # as in scripts/programmes.py and assets/nav.js
 CREDIT = ("Original idea and chart: <b>“How cooked is your job?” by @Ananth7e</b>. This page is a recreation of that chart for {what}, "
           "built with Claude (Opus 5.5) as a test. It is not affiliated with or endorsed by @Ananth7e or {who}.")
 AI_P = ("<p><b>AI exposure (→).</b> The share-weighted average of each job's <i>AI applicability score</i> from Microsoft Research's "
@@ -188,12 +190,62 @@ def make(slug, c):
     cut("    return `${visible().length} Imperial programmes", "`;\n", f"    return {c['subtitle']};\n")
     rep('name: "imperial-ai-exposure-map"', f'name: "{c["file"]}"')
     assert "imperial.ac.uk" not in s.split("<footer>")[0].split("<section id=\"method\">")[0], slug
+    if slug.count("/"):                      # london/<member>/: everything it loads is one level further up
+        s = s.replace('"../assets/', '"../../assets/').replace('"../universities/', '"../../universities/')
+        s = s.replace('data-base="../"', 'data-base="../../"').replace('href="../"', 'href="../../"')
+        s = s.replace('"../methods/', '"../../methods/').replace('"../world/', '"../../world/').replace('"../university/', '"../../university/')
     out = ROOT / slug / "index.html"
     out.write_text(s, encoding="utf-8")
     print("wrote", out.relative_to(ROOT))
+
+
+FEDERATION = ("<b>A university in its own right.</b> {name} is a member of the University of London, a federation of self-governing "
+              "institutions, not a campus or a department of it. It sets its own admissions, teaches its own courses and, like the other "
+              "members, awards degrees in its own name. This page is its own; the <a href=\"../\">federation page</a> puts all twelve "
+              "members on one chart.")
+
+
+def member_pages():
+    """One page for each member of the University of London, from the words of the federation's page."""
+    import json
+    base = PAGES["london"]
+    for key in MEMBER_KEYS:
+        folder = f"london/{key}"
+        blob = json.loads((ROOT / folder / "data/programmes.json").read_text(encoding="utf-8"))
+        meta, progs = blob["meta"], blob["programmes"]
+        name, short, n = meta["uni"], meta["short"], len(progs)
+        c = dict(base)
+        c["current"] = "london"
+        c["name"] = name
+        c["who"] = name
+        c["what"] = name
+        c["title"] = f"AI Exposure of {short} Degrees"
+        c["h1"] = f"How exposed to AI is <br>your {short} degree?"
+        c["lede"] = (f"Every subject {short} teaches to enough graduates for the government to publish a figure, placed by how much of its "
+                     f"graduates' typical work AI can already do (\u2192) and what those graduates earn five years on (\u2191). "
+                     f"{short} is one of the twelve members of the University of London, each a university in its own right.")
+        c["search"] = f"Search subjects at {short}"
+        c["desc"] = (f"Scatter plot of the subjects taught at {name}. Horizontal axis: AI exposure of typical graduate jobs. "
+                     f"Vertical axis: five-year pay of its graduates in that subject. The same data is in the table below the chart.")
+        c["th"] = ("Subject", "Field", "Institution")
+        c["counts"] = ('`${P.length} subject' + ('' if n == 1 else 's') + ' at ' + short.replace('"', '') +
+                       ', from the Department for Education\u2019s record of what its graduates studied and earn`')
+        c["method"] = base["method"].replace(
+            "<p><b>Subjects, not single courses.</b>",
+            "<p>" + FEDERATION.format(name=name) + "</p>\n        <p><b>Subjects, not single courses.</b>")
+        c["term"] = f"Comments: {short} subjects and AI"
+        c["source"] = (f"Data: Microsoft Research, Working with AI (v1.1); DfE LEO 2022-23. After \u201cHow cooked is your job?\u201d by "
+                       f"@Ananth7e. sthsci.github.io/cooked-whatif/london/{key}")
+        c["subtitle"] = ('`${visible().length} subject${visible().length === 1 ? "" : "s"} at ' + short.replace('"', '') +
+                         ' (${lv.join(", ")}): AI exposure of their typical graduate jobs (\u2192) against what their graduates earn (\u2191)`')
+        c["file"] = f"{key}-ai-exposure-map"
+        c["group_aria"] = "Institution"
+        c["howto"] = (f"Each mark is one subject at {short}. Hover or tap one to see the jobs its graduates typically go into;")
+        make(folder, c)
 
 
 if __name__ == "__main__":
     for slug, c in PAGES.items():
         if (ROOT / slug / "data.js").exists():
             make(slug, c)
+    member_pages()

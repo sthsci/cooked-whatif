@@ -98,6 +98,18 @@
     ["oxford", "oxford/", "Oxford"],
     ["cambridge", "cambridge/", "Cambridge"],
     ["london", "london/", "University of London"],
+    ["london-ucl", "london/ucl/", "UCL"],
+    ["london-kcl", "london/kcl/", "King's College London"],
+    ["london-lse", "london/lse/", "LSE"],
+    ["london-qmul", "london/qmul/", "Queen Mary"],
+    ["london-city-st-georges", "london/city-st-georges/", "City St George's"],
+    ["london-st-georges", "london/st-georges/", "St George's"],
+    ["london-royal-holloway", "london/royal-holloway/", "Royal Holloway"],
+    ["london-goldsmiths", "london/goldsmiths/", "Goldsmiths"],
+    ["london-birkbeck", "london/birkbeck/", "Birkbeck"],
+    ["london-soas", "london/soas/", "SOAS"],
+    ["london-rvc", "london/rvc/", "Royal Veterinary College"],
+    ["london-central", "london/central/", "Royal Central School of Speech and Drama"],
     ["methods", "methods/", "How it works", "Measures, models, ratings and their limits"],
     ["visitors", "visitors/", "Visitors", "How many people open these pages"],
   ];
@@ -273,7 +285,7 @@
       const here = it.key === cur, on = m => here && member === m ? ' aria-current="page"' : "";
       return `<button type="button" class="subtoggle${here ? " current" : ""}" aria-expanded="${here}" aria-controls="navsub-${it.key}">${esc(it.label)}<span class="hint">${it.hint}</span></button>` +
         `<div class="subitems" id="navsub-${it.key}"${here ? "" : " hidden"}><a href="${at(BY[it.key].href)}"${on("")}>${it.all}</a>` +
-        it.members.map(([m, name]) => `<a href="${at(BY[it.key].href)}#m=${m}"${on(m)}>${esc(name)}</a>`).join("") + `</div>`;
+        it.members.map(([m, name]) => `<a href="${at(`london/${m}/`)}"${on(`london-${m}`)}>${esc(name)}</a>`).join("") + `</div>`;
     };
     const entry = it => typeof it === "string" ? (BY[it] ? (have.includes(it) ? link(it) : "") : `<div class="sub">${esc(it)}</div>`)
       : Array.isArray(it) ? `<a href="${at(it[0])}"><span>${esc(it[1])}${it[2] ? `<small>${esc(it[2])}</small>` : ""}</span></a>` : have.includes(it.key) ? expander(it) : "";

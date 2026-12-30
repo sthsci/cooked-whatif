@@ -1,0 +1,687 @@
+{
+ "meta": {
+  "slug": "london-lse",
+  "uni": "London School of Economics",
+  "short": "LSE",
+  "groups": [
+   "London School of Economics"
+  ],
+  "groupLabel": "London School of Economics",
+  "site": "",
+  "levels": {
+   "UG": "Science & engineering",
+   "PGT": "Social sciences, law & business",
+   "MRES": "Arts & humanities",
+   "PGR": "Medicine & health"
+  },
+  "levelShort": {
+   "UG": "Science",
+   "PGT": "Social",
+   "MRES": "Arts",
+   "PGR": "Health"
+  },
+  "member": "lse",
+  "source": "DfE LEO graduate outcomes 2022-23: every subject group with at least 2% of LSE's graduates",
+  "built": "2026-12-06",
+  "ukMedianPay": 40911,
+  "medianAI": 0.1434,
+  "counts": {
+   "UG": 2,
+   "PGT": 5,
+   "MRES": 2,
+   "PGR": 0
+  },
+  "subjects": {
+   "CAH09-01": "Mathematical sciences",
+   "CAH15-01": "Sociology, social policy and anthropology",
+   "CAH15-02": "Economics",
+   "CAH15-03": "Politics",
+   "CAH16-01": "Law",
+   "CAH17-01": "Business and management",
+   "CAH20-01": "History and archaeology",
+   "CAH20-02": "Philosophy and religious studies",
+   "CAH26-01": "Geography, earth and environmental studies"
+  }
+ },
+ "programmes": [
+  {
+   "id": "lse-economics",
+   "title": "Economics at LSE",
+   "awards": [
+    "27% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "lse-economics"
+   ],
+   "x": 0.285,
+   "y": 68300,
+   "mix": [
+    [
+     "fin_an",
+     0.2
+    ],
+    [
+     "accountant",
+     0.12
+    ],
+    [
+     "consultant",
+     0.12
+    ],
+    [
+     "economist",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "bizdev",
+     0.06
+    ],
+    [
+     "admin",
+     0.06
+    ],
+    [
+     "risk",
+     0.05
+    ],
+    [
+     "marketing",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.2749,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-politics",
+   "title": "Politics at LSE",
+   "awards": [
+    "12% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "lse-politics"
+   ],
+   "x": 0.2944,
+   "y": 51800,
+   "mix": [
+    [
+     "policy",
+     0.18
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "pr",
+     0.08
+    ],
+    [
+     "consultant",
+     0.08
+    ],
+    [
+     "marketing",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.06
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "lawyer",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "teacher",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-03",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1242,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-history-and-archaeology",
+   "title": "History and archaeology at LSE",
+   "awards": [
+    "12% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "lse-history-and-archaeology"
+   ],
+   "x": 0.2637,
+   "y": 48900,
+   "mix": [
+    [
+     "admin",
+     0.1546
+    ],
+    [
+     "teacher",
+     0.1443
+    ],
+    [
+     "archivist",
+     0.1031
+    ],
+    [
+     "retail",
+     0.1031
+    ],
+    [
+     "policy",
+     0.0825
+    ],
+    [
+     "marketing",
+     0.0722
+    ],
+    [
+     "lawyer",
+     0.0515
+    ],
+    [
+     "consultant",
+     0.0515
+    ],
+    [
+     "police",
+     0.0515
+    ],
+    [
+     "editor",
+     0.0412
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1242,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-law",
+   "title": "Law at LSE",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "lse-law"
+   ],
+   "x": 0.198,
+   "y": 79200,
+   "mix": [
+    [
+     "lawyer",
+     0.35
+    ],
+    [
+     "paralegal",
+     0.15
+    ],
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "regulatory",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ],
+    [
+     "hr",
+     0.05
+    ],
+    [
+     "retail",
+     0.05
+    ],
+    [
+     "fin_an",
+     0.04
+    ],
+    [
+     "police",
+     0.04
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH16-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.1042,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-mathematical-sciences",
+   "title": "Mathematical sciences at LSE",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "lse-mathematical-sciences"
+   ],
+   "x": 0.265,
+   "y": 62400,
+   "mix": [
+    [
+     "fin_an",
+     0.12
+    ],
+    [
+     "data_sci",
+     0.12
+    ],
+    [
+     "teacher",
+     0.12
+    ],
+    [
+     "actuary",
+     0.1
+    ],
+    [
+     "swe",
+     0.1
+    ],
+    [
+     "accountant",
+     0.1
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "admin",
+     0.07
+    ],
+    [
+     "statistician",
+     0.06
+    ],
+    [
+     "consultant",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH09-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.102,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-sociology-social-policy-and-anthropology",
+   "title": "Sociology, social policy and anthropology at LSE",
+   "awards": [
+    "10% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "lse-sociology-social-policy-and-anthropology"
+   ],
+   "x": 0.243,
+   "y": 41600,
+   "mix": [
+    [
+     "admin",
+     0.14
+    ],
+    [
+     "social_worker",
+     0.1
+    ],
+    [
+     "youth_worker",
+     0.08
+    ],
+    [
+     "care_worker",
+     0.08
+    ],
+    [
+     "teacher",
+     0.08
+    ],
+    [
+     "policy",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "police",
+     0.06
+    ],
+    [
+     "ta",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH15-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0953,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-business-and-management",
+   "title": "Business and management at LSE",
+   "awards": [
+    "9% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "PGT",
+   "ids": [
+    "lse-business-and-management"
+   ],
+   "x": 0.257,
+   "y": 56900,
+   "mix": [
+    [
+     "admin",
+     0.12
+    ],
+    [
+     "marketing",
+     0.1
+    ],
+    [
+     "accountant",
+     0.08
+    ],
+    [
+     "fin_an",
+     0.08
+    ],
+    [
+     "bizdev",
+     0.08
+    ],
+    [
+     "retail",
+     0.08
+    ],
+    [
+     "consultant",
+     0.07
+    ],
+    [
+     "hr",
+     0.07
+    ],
+    [
+     "supply",
+     0.06
+    ],
+    [
+     "marketing_mgr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH17-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0931,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-geography-earth-and-environmental-studies",
+   "title": "Geography, earth and environmental studies at LSE",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "UG",
+   "ids": [
+    "lse-geography-earth-and-environmental-studies"
+   ],
+   "x": 0.2518,
+   "y": 51100,
+   "mix": [
+    [
+     "env_sci",
+     0.15
+    ],
+    [
+     "teacher",
+     0.1
+    ],
+    [
+     "admin",
+     0.1
+    ],
+    [
+     "geosci",
+     0.08
+    ],
+    [
+     "planner",
+     0.08
+    ],
+    [
+     "data_an",
+     0.08
+    ],
+    [
+     "retail",
+     0.07
+    ],
+    [
+     "policy",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "fin_an",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH26-01",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0443,
+   "inst": "LSE"
+  },
+  {
+   "id": "lse-philosophy-and-religious-studies",
+   "title": "Philosophy and religious studies at LSE",
+   "awards": [
+    "4% of graduates"
+   ],
+   "dept": "London School of Economics",
+   "depts": [
+    "London School of Economics"
+   ],
+   "faculty": "London School of Economics",
+   "url": "",
+   "level": "MRES",
+   "ids": [
+    "lse-philosophy-and-religious-studies"
+   ],
+   "x": 0.2675,
+   "y": 58000,
+   "mix": [
+    [
+     "teacher",
+     0.15
+    ],
+    [
+     "admin",
+     0.15
+    ],
+    [
+     "retail",
+     0.1
+    ],
+    [
+     "policy",
+     0.08
+    ],
+    [
+     "marketing",
+     0.07
+    ],
+    [
+     "lawyer",
+     0.06
+    ],
+    [
+     "consultant",
+     0.06
+    ],
+    [
+     "fin_an",
+     0.05
+    ],
+    [
+     "charity",
+     0.05
+    ],
+    [
+     "hr",
+     0.05
+    ]
+   ],
+   "subjects": [
+    [
+     "CAH20-02",
+     1.0
+    ]
+   ],
+   "how": "LEO subject group",
+   "est": [],
+   "share": 0.0377,
+   "inst": "LSE"
+  }
+ ]
+}
