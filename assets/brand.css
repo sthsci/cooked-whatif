@@ -349,3 +349,15 @@ dialog.dlg::backdrop { background: rgba(10, 17, 30, .45); }
 @keyframes dodoin { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @media (max-width: 560px) { .saydodo { right: 12px; bottom: 12px; } .saydodo .bird { width: 48px; height: 48px; } .saydodo .bird svg { width: 29px; height: 29px; } }
 @media print { .saydodo { display: none; } }
+
+/* asking whether to count this visit: nothing is counted or stored until the reader answers */
+.countbar { position: fixed; left: 18px; bottom: 18px; z-index: 45; width: min(360px, calc(100vw - 36px)); background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(20, 33, 58, .2); padding: 14px 16px 12px; font-size: 13.5px; line-height: 1.5; }
+.countbar p { margin: 0 0 10px; color: var(--ink-2); } .countbar b { color: var(--ink); }
+.countbar a { color: var(--link); }
+.countbar .go { display: flex; gap: 8px; }
+.countbar button { font: inherit; font-weight: 600; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+.countbar .yes { background: var(--link); border-color: var(--link); color: #fff; }
+.countbar button:hover { border-color: var(--link); }
+@media (prefers-reduced-motion: no-preference) { .countbar { animation: dodoin .3s ease-out both; } }
+@media (max-width: 560px) { .countbar { left: 12px; right: 12px; bottom: 12px; width: auto; } }
+@media print { .countbar { display: none; } }

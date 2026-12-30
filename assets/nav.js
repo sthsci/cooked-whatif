@@ -205,7 +205,7 @@
     cambridge: ["measured modelled", "394 courses", "cambridge", "ai onet ashe"],
     london: ["measured modelled", "12 member institutions", "london", "ai onet ashe leo"],
     methods: ["", "", "", "*"],   // *: every source in sources.js
-    visitors: ["measured", "Counted without cookies", "", ""],
+    visitors: ["measured", "Counted only if you say yes", "", ""],
   };
   // The four kinds of evidence. Every figure on the site is one of these.
   const I = (d, more = "") => `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${more}>${d}</svg>`;
@@ -293,6 +293,8 @@
   }
 
   const wide = matchMedia("(min-width: 1121px)");
+  document.addEventListener("click", e => { const b = e.target.closest("[data-count-switch]"); if (b) setCount(b.getAttribute("aria-pressed") !== "true"); });
+
   function wire(box) {
     const btn = box.querySelector(":scope > button");
     const links = () => [...box.querySelectorAll(".menu a, .menu .subtoggle")].filter(e => e.getClientRects().length);
@@ -517,7 +519,7 @@
       `<div><h3>Rankings</h3><ul>${["atlas", "map", "money", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${[...REGION_PAGES, ...CLOSER].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Students</h3><ul>${["students", ...STUDENTS].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Research fields</h3><ul>${FIELDS.flatMap(g => g.slice(1)).map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
-      `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
+      `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li>${countSwitch("")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +
       `<div class="base"><span>Edition ${EDITION}, updated ${day(UPDATED)}</span>${DOI ? `<a href="https://doi.org/${DOI}">DOI ${DOI}</a>` : ""}<span>Code under the MIT licence; data under each source’s own</span><span>Not affiliated with any university</span></div>`;
     document.body.appendChild(f);
   }
@@ -543,9 +545,37 @@
     document.head.appendChild(s);
   }
 
+  // Nothing is counted, and nothing is put on anybody's computer, until the reader says yes. The answer itself is
+  // kept (it has to be, to be honoured), and it can be changed at any time from the footer or the visitors page.
+  const SAY = "count-ok";
+  function saidCount() { try { return localStorage.getItem(SAY); } catch (e) { return "no"; } }   // no storage: nothing to count with
+  function setCount(yes) {
+    try { localStorage.setItem(SAY, yes ? "yes" : "no"); } catch (e) { /* then it is only for this page */ }
+    document.querySelectorAll("[data-count-switch]").forEach(b => { b.setAttribute("aria-pressed", String(!!yes)); b.textContent = countLabel(yes); });
+    const bar = document.getElementById("countbar"); if (bar) bar.remove();
+    if (yes) visits();
+  }
+  const countLabel = yes => yes ? "Counted: yes" : "Counted: no";
+  function countSwitch(cls) {
+    const yes = saidCount() === "yes";
+    return `<button type="button" class="${cls}" data-count-switch aria-pressed="${yes}" title="Whether this browser is counted in the site's visitor numbers">${countLabel(yes)}</button>`;
+  }
+  function askCount() {
+    if (saidCount() || !document.body) return;
+    const bar = document.createElement("div");
+    bar.id = "countbar"; bar.className = "countbar"; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Whether to count this visit");
+    bar.innerHTML = `<p><b>Count this visit?</b> The <a href="${at("visitors/")}">visitors page</a> shows how many people open these pages, and which. ` +
+      `Saying yes adds one to a few totals: the day, the page, and the country your browser's clock is set to. No cookies, no name, ` +
+      `nothing that would recognise you later, and nothing at all is kept until you answer.</p>` +
+      `<div class="go"><button type="button" class="yes">Yes, count it</button><button type="button" class="no">No</button></div>`;
+    document.body.appendChild(bar);
+    bar.querySelector(".yes").addEventListener("click", () => setCount(true));
+    bar.querySelector(".no").addEventListener("click", () => setCount(false));
+  }
+
   function visits() {
     const n = nav();
-    if (!n || !BY[n.dataset.current]) return;
+    if (!n || !BY[n.dataset.current] || saidCount() !== "yes") return;
     const key = n.dataset.current, today = new Date().toISOString().slice(0, 10), first = k => { if (sessionStorage.getItem(k) === today) return false; sessionStorage.setItem(k, today); return true; };
     let hits = [];
     try { if (first(`seen-${key}`)) hits = [KEYS.page(key), KEYS.views, ...(first("seen") ? [KEYS.day(today), KEYS.visits] : [])]; } catch (e) { return; }  // no storage: not counted rather than counted twice
@@ -560,7 +590,7 @@
     }
   }
 
-  window.SiteNav = { render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, ARCHIVE, KINDS, ICON, REGIONS, INFO, regionOf, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
+  window.SiteNav = { countSwitch, saidCount, setCount, render: bar, NAME, SITE, PAGES, LONDON, GOATCOUNTER, UPDATED, EDITION, DOI, ARCHIVE, KINDS, ICON, REGIONS, INFO, regionOf, MARK, fitLabels: () => fitLabels(), ABACUS, SPACE, SINCE, KEYS, ONLINE,
     find, cite, citation, badge, logo, initials, withList, lookup, sourceList, withSources, wireCopy, kindTag, at, esc, list: () => list };
   // ---- heatmaps on the regional pages: the names of the measures can be longer than the room left for them, so the
   // drawing's box is widened until every name is inside it, on screen and in an exported figure
@@ -608,7 +638,7 @@
     setTimeout(show, 50e3);  // or simply after a while, for a page nobody scrolls
   }
 
-  const start = () => { bar(); updated(); tags(); talk(); foot(); visits(); roomy(); saydodo(); document.dispatchEvent(new Event("sitenav")); };
+  const start = () => { bar(); updated(); tags(); talk(); foot(); visits(); askCount(); roomy(); saydodo(); document.dispatchEvent(new Event("sitenav")); };
   if (document.readyState !== "loading") start();
   else {
     // the header, the update band and the tags go in as soon as the page's own header has arrived, not after its big data files

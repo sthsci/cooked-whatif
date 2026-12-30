@@ -64,7 +64,11 @@ COUNTRY = {
     "AO": ("Angola", "pt"), "BI": ("Burundi", "fr"), "CV": ("Cape Verde", "pt"), "CF": ("Central African Republic", "fr"), "TD": ("Chad", "fr ar"), "CG": ("Republic of the Congo", "fr"),
     "DJ": ("Djibouti", "fr ar"), "GQ": ("Equatorial Guinea", "es"), "SZ": ("Eswatini", ""), "GA": ("Gabon", "fr"), "GM": ("Gambia", ""), "GN": ("Guinea", "fr"), "LS": ("Lesotho", ""),
     "LR": ("Liberia", ""), "MG": ("Madagascar", "fr mg"), "ML": ("Mali", "fr"), "MR": ("Mauritania", "ar fr"), "MU": ("Mauritius", ""), "NE": ("Niger", "fr"), "SC": ("Seychelles", ""),
-    "SL": ("Sierra Leone", ""), "SS": ("South Sudan", ""), "TG": ("Togo", "fr")}
+    "SL": ("Sierra Leone", ""), "SS": ("South Sudan", ""), "TG": ("Togo", "fr"),
+    # South America
+    "BR": ("Brazil", "pt"), "AR": ("Argentina", "es"), "CL": ("Chile", "es"), "CO": ("Colombia", "es"), "PE": ("Peru", "es"),
+    "UY": ("Uruguay", "es"), "VE": ("Venezuela", "es", "Venezuela, Bolivarian Republic of"), "EC": ("Ecuador", "es"),
+    "PY": ("Paraguay", "es gn"), "BO": ("Bolivia", "es", "Bolivia, Plurinational State of"), "GY": ("Guyana", ""), "SR": ("Suriname", "nl")}
 
 Q = """
 SELECT ?item ?sitelinks ?ror ?inception ?coord ?enwiki (SAMPLE(?en) AS ?enLabel)

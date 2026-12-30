@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Visitors: how many people open these pages</title>
 <meta name="description" content="Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.">
-<script src="../assets/nav.js?v=a6d3a9f1"></script>
+<script src="../assets/nav.js?v=4600027a"></script>
 <script src="../assets/where.js?v=c2f2edda" defer></script>
 <script src="coast.js?v=ca5b9053" defer></script>
 <link rel="stylesheet" href="../students/students.css?v=b649e83a">
@@ -27,6 +27,10 @@ table.v td.n { text-align: right; font-variant-numeric: tabular-nums; width: 1%;
 table.v td.b { width: 45%; } table.v td.b i { display: block; height: 10px; border-radius: 0 4px 4px 0; background: var(--link); min-width: 2px; }
 table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 560px) { table.v td.b { width: 30%; } }
+.say { margin: 18px 0 0; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); font-size: 14px; line-height: 1.5; color: var(--ink-2); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.say b { color: var(--ink); }
+.say button { font: inherit; font-weight: 600; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); color: var(--ink); cursor: pointer; }
+.say button[aria-pressed="true"] { background: var(--link); border-color: var(--link); color: #fff; }
 .map { position: relative; overflow: hidden; } .map svg { display: block; width: 100%; height: auto; }
 .map .dot { fill: var(--link); fill-opacity: .72; stroke: var(--card); stroke-width: 1.6; }
 .map g:is(:hover, :focus-visible) .dot { fill-opacity: .95; stroke: var(--ink); }
@@ -62,10 +66,10 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2026/12/29">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=a6d3a9f1"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=a6d3a9f1">
-<script src="../assets/motion.js?v=a6d3a9f1" defer></script>
-<script src="../assets/savechart.js?v=a6d3a9f1" defer></script>
+<script src="../assets/paint.js?v=4600027a"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=4600027a">
+<script src="../assets/motion.js?v=4600027a" defer></script>
+<script src="../assets/savechart.js?v=4600027a" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Visitors: how many people open these pages","description":"Visits to High-Dimensional Universities per day and views of each page, counted without cookies, names or accounts.","url":"https://sthsci.github.io/cooked-whatif/visitors/","version":"2026.12","dateModified":"2026-12-29","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":[],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,793 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"}}</script>
 <!-- /brand -->
 </head>
@@ -78,6 +82,7 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
     <p class="lede">Visits to the site per day, and which pages they open.</p>
   </header>
   <main>
+    <p class="say" id="say"></p>
     <div class="nums"><div><b id="nToday">…</b><span>visits today</span></div><div><b id="nWeek">…</b><span>visits in the last 7 days</span></div><div><b id="nAll">…</b><span id="lAll">visits in all</span></div><div><b id="nViews">…</b><span>pages opened in all</span></div></div>
     <section>
       <h2>Visits per day</h2>
@@ -102,6 +107,7 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
     </section>
     <section class="how">
       <h2>How visits are counted</h2>
+      <p><b>Only if you said yes.</b> Nothing is counted, and nothing is put on your computer, until you answer the question this site asks when you arrive. Say no and no total ever moves for you; say yes and you can change your mind here or in the footer of any page, at which point the counting stops again. The only thing kept either way is the answer itself, in this browser, because there is no other way to honour it. Everybody who said no is missing from every number on this page.</p>
       <p>The first page you open in a browser tab on a day adds one to that day's visits, and each page you open adds one to its own total. Opening the same page again in that tab does not count. Days follow Greenwich time.</p>
       <p>Only totals are kept, at <a href="https://v2.jasoncameron.dev/abacus/">Abacus</a>, a free public counter. No cookies are set, and neither your name nor anything that would recognise you later is stored. Like any website, the counter sees your IP address when your browser calls it.</p>
       <p><b>And how the countries are.</b> Your browser knows which time zone your computer is set to, and that is the only thing the map uses. The browser turns the zone into a country with a <a href="https://www.iana.org/time-zones">public table</a> before anything is sent, so no address is looked up, nothing about you goes to any other service, and what the counter keeps is one running total per country, the same kind of number as the ones above. Nobody is placed on the map: a dot is a tally of visits, not a person or a place.</p>
@@ -265,6 +271,12 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
 
   function start() {
     N = window.SiteNav;
+    const said = () => N.saidCount();
+    const draw = () => { $("say").innerHTML = (said() === "yes" ? "<b>You are counted here.</b> Your visits and the pages you open add one to the totals below, with no cookie and nothing that would recognise you later."
+      : said() === "no" ? "<b>You are not counted.</b> Nothing on this page includes you, and nothing is kept on your computer except that answer."
+      : "<b>You have not answered yet.</b> Until you do, nothing about your visit is counted or kept.") + " " + N.countSwitch(""); };
+    draw();
+    document.addEventListener("click", e => { if (e.target.closest("[data-count-switch]")) setTimeout(draw, 20); });
     for (let k = 29; k >= 0; k--) { const d = iso(new Date(T.getTime() - k * 864e5)); if (d >= N.SINCE || !k) dates.push(d); }  // today is always there, even if this computer's clock is behind
     const since = new Date(N.SINCE + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
     $("lAll").textContent = `visits since ${since}`;
