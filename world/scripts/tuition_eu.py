@@ -13,7 +13,7 @@ RAW_DIR    folder with the downloaded open data:
 
 Pages read for figures hard-coded below: Eurydice Eurypedia "Higher education funding" pages for France (licence,
 engineering and Ecole Centrale fees 2024/25), the Netherlands (statutory fee 2026/27), Hungary and Latvia (state-funded
-places), and La Moncloa's press release on the ministry's 2024-25 public-price statistic (Spain, seven regions).
+places), and La Moncloa's press release on the ministry's 2024-25 public-price statistic (Spain, eight regions).
 
 Rules, in order of preference:
 1. Institution-level open data: Italy (MUR/USTAT average fee paid per fee-paying student, all universities, state and

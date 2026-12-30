@@ -1,5 +1,5 @@
 """
-The small halftone maps of the seven regions on the home page and on the link-preview cards: where each region's
+The small halftone maps of the eight regions on the home page and on the link-preview cards: where each region's
 universities are (assets/halftone.js draws them). A few campuses lie outside the box of their region's picture, such as
 those in Vladivostok, Hawaii or Alaska; every one of them is on world/map.html.
 
@@ -16,7 +16,7 @@ from regions import REGIONS  # noqa: E402
 
 # west, south, east, north of each picture, in degrees
 BOX = {"eu": [-23, 35, 60, 67], "na": [-126, 14, -62, 53], "ea": [86, 19, 147, 49], "sa": [61, -9, 128, 37],
-       "me": [25, 12, 63, 42], "af": [-19, -35.5, 58, 37.5], "anz": [113, -47, 179, -10]}
+       "me": [25, 12, 63, 42], "af": [-19, -35.5, 58, 37.5], "anz": [113, -47, 179, -10], "sam": [-82, -56, -33, 13]}
 
 
 def main():

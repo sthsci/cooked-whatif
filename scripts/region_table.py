@@ -33,6 +33,9 @@ PARTS = {
     "af": ({"N": "Northern Africa", "W": "Western Africa", "M": "Central Africa", "E": "Eastern Africa", "S": "Southern Africa"},
            {**group("DZ EG LY MA SD TN", "N"), **group("BF BJ CI CV GH GM GN LR ML MR NE NG SL SN TG", "W"), **group("AO CD CF CG CM GA GQ TD", "M"),
             **group("BI DJ ET KE MG MU MW MZ RW SC SO SS TZ UG ZM ZW", "E"), **group("BW LS NA SZ ZA", "S")}),
+    # South America: Brazil on its own, because it holds more than half of the continent's universities
+    "sam": ({"BR": "Brazil", "AN": "Andean countries", "SC": "Southern Cone", "GU": "The Guianas"},
+            {**group("BR", "BR"), **group("BO CO EC PE VE", "AN"), **group("AR CL PY UY", "SC"), **group("GF GY SR", "GU")}),
 }
 COLS = ("id name ror iso country nation region control where local grads ai physical women breadth stem health arts_hums business education pubs pubs_est top10 "
         "top10_est n_pubs fame age founded leiden_p leiden_top10 ai_proxy students women_students rank_the rank_arwu rank_leiden field_source enwiki "
@@ -122,7 +125,7 @@ def analysis(key):
     A.REGION_NAME, A.BUILT, A.DROP = PARTS[key][0], BUILT, ()
     u = pd.read_csv(folder / "data" / "universities.csv", usecols=["iso", "country"], keep_default_na=False)
     A.bt = SimpleNamespace(REGIONS=A.REGION_NAME, COUNTRY_NAME=dict(zip(u.iso, u.country)))
-    if key != "af":
+    if key not in ("af", "sam"):   # neither edition publishes the share of women
         A.FEATURES = [*A.FEATURES[:6], ("women", None, "Women among graduates"), *A.FEATURES[6:]]
     return A
 

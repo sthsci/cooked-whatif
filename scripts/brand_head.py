@@ -32,7 +32,7 @@ const S=window.SiteNav; console.log(JSON.stringify({name:S.NAME,pages:S.PAGES,in
 
 # what the preview picture shows, for people who cannot see it
 ALT = {"home": "A dodo drawn with 3,304 coloured dots, one for each university", "visitors": "A dodo drawn with 3,304 coloured dots, one for each university",
-       "atlas": "A map of 3,793 dots, one for each university, coloured by region", "map": "The world map with a dot at each university, thickest over Europe, the east of China and the United States", "world": "Sliders for the weights of ten measures",
+       "atlas": "A map of 3,990 dots, one for each university, coloured by region", "map": "The world map with a dot at each university, thickest over Europe, the east of China and the United States", "world": "Sliders for the weights of ten measures",
        "number-one": "Four example press releases, from Harvard as the world's #1 to Arts University Bournemouth with anything goes",
        "research": "A chart of papers against highly cited share: research organisations as diamonds among universities as dots",
        "university": "Forty-two lettered badges in the colours of their regions", "retractions": "The map of universities, darker where more papers were retracted",
@@ -85,7 +85,7 @@ def preview(key, title, desc, url):
         return []
     e, pic = html.escape, f"{SITE}assets/og/{key}.png"
     og = {"type": "website", "site_name": "High-Dimensional Universities", "title": title, "description": short(desc), "url": url, "image": pic, "image:width": 1200, "image:height": 630,
-          "image:alt": ALT.get(key, "The map of 3,793 universities, with those of this edition in colour")}
+          "image:alt": ALT.get(key, "The map of 3,990 universities, with those of this edition in colour")}
     return [f'<link rel="canonical" href="{url}">', *[f'<meta property="og:{k}" content="{e(str(v))}">' for k, v in og.items()], '<meta name="twitter:card" content="summary_large_image">']
 
 
@@ -134,7 +134,7 @@ def sitemap(reg):
 
 def cite(reg):
     """CITATION.cff (GitHub's "Cite this repository") and .zenodo.json (what Zenodo writes on the record when a release is archived)."""
-    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,793 universities in seven regions, put on one scale and drawn "
+    about = ("Research, citations, global profile, AI exposure, subject mix, fees and retractions of 3,990 universities in eight regions, put on one scale and drawn "
              "with PCA, UMAP, t-SNE and a Bonsai tree, with national research organisations alongside, and a language model's ratings of students by subject. "
              "Each page says which of its figures are measured, modelled or AI-rated.")
     words = ["higher education", "universities", "bibliometrics", "dimensionality reduction", "UMAP", "AI exposure", "retractions", "open data"]

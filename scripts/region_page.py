@@ -64,6 +64,18 @@ R = {
         women=None, womensrc=None, gradsrc="Estimated from Leiden 2026 research output (OpenAlex where Leiden has none)",
         old="a predecessor’s founding (Al-Azhar’s, 970, is the oldest here)", brand="Field mix estimated from CWTS Leiden Ranking 2026 and OpenAlex research output",
         data="", gov="any university, any government"),
+    "south-america": dict(
+        name="South America", code="sam", term="South American universities and AI", ph="Search by name, city or country, e.g. S\u00e3o Paulo, Santiago, Bogot\u00e1",
+        meta="{n} universities in 9 countries, from Brazil and Chile to Peru and Colombia",
+        parts=[("BR", "Brazil"), ("AN", "Andean countries"), ("SC", "Southern Cone"), ("GU", "The Guianas")],
+        lede="{n} universities in nine countries: 116 in Brazil, 25 in Chile, 19 in Colombia, 12 in Ecuador, 11 in Argentina, 10 in Peru and one or two in each of Uruguay, Paraguay and Venezuela.",
+        graduates="<b>This site has no figures on graduates by university and field of study for any South American country.</b> The field mix of all {est} is <b>estimated from their research output</b>, so every mark is hollow, and AI exposure here is the exposure of what a university publishes, not of what it teaches.",
+        who="<b>Universities.</b> {n} in nine countries, the ones in the CWTS Leiden Ranking Open Edition 2026, which lists only universities with enough papers in the Web of Science. That threshold is why Brazil, which publishes most of the continent\u2019s research, holds more than half of them, and why countries with smaller research systems appear with one or two universities or not at all.",
+        real=None,
+        est="<b>Field mix: estimated from research (every university).</b> No table of graduates by university and field of study in a form this site can use was found for any South American country.",
+        women=None, womensrc=None, gradsrc="Estimated from Leiden 2026 research output (OpenAlex where Leiden has none)",
+        old="a predecessor\u2019s founding (San Marcos\u2019s, 1551, is the oldest here)", brand="Field mix estimated from CWTS Leiden Ranking 2026 and OpenAlex research output",
+        data="", gov="any university, any government"),
 }
 
 

@@ -17,7 +17,7 @@ html:root {
      Profile groups: "bright", with the grey of "dark". Regions: "muted" without sand; the smallest difference between two
      (CIEDE2000) is 20 in normal and 15 in green-blind and red-blind sight. --on-…: the ink that can be read on it. */
   --g0: #4477aa; --g1: #ee6677; --g2: #228833; --g3: #ccbb44; --g4: #66ccee; --g5: #aa3377; --g6: #444444; --g7: #332288; --g8: #44aa99; --g9: #999933; --g10: #882255; --g11: #ddcc77;
-  --eu: #332288; --na: #117733; --af: #cc6677; --anz: #aa4499; --ea: #999933; --sa: #88ccee; --me: #44aa99; --other: #666666;
+  --eu: #332288; --na: #117733; --af: #cc6677; --anz: #aa4499; --ea: #999933; --sa: #88ccee; --me: #44aa99; --sam: #882255; --other: #666666;
   --r-eu: #332288; --r-na: #117733; --r-af: #cc6677; --r-anz: #aa4499; --r-ea: #999933; --r-sa: #88ccee; --r-me: #44aa99;
   --on-eu: #ffffff; --on-na: #ffffff; --on-af: #000000; --on-anz: #ffffff; --on-ea: #000000; --on-sa: #000000; --on-me: #000000; --on-other: #ffffff;
   /* families of similar universities, degree levels, kinds of university (regional and course pages) */
@@ -42,7 +42,7 @@ html:root {
     --dodo-tail: #aaccee; --dodo-wing: #cceeff; --dodo-line: #0e151f;
     /* on a dark page the same schemes, but only colours with a contrast of 3 or more; the smallest difference between two regions is 14 */
     --g0: #4477aa; --g1: #ee6677; --g2: #228833; --g3: #ccbb44; --g4: #66ccee; --g5: #aa3377; --g6: #dddddd; --g7: #6699cc; --g8: #44aa99; --g9: #999933; --g10: #ffaabb; --g11: #ddcc77;
-    --eu: #6699cc; --na: #228833; --af: #ee6677; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --other: #aaaaaa;
+    --eu: #6699cc; --na: #228833; --af: #ee6677; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --sam: #ffaabb; --other: #aaaaaa;
     --r-eu: #6699cc; --r-na: #228833; --r-af: #ee6677; --r-anz: #eedd88; --r-ea: #aaaa00; --r-sa: #99ddff; --r-me: #117788;
     --on-eu: #000000; --on-na: #ffffff; --on-af: #000000; --on-anz: #000000; --on-ea: #000000; --on-sa: #000000; --on-me: #ffffff; --on-other: #000000;
     --fam1: #6699cc; --fam2: #ee6677; --fam3: #228833; --fam4: #aaaa00; --fam5: #ffaabb; --fam6: #117788; --fam7: #99ddff; --fam8: #eedd88;
@@ -64,7 +64,7 @@ html:root[data-theme="dark"] {
   --dodo-tail: #aaccee; --dodo-wing: #cceeff; --dodo-line: #0e151f;
   /* on a dark page the same schemes, but only colours with a contrast of 3 or more; the smallest difference between two regions is 14 */
   --g0: #4477aa; --g1: #ee6677; --g2: #228833; --g3: #ccbb44; --g4: #66ccee; --g5: #aa3377; --g6: #dddddd; --g7: #6699cc; --g8: #44aa99; --g9: #999933; --g10: #ffaabb; --g11: #ddcc77;
-  --eu: #6699cc; --na: #228833; --af: #ee6677; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --other: #aaaaaa;
+  --eu: #6699cc; --na: #228833; --af: #ee6677; --anz: #eedd88; --ea: #aaaa00; --sa: #99ddff; --me: #117788; --sam: #ffaabb; --other: #aaaaaa;
   --r-eu: #6699cc; --r-na: #228833; --r-af: #ee6677; --r-anz: #eedd88; --r-ea: #aaaa00; --r-sa: #99ddff; --r-me: #117788;
   --on-eu: #000000; --on-na: #ffffff; --on-af: #000000; --on-anz: #000000; --on-ea: #000000; --on-sa: #000000; --on-me: #ffffff; --on-other: #000000;
   --fam1: #6699cc; --fam2: #ee6677; --fam3: #228833; --fam4: #aaaa00; --fam5: #ffaabb; --fam6: #117788; --fam7: #99ddff; --fam8: #eedd88;

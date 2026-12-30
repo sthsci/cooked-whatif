@@ -53,7 +53,7 @@ window.Paint = (function () {
     [[0, 1.5], [1.35, -.84], [-1.35, -.84]], star, plus.map(([x, y]) => [(x - y) * C, (x + y) * C]), [[-1.4, -.56], [1.4, -.56], [1.4, .56], [-1.4, .56]]];
   const NAMES = ["circle", "square", "triangle", "diamond", "plus", "triangle pointing down", "star", "cross", "bar"];
   /* Which shape a region has. Regions whose colours are closest for a colour-blind reader have shapes that differ most. */
-  const REGION = { eu: 0, af: 1, na: 2, sa: 4, ea: 5, anz: 6, me: 7, other: 8 };
+  const REGION = { eu: 0, af: 1, na: 2, sam: 3, sa: 4, ea: 5, anz: 6, me: 7, other: 8 };
   const which = i => typeof i === "string" ? REGION[i] ?? 0 : i % POLY.length, shaped = (i, force) => (on || force) && POLY[which(i)];
   const size = r => on ? r * 1.3 : r;
   /* The outline of a mark around 0,0 for an SVG path. A plain circle unless accessible mode is on. */

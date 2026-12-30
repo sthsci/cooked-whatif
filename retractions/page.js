@@ -3,7 +3,7 @@
   "use strict";
   const { meta: M, unis } = window.RETRACTIONS, { esc, regCol, shape, mark, swatch, pic, labels, hover, med } = window.Kit, $ = s => document.querySelector(s);
   const K = M.keys, NK = K.length, nf = n => n.toLocaleString("en-GB"), f1 = v => Number.isNaN(v) ? "–" : v >= 99.5 ? nf(Math.round(v)) : v >= 9.95 ? v.toFixed(0) : v.toFixed(1);
-  const NAME = { eu: "Europe", na: "North America", anz: "Australia & New Zealand", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa" };
+  const NAME = { eu: "Europe", na: "North America", sam: "South America", anz: "Australia & New Zealand", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa" };
   const SHORT = { retracted: "All reasons", copy: "Plagiarism & duplication", mill: "Paper mills & fake review", data: "Fake or unreliable data", ethics: "Ethics & authorship", error: "Honest error" };
   const LOW = { retracted: "retractions for any reason", copy: "retractions for plagiarism or duplication", mill: "retractions for paper mills or fake peer review", data: "retractions for fake, manipulated or unreliable data", ethics: "retractions over ethics, consent or authorship", error: "retractions for honest error" };
   const U = unis.map(([id, n, s, e, c, p, ...x], i) => ({ i, id, n, s: s && !/[()]/.test(s) ? s : n, e, c, p, x })), ALL = U.filter(u => u.p >= M.min), EDS = Object.keys(NAME).filter(e => ALL.some(u => u.e === e));

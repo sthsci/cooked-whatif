@@ -1,6 +1,6 @@
 """
 "Make your university #1", world edition: the smallest change to a real league table's recipe that puts a university
-top among all 3,793 universities of the regional editions (the World #1 pool, data/world.csv).
+top among all 3,990 universities of the regional editions (the World #1 pool, data/world.csv).
 
 Same method and solver as the UK, EU and US editions (../../universities/scripts/number_one.py):
 1. Rebuild each table (THE World University Rankings 2027, ARWU 2025, Leiden Ranking Open Edition 2026) as a recipe:
@@ -15,7 +15,7 @@ THE and ARWU positions are their world positions, the same editions for every re
 and ARWU 2025 lists (data/sources/*_uk.csv), matched by name, as the other regions' were. Leiden publishes no single
 ranking, so its position is by number of highly cited papers among the universities here, as in the other editions.
 
-Measures are z-scored across all 3,793 universities and capped at 4 standard deviations; a missing value counts as
+Measures are z-scored across all 3,990 universities and capped at 4 standard deviations; a missing value counts as
 average (the UK edition has no business share; 22 universities have no research figures).
 
     python3 -I scripts/number_one.py      # writes number-one-data.js (about four minutes on 12 cores)

@@ -14,7 +14,7 @@
   const DOI = "10.5281/zenodo.25598877", ARCHIVE = { edition: "2026.12", doi: "10.5281/zenodo.25598878", date: "2026-12-24" };
   // Visits: Abacus counts them without an account (see visits() below); a GoatCounter code here adds GoatCounter's own count.
   const GOATCOUNTER = "";  // "abc" for abc.goatcounter.com
-  const NAME = "High-Dimensional Universities: an open analysis of 3,793 universities";
+  const NAME = "High-Dimensional Universities: an open analysis of 3,990 universities";
   const REPO = "https://github.com/sthsci/cooked-whatif", SITE = "https://sthsci.github.io/cooked-whatif/";
   const ONLINE = location.hostname === "sthsci.github.io";
   // Presses of the update button and visits are counted by Abacus (abacus.jasoncameron.dev), a free counter: numbers only, no
@@ -25,13 +25,13 @@
   // ================================================================ the pages: key, address, name, a line for the menu
   const PAGES = [
     ["home", "", "Home"],
-    ["atlas", "world/atlas.html", "All universities on one map", "3,793 universities in eleven dimensions"],
+    ["atlas", "world/atlas.html", "All universities on one map", "3,990 universities in eleven dimensions"],
     ["map", "world/map.html", "Where they are in the world", "Every university on the world map, with what each place has within reach"],
     ["money", "money/", "What a year costs", "Tuition at 2,764 universities, against what they publish"],
     ["world", "world/", "Design your own ranking", "Set the weights, see who comes first"],
     ["number-one", "universities/number-one.html", "Make any university #1", "The smallest change that puts it on top"],
     ["research", "research/", "Research powerhouses", "CAS, CNRS, Max Planck, NIH and 103 more"],
-    ["university", "university/", "University profiles", "One page for each of the 3,793"],
+    ["university", "university/", "University profiles", "One page for each of the 3,990"],
     ["universities", "universities/", "United Kingdom"],
     ["eu", "eu/", "EU + Switzerland"],
     ["us", "us/", "United States"],
@@ -39,6 +39,7 @@
     ["europe", "europe/", "Europe", "48 countries, from Iceland to Russia"],
     ["north-america", "north-america/", "North America", "The United States, Canada and Mexico"],
     ["africa", "africa/", "Africa", "50 countries, Egypt among them"],
+    ["south-america", "south-america/", "South America", "nine countries, more than half of them in Brazil"],
     ["anz", "anz/", "Australia & New Zealand"],
     ["east-asia", "east-asia/", "East Asia", "Mainland China, Japan, Taiwan, South Korea, Hong Kong, Macau"],
     ["south-asia", "south-asia/", "South & Southeast Asia"],
@@ -126,7 +127,7 @@
   // student subjects, in the groups of the menu (written by students/scripts/register_subjects.py)
   const STUDENT_GROUPS = [["Computing & maths", "cs", "statistics", "applied-maths", "pure-maths"], ["Engineering", "eee", "mechanical", "aerospace", "civil", "chemical-eng", "biomedical-eng", "industrial", "energy", "materials"], ["Physical & earth sciences", "physics", "astronomy", "chemistry", "earth", "environment"], ["Life sciences", "biology", "biochemistry", "neuroscience", "pharmacology", "agriculture"]];
   const STUDENTS = STUDENT_GROUPS.flatMap(g => g.slice(1));
-  const REGION_PAGES = ["europe", "north-america", "africa", "middle-east", "south-asia", "east-asia", "anz"], CLOSER = ["universities", "eu", "us", "canada"];
+  const REGION_PAGES = ["europe", "north-america", "south-america", "africa", "middle-east", "south-asia", "east-asia", "anz"], CLOSER = ["universities", "eu", "us", "canada"];
   const BAR = [
     { key: "rankings", label: "Rankings", items: ["atlas", "map", "money", "world", "number-one", "research"] },
     { key: "regions", label: "Regions", two: true, three: true, items: [
@@ -142,14 +143,14 @@
   // What a page's figures are, for the tags under its title and its Cite box: kinds of evidence, coverage, folder, sources
   const RANK = "leiden openalex wikidata ai", MAPS = "umap bonsai";
   const INFO = {
-    home: ["measured modelled rated", "3,793 universities", "", `${RANK} retractionwatch ror claude ${MAPS} mfa`],
-    atlas: ["measured modelled", "3,793 universities, seven regions", "world", `${RANK} retractionwatch ror ${MAPS} tsne xd mfa`],
-    map: ["measured", "3,793 universities, 3,779 websites", "world", `${RANK} retractionwatch ror naturalearth crossrefevents muspan`],
+    home: ["measured modelled rated", "3,990 universities", "", `${RANK} retractionwatch ror claude ${MAPS} mfa`],
+    atlas: ["measured modelled", "3,990 universities, eight regions", "world", `${RANK} retractionwatch ror ${MAPS} tsne xd mfa`],
+    map: ["measured", "3,990 universities, 3,779 websites", "world", `${RANK} retractionwatch ror naturalearth crossrefevents muspan`],
     money: ["measured", "2,764 universities with a published fee", "money", "leiden ror wikidata"],
-    world: ["measured", "3,793 universities, ten measures", "world", RANK],
-    "number-one": ["measured modelled", "3,793 universities", "universities", `${RANK} leo nss ref`],
-    research: ["measured", "107 organisations, 3,793 universities", "research", "openalex leiden wikidata"],
-    university: ["measured modelled rated", "3,793 universities", "world", `${RANK} retractionwatch ror claude umap mfa`],
+    world: ["measured", "3,990 universities, ten measures", "world", RANK],
+    "number-one": ["measured modelled", "3,990 universities", "universities", `${RANK} leo nss ref`],
+    research: ["measured", "107 organisations, 3,990 universities", "research", "openalex leiden wikidata"],
+    university: ["measured modelled rated", "3,990 universities", "world", `${RANK} retractionwatch ror claude umap mfa`],
     universities: ["measured modelled", "149 universities", "universities", `ai onet leo nss ref wikidata ${MAPS}`],
     eu: ["measured modelled", "778 universities, 28 countries", "eu", `ai onet eter leiden wikidata ${MAPS}`],
     us: ["measured modelled", "698 universities, 50 states and DC", "us", `ai onet ipeds leiden openalex wikidata ${MAPS}`],
@@ -160,6 +161,7 @@
     europe: ["measured modelled", "1,093 universities, 48 countries", "europe", `ai onet eter leo leiden openalex ror wikidata ${MAPS}`],
     "north-america": ["measured modelled", "801 universities, three countries", "north-america", `ai onet ipeds statcan statcan2 leiden openalex ror wikidata ${MAPS}`],
     africa: ["measured modelled", "202 universities, 50 countries", "africa", `ai onet leiden openalex ror wikidata ${MAPS}`],
+    "south-america": ["measured modelled", "197 universities, nine countries", "south-america", `ai onet leiden openalex ror wikidata ${MAPS}`],
     "middle-east": ["measured modelled", "286 universities, 15 countries", "middle-east", `ai onet yok leiden openalex wikidata ${MAPS}`],
     students: ["rated measured", "23 student subjects, twenty-three research fields", "students", "claude openalex inspire ror pubmed wikidata icpc orcid umap"],
     cs: ["rated measured", "345 universities, 88 companies", "students/cs", "claude openalex ror wikidata icpc orcid umap"],
@@ -240,7 +242,7 @@
     rated: ["AI-rated", "Claude's impressions, averaged over four separate runs: opinions, not measurements."],
     pilot: ["Pilot", "A first try on a small sample, to see whether the method works."],
   };
-  const REGIONS = { eu: "Europe", na: "North America", anz: "Australia & New Zealand", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa" };
+  const REGIONS = { eu: "Europe", na: "North America", anz: "Australia & New Zealand", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa", sam: "South America" };
   // A university's id starts with the table it came from (uk:…, us:…, ca:…); its region is this. The same rule as scripts/regions.py.
   const regionOf = id => /^me:EG-/.test(id) ? "af" : (p => ({ uk: "eu", us: "na", ca: "na" }[p] || p))(id.split(":")[0]);
   /* dodo, from scripts/logo.py */ const MARK = '<svg viewBox="-13 -3 119 104" aria-hidden="true"><path d="M7.7 34.1C2.6 31.4 -2.1 24.4 -0.3 18.6C1.3 14.7 6.5 15.5 6.7 19.8C4.5 17.9 2.1 19.3 2.3 22.0C3.0 25.9 6.9 28.8 10.4 30.9ZM6.0 39.9C0.2 40.3 -7.4 36.8 -9.0 30.9C-9.7 26.8 -4.9 24.7 -2.5 28.3C-5.3 27.9 -6.6 30.3 -5.0 32.5C-2.3 35.4 2.5 35.8 6.6 35.7ZM8.7 44.8C4.8 47.7 -2.1 48.5 -5.8 45.1C-8.2 42.5 -5.7 38.9 -2.4 40.3C-4.6 41.3 -4.4 43.6 -2.3 44.4C0.9 45.3 4.4 43.4 7.3 41.6Z" fill="var(--dodo-tail)"/><path d="M46.9 95.9C49.0 96.2 52.2 93.6 53.6 91.4C55.0 89.2 55.5 85.3 55.1 82.5C54.7 79.6 51.5 76.8 51.1 74.3C50.7 71.9 50.9 69.0 52.6 67.7C54.4 66.5 59.1 67.9 61.7 66.7C64.3 65.5 67.4 63.2 68.4 60.8C69.3 58.3 67.6 54.9 67.5 52.0C67.4 49.2 66.4 45.7 67.8 43.8C69.3 41.9 74.2 42.3 76.3 40.5C78.5 38.7 80.0 35.7 80.8 33.0C81.6 30.2 81.8 26.7 81.2 23.8C80.6 21.0 79.1 18.0 77.1 15.9C75.1 13.8 72.2 12.3 69.4 11.2C66.6 10.1 63.5 9.6 60.5 9.2C57.5 8.7 53.9 7.5 51.5 8.5C49.1 9.6 48.2 13.9 45.9 15.5C43.7 17.2 40.8 17.7 38.0 18.4C35.2 19.2 32.1 19.7 29.1 20.2C26.1 20.8 22.9 20.9 20.1 21.8C17.2 22.7 14.3 23.9 11.9 25.6C9.5 27.4 6.5 29.6 5.5 32.1C4.5 34.6 4.7 38.1 5.9 40.5C7.1 42.9 11.3 44.0 12.8 46.4C14.3 48.9 14.1 52.2 14.9 55.1C15.7 57.9 16.2 61.1 17.9 63.6C19.5 66.0 22.2 67.9 24.7 69.6C27.2 71.3 30.5 71.9 32.8 73.8C35.1 75.7 37.1 78.1 38.3 80.7C39.6 83.4 39.1 87.1 40.5 89.6C41.9 92.1 44.7 95.6 46.9 95.9Z" fill="var(--dodo-body)"/><path d="M71.4 18.5C67.0 16.5 58.0 17.4 55.8 23.7C53.6 30.8 58.9 37.1 65.6 39.3C68.3 40.2 70.5 41.5 71.4 42.4C75.9 35.3 76.3 26.3 71.4 18.5Z" fill="var(--dodo-face)"/><path d="M48.2 91.5L60.7 95.5M48.2 91.5L49.1 97.3M48.2 91.5L37.5 95.5" stroke="var(--dodo-toes)" stroke-width="4.4" stroke-linecap="round" fill="none"/><path d="M70.5 20.1C78.6 19.2 83.9 25.0 89.3 24.6C95.5 24.1 98.7 29.0 97.8 36.2C96.9 42.0 94.2 46.4 91.1 49.1C91.1 44.2 89.3 40.6 85.7 39.7C81.2 38.4 76.8 42.4 69.6 42.4C75.4 35.3 75.9 26.3 70.5 20.1Z" fill="var(--dodo-bill)"/><path d="M86.2 24.8C87.5 24.6 88.4 24.6 89.3 24.6C95.5 24.1 98.7 29.0 97.8 36.2C96.9 42.0 94.2 46.4 91.1 49.1C91.1 44.2 89.3 40.6 85.7 39.7C87.9 35.3 88.4 29.9 86.2 24.8Z" fill="var(--dodo-hook)"/><path d="M76.3 31.7C81.7 33.0 87.1 31.7 92.0 35.7" stroke="var(--dodo-line)" stroke-width="1.5" fill="none" stroke-linecap="round"/><circle cx="63.8" cy="27.2" r="4.4" fill="var(--dodo-white)"/><circle cx="64.5" cy="27.2" r="2.4" fill="var(--dodo-line)"/><path d="M26.8 36.2C24.1 48.7 33.9 58.5 49.1 54.0C43.7 52.2 42.0 50.4 41.1 47.8C38.4 47.8 35.7 46.9 34.8 44.2C32.1 43.3 28.6 40.6 26.8 36.2Z" fill="var(--dodo-wing)"/></svg>'; /* end dodo */
@@ -266,7 +268,7 @@
     if (!head) {
       const wrap = n.closest(".wrap") || document.body;
       head = document.createElement("div"); head.className = "site-head"; head.setAttribute("role", "banner");
-      head.innerHTML = `<div class="site-in"><a class="brand" href="${at("")}" aria-label="High-Dimensional Universities: home page">${MARK}<span><b>High-Dimensional Universities</b><small>An open analysis of 3,793 universities</small></span></a>` +
+      head.innerHTML = `<div class="site-in"><a class="brand" href="${at("")}" aria-label="High-Dimensional Universities: home page">${MARK}<span><b>High-Dimensional Universities</b><small>An open analysis of 3,990 universities</small></span></a>` +
         `<button type="button" class="find-btn" aria-haspopup="dialog" title="Find a university (press /)">${ICON.find}<span>Find a university</span></button>${accessible("acc-btn", "Accessible")}` +
         `<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>`;
       const room = getComputedStyle(wrap).maxWidth;
@@ -437,12 +439,12 @@
   }
   function find(start = "", then = null) {  // then: what to do with the chosen id, instead of opening its profile
     const d = dialog("find-dlg", `<div class="dhead">${ICON.find.replace("<svg", '<svg width="20" height="20"')}<input type="search" placeholder="Name, short name or place: UCL, Kyoto, 清华" aria-label="Find a university" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="find-list"><button type="button" class="x" aria-label="Close">×</button></div>` +
-      `<ul class="found" id="find-list" role="listbox"></ul><div class="foot">3,793 universities in seven regions. Arrow keys to move, Enter to open.</div>`);
+      `<ul class="found" id="find-list" role="listbox"></ul><div class="foot">3,990 universities in eight regions. Arrow keys to move, Enter to open.</div>`);
     const inp = d.querySelector("input"), ul = d.querySelector("ul");
     let hits = [], on = 0;
     const paint = () => {
       ul.innerHTML = hits.length ? hits.map((u, i) => `<li role="option" id="find-${i}" aria-selected="${i === on}"><a href="${u.ed === "s" ? `${at("students/")}#u=${u.id.slice(2)}` : `${at("university/")}#${encodeURIComponent(u.id).replace("%3A", ":")}`}" class="${i === on ? "on" : ""}" tabindex="-1">${badge(u)}<span>${esc(u.name)}${u.short && fold(u.short) !== fold(u.name) && u.short.length < 14 ? ` <small style="display:inline">(${esc(u.short)})</small>` : ""}<small>${esc(u.where)} · ${REGIONS[u.ed] || "on the subject pages only"}</small></span></a></li>`).join("")
-        : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Universities in Latin America south of Mexico, and in Central Asia, are not covered yet." : "Start typing a name."}</li>`;
+        : `<li class="none">${inp.value.trim() ? "No university of that name here. Try its English name or its city. Universities in Central America, the Caribbean and Central Asia are not covered yet." : "Start typing a name."}</li>`;
       inp.setAttribute("aria-activedescendant", hits.length ? `find-${on}` : "");
       const a = ul.querySelector("a.on"); if (a) a.scrollIntoView({ block: "nearest" });
     };

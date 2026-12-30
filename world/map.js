@@ -10,8 +10,8 @@
   const cv = $("map"), g = cv.getContext("2d"), wrap = $("mapwrap");
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const nf = n => n == null ? "–" : n.toLocaleString("en-GB");
-  const REGIONS = { eu: "Europe", na: "North America", anz: "Australia & NZ", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa" };
-  const EDS = ["eu", "na", "sa", "ea", "anz", "me", "af"];   // the order of the key; the shape of each is Paint's
+  const REGIONS = { eu: "Europe", na: "North America", sam: "South America", anz: "Australia & NZ", ea: "East Asia", sa: "South & Southeast Asia", me: "Middle East", af: "Africa" };
+  const EDS = ["eu", "na", "sam", "sa", "ea", "anz", "me", "af"];   // the order of the key; the shape of each is Paint's
 
   // ---------------------------------------------------------------- the measures that can be coloured
   const MEAS = {
@@ -81,7 +81,7 @@
   }
 
   // ---------------------------------------------------------------- colours
-  const CAT = i => css("--" + (state.by === "ed" ? EDS[i] : ["eu", "ea", "af", "na", "sa", "me", "anz"][i % 7]));
+  const CAT = i => css("--" + (state.by === "ed" ? EDS[i] : ["eu", "ea", "af", "na", "sa", "me", "anz", "sam"][i % 8]));
   let lo = 0, hi = 1, logged = false;
   function range() {
     const k = state.by; if (MEAS[k].kind !== "num") return;

@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MIN_PAPERS = 500
 spec = importlib.util.spec_from_file_location("retractions", Path(__file__).resolve().parent / "retractions.py"); R0 = importlib.util.module_from_spec(spec); spec.loader.exec_module(R0)
 WORLD = [54372, 56610139]      # articles and reviews of 2015-2024 in OpenAlex, December 2026: marked as retracted, all
-EDS = ["eu", "na", "anz", "ea", "sa", "me", "af"]
+EDS = ["eu", "na", "anz", "ea", "sa", "me", "af", "sam"]
 T = np.linspace(-6, 6, 121)
 
 

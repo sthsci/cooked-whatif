@@ -1,0 +1,198 @@
+leiden_id,name,country,p,p_top10,pp_top10,p_ssh,p_bmh,p_pse,p_les,p_mcs,ror
+1067,University of São Paulo,BR,19827.0,1289.0,6.5,1952.0,9320.0,3401.0,3528.0,1626.0,036rp1748
+1461,Universidade Estadual Paulista,BR,8771.0,446.0,5.1,442.0,3632.0,1629.0,2521.0,546.0,00987cb86
+1064,University of Campinas,BR,8296.0,626.0,7.5,721.0,3173.0,2034.0,1228.0,1141.0,04wffgt70
+1065,Federal University of Rio Grande do Sul,BR,6883.0,403.0,5.9,754.0,2960.0,1363.0,1198.0,607.0,041yk2d64
+1066,Universidade Federal do Rio de Janeiro,BR,6868.0,404.0,5.9,744.0,2386.0,1798.0,1252.0,689.0,03490as77
+1063,Universidade Federal de Minas Gerais,BR,6805.0,361.0,5.3,727.0,3239.0,1045.0,1005.0,789.0,0176yjw32
+1460,Universidade Federal de Santa Catarina,BR,4836.0,295.0,6.1,692.0,1432.0,1241.0,831.0,640.0,041akq887
+1459,Universidade Federal de São Paulo,BR,4281.0,230.0,5.4,391.0,3057.0,379.0,295.0,160.0,02k5swt12
+1479,Universidade Federal do Paraná,BR,4093.0,221.0,5.4,422.0,1356.0,766.0,1187.0,362.0,05syd6y78
+1483,Universidade de Brasília,BR,3954.0,214.0,5.4,729.0,1176.0,656.0,818.0,575.0,02xfp8v59
+1481,Federal University of Pernambuco,BR,3795.0,179.0,4.7,420.0,1135.0,737.0,861.0,642.0,047908t24
+1485,Federal University of São Carlos,BR,3482.0,210.0,6.0,359.0,855.0,1319.0,578.0,370.0,00qdc6m37
+1088,University of Chile,CL,3333.0,270.0,8.1,521.0,1169.0,595.0,613.0,435.0,047gc3g35
+1458,Pontificia Universidad Católica de Chile,CL,3302.0,279.0,8.4,835.0,1090.0,603.0,404.0,369.0,04teye511
+1482,Federal University of Santa Maria,BR,3129.0,154.0,4.9,272.0,1027.0,695.0,881.0,254.0,01b78mz79
+1484,Universidade Federal do Ceará,BR,3071.0,153.0,5.0,246.0,1162.0,691.0,580.0,392.0,03srtnf24
+1498,Federal University of Rio Grande do Norte,BR,2972.0,163.0,5.5,288.0,1163.0,664.0,537.0,321.0,04wn09761
+1480,Universidade Federal de Viçosa,BR,2969.0,153.0,5.2,152.0,745.0,455.0,1472.0,145.0,0409dgb37
+3708,Universidad Nacional de Colombia,CO,2957.0,138.0,4.7,369.0,656.0,750.0,692.0,490.0,059yx9a68
+1489,Universidade Federal Fluminense,BR,2913.0,150.0,5.2,406.0,937.0,612.0,431.0,527.0,02rjhbb08
+1052,University of Buenos Aires,AR,2826.0,149.0,5.3,395.0,1124.0,440.0,649.0,219.0,0081fs513
+1493,Federal University of Paraíba,BR,2504.0,128.0,5.1,291.0,785.0,546.0,556.0,325.0,00p9vpz11
+1497,Federal University of Para,BR,2490.0,144.0,5.8,184.0,873.0,429.0,732.0,272.0,03q9sr818
+1488,Universidade Federal da Bahia,BR,2420.0,133.0,5.5,304.0,951.0,388.0,493.0,284.0,03k3p7647
+1492,Universidade Federal de Goiás,BR,2389.0,124.0,5.2,166.0,1016.0,413.0,539.0,254.0,0039d5757
+1486,Rio de Janeiro State University,BR,2282.0,107.0,4.7,284.0,993.0,453.0,389.0,163.0,0198v2949
+3765,Universidad de la República,UY,2200.0,116.0,5.3,312.0,714.0,348.0,595.0,231.0,030bbe882
+1491,Federal University of Uberlândia,BR,2171.0,119.0,5.5,170.0,787.0,529.0,449.0,235.0,04x3wvr31
+9424,University of Antioquia,CO,2142.0,133.0,6.2,207.0,923.0,477.0,329.0,204.0,03bp5hc83
+6080,Universidade Federal do Espírito Santo,BR,2081.0,99.0,4.8,196.0,623.0,496.0,515.0,252.0,05sxf4h28
+1487,State University of Maringá,BR,2027.0,90.0,4.4,146.0,635.0,457.0,599.0,189.0,04bqqa360
+6105,Universidade Tecnológica Federal do Paraná,BR,2006.0,96.0,4.8,191.0,283.0,641.0,394.0,497.0,002v2kq79
+1495,Federal University of Pelotas,BR,1975.0,105.0,5.3,162.0,869.0,345.0,512.0,88.0,05msy9z54
+1494,Federal University of Lavras,BR,1956.0,90.0,4.6,83.0,364.0,327.0,1062.0,120.0,0122bmm03
+1053,Universidad Nacional de La Plata,AR,1838.0,75.0,4.1,160.0,420.0,553.0,521.0,185.0,01tjs6929
+3707,Universidad de Concepción,CL,1798.0,102.0,5.7,184.0,382.0,517.0,536.0,179.0,0460jpj73
+6071,Universidade Federal de Juiz de Fora,BR,1609.0,76.0,4.7,205.0,590.0,317.0,200.0,296.0,04yqw9c44
+6003,Universidade Federal do ABC,BR,1449.0,83.0,5.7,137.0,295.0,594.0,173.0,250.0,028kg9j04
+1490,Londrina State University,BR,1448.0,60.0,4.2,96.0,729.0,172.0,360.0,91.0,01585b035
+9428,Universidad de los Andes,CO,1427.0,113.0,7.9,392.0,366.0,277.0,183.0,209.0,02mhbdp94
+3705,National University of Cordoba,AR,1395.0,57.0,4.1,122.0,427.0,304.0,414.0,128.0,056tb7j80
+6109,Universidade Federal Rural de Pernambuco,BR,1331.0,48.0,3.6,76.0,250.0,165.0,727.0,114.0,02ksmb993
+53349,Federal University of Mato Grosso do Sul,BR,1319.0,59.0,4.5,122.0,430.0,153.0,521.0,93.0,0366d2847
+1496,Pontifical Catholic University of Rio de Janeiro,BR,1314.0,81.0,6.2,281.0,122.0,487.0,91.0,334.0,01dg47b60
+6112,Universidade Federal de Sergipe,BR,1298.0,57.0,4.4,129.0,571.0,262.0,245.0,90.0,028ka0n85
+6102,Universidade Federal do Rio Grande,BR,1179.0,57.0,4.9,95.0,254.0,257.0,506.0,66.0,05hpfkn88
+6104,Universidade Federal de Campina Grande,BR,1171.0,50.0,4.3,65.0,218.0,381.0,278.0,229.0,00eftnx64
+52975,Pontificia Universidad Javeriana,CO,1123.0,66.0,5.9,270.0,488.0,77.0,161.0,128.0,03etyjw28
+9420,"University of Santiago, Chile",CL,1122.0,73.0,6.5,175.0,220.0,404.0,135.0,188.0,02ma57s91
+1499,Pontifical Catholic University of Rio Grande do Sul,BR,1094.0,74.0,6.7,213.0,567.0,92.0,102.0,121.0,025vmq686
+6111,Universidade Federal de Alagoas,BR,1072.0,54.0,5.1,103.0,324.0,252.0,253.0,141.0,00dna7t83
+6192,Universidade do Estado de Santa Catarina - UDESC,BR,1031.0,43.0,4.2,121.0,344.0,178.0,280.0,108.0,03ztsbk67
+18965,University of Valle,CO,1012.0,39.0,3.8,130.0,317.0,255.0,193.0,118.0,00jb9vg53
+6114,Universidade Federal do Piauí,BR,1007.0,44.0,4.3,69.0,369.0,192.0,244.0,132.0,00kwnx126
+6122,Universidade Federal do Maranhão (UFMA),BR,998.0,39.0,3.9,77.0,420.0,204.0,198.0,99.0,043fhe951
+6073,Universidade Federal de Ouro Preto,BR,983.0,42.0,4.3,114.0,302.0,260.0,201.0,106.0,056s65p46
+152,Pontificia Universidad Católica de Valparaíso,CL,971.0,62.0,6.4,212.0,140.0,230.0,195.0,194.0,02cafbr77
+16374,University of La Frontera,CL,968.0,71.0,7.3,150.0,410.0,151.0,190.0,68.0,04v0snf24
+1476,Federal University of Mato Grosso - UFMT,BR,954.0,31.0,3.2,71.0,344.0,135.0,362.0,42.0,01mqvjv41
+9422,Austral University of Chile,CL,873.0,47.0,5.4,109.0,222.0,102.0,386.0,54.0,029ycp228
+6183,Universidade de Ribeirão Preto - UNAERP,BR,870.0,40.0,4.6,107.0,566.0,74.0,100.0,23.0,00ey54k21
+153,Universidad Técnica Federico Santa María,CL,856.0,55.0,6.5,79.0,46.0,383.0,95.0,252.0,05510vn56
+6115,Universidade Federal do Amazonas,BR,845.0,36.0,4.3,80.0,251.0,142.0,237.0,135.0,02263ky35
+18051,Andrés Bello National University,CL,836.0,81.0,9.6,156.0,301.0,173.0,113.0,92.0,01qq57711
+178,Pontifical Catholic University of Peru,PE,828.0,45.0,5.4,374.0,62.0,139.0,104.0,148.0,00013q465
+6095,Pontifícia Universidade Católica do Paraná,BR,823.0,58.0,7.1,170.0,406.0,68.0,52.0,127.0,02x1vjk79
+3706,Universidad Nacional del Sur,AR,814.0,35.0,4.3,74.0,109.0,244.0,263.0,124.0,028crwz56
+6019,Universidade Federal Rural do Rio de Janeiro,BR,813.0,30.0,3.7,56.0,221.0,105.0,391.0,41.0,00xwgyp12
+6077,Universidade Federal de Itajubá,BR,769.0,53.0,6.9,74.0,36.0,330.0,120.0,210.0,00235nr42
+18967,University of Talca,CL,767.0,66.0,8.7,147.0,188.0,105.0,179.0,149.0,01s4gpq44
+100446,Universidad Nacional del Litoral,AR,712.0,34.0,4.8,36.0,191.0,175.0,252.0,57.0,00pt8r998
+52985,Industrial University of Santander,CO,699.0,38.0,5.5,53.0,165.0,259.0,95.0,127.0,00xc1d948
+6178,Universidade do Vale do Rio dos Sinos - UNISINOS,BR,662.0,49.0,7.4,214.0,84.0,82.0,157.0,125.0,05ctmmy43
+53075,Universidad Catolica del Norte,CL,662.0,40.0,6.0,148.0,82.0,150.0,181.0,101.0,02akpm128
+6168,Universidade de Pernambuco - UPE,BR,657.0,41.0,6.2,57.0,380.0,54.0,65.0,101.0,00gtcbp88
+6271,Fundação Getulio Vargas - FGV,BR,643.0,53.0,8.2,458.0,73.0,9.0,32.0,71.0,01evzkn27
+52976,Universidad del Rosario,CO,635.0,63.0,9.9,173.0,353.0,13.0,57.0,39.0,0108mwc04
+54838,Universidad Nacional Mayor de San Marcos,PE,632.0,27.0,4.3,107.0,229.0,74.0,144.0,78.0,006vs7897
+6120,Universidade Estadual de Ponta Grossa,BR,631.0,26.0,4.0,26.0,257.0,163.0,136.0,49.0,027s08w94
+6107,Instituto Tecnológico de Aeronáutica,BR,617.0,34.0,5.6,47.0,19.0,349.0,15.0,187.0,05vh67662
+70094,Escuela Superior Politecnica del Litoral,EC,606.0,57.0,9.4,145.0,55.0,130.0,157.0,118.0,04qenc566
+6076,Universidade Federal de Alfenas,BR,597.0,27.0,4.6,43.0,283.0,145.0,96.0,30.0,034vpja60
+6016,Universidade Estadual Norte Fluminense Darcy Ribeiro,BR,589.0,26.0,4.3,12.0,128.0,96.0,346.0,7.0,00xb6aw94
+55561,Universidad San Francisco de Quito,EC,586.0,45.0,7.7,95.0,184.0,116.0,135.0,57.0,01r2c3v86
+9400,Universidad Nacional de Rosario,AR,582.0,28.0,4.7,42.0,222.0,131.0,136.0,51.0,02tphfq59
+6078,Universidade Federal de São João del Rei,BR,577.0,33.0,5.7,43.0,174.0,191.0,80.0,89.0,03vrj4p82
+6079,Universidade Federal dos Vales de Jequitinhonha e Mucuri,BR,573.0,26.0,4.5,24.0,260.0,94.0,178.0,16.0,02gen2282
+52630,University of Valparaíso,CL,553.0,40.0,7.2,96.0,205.0,95.0,67.0,89.0,00h9jrb69
+6174,Universidade Federal de Ciências da Saúde de Porto Alegre - UFCSPA,BR,550.0,33.0,6.0,52.0,431.0,34.0,23.0,9.0,00x0nkm13
+6180,Universidade Estadual do Oeste do Paraná - UNIOESTE,BR,549.0,15.0,2.7,46.0,200.0,76.0,186.0,41.0,05ne20t07
+53111,"Universidad del Norte, Colombia",CO,542.0,44.0,8.1,157.0,90.0,119.0,56.0,120.0,031e6xm45
+6017,Universidade Federal do Estado do Rio de Janeiro,BR,541.0,37.0,6.9,72.0,255.0,35.0,143.0,36.0,04tec8z30
+100978,Universidad Nacional de Mar del Plata,AR,538.0,19.0,3.5,54.0,89.0,91.0,269.0,34.0,055eqsb67
+53249,Cayetano Heredia University,PE,538.0,42.0,7.7,60.0,412.0,11.0,45.0,10.0,03yczjf25
+6117,Universidade Estadual de Santa Cruz,BR,537.0,20.0,3.7,34.0,160.0,78.0,251.0,15.0,01zwq4y59
+53074,University of Tarapaca,CL,534.0,59.0,11.0,109.0,83.0,192.0,83.0,68.0,04xe01d27
+6130,Universidade Estadual do Ceará,BR,515.0,15.0,3.0,71.0,277.0,59.0,66.0,43.0,00sec1m50
+55704,University of Cartagena,CO,511.0,20.0,4.0,34.0,204.0,132.0,116.0,26.0,0409zd934
+70167,Universidad de las Fuerzas Armadas ESPE,EC,510.0,17.0,3.4,109.0,60.0,94.0,64.0,184.0,05j136930
+21017,Universidad del Desarrollo,CL,504.0,45.0,8.9,169.0,280.0,17.0,18.0,20.0,05y33vv83
+70084,Universidad de La Sabana,CO,504.0,30.0,6.1,127.0,221.0,52.0,34.0,70.0,02sqgkj21
+55870,"Universidad de Las Américas, Ecuador",EC,502.0,43.0,8.6,115.0,203.0,35.0,64.0,84.0,0198j4566
+70114,Peruvian University of Applied Sciences,PE,501.0,13.0,2.6,173.0,140.0,79.0,26.0,83.0,047xrr705
+6176,Universidade Federal Rural do Semi-Árido - UFERSA,BR,493.0,16.0,3.2,23.0,141.0,69.0,228.0,32.0,05x2svh05
+6185,Fundação Universidade Federal da Grande Dourados - UFGD,BR,490.0,16.0,3.2,38.0,141.0,69.0,231.0,11.0,0310smc09
+16373,Universidad Adolfo Ibañez,CL,489.0,41.0,8.3,186.0,64.0,96.0,45.0,99.0,0326knt82
+6074,Universidade Federal do Triângulo Mineiro,BR,484.0,19.0,3.9,38.0,332.0,62.0,39.0,14.0,01av3m334
+53234,University of Bio-Bio,CL,470.0,27.0,5.6,69.0,50.0,136.0,83.0,132.0,04dndfk38
+53877,Autonomous University of Chile,CL,455.0,42.0,9.2,120.0,169.0,94.0,53.0,18.0,010r9dy59
+6272,Universidade Nove de Julho - UNINOVE,BR,450.0,23.0,5.1,99.0,280.0,20.0,12.0,39.0,005mpbw70
+6237,Universidade Federal do Pampa - UNIPAMPA,BR,445.0,13.0,3.0,34.0,180.0,70.0,110.0,50.0,003qt4p19
+53229,Catholic University of Maule,CL,432.0,30.0,7.0,111.0,125.0,43.0,102.0,50.0,04vdpck27
+6090,Universidade Presbiteriana Mackenzie (MACK),BR,431.0,20.0,4.6,162.0,74.0,121.0,12.0,61.0,006nc8n95
+16375,University San Sebastian,CL,428.0,43.0,10.1,63.0,178.0,96.0,43.0,48.0,04jrwm652
+70045,Federal Center for Technological Education of Minas Gerais,BR,419.0,16.0,3.8,33.0,25.0,217.0,26.0,118.0,04ch49185
+18280,Private Technical University of Loja,EC,419.0,19.0,4.6,121.0,68.0,46.0,120.0,63.0,04dvbth24
+70052,University of Cuenca,EC,413.0,27.0,6.6,89.0,99.0,64.0,89.0,72.0,04r23zn56
+55735,University of the Coast,CO,413.0,32.0,7.8,82.0,52.0,119.0,56.0,103.0,01v5nhr20
+6165,Universidade de Caxias do Sul - UCS,BR,406.0,16.0,4.1,41.0,143.0,146.0,66.0,10.0,05rpzs058
+6172,Universidade de Passo Fundo - UPF,BR,404.0,30.0,7.3,50.0,161.0,74.0,106.0,12.0,01cwd8p12
+16376,University de los Andes,CL,401.0,34.0,8.5,86.0,195.0,62.0,15.0,44.0,03v0qd864
+6182,Universidade Estadual da Paraíba - UEPB,BR,390.0,19.0,4.9,31.0,167.0,48.0,131.0,14.0,02cm65z11
+54656,Universidad Diego Portales,CL,386.0,30.0,7.8,185.0,65.0,79.0,21.0,36.0,03gtdcg60
+6131,Universidade Estadual de Feira de Santana (UEFS),BR,384.0,12.0,3.1,40.0,139.0,27.0,158.0,20.0,04ygk5j35
+53064,National University of Cuyo,AR,382.0,27.0,7.0,27.0,98.0,101.0,123.0,33.0,05sn8wf81
+100804,National University of Tucumán,AR,381.0,13.0,3.4,19.0,115.0,82.0,154.0,11.0,04chzd762
+70059,Universidad Distrital Francisco José de Caldas,CO,378.0,20.0,5.2,75.0,20.0,48.0,51.0,184.0,02jsxd428
+55688,Instituto Federal Goiano,BR,373.0,16.0,4.2,18.0,77.0,36.0,226.0,17.0,0036c6m19
+53198,"Scientific University of the South, Peru",PE,371.0,19.0,5.2,51.0,254.0,11.0,45.0,11.0,04xr5we72
+55592,Universidad César Vallejo,PE,368.0,17.0,4.5,190.0,85.0,27.0,28.0,38.0,0297axj39
+18818,Universidad Pontificia Bolivariana,CO,364.0,23.0,6.4,59.0,113.0,109.0,46.0,37.0,02dxm8k93
+55872,Universidad Nacional de San Agustin de Arequipa,PE,362.0,16.0,4.4,94.0,45.0,69.0,71.0,82.0,01e9gfg41
+55710,National University of General San Martín,AR,359.0,22.0,6.0,74.0,115.0,80.0,72.0,18.0,00v29jp57
+55608,Universidade Federal do Tocantins,BR,357.0,10.0,2.7,35.0,111.0,54.0,141.0,16.0,053xy8k29
+6092,Universidade Federal Rural da Amazônia,BR,355.0,7.0,1.9,25.0,72.0,21.0,226.0,11.0,02j71c790
+53227,Universidad Catolica de la Santisima Concepcion,CL,352.0,23.0,6.7,75.0,61.0,85.0,87.0,45.0,03y6k2j68
+55622,Universidade Brasil,BR,351.0,9.0,2.5,54.0,193.0,44.0,46.0,14.0,04031z735
+70200,University of Cauca,CO,343.0,23.0,6.7,65.0,61.0,53.0,59.0,104.0,04fybn584
+6075,Pontifícia Universidade Católica de Minas Gerais - PUCMG,BR,333.0,16.0,4.8,74.0,98.0,55.0,44.0,62.0,03j1rr444
+55663,Universidade Federal da Fronteira Sul,BR,330.0,21.0,6.2,21.0,128.0,46.0,119.0,16.0,03z9wm572
+55737,Pedagogical and Technological University of Colombia,CO,327.0,14.0,4.3,35.0,51.0,112.0,86.0,42.0,04vdmbk59
+53324,Universidade Paulista,BR,327.0,13.0,4.1,91.0,117.0,23.0,61.0,34.0,020v13m88
+6199,Universidade Estadual do Sudoeste da Bahia - UESB,BR,323.0,11.0,3.3,16.0,108.0,53.0,131.0,16.0,02rg6ka44
+53065,National University of Comahue,AR,318.0,20.0,6.2,28.0,32.0,25.0,215.0,19.0,02zvkba47
+54655,Universidad Mayor,CL,302.0,20.0,6.7,50.0,111.0,53.0,66.0,21.0,00pn44t17
+70205,Universidad San Ignacio de Loyola,PE,296.0,25.0,8.3,94.0,123.0,19.0,45.0,15.0,03vgk3f90
+6094,Pontifícia Universidade Católica de São Paulo,BR,291.0,8.0,2.9,144.0,101.0,13.0,11.0,22.0,00sfmx060
+70184,Military University Nueva Granada,CO,290.0,12.0,4.0,36.0,99.0,61.0,43.0,50.0,05n0gsn30
+6110,Universidade Estadual de Montes Claros,BR,285.0,7.0,2.4,28.0,132.0,11.0,103.0,11.0,01hewbk46
+6208,Universidade Regional do Cariri - URCA,BR,284.0,12.0,4.1,24.0,136.0,30.0,90.0,4.0,05y26ar20
+6004,Faculdade de Medicina do ABC,BR,282.0,12.0,4.2,22.0,249.0,4.0,5.0,2.0,047s7ag77
+6173,Universidade de Fortaleza - UNIFOR,BR,282.0,11.0,4.0,79.0,145.0,7.0,11.0,40.0,02ynbzc81
+53228,Temuco Catholic University,CL,282.0,19.0,6.6,87.0,59.0,28.0,91.0,17.0,051nvp675
+1348,El Bosque University,CO,278.0,18.0,6.3,25.0,221.0,10.0,13.0,9.0,04m9gzq43
+70096,Universidade Federal do Amapá,BR,266.0,10.0,3.6,21.0,95.0,32.0,103.0,15.0,031va9m79
+6101,Universidade do Estado do Pará,BR,264.0,11.0,4.0,48.0,157.0,13.0,34.0,12.0,042r36z33
+56048,Centro Universitário de Araraquara,BR,261.0,12.0,4.5,18.0,145.0,71.0,24.0,4.0,04qxpma28
+6196,Universidade Estadual do Centro-Oeste - UNICENTRO,BR,256.0,8.0,3.3,17.0,71.0,57.0,103.0,9.0,03cxsty68
+55898,University of Caldas,CO,256.0,13.0,5.0,35.0,89.0,14.0,95.0,23.0,049n68p64
+6220,Universidade Estadual do Maranhão,BR,246.0,5.0,2.0,18.0,50.0,21.0,141.0,17.0,04ja5n907
+6232,Fundação Universidade Federal de Rondônia,BR,246.0,7.0,3.0,50.0,73.0,19.0,92.0,13.0,02842cb31
+55676,Universidad Técnica de Ambato,EC,245.0,10.0,4.2,96.0,30.0,39.0,24.0,55.0,048nctr92
+55715,Central University of Ecuador,EC,242.0,9.0,3.8,68.0,78.0,28.0,47.0,20.0,010n0x685
+6099,Universidade Católica de Brasília,BR,241.0,14.0,5.7,63.0,145.0,11.0,12.0,11.0,0058wy590
+6197,Universidade Federal do Recôncavo da Bahia - UFRB,BR,236.0,7.0,3.0,33.0,57.0,28.0,100.0,18.0,057mvv518
+70073,Universidad Nacional de Asunción,PY,230.0,7.0,3.0,27.0,92.0,21.0,40.0,50.0,03f27y887
+6206,Universidade Estadual do Amazonas - Uea,BR,229.0,16.0,7.1,23.0,100.0,32.0,46.0,29.0,04j5z3x06
+55669,Universidad Técnica de Manabí,EC,227.0,11.0,4.8,59.0,32.0,39.0,66.0,31.0,02qgahb88
+6229,Universidade Estadual de Goiás - UEG,BR,222.0,11.0,4.8,15.0,57.0,37.0,112.0,2.0,03ta25k06
+6169,Universidade do Vale do Itajaí,BR,221.0,11.0,5.0,63.0,72.0,17.0,47.0,23.0,041pjwa23
+54658,Universidad Bernardo O'Higgins,CL,221.0,11.0,5.1,34.0,56.0,77.0,39.0,16.0,00x0xhn70
+56088,Technological University of Peru,PE,218.0,8.0,3.5,69.0,28.0,31.0,25.0,65.0,0406pmf58
+55859,Universidad Espíritu Santo,EC,216.0,20.0,9.3,77.0,97.0,3.0,27.0,12.0,00b210x50
+6213,Universidade do Oeste Paulista - Unoeste,BR,216.0,8.0,3.6,9.0,118.0,16.0,66.0,6.0,00ccec020
+70170,Universidade Federal do Oeste do Pará,BR,211.0,10.0,5.0,24.0,34.0,16.0,131.0,6.0,04603xj85
+6252,Universidade Cidade de São Paulo - UNICID,BR,204.0,13.0,6.5,19.0,110.0,47.0,17.0,11.0,012gg9483
+6202,Universidade Federal do Acre - UFAC,BR,201.0,6.0,2.9,18.0,71.0,8.0,88.0,16.0,05hag2y10
+6007,Pontifícia Universidade Católica de Campinas - PUC Campinas,BR,198.0,7.0,3.4,49.0,116.0,13.0,9.0,10.0,01wjxn842
+70151,Escuela Superior Politécnica del Chimborazo,EC,192.0,8.0,4.1,38.0,22.0,57.0,44.0,31.0,02zyw2q61
+55667,Universidade do Estado de Mato Grosso,BR,189.0,8.0,4.2,19.0,25.0,4.0,131.0,11.0,02cbymn47
+6211,Universidade do Estado da Bahia - UNEB,BR,185.0,7.0,3.8,32.0,89.0,16.0,36.0,11.0,015n1m812
+55856,National University of Trujillo,PE,175.0,9.0,5.1,18.0,60.0,32.0,29.0,36.0,001b4cb05
+6236,Universidade Estadual de Mato Grosso do Sul - UEMS,BR,163.0,7.0,4.2,15.0,37.0,19.0,81.0,11.0,02ggt9460
+6207,Universidade Tiradentes - UNIT,BR,163.0,9.0,5.2,6.0,74.0,48.0,30.0,5.0,015xjsg96
+53345,Universidade do Estado de Minas Gerais,BR,161.0,7.0,4.1,24.0,55.0,27.0,47.0,9.0,05c84j393
+70139,Universidade Estadual do Paraná,BR,158.0,4.0,2.8,33.0,58.0,19.0,39.0,10.0,049rrx986
+70134,"Instituto Federal de Educação, Ciência e Tecnologia do Pará",BR,151.0,8.0,5.3,14.0,36.0,35.0,45.0,20.0,02239nd21
+70078,Universidade Estadual do Piauí,BR,111.0,2.0,2.0,7.0,45.0,29.0,17.0,13.0,02na6tz09
+55964,Universidad Libre de Colombia,CO,108.0,5.0,4.3,16.0,69.0,9.0,8.0,7.0,04mtaqb21
+70102,University of Zulia,VE,106.0,11.0,10.0,6.0,73.0,8.0,14.0,5.0,04vy5s568
+6238,Universidade do Estado do Rio Grande do Norte - UERN,BR,103.0,6.0,5.4,14.0,38.0,28.0,15.0,8.0,01ee0g236
+6058,Escola Nacional de Saúde Pública Sergio Arouca,BR,96.0,7.0,6.9,21.0,53.0,2.0,18.0,2.0,02xm1d907
+53328,Universidade Cesumar,BR,89.0,5.0,5.4,21.0,49.0,6.0,12.0,1.0,03byjr489
+53334,Universidade Salvador,BR,88.0,5.0,5.2,20.0,42.0,10.0,6.0,10.0,01afz2176
+53333,Centro Universitário Maurício de Nassau,BR,39.0,2.0,4.1,4.0,30.0,1.0,3.0,0.0,051a88j84
+70150,Universidad Regional Autónoma de Los Andes,EC,21.0,1.0,3.9,8.0,5.0,0.0,1.0,7.0,00cgjqd45
+70101,Universitario Francisco de Asís,UY,15.0,0.0,0.5,4.0,8.0,1.0,1.0,1.0,04qtcz169

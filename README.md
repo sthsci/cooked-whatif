@@ -1,4 +1,4 @@
-<p align="center"><a href="https://sthsci.github.io/cooked-whatif/"><img src="assets/og/home.png" width="840" alt="High-Dimensional Universities: an open analysis of 3,793 universities. The map of all of them, turned by 120 degrees, is a dodo."></a></p>
+<p align="center"><a href="https://sthsci.github.io/cooked-whatif/"><img src="assets/og/home.png" width="840" alt="High-Dimensional Universities: an open analysis of 3,990 universities. The map of all of them, turned by 120 degrees, is a dodo."></a></p>
 
 <p align="center">
   <a href="https://sthsci.github.io/cooked-whatif/"><img src="https://img.shields.io/badge/site-live-0040c2" alt="Live site"></a>
@@ -10,7 +10,7 @@
 
 # High-Dimensional Universities
 
-**How exposed to AI is your degree?** An open analysis of 3,793 universities in seven regions: research, AI exposure, pay, fees, retractions and more, on one map, with no single winner. **Live: [sthsci.github.io/cooked-whatif](https://sthsci.github.io/cooked-whatif/)**
+**How exposed to AI is your degree?** An open analysis of 3,990 universities in eight regions: research, AI exposure, pay, fees, retractions and more, on one map, with no single winner. **Live: [sthsci.github.io/cooked-whatif](https://sthsci.github.io/cooked-whatif/)**
 
 The tags under a page's title say how its figures were made:
 
@@ -27,7 +27,7 @@ The tags under a page's title say how its figures were made:
 
 | Page | What it shows | Folder |
 |---|---|---|
-| [Every university on one map](https://sthsci.github.io/cooked-whatif/world/atlas.html) | 3,793 universities placed by eleven measures with PCA, UMAP, t-SNE and a Bonsai tree; coloured by region, by profile group (k-means or a mixture model) or by any measure; a Research view with national research organisations, and a view of fame against fees | [`world/`](world/README.md) |
+| [Every university on one map](https://sthsci.github.io/cooked-whatif/world/atlas.html) | 3,990 universities placed by eleven measures with PCA, UMAP, t-SNE and a Bonsai tree; coloured by region, by profile group (k-means or a mixture model) or by any measure; a Research view with national research organisations, and a view of fame against fees | [`world/`](world/README.md) |
 | [University profiles](https://sthsci.github.io/cooked-whatif/university/) | A page for each university: every measure against the world and its own region, its closest matches, any two side by side, and the whole table to sort and filter | [`university/`](university/) |
 | [Design your own ranking](https://sthsci.github.io/cooked-whatif/world/) | Set your own weights on ten measures, see which university comes top, download its card | [`world/`](world/README.md) |
 | [Make any university #1](https://sthsci.github.io/cooked-whatif/universities/number-one.html) | The smallest change to a real league table's recipe that puts a university on top, with a fudge meter and a believability score | [`universities/`](universities/README.md), [`world/`](world/README.md#make-your-university-1-world-edition) |
@@ -40,6 +40,7 @@ The tags under a page's title say how its figures were made:
 |---|---|---|---|
 | [Europe](https://sthsci.github.io/cooked-whatif/europe/) | 1,093 in 48 countries, from Iceland to Russia | Graduates by field for the UK (Graduate Outcomes) and for the EU, Switzerland, Norway, Serbia, Kosovo and Montenegro (ETER); estimated from research output elsewhere | [`europe/`](europe/) |
 | [North America](https://sthsci.github.io/cooked-whatif/north-america/) | 801 in the US, Canada and Mexico | Graduates by field, from IPEDS and Statistics Canada; estimated from research output for Mexico | [`north-america/`](north-america/) |
+| [South America](https://sthsci.github.io/cooked-whatif/south-america/) | 197 in 9 countries, 116 of them in Brazil | Estimated from research output: no country here publishes graduates by university and field in a form this site can use | [`south-america/`](south-america/) |
 | [Africa](https://sthsci.github.io/cooked-whatif/africa/) | 202 in 50 countries, Egypt among them | Estimated from research output: no country here publishes graduates by university and field in a form this site can use | [`africa/`](africa/) |
 | [Middle East](https://sthsci.github.io/cooked-whatif/middle-east/) | 286 | Graduates by faculty for Turkey, from YÖK; estimated from research output elsewhere | [`middle-east/`](middle-east/README.md) |
 | [South and Southeast Asia](https://sthsci.github.io/cooked-whatif/south-asia/) | 564 in 13 countries | Estimated from research output: no country here publishes graduates by university and field | [`south-asia/`](south-asia/README.md) |
@@ -83,12 +84,12 @@ Use the [project DOI](https://doi.org/10.5281/zenodo.25598877) to cite the proje
 
 For the December 2026 edition, cite the archived version below.
 
-> Marsian, J. (2026). *High-Dimensional Universities: an open analysis of 3,793 universities* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25598878
+> Marsian, J. (2026). *High-Dimensional Universities: an open analysis of 3,990 universities* (Version 2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25598878
 
 ```bibtex
 @misc{hdu2026,
   author    = {Marsian, Jiggle},
-  title     = {High-Dimensional Universities: an open analysis of 3,793 universities},
+  title     = {High-Dimensional Universities: an open analysis of 3,990 universities},
   year      = {2026},
   version   = {2026.12},
   publisher = {Zenodo},
@@ -116,7 +117,7 @@ assets/                  shared by every page
 university/, methods/, visitors/     profiles; how it works; visits to the site
 world/                   the pool of all regions (data.js), the atlas (atlas.js, atlas-bonsai.js), tuition, and the scripts
                          for estimated subject mixes, profile groups and retractions
-europe/ north-america/ africa/ anz/ east-asia/ south-asia/ middle-east/
+europe/ north-america/ south-america/ africa/ anz/ east-asia/ south-asia/ middle-east/
                          one regional edition each: page, data.js, source data and build scripts; the first three pages are made
                          from the Middle East's by scripts/region_page.py
 universities/ eu/ us/ canada/
