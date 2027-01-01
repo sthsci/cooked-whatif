@@ -4,22 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research funding: which universities win the grants</title>
-<meta name="description" content="Universities ranked by the research grants they win, funder by funder: the ERC, the UK's research councils, NIH and NSF, the national funders of East Asia and Singapore, and, listed apart, charities and foundations around the world, such as Wellcome, Novo Nordisk and Volkswagen, and companies, such as Pfizer and Roche. From open records. Built with Claude as a test.">
+<meta name="description" content="Universities ranked by the research grants they win, funder by funder: the ERC, the UK's research councils, NIH and NSF, the national funders of East Asia and Singapore, and, listed apart, charities, foundations and academies such as Wellcome, Leverhulme and the Royal Society. From open grant records. Built with Claude as a test.">
 <script src="../assets/nav.js?v=5561b131"></script>
 <link rel="stylesheet" href="../students/students.css?v=b649e83a">
 <link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
 <style>
 .pick { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 7px 14px; margin: 0 0 16px; align-items: baseline; }
 .pick > span { font-size: 12.5px; color: var(--ink-3); }
-.pick .chips { margin: 0; } .pick .chips button { padding: 4px 11px; } .pick .chips[hidden] { display: none; }
-.pick .chips small { font-size: 11px; opacity: .75; }
-.ft tr.gh th { padding: 14px 10px 5px; font-weight: 650; color: var(--ink); } .ft th small, .ft td small { font-size: 12px; font-weight: 400; color: var(--ink-3); }
+.pick .chips { margin: 0; } .pick .chips button { padding: 4px 11px; }
 .fh { margin: 0 0 4px; font-size: 18px; } .fh small { font-size: 14px; font-weight: 500; color: var(--ink-2); }
 .about { color: var(--ink-2); font-size: 14px; margin: 0 0 8px; max-width: 900px; }
 .about.care { border-left: 3px solid var(--line); padding-left: 11px; }
 .board .bar { margin-top: 14px; }
 .ft th[scope="row"] { min-width: 210px; white-space: normal; }
-.board .ft tbody th, #pt tbody th { padding-left: 46px; text-indent: -34px; }
+#bp .ft tbody th, #bc .ft tbody th, #pt tbody th { padding-left: 46px; text-indent: -34px; }
 .ft .r { display: inline-block; min-width: 34px; text-indent: 0; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .ft tbody th a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .ft td.b { width: 34%; } .ft td.b i { display: block; height: 11px; min-width: 1px; border-radius: 0 4px 4px 0; background: var(--a); }
@@ -32,7 +30,7 @@ html[data-access="on"] .ft td.b i { box-shadow: inset 0 0 0 1px var(--ink); }
 @media (max-width: 640px) {
   .pick { grid-template-columns: minmax(0, 1fr); gap: 3px; } .pick .chips { margin-bottom: 9px; }
   .ft td.b, .ft thead th.b, .ft .pc { display: none; } .ft th[scope="row"] { min-width: 150px; }
-  .board .ft tbody th, #pt tbody th { padding-left: 39px; text-indent: -27px; } .ft .r { min-width: 27px; }
+  #bp .ft tbody th, #bc .ft tbody th, #pt tbody th { padding-left: 39px; text-indent: -27px; } .ft .r { min-width: 27px; }
 }
 </style>
 <!-- brand -->
@@ -61,7 +59,7 @@ html[data-access="on"] .ft td.b i { box-shadow: inset 0 0 0 1px var(--ink); }
 <link rel="stylesheet" href="../assets/brand.css?v=5561b131">
 <script src="../assets/motion.js?v=5561b131" defer></script>
 <script src="../assets/savechart.js?v=5561b131" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Research funding: which universities win the grants","description":"Universities ranked by the research grants they win, funder by funder: the ERC, the UK's research councils, NIH and NSF, the national funders of East Asia and Singapore, and, listed apart, charities and foundations around the world, such as Wellcome, Novo Nordisk and Volkswagen, and companies, such as Pfizer and Roche. From open records. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/funding/","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://cordis.europa.eu","https://gtr.ukri.org","https://reporter.nih.gov/exporter","https://www.usaspending.gov","https://www.jsps.go.jp/j-grantsinaid/27_kdata/","https://www.data.go.kr/data/15153458/fileData.do","https://www.nrf.gov.sg","https://wsts.nstc.gov.tw/STSWeb/academia/AcademiaInquire.aspx?language=E&sys=PR","https://www.threesixtygiving.org","https://europepmc.org/grantfinder","https://www.leverhulme.ac.uk","https://royalsociety.org/news/","https://www.gatesfoundation.org/about/committed-grants","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.1145/2629489","https://nces.ed.gov/ipeds/","https://data.worldbank.org/indicator/SP.POP.TOTL","https://pappasgj.github.io/erc-ranking/"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,990 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/funding","encodingFormat":"text/csv"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Research funding: which universities win the grants","description":"Universities ranked by the research grants they win, funder by funder: the ERC, the UK's research councils, NIH and NSF, the national funders of East Asia and Singapore, and, listed apart, charities, foundations and academies such as Wellcome, Leverhulme and the Royal Society. From open grant records. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/funding/","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://cordis.europa.eu","https://gtr.ukri.org","https://reporter.nih.gov/exporter","https://www.usaspending.gov","https://www.jsps.go.jp/j-grantsinaid/27_kdata/","https://www.data.go.kr/data/15153458/fileData.do","https://www.nrf.gov.sg","https://wsts.nstc.gov.tw/STSWeb/academia/AcademiaInquire.aspx?language=E&sys=PR","https://www.threesixtygiving.org","https://europepmc.org/grantfinder","https://www.leverhulme.ac.uk","https://royalsociety.org/news/","https://www.gatesfoundation.org/about/committed-grants","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.1145/2629489","https://nces.ed.gov/ipeds/","https://data.worldbank.org/indicator/SP.POP.TOTL","https://pappasgj.github.io/erc-ranking/"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,990 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/funding","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -70,8 +68,8 @@ html[data-access="on"] .ft td.b i { box-shadow: inset 0 0 0 1px var(--ink); }
   <header>
     <span class="kicker">Research funding · funder by funder</span>
     <h1>Which universities win the grants</h1>
-    <p class="lede">Universities compete for grants to pay for much of their research. This page ranks them by the grants of <b id="nF"></b> funders, one funder at a time: public funders first, then charities, foundations and academies, then what companies pay.</p>
-    <p class="notice"><b>Compare universities within a funder, not across funders.</b> Each funder counts differently, covers different years and pays in its own currency, and a company's payment for a trial is not a grant. Big universities win more because they are big: nothing here is divided by staff or students.</p>
+    <p class="lede">Universities compete for grants to pay for much of their research. This page ranks them by the grants of <b id="nF"></b> funders, one funder at a time: public funders first, then charities, foundations and academies on their own.</p>
+    <p class="notice"><b>Compare universities within a funder, not across funders.</b> Each funder counts differently, covers different years and pays in its own currency. Big universities win more because they are big: nothing here is divided by staff or students.</p>
     <div class="tiles" id="tiles"></div>
   </header>
 
@@ -91,19 +89,13 @@ html[data-access="on"] .ft td.b i { box-shadow: inset 0 0 0 1px var(--ink); }
 
   <section id="charities">
     <h2>Charities, foundations and academies</h2>
-    <p class="sub">Listed apart from public funders. Some give from an endowment or from the shares they hold in a company, as Wellcome and the Novo Nordisk Foundation do; most medical charities give what people donate; the Royal Society is an academy that passes on mostly public money. Choose a place first, then a funder. Where universities report what all charities together gave them, that total stands first.</p>
+    <p class="sub">Listed apart from public funders. Wellcome, the Gates Foundation, Leverhulme, Wolfson and Nuffield give from endowments, and the medical charities mostly from donations. The Royal Society is an academy that passes on mostly public money.</p>
     <div class="board" id="bc"></div>
-  </section>
-
-  <section id="companies">
-    <h2>Companies</h2>
-    <p class="sub">What companies pay universities for research. Few companies publish it themselves, so these figures come from laws, surveys and a register: what drug and device makers must report in the United States, what universities in six places say that all companies paid them, and the trials that a company takes part in. These are different measures: do not add them, and do not compare one with another.</p>
-    <div class="board" id="bb"></div>
   </section>
 
   <section id="one">
     <h2>One university, every funder</h2>
-    <p class="sub">Where a university stands with each funder that we found it with, over all the years held. Totals of all companies or all charities are in the list too, and include some of the funders beside them.</p>
+    <p class="sub">Where a university stands with each funder that we found it with, over all the years held.</p>
     <div class="bar"><label>University<input type="search" id="find" list="names" placeholder="e.g. Imperial" autocomplete="off" size="34"></label></div>
     <datalist id="names"></datalist>
     <h3 id="oh" class="fh"></h3>
