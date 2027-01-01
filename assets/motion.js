@@ -32,7 +32,7 @@
 
   // ---- a ripple from where a button was pressed
   document.addEventListener("pointerdown", e => {
-    const b = e.target.closest ? e.target.closest(".bigbtn, .btn, .copy, .cta a, .links a.go") : null;
+    const b = e.target.closest ? e.target.closest(".btn, .copy, .cta a, .links a.go") : null;
     if (!b || b.disabled) return;
     const r = b.getBoundingClientRect(), s = document.createElement("i");
     s.className = "ripple"; s.style.left = `${e.clientX - r.left}px`; s.style.top = `${e.clientY - r.top}px`;

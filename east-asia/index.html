@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
 <script src="../assets/figure.js?v=86c174cb"></script>
-<script src="../assets/nav.js?v=9e8dc399"></script>
+<script src="../assets/nav.js?v=5561b131"></script>
 <style>
 :root {
   color-scheme: light;
@@ -219,7 +219,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
 <link rel="manifest" href="../assets/brand/site.webmanifest">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#172726" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1c1d21" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://sthsci.github.io/cooked-whatif/east-asia/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
@@ -235,10 +235,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2027/01/01">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=9e8dc399"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=9e8dc399">
-<script src="../assets/motion.js?v=9e8dc399" defer></script>
-<script src="../assets/savechart.js?v=9e8dc399" defer></script>
+<script src="../assets/paint.js?v=5561b131"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=5561b131">
+<script src="../assets/motion.js?v=5561b131" defer></script>
+<script src="../assets/savechart.js?v=5561b131" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Exposure of Universities in Mainland China, Japan, Taiwan, South Korea, Hong Kong and Macau","description":"How exposed to AI is your university? 797 universities in mainland China, Japan, Taiwan, South Korea and Hong Kong (and Macau), placed by the AI exposure of their fields of study (graduate data where it is open, estimated from research output for mainland China and Macau), fame, research and more, explored with PCA, UMAP and a Bonsai tree. After the chart 你的大学要凉了吗？ by @lesliedqbb; built with Claude (Opus 5.5) as a test.","url":"https://sthsci.github.io/cooked-whatif/east-asia/","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://www.data.go.kr","https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.1145/2629489","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,990 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/east-asia","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
@@ -325,7 +325,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       </div>
       <div class="res"><h3>What makes each family different</h3>
         <div class="wide"><svg id="famHeat" viewBox="0 0 520 300" role="img" aria-label="Average standardised value of each measure in each Bonsai family"></svg></div>
-        <p class="note">Average standardised score (z) of each family on each measure: peach to red (+) is above the average university, blue-green (−) is below. Hover a cell for the value.</p>
+        <p class="note">Average standardised score (z) of each family on each measure: peach to red (+) is above the average university, blue (−) is below. Hover a cell for the value.</p>
       </div>
     </div>
     <div class="famcards" id="famcards"></div>
@@ -353,7 +353,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     </div>
     <div class="resgrid">
       <div class="res"><h3>How each ranking lines up with the measures</h3><div class="wide"><svg id="rankHeat" viewBox="0 0 600 300" role="img" aria-label="Correlation between each league table and each measure"></svg></div>
-        <p class="note">Spearman's ρ between position in each ranking and each measure, over the universities that ranking places. Peach to red (+): universities placed higher score higher on the measure. Blue-green (−): they score lower. Hover a cell for the value.</p></div>
+        <p class="note">Spearman's ρ between position in each ranking and each measure, over the universities that ranking places. Peach to red (+): universities placed higher score higher on the measure. Blue (−): they score lower. Hover a cell for the value.</p></div>
       <div class="res"><h3>Do the rankings agree with each other?</h3><div class="wide"><svg id="rankAgree" viewBox="0 0 420 400" role="img" aria-label="Agreement between league tables"></svg></div>
         <p class="note">Spearman's ρ between the positions two rankings give the universities they both place.</p></div>
     </div>
@@ -546,15 +546,15 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const css = name => cssCache[name] || (cssCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim());
   // the scales of assets/paint.js
   const PALETTES = {
-    mint: { name: "Mint to dark blue" },
+    blue: { name: "Pale to dark blue" },
     coral: { name: "Peach to red" },
     lilac: { name: "Lilac" },
-    split: { name: "Blue-green to red (two sides of the median)", div: true },
+    split: { name: "Blue to red (two sides of the median)", div: true },
   };
-  const OLD_PAL = { iridescent: "mint", ylorbr: "coral", incandescent: "lilac", sunset: "split", viridis: "mint", cividis: "mint", plasma: "lilac", reds: "coral", diverging: "split" };  // the names in older links
+  const OLD_PAL = { mint: "blue", iridescent: "blue", ylorbr: "coral", incandescent: "lilac", sunset: "split", viridis: "blue", cividis: "blue", plasma: "lilac", reds: "coral", diverging: "split" };  // the names in older links
 
   const state = {
-    view: "map", x: "ai", y: "fame", z: null, c: "level", pal: "mint",
+    view: "map", x: "ai", y: "fame", z: null, c: "level", pal: "blue",
     levels: new Set(LEVELS), field: "all", src: "all", q: "", hl: null, lengths: false,
     pinned: null, hover: null, sort: { k: "ai", dir: -1 },
   };
@@ -664,8 +664,8 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ["UMAP by place", { view: "map", x: "umap1", y: "umap2", z: null, c: "level" }],
     ["Bonsai tree", { view: "tree", c: "family" }],
     ["PCA biplot", { view: "map", x: "pc1", y: "pc2", z: null, c: "level" }],
-    ["Research output × highly cited", { view: "map", x: "pubs", y: "top10", z: null, c: "ai", pal: "mint" }],
-    ["Hands-on work × AI exposure", { view: "map", x: "physical", y: "ai", z: null, c: "health", pal: "mint" }],
+    ["Research output × highly cited", { view: "map", x: "pubs", y: "top10", z: null, c: "ai", pal: "blue" }],
+    ["Hands-on work × AI exposure", { view: "map", x: "physical", y: "ai", z: null, c: "health", pal: "blue" }],
     ["AI exposure by place", { view: "map", x: "level", y: "ai", z: null, c: "control" }],
     ["AI exposure by field data", { view: "map", x: "source", y: "ai", z: null, c: "level" }],
     ["UMAP by field data", { view: "map", x: "umap1", y: "umap2", z: null, c: "source" }],
@@ -676,7 +676,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ["AI exposure distribution", { view: "map", x: "ai", y: null, z: null, c: "level" }],
     ["3D: AI × fame × research", { view: "map", x: "ai", y: "fame", z: "pubs", c: "level" }],
     ["3D: UMAP", { view: "map", x: "umap3d1", y: "umap3d2", z: "umap3d3", c: "family" }],
-    ["3D: PCA 1 × 2 × 3", { view: "map", x: "pc1", y: "pc2", z: "pc3", c: "ai", pal: "mint" }],
+    ["3D: PCA 1 × 2 × 3", { view: "map", x: "pc1", y: "pc2", z: "pc3", c: "ai", pal: "blue" }],
   ];
   const presetsEl = document.getElementById("presets");
   PRESETS.forEach(([name, cfg]) => {
@@ -1436,7 +1436,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         if (i !== j && (Paint.on || Math.abs(r) >= 0.3)) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", Paint.on ? 8 : 9).attr("fill", Paint.ink(Paint.div(r))).text(cellNo(r));
       });
     });
-    ["Blue-green (−): move in opposite directions · peach to red (+): move together", Paint.on ? "" : "Numbers are shown where |r| ≥ 0.3"].forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
+    ["Blue (−): move in opposite directions · peach to red (+): move together", Paint.on ? "" : "Numbers are shown where |r| ≥ 0.3"].forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
     cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 38}`);
     // loadings table
     const order = PCA.dims.slice().sort((a, b) => PCA.loadings[0][b] - PCA.loadings[0][a]);
@@ -1776,13 +1776,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
       { label: "Main chart or tree (Fig. 1)", get: () => ({ chart: mode === "3d" ? { svg: svg3d() } : mode === "tree" ? treeSvg.node() : svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: mode === "tree" ? "east-asia-universities-bonsai-tree" : `east-asia-universities-${state.x}-${state.y || "1d"}${state.z ? "-" + state.z : ""}`, kicker: "Fig. 1" }) },
       { label: "PCA: variance explained", get: () => Object.assign({ chart: document.getElementById("scree"), legend: [], title: "How much each principal component explains", subtitle: `PCA of ${PCA.n} East Asian universities on ${PCA.dims.length} standardised measures.`, name: "east-asia-universities-pca-scree", kicker: "PCA" }, vb(document.getElementById("scree"))) },
       { label: "UMAP map by Bonsai family", get: () => Object.assign({ chart: document.getElementById("miniUmap"), legend: famLegend(), title: "East Asian universities on a UMAP map, coloured by Bonsai family", subtitle: "Universities close together have similar profiles across 13 measures.", name: "east-asia-universities-umap-families", kicker: "UMAP" }, vb(document.getElementById("miniUmap"))) },
-      { label: "Bonsai family profiles (heatmap)", get: () => Object.assign({ chart: document.getElementById("famHeat"), legend: [], title: "What makes each Bonsai family different", subtitle: "Average standardised score on each measure: peach to red (+) above the average university, blue-green (−) below.", name: "east-asia-universities-family-profiles", kicker: "Bonsai" }, vb(document.getElementById("famHeat"))) },
+      { label: "Bonsai family profiles (heatmap)", get: () => Object.assign({ chart: document.getElementById("famHeat"), legend: [], title: "What makes each Bonsai family different", subtitle: "Average standardised score on each measure: peach to red (+) above the average university, blue (−) below.", name: "east-asia-universities-family-profiles", kicker: "Bonsai" }, vb(document.getElementById("famHeat"))) },
       { label: "Rankings: predicted vs actual position", get: () => Object.assign({ chart: document.getElementById("rankScatter"), legend: famLegend(), title: `Where the measures put each university, and where the ${rankScope === "rank_ea" ? "world rankings" : "Leiden Ranking"} do`, subtitle: "Predicted position from a ridge regression on 13 standardised measures (20-fold cross-validation) against the actual position.", name: `east-asia-universities-${rankScope}-predicted`, kicker: "Rankings" }, vb(document.getElementById("rankScatter"))) },
       { label: "Rankings: what they reward", get: () => Object.assign({ chart: document.getElementById("rankCoef"), legend: [], title: `What the ${rankScope === "rank_ea" ? "world rankings" : "Leiden Ranking"} reward`, subtitle: "Places gained per standard deviation of each measure, all else equal (ridge regression).", name: `east-asia-universities-${rankScope}-weights`, kicker: "Rankings" }, vb(document.getElementById("rankCoef"))) },
       { label: "Rankings: position by Bonsai family", get: () => Object.assign({ chart: document.getElementById("rankFam"), legend: [], title: `${rankScope === "rank_ea" ? "World-ranking" : "Leiden"} position by Bonsai family`, subtitle: "Marks are universities; bars span the middle half of each family; ticks mark the median.", name: `east-asia-universities-${rankScope}-families`, kicker: "Rankings" }, vb(document.getElementById("rankFam"))) },
-      { label: "Rankings × measures (heatmap)", get: () => Object.assign({ chart: document.getElementById("rankHeat"), legend: [], title: "How each ranking lines up with the measures", subtitle: "Spearman ρ between position and each measure. Peach to red (+): higher-placed universities score higher. Blue-green (−): lower.", name: "east-asia-universities-rankings-heatmap", kicker: "Rankings" }, vb(document.getElementById("rankHeat"))) },
+      { label: "Rankings × measures (heatmap)", get: () => Object.assign({ chart: document.getElementById("rankHeat"), legend: [], title: "How each ranking lines up with the measures", subtitle: "Spearman ρ between position and each measure. Peach to red (+): higher-placed universities score higher. Blue (−): lower.", name: "east-asia-universities-rankings-heatmap", kicker: "Rankings" }, vb(document.getElementById("rankHeat"))) },
       { label: "Rankings: agreement", get: () => Object.assign({ chart: document.getElementById("rankAgree"), legend: [], title: "Do the rankings agree?", subtitle: "Spearman ρ between the positions two rankings give the universities they both place.", name: "east-asia-universities-rankings-agreement", kicker: "Rankings" }, vb(document.getElementById("rankAgree"))) },
-      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the measures move together", subtitle: "Pearson correlation across all universities. Blue-green (−): opposite directions; peach to red (+): together.", name: "east-asia-universities-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
+      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the measures move together", subtitle: "Pearson correlation across all universities. Blue (−): opposite directions; peach to red (+): together.", name: "east-asia-universities-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
     ],
   });
   window.__refreshFig = panel.refreshPlaceholders;

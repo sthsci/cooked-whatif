@@ -40,16 +40,16 @@
       ${hatchDefs(h1, 2.6, 0, 0.55)}${hatchDefs(h2, 2.2, 45, 0.6)}${hatchDefs(h3, 1.6, -45, 0.7)}${hatchDefs(h4, 3, 70, 0.6)}</defs>`;
     if (opts.sky !== false) s += `<g>${skyHatch(W, 600, 0)}</g>`;
     // clouds: leave white space in the sky by painting paper-coloured blobs
-    s += `<g fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="0.5" opacity="0.95">
+    s += `<g fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="0.5" opacity="0.95">
       <path d="M8,92 q14,-16 32,-6 q12,-14 30,-2 q16,-4 20,10 q-40,8 -82,-2z"/><path d="M160,160 q12,-12 28,-4 q12,-10 26,0 q14,0 16,10 q-36,6 -70,-6z"/></g>`;
     // plinth and steps
-    s += `<g stroke="currentColor" stroke-width="1" fill="var(--paper, #e6f5f0)">
+    s += `<g stroke="currentColor" stroke-width="1" fill="var(--paper, #eef0f4)">
       <rect x="62" y="600" width="116" height="20"/><rect x="70" y="582" width="100" height="18"/><rect x="78" y="566" width="84" height="16"/></g>
       <g stroke="currentColor" stroke-width="0.5"><line x1="62" x2="178" y1="606" y2="606"/><line x1="70" x2="170" y1="588" y2="588"/></g>`;
     // shaft with brick hatching and stone bands
     s += `<rect x="84" y="252" width="72" height="314" fill="url(#${h1})" stroke="currentColor" stroke-width="1.1"/>`;
     s += `<rect x="134" y="252" width="22" height="314" fill="url(#${h2})" opacity="0.9"/>`;
-    for (let y = 272; y < 560; y += 26) s += `<rect x="84" y="${y}" width="72" height="5" fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="0.6"/>`;
+    for (let y = 272; y < 560; y += 26) s += `<rect x="84" y="${y}" width="72" height="5" fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="0.6"/>`;
     s += `<g stroke="currentColor" stroke-width="0.8"><line x1="92" x2="92" y1="252" y2="566"/><line x1="148" x2="148" y1="252" y2="566"/></g>`;
     // slit windows
     [330, 408, 486].forEach(y => {
@@ -59,16 +59,16 @@
     // paired tall windows under the belfry
     s += `<path d="M100,300 V268 a7,7 0 0 1 14,0 V300 Z M126,300 V268 a7,7 0 0 1 14,0 V300 Z" fill="currentColor" opacity="0.88"/>`;
     // cornice
-    s += `<g stroke="currentColor" fill="var(--paper, #e6f5f0)"><rect x="76" y="244" width="88" height="9" stroke-width="1.1"/><rect x="80" y="238" width="80" height="6" stroke-width="0.8"/></g>`;
+    s += `<g stroke="currentColor" fill="var(--paper, #eef0f4)"><rect x="76" y="244" width="88" height="9" stroke-width="1.1"/><rect x="80" y="238" width="80" height="6" stroke-width="0.8"/></g>`;
     // belfry stage with three arched openings
     s += `<rect x="80" y="170" width="80" height="68" fill="url(#${h1})" stroke="currentColor" stroke-width="1.1"/>`;
     [86, 111, 136].forEach(x => {
-      s += `<path d="M${x},236 V193 a9,9 0 0 1 18,0 V236 Z" fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="0.9"/>`;
+      s += `<path d="M${x},236 V193 a9,9 0 0 1 18,0 V236 Z" fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="0.9"/>`;
       s += `<path d="M${x + 2},236 V194 a7,7 0 0 1 14,0 V236 Z" fill="url(#${h3})"/>`;
-      s += `<line x1="${x + 9}" x2="${x + 9}" y1="200" y2="236" stroke="var(--paper, #e6f5f0)" stroke-width="1.4"/>`;
+      s += `<line x1="${x + 9}" x2="${x + 9}" y1="200" y2="236" stroke="var(--paper, #eef0f4)" stroke-width="1.4"/>`;
     });
     // balustrade
-    s += `<rect x="74" y="160" width="92" height="10" fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="1"/>`;
+    s += `<rect x="74" y="160" width="92" height="10" fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="1"/>`;
     for (let x = 78; x < 164; x += 5) s += `<line x1="${x}" x2="${x}" y1="161" y2="169" stroke="currentColor" stroke-width="0.9"/>`;
     // corner turrets with little domes
     [[70, 100], [150, 100]].forEach(([x]) => {
@@ -81,18 +81,18 @@
     // central drum
     s += `<rect x="94" y="126" width="52" height="34" fill="url(#${h1})" stroke="currentColor" stroke-width="1.1"/>`;
     [104, 120, 136].forEach(x => { s += `<circle cx="${x}" cy="142" r="4.2" fill="currentColor" opacity="0.85"/>`; });
-    s += `<rect x="90" y="122" width="60" height="5" fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="1"/>`;
+    s += `<rect x="90" y="122" width="60" height="5" fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="1"/>`;
     // copper ogee dome with ribs, shaded on the right
     const dome = `M92,122 C92,100 104,90 112,78 C115,73 116,68 117,62 L123,62 C124,68 125,73 128,78 C136,90 148,100 148,122 Z`;
-    s += `<path d="${dome}" fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="1.2"/>`;
+    s += `<path d="${dome}" fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="1.2"/>`;
     s += `<clipPath id="${h4}c"><path d="${dome}"/></clipPath><g clip-path="url(#${h4}c)"><rect x="122" y="60" width="30" height="64" fill="url(#${h2})"/><rect x="92" y="60" width="56" height="64" fill="url(#${h1})" opacity="0.35"/></g>`;
     [[104, "C100,104 108,88 117,64"], [120, "C120,100 120,80 120,62"], [136, "C140,104 132,88 123,64"]].forEach(([x, c]) => {
       s += `<path d="M${x},122 ${c}" fill="none" stroke="currentColor" stroke-width="0.8"/>`;
     });
     // lantern, cap and finial
-    s += `<rect x="112" y="46" width="16" height="17" fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="1"/>`;
+    s += `<rect x="112" y="46" width="16" height="17" fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="1"/>`;
     s += `<path d="M116,61 V52 a2,2 0 0 1 4,0 V61 Z M121,61 V52 a2,2 0 0 1 4,0 V61Z" fill="currentColor" opacity="0.85"/>`;
-    s += `<path d="M109,46 h22 M111,46 C111,40 116,36 120,34 C124,36 129,40 129,46" fill="var(--paper, #e6f5f0)" stroke="currentColor" stroke-width="1"/>`;
+    s += `<path d="M109,46 h22 M111,46 C111,40 116,36 120,34 C124,36 129,40 129,46" fill="var(--paper, #eef0f4)" stroke="currentColor" stroke-width="1"/>`;
     s += `<line x1="${cx}" x2="${cx}" y1="34" y2="12" stroke="currentColor" stroke-width="1.2"/><circle cx="${cx}" cy="22" r="2.4" fill="currentColor"/>`;
     s += `<path d="M${cx},12 l7,3 l-7,3" fill="currentColor"/>`;
     // foreground trees and ground
@@ -111,7 +111,7 @@
     let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engraving of the Imperial Institute, South Kensington, as opened in 1893"><defs>
       ${hatchDefs(h1, 2.6, 0, 0.5)}${hatchDefs(h2, 2.2, 45, 0.6)}${hatchDefs(h3, 1.7, -45, 0.7)}</defs>`;
     s += `<g>${skyHatch(W, 190, 0)}</g>`;
-    const P = "var(--paper, #e6f5f0)";
+    const P = "var(--paper, #eef0f4)";
     // long wings
     const wing = (x0, x1, top) => {
       let w = `<rect x="${x0}" y="${top}" width="${x1 - x0}" height="${G - top}" fill="url(#${h1})" stroke="currentColor" stroke-width="1"/>`;
@@ -165,7 +165,7 @@
   // ---------------------------------------------------------------- Royal School of Mines entrance
   function rsmArch() {
     const h1 = uid("rs-h"), h2 = uid("rs-d"), h3 = uid("rs-x");
-    const W = 360, H = 300, P = "var(--paper, #e6f5f0)";
+    const W = 360, H = 300, P = "var(--paper, #eef0f4)";
     let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engraving of the Royal School of Mines entrance, Prince Consort Road"><defs>
       ${hatchDefs(h1, 2.6, 0, 0.5)}${hatchDefs(h2, 2.2, 45, 0.6)}${hatchDefs(h3, 1.6, -45, 0.7)}</defs>`;
     s += `<g>${skyHatch(W, 60, 0)}</g>`;

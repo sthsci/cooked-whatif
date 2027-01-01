@@ -69,7 +69,7 @@ Lab.models["cancer-plasticity"] = (box, L) => {
     if (open) Paint.dot(g, 6, X(best % 100), Y(Math.floor(best / 100)), 7, L.css("--gold"), { w: 1.5, ring: L.css("--ink") });
     g.strokeStyle = L.css("--card"); g.lineWidth = 5; g.strokeRect(X(off) - W / 2 - 2, Y(on) - H / 2 - 2, W + 4, H + 4); g.strokeStyle = L.css("--ink"); g.lineWidth = 2; g.strokeRect(X(off) - W / 2 - 2, Y(on) - H / 2 - 2, W + 4, H + 4);
   });
-  L.add(side, "p", "fine", "Each square is a schedule, coloured by the cells left on day 100. The frame is yours; the salmon mark, once you show them all, is the best. A toy, not advice: real treatment is for doctors and trials.");
+  L.add(side, "p", "fine", "Each square is a schedule, coloured by the cells left on day 100. The frame is yours; the coral mark, once you show them all, is the best. A toy, not advice: real treatment is for doctors and trials.");
   const time = L.clock(box, s => { if (day >= DAYS) return time.set(false); day = Math.min(DAYS, day + s * (off ? Math.min(9, 2.2 * (on + off)) : 9)); S.draw(); }); // slower for short cycles, so that the drug does not flicker
   time.heard.push(v => { if (v && day >= DAYS) day = 0; });
   L.play(row, time); const all = L.button(row, "Show all schedules", () => { open = !open; all.textContent = open ? "Hide them again" : "Show all schedules"; C.draw(); });

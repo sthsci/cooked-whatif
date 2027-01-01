@@ -97,7 +97,7 @@
     const k = state.by;
     if (MEAS[k].kind === "cat") { const i = k === "ed" ? EDS.indexOf(u[I.ed]) : u[I.group]; return i < 0 ? css("--ink-3") : CAT(i); }
     const v = u[I[k]]; if (v == null) return "";
-    return k === "ai" ? Paint.div((norm(v) - .5) * 2, "split") : Paint.seq(norm(v), RAMP[k] || "mint");
+    return k === "ai" ? Paint.div((norm(v) - .5) * 2, "split") : Paint.seq(norm(v), RAMP[k] || "blue");
   }
   const shapeOf = u => MEAS[state.by].kind !== "cat" ? 0 : state.by === "ed" ? (Paint.REGION[u[I.ed]] ?? 8) : u[I.group] % 9;
 
@@ -129,7 +129,7 @@
       ink = Halftone.inks(keys().map((key, i) => { shape.set(CAT(i), key.shape); return [CAT(i), at.filter((_, j) => String(keyOf(order[j])) === String(key.id))]; }), W, H, blur, bare);
     } else {                                                                   // the average of the universities around that have a figure
       const some = at.map((p, j) => [p[0], p[1], order[j][I[state.by]]]).filter(p => p[2] != null).map(p => [p[0], p[1], norm(p[2])]);
-      const n = Halftone.field(some.map(p => [p[0], p[1]]), W, H, blur), sum = Halftone.field(some, W, H, blur), ramp = d => state.by === "ai" ? Paint.div((d - .5) * 2, "split") : Paint.seq(d, RAMP[state.by] || "mint"), hues = Array.from({ length: 33 }, (_, i) => ramp(i / 32));
+      const n = Halftone.field(some.map(p => [p[0], p[1]]), W, H, blur), sum = Halftone.field(some, W, H, blur), ramp = d => state.by === "ai" ? Paint.div((d - .5) * 2, "split") : Paint.seq(d, RAMP[state.by] || "blue"), hues = Array.from({ length: 33 }, (_, i) => ramp(i / 32));
       ink = (x, y) => { const v = n.at(x, y); return v < .04 ? bare : hues[Math.round(Math.max(0, Math.min(1, sum.at(x, y) / v)) * 32)]; };
     }
     Halftone.screen(g, { w: W, h: H, cell: W < 560 ? 3.6 : 5.6, ox: sx([0, 0]), oy: sy([0, 0]), ink, tone: (x, y) => on(x, y) ? .06 + .94 * Math.min(1, Math.pow(all.at(x, y) / full, .6)) : 0,
@@ -184,7 +184,7 @@
       box.querySelectorAll("button").forEach(b => b.onclick = () => { const id = b.dataset.key; state.off.has(id) ? state.off.delete(id) : state.off.add(id); drawKeys(); draw(); });
     } else {
       range();
-      const f = v => k === "ai" ? Paint.div((norm(v) - .5) * 2, "split") : Paint.seq(norm(v), RAMP[k] || "mint");
+      const f = v => k === "ai" ? Paint.div((norm(v) - .5) * 2, "split") : Paint.seq(norm(v), RAMP[k] || "blue");
       add(`<span class="ramp">${m.fmt(lo)} <i style="background:${Paint.gradient(t => f(lo + (hi - lo) * t))}"></i> ${m.fmt(hi)}${hi < Math.max(...U.map(u => u[I[k]] ?? 0)) ? " and more" : ""}</span>`);
       add(`<span class="ramp"><svg class="mk" width="12" height="12" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="5" fill="none" stroke="${css("--ink-3")}" stroke-width="1.6"/></svg> no figure</span>`);
     }

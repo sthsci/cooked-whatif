@@ -28,14 +28,14 @@ window.Paint = (function () {
   // ---------------------------------------------------------------- scales, from the same hues; each gets steadily darker, so it also works in grey
   const S = s => s.split(" ").map(h => [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)));
   const SCALE = {
-    mint: S("F2FBF8 DFF4EE C4E9E0 A4DCD1 82CDC8 5FBBC0 42A6B5 2F8FA6 287895 2D6183 344C70 2F3A5A"),       // more of something, the usual one
+    blue: S("F4F9FD DEEEF9 BFDFF3 95CAEA 66B0DD 3C94CB 2C79B3 315F98 34497A 2C3A62 212A47"),            // more of something, the usual one
     coral: S("FEF4F0 FDE3DA FBCFC0 F8B7A2 F39B7F EC7A5E E0573F C23B25 942A1A 651C12"),                     // tuition, retractions
     lilac: S("F5F5FB E5E7F3 D0D5E8 B7BEDA 9CA5C8 8491B4 6E79A2 5B628E 494C77 37375C"),                     // a third, beside the other two
-    split: S("1B5C70 21788F 2F9DB4 6BBFCF A9DBE3 EDF1EE FAD5C8 F7B39C EE7F5F D9482F 9E2C1A"),              // two sides of a middle
+    split: S("1F3A6E 2F5C9E 4F8CC9 93BFE3 CFE3F3 F4F4F5 FBD9CE F6B09A EA7F62 D0452C 951F10"),              // two sides of a middle, neutral in the middle
   };
   const mix = (name, t) => { const L = SCALE[name], p = Math.max(0, Math.min(1, t)) * (L.length - 1), i = Math.min(L.length - 2, Math.floor(p)), f = p - i; return `rgb(${L[i].map((v, k) => Math.round(v + (L[i + 1][k] - v) * f)).join(",")})`; };
   /* More is darker on a light page and lighter on a dark one, so that the most always stands out. t runs from 0 to 1. */
-  const seq = (t, name = "mint") => { const q = Math.max(0, Math.min(1, t)); return mix(name, dark() ? .9 * (1 - q) : .1 + q * .85); };
+  const seq = (t, name = "blue") => { const q = Math.max(0, Math.min(1, t)); return mix(name, dark() ? .9 * (1 - q) : .1 + q * .85); };
   /* Below and above a middle: t runs from -1 to 1. Without the darkest step at either end. */
   const div = (t, name = "split") => mix(name, .5 + .4 * Math.max(-1, Math.min(1, t)));
   const gradient = (f, a = 0, b = 1, n = 12) => `linear-gradient(90deg, ${Array.from({ length: n + 1 }, (_, i) => f(a + (b - a) * i / n)).join(", ")})`;

@@ -125,8 +125,8 @@ HAND = {
 }
 EYE = (round(x(.43), 1), round(y(.36), 1))
 # The same colours as --dodo-… in assets/brand.css
-LIGHT = dict(body="#0f9488", face="#d5f1e9", bill="#fbb092", hook="#e64b35", toes="#f39b7f", tail="#4dbbd5", wing="#91d1c2", white="#ffffff", line="#10302e")
-DARK = dict(LIGHT, body="#3bb39c", face="#d8f5ed", bill="#fbb096", hook="#f0684c", toes="#fbb096", tail="#7fd6ec", wing="#c9efe5", line="#0d1716")
+LIGHT = dict(body="#52648f", face="#e4e8f1", bill="#f7b49f", hook="#e64b35", toes="#f39b7f", tail="#4dbbd5", wing="#a9b5d1", white="#ffffff", line="#1c1d20")
+DARK = dict(LIGHT, body="#7d8fbd", face="#e8ecf6", bill="#fbb8a4", hook="#f0654c", toes="#f7a58c", tail="#8ad6ea", wing="#c9d2e8", line="#111214")
 
 
 def drawing(d, c, mouth=True):
@@ -159,7 +159,7 @@ def tile(d, size=64, r=14):
     """The app icon: the head on a pale tile."""
     k = size / 60
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {size} {size}" width="{size}" height="{size}">{TITLE}<defs><clipPath id="t"><rect width="{size}" height="{size}" rx="{r}"/></clipPath></defs>'
-            f'<g clip-path="url(#t)"><rect width="{size}" height="{size}" fill="#e6f5f0"/><g transform="scale({k:.4f}) translate(-41.5 6)">{drawing(d, dict(LIGHT, tail="none", wing="none"), mouth=False)}</g></g></svg>\n')
+            f'<g clip-path="url(#t)"><rect width="{size}" height="{size}" fill="#eef0f4"/><g transform="scale({k:.4f}) translate(-41.5 6)">{drawing(d, dict(LIGHT, tail="none", wing="none"), mouth=False)}</g></g></svg>\n')
 
 
 def png(svg_text, out, w, h, bg="transparent"):
@@ -186,7 +186,7 @@ def files(d):
     """Every picture of the bird, from its outlines."""
     (OUT / "dodo.svg").write_text(svg(drawing(d, LIGHT)))
     (OUT / "dodo-dark.svg").write_text(svg(drawing(d, DARK)))
-    (OUT / "dodo-mono.svg").write_text(svg(mono(d, "#007c75")))
+    (OUT / "dodo-mono.svg").write_text(svg(mono(d, "#2b2d33")))
     (OUT / "favicon.svg").write_text(tile(d))
     for s in (32, 180, 192, 512):
         png(tile(d, 64, 0 if s == 180 else 14), OUT / f"icon-{s}.png", s, s)

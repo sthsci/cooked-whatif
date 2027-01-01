@@ -50,6 +50,7 @@ window.SOURCES = {
   ucas: ["UCAS end-of-cycle data, as listed on Wikipedia", "applications to nine UK universities, 2014–2025", "", "https://www.ucas.com/data-and-analysis", ""],
   ggsci: ["ggsci, scientific journal colour palettes", "the hues of the Nature journals, from which this site's colours start", "", "https://nanx.me/ggsci/", "", "Nan Xiao"],
   tol: ["Paul Tol's colour schemes", "his formulas for how colour-blind readers see a colour", "", "https://sronpersonalpages.nl/~pault/", ""],
+  sciskills: ["Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents", "the guide to scientific figures behind the white page, the contrast of the marks and the scales", "10.48550/arXiv.2609.00065", "https://github.com/K-Dense-AI/scientific-agent-skills", "", "Kassis, Agarwal, He, Patel and Brueckner", "paper"],
   bonsai: ["Bonsai", "the tree, with error bars taken into account", "10.1038/s41587-026-03220-2", "https://github.com/dhdegroot/Bonsai-data-representation", "", "de Groot, Morillo Leonardo, Pachkov and van Nimwegen", "paper"],
   xd: ["Extreme deconvolution", "the mixture model behind one set of profile groups", "10.1214/10-AOAS439", "", "", "Bovy, Hogg and Roweis", "paper"],
   mfa: ["Multiple factor analysis", "one vote per block of related measures", "10.1002/wics.1246", "", "", "Abdi, Williams and Valentin", "paper"],

@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2027-01-01", UPDATED = RELEASE.slice(0, 10);
+  const UPDATED = "2027-01-01";
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -17,10 +17,9 @@
   const NAME = "High-Dimensional Universities: an open analysis of 3,990 universities";
   const REPO = "https://github.com/sthsci/cooked-whatif", SITE = "https://sthsci.github.io/cooked-whatif/";
   const ONLINE = location.hostname === "sthsci.github.io";
-  // Presses of the update button and visits are counted by Abacus (abacus.jasoncameron.dev), a free counter: numbers only, no
+  // Visits are counted by Abacus (abacus.jasoncameron.dev), a free counter: numbers only, no
   // sign-in, no names, no cookies. Anywhere but on the live site a separate test space is used.
   const ABACUS = "https://abacus.jasoncameron.dev/", SPACE = `cooked-whatif${ONLINE ? "" : "-test"}`;
-  const ASKS = `${ABACUS}%/${SPACE}/update-${RELEASE}`;
 
   // ================================================================ the pages: key, address, name, a line for the menu
   const PAGES = [
@@ -338,37 +337,15 @@
   document.addEventListener("pointerdown", e => { if (wide.matches) document.querySelectorAll(".navmenu.open").forEach(b => { if (!b.contains(e.target) && b.close) b.close(); }); });
   window.addEventListener("hashchange", bar);
 
-  // ================================================================ when the site was last updated, and a button that asks for an update
+  // ================================================================ when the site was last updated
   function updated() {
     const wrap = document.querySelector(".wrap");
     if (!nav() || !wrap || document.getElementById("updated")) return;
     const days = Math.max(0, Math.round((new Date().setHours(12, 0, 0, 0) - new Date(UPDATED + "T12:00:00")) / 864e5));
     const ago = days === 0 ? "today" : days === 1 ? "yesterday" : days < 60 ? `${days} days ago` : `about ${Math.round(days / 30.4)} months ago`;
-    const box = document.createElement("section");
-    box.id = "updated"; box.className = "updated"; box.setAttribute("aria-label", "Last update of this site");
-    box.innerHTML = `<div class="when">${ICON.edition}<span>This site was last updated</span><b><time datetime="${UPDATED}">${day(UPDATED)}</time></b><span>${ago} · edition ${EDITION}</span></div>` +
-      `<div class="ask"><button type="button" class="bigbtn run">Ask for an update</button><div class="asked" role="status"></div></div>`;
-    wrap.prepend(box);
-    const btn = box.querySelector("button"), out = box.querySelector(".asked"), KEY = "update-asked";
-    let mine = false, n = null;
-    try { mine = localStorage.getItem(KEY) === RELEASE; } catch (e) { /* storage is off: the button simply works again next time */ }
-    const issue = `${REPO}/issues/new?` + new URLSearchParams({ title: "Please update the site",
-      body: `@sthsci, please update this page: ${location.origin}${location.pathname}\n\nWhat is out of date or missing:\n` });
-    const show = failed => {
-      btn.disabled = mine; btn.textContent = mine ? "\u2713 You asked for an update" : "Ask for an update";
-      const tally = n === null ? "" : n === 0 ? "Nobody has asked since this update." : `<b class="num">${n.toLocaleString("en-GB")}</b> ${n === 1 ? "request" : "requests"} since this update.`;
-      out.innerHTML = (failed ? "The counter did not answer, so this was not counted. " : tally + " ") +
-        (mine || failed ? `<a href="${issue}" target="_blank" rel="noopener">Say what needs updating</a> (GitHub)` : "");
-      const num = out.querySelector(".num");
-      if (num && window.Motion) window.Motion.digits(num, n);
-    };
-    const call = what => fetch(ASKS.replace("%", what), { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store" })
-      .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : Promise.reject(r.status)).then(d => { n = Math.max(0, Number(d.value) || 0); });
-    btn.addEventListener("click", () => {
-      btn.disabled = true; btn.textContent = "Sending\u2026";
-      call("hit").then(() => { mine = true; try { localStorage.setItem(KEY, RELEASE); } catch (e) { /* as above */ } show(); }, () => show(true));
-    });
-    show(); call("get").then(() => show(), () => {});
+    const line = document.createElement("p");
+    line.id = "updated"; line.className = "updated"; line.innerHTML = `Last updated <time datetime="${UPDATED}">${day(UPDATED)}</time>, ${ago}`;
+    wrap.prepend(line);
   }
 
   // ================================================================ tags under the title

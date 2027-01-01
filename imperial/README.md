@@ -26,7 +26,7 @@ The same 265 programmes across 15 dimensions, plus the first three components of
 - Pick an **X** axis alone for a distribution (beeswarm with the middle half shaded).
 - Add **Y** for a scatter. When one axis is a category you get a strip plot with medians.
 - Add **Z** for a 3D cloud you can drag to rotate, with drop lines to the floor for depth.
-- **Colour** by any other dimension. Number dimensions take a choice of colour map: mint to dark blue, peach to red, lilac, or blue-green to red around the median.
+- **Colour** by any other dimension. Number dimensions take a choice of colour map: pale to dark blue, peach to red, lilac, or blue to red around the median.
 
 The page also has presets, filters, search, Spearman ρ for each pair of number axes, a profile card for each programme showing its rank on every dimension, a full sortable table, and a shareable URL for every view.
 

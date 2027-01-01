@@ -86,6 +86,11 @@ references:
       - name: "McInnes, Healy, Saul and Großberger"
     doi: 10.21105/joss.00861
   - type: generic
+    title: "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents"
+    authors:
+      - name: "Kassis, Agarwal, He, Patel and Brueckner"
+    doi: 10.48550/arXiv.2609.00065
+  - type: generic
     title: "Bonsai"
     authors:
       - name: "de Groot, Morillo Leonardo, Pachkov and van Nimwegen"
