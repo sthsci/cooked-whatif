@@ -13,9 +13,13 @@ output is committed. Rerunning it on a newer map gives another animal, or none.
     python3 scripts/logo.py          # needs numpy, scipy, contourpy, Pillow, and Chrome for the PNG icons
     python3 scripts/logo.py --mark      # only copies the finished drawing into assets/nav.js
     python3 scripts/logo.py --colours   # draws every file again from the stored outline, after a change of colours
+    python3 scripts/logo.py --cow       # draws only the cow of the unturned map again
     python3 scripts/logo.py --groups    # gives every dot of the home page's map its present profile group; run after world/scripts/embed_world.py
 
-Writes assets/brand/: dodo.svg, dodo-dark.svg, dodo-mono.svg, favicon.svg, icon-*.png and dodo-map.js (the turned map
+Left unturned, the same map makes 牛牛 (niúniú), a cow's face: its outline is the head, one ear and the muzzle; the horns, the
+other ear, the eyes, the nostrils, the mouth and the tuft of hair are by hand. It is stored beside the dodo, in dodo-map.js.
+
+Writes assets/brand/: niuniu.svg, dodo.svg, dodo-dark.svg, dodo-mono.svg, favicon.svg, icon-*.png and dodo-map.js (the turned map
 itself, for the home page), and puts the drawing into assets/nav.js.
 """
 import csv
@@ -75,7 +79,9 @@ def regroup():
     """The dots stay where they were; which profile group each university is in changes whenever the groups are made again."""
     f = OUT / "dodo-map.js"; text = f.read_text(); head, d = text[:text.index("window.DODO")], json.loads(re.search(r"window\.DODO = (\{.*\});", text, re.S).group(1))
     now = {r["id"]: r["km_group_name"] for r in csv.DictReader(open(ROOT / "world" / "data" / "atlas.csv"))}
-    names = list(dict.fromkeys(now.values())); ids = (OUT / "dodo-ids.txt").read_text().split()        # the universities of the dots, in their order
+    rows = csv.DictReader(open(ROOT / "world" / "data" / "atlas.csv"))
+    names = [n for _, n in sorted({(int(r["km_group"]), r["km_group_name"]) for r in rows})]                                         # in the atlas's order, which is also the order of the colours --g0, --g1, …
+    ids = (OUT / "dodo-ids.txt").read_text().split()        # the universities of the dots, in their order
     assert len(ids) == len(d["g"]) and len(names) < 10
     d["groups"], d["g"] = names, "".join(str(names.index(now[i])) for i in ids)
     f.write_text(head + "window.DODO = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n"); print(len(ids), "dots,", names)
@@ -148,6 +154,37 @@ def mono(d, ink="currentColor"):
             f'<path d="{d["toes"]}" stroke="{ink}" stroke-width="4.4" stroke-linecap="round" fill="none"/></g>')
 
 
+# ------------------------------------------------------------------ 牛牛, the cow of the unturned map; by hand, in the box of the unturned map
+COW = {
+    "horns": "M28.5 16C22.4 13.6 17.4 8.4 18.6 1C22.6 6 30 8 38.5 10.6C34.6 11.4 31.4 13.4 28.5 16ZM70.5 13.6C76.6 11.6 81.2 6.6 80 -.4C76 4.4 69 7.6 60.5 12.8C63.8 11 67.4 11 70.5 13.6Z",
+    "ear": "M72 17C79 20 86 15.5 92 16C99.5 16.8 100 25 95.5 29C90 34 82 32 74.5 34.5C76.5 28 76 22 72 17Z",
+    "inner": "M1.5 21C6 18.6 13 20.4 18.5 23.4C15 27.4 10 30.2 5.6 29.2C1.6 28 -.6 23.4 1.5 21ZM93.6 20C89 18 83 20.4 78.4 23.2C81.6 27 86.4 29.8 90.8 28.6C95 27.2 96.6 22.4 93.6 20Z",
+    "tuft": "M41.4 9.9C42 5.4 45 3.6 47.4 5.2C49.4 2.2 54 2.6 55 6.4C57.4 7 58.4 9.4 57.6 12.6C55.8 12.8 54.6 14 53.4 15.6C52 13.8 50.6 13.4 49 14.2C47.6 15 46.4 15.8 45 16.6C44.8 13.8 43.4 11.6 41.4 9.9Z",
+    "muzzle": "M33.6 62C40 56.6 60 56 67.6 61.4C71 64.4 71.6 67 68.6 70.6C62 79.6 56 85.4 48.6 85.5C38 85.2 30.6 76.6 31.3 70.4C31.8 67 32.2 64 33.6 62Z",
+    "nose": "M42.4 68.6C44.6 67.2 46.4 68.8 45.8 71.1C45.2 73.1 42.2 73.3 41.3 71.4C40.8 70.3 41.3 69.2 42.4 68.6ZM58.6 68.6C56.4 67.2 54.6 68.8 55.2 71.1C55.8 73.1 58.8 73.3 59.7 71.4C60.2 70.3 59.7 69.2 58.6 68.6Z",
+    "mouth": "M43.6 77.2C46.6 80.8 54.4 80.8 57.4 77.2",
+}
+MID = (44.64, 43.3)             # the map turns about this point
+
+
+def cow():
+    """Turns the stored outline back to the map as it was, and puts the cow beside the dodo in dodo-map.js."""
+    f = OUT / "dodo-map.js"; text = f.read_text(); start = text.index("window.DODO = "); d = json.loads(text[start + 14:text.rindex(";")])
+    t = math.radians(-TURN); c, s = math.cos(t), math.sin(t)
+    v = [float(n) for n in re.findall(r"-?\d+\.?\d*", d["parts"]["body"])]
+    q = [f"{MID[0] + (a - MID[0]) * c + (b - MID[1]) * s:.1f} {MID[1] - (a - MID[0]) * s + (b - MID[1]) * c:.1f}" for a, b in zip(v[::2], v[1::2])]
+    head = "M" + q[0] + "".join("C" + " ".join(q[i:i + 3]) for i in range(1, len(q), 3)) + "Z"
+    d["niu"] = dict(parts=dict(COW, head=head), eyes=[[36.5, 38], [62.5, 38]])
+    f.write_text(text[:start] + "window.DODO = " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    p, k = d["niu"]["parts"], LIGHT
+    (OUT / "niuniu.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -4 111 94" width="111" height="94" role="img"><title>High-Dimensional Universities: 牛牛, a cow\'s face traced from the site\'s map of universities</title>'
+        f'<path d="{p["horns"]}" fill="{k["wing"]}"/><path d="{p["ear"]}{p["head"]}" fill="{k["body"]}"/><path d="{p["inner"]}" fill="{k["bill"]}"/><path d="{p["tuft"]}" fill="{k["line"]}"/>'
+        f'<path d="{p["muzzle"]}" fill="{k["bill"]}"/><path d="{p["nose"]}" fill="{k["line"]}"/>'
+        f'<path d="{p["mouth"]}" stroke="{k["line"]}" stroke-width="1.5" fill="none" stroke-linecap="round"/>'
+        + "".join(f'<circle cx="{x}" cy="{y}" r="4.6" fill="{k["white"]}"/><circle cx="{x + .5}" cy="{y + .3}" r="2.7" fill="{k["line"]}"/>' for x, y in d["niu"]["eyes"]) + "</svg>\n")
+    print("cow put into", f.relative_to(ROOT))
+
+
 BOX = "-13 -3 119 104"          # the whole bird
 TITLE = "<title>High-Dimensional Universities: a dodo traced from the site's map of universities</title>"
 
@@ -196,6 +233,8 @@ def files(d):
 if __name__ == "__main__":
     if "--groups" in sys.argv:
         sys.exit(regroup())
+    if "--cow" in sys.argv:
+        sys.exit(cow())
     if {"--mark", "--colours"} & set(sys.argv):
         text = (OUT / "dodo-map.js").read_text()
         d = json.loads(text[text.index("window.DODO = ") + 14:text.rindex(";")])["parts"]
@@ -208,5 +247,5 @@ if __name__ == "__main__":
     (OUT / "dodo-map.js").write_text("/* The logo's map: the UMAP of edition 2026.12 turned by 120 degrees, in the drawing's 100 x 100 box. Written by scripts/logo.py. */\n"
         "window.DODO = " + json.dumps(dict(turn=TURN, groups=groups, xy=[round(float(v), 1) for u in p for v in (x(u[0]), y(u[1]))],
                                          g="".join(str(groups.index(r["km_group_name"])) for r in rows), parts=d, eye=EYE), separators=(",", ":")) + ";\n")
-    files(d)
+    files(d); cow()
     print("body path", len(d["body"]), "characters;", {f.name: f.stat().st_size for f in sorted(OUT.iterdir())})

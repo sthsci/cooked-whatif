@@ -96,7 +96,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 .search kbd { margin-left: auto; font: 600 12px/1 var(--mono); padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink-3); }
 .cta a.go { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
 .cta a { border-radius: 10px; padding: 10px 16px; background: var(--card); }
-.hmap .tabs { position: absolute; right: 0; top: 0; z-index: 2; }
+.hmap .tabs { position: absolute; right: 0; top: 0; z-index: 2; } @media (max-width: 560px) { .hmap .tabs { position: relative; display: flex; width: fit-content; margin: 0 0 6px auto; } }
 .hmap figcaption { min-height: 3.2em; }
 /* key figures */
 .facts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 26px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden; }
@@ -173,7 +173,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       <div class="cta"><a class="go" href="world/atlas.html">Explore the map</a><a href="world/map.html">See them on the world map</a><a href="university/">Browse the table</a><a href="universities/number-one.html">Make yours #1</a></div>
     </div>
     <figure class="hmap" id="heroMap">
-      <div class="tabs" role="tablist" aria-label="How to draw the map"><button type="button" role="tab" data-k="dodo" aria-selected="true">Dodo</button><button type="button" role="tab" data-k="map" aria-selected="false" tabindex="-1">Map</button></div>
+      <div class="tabs" role="tablist" aria-label="How to draw the map"><button type="button" role="tab" data-k="dodo" aria-selected="true">Dodo</button><button type="button" role="tab" data-k="niu" aria-selected="false" tabindex="-1" aria-label="牛牛, a cow" lang="zh-Hans">牛牛</button><button type="button" role="tab" data-k="map" aria-selected="false" tabindex="-1">Map</button></div>
       <canvas role="img" aria-label="Map of every university on the site, placed by similarity on eleven shared measures, marked by profile group and turned so that its outline is a dodo"></canvas>
       <div class="htip" hidden></div>
       <figcaption id="heroCap"></figcaption>
@@ -414,6 +414,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     <div class="ghead"><h2>What's new</h2><p>And how many people come: the <a href="visitors/">visitors page</a> has visits per day, where the views go and which pages get opened, counted without cookies or names.</p></div>
     <ul class="news">
       <li><time datetime="2027-01-01">1 January 2027</time><span>A plain white page with the <a href="methods/#colours">colours of the Nature journals</a> for the data, and a <a href="visitors/">visitors page</a> that opens at once.</span></li>
+      <li><time datetime="2027-01-01">1 January 2027</time><span>The map has a second animal. Turned by 120 degrees it is the dodo; left as it is, it is <a href="methods/#niuniu" lang="zh-Hans">牛牛</a>, a cow. Pick either one at the top of this page.</span></li>
       <li><time datetime="2027-01-01">1 January 2027</time><span><a href="funding/">Research funding</a>: which universities win the grants of 31 funders, one funder at a time. Public funders are the ERC, UKRI council by council, NIH and NSF in the US, and the national funders of Hong Kong, Japan, mainland China, Singapore, South Korea and Taiwan; charities, foundations and academies such as Wellcome, Leverhulme and the Royal Society are listed apart. The idea of an ERC ranking is George J. Pappas’s.</span></li>
       <li><time datetime="2026-12-30">30 December 2026</time><span><a href="south-america/">South America</a> is the eighth region: 197 universities in nine countries, 116 of them in Brazil, with the same measures, tree and rankings as the others. As in Africa, no country there publishes graduates by university and subject, so AI exposure is estimated from what each university publishes, and every mark is hollow.</span></li>
       <li><time datetime="2026-12-30">30 December 2026</time><span>Each member of the University of London now has <a href="london/ucl/">its own page</a>. A member is a university in its own right, not a department of a federation, and the twelve pages say so; the <a href="london/">federation page</a> keeps the chart that compares them.</span></li>
@@ -468,9 +469,9 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <script>window.ED_LON = window.COOKED; window.COOKED = null;</script>
 <script src="assets/region-previews.js?v=20df0a58"></script>
 <script src="visitors/coast.js?v=ca5b9053"></script>
-<script src="assets/halftone.js?v=2d134b3c"></script>
+<script src="assets/halftone.js?v=a4445e10"></script>
 <script src="world/atlas-preview.js?v=0906be6f"></script>
-<script src="assets/brand/dodo-map.js?v=d96ee347"></script>
+<script src="assets/brand/dodo-map.js?v=50e824d5"></script>
 <script src="assets/logos/list.js?v=2b4384eb"></script>
 <script src="assets/home.js?v=e35a3d1d"></script>
 <script src="research/preview.js?v=a73dc7e4"></script>
@@ -509,7 +510,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   }
   // the hero: every university on one map. The map has no up or down; turned by 120 degrees, its outline is the site's dodo
   const still = matchMedia("(prefers-reduced-motion: reduce)");
-  const H = { t: 0, want: 1, hi: null, w: 0, mx: 0, my: 0, push: 0, pushTo: 0 };  // t: 0 the usual map, 1 the dodo
+  const H = { look: "dodo", t: 0, want: 1, cow: 0, cowTo: 0, hi: null, w: 0, mx: 0, my: 0, push: 0, pushTo: 0 };  // t: 0 the usual map, 1 the dodo; cow: how much of 牛牛 is drawn on the usual map
   function hero() {
     const A = window.ED_ATLAS, D = window.DODO, box = document.getElementById("heroMap");
     if (!A || !D || !box) return;
@@ -524,14 +525,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     const short = A.groups.map(gr => gr.name.replace(/ (universities|colleges)$/, "").replace(" and ", " & "));
     const at = D.groups.map(q => A.groups.findIndex(gr => gr.name === q)), G = [...D.g].map(q => at[+q]), r = (W < 480 ? 1.9 : 2.5) * (Pt.on ? 1.25 : 1), font = `650 ${W < 480 ? 10.5 : 12}px ${css("--font")}`;
     const order = d3.range(n).sort((a, b) => A.groups[G[b]].n - A.groups[G[a]].n);  // big groups first
-    const X = new Float64Array(n), Y = new Float64Array(n), M = [1, 0, 0, 1, 0, 0];  // M: the drawing's own coordinates to the canvas, turned like the dots
+    const X = new Float64Array(n), Y = new Float64Array(n), M = [1, 0, 0, 1, 0, 0], N = [1, 0, 0, 1, 0, 0];  // M, N: the dodo's and the cow's own coordinates to the canvas, turned like the dots
     let del = null, anchor = null, frame = 0, last = 0;
     const ease = u => u * u * (3 - 2 * u);
     function place() {  // where every dot is at this moment of the turn
-      const e = ease(H.t), a = -(1 - e) * 2 * Math.PI / 3, c = Math.cos(a), s = Math.sin(a), z = k * (1.1 - .1 * e);
-      const ox = W / 2 + e * (CX - 46.5) * k, oy = Ht / 2 + e * (CY - 49) * k;
+      const e = ease(H.t), f = ease(H.cow), third = 2 * Math.PI / 3, a = -(1 - e) * third, c = Math.cos(a), s = Math.sin(a), z = k * (1.1 - .1 * e - .04 * f);
+      const ox = W / 2 + e * (CX - 46.5) * k + f * (CX - 48.5) * z, oy = Ht / 2 + e * (CY - 49) * k + f * (CY - 42.5) * z;
       for (let i = 0; i < n; i++) { const x = D.xy[2 * i] - CX, y = D.xy[2 * i + 1] - CY; X[i] = ox + (x * c + y * s) * z; Y[i] = oy + (-x * s + y * c) * z; }
-      const [p, q] = [c * z, s * z]; M[0] = p; M[1] = -q; M[2] = q; M[3] = p; M[4] = ox - CX * p - CY * q; M[5] = oy + CX * q - CY * p;
+      for (const [m, p, q] of [[M, c * z, s * z], [N, Math.cos(e * third) * z, Math.sin(e * third) * z]]) { m[0] = p; m[1] = -q; m[2] = q; m[3] = p; m[4] = ox - CX * p - CY * q; m[5] = oy + CX * q - CY * p; }
       del = null;
     }
     function settle() {
@@ -540,14 +541,18 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       anchor = A.groups.map((_, gi) => { const ids = order.filter(i => G[i] === gi), mx = d3.median(ids, i => X[i]), my = d3.median(ids, i => Y[i]); return ids[d3.minIndex(ids, i => (X[i] - mx) ** 2 + (Y[i] - my) ** 2)]; });
     }
     const PI2 = 2 * Math.PI, R = 46, skin = Halftone.bird(D, part, D.xy, k * dpr);   // the halftone of the parts no university covers
+    const eyes = D.niu.eyes, face = Object.fromEntries(Object.entries(D.niu.parts).map(([q, d]) => [q, new Path2D(d)]));
+    let hide = null;                                                           // the same for the cow, drawn when it is first asked for
+    const cowSkin = () => { if (!hide) { const t = -2 * Math.PI / 3, c = Math.cos(t), s = Math.sin(t), U = []; for (let i = 0; i < D.xy.length; i += 2) { const x = D.xy[i] - CX, y = D.xy[i + 1] - CY; U.push(CX + x * c + y * s, CY - x * s + y * c); } hide = Halftone.cow(D, part, U, k * dpr); } return hide; };
     function paint() {
       g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, Ht);
-      const a = Math.max(0, (H.t - .55) / .45), hi = H.hi;
-      const bird = () => g.setTransform(...M.map(v => v * dpr)), flat = () => g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const a = Math.max(0, (H.t - .55) / .45), cow = ease(H.cow), hi = H.hi;
+      const bird = () => g.setTransform(...M.map(v => v * dpr)), niu = () => g.setTransform(...N.map(v => v * dpr)), flat = () => g.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (a > 0) {
         bird(); g.globalAlpha = a * (hi == null ? .9 : .35);
-        g.strokeStyle = part.toes; g.lineWidth = 4.4; g.lineCap = "round"; g.stroke(path.toes); g.globalAlpha = a * (hi == null ? 1 : .35); g.drawImage(skin, -13, -3, 119, 104); flat();
+        g.strokeStyle = part.toes; g.lineWidth = 4.4; g.lineCap = "round"; g.stroke(path.toes); g.globalAlpha = a * (hi == null ? 1 : .35); g.drawImage(skin, ...Halftone.BIRD); flat();
       }
+      if (cow > 0) { niu(); g.globalAlpha = cow * (hi == null ? 1 : .35); g.drawImage(cowSkin(), ...Halftone.COW); flat(); }
       const dot = i => {
         let x = X[i], y = Y[i];
         if (H.push > 0) { const dx = x - H.mx, dy = y - H.my, d = Math.hypot(dx, dy); if (d < R && d > .01) { const m = H.push * 15 * (1 - d / R) ** 2 / d; x += dx * m; y += dy * m; } }
@@ -565,10 +570,16 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         const px = H.push > 0 ? (H.mx - W / 2) / W * 3 : .7, py = H.push > 0 ? (H.my - Ht / 2) / Ht * 2.4 : 0;
         g.fillStyle = part.line; g.beginPath(); g.arc(D.eye[0] + px, D.eye[1] + py, 2.4, 0, PI2); g.fill(); flat();
       }
+      if (cow > 0) {
+        niu(); g.globalAlpha = cow * (hi == null ? 1 : .3); g.fillStyle = g.strokeStyle = part.line; g.fill(face.nose); g.lineWidth = 1.3; g.lineCap = "round"; g.stroke(face.mouth);
+        const px = H.push > 0 ? (H.mx - W / 2) / W * 3 : .5, py = H.push > 0 ? (H.my - Ht / 2) / Ht * 2.6 : .3;
+        for (const [x, y] of eyes) { g.fillStyle = part.white; g.beginPath(); g.arc(x, y, 4.6, 0, PI2); g.fill(); g.fillStyle = part.line; g.beginPath(); g.arc(x + px, y + py, 2.7, 0, PI2); g.fill(); }
+        flat();
+      }
       g.globalAlpha = 1;
-      if (!anchor || (H.t > 0 && H.t < 1) || (H.t === 1 && hi == null && !Pt.on)) return;  // no names over the dodo until a group is picked, except in accessible mode
+      if (!anchor || (H.t > 0 && H.t < 1) || (H.cow > 0 && H.cow < 1) || ((H.t === 1 || H.cow === 1) && hi == null && !Pt.on)) return;  // no names over an animal until a group is picked, except in accessible mode
       g.font = font; g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
-      const placed = a > 0 ? [{ x: M[0] * D.eye[0] + M[2] * D.eye[1] + M[4], y: M[1] * D.eye[0] + M[3] * D.eye[1] + M[5], w: 44, h: 28 }] : [];  // not over the eye
+      const placed = a > 0 ? [{ x: M[0] * D.eye[0] + M[2] * D.eye[1] + M[4], y: M[1] * D.eye[0] + M[3] * D.eye[1] + M[5], w: 44, h: 28 }] : cow > 0 ? eyes.map(([x, y]) => ({ x: N[0] * x + N[4], y: N[3] * y + N[5], w: 44, h: 28 })) : [];  // not over an eye
       A.groups.forEach((_, gi) => {
         if (hi != null && gi !== hi) return;
         const t = short[gi], w = g.measureText(t).width + 6, x = Math.max(6 + w / 2, Math.min(W - 6 - w / 2, X[anchor[gi]]));
@@ -582,13 +593,18 @@ header.hero h1 .w + .w { animation-delay: .12s; }
       frame = 0; const dt = Math.min(50, now - last); last = now;
       let more = false;
       if (H.t !== H.want) { H.t = H.want > H.t ? Math.min(1, H.t + dt / 1500) : Math.max(0, H.t - dt / 1500); place(); if (H.t === H.want) settle(); else more = true; }
+      if (H.cow !== H.cowTo && (H.cowTo < H.cow || H.t === 0)) { H.cow = H.cowTo > H.cow ? Math.min(1, H.cow + dt / 700) : Math.max(0, H.cow - dt / 350); place(); if (H.cow === H.cowTo && H.t === H.want) settle(); }   // the cow waits until the map has turned back
+      if (H.cow !== H.cowTo) more = true;
       if (H.push !== H.pushTo) { H.push = H.pushTo > H.push ? Math.min(1, H.push + dt / 150) : Math.max(0, H.push - dt / 250); if (H.push !== H.pushTo) more = true; }
       paint(); if (more) kick();
     }
     const kick = () => { if (!frame) { last = last || performance.now(); frame = requestAnimationFrame(step); } };
-    const CAP = [`Each dot is one of ${fmt(n)} universities, placed near the ones most like it on eleven shared measures (UMAP) and marked by profile group.${n < A.pts.length ? ` The shape was traced once, so it keeps that edition's universities; the site now holds ${fmt(A.pts.length)}.` : ""} Hover a group, or click to open it in the atlas.`,
-      `The same map, turned by 120 degrees. A map like this has no up or down, and this one turns out to be a dodo: medical universities make the leg, STEM-leaning ones the head. The faint halftone between them is only shading. <a href="methods/#logo" style="color:var(--link)">Why a dodo?</a>`];
-    H.go = want => { H.want = want; cap.innerHTML = CAP[want]; tip.hidden = true; H.hi = null; if (still.matches) { H.t = want; place(); settle(); paint(); } else { last = performance.now(); kick(); } };
+    const CAP = { map: `Each dot is one of ${fmt(n)} universities, placed near the ones most like it on eleven shared measures (UMAP) and marked by profile group.${n < A.pts.length ? ` The shape was traced once, so it keeps that edition's universities; the site now holds ${fmt(A.pts.length)}.` : ""} Hover a group, or click to open it in the atlas.`,
+      niu: `The same map, not turned at all, looks back at you: <span lang="zh-Hans">牛牛</span> (niúniú), a cow. STEM-leaning universities make the muzzle, medical ones an ear. The horns, the other ear and the face are drawn by hand. <a href="methods/#niuniu" style="color:var(--link)">More about <span lang="zh-Hans">牛牛</span></a>`,
+      dodo: `The same map, turned by 120 degrees. A map like this has no up or down, and this one turns out to be a dodo: medical universities make the leg, STEM-leaning ones the head. The faint halftone between them is only shading. <a href="methods/#logo" style="color:var(--link)">Why a dodo?</a>` };
+    const SAYS = { map: "marked by profile group", niu: "marked by profile group, with the horns, an ear and the face of a cow drawn by hand", dodo: "marked by profile group and turned so that its outline is a dodo" };
+    const say = () => { cap.innerHTML = CAP[H.look]; cv.setAttribute("aria-label", `Map of every university on the site, placed by similarity on eleven shared measures, ${SAYS[H.look]}`); };
+    H.go = look => { H.look = look; H.want = +(look === "dodo"); H.cowTo = +(look === "niu"); say(); tip.hidden = true; H.hi = null; if (still.matches) { H.t = H.want; H.cow = H.cowTo; place(); settle(); paint(); } else { last = performance.now(); kick(); } };
     const links = () => keyBox.querySelectorAll("a");
     const focusGroup = hi => { if (hi === H.hi) return; H.hi = hi; if (still.matches) paint(); else kick(); links().forEach(a => a.classList.toggle("on", +a.dataset.g === hi)); };
     keyBox.innerHTML = A.groups.map((gr, i) => `<a href="world/atlas.html#c=group&amp;g=${i}" data-g="${i}" title="${gr.desc}">${Pt.icon(i, col[i], 11)}${short[i]} <span>${fmt(gr.n)}</span></a>`).join("");
@@ -613,8 +629,8 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     cv.onpointerleave = () => { focusGroup(null); tip.hidden = true; H.pushTo = 0; last = performance.now(); if (!still.matches) kick(); };
     cv.onclick = () => { location.href = H.hi == null ? "world/atlas.html#c=group" : `world/atlas.html#c=group&g=${H.hi}`; };
     const ln = document.getElementById("leadN"); if (ln) ln.textContent = fmt(A.n);
-    cap.innerHTML = CAP[H.want];
-    if (still.matches) H.t = H.want;
+    say();
+    if (still.matches) { H.t = H.want; H.cow = H.cowTo; }
     place(); settle(); paint();
     if (H.t !== H.want) setTimeout(() => { last = performance.now(); kick(); }, 700);
   }
@@ -708,7 +724,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
     let wide = window.innerWidth >= 560, t;
     window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { const w = window.innerWidth >= 560; if (w !== wide) { wide = w; retractPlot(); } }, 200); });
     document.getElementById("kinds").innerHTML = Object.keys(S.KINDS).map(k => `<div>${S.kindTag(k)}<br>${S.KINDS[k][1]}</div>`).join("");
-    window.Motion.tabs(document.querySelector("#heroMap .tabs"), k => H.go(k === "dodo" ? 1 : 0));
+    window.Motion.tabs(document.querySelector("#heroMap .tabs"), k => H.go(k));
   }
 
   function draw() {

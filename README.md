@@ -77,7 +77,7 @@ Two countries have a folder of their own, because they were first built apart fr
 
 [How it works](https://sthsci.github.io/cooked-whatif/methods/) explains the measures, models, sources and known problems for the whole site; each folder's README has the details of its own data.
 
-**The logo is the data.** A UMAP has no up or down. Turned by 120 degrees, this one is a dodo: medical universities make the leg, STEM-leaning ones the head. [`scripts/logo.py`](scripts/logo.py) traces it.
+**The logo is the data.** A UMAP has no up or down. Turned by 120 degrees, this one is a dodo: medical universities make the leg, STEM-leaning ones the head. [`scripts/logo.py`](scripts/logo.py) traces it. Left unturned it is 牛牛 (niúniú), a cow: STEM-leaning universities make the muzzle, medical ones an ear, and the horns, the other ear and the face are drawn by hand.
 
 ## Cite it
 

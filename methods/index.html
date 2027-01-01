@@ -53,6 +53,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 .act { display: inline-block; margin: 4px 0 6px; font: 600 14px/1.2 var(--font); padding: 11px 16px; border-radius: 10px; background: var(--navy); color: var(--on-navy) !important; text-decoration: none; }
 .bird { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: center; } @media (max-width: 860px) { .bird { grid-template-columns: minmax(0, 1fr); } }
 .bird canvas { width: 100%; display: block; touch-action: pan-y; }
+.bird { scroll-margin-top: 90px; } .bird h3 { margin: 22px 0 0; } #toCow { font: inherit; font-weight: 600; border: 0; background: none; padding: 4px 0; color: var(--link); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 .bird .ctl { display: flex; align-items: center; gap: 12px; padding: 4px 4px 2px; font-size: 14px; } .bird input { flex: 1; accent-color: var(--navy); min-width: 0; height: 28px; } .bird output { width: 48px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
 .sight { display: flex; flex-wrap: wrap; gap: 8px; } .sight button { font: 550 14px/1.2 var(--font); min-height: 40px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 9px; background: var(--card); color: var(--ink); cursor: pointer; } .sight button:hover { border-color: var(--ink-3); } .sight button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
 #colours .panel { margin: 14px 0 18px; } .swrows { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 14px; align-items: center; margin: 16px 0 10px; font-size: 14px; } .swrows .sw { display: flex; border-radius: 9px; overflow: hidden; } .swrows .sw i { flex: 1; height: 46px; } .swrows small { display: block; color: var(--ink-2); font-size: 13px; }
@@ -194,6 +195,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
       </ul>
       <h3 style="margin-top:22px">What has changed</h3>
       <ul class="log">
+        <li><time datetime="2027-01-01">1 January 2027</time><span>In the map that can be turned, on this page, the dots had the colours of the wrong profile groups, and 115 of the 3,304 dots, here and on the home page, were still in the group of an older edition. Both are put right; no figure changes.</span></li>
         <li><time datetime="2027-01-01">1 January 2027</time><span>New colours on every page: white and grey for the page, the palette of the Nature journals for the data. No number changed.</span></li>
         <li><time datetime="2026-12-29">29 December 2026</time><span>369 more universities: all of Europe, with Russia and the Nordic countries, Mexico, and Africa. The UK, the EU and Switzerland are now one region, Europe; the US, Canada and Mexico are North America; Egypt moved to Africa. The profile groups and the map were worked out again.</span></li>
         <li><time datetime="2026-12-29">29 December 2026</time><span>Fourteen more student subjects, so that science and engineering are covered.</span></li>
@@ -243,13 +245,16 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     </section>
     <section id="logo">
       <h2>Why a dodo?</h2>
-      <div class="bird">
-        <div class="panel"><canvas id="turn" role="img" aria-label="The map of all 3,990 universities, which can be turned; at 120 degrees its outline is a dodo"></canvas><div class="ctl"><label for="deg">Turn the map</label><input type="range" id="deg" min="0" max="360" value="120" step="1"><output for="deg" id="dego">120°</output></div></div>
+      <div class="bird" id="niuniu">
+        <div class="panel"><canvas id="turn" role="img" aria-label="The map of all 3,990 universities, which can be turned; at 120 degrees its outline is a dodo, and at 0 degrees a cow"></canvas><div class="ctl"><label for="deg">Turn the map</label><input type="range" id="deg" min="0" max="360" value="120" step="1"><output for="deg" id="dego">120°</output></div></div>
         <div>
           <p>The logo is the map. UMAP places the universities by likeness, and the result has no up or down. Turned by 120 degrees, its outline is a stout bird on one leg: medical universities make the leg, STEM-leaning ones the head, older and well-known ones the tail.</p>
           <p>Four fresh copies of Claude were shown early drafts without a hint. All four had a dodo among their first three guesses, one of them first. The beak, foot and tail feathers were added to the outline.</p>
           <p>It suits a site about rankings. In <i>Alice's Adventures in Wonderland</i> (1865) the Dodo is asked who won a race in which everyone ran as they liked. “Everybody has won,” it says, “and all must have prizes.”</p>
-          <div class="files"><a href="../assets/brand/dodo.svg" download><img src="../assets/brand/dodo.svg" alt="">SVG</a><a href="../assets/brand/icon-512.png" download><img src="../assets/brand/icon-512.png" alt="">PNG</a></div>
+          <div class="files"><a href="../assets/brand/dodo.svg" download><img src="../assets/brand/dodo.svg" alt="">SVG</a><a href="../assets/brand/icon-512.png" download><img src="../assets/brand/icon-512.png" alt="">PNG</a><a href="../assets/brand/niuniu.svg" download><img src="../assets/brand/niuniu.svg" alt=""><span><span lang="zh-Hans">牛牛</span> SVG</span></a></div>
+          <h3>And <span lang="zh-Hans">牛牛</span>?</h3>
+          <p>Left unturned, the same map looks back at you. <span lang="zh-Hans">牛牛</span> (niúniú) is a fond Chinese word for a cow. STEM-leaning universities make the muzzle, medical ones an ear. The horns, the other ear, the eyes, the nostrils, the mouth and the tuft of hair are drawn by hand. <button type="button" class="lk" id="toCow">Turn the map to <span lang="zh-Hans">牛牛</span></button></p>
+          <p>Two animals in one map are a good reminder: the map says which universities are alike, and nothing by its shape.</p>
         </div>
       </div>
       <p class="note">The drawing was made from the map of December 2026 and stays as it is when the map changes.</p>
@@ -261,7 +266,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 </div>
 <script src="../assets/logos/list.js?v=2b4384eb"></script>
 <script src="data.js?v=ec94381b"></script>
-<script src="../assets/brand/dodo-map.js?v=d96ee347"></script>
+<script src="../assets/brand/dodo-map.js?v=50e824d5"></script>
 <script>
 (function () {
   "use strict";
@@ -330,16 +335,26 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     const G = [...D.g].map(Number), k = Math.min(W / 122, H / 112), CX = 44.64, CY = 43.3, col = D.groups.map((_, i) => css("--g" + i)), path = {}, part = {};
     Object.entries(D.parts).forEach(([q, d]) => { path[q] = new Path2D(d); });
     ["body", "face", "bill", "hook", "toes", "tail", "wing", "white", "line"].forEach(q => { part[q] = css("--dodo-" + q); });
-    const deg = +$("deg").value, off = Math.abs(((deg - 120 + 540) % 360) - 180), a = Math.max(0, 1 - off / 14), t = -(120 - deg) * Math.PI / 180, c = Math.cos(t) * k, s = Math.sin(t) * k;
+    const deg = +$("deg").value, off = Math.abs(((deg - 120 + 540) % 360) - 180), a = Math.max(0, 1 - off / 14), u = Math.max(0, 1 - Math.min(deg, 360 - deg) / 14), t = -(120 - deg) * Math.PI / 180, c = Math.cos(t) * k, s = Math.sin(t) * k;
     // the drawing's middle glides to the middle of the box as the bird comes upright
-    const ox = W / 2 - a * 1.9 * k, oy = H / 2 - a * 8.5 * k, M = [c, -s, s, c, ox - CX * c - CY * s, oy + CX * s - CY * c].map(v => v * r);
+    const ox = W / 2 - (a * 1.9 + u * 3.9) * k, oy = H / 2 + (u * .8 - a * 8.5) * k, turned = deg * Math.PI / 180, M = [c, -s, s, c, ox - CX * c - CY * s, oy + CX * s - CY * c].map(v => v * r);
     g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, W, H); g.setTransform(...M);
     if (a > 0) { g.globalAlpha = .13 * a; g.fillStyle = part.body; g.fill(path.body); g.globalAlpha = a; g.fillStyle = part.tail; g.fill(path.tail); g.strokeStyle = part.toes; g.lineWidth = 4.4; g.lineCap = "round"; g.stroke(path.toes); }
+    // the same for the cow, near 0 degrees, in the coordinates of the unturned map
+    const p = Math.cos(turned) * k, q = Math.sin(turned) * k, N = [p, -q, q, p, ox - CX * p - CY * q, oy + CX * q - CY * p].map(v => v * r), cow = D.niu.parts;
+    if (u > 0) {
+      g.setTransform(...N); const on = (q, c, a) => { g.globalAlpha = a * u; g.fillStyle = part[c]; g.fill(new Path2D(cow[q])); };
+      on("horns", "wing", 1); on("ear", "body", .3); on("head", "body", .13); on("muzzle", "bill", .5); on("inner", "bill", .6); on("tuft", "body", .6); g.setTransform(...M);
+    }
     g.globalAlpha = .8; const rad = (W < 420 ? 1.5 : 1.9) / k;
     for (let i = 0; i < G.length; i++) { g.fillStyle = col[G[i]]; g.beginPath(); g.arc(D.xy[2 * i], D.xy[2 * i + 1], rad, 0, 7); g.fill(); }
     if (a > 0) {
       g.globalAlpha = .45 * a; g.fillStyle = part.face; g.fill(path.face); g.fillStyle = part.wing; g.fill(path.wing); g.globalAlpha = a; g.fillStyle = part.bill; g.fill(path.bill); g.fillStyle = part.hook; g.fill(path.hook);
       g.strokeStyle = part.line; g.lineWidth = 1.4; g.stroke(path.mouth); g.fillStyle = part.white; g.beginPath(); g.arc(D.eye[0], D.eye[1], 4.4, 0, 7); g.fill(); g.fillStyle = part.line; g.beginPath(); g.arc(D.eye[0] + .7, D.eye[1], 2.4, 0, 7); g.fill();
+    }
+    if (u > 0) {
+      g.setTransform(...N); g.globalAlpha = u; g.fillStyle = g.strokeStyle = part.line; g.fill(new Path2D(cow.nose)); g.lineWidth = 1.3; g.lineCap = "round"; g.stroke(new Path2D(cow.mouth));
+      for (const [x, y] of D.niu.eyes) { g.fillStyle = part.white; g.beginPath(); g.arc(x, y, 4.6, 0, 7); g.fill(); g.fillStyle = part.line; g.beginPath(); g.arc(x + .5, y + .3, 2.7, 0, 7); g.fill(); }
     }
     g.globalAlpha = 1; $("dego").textContent = deg + "°";
   }
@@ -349,6 +364,7 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
     table(); bird(); cite(); colours(); { const b = document.querySelector(".acc-btn"), own = document.querySelector(".acc-row.on-page"); if (b) { own.innerHTML = b.querySelector("svg").outerHTML + "<span>Accessible mode</span>"; own.setAttribute("aria-pressed", String(Paint.on)); } } $("sight").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; sight = b.dataset.k; colours(); $("sight").querySelector(`[data-k="${sight}"]`).focus(); });
     Paint.redraw(() => { bird(); colours(); }); SiteNav.withSources(() => { sources(); if (location.hash.length > 1) { const e = document.getElementById(location.hash.slice(1)); if (e) e.scrollIntoView(); } });
     $("sq").addEventListener("input", e => sources(e.target.value)); $("deg").addEventListener("input", bird);
+    const toCow = () => { $("deg").value = 0; bird(); }; $("toCow").addEventListener("click", toCow); if (location.hash === "#niuniu") toCow(); addEventListener("hashchange", () => { if (location.hash === "#niuniu") toCow(); });
     let w = innerWidth; addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; bird(); } }); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { bird(); colours(); });
   };
   if (document.querySelector(".site-head")) start(); else document.addEventListener("sitenav", start);

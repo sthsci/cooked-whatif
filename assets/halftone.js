@@ -8,6 +8,7 @@
      Halftone.inks(parts, w, h, blur, bare)   the colour most of the points around each place have
      Halftone.map(canvas, w, h, o)            a small map of points, in one ink or in several
      Halftone.bird(D, colours, xy, k)         the parts of the dodo that no university covers
+     Halftone.cow(D, colours, xy, k)          the same for 牛牛, the cow of the unturned map; xy is the unturned map too
 
    Drawn by this site's own code, after the idea of the twenty printed textures that @profpicsou posted on X on 29 December 2026. */
 window.Halftone = (() => {
@@ -95,20 +96,26 @@ window.Halftone = (() => {
     screen(g, { w, h, cell: o.cell || 4.4, ink: parts ? inks(parts, w, h, blur, o.bare) : o.ink, tone: tone(field(at, w, h, blur), land(o.project, w, h, at)) });
   }
 
-  /* The dodo without its universities: a canvas over the drawing's own box, 119 x 104 from (-13, -3), at k pixels a unit. The
-     feathers get ink only where no university is, darker towards the belly, so no dot of the screen sits on a dot of the data. */
-  function bird(D, colour, xy, k) {
-    const cv = document.createElement("canvas"), w = 119 * k, h = 104 * k; cv.width = Math.ceil(w); cv.height = Math.ceil(h);
-    const g = cv.getContext("2d"), path = q => { const p = new Path2D(); p.addPath(new Path2D(D.parts[q]), new DOMMatrix([k, 0, 0, k, 13 * k, 3 * k])); return p; };
-    const pts = []; for (let i = 0; i < xy.length; i += 2) pts.push([(xy[i] + 13) * k, (xy[i + 1] + 3) * k]);
+  /* An animal without its universities: a canvas over the drawing's own box, [left, top, width, height], at k pixels a unit. The
+     skin gets ink only where no university is, darker towards the bottom, so no dot of the screen sits on a dot of the data.
+     layers: [[part, colour, flat tone, screen(x, y, shade, free)], …], the first ones at the back; the skin is the part without an edge */
+  function animal(parts, colour, xy, k, [bx, by, bw, bh], skin, layers) {
+    const cv = document.createElement("canvas"), w = bw * k, h = bh * k; cv.width = Math.ceil(w); cv.height = Math.ceil(h);
+    const g = cv.getContext("2d"), path = q => { const p = new Path2D(); p.addPath(new Path2D(parts[q]), new DOMMatrix([k, 0, 0, k, -bx * k, -by * k])); return p; };
+    const pts = []; for (let i = 0; i < xy.length; i += 2) pts.push([(xy[i] - bx) * k, (xy[i + 1] - by) * k]);
     const F = field(pts, w, h, 1.15 * k), free = (x, y) => clamp(1 - F.at(x, y) / .55), cell = 1.12 * k;
     const shade = (x, y) => clamp(.34 + (.55 * y - .3 * x) / h);
-    for (const [q, base, f] of [["body", .1, (x, y) => (.12 + .62 * shade(x, y)) * free(x, y)], ["tail", .22, (x, y) => .5 + .45 * shade(x, y)], ["bill", .3, (x, y) => .5 + .5 * clamp((y / k - 24) / 24)], ["hook", .3, (x, y) => .55 + .45 * clamp((y / k - 28) / 22)]]) {
-      const p = path(q); g.save(); g.clip(p); g.fillStyle = colour[q]; g.globalAlpha = base; g.fill(p); g.globalAlpha = q === "body" ? .5 : 1;
-      screen(g, { w, h, cell, tone: f, ink: colour[q] }); g.restore();
-      if (q !== "body") { g.strokeStyle = colour[q]; g.lineWidth = .35 * k; g.stroke(p); }
+    for (const [q, c, base, f] of layers) {
+      const p = path(q); g.save(); g.clip(p); g.fillStyle = colour[c]; g.globalAlpha = base; g.fill(p); g.globalAlpha = q === skin ? .5 : 1;
+      screen(g, { w, h, cell, tone: (x, y) => f(y / k, shade(x, y), () => free(x, y)), ink: colour[c] }); g.restore();
+      if (q !== skin) { g.strokeStyle = colour[c]; g.lineWidth = .35 * k; g.stroke(p); }
     }
     return cv;
   }
-  return { field, screen, mask, land, fit, inks, map, bird };
+  const BIRD = [-13, -3, 119, 104], COW = [-7, -4, 111, 94];
+  const bird = (D, colour, xy, k) => animal(D.parts, colour, xy, k, BIRD, "body", [["body", "body", .1, (y, s, free) => (.12 + .62 * s) * free()], ["tail", "tail", .22, (y, s) => .5 + .45 * s],
+    ["bill", "bill", .3, y => .5 + .5 * clamp((y - 24) / 24)], ["hook", "hook", .3, y => .55 + .45 * clamp((y - 28) / 22)]]);
+  const cow = (D, colour, xy, k) => animal(D.niu.parts, colour, xy, k, COW, "head", [["horns", "wing", .35, y => .9 - .5 * clamp(y / 24)], ["ear", "body", .12, (y, s) => .3 + .4 * s],
+    ["head", "body", .1, (y, s, free) => (.12 + .62 * s) * free()], ["muzzle", "bill", .5, () => 0], ["inner", "bill", .3, (y, s, free) => .6 * free()], ["tuft", "body", .5, () => .6]]);
+  return { field, screen, mask, land, fit, inks, map, bird, cow, BIRD, COW };
 })();
