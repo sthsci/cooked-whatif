@@ -6,7 +6,7 @@ Lab.models["mathematical-biology"] = (box, L) => {
   const stage = L.add(box, "div", "stage"), side = L.add(box, "div", "side");
   const small = document.createElement("canvas"); small.width = W; small.height = H; const sg = small.getContext("2d"), img = sg.createImageData(W, H);
   // the more of the second chemical, the darker (on a dark page: the lighter). The whole scale, so that an empty dish is quiet
-  let ramp; const tint = () => { const night = Paint.dark(); ramp = Array.from({ length: 256 }, (_, i) => Paint.mix("iridescent", night ? 1 - i / 255 : i / 255).match(/\d+/g).map(Number)); };
+  let ramp; const tint = () => { const night = Paint.dark(); ramp = Array.from({ length: 256 }, (_, i) => Paint.mix("mint", night ? 1 - i / 255 : i / 255).match(/\d+/g).map(Number)); };
   tint(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", tint);
   const drop = (x, y, r = 4) => { for (let i = -r; i <= r; i++) for (let j = -r; j <= r; j++) if (i * i + j * j <= r * r) { const c = ((y + i + H) % H) * W + (x + j + W) % W; u[c] = .5; v[c] = .5; } };
   const seed = () => { u.fill(1); v.fill(0); for (let i = 0; i < 12; i++) drop(12 + Math.random() * (W - 24) | 0, 12 + Math.random() * (H - 24) | 0); dead = 0; };

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Every university on one map: PCA, UMAP, t-SNE and Bonsai</title>
 <meta name="description" content="All 3,990 universities of this site's eight regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.">
-<script src="../assets/nav.js?v=dd2126d7"></script>
+<script src="../assets/nav.js?v=9e8dc399"></script>
 <style>
 :root {
   color-scheme: light;
@@ -161,7 +161,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
 <link rel="manifest" href="../assets/brand/site.webmanifest">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#172726" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://sthsci.github.io/cooked-whatif/world/atlas.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
@@ -177,10 +177,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2027/01/01">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=dd2126d7"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=dd2126d7">
-<script src="../assets/motion.js?v=dd2126d7" defer></script>
-<script src="../assets/savechart.js?v=dd2126d7" defer></script>
+<script src="../assets/paint.js?v=9e8dc399"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=9e8dc399">
+<script src="../assets/motion.js?v=9e8dc399" defer></script>
+<script src="../assets/savechart.js?v=9e8dc399" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Every university on one map: PCA, UMAP, t-SNE and Bonsai","description":"All 3,990 universities of this site's eight regions on one map, placed by eleven measures, from research to retractions, with PCA, UMAP, t-SNE and a Bonsai tree, plus a chart of fame against fees. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/atlas.html","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://www.jmlr.org/papers/v9/vandermaaten08a.html","https://doi.org/10.1214/10-AOAS439","https://doi.org/10.1002/wics.1246"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,990 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
@@ -290,6 +290,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const ED = {
     eu: { name: "Europe", long: "Europe", page: "../europe/" },
     na: { name: "N America", long: "North America", page: "../north-america/" },
+    sam: { name: "S America", long: "South America", page: "../south-america/" },
     af: { name: "Africa", long: "Africa", page: "../africa/" },
     anz: { name: "Aus & NZ", long: "Australia & New Zealand", page: "../anz/" },
     ea: { name: "East Asia", long: "East Asia", page: "../east-asia/" },
@@ -492,7 +493,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     }
     rankOf.j = j; rankOf.sorted = have;
   }
-  const amount = t => Paint.seq(t, state.c === "retract" || state.c === "copied" ? "ylorbr" : "iridescent");  // retractions have the scale of their own page
+  const amount = t => Paint.seq(t, state.c === "retract" || state.c === "copied" ? "coral" : "mint");  // retractions have the scale of their own page
   function colour(u) {
     if (state.c === "region") return css("--" + u.ed);
     if (state.c === "group") return css("--g" + u.group);

@@ -129,7 +129,7 @@
     $("#ch").textContent = `Countries and territories: ${SHORT[st.k].toLowerCase()} per 10,000 papers`;
     $("#cl").innerHTML = C.map(d => `<div class="row" style="break-inside:avoid"><span>${tag(d.us[0].e)}${esc(d.c)} <small>${d.us.length}</small></span><span class="t" style="--a:${regCol(d.us[0].e)}"><i class="fill" style="width:${(d.v / top * 100).toFixed(1)}%"></i></span><span class="n">${f1(d.v)}</span></div>`).join("");
     const max = Object.fromEntries(K.map(k => [k, Math.max(...EDS.map(e => pool(R.filter(u => u.e === e), k) || 0))]));
-    const cell = (v, k) => `<td class="heat" style="background:color-mix(in srgb, ${Paint.seq(.6, "ylorbr")} ${Math.round((v || 0) / max[k] * 42)}%, transparent)">${f1(v)}</td>`;
+    const cell = (v, k) => `<td class="heat" style="background:color-mix(in srgb, ${Paint.seq(.6, "coral")} ${Math.round((v || 0) / max[k] * 42)}%, transparent)">${f1(v)}</td>`;
     const hin = us => { const t = us.filter(u => !UNREAD.has(u.i)), a = t.reduce((t, u) => t + u.x[0], 0); return a ? Math.round(t.reduce((t, u) => t + u.x[NK], 0) / a * 100) + "%" : "–"; };
     $("#rt").innerHTML = `<thead><tr><th>Region</th><th class="n">Universities</th>${K.map(k => `<th class="n">${esc(SHORT[k])}</th>`).join("")}<th class="n">From Hindawi</th></tr></thead><tbody>` + EDS.map(e => { const us = R.filter(u => u.e === e); return `<tr><td>${tag(e)}${esc(NAME[e])}</td><td class="n">${nf(us.length)}</td>${K.map(k => cell(pool(us, k), k)).join("")}<td class="n">${hin(us)}</td></tr>`; }).join("") + `<tr><td><b>All</b></td><td class="n">${nf(R.length)}</td>${K.map(k => `<td class="n"><b>${f1(pool(R, k))}</b></td>`).join("")}<td class="n"><b>${hin(R)}</b></td></tr></tbody>`;
   }

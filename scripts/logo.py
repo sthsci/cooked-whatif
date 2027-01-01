@@ -124,9 +124,9 @@ HAND = {
     "toes": f"M{pts((.08, -1.08))}L{pts((.36, -1.17))}M{pts((.08, -1.08))}L{pts((.10, -1.21))}M{pts((.08, -1.08))}L{pts((-.16, -1.17))}",
 }
 EYE = (round(x(.43), 1), round(y(.36), 1))
-# Paul Tol's "medium-contrast" and "high-contrast" schemes, the same as --dodo-… in assets/brand.css
-LIGHT = dict(body="#004488", face="#aaccee", bill="#eecc66", hook="#bb5566", toes="#ddaa33", tail="#6699cc", wing="#6699cc", white="#ffffff", line="#0b1f3a")
-DARK = dict(LIGHT, body="#6699cc", face="#cceeff", bill="#eecc66", hook="#ee8866", toes="#eecc66", tail="#aaccee", wing="#cceeff", line="#0e151f")
+# The same colours as --dodo-… in assets/brand.css
+LIGHT = dict(body="#0f9488", face="#d5f1e9", bill="#fbb092", hook="#e64b35", toes="#f39b7f", tail="#4dbbd5", wing="#91d1c2", white="#ffffff", line="#10302e")
+DARK = dict(LIGHT, body="#3bb39c", face="#d8f5ed", bill="#fbb096", hook="#f0684c", toes="#fbb096", tail="#7fd6ec", wing="#c9efe5", line="#0d1716")
 
 
 def drawing(d, c, mouth=True):
@@ -159,7 +159,7 @@ def tile(d, size=64, r=14):
     """The app icon: the head on a pale tile."""
     k = size / 60
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {size} {size}" width="{size}" height="{size}">{TITLE}<defs><clipPath id="t"><rect width="{size}" height="{size}" rx="{r}"/></clipPath></defs>'
-            f'<g clip-path="url(#t)"><rect width="{size}" height="{size}" fill="#eef3f8"/><g transform="scale({k:.4f}) translate(-41.5 6)">{drawing(d, dict(LIGHT, tail="none", wing="none"), mouth=False)}</g></g></svg>\n')
+            f'<g clip-path="url(#t)"><rect width="{size}" height="{size}" fill="#e6f5f0"/><g transform="scale({k:.4f}) translate(-41.5 6)">{drawing(d, dict(LIGHT, tail="none", wing="none"), mouth=False)}</g></g></svg>\n')
 
 
 def png(svg_text, out, w, h, bg="transparent"):
@@ -186,7 +186,7 @@ def files(d):
     """Every picture of the bird, from its outlines."""
     (OUT / "dodo.svg").write_text(svg(drawing(d, LIGHT)))
     (OUT / "dodo-dark.svg").write_text(svg(drawing(d, DARK)))
-    (OUT / "dodo-mono.svg").write_text(svg(mono(d, "#004488")))
+    (OUT / "dodo-mono.svg").write_text(svg(mono(d, "#007c75")))
     (OUT / "favicon.svg").write_text(tile(d))
     for s in (32, 180, 192, 512):
         png(tile(d, 64, 0 if s == 180 else 14), OUT / f"icon-{s}.png", s, s)

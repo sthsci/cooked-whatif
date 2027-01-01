@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
 <script src="../assets/figure.js?v=86c174cb"></script>
-<script src="../assets/nav.js?v=dd2126d7"></script>
+<script src="../assets/nav.js?v=9e8dc399"></script>
 <style>
 :root {
   color-scheme: light;
@@ -168,7 +168,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
 <link rel="manifest" href="../assets/brand/site.webmanifest">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#172726" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://sthsci.github.io/cooked-whatif/imperial/explore.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
@@ -184,10 +184,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2027/01/01">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=dd2126d7"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=dd2126d7">
-<script src="../assets/motion.js?v=dd2126d7" defer></script>
-<script src="../assets/savechart.js?v=dd2126d7" defer></script>
+<script src="../assets/paint.js?v=9e8dc399"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=9e8dc399">
+<script src="../assets/motion.js?v=9e8dc399" defer></script>
+<script src="../assets/savechart.js?v=9e8dc399" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Imperial Programme Explorer","description":"Explore every Imperial College London programme across 15 dimensions plus a PCA: AI exposure, pay, job-market size, career breadth, off-curriculum careers, applied vs basic, maths intensity and more. Plot any one, two or three at once and colour by another. An extension of a recreation of @Ananth7e's 'How cooked is your job?' chart, built with Claude.","url":"https://sthsci.github.io/cooked-whatif/imperial/explore.html","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.48550/arXiv.2507.07935","https://www.onetonline.org","https://www.ons.gov.uk","https://explore-education-statistics.service.gov.uk"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,990 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/imperial","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
@@ -294,7 +294,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         crossorigin="anonymous" async></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="data.js?v=40cb3aad"></script>
-<script src="../assets/art.js?v=2e250630"></script>
+<script src="../assets/art.js?v=862bca1b"></script>
 <script>
 (function () {
   "use strict";
@@ -385,17 +385,17 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   // ------------------------------------------------------------------ colour
   let cssCache = {};
   const css = name => cssCache[name] || (cssCache[name] = getComputedStyle(document.documentElement).getPropertyValue(name).trim());
-  // Paul Tol's scales, drawn by assets/paint.js: more is darker on a light page and lighter on a dark one
+  // the scales of assets/paint.js: more is darker on a light page and lighter on a dark one
   const PALETTES = {
-    iridescent: { name: "Iridescent" },
-    ylorbr: { name: "Yellow to brown" },
-    incandescent: { name: "Incandescent" },
-    sunset: { name: "Sunset (around the median)", div: true },
+    mint: { name: "Mint to dark blue" },
+    coral: { name: "Peach to red" },
+    lilac: { name: "Lilac" },
+    split: { name: "Blue-green to red (around the median)", div: true },
   };
-  const OLD_PAL = { viridis: "iridescent", cividis: "ylorbr", plasma: "incandescent", reds: "ylorbr", diverging: "sunset" };  // the names in older links
+  const OLD_PAL = { iridescent: "mint", ylorbr: "coral", incandescent: "lilac", sunset: "split", viridis: "mint", cividis: "coral", plasma: "lilac", reds: "coral", diverging: "split" };  // the names in older links
 
   const state = {
-    x: "ai", y: "pay", z: null, c: "field", pal: "iridescent",
+    x: "ai", y: "pay", z: null, c: "field", pal: "mint",
     levels: new Set(["UG", "PGT", "MRES", "PGR"]), field: "all", q: "", hl: null,
     pinned: null, hover: null, sort: { k: "ai", dir: -1 },
   };
@@ -493,13 +493,13 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     ["Hands-on work × AI exposure", { x: "physical", y: "ai", z: null, c: "field" }],
     ["Taught vs research master's", { x: "level", y: "academia", z: null, c: "field" }],
     ["Who feels the City's pull?", { x: "city", y: "upside", z: null, c: "field" }],
-    ["Niche or mass job market?", { x: "market", y: "pay", z: null, c: "pivot", pal: "ylorbr" }],
+    ["Niche or mass job market?", { x: "market", y: "pay", z: null, c: "pivot", pal: "coral" }],
     ["Pay distribution", { x: "pay", y: null, z: null, c: "field" }],
     ["Gender mix of destination jobs", { x: "women", y: null, z: null, c: "field" }],
     ["3D: AI exposure × pay × breadth", { x: "ai", y: "pay", z: "breadth", c: "field" }],
     ["3D: PCA 1 × 2 × 3", { x: "pc1", y: "pc2", z: "pc3", c: "level" }],
-    ["3D: applied × maths × AI exposure", { x: "applied", y: "maths", z: "ai", c: "pay", pal: "iridescent" }],
-    ["3D: field × level × AI exposure", { x: "field", y: "ai", z: "level", c: "pay", pal: "incandescent" }],
+    ["3D: applied × maths × AI exposure", { x: "applied", y: "maths", z: "ai", c: "pay", pal: "mint" }],
+    ["3D: field × level × AI exposure", { x: "field", y: "ai", z: "level", c: "pay", pal: "lilac" }],
   ];
   const presetsEl = document.getElementById("presets");
   PRESETS.forEach(([name, cfg]) => {
@@ -1118,7 +1118,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
         if (i !== j && (Paint.on || Math.abs(r) >= 0.3)) g.append("text").attr("x", L + j * cell + cell / 2).attr("y", Tp + i * cell + cell / 2 + 3.5).attr("text-anchor", "middle").attr("font-size", Paint.on ? 12 : 9).attr("fill", Paint.ink(Paint.div(r))).text(num(r));
       });
     });
-    (Paint.on ? ["−: move in opposite directions · +: move together", "The number is the correlation r"] : ["Blue: move in opposite directions · yellow to orange: move together", "Numbers are shown where |r| ≥ 0.3"]).forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
+    (Paint.on ? ["−: move in opposite directions · +: move together", "The number is the correlation r"] : ["Blue-green: move in opposite directions · peach to red: move together", "Numbers are shown where |r| ≥ 0.3"]).forEach((t, k) => cv2.append("text").attr("x", L).attr("y", Tp + n * cell + 16 + k * 14).attr("font-size", 10.5).attr("fill", "var(--ink-3)").text(t));
     cv2.attr("viewBox", `0 0 484 ${Tp + n * cell + 38}`);
     // loadings table
     const order = PCA.dims.slice().sort((a, b) => PCA.loadings[0][b] - PCA.loadings[0][a]);
@@ -1209,7 +1209,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
     figures: [
       { label: "Main chart (Fig. 2)", get: () => ({ chart: mode === "3d" ? { svg: svg3d() } : svg.node(), width: W, height: H, legend: exportLegend(), title: autoTitle(), subtitle: autoSubtitle(), name: `imperial-explorer-${state.x}-${state.y || "1d"}${state.z ? "-" + state.z : ""}`, kicker: "Fig. 2" }) },
       { label: "PCA: variance explained", get: () => Object.assign({ chart: document.getElementById("scree"), legend: [], title: "How much each principal component explains", subtitle: `PCA of ${PCA.n} Imperial programmes on ${PCA.dims.length} standardised dimensions.`, name: "imperial-pca-scree", kicker: "PCA" }, vb(document.getElementById("scree"))) },
-      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the dimensions move together", subtitle: "Pearson correlation across all programmes. Minus (blue): opposite directions; plus (yellow to orange): together.", name: "imperial-pca-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
+      { label: "PCA: correlation heatmap", get: () => Object.assign({ chart: document.getElementById("corr"), legend: [], title: "How the dimensions move together", subtitle: "Pearson correlation across all programmes. Minus (blue-green): opposite directions; plus (peach to red): together.", name: "imperial-pca-correlations", kicker: "PCA" }, vb(document.getElementById("corr"))) },
     ],
   });
   window.__refreshFig = panel.refreshPlaceholders;

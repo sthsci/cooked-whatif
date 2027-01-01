@@ -10,7 +10,7 @@ Serve the repository root with any static server (`python3 -m http.server`) and 
 
 ## What it does
 
-- **Map.** Each mark is a programme. Its colour and shape show the level: undergraduate (blue circle), taught master's (orange square: MSc, MBA, MPH, MA, PG Dip), research master's (berry diamond: MRes) or doctoral (green triangle). The dotted area to the right of the vertical line is where jobs are more exposed to AI than the median occupation.
+- **Map.** Each mark is a programme. Its colour and shape show the level: undergraduate (cyan circle), taught master's (red square: MSc, MBA, MPH, MA, PG Dip), research master's (lavender diamond: MRes) or doctoral (green triangle). The dotted area to the right of the vertical line is where jobs are more exposed to AI than the median occupation.
 - **Hover or tap** a mark to see the programme's assumed graduate-job mix, with each job's AI score and pay. Click to pin the card. The URL then gets a shareable `#programme-id`, for example `#physics-bsc`.
 - **Filter** by level and faculty, **search** by name or department, and **zoom** (⌘/Ctrl + scroll, pinch, or the buttons).
 - **Show jobs from the original chart** adds reference jobs (translator, cashier, hospital doctor and others) on the same axes.
@@ -26,7 +26,7 @@ The same 265 programmes across 15 dimensions, plus the first three components of
 - Pick an **X** axis alone for a distribution (beeswarm with the middle half shaded).
 - Add **Y** for a scatter. When one axis is a category you get a strip plot with medians.
 - Add **Z** for a 3D cloud you can drag to rotate, with drop lines to the floor for depth.
-- **Colour** by any other dimension. Number dimensions take a choice of colour map: viridis, cividis, plasma, reds, or blue–grey–red around the median.
+- **Colour** by any other dimension. Number dimensions take a choice of colour map: mint to dark blue, peach to red, lilac, or blue-green to red around the median.
 
 The page also has presets, filters, search, Spearman ρ for each pair of number axes, a profile card for each programme showing its rank on every dimension, a full sortable table, and a shareable URL for every view.
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Design the world's #1 university</title>
 <meta name="description" content="Design your own world university ranking: set the weights of ten measures shared by 3,990 universities in eight regions, see which comes top, and download its card. Built with Claude as a test.">
-<script src="../assets/nav.js?v=dd2126d7"></script>
+<script src="../assets/nav.js?v=9e8dc399"></script>
 <style>
 :root {
   color-scheme: light;
@@ -58,7 +58,7 @@ input[type="text"], input[type="search"] { font: 15px var(--font); color: var(--
 .btn:disabled { opacity: .5; cursor: default; }
 .side { position: sticky; top: 12px; align-self: start; }
 .cardwrap { background: var(--chip); border-radius: 14px; padding: 14px; }
-#card { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow); background: #fbfcfe; }
+#card { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow); background: #fafdfc; }
 .cardbtns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
 .msg { font-size: 12.5px; color: var(--ink-3); min-height: 1.2em; }
 .winner { margin: 0 0 12px; }
@@ -91,7 +91,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
 <link rel="manifest" href="../assets/brand/site.webmanifest">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#172726" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://sthsci.github.io/cooked-whatif/world/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="High-Dimensional Universities">
@@ -107,10 +107,10 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
 <meta name="citation_author" content="Marsian, Jiggle">
 <meta name="citation_publication_date" content="2027/01/01">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=dd2126d7"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=dd2126d7">
-<script src="../assets/motion.js?v=dd2126d7" defer></script>
-<script src="../assets/savechart.js?v=dd2126d7" defer></script>
+<script src="../assets/paint.js?v=9e8dc399"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=9e8dc399">
+<script src="../assets/motion.js?v=9e8dc399" defer></script>
+<script src="../assets/savechart.js?v=9e8dc399" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Design the world's #1 university","description":"Design your own world university ranking: set the weights of ten measures shared by 3,990 universities in eight regions, see which comes top, and download its card. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/world/","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,990 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/world","encodingFormat":"text/csv"}}</script>
 <!-- /brand -->
 </head>
@@ -360,7 +360,7 @@ footer { padding: 26px 0 40px; color: var(--ink-3); font-size: 12.5px; border-to
   const SERIF = '"Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Noto Serif", Georgia, serif';  // the site's own headline type
   const SANS = 'ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
   // the light colours of assets/brand.css: the card is a light picture, whatever the page is; in accessible mode its small print is darker too
-  const C = { bg: "#fbfcfe", ink: "#14213a", get ink2() { return Paint.on ? "#26344d" : "#46536a"; }, get ink3() { return Paint.on ? "#35445e" : "#64718a"; }, line: "#cdd6e2", bar: "#dfe6ef", eu: "#332288", na: "#117733", af: "#cc6677", anz: "#aa4499", ea: "#999933", sa: "#88ccee", me: "#44aa99" };
+  const C = { bg: "#fafdfc", ink: "#16302e", get ink2() { return Paint.on ? "#24403e" : "#43595a"; }, get ink3() { return Paint.on ? "#34504e" : "#5a6f71"; }, line: "#cbe0db", bar: "#dcece8", eu: "#068c70", na: "#35bae6", af: "#d94b27", anz: "#5d473b", ea: "#f6a376", sa: "#384a77", me: "#7c7e9d", sam: "#a1c8bb" };
   const dodo = new Image(); dodo.onload = () => drawCard(); dodo.src = "../assets/brand/dodo.svg";
   function wrap(ctx, text, width) {
     const words = text.split(/\s+/), lines = []; let line = "";
