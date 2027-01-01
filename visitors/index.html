@@ -112,11 +112,13 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
       <p>Only totals are kept, at <a href="https://v2.jasoncameron.dev/abacus/">Abacus</a>, a free public counter. No cookies are set, and neither your name nor anything that would recognise you later is stored. Like any website, the counter sees your IP address when your browser calls it.</p>
       <p><b>And how the countries are.</b> Your browser knows which time zone your computer is set to, and that is the only thing the map uses. The browser turns the zone into a country with a <a href="https://www.iana.org/time-zones">public table</a> before anything is sent, so no address is looked up, nothing about you goes to any other service, and what the counter keeps is one running total per country, the same kind of number as the ones above. Nobody is placed on the map: a dot is a tally of visits, not a person or a place.</p>
       <p>A time zone is not an address. Travellers, people on a VPN and anyone whose clock is set to another country are counted in the wrong place, and a browser that reports no zone is counted as not placed. The counter cannot be asked which countries it holds, so this page asks about a list of about seventy, the likeliest first, and says when the tallies fall short of the visits that were placed.</p>
+      <p>The counter gives one number at a time. To open quickly, the page starts from a copy of the totals made when the site was last updated, and asks the counter only for what has been added since.</p>
       <p>Read the numbers as a rough guide. People who block scripts are missing, some robots are included, and nothing stops a person from adding to a public counter on purpose.</p>
     </section>
   </main>
   <footer><b>Acknowledgement.</b> This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Counts by Abacus.</footer>
 </div>
+<script src="counts.js?v=26891a25"></script>
 <script>
 (function () {
   "use strict";
@@ -124,23 +126,42 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
   const sum = a => a.reduce((x, y) => x + (y || 0), 0);
   let N;
 
-  // The counter allows each visitor 30 requests in 10 seconds and the page's shell uses up to five, so eight go out at once
-  // and the rest follow 0.9 seconds apart. Answers are kept for ten minutes in this tab, so a reload asks again only for what is missing.
-  const KEEP = 600e3; let sent = 0, next = 0;
-  function count(key) {
-    const memo = `n-${key}`; try { const m = JSON.parse(sessionStorage.getItem(memo)); if (m && Date.now() - m[0] < KEEP) return Promise.resolve(m[1]); } catch (e) { /* no storage */ }
-    const ask = again => new Promise(r => { const now = performance.now(); next = sent++ < 8 ? now : Math.max(next + 900, now); setTimeout(r, next - now); })
-      .then(() => fetch(`${N.ABACUS}get/${N.SPACE}/${key}`, { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store" }))
-      .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : r.status === 429 && again ? new Promise(ok => { next = performance.now() + 10e3; ok(null); }).then(() => ask(false)) : Promise.reject(r.status));
-    return ask(true).then(d => { const v = typeof d === "number" ? d : Math.max(0, Number(d.value) || 0); try { sessionStorage.setItem(memo, JSON.stringify([Date.now(), v])); } catch (e) { /* no storage */ } return v; });
+  // The counter gives one number per request and allows each visitor 30 requests at once and 3 a second after that; the page's
+  // shell uses up to five. So requests wait in a line here, the most wanted first (rank), and one that is no longer needed when
+  // its turn comes is dropped (the answer is then undefined). Answers are kept for ten minutes in this tab.
+  const KEEP = 600e3, BURST = 23, line = []; let left = BURST, tick = 0, busy = null;
+  function serve() {
+    busy = null; const now = performance.now(); left = Math.min(BURST, left + (now - tick) * .0028); tick = now;
+    while (line.length && left >= 1) { const job = line.shift(); if (job.need && !job.need()) { job.ok(); continue; } left--; job.ask(); }
+    if (line.length) busy = setTimeout(serve, 120);
   }
+  function count(key, rank = 1, need) {
+    const memo = `n-${key}`; try { const m = JSON.parse(sessionStorage.getItem(memo)); if (m && Date.now() - m[0] < KEEP) return Promise.resolve(m[1]); } catch (e) { /* no storage */ }
+    return new Promise((ok, no) => {
+      let tries = 2; const job = { rank, need, ok, ask: () => fetch(`${N.ABACUS}get/${N.SPACE}/${key}`, { referrerPolicy: "no-referrer", credentials: "omit", cache: "no-store" })
+        .then(r => r.status === 404 ? { value: 0 } : r.ok ? r.json() : Promise.reject(r.status))
+        .then(d => { const v = typeof d === "number" ? d : Math.max(0, Number(d.value) || 0); try { sessionStorage.setItem(memo, JSON.stringify([Date.now(), v])); } catch (e) { /* no storage */ } ok(v); })
+        .catch(e => { if (e !== 429 || !tries--) return no(e); left = -6; join(); }) };      // too fast: wait two seconds, then try again
+      const join = () => { const i = line.findIndex(j => j.rank > rank); line.splice(i < 0 ? line.length : i, 0, job); if (!busy) busy = setTimeout(serve, 0); };
+      join();
+    });
+  }
+  // many answers arrive together: draw once for all of them
+  const soon = f => { let t = null; return () => { if (!t) t = setTimeout(() => { t = null; f(); }, 60); }; };
+
+  // counts.js holds every count as it stood when the site was last updated (scripts/visits_snapshot.py). The page opens with
+  // those and asks only for what can have changed: a finished day cannot, and the pages and countries are asked about, the
+  // busiest first, only until they account for everything that was added to their total since.
+  let S = null;
+  const stamp = () => new Date(S.at).toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "UTC" }) + " GMT";
   const put = (id, p) => p.then(v => { $(id).textContent = nf(v); if (window.Motion) window.Motion.digits($(id), v); }, () => { $(id).textContent = "–"; });
 
   // ---- visits per day
   const T = new Date(), dates = [];
   const label = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
   const got = {};
-  function chart() {
+  const chart = soon(bars);
+  function bars() {
     const box = $("days"), W = Math.max(280, box.clientWidth - 36), H = 240, L = 34, B = 24, Tp = 22, n = dates.length, top = Math.max(4, ...dates.map(d => got[d] || 0));
     const step = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find(s => top / s <= 4) || 10000, max = Math.ceil(top / step) * step;
     const slot = (W - L) / Math.max(n, 14), w = Math.min(34, slot - 2), x = i => L + slot * i + (slot - w) / 2, y = v => Tp + (H - B - Tp) * (1 - v / max);
@@ -201,14 +222,15 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
       "VN", "ID", "PH", "PK", "BD", "LK", "NP", "IL", "AE", "SA", "QA", "KW", "IR", "EG", "ZA", "NG", "KE", "GH", "MA", "TN", "ET"]];
   const land = cc => { try { return new Intl.DisplayNames(["en-GB"], { type: "region" }).of(cc) || cc; } catch (e) { return cc; } };
   const seen = {};
-  let placed = null, asked = 0;
+  let placed = null, asked = 0, shapes = "";
 
-  function map() {
+  const map = soon(world);
+  function world() {
     const box = $("wmap"), W = 900, H = 350, pt = (window.WHERE || {}).pt || {}, coast = (window.COAST || {}).land || [];
     const x = lon => (lon + 180) / 360 * W, y = lat => (84 - lat) / 140 * H;                  // plate carree, cut at 84 and -56
     const rows = Object.keys(seen).filter(cc => seen[cc] > 0 && pt[cc]).map(cc => ({ cc, n: seen[cc], name: land(cc) })).sort((a, b) => b.n - a.n);
     const top = Math.max(1, ...rows.map(r => r.n));
-    const shapes = coast.map(p => `<path d="M${p.map(([lo, la]) => `${x(lo / 10).toFixed(1)} ${y(la / 10).toFixed(1)}`).join("L")}Z"/>`).join("");
+    shapes = shapes || coast.map(p => `<path d="M${p.map(([lo, la]) => `${x(lo / 10).toFixed(1)} ${y(la / 10).toFixed(1)}`).join("L")}Z"/>`).join("");
     const r = n => 3.5 + 13 * Math.sqrt(n / top);
     const marks = rows.slice().reverse().map(d => {                                           // the biggest drawn last, so it sits on top
       const cx = x(pt[d.cc][0] / 10), cy = y(pt[d.cc][1] / 10), rr = r(d.n);
@@ -234,44 +256,45 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
 
     const sum = rows.reduce((t, d) => t + d.n, 0), rest = placed === null ? null : Math.max(0, placed - sum - (seen.ZZ || 0));
     $("wsub").textContent = !rows.length ? (asked ? "Nobody has been placed yet." : "Asking the counter\u2026")
-      : `${nf(sum)} of ${placed === null ? "the" : nf(placed)} placed ${placed === 1 ? "visit" : "visits"}, in ${rows.length} ${rows.length === 1 ? "country" : "countries"}.` +
+      : `${nf(sum)} of ${placed === null ? "the" : nf(placed)} placed ${placed === 1 ? "visit" : "visits"}, in ${rows.length} ${rows.length === 1 ? "country or region" : "countries and regions"}.` +
         (seen.ZZ ? ` ${nf(seen.ZZ)} could not be placed at all.` : "") + (rest ? ` ${nf(rest)} came from a country this page does not ask about yet.` : "");
     $("wlist").innerHTML = rows.map(d => `${N.esc(d.name)} <b>${nf(d.n)}</b>`).join(" \u00b7 ");
   }
 
   function where() {
-    map();
-    const round = tier => {
-      asked++;
-      return Promise.all(tier.map(cc => count(N.KEYS.where(cc)).then(v => { if (v) { seen[cc] = v; map(); } }, () => {}))).then(map);
-    };
-    count(N.KEYS.placed).then(v => { placed = v; map(); }, () => {});
-    count(N.KEYS.where("ZZ")).then(v => { if (v) seen.ZZ = v; }, () => {});
-    return round(ASK[0]).then(() => {
-      const sum = Object.keys(seen).filter(cc => cc !== "ZZ").reduce((t, cc) => t + seen[cc], 0);
-      if (placed !== null && sum + (seen.ZZ || 0) >= placed) return;   // every placed visit is accounted for: ask no further
-      return round(ASK[1]);
-    });
+    if (S) { Object.assign(seen, S.where); placed = S.placed; asked = 1; }
+    world();
+    const mine = () => Object.keys(seen).reduce((t, cc) => t + seen[cc], 0), base = mine(), old = placed || 0;
+    const short = () => placed === null || mine() - base < placed - old;                // some placed visits are not accounted for yet
+    const round = tier => { asked++; return Promise.all(tier.map(cc => count(N.KEYS.where(cc), 2, short).then(v => { if (v) { seen[cc] = v; map(); } }, () => {}))).then(map); };
+    const first = ASK[0].concat("ZZ"), order = S ? [...new Set([...Object.keys(S.where).sort((a, b) => S.where[b] - S.where[a]), ...first, ...ASK[1]])] : null;
+    return count(N.KEYS.placed, 0).then(v => { placed = Math.max(v, old); map(); }, () => {}).then(() => !short() ? null : S ? round(order) : round(first).then(() => short() ? round(ASK[1]) : null));
   }
 
   // ---- views per page
-  function pages() {
-    const P = N.PAGES.map(([key, href, name]) => ({ key, href, name: key === "imperial" || key === "oxford" || key === "cambridge" ? `${name} programmes` : name, n: undefined }));
-    let done = 0;
-    const draw = () => {
+  function pages(views) {          // views: the live total, a promise
+    const P = N.PAGES.map(([key, href, name]) => ({ key, href, name: key === "imperial" || key === "oxford" || key === "cambridge" ? `${name} programmes` : name, n: S ? S.pages[key] : undefined }));
+    const base = sum(P.map(p => p.n)); let done = 0, state = "ask", now = null;
+    const show = () => {
       const top = Math.max(1, ...P.map(p => p.n || 0)), rows = P.filter(p => p.n).sort((a, b) => b.n - a.n), none = P.filter(p => p.n === 0), lost = P.filter(p => p.n === null);
       $("pages").innerHTML = rows.map(p => `<tr><td><a href="${N.at(p.href)}">${N.esc(p.name)}</a></td><td class="b"><i style="width:${100 * p.n / top}%"></i></td><td class="n">${nf(p.n)}</td></tr>`).join("") +
         (none.length ? `<tr><td colspan="3" style="color:var(--ink-2)">Not opened yet: ${none.map(p => `<a href="${N.at(p.href)}" style="color:inherit">${N.esc(p.name)}</a>`).join(", ")}</td></tr>` : "") +
         (lost.length ? `<tr><td colspan="3" style="color:var(--ink-2)">No answer from the counter: ${lost.map(p => N.esc(p.name)).join(", ")}</td></tr>` : "");
-      $("pSub").textContent = done < P.length ? `Asking the counter, one page at a time: ${done} of ${P.length}.` : "A view inside a page, such as another map or another university, belongs to that page.";
+      $("pSub").textContent = state === "done" ? "A view inside a page, such as another map or another university, belongs to that page."
+        : state === "old" ? `The counter did not answer: these are the views up to ${stamp()}.`
+        : S ? `Views up to ${stamp()}. Adding what came since…` : `Asking the counter, one page at a time: ${done} of ${P.length}.`;
       parts(P);
-    };
-    draw();
-    return Promise.all(P.map(p => count(N.KEYS.page(p.key)).then(v => { p.n = v; }, () => { p.n = null; }).then(() => { done++; draw(); }))).then(() => sum(P.map(p => p.n)));
+    }, draw = soon(show);
+    show();
+    const short = () => now === null || sum(P.map(p => p.n)) - base < now - S.views;    // some of the views since are not accounted for yet
+    const ask = () => Promise.all(P.slice().sort((a, b) => (b.n === undefined ? 1e9 : b.n) - (a.n === undefined ? 1e9 : a.n))
+      .map(p => count(N.KEYS.page(p.key), 3, S ? short : null).then(v => { if (v !== undefined) p.n = S ? Math.max(v, p.n || 0) : v; }, () => { if (p.n === undefined) p.n = null; }).then(() => { done++; draw(); })));
+    return views.then(v => { now = v; return S && !short() ? null : ask(); }, () => S ? "old" : ask())
+      .then(r => { state = r === "old" ? r : "done"; P.forEach(p => { if (p.n === undefined) p.n = 0; }); draw(); return sum(P.map(p => p.n)); });
   }
 
   function start() {
-    N = window.SiteNav;
+    N = window.SiteNav; S = window.COUNTS && window.COUNTS.space === N.SPACE ? window.COUNTS : null;
     const said = () => N.saidCount();
     const draw = () => { $("say").innerHTML = (said() === "yes" ? "<b>You are counted here.</b> Your visits and the pages you open add one to the totals below, with no cookie and nothing that would recognise you later."
       : said() === "no" ? "<b>You are not counted.</b> Nothing on this page includes you, and nothing is kept on your computer except that answer."
@@ -282,20 +305,21 @@ table.v a { color: var(--ink); text-decoration: none; } table.v a:hover { text-d
     const since = new Date(N.SINCE + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
     $("lAll").textContent = `visits since ${since}`;
     $("dSub").textContent = `${dates.length < 30 ? `Counting began on ${since}.` : "The last 30 days."}${N.ONLINE ? "" : " These are test counts: this is not the live site."}`;
-    chart();
-    // newest first; the shell has just added this visit, so wait a moment for it to arrive
-    setTimeout(() => {
-      // the counter can miss a hit when it is busy, so a total is never shown below the sum of its parts
-      const total = (id, key, parts) => { const p = count(key); put(id, p); parts.then(s => p.then(v => { if (s > v) put(id, Promise.resolve(s)); }, () => { if (s) put(id, Promise.resolve(s)); })); };
-      const day = d => count(N.KEYS.day(d)).then(v => { got[d] = v; }, () => { got[d] = null; }).then(chart), new7 = dates.slice(-7).reverse(), week = new7.map(day);
-      week[0].then(() => put("nToday", got[new7[0]] == null ? Promise.reject() : Promise.resolve(got[new7[0]])));
-      Promise.all(week).then(() => put("nWeek", Promise.resolve(sum(new7.map(d => got[d])))));
-      total("nAll", N.KEYS.visits, Promise.all([...week, ...dates.slice(0, -7).reverse().map(day)]).then(() => sum(dates.map(d => got[d]))));
-      total("nViews", N.KEYS.views, pages());
-    }, 900);
+    if (S) { dates.forEach(d => { if (d in S.days) got[d] = S.days[d]; }); put("nAll", Promise.resolve(S.visits)); put("nViews", Promise.resolve(S.views)); }
+    bars();
+    // if this visit counts, the shell has just added it: wait a moment for it to arrive
+    const live = new Promise(go => setTimeout(go, said() === "yes" ? 600 : 0)), ask = (key, rank) => live.then(() => count(key, rank)), since0 = S || { visits: 0, views: 0 };
+    // the counter can miss a hit when it is busy, so a total is never shown below the sum of its parts
+    const total = (id, p, parts, old) => { const q = p.then(v => Math.max(v, old), e => S ? old : Promise.reject(e)); if (!S) put(id, q); parts.then(s => q.then(v => put(id, Promise.resolve(Math.max(v, s))), () => { if (s) put(id, Promise.resolve(s)); })); if (S) q.then(v => { if (v > old) put(id, Promise.resolve(v)); }); };
+    const day = d => S && d in S.days ? Promise.resolve() : ask(N.KEYS.day(d), 1).then(v => { got[d] = v; }, () => { got[d] = null; }).then(chart), new7 = dates.slice(-7).reverse(), week = new7.map(day);   // newest first
+    week[0].then(() => put("nToday", got[new7[0]] == null ? Promise.reject() : Promise.resolve(got[new7[0]])));
+    Promise.all(week).then(() => put("nWeek", Promise.resolve(sum(new7.map(d => got[d])))));
+    total("nAll", ask(N.KEYS.visits, 0), Promise.all([...week, ...dates.slice(0, -7).reverse().map(day)]).then(() => sum(dates.map(d => got[d]))), since0.visits);
+    const views = ask(N.KEYS.views, 0);
+    total("nViews", views, pages(views), since0.views);
     // the map asks about a long list of countries, so it waits until somebody scrolls down to it
     let going = false;
-    const reach = () => { if (going) return; going = true; where(); };
+    const reach = () => { if (going) return; going = true; live.then(where); };
     if (window.IntersectionObserver) {
       const io = new IntersectionObserver(e => { if (e.some(q => q.isIntersecting)) { io.disconnect(); reach(); } }, { rootMargin: "200px" });
       io.observe($("wmap"));

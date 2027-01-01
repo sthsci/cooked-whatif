@@ -137,6 +137,7 @@ python3 -I scripts/region_page.py  # the pages of Europe, North America and Afri
 python3 -I scripts/region_previews.py   # the halftone maps of the region cards
 python3 -I scripts/profiles.py     # the profiles, the search list and the home page's tables, from every edition's data
 python3 scripts/og_cards.py        # link-preview pictures, with headless Chrome
+python3 -I scripts/visits_snapshot.py   # the visitors page's saved copy of the counts (about a minute); the page asks only for what is newer
 python3 scripts/brand_head.py      # every page's head, ?v= stamps on scripts and styles, CITATION.cff, .zenodo.json
 python3 -I scripts/logo.py         # only to redraw the logo
 ```
