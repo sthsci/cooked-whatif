@@ -1,0 +1,197 @@
+place,pattern,university
+US,(lsu|louisiana state).*health.*shreveport|ochsner lsu,x:us:435000
+US,m ?d anderson,us:416801
+US,hospital of the university of penn|abramson (cancer|comp|family)|penn presbyterian|perelman,University of Pennsylvania
+US,langley porter|\bucsf\b|helen diller,"University of California, San Francisco"
+US,university of mi hosp|michigan medicine|rogel cancer,University of Michigan
+US,harbor ucla|lundquist,
+US,\bucla\b|resnick neuropsych|jonsson,"University of California, Los Angeles"
+US,\bohsu\b|oregon health,Oregon Health & Science University
+US,^u of u |u of utah|huntsman cancer inst,University of Utah
+US,strong memorial|wilmot cancer,University of Rochester
+US,\buci (medical|health|med)|uc irvine|university of california irvine|chao family,"University of California, Irvine"
+US,uc davis,"University of California, Davis"
+US,uc san diego|\bucsd\b|moores cancer,"University of California, San Diego"
+US,keck (hospital|medicine|school)|usc norris|usc verdugo|^usc\b|norris comprehensive,University of Southern California
+US,weill (cornell|med)|i weill,Cornell University
+US,icahn,Icahn School of Medicine at Mount Sinai
+US,georgia cancer center|medical college of georgia|au medical center,Augusta University
+US,university of texas medical br|\butmb\b,us:228653
+US,ut southwestern|texas southwestern|simmons comprehensive,us:228635
+US,\bnyu\b|perlmutter cancer,New York University
+US,hopkins,Johns Hopkins University
+US,thomas jefferson|sidney kimmel cancer center$,Thomas Jefferson University
+US,unc lineberger|unc hospitals|unc chapel|^unc\b,University of North Carolina at Chapel Hill
+US,\bduke (univ|clinical|health|cancer|raleigh|regional|med|human),Duke University
+US,winship|\bemory\b,Emory University
+US,vanderbilt,Vanderbilt University
+US,\byale\b,Yale University
+US,\bstanford\b,Stanford University
+US,northwestern (univ|memorial|medicine)|robert h lurie comp,Northwestern University
+US,siteman|wash(ington)? u(niv)?( school of med| in st)|^washington univ,Washington University in St. Louis
+US,george washington,George Washington University
+US,university of washington|uw medic,University of Washington
+US,dartmouth|norris cotton,Dartmouth College
+US,tufts,Tufts University
+US,hershey med|penn state|pennsylvania state univ,us:214777
+US,\bupmc\b|hillman cancer,University of Pittsburgh
+US,ohio state|arthur g james|osu wexner,Ohio State University
+US,case comprehensive|case western,Case Western Reserve University
+US,masonic cancer|fairview univ,us:174066
+US,uw health|uw hospital|uw madison|carbone cancer|university of wi(sconsin)? (hosp|carbone|medical found|health),us:240444
+US,nebraska medic|university of nebraska med,University of Nebraska Medical Center
+US,university of co(lorado)? (hosp|health|denver|anschutz|cancer)|uchealth|anschutz,us:126562
+US,\buab\b|university of alabama (hosp|health)|alabama at birmingham|alabama birmingham,us:100663
+US,uf health|shands|university of fl(orida)?\b,University of Florida
+US,sylvester comp|university of miami,University of Miami
+US,usf health|university of south florida|usf board,University of South Florida
+US,\bmusc\b|hollings cancer,Medical University of South Carolina
+US,wake forest,Wake Forest University
+US,\buva (health|univ|med|cancer)|university of va\b|university of virginia,University of Virginia
+US,\bvcu\b|massey cancer|medical college of virginia,Virginia Commonwealth University
+US,georgetown univ|lombardi comp,Georgetown University
+US,greenebaum|university of maryland (med|baltimore|school|st |greene|shore)|university of maryland$,"University of Maryland, Baltimore"
+US,markey cancer|chandler (med|hosp)|uk healthcare,University of Kentucky
+US,\buofl\b|university of louisville|james graham brown,University of Louisville
+US,\buams\b|arkansas for med,us:106263
+US,ou health|ou medic|stephenson cancer|university of oklahoma,us:207342
+US,baylor (college|coll)|bcm\b,Baylor College of Medicine
+US,baylor (scott|research|st luke|university med|health|all saints|regional|institute for rehab),
+US,ut health san antonio|uthscsa|health science center (at )?san antonio|hlth science center san ant,us:228644
+US,ut health houston|uthealth|health science center (at )?houston,us:229300
+US,\bunm\b|university of new mexico,University of New Mexico
+US,\buvm\b|university of vermont,University of Vermont
+US,uconn|john dempsey|university of connecticut,us:129020
+US,rutgers|cancer institute of new jersey|umdnj|medicine and dentistry of n,Rutgers University
+US,upstate (medical|univ),us:196307
+US,stony brook,us:196097
+US,downstate,us:196255
+US,herbert irving|columbia university,us:190150
+US,umass (memorial|chan|med)|university of massachusetts (med|chan|wor|memor),us:166708
+US,loma linda,Loma Linda University
+US,\bwvu\b|west virginia univ,West Virginia University
+US,ku medical center|university of kansas,us:155317
+US,university of ia\b|university of iowa|holden comp,University of Iowa
+US,tulane,Tulane University
+US,hackensack|^university hospital$|^university hospitals|^university medical center$|banner,
+US,loyola univ,Loyola University Chicago
+US,saint louis univ|st louis univ,Saint Louis University
+US,iu (health|simon|med)|indiana univ(ersity)? (health|hosp|school of med|simon|med|melvin),us:151111
+US,medical university of sc,Medical University of South Carolina
+NL,academisch medisch centrum|amc uva|^amc\b|academic medical cent,eu:NL0001
+NL,vumc|vu (university )?medi|locatie vumc,eu:NL0002
+NL,amsterdam umc|amsterdam university medical,
+NL,erasmus (mc|med|univ),Erasmus University Rotterdam
+NL,utrecht,Utrecht University
+NL,groningen|\bumcg\b,University of Groningen
+NL,leid(en|s) (univ|univer).*(med)|\blumc\b,Leiden University
+NL,radboud,eu:NL0009
+NL,maastricht,Maastricht University
+DE,rechts der isar|technische universitat munchen|technical university of munich,Technical University of Munich
+DE,\blmu\b|ludwig maximilian|klinikum der universitat munchen|klinikum grosshadern,Ludwig-Maximilians-Universität München
+DE,charite,
+DE,erlangen,Friedrich-Alexander-Universität Erlangen-Nürnberg
+DE,wurzburg,University of Würzburg
+DE,goethe|(klinikum|hospital|medizin).*frankfurt(?! oder),Goethe University Frankfurt
+DE,(klinikum|hospital|medizin).*(koln|cologne)|(koln|cologne) univ,University of Cologne
+DE,(klinikum|hospital|medizin|university).*heidelberg|mannheim,Heidelberg University
+DE,(klinikum|hospital|medizin|university).*freiburg,University of Freiburg
+DE,(klinikum|hospital|medizin|university).*(tubingen|tuebingen),University of Tübingen
+DE,(klinikum|hospital|medizin|university).*ulm,Ulm University
+DE,(klinikum|hospital|medizin|university).*(munster|muenster),University of Münster
+DE,(klinikum|hospital|medizin|university|center|eppendorf).*(hamburg|eppendorf)|hamburg eppendorf,Universität Hamburg
+DE,(klinikum|hospital|medizin|university).*mainz,Johannes Gutenberg University Mainz
+DE,(klinikum|hospital|medizin|university).*regensburg,University of Regensburg
+DE,(klinikum|hospital|medizin|university).*essen|duisburg essen,University of Duisburg-Essen
+DE,(klinikum|hospital|medizin|university).*(dusseldorf|duesseldorf),Heinrich Heine University Düsseldorf
+DE,(klinikum|hospital|medizin|university).*bonn,University of Bonn
+DE,(klinikum|hospital|medizin|university).*(gottingen|goettingen),University of Göttingen
+DE,(klinikum|hospital|medizin|university).*aachen|rwth,RWTH Aachen University
+DE,(klinikum|hospital|medizin|university).*jena,Friedrich Schiller University Jena
+DE,(klinikum|hospital|medizin|university).*leipzig,Leipzig University
+DE,(klinikum|hospital|medizin|university).*(lubeck|luebeck),University of Lübeck
+DE,schleswig holstein|giessen und marburg,
+DE,(klinikum|hospital|medizin|university).*magdeburg,Otto-von-Guericke University Magdeburg
+DE,(klinikum|hospital|medizin|university).*marburg,Philipps-Universität Marburg
+DE,(klinikum|hospital|medizin|university).*giessen,Justus Liebig University Giessen
+DE,(klinikum|hospital|medizin|university).*halle,Martin Luther University Halle-Wittenberg
+DE,(klinikum|hospital|medizin|university).*rostock,University of Rostock
+DE,(klinikum|hospital|medizin|university).*greifswald,University of Greifswald
+DE,(klinikum|hospital|medizin|university).*(saarland|homburg),Saarland University
+DE,(carl gustav carus|klinikum|hospital|university).*dresden|technische universitat dresden|tu dresden,TU Dresden
+DE,(klinikum|hospital|medizin|university).*augsburg,University of Augsburg
+*,hvidovre|university health network|coventry and warwick|north midlands|amsterdam umc$|charite|hospices civils|assistance publique,
+*,memorial sloan|massachusetts general|dana farber|brigham and wom|moffitt|cleveland clinic|mayo clinic|cedars sinai|city of hope|beth israel|roswell park|fred hutch|fox chase|montefiore|northwell|boston medical center|st jude,
+*,insel(gruppe| gruppe|spital),University of Bern
+*,(ku|uz) leuven|hospitals leuven,KU Leuven
+*,hospital ghent|uz gent|gent universit,Ghent University
+*,ziekenhuis brussel|uz brussel,Vrije Universiteit Brussel
+*,saint luc.*louvain|catholique de louvain,UCLouvain
+*,academisch medisch centrum|amc uva,eu:NL0001
+*,location vumc|vu university medical,eu:NL0002
+*,umc utrecht|university medical center utrecht,Utrecht University
+*,erasmus (mc|medical),Erasmus University Rotterdam
+*,karolinska univ,Karolinska Institutet
+*,clermont ferrand,University of Clermont Auvergne
+*,hospital grenoble,eu:FR0367
+*,saint etienne,Jean Monnet University
+*,odense univ,University of Southern Denmark
+*,policlinico.*gemelli,Università Cattolica del Sacro Cuore
+*,ludwig maximilians|\blmu klinikum,Ludwig-Maximilians-Universität München
+*,hospital essen,University of Duisburg-Essen
+*,universitatsklinikum hamburg,Universität Hamburg
+*,tu dresden|technische universitat dresden,TU Dresden
+*,chuv|vaudois,University of Lausanne
+*,tongji hospital|west china hospital|ruijin|renji|zhongshan hospital$,
+*,kirby institute,University of New South Wales
+US+,university of colorado(?! boulder),us:126562
+US+,indiana univ,us:151111
+US+,university of nebraska$|board of regents of the university of nebraska$,University of Nebraska Medical Center
+US+,university of oklahoma,us:207342
+US+,university of arkansas$,us:106263
+*,kings college hospital,uk:10003645
+*,^national university (hospital|health|heart),sa:sa-01tgyzw49
+*,^(university )?national heart,
+*,nantes,eu:FR0651
+*,(hospital|hospitalier|universite|chu).*toulouse,eu:FR0040
+*,(hospital|hospitalier|universite|chu).*caen,eu:FR0008
+*,(hospital|hospitalier|universite|chu).*brest\b,University of Western Brittany
+*,(hospital|hospitalier|universite|chu).*besancon,University of Franche-Comté
+*,soochow university,ea:CN-05t8y2r12
+*,chinese academy of medical sciences|peking union medical,ea:CN-02drdmm93
+*,institute of cancer research united kingdom,eu:GB-043jzw605
+US,behalf of its davis,us:110644
+US,behalf of its irvine,us:110653
+US,behalf of its los angeles,us:110662
+US,behalf of its san diego,us:110680
+US,behalf of its san francisco,us:110699
+US,behalf of its berkeley,us:110635
+US,behalf of its riverside,us:110671
+US,behalf of its santa barbara,us:110705
+US,behalf of its santa cruz,us:110714
+US,mclean hosp|boston childrens|childrens hospital boston|new york state psychiatric|nyspi|mental hygiene|hoosier cancer|holy cross (hosp|health|med)|st johns (cancer|health|hosp|med)|st joseph,
+US,fellows of harvard,us:166027
+US,washu,Washington University in St. Louis
+CA,centre for addiction|sick ?(children|kids)|university health network|sunnybrook|\bcamh\b|baycrest|princess margaret|sinai health|mount sinai hosp|st michaels|unity health|jewish general|lady davis,
+CA,montreal neuro|neuro(logique)? de montreal,McGill University
+NL,locatie amc|location amc,eu:NL0001
+SE,karolinska (inst|universitets|university),Karolinska Institutet
+SE,linneaeus|linneuniversitet|linnaeus,Linnaeus University
+SE,kungl tekniska|kungliga tekniska|royal institute of tech,KTH Royal Institute of Technology
+SE,sahlgrenska univ|skanes? univ,
+FI,helsingin yliopist|\bhus\b,University of Helsinki
+FI,turun yliopist|\btyks\b,University of Turku
+FI,tampereen yliopist|\btays\b,Tampere University
+FI,oulun yliopist|\boys\b,University of Oulu
+FI,kuopion yliopist|\bkys\b,University of Eastern Finland
+IN,national centre for biological,Tata Institute of Fundamental Research
+IE,^trinity college,Trinity College Dublin
+NO,miljo og biovitenskap|norges veterin,eu:NO0005
+NO,hogskolen i (bergen|sogn og fjordane)|stord haugesund,eu:NO0073
+NO,hogskolen i (telemark|buskerud|vestfold|sorost),eu:NO0070
+NO,hogskolen i (sor trondelag|gjovik|alesund),eu:NO0004
+NO,hogskolen i (tromso|finnmark|narvik|harstad),eu:NO0003
+NO,hogskolen i (hedmark|lillehammer|innlandet),eu:NO0074
+NO,hogskolen i (nesna|nord trondelag|bodo)|universitetet i nordland,eu:NO0018
+NO,hogskolen i (oslo|akershus),eu:NO0069
+AU,royal melbourne institute of tech,RMIT University

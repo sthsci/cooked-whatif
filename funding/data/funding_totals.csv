@@ -21,6 +21,32 @@ AHRC,2024,282,134615730
 AHRC,2025,200,95886099
 AHRC,2026,108,40114500
 AHRC,2027,1,250573
+AbbVie,2019,41755,292258754
+AbbVie,2020,39763,249409804
+AbbVie,2021,32811,514771648
+AbbVie,2022,34811,466596782
+AbbVie,2023,33070,362521608
+AbbVie,2024,44929,451111325
+AbbVie,2025,48750,445905520
+Alzheimer's Association,2008,116,0
+Alzheimer's Association,2009,85,0
+Alzheimer's Association,2010,78,0
+Alzheimer's Association,2011,69,0
+Alzheimer's Association,2012,66,0
+Alzheimer's Association,2013,64,0
+Alzheimer's Association,2014,70,0
+Alzheimer's Association,2015,69,0
+Alzheimer's Association,2016,114,0
+Alzheimer's Association,2017,112,0
+Alzheimer's Association,2018,113,0
+Alzheimer's Association,2019,140,0
+Alzheimer's Association,2020,131,0
+Alzheimer's Association,2021,177,0
+Alzheimer's Association,2022,338,0
+Alzheimer's Association,2023,261,0
+Alzheimer's Association,2024,179,0
+Alzheimer's Association,2025,150,0
+Alzheimer's Association,2026,64,0
 Alzheimer's Society,,12,1527583
 Alzheimer's Society,2006,2,404656
 Alzheimer's Society,2007,6,726658
@@ -38,6 +64,56 @@ Alzheimer's Society,2018,60,10714998
 Alzheimer's Society,2019,9,1810365
 Alzheimer's Society,2020,1,225000
 Alzheimer's Society,2021,1,74962
+American Cancer Society,2003,2,600000
+American Cancer Society,2004,19,11811000
+American Cancer Society,2005,67,38748000
+American Cancer Society,2006,109,65853700
+American Cancer Society,2007,152,79901183
+American Cancer Society,2008,194,90325900
+American Cancer Society,2009,197,93003333
+American Cancer Society,2010,199,88169700
+American Cancer Society,2011,205,91835379
+American Cancer Society,2012,204,90095637
+American Cancer Society,2013,245,118042710
+American Cancer Society,2014,99,43911008
+American Cancer Society,2015,172,87387864
+American Cancer Society,2016,156,76216008
+American Cancer Society,2017,156,81535272
+American Cancer Society,2018,134,64927762
+American Cancer Society,2019,131,68848848
+American Cancer Society,2020,155,78338916
+American Cancer Society,2021,96,63867499
+American Cancer Society,2022,208,114591067
+American Cancer Society,2023,251,125032900
+American Cancer Society,2024,274,115407300
+American Cancer Society,2025,347,141218600
+American Cancer Society,2026,207,88398300
+American Heart Association,2015,922,149878939
+American Heart Association,2016,953,160121593
+American Heart Association,2017,880,155387444
+American Heart Association,2018,773,156903055
+American Heart Association,2019,838,191027857
+American Heart Association,2020,505,106073951
+American Heart Association,2021,593,133978903
+American Heart Association,2022,681,157700061
+American Heart Association,2023,863,178725003
+American Heart Association,2024,1096,215628385
+American Heart Association,2025,1012,182145232
+American Heart Association,2026,1139,169150462
+Amgen,2019,7743,290295611
+Amgen,2020,9319,306677770
+Amgen,2021,5448,352069115
+Amgen,2022,2495,141022008
+Amgen,2023,2110,174509775
+Amgen,2024,4940,298125891
+Amgen,2025,5053,584648345
+AstraZeneca,2019,10006,309884987
+AstraZeneca,2020,8261,386444201
+AstraZeneca,2021,8926,478366369
+AstraZeneca,2022,7250,429824364
+AstraZeneca,2023,7391,457400954
+AstraZeneca,2024,7968,476854865
+AstraZeneca,2025,8636,609225273
 BBSRC,2006,782,211371073
 BBSRC,2007,873,300841493
 BBSRC,2008,853,381941309
@@ -94,6 +170,43 @@ BHF,2022,157,89520222
 BHF,2023,170,62635695
 BHF,2024,148,81040767
 BHF,2025,37,18790847
+Beckman Foundation,,1,0
+Beckman Foundation,1991,12,0
+Beckman Foundation,1992,12,0
+Beckman Foundation,1993,14,0
+Beckman Foundation,1994,12,0
+Beckman Foundation,1995,14,0
+Beckman Foundation,1996,16,0
+Beckman Foundation,1997,16,0
+Beckman Foundation,1998,68,0
+Beckman Foundation,1999,75,0
+Beckman Foundation,2000,85,0
+Beckman Foundation,2001,66,0
+Beckman Foundation,2002,62,0
+Beckman Foundation,2003,95,0
+Beckman Foundation,2004,82,0
+Beckman Foundation,2005,97,0
+Beckman Foundation,2006,97,0
+Beckman Foundation,2007,85,0
+Beckman Foundation,2008,87,0
+Beckman Foundation,2009,83,0
+Beckman Foundation,2010,59,0
+Beckman Foundation,2011,46,0
+Beckman Foundation,2012,57,0
+Beckman Foundation,2013,65,0
+Beckman Foundation,2014,65,0
+Beckman Foundation,2015,89,0
+Beckman Foundation,2016,87,0
+Beckman Foundation,2017,92,0
+Beckman Foundation,2018,74,0
+Beckman Foundation,2019,86,0
+Beckman Foundation,2020,88,0
+Beckman Foundation,2021,83,0
+Beckman Foundation,2022,105,0
+Beckman Foundation,2023,108,0
+Beckman Foundation,2024,116,0
+Beckman Foundation,2025,112,0
+Beckman Foundation,2026,119,0
 Blood Cancer UK,2006,1,0
 Blood Cancer UK,2007,9,0
 Blood Cancer UK,2008,28,0
@@ -112,6 +225,73 @@ Blood Cancer UK,2020,13,0
 Blood Cancer UK,2021,25,0
 Blood Cancer UK,2022,13,0
 Blood Cancer UK,2023,3,0
+Boehringer Ingelheim,2019,21330,74964276
+Boehringer Ingelheim,2020,15866,67972354
+Boehringer Ingelheim,2021,17039,74014136
+Boehringer Ingelheim,2022,2622,67252328
+Boehringer Ingelheim,2023,2873,83682233
+Boehringer Ingelheim,2024,4199,170472477
+Boehringer Ingelheim,2025,102765,234033011
+Brain & Behavior Research Foundation,,1,0
+Brain & Behavior Research Foundation,1987,10,700000
+Brain & Behavior Research Foundation,1988,27,2010000
+Brain & Behavior Research Foundation,1989,37,2770000
+Brain & Behavior Research Foundation,1990,70,5230000
+Brain & Behavior Research Foundation,1991,41,3050000
+Brain & Behavior Research Foundation,1992,66,4860000
+Brain & Behavior Research Foundation,1993,78,5730000
+Brain & Behavior Research Foundation,1994,83,6260000
+Brain & Behavior Research Foundation,1995,136,10360000
+Brain & Behavior Research Foundation,1996,135,10020000
+Brain & Behavior Research Foundation,1997,172,13390000
+Brain & Behavior Research Foundation,1998,186,14700000
+Brain & Behavior Research Foundation,1999,208,16390000
+Brain & Behavior Research Foundation,2000,231,18420000
+Brain & Behavior Research Foundation,2001,178,13930000
+Brain & Behavior Research Foundation,2002,227,17690000
+Brain & Behavior Research Foundation,2003,232,17980000
+Brain & Behavior Research Foundation,2004,258,19950000
+Brain & Behavior Research Foundation,2005,261,20150000
+Brain & Behavior Research Foundation,2006,270,20810000
+Brain & Behavior Research Foundation,2007,287,22030000
+Brain & Behavior Research Foundation,2008,276,20960000
+Brain & Behavior Research Foundation,2009,257,19730000
+Brain & Behavior Research Foundation,2010,271,20680000
+Brain & Behavior Research Foundation,2011,15,1500000
+Brain & Behavior Research Foundation,2012,217,15640000
+Brain & Behavior Research Foundation,2013,253,19360000
+Brain & Behavior Research Foundation,2014,254,19430000
+Brain & Behavior Research Foundation,2015,246,18870000
+Brain & Behavior Research Foundation,2016,252,19290000
+Brain & Behavior Research Foundation,2017,251,19280000
+Brain & Behavior Research Foundation,2018,198,13860000
+Brain & Behavior Research Foundation,2019,200,14000000
+Brain & Behavior Research Foundation,2020,152,10640000
+Brain & Behavior Research Foundation,2021,149,10430000
+Brain & Behavior Research Foundation,2022,149,10430000
+Brain & Behavior Research Foundation,2023,147,10290000
+Brain & Behavior Research Foundation,2024,156,11220000
+Brain & Behavior Research Foundation,2025,174,12480000
+Brain & Behavior Research Foundation,2026,10,1000000
+Brain Canada,,23,4780000
+Brain Canada,2004,2,3000000
+Brain Canada,2007,3,4500000
+Brain Canada,2011,1,1320000
+Brain Canada,2012,2,52115
+Brain Canada,2013,20,6408262
+Brain Canada,2014,18,46736920
+Brain Canada,2015,71,75004665
+Brain Canada,2016,47,38012846
+Brain Canada,2017,36,27446670
+Brain Canada,2018,43,28981879
+Brain Canada,2019,14,38284807
+Brain Canada,2020,26,9892638
+Brain Canada,2021,47,24696998
+Brain Canada,2022,114,53230856
+Brain Canada,2023,101,14727091
+Brain Canada,2024,129,32766210
+Brain Canada,2025,102,65253365
+Brain Canada,2026,45,29744939
 Breast Cancer Now,1996,3,0
 Breast Cancer Now,1997,4,0
 Breast Cancer Now,1998,4,0
@@ -137,6 +317,46 @@ Breast Cancer Now,2017,19,4956053
 Breast Cancer Now,2018,29,0
 Breast Cancer Now,2019,10,0
 Breast Cancer Now,2020,1,230000
+BrightFocus,1994,22,2666198
+BrightFocus,1995,30,3347250
+BrightFocus,1996,15,1161000
+BrightFocus,1997,21,1985080
+BrightFocus,1998,22,2210744
+BrightFocus,1999,28,3264384
+BrightFocus,2000,32,2985325
+BrightFocus,2001,27,3337869
+BrightFocus,2002,27,3049799
+BrightFocus,2003,26,3019716
+BrightFocus,2004,38,5421995
+BrightFocus,2005,30,4079716
+BrightFocus,2006,43,6534338
+BrightFocus,2007,50,9026009
+BrightFocus,2008,54,7937940
+BrightFocus,2009,40,6413483
+BrightFocus,2010,53,8110440
+BrightFocus,2011,41,5594209
+BrightFocus,2012,44,5932295
+BrightFocus,2013,53,6931500
+BrightFocus,2014,61,8814915
+BrightFocus,2015,59,10571336
+BrightFocus,2016,68,13225335
+BrightFocus,2017,56,11528433
+BrightFocus,2018,54,12274410
+BrightFocus,2019,63,14448096
+BrightFocus,2020,72,16350517
+BrightFocus,2021,91,30476154
+BrightFocus,2022,85,21623695
+BrightFocus,2023,56,14234801
+BrightFocus,2024,54,13354896
+BrightFocus,2025,52,12879760
+BrightFocus,2026,66,15427309
+Bristol Myers Squibb,2019,8560,308125706
+Bristol Myers Squibb,2020,7523,312366274
+Bristol Myers Squibb,2021,6219,234372028
+Bristol Myers Squibb,2022,6395,224909469
+Bristol Myers Squibb,2023,6697,279818640
+Bristol Myers Squibb,2024,7147,298725014
+Bristol Myers Squibb,2025,6815,415879531
 CRUK,,86,0
 CRUK,2001,16,0
 CRUK,2002,125,0
@@ -164,6 +384,161 @@ CRUK,2023,260,0
 CRUK,2024,307,0
 CRUK,2025,194,0
 CRUK,2026,114,0
+Canadian Cancer Society,2017,29,17528167
+Canadian Cancer Society,2018,20,18707528
+Canadian Cancer Society,2019,66,42453583
+Canadian Cancer Society,2020,32,9548720
+Canadian Cancer Society,2021,129,71288743
+Canadian Cancer Society,2022,41,8641394
+Canadian Cancer Society,2023,77,23596428
+Canadian Cancer Society,2024,58,11312363
+Canadian Cancer Society,2025,60,19506468
+Canadian Cancer Society,2026,74,31054271
+Cancer Research Society,2015,75,8993205
+Cancer Research Society,2016,60,7184110
+Cancer Research Society,2017,70,8394874
+Cancer Research Society,2018,70,8297604
+Cancer Research Society,2019,74,8831943
+Cancer Research Society,2020,67,8166743
+Cancer Research Society,2021,80,9596716
+Cancer Research Society,2022,90,10791732
+Cancer Research Society,2023,83,10354023
+Carl Zeiss Foundation,,1,0
+Carl Zeiss Foundation,2016,1,1000000
+Carl Zeiss Foundation,2019,2,16000000
+Carl Zeiss Foundation,2020,3,24200000
+Carl Zeiss Foundation,2021,13,34672073
+Carl Zeiss Foundation,2022,17,58429800
+Carl Zeiss Foundation,2023,30,66223400
+Carl Zeiss Foundation,2024,47,94992400
+Carl Zeiss Foundation,2025,63,86526000
+Carl Zeiss Foundation,2026,50,58288333
+Carlsberg Foundation,2018,249,426452204
+Carlsberg Foundation,2019,285,269265065
+Carlsberg Foundation,2020,286,398645404
+Carlsberg Foundation,2021,354,447001973
+Carlsberg Foundation,2022,292,436268299
+Carlsberg Foundation,2023,349,489130293
+Carlsberg Foundation,2024,348,611522758
+Carlsberg Foundation,2025,335,616276328
+ClinicalTrials.gov,,564,0
+ClinicalTrials.gov,1990,6,0
+ClinicalTrials.gov,1991,7,0
+ClinicalTrials.gov,1992,2,0
+ClinicalTrials.gov,1993,3,0
+ClinicalTrials.gov,1994,8,0
+ClinicalTrials.gov,1995,12,0
+ClinicalTrials.gov,1996,16,0
+ClinicalTrials.gov,1997,32,0
+ClinicalTrials.gov,1998,56,0
+ClinicalTrials.gov,1999,72,0
+ClinicalTrials.gov,2000,137,0
+ClinicalTrials.gov,2001,191,0
+ClinicalTrials.gov,2002,315,0
+ClinicalTrials.gov,2003,503,0
+ClinicalTrials.gov,2004,673,0
+ClinicalTrials.gov,2005,932,0
+ClinicalTrials.gov,2006,1108,0
+ClinicalTrials.gov,2007,1214,0
+ClinicalTrials.gov,2008,1285,0
+ClinicalTrials.gov,2009,1385,0
+ClinicalTrials.gov,2010,1397,0
+ClinicalTrials.gov,2011,1404,0
+ClinicalTrials.gov,2012,1323,0
+ClinicalTrials.gov,2013,1353,0
+ClinicalTrials.gov,2014,1480,0
+ClinicalTrials.gov,2015,1541,0
+ClinicalTrials.gov,2016,1732,0
+ClinicalTrials.gov,2017,1780,0
+ClinicalTrials.gov,2018,1756,0
+ClinicalTrials.gov,2019,1811,0
+ClinicalTrials.gov,2020,1788,0
+ClinicalTrials.gov,2021,2023,0
+ClinicalTrials.gov,2022,1738,0
+ClinicalTrials.gov,2023,1695,0
+ClinicalTrials.gov,2024,1588,0
+ClinicalTrials.gov,2025,1574,0
+ClinicalTrials.gov,2026,1628,0
+Croucher,1981,31,0
+Croucher,1982,24,0
+Croucher,1983,27,0
+Croucher,1984,30,0
+Croucher,1985,32,0
+Croucher,1986,38,0
+Croucher,1987,46,0
+Croucher,1988,34,0
+Croucher,1989,26,0
+Croucher,1990,36,0
+Croucher,1991,36,0
+Croucher,1992,37,0
+Croucher,1993,40,0
+Croucher,1994,49,0
+Croucher,1995,43,0
+Croucher,1996,36,0
+Croucher,1997,36,0
+Croucher,1998,29,0
+Croucher,1999,31,0
+Croucher,2000,35,0
+Croucher,2001,23,0
+Croucher,2002,42,0
+Croucher,2003,37,0
+Croucher,2004,29,0
+Croucher,2005,35,0
+Croucher,2006,35,0
+Croucher,2007,32,0
+Croucher,2008,27,0
+Croucher,2009,22,0
+Croucher,2010,25,0
+Croucher,2011,28,0
+Croucher,2012,20,0
+Croucher,2013,23,0
+Croucher,2014,23,0
+Croucher,2015,27,0
+Croucher,2016,27,0
+Croucher,2017,28,0
+Croucher,2018,27,0
+Croucher,2019,33,0
+Croucher,2020,33,0
+Croucher,2021,32,0
+Croucher,2022,35,0
+Croucher,2023,30,0
+Croucher,2024,28,0
+Croucher,2025,44,0
+Croucher,2026,38,0
+DBH business,2009,0,697405422
+DBH business,2010,0,743208868
+DBH business,2011,0,740174507
+DBH business,2012,0,675264801
+DBH business,2013,0,691502404
+DBH business,2014,0,611132967
+DBH business,2015,0,630151532
+DBH business,2016,0,572149313
+DBH business,2017,0,501085307
+DBH business,2018,0,578820923
+DBH business,2019,0,570089363
+DBH business,2020,0,535022580
+DBH business,2021,0,497296188
+DBH business,2022,0,696822370
+DBH business,2023,0,684921489
+DBH business,2024,0,646174663
+DBH business,2025,0,743469403
+DBH organisations,2009,0,345256295
+DBH organisations,2010,0,393044626
+DBH organisations,2011,0,421237268
+DBH organisations,2012,0,422072246
+DBH organisations,2013,0,267803934
+DBH organisations,2014,0,256819999
+DBH organisations,2015,0,301421475
+DBH organisations,2016,0,287490980
+DBH organisations,2017,0,228010548
+DBH organisations,2018,0,329119796
+DBH organisations,2019,0,424573403
+DBH organisations,2020,0,368492603
+DBH organisations,2021,0,511396663
+DBH organisations,2022,0,650418499
+DBH organisations,2023,0,643861291
+DBH organisations,2024,0,488498413
+DBH organisations,2025,0,674215017
 Diabetes UK,2003,1,205623
 Diabetes UK,2006,4,385200
 Diabetes UK,2007,25,5520352
@@ -248,6 +623,13 @@ ESRC,2023,375,200444965
 ESRC,2024,335,275308181
 ESRC,2025,363,220420500
 ESRC,2026,88,78594996
+GSK,2019,19520,243492903
+GSK,2020,20361,175559034
+GSK,2021,23610,253055764
+GSK,2022,33901,257614863
+GSK,2023,22392,274420083
+GSK,2024,20706,245522653
+GSK,2025,20625,372533841
 Gates,1994,1,1000000
 Gates,1995,28,28762072
 Gates,1996,28,14561500
@@ -306,6 +688,187 @@ Gatsby,2018,7,11657408
 Gatsby,2019,10,21910345
 Gatsby,2020,4,2350000
 Gatsby,2024,1,998560
+Gilead,2019,18918,155728185
+Gilead,2020,14241,223693255
+Gilead,2021,11859,116536889
+Gilead,2022,3513,48650024
+Gilead,2023,3645,50938302
+Gilead,2024,3902,65842379
+Gilead,2025,3633,57979486
+HERD business,2016,0,4214442000
+HERD business,2017,0,4435250000
+HERD business,2018,0,4721209000
+HERD business,2019,0,5061347000
+HERD business,2020,0,5185240000
+HERD business,2021,0,5119301000
+HERD business,2022,0,5698389000
+HERD business,2023,0,6220881000
+HERD business,2024,0,6353096000
+HERD business,2025,0,6383051000
+HERD nonprofit,2016,0,4620562000
+HERD nonprofit,2017,0,5143367000
+HERD nonprofit,2018,0,5445637000
+HERD nonprofit,2019,0,5691663000
+HERD nonprofit,2020,0,5744884000
+HERD nonprofit,2021,0,5592799000
+HERD nonprofit,2022,0,5962140000
+HERD nonprofit,2023,0,6668978000
+HERD nonprofit,2024,0,6716297000
+HERD nonprofit,2025,0,7154136000
+HERDC companies,2017,0,481231131
+HERDC companies,2018,0,536180116
+HERDC companies,2019,0,578208399
+HERDC companies,2020,0,605933076
+HERDC companies,2021,0,666324275
+HERDC companies,2022,0,762813178
+HERDC companies,2023,0,805022633
+HERDC companies,2024,0,828919871
+HERDC companies,2025,0,853071706
+HERDC philanthropy,2017,0,318883249
+HERDC philanthropy,2018,0,293585526
+HERDC philanthropy,2019,0,329421257
+HERDC philanthropy,2020,0,371998784
+HERDC philanthropy,2021,0,450422431
+HERDC philanthropy,2022,0,408636457
+HERDC philanthropy,2023,0,433010588
+HERDC philanthropy,2024,0,591051009
+HERDC philanthropy,2025,0,494998030
+HHMI,,306,0
+HHMI,1951,2,0
+HHMI,1955,12,0
+HHMI,1956,7,0
+HHMI,1957,12,0
+HHMI,1958,2,0
+HHMI,1959,2,0
+HHMI,1960,2,0
+HHMI,1961,2,0
+HHMI,1962,1,0
+HHMI,1963,2,0
+HHMI,1965,2,0
+HHMI,1966,1,0
+HHMI,1967,4,0
+HHMI,1968,8,0
+HHMI,1969,1,0
+HHMI,1970,2,0
+HHMI,1971,5,0
+HHMI,1972,8,0
+HHMI,1973,6,0
+HHMI,1974,8,0
+HHMI,1975,6,0
+HHMI,1976,19,0
+HHMI,1977,11,0
+HHMI,1978,3,0
+HHMI,1979,1,0
+HHMI,1980,4,0
+HHMI,1981,4,0
+HHMI,1982,6,0
+HHMI,1983,6,0
+HHMI,1984,15,0
+HHMI,1985,16,0
+HHMI,1986,35,0
+HHMI,1987,23,0
+HHMI,1988,24,0
+HHMI,1989,19,0
+HHMI,1990,27,0
+HHMI,1991,17,0
+HHMI,1992,8,0
+HHMI,1993,14,0
+HHMI,1994,51,0
+HHMI,1995,11,0
+HHMI,1996,4,0
+HHMI,1997,58,0
+HHMI,1998,10,0
+HHMI,2000,41,0
+HHMI,2001,5,0
+HHMI,2002,28,0
+HHMI,2003,4,0
+HHMI,2005,47,0
+HHMI,2006,28,0
+HHMI,2007,5,0
+HHMI,2008,73,0
+HHMI,2009,13,0
+HHMI,2010,8,0
+HHMI,2011,22,0
+HHMI,2012,14,0
+HHMI,2013,29,0
+HHMI,2014,25,0
+HHMI,2015,55,0
+HHMI,2016,36,0
+HHMI,2017,50,0
+HHMI,2018,87,0
+HHMI,2019,19,0
+HHMI,2020,65,0
+HHMI,2021,76,0
+HHMI,2022,96,0
+HHMI,2023,41,0
+HHMI,2024,26,0
+HHMI,2025,58,0
+HHMI,2026,1,0
+Heart Foundation,2018,88,0
+Heart Foundation,2019,72,0
+Heart Foundation,2020,53,0
+Heart Foundation,2021,72,0
+Heart Foundation,2022,68,0
+Heart Foundation,2023,89,0
+Heart Foundation,2024,66,0
+Heart Foundation,2025,77,0
+Helmsley,2009,117,215614530
+Helmsley,2010,108,193614135
+Helmsley,2011,117,95763826
+Helmsley,2012,186,274214668
+Helmsley,2013,192,200479784
+Helmsley,2014,254,262514884
+Helmsley,2015,226,207948262
+Helmsley,2016,133,155530591
+Helmsley,2017,191,278187167
+Helmsley,2018,150,298483818
+Helmsley,2019,184,239059870
+Helmsley,2020,223,323396672
+Helmsley,2021,210,459996896
+Helmsley,2022,229,388979003
+Helmsley,2023,207,464655532
+Helmsley,2024,194,460167784
+Helmsley,2025,131,357549647
+Helmsley,2026,29,62970307
+Iketani,2005,158,0
+Iketani,2006,157,0
+Iketani,2007,153,0
+Iketani,2008,152,0
+Iketani,2009,118,0
+Iketani,2010,72,0
+Iketani,2011,51,0
+Iketani,2012,49,0
+Iketani,2013,32,0
+Iketani,2014,30,0
+Iketani,2015,64,0
+Iketani,2016,65,0
+Iketani,2017,86,0
+Iketani,2018,99,0
+Iketani,2019,112,0
+Iketani,2020,158,0
+Iketani,2021,160,0
+Iketani,2022,241,0
+Iketani,2023,236,0
+Iketani,2024,291,0
+Iketani,2025,259,0
+Iketani,2026,175,0
+India Alliance,,1,0
+India Alliance,2009,2,77576374
+India Alliance,2010,19,510405082
+India Alliance,2011,20,631788578
+India Alliance,2012,22,564166233
+India Alliance,2013,23,621294759
+India Alliance,2014,23,635032196
+India Alliance,2015,37,1008758343
+India Alliance,2016,37,1194003136
+India Alliance,2017,41,1268175722
+India Alliance,2018,42,1145833583
+India Alliance,2019,44,1043171732
+India Alliance,2020,45,1635577720
+India Alliance,2021,49,2038491664
+India Alliance,2022,22,690938597
+India Alliance,2023,65,2784076866
+India Alliance,2024,51,1814848017
 Innovate UK,2006,253,184291955
 Innovate UK,2007,202,166054097
 Innovate UK,2008,324,219941519
@@ -328,10 +891,51 @@ Innovate UK,2024,2832,940380381
 Innovate UK,2025,1786,724770274
 Innovate UK,2026,1905,971741235
 Innovate UK,2027,8,1594475
+JSPS fellowships,2023,2133,0
+JSPS fellowships,2024,2136,0
+JSPS fellowships,2025,2178,0
+JSPS fellowships,2026,2024,0
+Jane and Aatos Erkko,2005,1,500000
+Jane and Aatos Erkko,2007,3,3115120
+Jane and Aatos Erkko,2009,3,1990000
+Jane and Aatos Erkko,2010,5,837000
+Jane and Aatos Erkko,2011,1,415000
+Jane and Aatos Erkko,2012,12,5375500
+Jane and Aatos Erkko,2013,33,13405900
+Jane and Aatos Erkko,2014,34,12509000
+Jane and Aatos Erkko,2015,40,16395300
+Jane and Aatos Erkko,2016,36,19811000
+Jane and Aatos Erkko,2017,35,19792000
+Jane and Aatos Erkko,2018,31,17405000
+Jane and Aatos Erkko,2019,34,23666000
+Jane and Aatos Erkko,2020,39,27602100
+Jane and Aatos Erkko,2021,37,29298080
+Jane and Aatos Erkko,2022,34,26791500
+Jane and Aatos Erkko,2023,44,28776300
+Jane and Aatos Erkko,2024,44,34196000
+Jane and Aatos Erkko,2025,36,32500000
+Jane and Aatos Erkko,2026,24,24089000
+Johnson & Johnson,2019,20005,180126179
+Johnson & Johnson,2020,21883,254198287
+Johnson & Johnson,2021,23278,385816465
+Johnson & Johnson,2022,27636,401579781
+Johnson & Johnson,2023,30720,298576534
+Johnson & Johnson,2024,42099,376296453
+Johnson & Johnson,2025,41369,362480161
 KAKENHI,2023,79525,216785571011
 KAKENHI,2024,77366,213859747126
 KAKENHI,2025,78042,220026074709
 KRD,2024,107859,6905650130976
+KWF,2017,102,0
+KWF,2018,94,0
+KWF,2019,87,0
+KWF,2020,96,0
+KWF,2021,92,0
+KWF,2022,89,0
+KWF,2023,139,0
+KWF,2024,120,0
+KWF,2025,85,0
+KWF,2026,99,0
 LRF,2008,1,270000
 LRF,2009,1,1170000
 LRF,2010,10,8507289
@@ -371,6 +975,29 @@ Leverhulme,2023,552,56175000
 Leverhulme,2024,561,63032193
 Leverhulme,2025,619,75728664
 Leverhulme,2026,511,70022675
+Lilly,2019,9308,288048740
+Lilly,2020,10439,292279164
+Lilly,2021,14725,497973400
+Lilly,2022,11157,499727585
+Lilly,2023,12328,589519854
+Lilly,2024,12766,661300252
+Lilly,2025,11034,832203323
+Lundbeck Foundation,2016,158,428734316
+Lundbeck Foundation,2017,153,447811284
+Lundbeck Foundation,2018,154,525190860
+Lundbeck Foundation,2019,147,621359958
+Lundbeck Foundation,2020,132,530301959
+Lundbeck Foundation,2021,108,747752134
+Lundbeck Foundation,2022,120,499836037
+Lundbeck Foundation,2023,128,538713627
+Lundbeck Foundation,2024,178,1059970862
+Lundbeck Foundation,2025,184,809760596
+MEXT companies,2018,70268,104706220000
+MEXT companies,2019,69917,116447613548
+MEXT companies,2020,66171,120424407797
+MEXT companies,2022,61786,137716700986
+MEXT companies,2023,62761,145511469786
+MEXT companies,2024,63938,149004361887
 MRC,2006,422,214485494
 MRC,2007,431,281840728
 MRC,2008,529,339635421
@@ -393,6 +1020,136 @@ MRC,2024,514,545718891
 MRC,2025,423,531172292
 MRC,2026,255,333246560
 MRC,2027,9,10608659
+McDonnell Foundation,1987,12,3781365
+McDonnell Foundation,1988,6,2827658
+McDonnell Foundation,1989,19,6449150
+McDonnell Foundation,1990,32,4264294
+McDonnell Foundation,1991,35,10366641
+McDonnell Foundation,1992,26,3730599
+McDonnell Foundation,1993,37,8303066
+McDonnell Foundation,1994,39,5809104
+McDonnell Foundation,1995,52,15991271
+McDonnell Foundation,1996,48,9607210
+McDonnell Foundation,1997,51,9033096
+McDonnell Foundation,1998,59,13319075
+McDonnell Foundation,1999,58,18392647
+McDonnell Foundation,2000,53,16239740
+McDonnell Foundation,2001,26,12349586
+McDonnell Foundation,2002,36,20369341
+McDonnell Foundation,2003,23,10019165
+McDonnell Foundation,2004,8,5379559
+McDonnell Foundation,2005,18,14460557
+McDonnell Foundation,2006,23,14763241
+McDonnell Foundation,2007,24,20479141
+McDonnell Foundation,2008,26,27131393
+McDonnell Foundation,2009,25,13197724
+McDonnell Foundation,2010,38,24436457
+McDonnell Foundation,2011,47,19431822
+McDonnell Foundation,2012,38,19170334
+McDonnell Foundation,2013,29,17535197
+McDonnell Foundation,2014,29,14195600
+McDonnell Foundation,2015,29,16306624
+McDonnell Foundation,2016,30,18122975
+McDonnell Foundation,2017,31,36282613
+McDonnell Foundation,2018,16,8832518
+McDonnell Foundation,2019,16,3764240
+McDonnell Foundation,2020,25,18510109
+McDonnell Foundation,2021,19,4050000
+McDonnell Foundation,2022,24,12857221
+McDonnell Foundation,2023,13,17717049
+McDonnell Foundation,2024,14,27343171
+McDonnell Foundation,2025,27,48174906
+Merck Sharp & Dohme,2019,68973,447212511
+Merck Sharp & Dohme,2020,73024,470052326
+Merck Sharp & Dohme,2021,11543,652465608
+Merck Sharp & Dohme,2022,11461,545331163
+Merck Sharp & Dohme,2023,9080,544318366
+Merck Sharp & Dohme,2024,6747,501967679
+Merck Sharp & Dohme,2025,5274,393808835
+Michael J. Fox Foundation,,3,0
+Michael J. Fox Foundation,2000,1,0
+Michael J. Fox Foundation,2001,14,0
+Michael J. Fox Foundation,2002,49,0
+Michael J. Fox Foundation,2003,35,0
+Michael J. Fox Foundation,2004,41,0
+Michael J. Fox Foundation,2005,42,0
+Michael J. Fox Foundation,2006,61,0
+Michael J. Fox Foundation,2007,79,0
+Michael J. Fox Foundation,2008,97,0
+Michael J. Fox Foundation,2009,129,0
+Michael J. Fox Foundation,2010,144,0
+Michael J. Fox Foundation,2011,178,0
+Michael J. Fox Foundation,2012,121,0
+Michael J. Fox Foundation,2013,162,0
+Michael J. Fox Foundation,2014,156,0
+Michael J. Fox Foundation,2015,68,0
+Michael J. Fox Foundation,2016,128,0
+Michael J. Fox Foundation,2017,88,0
+Michael J. Fox Foundation,2018,163,0
+Michael J. Fox Foundation,2019,100,0
+Michael J. Fox Foundation,2020,90,0
+Michael J. Fox Foundation,2021,133,0
+Michael J. Fox Foundation,2022,150,0
+Michael J. Fox Foundation,2023,93,0
+Michael J. Fox Foundation,2024,104,0
+Michael J. Fox Foundation,2025,145,0
+Michael J. Fox Foundation,2026,81,0
+Mochida,2001,84,0
+Mochida,2002,69,0
+Mochida,2003,65,0
+Mochida,2004,72,0
+Mochida,2005,78,0
+Mochida,2006,80,0
+Mochida,2007,99,0
+Mochida,2008,96,0
+Mochida,2009,108,0
+Mochida,2010,100,0
+Mochida,2011,99,0
+Mochida,2012,99,0
+Mochida,2013,105,0
+Mochida,2014,111,0
+Mochida,2015,111,0
+Mochida,2016,115,0
+Mochida,2017,106,0
+Mochida,2018,116,0
+Mochida,2019,141,0
+Mochida,2020,135,0
+Mochida,2021,140,0
+Mochida,2022,157,0
+Mochida,2023,180,0
+Mochida,2024,120,0
+Mochida,2025,120,0
+Moderna,2021,71371,220410391
+Moderna,2022,280417,711104828
+Moderna,2023,319317,741260781
+Moderna,2024,28373,662881822
+Moderna,2025,32984,333522211
+Moore Foundation,2001,26,68766293
+Moore Foundation,2002,24,116371223
+Moore Foundation,2003,45,121783004
+Moore Foundation,2004,121,354627968
+Moore Foundation,2005,104,150767280
+Moore Foundation,2006,80,208911964
+Moore Foundation,2007,101,152494446
+Moore Foundation,2008,98,170233944
+Moore Foundation,2009,56,49789600
+Moore Foundation,2010,127,211796822
+Moore Foundation,2011,151,173548146
+Moore Foundation,2012,160,183312845
+Moore Foundation,2013,178,231604425
+Moore Foundation,2014,188,258984613
+Moore Foundation,2015,177,186298353
+Moore Foundation,2016,198,287950803
+Moore Foundation,2017,145,153490736
+Moore Foundation,2018,166,197593355
+Moore Foundation,2019,168,265003564
+Moore Foundation,2020,225,270657449
+Moore Foundation,2021,200,247268723
+Moore Foundation,2022,190,349471552
+Moore Foundation,2023,190,307160501
+Moore Foundation,2024,152,239916838
+Moore Foundation,2025,202,374705544
+Moore Foundation,2026,19,22851644
 NERC,2006,375,62140160
 NERC,2007,506,92197148
 NERC,2008,459,93851010
@@ -473,12 +1230,68 @@ NSTC,2022,10720,13115220000
 NSTC,2023,10139,13256350000
 NSTC,2024,10497,14842410000
 NSTC,2025,11021,16188540000
+Naito,2006,138,217050000
+Naito,2007,149,255300000
+Naito,2008,195,362450000
+Naito,2009,196,359250000
+Naito,2010,211,364500000
+Naito,2011,175,383500000
+Naito,2012,194,531050000
+Naito,2013,206,526600000
+Naito,2014,198,529550000
+Naito,2015,184,524450000
+Naito,2016,163,553000000
+Naito,2017,159,539500000
+Naito,2018,131,493000000
+Naito,2019,134,516000000
+Naito,2020,140,532500000
+Naito,2021,147,589000000
+Naito,2022,141,556000000
+Naito,2023,137,544000000
+Naito,2024,122,457500000
+Naito,2025,119,456500000
+Naito,2026,10,18000000
+National Breast Cancer Foundation,2015,27,0
+National Breast Cancer Foundation,2016,33,0
+National Breast Cancer Foundation,2017,35,0
+National Breast Cancer Foundation,2018,21,0
+National Breast Cancer Foundation,2019,18,0
+National Breast Cancer Foundation,2020,14,0
+National Breast Cancer Foundation,2021,7,0
+National Breast Cancer Foundation,2022,20,0
+National Breast Cancer Foundation,2023,15,0
+National Breast Cancer Foundation,2024,20,0
+National Breast Cancer Foundation,2025,10,0
+National Breast Cancer Foundation,2026,20,0
+Novartis,2019,7252,411929836
+Novartis,2020,6880,407430537
+Novartis,2021,6181,362839705
+Novartis,2022,6537,414930240
+Novartis,2023,9856,456471761
+Novartis,2024,7324,656735379
+Novartis,2025,9647,715911236
+Novo Nordisk Foundation,2017,338,4431063922
+Novo Nordisk Foundation,2018,332,3284836510
+Novo Nordisk Foundation,2019,368,3854415628
+Novo Nordisk Foundation,2020,459,3763286103
+Novo Nordisk Foundation,2021,458,7363736358
+Novo Nordisk Foundation,2022,586,6705945520
+Novo Nordisk Foundation,2023,546,6057818105
+Novo Nordisk Foundation,2024,536,5997509173
+Novo Nordisk Foundation,2025,657,6829453740
 Nuffield,2021,43,15296925
 Nuffield,2022,49,12334034
 Nuffield,2023,44,8663171
 Nuffield,2024,51,17541994
 Nuffield,2025,62,16181268
 Nuffield,2026,48,16945090
+Open Payments,2019,807295,6641778822
+Open Payments,2020,760295,7053174836
+Open Payments,2021,894317,8303425529
+Open Payments,2022,1011616,8209863721
+Open Payments,2023,1092474,8693765198
+Open Payments,2024,817215,8887005544
+Open Payments,2025,931959,9497235059
 Parkinson's UK,2001,2,36715
 Parkinson's UK,2002,4,2396472
 Parkinson's UK,2003,9,1365006
@@ -498,6 +1311,56 @@ Parkinson's UK,2016,10,1163685
 Parkinson's UK,2017,13,1574698
 Parkinson's UK,2018,10,1657533
 Parkinson's UK,2019,1,246458
+Pew,1985,16,0
+Pew,1986,19,0
+Pew,1987,16,0
+Pew,1988,18,0
+Pew,1989,19,0
+Pew,1990,19,0
+Pew,1991,20,0
+Pew,1992,20,0
+Pew,1993,20,0
+Pew,1994,19,0
+Pew,1995,20,0
+Pew,1996,21,0
+Pew,1997,22,0
+Pew,1998,20,0
+Pew,1999,20,0
+Pew,2000,20,0
+Pew,2001,19,0
+Pew,2002,20,0
+Pew,2003,19,0
+Pew,2004,15,0
+Pew,2005,15,0
+Pew,2006,15,0
+Pew,2007,20,0
+Pew,2008,20,0
+Pew,2009,17,0
+Pew,2010,21,0
+Pew,2011,22,0
+Pew,2012,22,0
+Pew,2013,21,0
+Pew,2014,22,0
+Pew,2015,22,0
+Pew,2016,22,0
+Pew,2017,22,0
+Pew,2018,22,0
+Pew,2019,22,0
+Pew,2020,22,0
+Pew,2021,22,0
+Pew,2022,22,0
+Pew,2023,22,0
+Pew,2024,22,0
+Pew,2025,22,0
+Pfizer,2019,40626,480121314
+Pfizer,2020,39972,769596060
+Pfizer,2021,45887,801343856
+Pfizer,2022,40857,846779584
+Pfizer,2023,40053,667029134
+Pfizer,2024,37587,634561794
+Pfizer,2025,39143,581999421
+REF business,2013,0,4299045231
+REF charities,2013,0,9316775083
 RGC,2011,801,0
 RGC,2012,909,0
 RGC,2013,1078,0
@@ -530,6 +1393,63 @@ RS,2023,3,0
 RS,2024,21,0
 RS,2025,129,0
 RS,2026,118,0
+Regeneron,2019,11476,78233167
+Regeneron,2020,12738,171417861
+Regeneron,2021,16880,278658087
+Regeneron,2022,27865,142282238
+Regeneron,2023,24319,99821739
+Regeneron,2024,30576,114348846
+Regeneron,2025,82604,209363770
+Riksbankens Jubileumsfond,2000,1,250000
+Riksbankens Jubileumsfond,2001,2,1100000
+Riksbankens Jubileumsfond,2002,77,83663000
+Riksbankens Jubileumsfond,2003,63,53145000
+Riksbankens Jubileumsfond,2004,42,53310000
+Riksbankens Jubileumsfond,2005,54,132000000
+Riksbankens Jubileumsfond,2006,55,181416000
+Riksbankens Jubileumsfond,2007,58,172990100
+Riksbankens Jubileumsfond,2008,63,232665000
+Riksbankens Jubileumsfond,2009,53,165340000
+Riksbankens Jubileumsfond,2010,75,231631000
+Riksbankens Jubileumsfond,2011,62,190420000
+Riksbankens Jubileumsfond,2012,58,286655000
+Riksbankens Jubileumsfond,2013,56,264443000
+Riksbankens Jubileumsfond,2014,85,357370000
+Riksbankens Jubileumsfond,2015,82,491130000
+Riksbankens Jubileumsfond,2016,82,318294000
+Riksbankens Jubileumsfond,2017,81,335692000
+Riksbankens Jubileumsfond,2018,78,301708000
+Riksbankens Jubileumsfond,2019,91,387741938
+Riksbankens Jubileumsfond,2020,83,352988000
+Riksbankens Jubileumsfond,2021,76,348886000
+Riksbankens Jubileumsfond,2022,70,343467400
+Riksbankens Jubileumsfond,2023,71,281204095
+Riksbankens Jubileumsfond,2024,69,341108775
+Riksbankens Jubileumsfond,2025,85,386341473
+Riksbankens Jubileumsfond,2026,4,20226312
+Roche,2019,27385,398206235
+Roche,2020,28544,395981228
+Roche,2021,27299,403368402
+Roche,2022,27301,427498268
+Roche,2023,40531,481968724
+Roche,2024,47040,430024291
+Roche,2025,41329,404666391
+SCB companies,2011,0,1527000000
+SCB companies,2013,0,1540000000
+SCB companies,2015,0,1741000000
+SCB companies,2017,0,1800000000
+SCB companies,2019,0,1749000000
+SCB companies,2021,0,1614000000
+SCB companies,2023,0,1870000000
+SCB companies,2025,0,1764000000
+SCB nonprofit,2011,0,3162000000
+SCB nonprofit,2013,0,3631000000
+SCB nonprofit,2015,0,4315000000
+SCB nonprofit,2017,0,5012000000
+SCB nonprofit,2019,0,5689000000
+SCB nonprofit,2021,0,6135000000
+SCB nonprofit,2023,0,7548000000
+SCB nonprofit,2025,0,8449000000
 STFC,2006,262,175171626
 STFC,2007,307,112609150
 STFC,2008,290,133750402
@@ -552,6 +1472,157 @@ STFC,2024,306,150781319
 STFC,2025,136,118562888
 STFC,2026,90,53263361
 STFC,2027,3,13248268
+Sanofi,2019,17320,181563477
+Sanofi,2020,15487,152514637
+Sanofi,2021,12276,126822946
+Sanofi,2022,12317,141531237
+Sanofi,2023,13213,164997884
+Sanofi,2024,17319,194223933
+Sanofi,2025,21553,277572715
+Sigrid Juselius,2019,85,0
+Sigrid Juselius,2020,95,0
+Sigrid Juselius,2021,79,0
+Sigrid Juselius,2022,87,0
+Sigrid Juselius,2023,109,0
+Sigrid Juselius,2024,101,0
+Sigrid Juselius,2025,116,0
+Sigrid Juselius,2026,121,0
+Sloan Foundation,2008,68,35637761
+Sloan Foundation,2009,70,25014436
+Sloan Foundation,2010,106,43157846
+Sloan Foundation,2011,160,72714061
+Sloan Foundation,2012,197,77138167
+Sloan Foundation,2013,177,69207088
+Sloan Foundation,2014,195,62920636
+Sloan Foundation,2015,194,74503821
+Sloan Foundation,2016,200,65147603
+Sloan Foundation,2017,235,89534522
+Sloan Foundation,2018,244,70260447
+Sloan Foundation,2019,253,86984684
+Sloan Foundation,2020,192,64813247
+Sloan Foundation,2021,232,73044397
+Sloan Foundation,2022,214,76894059
+Sloan Foundation,2023,233,82376916
+Sloan Foundation,2024,216,74522083
+Sloan Foundation,2025,230,79075826
+Sloan Foundation,2026,3,546810
+Sumitomo Foundation,2010,81,41250000
+Sumitomo Foundation,2011,80,44415000
+Sumitomo Foundation,2012,94,45441000
+Sumitomo Foundation,2013,83,45865000
+Sumitomo Foundation,2014,234,303730000
+Sumitomo Foundation,2015,221,289610000
+Sumitomo Foundation,2016,220,278630000
+Sumitomo Foundation,2017,209,282030000
+Sumitomo Foundation,2018,202,284400000
+Sumitomo Foundation,2019,203,286170000
+Sumitomo Foundation,2020,203,279710000
+Sumitomo Foundation,2021,206,283080000
+Sumitomo Foundation,2022,207,289098000
+Sumitomo Foundation,2023,193,287365000
+Sumitomo Foundation,2024,174,293040000
+Sumitomo Foundation,2025,90,300390000
+Swedish Childhood Cancer Fund,2014,123,88058000
+Swedish Childhood Cancer Fund,2015,143,114759424
+Swedish Childhood Cancer Fund,2016,148,97069500
+Swedish Childhood Cancer Fund,2017,124,128454504
+Swedish Childhood Cancer Fund,2018,139,147762550
+Swedish Childhood Cancer Fund,2019,124,133717101
+Swedish Childhood Cancer Fund,2020,133,155099059
+Swedish Childhood Cancer Fund,2021,77,156635656
+Swedish Childhood Cancer Fund,2022,124,152508060
+Swedish Childhood Cancer Fund,2023,100,136016993
+Swedish Childhood Cancer Fund,2024,79,194780853
+Swedish Childhood Cancer Fund,2025,100,172408957
+Swedish Childhood Cancer Fund,2026,30,9541578
+Takeda,2019,14995,106136145
+Takeda,2020,18609,97950271
+Takeda,2021,15414,129460817
+Takeda,2022,13961,138153845
+Takeda,2023,18530,144813894
+Takeda,2024,14541,127120613
+Takeda,2025,13712,134730783
+Takeda Science Foundation,2009,313,0
+Takeda Science Foundation,2010,428,0
+Takeda Science Foundation,2011,446,0
+Takeda Science Foundation,2012,446,0
+Takeda Science Foundation,2013,455,0
+Takeda Science Foundation,2014,424,0
+Takeda Science Foundation,2015,462,0
+Takeda Science Foundation,2016,538,0
+Takeda Science Foundation,2017,547,0
+Takeda Science Foundation,2018,533,0
+Takeda Science Foundation,2019,531,0
+Takeda Science Foundation,2020,541,0
+Takeda Science Foundation,2021,544,0
+Takeda Science Foundation,2022,541,0
+Takeda Science Foundation,2023,544,0
+Takeda Science Foundation,2024,562,0
+Takeda Science Foundation,2025,594,0
+Telethon,,39,6574000
+Telethon,1991,87,4627764
+Telethon,1992,65,3091889
+Telethon,1993,135,6441970
+Telethon,1994,124,4809039
+Telethon,1995,137,7128077
+Telethon,1996,163,10763772
+Telethon,1997,164,13125483
+Telethon,1998,179,14030126
+Telethon,1999,207,18618247
+Telethon,2000,143,21159335
+Telethon,2001,74,12190563
+Telethon,2002,72,10964862
+Telethon,2003,109,22310160
+Telethon,2004,81,14256215
+Telethon,2005,83,17214388
+Telethon,2006,112,44711349
+Telethon,2007,64,15704396
+Telethon,2008,35,17191539
+Telethon,2009,55,15229938
+Telethon,2010,57,46293809
+Telethon,2011,81,31021371
+Telethon,2012,64,14256358
+Telethon,2013,50,16220290
+Telethon,2014,67,18208410
+Telethon,2015,51,12767369
+Telethon,2016,77,37575050
+Telethon,2017,27,8446649
+Telethon,2018,12,2419627
+Telethon,2019,29,8220635
+Telethon,2020,24,4998330
+Telethon,2021,63,11015650
+Telethon,2022,104,39825769
+Telethon,2023,88,14299010
+Telethon,2024,65,10709436
+Telethon,2025,67,12893926
+Telethon,2026,31,5852503
+Templeton,,69,54724911
+Templeton,2011,91,31973937
+Templeton,2012,135,116010039
+Templeton,2013,140,126348737
+Templeton,2014,178,142930451
+Templeton,2015,173,158947824
+Templeton,2016,113,124345608
+Templeton,2017,106,75337375
+Templeton,2018,134,105445069
+Templeton,2019,136,132823813
+Templeton,2020,62,71351982
+Templeton,2021,118,156291760
+Templeton,2022,139,172196937
+Templeton,2023,70,64746731
+Templeton,2024,93,97475907
+Templeton,2025,99,147714526
+Templeton,2026,7,16375015
+UDB companies,2016,0,5539619532
+UDB companies,2017,0,5971388965
+UDB companies,2018,0,6014009088
+UDB companies,2019,0,6464470934
+UDB companies,2020,0,7650334983
+UDB companies,2021,0,7780156371
+UDB companies,2022,0,9150211395
+UDB companies,2023,0,8934172522
+UDB companies,2024,0,9890874351
+UDB companies,2025,0,9894453035
 UKRI other,2006,4,10900427
 UKRI other,2007,1,295116
 UKRI other,2008,10,2818786
@@ -574,6 +1645,106 @@ UKRI other,2024,2092,1421666127
 UKRI other,2025,737,724828843
 UKRI other,2026,1802,1788156657
 UKRI other,2027,166,308556633
+Uehara,,100,0
+Uehara,1985,73,0
+Uehara,1986,77,0
+Uehara,1987,76,0
+Uehara,1988,82,0
+Uehara,1989,130,0
+Uehara,1990,131,0
+Uehara,1991,142,0
+Uehara,1992,140,0
+Uehara,1993,140,0
+Uehara,1994,149,0
+Uehara,1995,136,0
+Uehara,1996,139,0
+Uehara,1997,136,0
+Uehara,1998,142,0
+Uehara,1999,142,0
+Uehara,2000,152,0
+Uehara,2001,154,0
+Uehara,2002,141,0
+Uehara,2003,169,0
+Uehara,2004,153,0
+Uehara,2005,150,0
+Uehara,2006,170,0
+Uehara,2007,171,0
+Uehara,2008,169,0
+Uehara,2009,170,0
+Uehara,2010,170,0
+Uehara,2011,167,0
+Uehara,2012,200,0
+Uehara,2013,189,0
+Uehara,2014,190,0
+Uehara,2015,190,0
+Uehara,2016,189,0
+Uehara,2017,217,0
+Uehara,2018,219,0
+Uehara,2019,218,0
+Uehara,2020,217,0
+Uehara,2021,191,0
+Uehara,2022,173,0
+Uehara,2023,156,0
+Velux Foundation,2016,29,113537626
+Velux Foundation,2017,36,109387872
+Velux Foundation,2018,35,141043852
+Velux Foundation,2019,24,97513139
+Velux Foundation,2020,44,167868336
+Velux Foundation,2021,30,117815234
+Velux Foundation,2022,19,101771696
+Velux Foundation,2023,25,139751150
+Velux Foundation,2024,19,67877900
+Velux Foundation,2025,35,204248227
+Villum Foundation,2016,39,261496054
+Villum Foundation,2017,74,710961182
+Villum Foundation,2018,76,311158126
+Villum Foundation,2019,95,729290947
+Villum Foundation,2020,88,444893017
+Villum Foundation,2021,102,654755229
+Villum Foundation,2022,103,411158933
+Villum Foundation,2023,111,710755582
+Villum Foundation,2024,68,164269701
+Villum Foundation,2025,136,1334569192
+Volkswagen Foundation,,66,18068376
+Volkswagen Foundation,2004,20,1922193
+Volkswagen Foundation,2005,125,37798516
+Volkswagen Foundation,2006,124,34117760
+Volkswagen Foundation,2007,161,50979330
+Volkswagen Foundation,2008,178,48201177
+Volkswagen Foundation,2009,188,50856408
+Volkswagen Foundation,2010,195,53290886
+Volkswagen Foundation,2011,194,49167464
+Volkswagen Foundation,2012,209,50943540
+Volkswagen Foundation,2013,156,49882201
+Volkswagen Foundation,2014,161,53032338
+Volkswagen Foundation,2015,221,64423975
+Volkswagen Foundation,2016,259,98258257
+Volkswagen Foundation,2017,191,66164760
+Volkswagen Foundation,2018,198,84667442
+Volkswagen Foundation,2019,227,90245272
+Volkswagen Foundation,2020,197,75990755
+Volkswagen Foundation,2021,304,140408201
+Volkswagen Foundation,2022,180,92079378
+Volkswagen Foundation,2023,162,136103730
+Volkswagen Foundation,2024,225,173924788
+Volkswagen Foundation,2025,198,190176320
+Volkswagen Foundation,2026,181,128486592
+Wallenberg,2011,2,0
+Wallenberg,2012,10,0
+Wallenberg,2013,28,0
+Wallenberg,2014,35,0
+Wallenberg,2015,33,0
+Wallenberg,2016,33,0
+Wallenberg,2017,34,0
+Wallenberg,2018,41,0
+Wallenberg,2019,56,0
+Wallenberg,2020,66,0
+Wallenberg,2021,67,0
+Wallenberg,2022,26,0
+Wallenberg,2023,43,0
+Wallenberg,2024,87,0
+Wallenberg,2025,74,0
+Wallenberg,2026,20,0
 Wellcome,2000,1215,335852157
 Wellcome,2001,1511,469509678
 Wellcome,2002,1329,696071359
@@ -601,6 +1772,58 @@ Wellcome,2023,717,1084336382
 Wellcome,2024,739,1549161000
 Wellcome,2025,688,1269090654
 Wellcome,2026,308,417942748
+Wilhelm Sander,,1,168395
+Wilhelm Sander,1976,10,241934
+Wilhelm Sander,1977,13,466860
+Wilhelm Sander,1978,10,681139
+Wilhelm Sander,1979,12,632070
+Wilhelm Sander,1980,14,593202
+Wilhelm Sander,1981,16,1545191
+Wilhelm Sander,1982,27,1888935
+Wilhelm Sander,1983,25,1942784
+Wilhelm Sander,1984,36,3377346
+Wilhelm Sander,1985,35,3362175
+Wilhelm Sander,1986,39,3377180
+Wilhelm Sander,1987,36,2864510
+Wilhelm Sander,1988,38,3256987
+Wilhelm Sander,1989,49,4950936
+Wilhelm Sander,1990,62,5549039
+Wilhelm Sander,1991,59,6262588
+Wilhelm Sander,1992,72,6318987
+Wilhelm Sander,1993,63,6589043
+Wilhelm Sander,1994,65,5942867
+Wilhelm Sander,1995,69,8326724
+Wilhelm Sander,1996,65,7829384
+Wilhelm Sander,1997,73,8051989
+Wilhelm Sander,1998,57,6919417
+Wilhelm Sander,1999,76,9790173
+Wilhelm Sander,2000,71,8652794
+Wilhelm Sander,2001,67,8497246
+Wilhelm Sander,2002,76,11248002
+Wilhelm Sander,2003,76,11499366
+Wilhelm Sander,2004,73,11144229
+Wilhelm Sander,2005,61,9087845
+Wilhelm Sander,2006,61,9148376
+Wilhelm Sander,2007,57,9259730
+Wilhelm Sander,2008,62,9083483
+Wilhelm Sander,2009,50,9861527
+Wilhelm Sander,2010,53,8320128
+Wilhelm Sander,2011,51,7338433
+Wilhelm Sander,2012,64,8905408
+Wilhelm Sander,2013,59,10391164
+Wilhelm Sander,2014,61,10509736
+Wilhelm Sander,2015,58,8512977
+Wilhelm Sander,2016,61,8442714
+Wilhelm Sander,2017,53,9442318
+Wilhelm Sander,2018,60,9338518
+Wilhelm Sander,2019,58,9101187
+Wilhelm Sander,2020,66,9543417
+Wilhelm Sander,2021,47,6947854
+Wilhelm Sander,2022,31,4717078
+Wilhelm Sander,2023,59,9192519
+Wilhelm Sander,2024,50,8684532
+Wilhelm Sander,2025,81,15091368
+Wilhelm Sander,2026,39,6569768
 Wolfson,2014,375,29378456
 Wolfson,2015,391,26165288
 Wolfson,2016,347,28592300

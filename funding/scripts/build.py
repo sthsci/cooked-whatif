@@ -6,7 +6,11 @@ funding/data/*.csv -> funding/data.js, the file the research funding page reads.
 import collections
 import csv
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from more import COMPANIES, FOUNDATIONS, JSPS, SUMS
 
 ROOT = Path(__file__).resolve().parents[2]
 D = ROOT / "funding" / "data"
@@ -17,7 +21,7 @@ GRIST = ["Europe PMC grant finder", "https://europepmc.org/grantfinder", ""]
 OA = lambda what: [f"{what}, as read by OpenAlex", "https://openalex.org", "CC0"]
 LEAD = "Each award counts for the organisation that leads it, in full, in the year it starts."
 CHARITY = "Each grant counts for the university it was made to, in the year it starts."
-# key in funding.csv, id, chip, full name, where, currency, what one grant is called, what is counted, source, note; group p: public funders, c: charities, foundations, academies
+# key in funding.csv, id, chip, full name, where, currency, what one grant is called, what is counted, source, note; group p: public funders, c: charities, foundations, academies, b: companies
 F = [
     ("p", "ERC", "erc", "ERC", "European Research Council", "Europe", "€", "grants",
      "Starting, Consolidator, Advanced and Synergy Grants by year of the call. Each counts for its host in CORDIS; a Synergy Grant counts once for every host.",
@@ -49,9 +53,10 @@ F = [
      "Running a national facility adds a lot: the University of Texas at Austin builds and runs supercomputers for the foundation, and Texas A&M ran its ocean drilling ship."),
     ("p", "RGC", "rgc", "RGC", "Research Grants Council", "Hong Kong", "", "projects",
      "Projects in the council's public enquiry system, by the year they start.", OA("Project enquiry system of the RGC"), "Counts only: the amounts are not in the open copy."),
-    ("p", "KAKENHI", "kakenhi", "KAKENHI", "Grants-in-Aid for Scientific Research (KAKENHI), Japan Society for the Promotion of Science", "Japan", "¥", "projects",
+    ("p", "KAKENHI", "kakenhi", "JSPS KAKENHI", "Grants-in-Aid for Scientific Research (科研費), Japan Society for the Promotion of Science (日本学術振興会)", "Japan", "¥", "projects",
      "Projects running in the fiscal years 2023 to 2025, each counted once a year, and their yearly amounts with overheads.",
      ["JSPS, allocation by institution", "https://www.jsps.go.jp/j-grantsinaid/27_kdata/", ""], ""),
+    JSPS,
     ("p", "NSFC", "nsfc", "NSFC", "National Natural Science Foundation of China", "Mainland China", "", "projects",
      "Finished projects in the foundation's public database, by the year they started.", OA("NSFC database of finished projects"),
      "Only part of the picture: the public database holds a fraction of the projects funded, and almost none that started after 2020. Read the order, not the size."),
@@ -88,6 +93,8 @@ F = [
     ("c", "Worldwide Cancer Research", "wcr", "Worldwide Cancer Research", "Worldwide Cancer Research", "United Kingdom", "£", "grants", CHARITY, GRIST, ""),
     ("c", "Alzheimer's Society", "alzheimers", "Alzheimer's Society", "Alzheimer's Society", "United Kingdom", "£", "grants", CHARITY, GRIST, "The open list thins out after 2018."),
     ("c", "Parkinson's UK", "parkinsons", "Parkinson's UK", "Parkinson's UK", "United Kingdom", "£", "grants", CHARITY, GRIST, "The open list ends in 2019."),
+    *FOUNDATIONS,
+    *COMPANIES,
 ]
 COUNCILS = ["AHRC", "BBSRC", "EPSRC", "ESRC", "MRC", "NERC", "STFC", "Innovate UK", "UKRI other"]
 
@@ -117,9 +124,9 @@ def main():
         return used[u]
     for g, key, fid, chip, full, place, cur, noun, what, src, note in F:
         rows = [c for c in cells[key] if c[2] or c[3]]
-        ys = [y for y, n, a in total[key] if y and y <= 2026 and n]
+        ys = sorted({y for y, n, a in total[key] if y and y <= 2026 and (n or a)})
         lo, hi = min(ys), max(ys)
-        wins = [] if key in ("KAKENHI", "KRD", "RS", "NSFC") else [(max(lo, a), min(hi, b)) for a, b in (TEN, FIVE) if lo <= a + 2 and hi >= b - 1]
+        wins = [] if key in ("KAKENHI", "KRD", "RS", "NSFC", "JSPS fellowships", "REF business", "REF charities") else [(max(lo, a), min(hi, b)) for a, b in (TEN, FIVE) if lo <= a + 2 and hi >= b - 1]
         wins = ([(lo, hi)] if (lo, hi) not in wins else []) + wins
         acc = collections.defaultdict(lambda: [[0, 0.0] for _ in wins])
         for u, y, n, a in rows:
@@ -132,8 +139,10 @@ def main():
             every = [None]
         R = [[index(u)] + [x for n, a in v for x in (n, max(0, round(a / 1e3)) if cur else 0)] for u, v in acc.items() if any(n > 0 or a > 500 for n, a in v)]
         R.sort(key=lambda r: (-r[2] if cur else -r[1], -r[1]))
-        label = ["One survey year"] if key == "KRD" else [f"{p}–{q}" for p, q in wins]
-        out.append(dict(id=fid, g=g, chip=chip, name=full, place=place, cur=cur, noun=noun, what=what, src=src, note=note, wins=label, all=every, rows=R))
+        real = [(min(y for y in ys if y >= p), max(y for y in ys if y <= q)) for p, q in wins]      # some are surveyed every other year
+        label = ["One survey year"] if key == "KRD" else ["2013–2020"] if key.startswith("REF") else [f"{p}–{q}" for p, q in real]
+        usual = next((k for k, (p, q) in enumerate(wins) if p >= 2016 and q <= 2025 and q - p >= 6), 0)
+        out.append(dict(id=fid, g=g, chip=chip, name=full, place=place, cur=cur, noun=noun, what=what, src=src, note=note, wins=label, d=usual, sum=int(key in SUMS), all=every, rows=R))
     places = [[r["place"], int(r["grants"]), round(float(r["amount"]) / 1e3), int(r["population_2024"] or 0), ed.get(r["place"], "")] for r in csv.DictReader(open(D / "erc_places.csv", encoding="utf8"))
               if int(r["grants"]) >= 5 and r["place"] not in ("United States", "Canada", "Australia")]
     data = dict(councils=[f[2] for f in F if f[1] in COUNCILS], unis=unis, funders=out, places=places)
