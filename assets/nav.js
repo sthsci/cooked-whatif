@@ -7,7 +7,7 @@
   // ================================================================ settings
   // CHANGE THIS WITH EVERY UPDATE: the date, then .2, .3 and so on for more updates on the same day. Every page shows the
   // date, and the count of update requests starts again from zero.
-  const RELEASE = "2026-12-29", UPDATED = RELEASE.slice(0, 10);
+  const RELEASE = "2027-01-01", UPDATED = RELEASE.slice(0, 10);
   const EDITION = "2026.12";
   // DOI stands for the project and always leads to its newest archive at Zenodo. ARCHIVE is the copy of one edition: change it
   // when a new release on GitHub has been archived, then run scripts/brand_head.py.
@@ -31,6 +31,7 @@
     ["world", "world/", "Design your own ranking", "Set the weights, see who comes first"],
     ["number-one", "universities/number-one.html", "Make any university #1", "The smallest change that puts it on top"],
     ["research", "research/", "Research powerhouses", "CAS, CNRS, Max Planck, NIH and 103 more"],
+    ["funding", "funding/", "Research funding", "Who wins the grants of 31 funders, from the ERC to Wellcome"],
     ["university", "university/", "University profiles", "One page for each of the 3,990"],
     ["universities", "universities/", "United Kingdom"],
     ["eu", "eu/", "EU + Switzerland"],
@@ -129,7 +130,7 @@
   const STUDENTS = STUDENT_GROUPS.flatMap(g => g.slice(1));
   const REGION_PAGES = ["europe", "north-america", "south-america", "africa", "middle-east", "south-asia", "east-asia", "anz"], CLOSER = ["universities", "eu", "us", "canada"];
   const BAR = [
-    { key: "rankings", label: "Rankings", items: ["atlas", "map", "money", "world", "number-one", "research"] },
+    { key: "rankings", label: "Rankings", items: ["atlas", "map", "money", "world", "number-one", "research", "funding"] },
     { key: "regions", label: "Regions", two: true, three: true, items: [
       ["One region", ...REGION_PAGES], ["A closer look", ...CLOSER],
       ["UK programmes, course by course", "imperial", "imperial-explore", "new-logo", "oxford", "cambridge",
@@ -150,6 +151,7 @@
     world: ["measured", "3,990 universities, ten measures", "world", RANK],
     "number-one": ["measured modelled", "3,990 universities", "universities", `${RANK} leo nss ref`],
     research: ["measured", "107 organisations, 3,990 universities", "research", "openalex leiden wikidata"],
+    funding: ["measured", "4,488 universities, 31 funders", "funding", "cordis gtr nihreporter usaspending jsps nrfkorea nrfsg nstc threesixty europepmc leverhulme royalsociety gates openalex ror wikidata ipeds worldbank ercranking"],
     university: ["measured modelled rated", "3,990 universities", "world", `${RANK} retractionwatch ror claude umap mfa`],
     universities: ["measured modelled", "149 universities", "universities", `ai onet leo nss ref wikidata ${MAPS}`],
     eu: ["measured modelled", "778 universities, 28 countries", "eu", `ai onet eter leiden wikidata ${MAPS}`],
@@ -503,7 +505,7 @@
   document.addEventListener("click", e => { if (e.target.closest("[data-cite]")) cite(); else if (e.target.closest("[data-find]")) find(); else if (e.target.closest("[data-access-switch]") && window.Paint) window.Paint.toggle(); });
 
   // ================================================================ comments on the pages that have none of their own (GitHub Discussions, through giscus)
-  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", statistics: "Statistics students", "applied-maths": "Applied mathematics students", "pure-maths": "Pure mathematics students", eee: "EEE students", mechanical: "Mechanical engineering students", aerospace: "Aerospace engineering students", civil: "Civil engineering students", "chemical-eng": "Chemical engineering students", "biomedical-eng": "Biomedical engineering students", industrial: "Industrial engineering students", energy: "Energy & nuclear engineering students", materials: "Materials science students", physics: "Physics students", astronomy: "Astronomy students", chemistry: "Chemistry students", earth: "Earth sciences students", environment: "Environmental science students", biology: "Biology students", biochemistry: "Biochemistry students", neuroscience: "Neuroscience students", pharmacology: "Pharmacology & pharmacy students", agriculture: "Agricultural & food science students", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "cell-cycle": "Cell cycle", "developmental-biology": "Developmental biology", "cancer-plasticity": "Cancer cell plasticity", "nanomedicine": "Nanomedicine", "protein-design": "Protein folding & design", "ageing": "Ageing", "theoretical-physics": "Theoretical physics", "particle-physics": "Particle physics", "polymers": "Polymer science", "optoelectronics": "Optoelectronic nanomaterials", "nanocatalysis": "Nanocatalysis", "batteries": "Batteries", "quantum-computing": "Quantum computing", "fusion": "Fusion energy", "mathematical-biology": "Mathematical biology", "scientific-ml": "Machine learning for science", "ai-research": "AI & machine learning", "robotics": "Robotics", "climate-modelling": "Climate modelling", retractions: "Retraction index", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
+  const TALK = { home: "The site", students: "Students by subject", cs: "Computer science students", statistics: "Statistics students", "applied-maths": "Applied mathematics students", "pure-maths": "Pure mathematics students", eee: "EEE students", mechanical: "Mechanical engineering students", aerospace: "Aerospace engineering students", civil: "Civil engineering students", "chemical-eng": "Chemical engineering students", "biomedical-eng": "Biomedical engineering students", industrial: "Industrial engineering students", energy: "Energy & nuclear engineering students", materials: "Materials science students", physics: "Physics students", astronomy: "Astronomy students", chemistry: "Chemistry students", earth: "Earth sciences students", environment: "Environmental science students", biology: "Biology students", biochemistry: "Biochemistry students", neuroscience: "Neuroscience students", pharmacology: "Pharmacology & pharmacy students", agriculture: "Agricultural & food science students", "cell-immunology": "Cell immunology", "t-cells": "T cells", "b-cells": "B cells", "nk-cells": "NK cells", "cell-cycle": "Cell cycle", "developmental-biology": "Developmental biology", "cancer-plasticity": "Cancer cell plasticity", "nanomedicine": "Nanomedicine", "protein-design": "Protein folding & design", "ageing": "Ageing", "theoretical-physics": "Theoretical physics", "particle-physics": "Particle physics", "polymers": "Polymer science", "optoelectronics": "Optoelectronic nanomaterials", "nanocatalysis": "Nanocatalysis", "batteries": "Batteries", "quantum-computing": "Quantum computing", "fusion": "Fusion energy", "mathematical-biology": "Mathematical biology", "scientific-ml": "Machine learning for science", "ai-research": "AI & machine learning", "robotics": "Robotics", "climate-modelling": "Climate modelling", retractions: "Retraction index", funding: "Research funding", careers: "Career paths", methods: "Methods and data", university: "University profiles", visitors: "Visitors" };
   function talk() {
     const n = nav(), term = n && TALK[n.dataset.current], foot = document.querySelector(".wrap > footer");
     if (!term || !foot || document.querySelector(".giscus, #comments")) return;
@@ -530,7 +532,7 @@
     f.className = "site-foot"; f.setAttribute("role", "contentinfo");
     f.innerHTML = `<div class="in"><div class="me">${MARK}<b>High-Dimensional Universities</b>An independent, open analysis. No university pays for, sees or approves its numbers.` +
       `<blockquote>“Everybody has won, and all must have prizes.”<cite>The Dodo, asked who won the race, in <i>Alice’s Adventures in Wonderland</i> (1865)</cite></blockquote></div>` +
-      `<div><h3>Rankings</h3><ul>${["atlas", "map", "money", "world", "number-one", "research", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${[...REGION_PAGES, ...CLOSER].map(k => li(k)).join("")}</ul></div>` +
+      `<div><h3>Rankings</h3><ul>${["atlas", "map", "money", "world", "number-one", "research", "funding", "retractions", "careers"].map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">Regions</h3><ul>${[...REGION_PAGES, ...CLOSER].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Students</h3><ul>${["students", ...STUDENTS].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>Research fields</h3><ul>${FIELDS.flatMap(g => g.slice(1)).map(k => li(k)).join("")}</ul><h3 style="margin-top:16px">UK programmes</h3><ul>${["imperial", "oxford", "cambridge", "london"].map(k => li(k)).join("")}</ul></div>` +
       `<div><h3>About</h3><ul>${li("methods")}<li><a href="${at("methods/#sources")}">Sources and DOIs</a></li><li><button type="button" data-cite>Cite this page</button></li><li>${accessible("", "Accessible mode")}</li><li>${countSwitch("")}</li><li><a href="${at("methods/#colours")}">Colours and shapes</a></li><li><a href="${at("methods/#corrections")}">Corrections</a></li><li><a href="${at("methods/#logo")}">Why a dodo?</a></li>${li("visitors")}<li><a href="${REPO}">Code and data</a></li></ul></div></div>` +

@@ -1,0 +1,181 @@
+place,host,id
+GB,Goldsmiths' College,uk:10002718
+GB,School of Oriental and African Studies Royal Charter,uk:10007780
+GB,SOAS,uk:10007780
+GB,London School of Hygiene and Tropical Medicine Royal Charter,eu:GB-00a0jsq62
+GB,University of Portsmouth Higher Education Corporation,uk:10007155
+GB,Brunel University,uk:10000961
+GB,City University,uk:10001478
+GB,University of Abertay Dundee,uk:10007849
+GB,Trinity Laban,uk:10008017
+GB,UCL Institute of Education,uk:10007784
+GB,Institute of Education,uk:10007784
+GB,School of Pharmacy,uk:10007784
+GB,Royal Free & University College Medical School,uk:10007784
+GB,Barts and the London,uk:10007775
+GB,Universitat Zurich,eu:CH-02crff812
+GB,National University of Ireland Cork,eu:IE0002
+GB,National University of Ireland Dublin (UCD),eu:IE0001
+GB,National University of Ireland Galway (NUIG),eu:IE0003
+GB,University of Glamorgan,uk:10007793
+GB,University of Wales,
+GB,Cancer Research UK,
+GB,Columbia University New York,us:190150
+NL,Stichting Radboud Universiteit,eu:NL0009
+NL,Stichting VU,eu:NL0002
+NL,Tilburg University- Universiteit van Tilburg,eu:NL0011
+FI,Aalto korkeakoulusaatio sr,eu:FI0025
+FI,Tampereen korkeakoulusaatio sr,eu:FI0067
+SE,Chalmers tekniska hogskola aktiebolag,eu:SE0009
+NO,Norges teknisk-naturvitenskapelige universitet NTNU,eu:NO0004
+FR,Fondation nationale des sciences politiques,eu:FR0189
+FR,Ecole normale superieure,eu:FR0190
+FR,Universite Grenoble Alpes,eu:FR0367
+FR,Universite de Rennes I,eu:FR0625
+FR,Universite de Rennes,eu:FR0625
+FR,Universite de Lille,eu:FR0704
+FR,Universite de Montpellier,eu:FR0614
+FR,Nantes Universite,eu:FR0651
+FR,Universite de Nantes,eu:FR0651
+FR,Universite Paris Dauphine,eu:FR0173
+FR,Universite Paris-Sud,eu:FR0369
+FR,Universite Pierre et Marie Curie - Paris 6,eu:FR0347
+IT,Scuola internazionale superiore di studi avanzati di Trieste,eu:IT-004fze387
+IT,Scuola superiore di studi universitari e di perfezionamento S Anna,eu:IT-025602r80
+IT,Luiss libera universita internazionale degli studi sociali Guido Carli,eu:IT0065
+DE,Georg-August-Universitat Gottingen Stiftung Offentlichen Rechts,eu:DE0060
+DE,Rheinland-Pfalzische Technische Universitat,eu:DE0085
+AT,Universitaet Graz,eu:AT0002
+AT,Universitat Linz,eu:AT0011
+TR,Bilkent Universitesi Vakif,me:TR-02vh8a032
+GR,Aristotelio Panepistimio Thessalonikis,eu:GR0021
+GR,Ethniko kai Kapodistriako Panepistimio Athinon,eu:GR0020
+PL,Uniwersytet im. Adama Mickiewicza wPoznaniu,eu:PL0190
+PT,Faculdade de Ciencias da Universidade de Lisboa,eu:PT0140
+PT,NOVA ID FCT - Associacao para a Inovacao e Desenvolvimento da FCT,eu:PT0008
+US,University of Pittsburgh at Pittsburgh,us:215293
+US,Columbia University Health Sciences,us:190150
+US,Columbia Univ New York Morningside,us:190150
+US,New York University School of Medicine,us:193900
+US,Northwestern University at Chicago,us:147767
+US,UT Southwestern Medical Center,us:228635
+US,Weill Medical Coll of Cornell Univ,us:190415
+US,Univ of Massachusetts Med Sch Worcester,us:166708
+US,Harvard Medical School,us:166027
+US,Harvard School of Public Health,us:166027
+US,Harvard T.H. Chan School of Public Health,us:166027
+US,Harvard University D/B/A Harvard School of Public Health,us:166027
+US,University of TX MD Anderson Can Ctr,us:416801
+US,Boston University Medical Campus,us:164988
+US,University of Miami School of Medicine,us:135726
+US,University of Miami Coral Gables,us:135726
+US,Wake Forest University Health Sciences,us:199847
+US,University of Texas Med Br Galveston,us:228653
+US,University of Texas Hlth Science Center,us:228644
+US,University of Texas Hlth Sci Ctr Houston,us:229300
+US,Temple Univ of the Commonwealth,us:216339
+US,University of Kansas Medical Center,us:155317
+US,University of Kansas Lawrence,us:155317
+US,University of New Mexico Health Scis Ctr,us:187985
+US,Pennsylvania State Univ Hershey Med Ctr,us:214777
+US,Tufts University Boston,us:168148
+US,Tufts University Medford,us:168148
+US,Rutgers Biomedical and Health Sciences,us:186380
+US,RBHS-New Jersey Medical School,us:186380
+US,RBHS-Robert Wood Johnson Medical School,us:186380
+US,RBHS -Cancer Institute of New Jersey,us:186380
+US,RBHS-School of Public Health,us:186380
+US,University of Oklahoma Hlth Sciences Ctr,us:207342
+US,University of Connecticut Sch of Med/Dnt,us:129020
+US,University of Connecticut Storrs,us:129020
+US,University of Connecticut Health Center,us:129020
+US,Univ of Arkansas for Med Scis,us:106263
+US,Arizona State University-Tempe Campus,us:104151
+US,Arizona State University Foundation for A New American University,us:104151
+US,University of Vermont & St Agric College,us:231174
+US,University of Tennessee Health Sci Ctr,us:487010
+US,Virginia Polytechnic Inst and St Univ,us:233921
+US,University of Mississippi Med Ctr,us:176017
+US,Utah State Higher Education System--University of Utah,us:230764
+US,Texas A&M University Health Science Ctr,us:228723
+US,Texas A & M Research Foundation,us:228723
+US,LSU Health Sciences Center,us:159373
+US,State University of New York at Albany,us:196060
+US,"State University of NY,Binghamton",us:196079
+US,State University New York Stony Brook,us:196097
+US,Texas Tech University Health Scis Center,us:229337
+US,New Mexico State University Las Cruces,us:188030
+US,University of Toledo Health Sci Campus,us:206084
+US,Georgia Tech Research Corp,us:139755
+US,Cal Poly Corporation,us:110422
+US,University of Hawaii,us:141574
+US,"Kennesaw State University Research and Service Foundation, Inc",us:486840
+US,Vanderbilt University Medical Center,
+US,Boston Medical Center,
+US,Tufts Medical Center,
+ZA,Wits Health Consortium (Pty) Ltd,af:ZA-03rp50x72
+JP,東京工業大学,JP:東京科学大学
+JP,東京医科歯科大学,JP:東京科学大学
+TW,國立交通大學,TW:國立陽明交通大學
+TW,國立陽明大學,TW:國立陽明交通大學
+TW,國立高雄第一科技大學,TW:國立高雄科技大學
+TW,國立高雄應用科技大學,TW:國立高雄科技大學
+TW,國立高雄海洋科技大學,TW:國立高雄科技大學
+TW,國防醫學大學,TW:國防醫學院
+UEI,L952KGDMSLV5,us:190567
+UEI,EK93EZLLBSC4,us:190594
+UEI,EJABWGUJM228,us:190664
+UEI,L63BKBLD2LH4,us:190558
+UEI,CBKYNSMGNDD5,us:190512
+UEI,DJ4SM8UQBHT7,us:190637
+UEI,NGK8GHNABTB8,us:190600
+UEI,QVW9TFAZJFE7,us:190576
+UEI,EUYXHRL5MLL3,us:190576
+UEI,XNAKYW3FTSE1,us:190549
+UEI,WLDGTNCFFJZ3,us:182290
+UEI,DLUTVJJ15U66,us:182281
+UEI,SZPJL5ZRCLF4,us:178396
+UEI,Y6MGH342N169,us:178411
+UEI,GWCTP4CQ1E65,us:178420
+UEI,GBNGC495XA67,us:183044
+UEI,YH86RTW2YVJ4,us:151351
+UEI,N58JMBDDUGU7,us:110617
+UEI,QJZ1F3UMLEJ4,us:110510
+UEI,M746VC6XMNH9,us:196097
+UEI,LMCJKRFW5R81,us:196088
+UEI,NHH3T1Z96H29,us:196060
+UEI,NQMVAAQUFU53,us:196079
+UEI,SSLNDEA6SHT6,us:196176
+UEI,DLV5DEVHGF38,us:196194
+UEI,HYN3WD58HNN7,us:196307
+UEI,VKAPREANC226,us:196130
+GB,University of London,
+GB,"School of Advanced Study, University of London",
+GB,"Institute of Education, University of London",uk:10007784
+GB,"School of Pharmacy, University of London",uk:10007784
+GB,Cardiff and Vale University Health Board,
+FR,Universite de Toulouse,eu:FR0040
+US,University of North Texas Hlth Sci Ctr,us:228909
+US,Oklahoma State University Stillwater,us:207388
+US,University of Alabama in Tuscaloosa,us:100751
+US,Auburn University at Auburn,us:100858
+US,Columbia University Teachers College,us:196468
+DE,Universitaetsmedizin Goettingen - Georg-August-Universitaet Goettingen - Stiftung Oeffentlichen Rechts,
+DE,Charite - Universitaetsmedizin Berlin,
+GR,Panepistimio Kritis,eu:GR0017
+GR,Polytechneio Kritis,eu:GR0014
+ES,Universitat Jaume I de Castellon,eu:ES0025
+FR,Etablissement d'enseignement superieur consulaire Hautes Etudes Commerciales de Paris,
+FR,Université Paris Diderot-Paris 7,eu:FR0365
+FR,Université Paris Descartes,eu:FR0365
+HU,Kozep-europai Egyetem,eu:AT0075
+IT,Universita degli studi Gabriele d'Annunzio di Chieti-Pescara,eu:IT0021
+PL,Uniwersytet Mikolaja Kopernika,eu:PL0199
+TR,Sabanci Universitesi,me:TR-049asqa32
+DE,Westfaelische Wilhelms-Universitaet Muenster,eu:DE0079
+GB,Westfaelische Wilhelms-Universitaet Muenster,eu:DE0079
+GB,Universite Grenoble Alpes,eu:FR0367
+GB,Institute of Cancer Research: The Royal Cancer Hospital LBG,eu:GB-043jzw605
+GB,Boston College,
+GB,Queen's University,
+GB,United States International University,

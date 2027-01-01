@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research funding: which universities win the grants</title>
+<meta name="description" content="Universities ranked by the research grants they win, funder by funder: the ERC, the UK's research councils, NIH and NSF, the national funders of East Asia and Singapore, and, listed apart, charities, foundations and academies such as Wellcome, Leverhulme and the Royal Society. From open grant records. Built with Claude as a test.">
+<script src="../assets/nav.js?v=dd2126d7"></script>
+<link rel="stylesheet" href="../students/students.css?v=b649e83a">
+<link rel="stylesheet" href="../assets/site.css?v=ee286ba3">
+<style>
+.pick { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 7px 14px; margin: 0 0 16px; align-items: baseline; }
+.pick > span { font-size: 12.5px; color: var(--ink-3); }
+.pick .chips { margin: 0; } .pick .chips button { padding: 4px 11px; }
+.fh { margin: 0 0 4px; font-size: 18px; } .fh small { font-size: 14px; font-weight: 500; color: var(--ink-2); }
+.about { color: var(--ink-2); font-size: 14px; margin: 0 0 8px; max-width: 900px; }
+.about.care { border-left: 3px solid var(--line); padding-left: 11px; }
+.board .bar { margin-top: 14px; }
+.ft th[scope="row"] { min-width: 210px; white-space: normal; }
+#bp .ft tbody th, #bc .ft tbody th, #pt tbody th { padding-left: 46px; text-indent: -34px; }
+.ft .r { display: inline-block; min-width: 34px; text-indent: 0; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.ft tbody th a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.ft td.b { width: 34%; } .ft td.b i { display: block; height: 11px; min-width: 1px; border-radius: 0 4px 4px 0; background: var(--a); }
+.ft td.p { color: var(--ink-2); white-space: nowrap; }
+.ft td.n b { font-weight: 650; }
+.ft td button { all: unset; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.ft td button:focus-visible { outline: 2px solid var(--ink); }
+.ft tr.me { background: var(--chip); } .ft tr.me th { background: var(--chip); font-weight: 650; }
+html[data-access="on"] .ft td.b i { box-shadow: inset 0 0 0 1px var(--ink); }
+@media (max-width: 640px) {
+  .pick { grid-template-columns: minmax(0, 1fr); gap: 3px; } .pick .chips { margin-bottom: 9px; }
+  .ft td.b, .ft thead th.b, .ft .pc { display: none; } .ft th[scope="row"] { min-width: 150px; }
+  #bp .ft tbody th, #bc .ft tbody th, #pt tbody th { padding-left: 39px; text-indent: -27px; } .ft .r { min-width: 27px; }
+}
+</style>
+<!-- brand -->
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/brand/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/icon-180.png">
+<link rel="manifest" href="../assets/brand/site.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172231" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sthsci.github.io/cooked-whatif/funding/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="High-Dimensional Universities">
+<meta property="og:title" content="Research funding: which universities win the grants">
+<meta property="og:description" content="Universities ranked by the research grants they win, funder by funder: the ERC, the UK&#x27;s research councils, NIH and NSF, the national funders of East Asia and Singapore, and, listed apart, charities…">
+<meta property="og:url" content="https://sthsci.github.io/cooked-whatif/funding/">
+<meta property="og:image" content="https://sthsci.github.io/cooked-whatif/assets/og/funding.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bars of ERC grants at ten universities, Oxford and Cambridge the longest">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Research funding: which universities win the grants">
+<meta name="citation_author" content="Marsian, Jiggle">
+<meta name="citation_publication_date" content="2027/01/01">
+<link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
+<script src="../assets/paint.js?v=dd2126d7"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=dd2126d7">
+<script src="../assets/motion.js?v=dd2126d7" defer></script>
+<script src="../assets/savechart.js?v=dd2126d7" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Research funding: which universities win the grants","description":"Universities ranked by the research grants they win, funder by funder: the ERC, the UK's research councils, NIH and NSF, the national funders of East Asia and Singapore, and, listed apart, charities, foundations and academies such as Wellcome, Leverhulme and the Royal Society. From open grant records. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/funding/","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://cordis.europa.eu","https://gtr.ukri.org","https://reporter.nih.gov/exporter","https://www.usaspending.gov","https://www.jsps.go.jp/j-grantsinaid/27_kdata/","https://www.data.go.kr/data/15153458/fileData.do","https://www.nrf.gov.sg","https://wsts.nstc.gov.tw/STSWeb/academia/AcademiaInquire.aspx?language=E&sys=PR","https://www.threesixtygiving.org","https://europepmc.org/grantfinder","https://www.leverhulme.ac.uk","https://royalsociety.org/news/","https://www.gatesfoundation.org/about/committed-grants","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.5281/zenodo.6347574","https://doi.org/10.1145/2629489","https://nces.ed.gov/ipeds/","https://data.worldbank.org/indicator/SP.POP.TOTL","https://pappasgj.github.io/erc-ranking/"],"isPartOf":{"@type":"Dataset","name":"High-Dimensional Universities: an open analysis of 3,990 universities","identifier":"https://doi.org/10.5281/zenodo.25598877","url":"https://sthsci.github.io/cooked-whatif/"},"distribution":{"@type":"DataDownload","contentUrl":"https://github.com/sthsci/cooked-whatif/tree/main/funding","encodingFormat":"text/csv"}}</script>
+<!-- /brand -->
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" id="nav" data-base="../" data-current="funding"></nav>
+  <header>
+    <span class="kicker">Research funding · funder by funder</span>
+    <h1>Which universities win the grants</h1>
+    <p class="lede">Universities compete for grants to pay for much of their research. This page ranks them by the grants of <b id="nF"></b> funders, one funder at a time: public funders first, then charities, foundations and academies on their own.</p>
+    <p class="notice"><b>Compare universities within a funder, not across funders.</b> Each funder counts differently, covers different years and pays in its own currency. Big universities win more because they are big: nothing here is divided by staff or students.</p>
+    <div class="tiles" id="tiles"></div>
+  </header>
+
+  <section id="public">
+    <h2>Public funders</h2>
+    <p class="sub">Money from governments and the European Union, given out by research councils and agencies. Places are in alphabetical order.</p>
+    <div class="board" id="bp"></div>
+  </section>
+
+  <section id="places">
+    <h2>ERC grants by host country</h2>
+    <p class="sub" id="psub"></p>
+    <div class="bar"><span class="seg" id="pk" role="group" aria-label="What to show"></span></div>
+    <div class="scroll" style="max-height:none"><table class="ft" id="pt"></table></div>
+    <p class="hint" id="phint"></p>
+  </section>
+
+  <section id="charities">
+    <h2>Charities, foundations and academies</h2>
+    <p class="sub">Listed apart from public funders. Wellcome, the Gates Foundation, Leverhulme, Wolfson and Nuffield give from endowments, and the medical charities mostly from donations. The Royal Society is an academy that passes on mostly public money.</p>
+    <div class="board" id="bc"></div>
+  </section>
+
+  <section id="one">
+    <h2>One university, every funder</h2>
+    <p class="sub">Where a university stands with each funder that we found it with, over all the years held.</p>
+    <div class="bar"><label>University<input type="search" id="find" list="names" placeholder="e.g. Imperial" autocomplete="off" size="34"></label></div>
+    <datalist id="names"></datalist>
+    <h3 id="oh" class="fh"></h3>
+    <div class="scroll" style="max-height:none"><table class="ft" id="ot"></table></div>
+  </section>
+
+  <section id="method">
+    <h2>How it was made</h2>
+    <div class="method" id="meth"></div>
+  </section>
+  <footer>
+    <b>Data.</b> <span id="srcs"></span>; <a href="https://ror.org">ROR</a> (CC0), <a href="https://www.wikidata.org">Wikidata</a> (CC0) and <a href="https://nces.ed.gov/ipeds/">IPEDS</a> for university names; <a href="https://data.worldbank.org/indicator/SP.POP.TOTL">World Bank</a> (CC BY 4.0) for population. No researcher is named or stored here. <b>Acknowledgement.</b> The idea of ranking universities and countries by ERC grants comes from George J. Pappas's <a href="https://pappasgj.github.io/erc-ranking/">ERC ranking</a>; the figures here were counted anew from the EU's own records and checked against it. This site started from the chart “你的大学要凉了吗？” by @lesliedqbb; @Ananth7e's “How cooked is your job?” inspired the scoring; built with Claude (Opus 5.6) as a test. Not affiliated with any funder or university named here. To correct a figure, open an <a href="https://github.com/sthsci/cooked-whatif/issues">issue on GitHub</a>.
+  </footer>
+</div>
+<script src="data.js?v=7586ddf7"></script>
+<script src="../students/common.js?v=aeffc340"></script>
+<script src="page.js?v=98d14aac"></script>
+</body>
+</html>

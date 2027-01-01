@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How it works: measures, models, sources and DOIs</title>
 <meta name="description" content="Where every number on High-Dimensional Universities comes from: what is measured, modelled or rated by an AI, how gaps are filled, how faithful the maps are, the sources with their DOIs, how to cite the site, and corrections.">
-<script src="../assets/nav.js?v=dfe8f4a8"></script>
+<script src="../assets/nav.js?v=dd2126d7"></script>
 <link rel="stylesheet" href="../students/students.css?v=b649e83a">
 <style>
 section { scroll-margin-top: 10px; padding-top: 40px; }
@@ -80,10 +80,10 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 <meta property="og:image:alt" content="The four kinds of evidence: measured, modelled, AI-rated and pilot">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="../assets/paint.js?v=dfe8f4a8"></script>
-<link rel="stylesheet" href="../assets/brand.css?v=dfe8f4a8">
-<script src="../assets/motion.js?v=dfe8f4a8" defer></script>
-<script src="../assets/savechart.js?v=dfe8f4a8" defer></script>
+<script src="../assets/paint.js?v=dd2126d7"></script>
+<link rel="stylesheet" href="../assets/brand.css?v=dd2126d7">
+<script src="../assets/motion.js?v=dd2126d7" defer></script>
+<script src="../assets/savechart.js?v=dd2126d7" defer></script>
 <!-- /brand -->
 </head>
 <body>
@@ -265,9 +265,9 @@ input.srch { max-width: 420px; width: 100%; min-height: 42px; font-size: 15px; p
 (function () {
   "use strict";
   const $ = id => document.getElementById(id), css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim(), nf = v => v.toLocaleString("en-GB");
-  const USED = { measured: "Papers, citations, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
+  const USED = { measured: "Papers, citations, research grants, graduates by subject, fees, founding years.", modelled: "AI exposure of a university, retraction rates with their ranges, the maps, profile groups, believability scores.",
     rated: "How Claude sees students in 23 subjects and researchers in twenty-three fields.", pilot: "Career paths of 4,770 PhDs in five fields, and of 833 life scientists through their papers." };
-  const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror inspire pubmed wikidata orcid icpc ref"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
+  const GROUPS = [["Research, people and fame", "openalex leiden retractionwatch ror inspire pubmed wikidata orcid icpc ref"], ["Research grants", "cordis gtr nihreporter usaspending jsps nrfkorea nrfsg nstc threesixty europepmc leverhulme royalsociety gates worldbank ercranking"], ["Jobs, pay and AI", "ai onet ashe leo ipeds"],
     ["Graduates and students, by region", "eter nss statcan statcan2 aunz eastasia mysg yok"], ["Ratings", "claude"], ["Methods and design", "umap tsne bonsai xd mfa tol"]];
 
   function table() {

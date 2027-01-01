@@ -6,7 +6,7 @@
 <title>High-Dimensional Universities</title>
 <meta name="description" content="How exposed to AI is your degree? An open analysis of 3,990 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.">
 <script src="assets/figure.js?v=86c174cb"></script>
-<script src="assets/nav.js?v=dfe8f4a8"></script>
+<script src="assets/nav.js?v=dd2126d7"></script>
 <style>
 :root {
   color-scheme: light;
@@ -152,14 +152,14 @@ header.hero h1 .w + .w { animation-delay: .12s; }
 <meta name="twitter:card" content="summary_large_image">
 <meta name="citation_title" content="High-Dimensional Universities">
 <meta name="citation_author" content="Marsian, Jiggle">
-<meta name="citation_publication_date" content="2026/12/29">
+<meta name="citation_publication_date" content="2027/01/01">
 <meta name="citation_doi" content="10.5281/zenodo.25598877">
 <link rel="cite-as" href="https://doi.org/10.5281/zenodo.25598877">
-<script src="assets/paint.js?v=dfe8f4a8"></script>
-<link rel="stylesheet" href="assets/brand.css?v=dfe8f4a8">
-<script src="assets/motion.js?v=dfe8f4a8" defer></script>
-<script src="assets/savechart.js?v=dfe8f4a8" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,990 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2026-12-29","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
+<script src="assets/paint.js?v=dd2126d7"></script>
+<link rel="stylesheet" href="assets/brand.css?v=dd2126d7">
+<script src="assets/motion.js?v=dd2126d7" defer></script>
+<script src="assets/savechart.js?v=dd2126d7" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"High-Dimensional Universities","description":"How exposed to AI is your degree? An open analysis of 3,990 universities in eight regions: research, AI exposure, pay, fees and retractions on one map, with no single winner. Interactive maps with PCA, UMAP, t-SNE and Bonsai, a page for every university, every programme at Imperial, Oxford, Cambridge and the University of London, and students and researchers rated subject by subject. Built with Claude as a test.","url":"https://sthsci.github.io/cooked-whatif/","version":"2026.12","dateModified":"2027-01-01","isAccessibleForFree":true,"creator":{"@type":"Person","name":"Jiggle Marsian"},"includedInDataCatalog":{"@type":"DataCatalog","name":"High-Dimensional Universities","url":"https://sthsci.github.io/cooked-whatif/"},"license":"https://github.com/sthsci/cooked-whatif#licences","isBasedOn":["https://doi.org/10.5281/zenodo.23598718","https://doi.org/10.48550/arXiv.2205.01833","https://doi.org/10.1145/2629489","https://doi.org/10.48550/arXiv.2507.07935","https://doi.org/10.13003/c23rw1d9","https://doi.org/10.5281/zenodo.6347574","https://www.anthropic.com","https://doi.org/10.21105/joss.00861","https://doi.org/10.1038/s41587-026-03220-2","https://doi.org/10.1002/wics.1246"],"identifier":"https://doi.org/10.5281/zenodo.25598877"}</script>
 <!-- /brand -->
 </head>
 <body>
@@ -310,6 +310,17 @@ header.hero h1 .w + .w { animation-delay: .12s; }
         <div class="links"><a class="go" href="research/">Open the chart</a><a href="world/atlas.html#m=research">On the atlas</a></div>
       </article>
       <article class="ed">
+        <span class="kick">31 funders</span>
+        <h3>Research funding</h3>
+        <div class="mock" aria-hidden="true">
+          <span class="mk">ERC grants, 2007–2026</span>
+          <b>Oxford 357 · Cambridge 333 · Weizmann 259 · ETH Zurich 242</b>
+          <span>Then UKRI, NIH, NSF, East Asia, Singapore and the charities.</span>
+        </div>
+        <p>Who wins the grants, one funder at a time: public funders first, then charities, foundations and academies on their own.</p>
+        <div class="links"><a class="go" href="funding/">Open the rankings</a><a href="funding/#places">ERC by country</a></div>
+      </article>
+      <article class="ed">
         <span class="kick">3,401 universities</span>
         <h3>Retraction index</h3>
         <div class="mock" aria-hidden="true">
@@ -402,6 +413,7 @@ header.hero h1 .w + .w { animation-delay: .12s; }
   <section class="group" id="news">
     <div class="ghead"><h2>What's new</h2><p>And how many people come: the <a href="visitors/">visitors page</a> has visits per day, where the views go and which pages get opened, counted without cookies or names.</p></div>
     <ul class="news">
+      <li><time datetime="2027-01-01">1 January 2027</time><span><a href="funding/">Research funding</a>: which universities win the grants of 31 funders, one funder at a time. Public funders are the ERC, UKRI council by council, NIH and NSF in the US, and the national funders of Hong Kong, Japan, mainland China, Singapore, South Korea and Taiwan; charities, foundations and academies such as Wellcome, Leverhulme and the Royal Society are listed apart. The idea of an ERC ranking is George J. Pappas’s.</span></li>
       <li><time datetime="2026-12-30">30 December 2026</time><span><a href="south-america/">South America</a> is the eighth region: 197 universities in nine countries, 116 of them in Brazil, with the same measures, tree and rankings as the others. As in Africa, no country there publishes graduates by university and subject, so AI exposure is estimated from what each university publishes, and every mark is hollow.</span></li>
       <li><time datetime="2026-12-30">30 December 2026</time><span>Each member of the University of London now has <a href="london/ucl/">its own page</a>. A member is a university in its own right, not a department of a federation, and the twelve pages say so; the <a href="london/">federation page</a> keeps the chart that compares them.</span></li>
       <li><time datetime="2026-12-30">30 December 2026</time><span>Nothing is counted until you say yes: a visit is added to the <a href="visitors/">visitors page</a> only after the bar at the foot of the screen is answered, and the answer can be changed at any time from the footer. The numbers before this date were counted without asking, which is why they are higher.</span></li>
