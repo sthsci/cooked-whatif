@@ -10,7 +10,7 @@ How many of each university's papers were retracted, and why, for 3,401 of the 3
 |---|---|
 | Papers | Articles and reviews published 2015–2024, from [OpenAlex](https://openalex.org) (CC0), December 2026: 56,610,139 worldwide |
 | Retracted | Those OpenAlex marks as retracted: 54,372 (9.6 per 10,000). Where the Retraction Watch database lists more for a university (39 of them), its count is used |
-| Reasons | [Retraction Watch database](https://gitlab.com/crossref/retraction-watch-data) (Center for Scientific Integrity, open through Crossref), copy of 22 December 2026: 39,769 papers |
+| Reasons | [Retraction Watch database](https://gitlab.com/crossref/retraction-watch-data) (Center for Scientific Integrity, open through Crossref), copy of 1 January 2027: 39,769 papers |
 | University | Every university among a paper's affiliations counts it once, with its hospitals and institutes as OpenAlex files them and the universities it replaced |
 
 Left out: conference papers and book chapters; corrections and expressions of concern; for the reasons, also 1,481 papers withdrawn only over a publisher's mistake or replaced by a corrected version. The 176 papers with a false or forged affiliation count for no university.
